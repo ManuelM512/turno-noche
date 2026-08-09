@@ -10,9 +10,14 @@ A terminal tool for spoken Japanese practice with two modes:
 - **Partner** — free conversation, errors pass without comment.
 - **Professor** — the same conversation, plus corrections.
 
-The learner is a Spanish speaker at roughly JLPT N4. Success means holding a
-real spoken exchange in Japanese and leaving with a written record of what went
-wrong and why.
+The learner is a Rioplatense Spanish speaker (Uruguayan) at roughly JLPT N4.
+Success means holding a real spoken exchange in Japanese and leaving with a
+written record of what went wrong and why.
+
+The L1 is Rioplatense specifically, not Spanish generally. This is not a
+cosmetic detail: Rioplatense has phonological features absent from other Spanish
+varieties that collide directly with Japanese, and they drive the pronunciation
+module's error targeting.
 
 ## Scope
 
@@ -22,14 +27,19 @@ In scope:
 - Grammar and particle correction
 - Naturalness and word-choice correction
 - Pronunciation and pitch-accent feedback (phase 2)
-- Written per-session report in Spanish
+- Written per-session report in Rioplatense Spanish
 
 Out of scope, deliberately:
 
 - Cross-session analytics, progress graphs, spaced repetition
 - Production coaching (tracking grammar the learner avoids)
 - Hands-free voice activity detection
+- Switching mode mid-session
 - Any GUI or web interface
+
+The tool is built for Rioplatense speakers for now. Other Spanish varieties are
+not a design goal, though the L1 error targeting is isolated to one module so
+supporting them later is a contained change.
 
 ## Key decisions
 
@@ -79,7 +89,10 @@ on Windows.
 ### Feedback language
 
 Spoken inline recasts stay in Japanese, matching how teachers actually recast.
-Written explanations in the report are in Spanish, where nuance lands at N4.
+Written explanations in the report are in Rioplatense Spanish, where nuance
+lands at N4 — voseo and Uruguayan register, not neutral or peninsular Spanish.
+An explanation written in a dialect the learner does not speak adds a second
+translation step to material meant to reduce friction.
 
 ## Architecture
 
@@ -133,22 +146,42 @@ class Correction:
     kind: str          # "grammar" | "naturalness" | "pronunciation"
     original: str      # what the learner said
     corrected: str     # what they should have said
-    explanation: str   # why, in Spanish
-    severity: int      # 1-3; only 3 earns an inline spoken recast
-    recast: str | None # short spoken Japanese fix, if severity 3
+    explanation: str   # why, in Rioplatense Spanish
+    severity: int      # 1-10; at or above the recast threshold, spoken inline
+    recast: str | None # short spoken Japanese fix, if above threshold
 ```
 
 `report.py` and `cli.py` consume `list[Correction]` without knowing its origin.
 In phase 1 `pronunciation.py` returns `[]` and the system works end to end;
 phase 2 fills it in without modifying another module.
 
-Severity 3 is the inline-versus-report split: only severity 3 interrupts with a
-spoken recast, everything below flows silently into the end-of-session report.
+Severity runs 1–10 and is the inline-versus-report split. Corrections at or
+above the recast threshold interrupt with a spoken recast; everything below
+flows silently into the end-of-session report.
+
+The threshold is a single configurable value (`--recast-threshold`, default 8),
+not a hardcoded constant. A 1–10 scale exists so this can be tuned in real use:
+too low and the tutor interrupts constantly, too high and it never corrects
+anything aloud. Expect to move it after the first few sessions.
+
+The analyst is prompted with anchored severity bands rather than a bare numeric
+range, since an unanchored 1–10 scale drifts badly between calls:
+
+- **1–3** minor: slightly unnatural phrasing, a better word existed
+- **4–7** real errors that did not block comprehension: wrong particle,
+  wrong tense, register slip
+- **8–10** meaning-changing or comprehension-blocking: wrong verb, negation
+  errors, a mispronunciation that produces a different word
 
 ## Conversation behavior
 
-Mode is a runtime toggle (`F2`), switchable mid-session. It gates only whether
-`analyst.py` is called.
+Mode is chosen once at session start — a `--mode partner|professor` flag, or a
+prompt at launch if omitted — and is fixed for the session. It gates only
+whether `analyst.py` is called.
+
+Fixing the mode at startup means a session has one consistent character
+throughout, and the report is unambiguous: a professor session covers every
+turn, rather than whatever fraction the mode happened to be on for.
 
 The conversation prompt pins four things that otherwise drift:
 
@@ -169,7 +202,7 @@ schema, so the result is parsed JSON rather than text requiring extraction.
   あなた ▸ 昨日、友達と映画を見に行きます
   せんせい ▸ ああ、「行きました」ですね。
             どんな映画（えいが）を見（み）ましたか？
-  [T] traducción   [R] repetir   [F2] modo   [Q] salir
+  [T] traducción   [R] repetir   [Q] salir
 ```
 
 Readings appear inline as 漢字（かんじ）; real furigana is the only casualty of
@@ -219,14 +252,40 @@ actual kana    ← wav2vec2 CTC, greedy          (what was actually said)
                  candidate mispronunciations
 ```
 
-Weighted toward errors a Spanish speaker actually makes:
+Detection is weighted toward the errors a **Rioplatense** speaker actually
+makes. Two of these are specific to this dialect and would be missed by generic
+Spanish-speaker targeting.
 
-- **Vowel length** (おばさん / おばあさん) — Spanish has no phonemic length
+**Dialect-specific, highest priority:**
+
+- **や・ゆ・よ and the palatal glide /j/.** Rioplatense yeísmo rehilado
+  (*sheísmo*/*žeísmo*) realizes ⟨y⟩ and ⟨ll⟩ as [ʃ] or [ʒ]. Transferred to
+  Japanese this turns 「やま」 into something like シャマ and 「ゆき」 into シュキ.
+  This is the signature feature of the dialect and it lands squarely on a
+  Japanese phoneme, making it the single most important pattern to detect.
+  Check every mora in the や row plus palatalized きゃ・しゃ・ちゃ contexts.
+- **Coda /s/ aspiration.** Rioplatense aspirates syllable-final /s/ to [h].
+  In Japanese this attacks the devoiced /u/ in です and ます, yielding *deh*
+  and *mah* — which lands on the most frequent word endings in polite speech,
+  so the error repeats constantly.
+
+**General Spanish transfer:**
+
+- **Vowel length** (おばさん / おばあさん) — Spanish has no phonemic length, so
+  the contrast is inaudible until explicitly trained
 - **っ (sokuon)** — no Spanish equivalent, routinely dropped
 - **ん before differing consonants** — assimilates unlike Spanish /n/
 
-The ら-row is close to a Spanish single *r*, so a common English-speaker
-problem does not apply here.
+**Two genuine advantages worth not flagging as errors:**
+
+- Spanish's five vowels map cleanly onto Japanese's five. Vowel *quality*
+  is a strength here; only length is a problem.
+- The ら-row is close to a Spanish single *r* (tap), so the common
+  English-speaker difficulty does not apply.
+
+The analyzer should not spend confidence budget on categories where the L1
+transfers correctly. Targeting means suppressing false alarms on the easy
+categories as much as catching the hard ones.
 
 ### Signal 2: pitch accent
 
@@ -246,6 +305,17 @@ reference nucleus position.
 
 Spanish is stress-timed with lexical stress, making pitch accent genuinely
 foreign territory. This is likely the highest-value feedback in the tool.
+
+Rioplatense adds a specific complication. Its intonation carries a distinctive
+rising-falling phrase contour, widely attributed to Italian immigration
+influence, which is far more marked than in other Spanish varieties. A
+Rioplatense speaker is therefore likely to impose a strong L1 *phrase melody*
+over Japanese utterances, and that contour can mask or mimic a lexical
+downstep.
+
+The practical consequence: pitch-accent judgements must be made per accent
+phrase against the *local* pitch movement, not against a whole-utterance F0
+contour, or the L1 phrase melody will produce systematic false positives.
 
 ### Confidence discipline
 
@@ -288,7 +358,8 @@ Report contents, ordered by usefulness:
 1. **Recurring errors first.** Four missed に/で in one session is the
    diagnosis; the twelve one-off slips are not. Grouping corrections by pattern
    costs almost nothing and is the difference between a list and a diagnosis.
-2. Corrections by severity: what was said, what should have been said, why
+2. Corrections by severity (descending): what was said, what should have been
+   said, why — explanations in Rioplatense Spanish with voseo
 3. New vocabulary the tutor used
 4. Stats: duration, turns, learner's share of speaking time
 
