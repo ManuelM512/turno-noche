@@ -59,10 +59,14 @@ Slightly mechanical, one round trip instead of two. Accepted.
 
 ### Push-to-talk, not open mic
 
-Hold a key to speak, release to send. A learner composing an N4 sentence pauses
-for many seconds mid-utterance; any silence-based turn detection tuned for
-native fluency cuts them off constantly. Push-to-talk removes the entire
-problem and needs no VAD tuning.
+Press SPACE to start recording, press SPACE again to send. A learner composing
+an N4 sentence pauses for many seconds mid-utterance; any silence-based turn
+detection tuned for native fluency cuts them off constantly. Push-to-talk
+removes the entire problem and needs no VAD tuning.
+
+Note this is press/press, not hold/release: a terminal receives no key-up
+event, so hold-to-talk is not implementable outside a GUI. Recording state is
+shown explicitly (`● grabando…`) since the key alone no longer indicates it.
 
 Because there is no barge-in, native speech-to-speech models lose their main
 advantage, which is what makes the cascaded pipeline below the right choice
