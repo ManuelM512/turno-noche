@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Japanese Daily Challenge — Prototipo N4</title>
+<style>
+  :root{
+    --bg:#0e1117; --panel:#161b25; --panel2:#1e2534; --line:#2a3244;
+    --txt:#e6ebf2; --dim:#8a97ad; --accent:#ff5d73; --accent2:#4cc9f0;
+    --good:#3ddc84; --bad:#ff5d73; --warn:#ffc857; --gold:#ffd166;
+    --shadow:0 10px 30px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{
+    background:radial-gradient(1200px 600px at 50% -10%, #1a2130 0%, var(--bg) 60%);
+    color:var(--txt);
+    font-family:"Segoe UI",system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+    display:flex; justify-content:center;
+  }
+  #app{width:100%; max-width:520px; min-height:100vh; padding:18px 16px 40px; position:relative}
+  .jp{font-family:"Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,"MS Gothic",sans-serif}
+
+  /* Topbar */
+  .topbar{display:flex; align-items:center; gap:10px; margin-bottom:16px}
+  .topbar h1{font-size:18px; margin:0; letter-spacing:.3px}
+  .topbar .sub{color:var(--dim); font-size:12px}
+  .pill{margin-left:auto; background:var(--panel); border:1px solid var(--line); border-radius:999px;
+    padding:6px 12px; font-size:13px; font-weight:600; display:flex; align-items:center; gap:6px}
+  .pill b{color:var(--gold)}
+
+  /* Menu grid */
+  .sect{color:var(--dim); font-size:12px; text-transform:uppercase; letter-spacing:1.5px; margin:18px 4px 8px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:13px;
+    cursor:pointer; transition:transform .12s ease, border-color .12s; position:relative; overflow:hidden}
+  .card:hover{transform:translateY(-2px); border-color:var(--accent2)}
+  .card .emoji{font-size:24px}
+  .card .name{font-weight:700; font-size:15px; margin-top:6px}
+  .card .desc{color:var(--dim); font-size:11.5px; margin-top:3px; line-height:1.35}
+  .card.done::after{content:"✓"; position:absolute; top:9px; right:11px; color:var(--good); font-weight:800}
+  .card .best{margin-top:8px; font-size:11px; color:var(--gold); font-weight:700}
+
+  /* Game shell */
+  .gamehead{display:flex; align-items:center; gap:10px; margin-bottom:14px}
+  .back{background:var(--panel); border:1px solid var(--line); color:var(--txt); border-radius:10px;
+    padding:7px 11px; cursor:pointer; font-size:14px}
+  .gamehead .gt{font-weight:700}
+  .gamehead .sc{margin-left:auto; font-weight:700; color:var(--gold)}
+  .prompt{color:var(--dim); font-size:13px; margin:2px 0 14px; line-height:1.5}
+  .stage{background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:var(--shadow)}
+
+  .big{font-size:64px; text-align:center; line-height:1.1; margin:10px 0 18px}
+  .huge{font-size:96px}
+  .center{text-align:center}
+  .opts{display:grid; gap:10px}
+  .opts.two{grid-template-columns:1fr 1fr}
+  .btn{background:var(--panel2); border:1px solid var(--line); color:var(--txt); border-radius:12px;
+    padding:14px; font-size:17px; cursor:pointer; text-align:center; transition:.1s; font-family:inherit}
+  .btn:hover{border-color:var(--accent2)}
+  .btn:active{transform:scale(.98)}
+  .btn.good{background:rgba(61,220,132,.16); border-color:var(--good); color:#c8ffdd}
+  .btn.bad{background:rgba(255,93,115,.16); border-color:var(--bad); color:#ffd0d7}
+  .btn.sel{border-color:var(--accent2); background:rgba(76,201,240,.14)}
+  .btn.dim{opacity:.4}
+  .btn:disabled{cursor:default}
+
+  .primary{background:linear-gradient(180deg,var(--accent),#e04861); border:none; color:#fff; font-weight:700;
+    width:100%; padding:15px; border-radius:12px; font-size:16px; cursor:pointer; margin-top:14px; font-family:inherit}
+  .primary:disabled{opacity:.4; cursor:default}
+  .ghost{background:transparent; border:1px solid var(--line); color:var(--txt); border-radius:12px;
+    padding:12px; cursor:pointer; width:100%; margin-top:10px; font-family:inherit; font-size:15px}
+
+  input.tin{width:100%; background:var(--panel2); border:1px solid var(--line); color:var(--txt);
+    border-radius:12px; padding:14px; font-size:20px; text-align:center; font-family:inherit}
+  input.tin:focus{outline:none; border-color:var(--accent2)}
+
+  .timerbar{height:8px; background:var(--panel2); border-radius:99px; overflow:hidden; margin-bottom:16px}
+  .timerbar > i{display:block; height:100%; background:linear-gradient(90deg,var(--accent2),var(--accent));
+    width:100%; transition:width .1s linear}
+  .meta{display:flex; justify-content:space-between; color:var(--dim); font-size:13px; margin-bottom:8px}
+  .streak{color:var(--warn); font-weight:700}
+  .fb{text-align:center; font-weight:700; min-height:22px; margin-top:12px}
+  .fb.good{color:var(--good)} .fb.bad{color:var(--bad)}
+
+  /* result */
+  .result{text-align:center; padding:12px 6px}
+  .result .score{font-size:56px; font-weight:800; color:var(--gold); margin:6px 0}
+  .result .stars{font-size:26px; letter-spacing:4px}
+  .result .line{color:var(--dim); margin:6px 0 16px}
+
+  /* memory grid */
+  .memgrid{display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+  .mcell{aspect-ratio:1/1.15; border-radius:12px; background:var(--panel2); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:15px; padding:4px;
+    text-align:center; transition:.15s; user-select:none}
+  .mcell.up{background:#20304a; border-color:var(--accent2)}
+  .mcell.matched{background:rgba(61,220,132,.14); border-color:var(--good); cursor:default}
+  .mcell.matched .front{color:#bff5d3}
+
+  /* connections */
+  .conngrid{display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+  .conngrid.g3{grid-template-columns:repeat(3,1fr)}
+  .ccell{padding:14px 4px; border-radius:12px; background:var(--panel2); border:1px solid var(--line);
+    text-align:center; cursor:pointer; font-size:15px; user-select:none; transition:.12s}
+  .ccell.sel{background:rgba(76,201,240,.2); border-color:var(--accent2)}
+  .solvedrow{border-radius:12px; padding:10px; margin-bottom:8px; text-align:center; font-weight:700}
+  .solvedrow small{display:block; font-weight:400; opacity:.85; margin-top:3px}
+
+  /* sentence builder */
+  .answerbox{min-height:56px; border:1px dashed var(--line); border-radius:12px; padding:10px;
+    display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; align-content:flex-start}
+  .wchip{background:var(--panel2); border:1px solid var(--line); border-radius:10px; padding:9px 12px;
+    cursor:pointer; font-size:16px}
+  .wchip.used{opacity:.3; pointer-events:none}
+  .pool{display:flex; flex-wrap:wrap; gap:8px}
+
+  /* stroke */
+  .strokewrap{display:flex; flex-direction:column; align-items:center}
+  svg.kanjisvg{background:var(--panel2); border-radius:14px; border:1px solid var(--line); touch-action:none}
+  .stroke{stroke:#3a465c; stroke-width:9; stroke-linecap:round; stroke-linejoin:round; fill:none; cursor:pointer}
+  .stroke.done{stroke:var(--good)}
+  .stroke.next{stroke:var(--accent2); animation:pulse 1s infinite}
+  @keyframes pulse{50%{opacity:.45}}
+
+  /* hint list */
+  .hint{background:var(--panel2); border:1px solid var(--line); border-radius:10px; padding:11px 13px;
+    margin-bottom:8px; font-size:14px; animation:fade .3s}
+  .hint b{color:var(--accent2)}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}}
+  .locked{color:var(--dim); font-style:italic; opacity:.6}
+  .toast{position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#000d;
+    border:1px solid var(--line); padding:10px 16px; border-radius:12px; font-size:14px; z-index:9}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+/* ============================================================
+   Japanese Daily Challenge — prototipo jugable (N4)
+   Un solo archivo. 13 mini-juegos (audio omitido).
+   ============================================================ */
+
+const app = document.getElementById('app');
+let SESSION = 0;                 // score acumulado de la sesión
+const BEST = {};                 // mejor score por juego
+let timers = [];                 // intervalos/timeouts activos
+function clearTimers(){ timers.forEach(t=>{clearInterval(t);clearTimeout(t)}); timers=[]; }
+const rint = (n)=>Math.floor(Math.random()*n);
+const shuffle = a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rint(i+1);[a[i],a[j]]=[a[j],a[i]]}return a;};
+const sample = (arr,n)=>shuffle(arr).slice(0,n);
+function toast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),1400);}
+
+/* ---------- pantallas ---------- */
+function go(view){ clearTimers(); app.innerHTML=''; view(); window.scrollTo(0,0); }
+
+function topbar(){
+  return `<div class="topbar">
+    <div><h1>🗾 Japanese Daily</h1><div class="sub">Prototipo · Nivel N4</div></div>
+    <div class="pill">🔥 Sesión <b>${SESSION}</b></div>
+  </div>`;
+}
+
+function menu(){
+  const groups = [
+    ['✍️ Escritura', GAMES.filter(g=>g.cat==='esc')],
+    ['📚 Vocabulario', GAMES.filter(g=>g.cat==='voc')],
+    ['🔧 Gramática', GAMES.filter(g=>g.cat==='gra')],
+    ['📖 Lectura / Mixto', GAMES.filter(g=>g.cat==='mix')],
+  ];
+  let html = topbar();
+  html += `<div class="prompt">Elegí un juego para probarlo. Cada uno se juega una vez y suma a tu score de sesión.</div>`;
+  for(const [title,list] of groups){
+    html += `<div class="sect">${title}</div><div class="grid">`;
+    for(const g of list){
+      html += `<div class="card ${BEST[g.id]!=null?'done':''}" data-id="${g.id}">
+        <div class="emoji">${g.emoji}</div>
+        <div class="name">${g.name}</div>
+        <div class="desc">${g.desc}</div>
+        ${BEST[g.id]!=null?`<div class="best">Mejor: ${BEST[g.id]} pts</div>`:''}
+      </div>`;
+    }
+    html += `</div>`;
+  }
+  app.innerHTML = html;
+  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>startGame(c.dataset.id));
+}
+
+function startGame(id){
+  const g = GAMES.find(x=>x.id===id);
+  go(()=>{
+    app.innerHTML = `<div class="gamehead">
+        <button class="back">← Menú</button>
+        <div class="gt">${g.emoji} ${g.name}</div>
+        <div class="sc" id="livesc">0</div>
+      </div>
+      <div class="prompt">${g.prompt}</div>
+      <div class="stage" id="stage"></div>`;
+    app.querySelector('.back').onclick=()=>go(menu);
+    g.play(document.getElementById('stage'), (score,detail)=>finish(g,score,detail));
+  });
+}
+function setLive(v){ const e=document.getElementById('livesc'); if(e) e.textContent=v; }
+
+function finish(g, score, detail){
+  score = Math.max(0, Math.round(score));
+  SESSION += score;
+  if(BEST[g.id]==null || score>BEST[g.id]) BEST[g.id]=score;
+  const pct = detail && detail.max ? score/detail.max : null;
+  let stars = '★★★';
+  if(pct!=null){ stars = pct>=0.85?'★★★':pct>=0.5?'★★☆':pct>0?'★☆☆':'☆☆☆'; }
+  go(()=>{
+    app.innerHTML = topbar() + `<div class="stage result">
+      <div style="font-size:34px">${g.emoji}</div>
+      <div style="font-weight:700;margin-top:4px">${g.name}</div>
+      <div class="score">+${score}</div>
+      <div class="stars" style="color:var(--gold)">${stars}</div>
+      <div class="line">${detail && detail.line ? detail.line : '¡Ronda completada!'}</div>
+      <button class="primary" id="again">Jugar de nuevo</button>
+      <button class="ghost" id="tomenu">Volver al menú</button>
+    </div>`;
+    document.getElementById('again').onclick=()=>startGame(g.id);
+    document.getElementById('tomenu').onclick=()=>go(menu);
+  });
+}
+
+/* helper: ronda de opción múltiple genérica con feedback */
+function mcRound(stage, {question, big, options, correct, onPick}){
+  stage.innerHTML =
+    (question?`<div class="center" style="margin-bottom:6px;color:var(--dim)">${question}</div>`:'') +
+    (big?`<div class="big jp">${big}</div>`:'') +
+    `<div class="opts" id="opts"></div><div class="fb" id="fb"></div>`;
+  const box = stage.querySelector('#opts');
+  options.forEach(opt=>{
+    const b=document.createElement('button');
+    b.className='btn jp'; b.textContent=opt;
+    b.onclick=()=>{
+      box.querySelectorAll('button').forEach(x=>x.disabled=true);
+      const ok = opt===correct;
+      b.classList.add(ok?'good':'bad');
+      if(!ok){ [...box.children].find(x=>x.textContent===correct)?.classList.add('good'); }
+      onPick(ok, b);
+    };
+    box.appendChild(b);
+  });
+}
+
+/* ============================================================
+   CONTENIDO N4
+   ============================================================ */
+
+const KANA = [
+  ['あ','a'],['い','i'],['う','u'],['え','e'],['お','o'],
+  ['か','ka'],['き','ki'],['く','ku'],['け','ke'],['こ','ko'],
+  ['さ','sa'],['し','shi'],['す','su'],['せ','se'],['そ','so'],
+  ['た','ta'],['ち','chi'],['つ','tsu'],['て','te'],['と','to'],
+  ['な','na'],['に','ni'],['ぬ','nu'],['ね','ne'],['の','no'],
+  ['は','ha'],['ひ','hi'],['ふ','fu'],['へ','he'],['ほ','ho'],
+  ['ま','ma'],['み','mi'],['む','mu'],['め','me'],['も','mo'],
+  ['や','ya'],['ゆ','yu'],['よ','yo'],['ら','ra'],['り','ri'],
+  ['る','ru'],['れ','re'],['ろ','ro'],['わ','wa'],['を','wo'],['ん','n'],
+  ['ア','a'],['カ','ka'],['サ','sa'],['タ','ta'],['ナ','na'],
+  ['ハ','ha'],['マ','ma'],['ラ','ra'],['キ','ki'],['シ','shi'],
+  ['ツ','tsu'],['ネ','ne'],['ホ','ho'],['ミ','mi'],['ヨ','yo'],['ル','ru'],
+];
+
+/* ============================================================
+   JUEGOS
+   ============================================================ */
+const GAMES = [];
+
+/* --- 1. Kana Rayo --- */
+GAMES.push({
+  id:'kana', cat:'esc', emoji:'⚡', name:'Kana Rayo',
+  desc:'Speed round: 1.5s para elegir el sonido de la kana.',
+  prompt:'12 rondas. Tenés 1.5s por kana. Rápido = más puntos. Error = −3.',
+  play(stage,done){
+    const rounds = sample(KANA,12);
+    let i=0, score=0, streak=0;
+    const romajis = [...new Set(KANA.map(k=>k[1]))];
+    function next(){
+      if(i>=rounds.length){ done(score,{max:12*15, line:`Racha máx alcanzada. ¡Buenos reflejos!`}); return; }
+      const [k,ans]=rounds[i];
+      const opts = shuffle([ans, ...sample(romajis.filter(r=>r!==ans),3)]);
+      const t0 = performance.now();
+      let answered=false, remaining=1500;
+      stage.innerHTML = `<div class="meta"><span>Ronda ${i+1}/12</span><span class="streak">🔥 ${streak}</span></div>
+        <div class="timerbar"><i id="tb"></i></div>
+        <div class="huge center jp">${k}</div>
+        <div class="opts two" id="opts"></div>`;
+      const tb=stage.querySelector('#tb');
+      const box=stage.querySelector('#opts');
+      opts.forEach(o=>{const b=document.createElement('button');b.className='btn';b.textContent=o;
+        b.onclick=()=>pick(o,b);box.appendChild(b);});
+      const iv=setInterval(()=>{
+        remaining = 1500-(performance.now()-t0);
+        tb.style.width=Math.max(0,remaining/15)+'%';
+        if(remaining<=0){ clearInterval(iv); if(!answered) timeout(); }
+      },40); timers.push(iv);
+      function pick(o,b){
+        if(answered) return; answered=true; clearInterval(iv);
+        const dt=(performance.now()-t0)/1000;
+        box.querySelectorAll('button').forEach(x=>x.disabled=true);
+        if(o===ans){
+          let pts=10; if(dt<0.7) pts=15;
+          score+=pts; streak++; b.classList.add('good');
+        } else {
+          score-=3; streak=0; b.classList.add('bad');
+          [...box.children].find(x=>x.textContent===ans)?.classList.add('good');
+        }
+        setLive(score); i++; const to=setTimeout(next,550); timers.push(to);
+      }
+      function timeout(){
+        if(answered) return; answered=true;
+        score-=3; streak=0;
+        box.querySelectorAll('button').forEach(x=>{x.disabled=true; if(x.textContent===ans)x.classList.add('good');});
+        setLive(score); i++; const to=setTimeout(next,650); timers.push(to);
+      }
+    }
+    next();
+  }
+});
+
+/* --- 2. Trazo Exacto --- */
+const STROKE_KANJI = [
+  {k:'一', mean:'uno', strokes:[[[20,55],[80,55]]]},
+  {k:'二', mean:'dos', strokes:[[[22,38],[78,38]],[[15,66],[85,66]]]},
+  {k:'三', mean:'tres', strokes:[[[25,30],[75,30]],[[20,50],[80,50]],[[13,72],[87,72]]]},
+  {k:'十', mean:'diez', strokes:[[[18,50],[82,50]],[[50,18],[50,82]]]},
+  {k:'口', mean:'boca', strokes:[[[30,28],[30,74]],[[30,28],[72,28],[72,74]],[[30,74],[72,74]]]},
+];
+GAMES.push({
+  id:'trazo', cat:'esc', emoji:'🖌️', name:'Trazo Exacto',
+  desc:'Tocá los trazos del kanji en el orden correcto.',
+  prompt:'Tocá cada trazo en su orden. 100 pts a la primera, −20 por trazo equivocado.',
+  play(stage,done){
+    const list = STROKE_KANJI; // los 5
+    let idx=0, total=0;
+    function render(){
+      if(idx>=list.length){ done(total,{max:list.length*100, line:'Orden de trazos dominado ✍️'}); return; }
+      const cur=list[idx]; let step=0, penalty=0;
+      const paths = cur.strokes.map(s=>'M '+s.map(p=>p[0]+' '+p[1]).join(' L ')).map(d=>d);
+      stage.innerHTML=`<div class="meta"><span>Kanji ${idx+1}/${list.length}</span><span>${cur.mean}</span></div>
+        <div class="strokewrap">
+          <svg class="kanjisvg" viewBox="0 0 100 100" width="240" height="240">
+            <line x1="50" y1="0" x2="50" y2="100" stroke="#232b3b" stroke-width="1"/>
+            <line x1="0" y1="50" x2="100" y2="50" stroke="#232b3b" stroke-width="1"/>
+            ${cur.strokes.map((s,i)=>`<path class="stroke ${i===0?'next':''}" data-i="${i}" d="${paths[i]}"/>`).join('')}
+          </svg>
+          <div class="fb" id="fb">Tocá el trazo <b>1</b></div>
+        </div>`;
+      const svg=stage.querySelector('svg'); const fb=stage.querySelector('#fb');
+      svg.querySelectorAll('path.stroke').forEach(p=>{
+        p.onclick=()=>{
+          const i=+p.dataset.i;
+          if(i===step){
+            p.classList.remove('next'); p.classList.add('done'); step++;
+            if(step<cur.strokes.length){
+              svg.querySelector(`path[data-i="${step}"]`).classList.add('next');
+              fb.innerHTML=`Tocá el trazo <b>${step+1}</b>`;
+            } else {
+              const pts=Math.max(20,100-penalty*20); total+=pts; setLive(total);
+              fb.innerHTML=`<span class="good">✔ ${cur.k} — +${pts}</span>`;
+              const to=setTimeout(()=>{idx++;render();},800); timers.push(to);
+            }
+          } else {
+            penalty++; fb.innerHTML=`<span class="bad">Ese no. Buscá el trazo ${step+1}</span>`;
+            p.animate([{opacity:.3},{opacity:1}],{duration:300});
+          }
+        };
+      });
+    }
+    render();
+  }
+});
+
+/* --- 3. Radical Radar --- */
+const RADAR = [
+  {k:'明', hints:['Se relaciona con la luz','Significa «brillante / claro»'], opts:['明','昨','時','晴']},
+  {k:'休', hints:['Se relaciona con el descanso','Significa «descansar / vacaciones»'], opts:['休','体','村','林']},
+  {k:'好', hints:['Expresa una preferencia','Significa «gustar / bueno»'], opts:['好','妹','字','姉']},
+  {k:'森', hints:['Un lugar lleno de árboles','Significa «bosque»'], opts:['森','林','本','材']},
+  {k:'岩', hints:['Algo duro que hay en la montaña','Significa «roca»'], opts:['岩','岸','石','炭']},
+];
+GAMES.push({
+  id:'radar', cat:'esc', emoji:'📡', name:'Radical Radar',
+  desc:'Pistas de significado: adiviná el kanji.',
+  prompt:'Cuantas menos pistas uses, más puntos (200 → 100). ¡Adiviná pronto!',
+  play(stage,done){
+    const set=RADAR; let idx=0,total=0;
+    function render(){
+      if(idx>=set.length){ done(total,{max:set.length*200, line:'Radar afinado 📡'}); return; }
+      const cur=set[idx]; let shown=1;
+      function draw(){
+        stage.innerHTML=`<div class="meta"><span>Kanji ${idx+1}/${set.length}</span><span>${shown}/${cur.hints.length} pistas</span></div>
+          <div id="hints">${cur.hints.map((h,i)=>i<shown?`<div class="hint">🔎 ${h}</div>`:`<div class="hint locked">🔒 pista bloqueada</div>`).join('')}</div>
+          ${shown<cur.hints.length?`<button class="ghost" id="more">Revelar otra pista (−puntos)</button>`:''}
+          <div class="opts two" id="opts" style="margin-top:12px"></div>
+          <div class="fb" id="fb"></div>`;
+        const more=stage.querySelector('#more');
+        if(more) more.onclick=()=>{shown++;draw();};
+        const box=stage.querySelector('#opts');
+        shuffle(cur.opts).forEach(o=>{const b=document.createElement('button');b.className='btn jp';b.textContent=o;
+          b.onclick=()=>{
+            box.querySelectorAll('button').forEach(x=>x.disabled=true);
+            const ok=o===cur.k;
+            b.classList.add(ok?'good':'bad');
+            if(!ok)[...box.children].find(x=>x.textContent===cur.k)?.classList.add('good');
+            const pts= ok? [200,100][shown-1] : 0;
+            total+=pts; setLive(total);
+            stage.querySelector('#fb').innerHTML= ok?`<span class="good">+${pts}</span>`:`<span class="bad">Era ${cur.k}</span>`;
+            const to=setTimeout(()=>{idx++;render();},900);timers.push(to);
+          };
+          box.appendChild(b);});
+      }
+      draw();
+    }
+    render();
+  }
+});
+
+/* --- 4. Par Perfecto (memory) --- */
+const PARES = [
+  ['時間','tiempo'],['天気','clima'],['元気','sano/energía'],['電車','tren'],
+  ['会社','empresa'],['旅行','viaje'],['練習','práctica'],['質問','pregunta'],
+];
+GAMES.push({
+  id:'par', cat:'voc', emoji:'🃏', name:'Par Perfecto',
+  desc:'Memory: destapá pares palabra ↔ significado.',
+  prompt:'8 pares. Menos intentos = más puntos. Empezás con 800.',
+  play(stage,done){
+    const cards=[];
+    PARES.forEach((p,i)=>{cards.push({id:i,txt:p[0],jp:true});cards.push({id:i,txt:p[1],jp:false});});
+    const deck=shuffle(cards);
+    let first=null, lock=false, matched=0, tries=0, score=800;
+    stage.innerHTML=`<div class="meta"><span>Pares: <b id="m">0</b>/8</span><span>Intentos: <b id="t">0</b></span></div>
+      <div class="memgrid" id="g"></div>`;
+    const g=stage.querySelector('#g');
+    deck.forEach((c,pos)=>{
+      const d=document.createElement('div'); d.className='mcell'; d.dataset.pos=pos;
+      d.innerHTML='<span class="face">?</span>';
+      d.onclick=()=>flip(d,c); g.appendChild(d);
+    });
+    function flip(d,c){
+      if(lock||d.classList.contains('up')||d.classList.contains('matched'))return;
+      d.classList.add('up'); d.innerHTML=`<span class="front ${c.jp?'jp':''}">${c.txt}</span>`;
+      if(!first){first={d,c};return;}
+      tries++; stage.querySelector('#t').textContent=tries;
+      if(first.c.id===c.id){
+        first.d.classList.add('matched'); d.classList.add('matched');
+        matched++; stage.querySelector('#m').textContent=matched; first=null;
+        if(matched===8){ score=Math.max(100, 800-(tries-8)*40); const to=setTimeout(()=>done(score,{max:800,line:`Resuelto en ${tries} intentos`}),500);timers.push(to);}
+      } else {
+        lock=true; score=Math.max(100,score-20);
+        const f=first; first=null;
+        const to=setTimeout(()=>{
+          [f.d,d].forEach(x=>{x.classList.remove('up');x.innerHTML='<span class="face">?</span>';});
+          lock=false;
+        },750); timers.push(to);
+      }
+      setLive(score);
+    }
+  }
+});
+
+/* --- 5. Shiritori Relámpago --- */
+GAMES.push({
+  id:'shiritori', cat:'voc', emoji:'🔗', name:'Shiritori Relámpago',
+  desc:'Shiritori contra el reloj: 5s por palabra.',
+  prompt:'Escribí en hiragana una palabra que empiece con la última kana. 5s cada una. Si termina en ん, perdés.',
+  play(stage,done){
+    const used=new Set(['さくら']);
+    let last='ら', chain=1, score=0, alive=true;
+    const smallMap={'ゃ':'や','ゅ':'ゆ','ょ':'よ','っ':'つ','ぁ':'あ','ぃ':'い','ぅ':'う','ぇ':'え','ぉ':'お'};
+    function lastKana(w){let c=w[w.length-1]; if(c==='ー')c=w[w.length-2]||c; return smallMap[c]||c;}
+    function render(){
+      stage.innerHTML=`<div class="meta"><span>Cadena: <b>${chain}</b></span><span class="streak">⏱ <span id="clk">5.0</span>s</span></div>
+        <div class="timerbar"><i id="tb"></i></div>
+        <div class="center" style="margin:6px 0 14px">Última palabra:<div class="big jp" style="font-size:40px" id="lw">${[...used].pop()}</div>
+        Empezá con <b class="jp" style="font-size:24px;color:var(--accent2)">${last}</b></div>
+        <input class="tin jp" id="in" placeholder="ひらがな…" autocomplete="off">
+        <button class="primary" id="go">Enviar</button>
+        <div class="fb" id="fb"></div>`;
+      const inp=stage.querySelector('#in'); inp.focus();
+      let t0=performance.now();
+      const iv=setInterval(()=>{
+        const left=5-(performance.now()-t0)/1000;
+        stage.querySelector('#clk').textContent=Math.max(0,left).toFixed(1);
+        stage.querySelector('#tb').style.width=Math.max(0,left/5*100)+'%';
+        if(left<=0){clearInterval(iv);lose('Se acabó el tiempo ⏱');}
+      },50); timers.push(iv);
+      function submit(){
+        const w=inp.value.trim();
+        if(!/^[ぁ-ゖー]{2,}$/.test(w)){ stage.querySelector('#fb').innerHTML='<span class="bad">Solo hiragana, mín. 2 caracteres</span>'; return;}
+        if(w[0]!==last){ stage.querySelector('#fb').innerHTML=`<span class="bad">Tiene que empezar con ${last}</span>`; return;}
+        if(used.has(w)){ stage.querySelector('#fb').innerHTML='<span class="bad">Ya la usaste</span>'; return;}
+        clearInterval(iv);
+        if(w[w.length-1]==='ん'){ used.add(w); return lose('Terminó en ん 💀'); }
+        used.add(w); chain++; score+=10; last=lastKana(w); setLive(score);
+        render();
+      }
+      stage.querySelector('#go').onclick=submit;
+      inp.onkeydown=e=>{if(e.key==='Enter')submit();};
+    }
+    function lose(msg){ if(!alive)return; alive=false; done(score,{max:200,line:`${msg} · cadena de ${chain}`}); }
+    render();
+  }
+});
+
+/* --- 6. Sorteo Semántico (Connections 3x4) --- */
+const SORTEO = {
+  groups:[
+    {name:'Animales', words:['犬','猫','鳥','魚']},
+    {name:'Colores', words:['赤','青','白','黒']},
+    {name:'Familia', words:['母','父','兄','姉']},
+  ]
+};
+GAMES.push({
+  id:'sorteo', cat:'voc', emoji:'🗂️', name:'Sorteo Semántico',
+  desc:'12 palabras, 3 categorías ocultas. Agrupá.',
+  prompt:'Seleccioná 4 que compartan categoría y confirmá. 300 pts, −50 por fallo.',
+  play(stage,done){ connectionsGame(stage,done,SORTEO.groups,3,300); }
+});
+
+/* --- 16. Conexiones Kanji (Connections 4x4) --- */
+const CONEX = {
+  groups:[
+    {name:'Empiezan con 電 (electricidad)', words:['電車','電話','電気','電池']},
+    {name:'Con 学 (estudio)', words:['学校','学生','大学','数学']},
+    {name:'Con 気 (ánimo/aire)', words:['天気','元気','病気','気分']},
+    {name:'Con 手 (mano)', words:['手紙','上手','下手','選手']},
+  ]
+};
+GAMES.push({
+  id:'conex', cat:'mix', emoji:'🀄', name:'Conexiones Kanji',
+  desc:'16 palabras, 4 grupos por kanji compartido.',
+  prompt:'Agrupá de a 4 por kanji compartido. 400 pts, −50 por fallo. Cuidado con las trampas.',
+  play(stage,done){ connectionsGame(stage,done,CONEX.groups,4,400); }
+});
+
+function connectionsGame(stage,done,groups,cols,base){
+  let words = shuffle(groups.flatMap(g=>g.words.map(w=>({w,g:g.name}))));
+  const solved=[]; let sel=[], score=base, mistakes=0;
+  const palette=['#3ddc84','#4cc9f0','#ffc857','#ff5d73'];
+  function render(){
+    stage.innerHTML = `<div class="meta"><span>Grupos: ${solved.length}/${groups.length}</span><span>Puntos: <b id="sc">${score}</b></span></div>
+      <div id="solved"></div>
+      <div class="conngrid ${cols===3?'g3':''}" id="grid"></div>
+      <button class="primary" id="check" disabled>Confirmar grupo (0/4)</button>
+      <div class="fb" id="fb"></div>`;
+    const sv=stage.querySelector('#solved');
+    solved.forEach((s,i)=>{const d=document.createElement('div');d.className='solvedrow';
+      d.style.background=palette[i]+'22'; d.style.border='1px solid '+palette[i];
+      d.innerHTML=`${s.name}<small class="jp">${s.words.join(' ・ ')}</small>`; sv.appendChild(d);});
+    const grid=stage.querySelector('#grid');
+    words.forEach(item=>{
+      const d=document.createElement('div'); d.className='ccell jp'; d.textContent=item.w;
+      if(sel.includes(item.w))d.classList.add('sel');
+      d.onclick=()=>{
+        if(sel.includes(item.w)) sel=sel.filter(x=>x!==item.w);
+        else if(sel.length<4) sel.push(item.w);
+        update();
+      };
+      grid.appendChild(d);
+    });
+    const chk=stage.querySelector('#check'); chk.onclick=confirm;
+    update();
+    function update(){
+      grid.querySelectorAll('.ccell').forEach(c=>c.classList.toggle('sel',sel.includes(c.textContent)));
+      chk.disabled=sel.length!==4; chk.textContent=`Confirmar grupo (${sel.length}/4)`;
+    }
+    function confirm(){
+      const gnames=sel.map(w=>words.find(x=>x.w===w).g);
+      const allSame=gnames.every(n=>n===gnames[0]);
+      const fb=stage.querySelector('#fb');
+      if(allSame){
+        const g=groups.find(x=>x.name===gnames[0]);
+        solved.push({name:g.name,words:g.words});
+        words=words.filter(x=>!sel.includes(x.w)); sel=[];
+        if(solved.length===groups.length){ const to=setTimeout(()=>done(score,{max:base,line:`${mistakes} error(es)`}),500);timers.push(to);return;}
+        render();
+      } else {
+        mistakes++; score=Math.max(0,score-50); setLive(score);
+        fb.innerHTML='<span class="bad">No comparten categoría (−50)</span>';
+        stage.querySelector('#sc').textContent=score;
+        grid.querySelectorAll('.sel').forEach(c=>c.animate([{transform:'translateX(-4px)'},{transform:'translateX(4px)'},{transform:'translateX(0)'}],{duration:250}));
+      }
+    }
+  }
+  render();
+}
+
+/* --- 7. Lectura Rusa --- */
+const LECTURA=[
+  {k:'時間', r:'じかん', wrong:['ときま','じま','じか']},
+  {k:'天気', r:'てんき', wrong:['てんげ','あまき','てんぎ']},
+  {k:'電車', r:'でんしゃ', wrong:['でんくるま','てんしゃ','でんちゃ']},
+  {k:'会社', r:'かいしゃ', wrong:['あいしゃ','かいしゃく','えしゃ']},
+  {k:'学校', r:'がっこう', wrong:['がくこう','がっこ','まなこう']},
+  {k:'先生', r:'せんせい', wrong:['さきせい','せんじょう','せんなま']},
+  {k:'旅行', r:'りょこう', wrong:['たびこう','りょぎょう','りょうこう']},
+  {k:'図書館', r:'としょかん', wrong:['ずしょかん','とがきかん','としょけん']},
+];
+GAMES.push({
+  id:'lectura', cat:'voc', emoji:'🔤', name:'Lectura Rusa',
+  desc:'Elegí la lectura correcta del compuesto.',
+  prompt:'8 palabras. 10 pts c/u. Racha ×1.2 cada 3 seguidas.',
+  play(stage,done){
+    const set=sample(LECTURA,8); let i=0,score=0,streak=0;
+    function next(){
+      if(i>=set.length){ done(score,{max:120,line:'Lecturas on/kun ✔'}); return; }
+      const c=set[i];
+      mcRound(stage,{question:`Lectura ${i+1}/8`, big:c.k, options:shuffle([c.r,...c.wrong]), correct:c.r,
+        onPick(ok){
+          if(ok){streak++; let pts=10; if(streak%3===0)pts=Math.round(10*1.2); score+=pts;}
+          else streak=0;
+          setLive(score); i++; const to=setTimeout(next,850);timers.push(to);
+        }});
+    }
+    next();
+  }
+});
+
+/* --- 8. Palabra Faltante --- */
+const FALTANTE=[
+  {s:'私は毎朝 ＿＿ を飲みます。', a:'コーヒー', w:['走る','高い','ゆっくり']},
+  {s:'明日は雨が ＿＿ でしょう。', a:'降る', w:['食べる','見る','話す']},
+  {s:'図書館では ＿＿ にしてください。', a:'静か', w:['うるさい','元気','便利']},
+  {s:'この漢字の ＿＿ を教えてください。', a:'読み方', w:['食べ方','行き方','作り方']},
+  {s:'週末に友達と映画を ＿＿ 。', a:'見ました', w:['飲みました','聞きました','会いました']},
+  {s:'日本語が ＿＿ なりました。', a:'上手に', w:['高く','忙しく','静かに']},
+];
+GAMES.push({
+  id:'faltante', cat:'voc', emoji:'🧩', name:'Palabra Faltante',
+  desc:'Completá la frase con la palabra correcta.',
+  prompt:'6 frases. 15 pts, ×1.3 si respondés en <5s.',
+  play(stage,done){
+    const set=sample(FALTANTE,6); let i=0,score=0;
+    function next(){
+      if(i>=set.length){ done(score,{max:6*20,line:'Contexto captado 🧩'}); return; }
+      const c=set[i]; const t0=performance.now();
+      mcRound(stage,{question:`Frase ${i+1}/6`, big:`<span style="font-size:26px;line-height:1.5">${c.s.replace('＿＿','<span style="color:var(--accent2)">＿＿</span>')}</span>`,
+        options:shuffle([c.a,...c.w]), correct:c.a,
+        onPick(ok){
+          if(ok){const dt=(performance.now()-t0)/1000; score+=dt<5?Math.round(15*1.3):15;}
+          setLive(score); i++; const to=setTimeout(next,900);timers.push(to);
+        }});
+    }
+    next();
+  }
+});
+
+/* --- 9. Partícula Perdida --- */
+const PART=[
+  {s:'私 ＿ 学生です。', a:'は'},
+  {s:'机の上 ＿ 本があります。', a:'に'},
+  {s:'日本語 ＿ 勉強しています。', a:'を'},
+  {s:'友達 ＿ 映画を見ました。', a:'と'},
+  {s:'これは私 ＿ かばんです。', a:'の'},
+  {s:'図書館 ＿ 勉強します。', a:'で'},
+  {s:'駅 ＿ 行きます。', a:'へ'},
+  {s:'犬 ＿ 好きです。', a:'が'},
+];
+const PARTS=['は','が','を','に','で','と','の','へ'];
+GAMES.push({
+  id:'particula', cat:'gra', emoji:'🔀', name:'Partícula Perdida',
+  desc:'Completá la partícula correcta.',
+  prompt:'8 frases. 10 pts + bonus de racha (+2 por acierto seguido).',
+  play(stage,done){
+    const set=sample(PART,8); let i=0,score=0,streak=0;
+    function next(){
+      if(i>=set.length){ done(score,{max:8*18,line:'Partículas afiladas 🔀'}); return; }
+      const c=set[i];
+      mcRound(stage,{question:`Frase ${i+1}/8 · Racha ${streak}`,
+        big:`<span style="font-size:26px">${c.s.replace('＿',`<span style="color:var(--accent2)">＿</span>`)}</span>`,
+        options:shuffle([c.a,...sample(PARTS.filter(p=>p!==c.a),3)]), correct:c.a,
+        onPick(ok){ if(ok){streak++; score+=10+(streak-1)*2;} else streak=0;
+          setLive(score); i++; const to=setTimeout(next,850);timers.push(to);} });
+    }
+    next();
+  }
+});
+
+/* --- 10. Frase Desordenada --- */
+const DESORDEN=[
+  {words:['私','は','日本語','を','勉強','します'], jp:'私は日本語を勉強します'},
+  {words:['きのう','友達','と','映画','を','見ました'], jp:'きのう友達と映画を見ました'},
+  {words:['この','レストラン','の','料理','は','おいしい','です'], jp:'このレストランの料理はおいしいです'},
+];
+GAMES.push({
+  id:'desorden', cat:'gra', emoji:'🧵', name:'Frase Desordenada',
+  desc:'Ordená las palabras para formar la frase.',
+  prompt:'3 frases. Tocá las palabras en orden. 100 pts, −15 por movimiento de más.',
+  play(stage,done){
+    const set=DESORDEN; let idx=0,total=0;
+    function render(){
+      if(idx>=set.length){ done(total,{max:set.length*100,line:'Sintaxis ordenada 🧵'}); return; }
+      const c=set[idx]; let answer=[], moves=0;
+      const pool=shuffle(c.words.map((w,i)=>({w,i})));
+      stage.innerHTML=`<div class="meta"><span>Frase ${idx+1}/${set.length}</span><span id="mv">0 mov.</span></div>
+        <div class="answerbox jp" id="ans"></div>
+        <div class="pool jp" id="pool"></div>
+        <div class="fb" id="fb"></div>`;
+      const ansEl=stage.querySelector('#ans'), poolEl=stage.querySelector('#pool');
+      function draw(){
+        ansEl.innerHTML=''; poolEl.innerHTML='';
+        answer.forEach((it,pos)=>{const c=document.createElement('span');c.className='wchip';c.textContent=it.w;
+          c.onclick=()=>{answer.splice(pos,1);moves++;upd();};ansEl.appendChild(c);});
+        pool.forEach(it=>{const used=answer.includes(it);const c=document.createElement('span');
+          c.className='wchip'+(used?' used':'');c.textContent=it.w;
+          c.onclick=()=>{if(!used){answer.push(it);moves++;upd();}};poolEl.appendChild(c);});
+        stage.querySelector('#mv').textContent=moves+' mov.';
+      }
+      function upd(){ draw();
+        if(answer.length===c.words.length){
+          const built=answer.map(x=>x.w).join('');
+          const fb=stage.querySelector('#fb');
+          if(built===c.jp){
+            const extra=Math.max(0,moves-c.words.length);
+            const pts=Math.max(10,100-extra*15); total+=pts; setLive(total);
+            fb.innerHTML=`<span class="good">✔ +${pts}</span>`;
+            const to=setTimeout(()=>{idx++;render();},1000);timers.push(to);
+          } else {
+            fb.innerHTML='<span class="bad">No es correcto todavía, reordená</span>';
+          }
+        } else stage.querySelector('#fb').innerHTML='';
+      }
+      draw();
+    }
+    render();
+  }
+});
+
+/* --- 11. Forja de Verbos --- */
+const VERBOS=[
+  {v:'食べる', form:'て-form', a:['たべて']},
+  {v:'飲む', form:'ない-form (negativo)', a:['のまない']},
+  {v:'行く', form:'た-form (pasado)', a:['いった']},
+  {v:'話す', form:'て-form', a:['はなして']},
+  {v:'待つ', form:'ない-form (negativo)', a:['またない']},
+  {v:'見る', form:'て-form', a:['みて']},
+  {v:'買う', form:'た-form (pasado)', a:['かった']},
+  {v:'する', form:'て-form', a:['して']},
+];
+GAMES.push({
+  id:'verbos', cat:'gra', emoji:'⚒️', name:'Forja de Verbos',
+  desc:'Dá la conjugación pedida (en hiragana).',
+  prompt:'8 verbos. Escribí la forma pedida en hiragana. 20 pts exacto.',
+  play(stage,done){
+    const set=sample(VERBOS,8); let i=0,score=0;
+    function next(){
+      if(i>=set.length){ done(score,{max:8*20,line:'Conjugaciones forjadas ⚒️'}); return; }
+      const c=set[i];
+      stage.innerHTML=`<div class="meta"><span>Verbo ${i+1}/8</span></div>
+        <div class="center"><div class="big jp" style="font-size:52px">${c.v}</div>
+        <div style="color:var(--accent2);font-weight:700;margin-bottom:12px">→ ${c.form}</div></div>
+        <input class="tin jp" id="in" placeholder="respuesta en ひらがな" autocomplete="off">
+        <button class="primary" id="go">Comprobar</button>
+        <div class="fb" id="fb"></div>`;
+      const inp=stage.querySelector('#in'); inp.focus();
+      function submit(){
+        const val=inp.value.trim();
+        const ok=c.a.includes(val);
+        stage.querySelector('#fb').innerHTML= ok?`<span class="good">✔ +20</span>`
+          :`<span class="bad">✗ Era 「${c.a[0]}」</span>`;
+        if(ok)score+=20; setLive(score);
+        inp.disabled=true; stage.querySelector('#go').disabled=true;
+        i++; const to=setTimeout(next,1100);timers.push(to);
+      }
+      stage.querySelector('#go').onclick=submit;
+      inp.onkeydown=e=>{if(e.key==='Enter')submit();};
+    }
+    next();
+  }
+});
+
+/* --- 15. Kanji Kurodle --- */
+const KURODLE={
+  answer:'海',
+  candidates:['海','湖','川','池','洋','港','泳','波','酒'],
+  hints:[
+    'Significado: gran masa de agua salada',
+    'Nivel: JLPT N4',
+    'Lectura on: カイ',
+    'Se asocia con la playa y los barcos',
+    'Lectura kun: うみ',
+  ]
+};
+GAMES.push({
+  id:'kurodle', cat:'mix', emoji:'🟩', name:'Kanji Kurodle',
+  desc:'El kanji del día. Pistas progresivas, 6 intentos.',
+  prompt:'Adiviná el kanji. Cada intento fallido revela una pista nueva. 200 → 50 pts según intentos.',
+  play(stage,done){
+    const K=KURODLE; let attempt=0, finished=false;
+    function render(){
+      stage.innerHTML=`<div class="meta"><span>Intento ${attempt+1}/6</span><span>${6-attempt} restantes</span></div>
+        <div id="hints">${K.hints.slice(0,attempt+1).map((h,i)=>`<div class="hint">🔎 <b>Pista ${i+1}:</b> ${h}</div>`).join('')}</div>
+        <div style="color:var(--dim);font-size:13px;margin:10px 0 6px">Elegí el kanji:</div>
+        <div class="conngrid g3 jp" id="grid"></div>
+        <div class="fb" id="fb"></div>`;
+      const grid=stage.querySelector('#grid');
+      K.candidates.forEach(k=>{const d=document.createElement('div');d.className='ccell';d.textContent=k;
+        d.onclick=()=>guess(k,d);grid.appendChild(d);});
+    }
+    function guess(k,d){
+      if(finished)return;
+      if(k===K.answer){
+        finished=true; d.style.background='rgba(61,220,132,.25)'; d.style.borderColor='var(--good)';
+        const pts=[200,160,120,90,70,50][attempt];
+        setLive(pts);
+        const to=setTimeout(()=>done(pts,{max:200,line:`¡${K.answer}「うみ」! en ${attempt+1} intento(s)`}),700);timers.push(to);
+      } else {
+        d.classList.add('sel'); d.style.opacity=.35; d.style.pointerEvents='none';
+        attempt++;
+        if(attempt>=6){ finished=true; const to=setTimeout(()=>done(0,{max:200,line:`Era ${K.answer}「うみ」`}),400);timers.push(to);return;}
+        render();
+      }
+    }
+    render();
+  }
+});
+
+/* ============================================================ */
+go(menu);
+</script>
+</body>
+</html>
