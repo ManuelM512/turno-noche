@@ -96,18 +96,48 @@ def test_prompt_demands_rioplatense_explanations():
     assert "voseo" in ANALYST_SYSTEM.lower()
 
 
-def test_non_string_recast_is_never_passed_through_as_a_list():
-    # A malformed recast (array/object instead of a string) must never reach
-    # Correction.recast unchanged -- that's exactly the shape of bad output
-    # this parser exists to absorb.
+def test_non_string_recast_is_dropped_not_stringified():
+    # A malformed recast (array/object instead of a string) must be discarded.
+    # Coercing it with str() produced the literal text "['a', 'b']" -- which
+    # was then handed to VOICEVOX and spoken aloud.
     gemini = FakeGemini([_payload([{
         "kind": "grammar", "original": "a", "corrected": "b",
         "explanation": "c", "severity": 9, "recast": ["a", "b"],
     }])])
     out = Analyst(gemini).analyze("x", "")
     assert len(out) == 1
-    assert out[0].recast is None or isinstance(out[0].recast, str)
-    assert not isinstance(out[0].recast, list)
+    assert out[0].recast is None
+
+
+def test_pattern_is_parsed_and_stripped():
+    gemini = FakeGemini([_payload([{
+        "kind": "grammar", "original": "a", "corrected": "b",
+        "explanation": "c", "severity": 5, "pattern": "  partícula に  ",
+    }])])
+    assert Analyst(gemini).analyze("x", "")[0].pattern == "partícula に"
+
+
+def test_missing_or_non_string_pattern_becomes_empty():
+    gemini = FakeGemini([_payload([
+        {"kind": "grammar", "original": "a", "corrected": "b",
+         "explanation": "c", "severity": 5},
+        {"kind": "grammar", "original": "d", "corrected": "e",
+         "explanation": "f", "severity": 5, "pattern": ["に", "を"]},
+    ])])
+    out = Analyst(gemini).analyze("x", "")
+    assert [c.pattern for c in out] == ["", ""]
+
+
+def test_pattern_is_required_by_the_schema():
+    # Without it the model omits the field and every error looks like a
+    # one-off in the report.
+    assert "pattern" in CORRECTION_SCHEMA["items"]["required"]
+    assert "pattern" in CORRECTION_SCHEMA["items"]["properties"]
+
+
+def test_prompt_asks_for_a_reusable_pattern_label():
+    assert "pattern" in ANALYST_SYSTEM
+    assert "partícula に" in ANALYST_SYSTEM
 
 
 def test_whitespace_only_recast_becomes_none():

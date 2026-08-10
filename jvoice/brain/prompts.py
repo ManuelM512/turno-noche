@@ -43,6 +43,14 @@ Escala de severidad (campo "severity", de 1 a 10):
 - 8-10: cambia el significado o impide entender. Verbo equivocado,
   negación mal puesta.
 
+Campo "pattern": una etiqueta CORTA en español que nombra el tipo de error de
+fondo, no la frase corregida. Ejemplos: "partícula に", "partícula を",
+"pasado de verbo", "contador equivocado", "orden de la oración".
+El mismo error de fondo tiene que llevar SIEMPRE la etiqueta idéntica, escrita
+igual, aunque las frases sean distintas. Es lo que permite contar cuántas
+veces repitió el mismo error en la sesión. No metas la frase del alumno en la
+etiqueta.
+
 Reglas para las explicaciones:
 - Escribí SIEMPRE en español rioplatense, con voseo ("fijate", "tenés",
   "acordate"). Nunca español neutro ni peninsular.

@@ -9,9 +9,11 @@ from jvoice.coach.report import (
 )
 
 
-def _c(kind="grammar", corrected="行きました", severity=5, original="行きます"):
+def _c(kind="grammar", corrected="行きました", severity=5, original="行きます",
+       pattern="pasado de verbo"):
     return Correction(kind, original, corrected,
-                      "Fijate que hablabas del pasado.", severity)
+                      "Fijate que hablabas del pasado.", severity,
+                      pattern=pattern)
 
 
 def _log(turns):
@@ -19,27 +21,43 @@ def _log(turns):
                       started_at=datetime(2026, 8, 9, 19, 30), turns=turns)
 
 
-def test_recurring_errors_counts_repeated_corrected_forms():
+def test_recurring_errors_groups_by_pattern_not_by_corrected_text():
+    # The whole point of the section: in real analyst output `corrected` is the
+    # fixed phrase, so four に errors are four different strings and grouping
+    # on them reported nothing at all.
     log = _log([
-        Turn("a", "x", [_c(corrected="に")]),
-        Turn("b", "y", [_c(corrected="に")]),
-        Turn("c", "z", [_c(corrected="を")]),
+        Turn("a", "x", [_c(corrected="公園に行きます", pattern="partícula に")]),
+        Turn("b", "y", [_c(corrected="駅に着きました", pattern="partícula に")]),
+        Turn("c", "z", [_c(corrected="友達に会いました", pattern="partícula に")]),
+        Turn("d", "w", [_c(corrected="パンを食べます", pattern="partícula を")]),
     ])
-    assert recurring_errors(log)[0] == ("に", 2)
+    assert recurring_errors(log)[0] == ("partícula に", 3)
 
 
 def test_recurring_errors_excludes_single_occurrences():
-    log = _log([Turn("a", "x", [_c(corrected="を")])])
+    log = _log([Turn("a", "x", [_c(corrected="を", pattern="partícula を")])])
+    assert recurring_errors(log) == []
+
+
+def test_recurring_errors_ignores_corrections_without_a_pattern():
+    # An unlabelled correction says nothing about what recurs; lumping them
+    # together under "" would invent a pattern that does not exist.
+    log = _log([
+        Turn("a", "x", [_c(corrected="に", pattern="")]),
+        Turn("b", "y", [_c(corrected="を", pattern="")]),
+        Turn("c", "z", [_c(corrected="へ", pattern="")]),
+    ])
     assert recurring_errors(log) == []
 
 
 def test_report_leads_with_recurring_errors():
     log = _log([
-        Turn("a", "x", [_c(corrected="に")]),
-        Turn("b", "y", [_c(corrected="に")]),
+        Turn("a", "x", [_c(corrected="公園に行きます", pattern="partícula に")]),
+        Turn("b", "y", [_c(corrected="駅に着きました", pattern="partícula に")]),
     ])
     report = render_report(log)
     assert report.index("Errores que repetiste") < report.index("Todas las correcciones")
+    assert "partícula に" in report
 
 
 def test_report_orders_corrections_by_descending_severity():

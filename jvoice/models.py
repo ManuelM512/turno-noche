@@ -39,6 +39,13 @@ class Correction:
     explanation: str
     severity: int
     recast: str | None = None
+    pattern: str = ""
+    """Short canonical label for the underlying error type, e.g. "partícula に".
+
+    Reused verbatim across occurrences so the report can count repeats:
+    `corrected` holds the fixed phrase, which differs every time, and grouping
+    on it made every recurring error look like a one-off. Empty means the
+    source did not name a pattern, and the correction is not grouped."""
 
     def __post_init__(self) -> None:
         if self.kind not in VALID_KINDS:
@@ -56,9 +63,19 @@ class Mora:
 
 @dataclass(frozen=True)
 class AccentPhrase:
+    """One accent phrase of the reference prosody from VOICEVOX.
+
+    `accent` is the 1-based index of the mora carrying the downstep: the pitch
+    falls immediately after that mora. `accent == 0` means heiban — the phrase
+    has no downstep at all. So for 「はし」(bridge) accent is 2, for 「はし」
+    (chopsticks) it is 1, and for 「さくら」 it is 0.
+
+    The pronunciation module compares the learner's largest realised pitch
+    drop against this index, so an off-by-one here is a wrong correction.
+    """
+
     moras: tuple[Mora, ...]
     accent: int
-    """1-based index of the accent nucleus; equals len(moras) or 0 for heiban."""
 
 
 @dataclass(frozen=True)

@@ -26,8 +26,16 @@ def _kind_label(kind: str) -> str:
 
 
 def recurring_errors(log: SessionLog) -> list[tuple[str, int]]:
+    """Group corrections by the pattern the analyst named.
+
+    Counting `corrected` looked equivalent and was not: it holds the fixed
+    phrase, so four separate に errors produced four distinct strings, each
+    seen once, and this section — the diagnosis the report exists for — never
+    rendered. Corrections with no pattern are left out rather than lumped
+    together under "".
+    """
     counts = Counter(
-        c.corrected for turn in log.turns for c in turn.corrections
+        c.pattern for turn in log.turns for c in turn.corrections if c.pattern
     )
     return [(form, n) for form, n in counts.most_common() if n >= MIN_OCCURRENCES]
 

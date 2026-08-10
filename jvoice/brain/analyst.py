@@ -26,8 +26,10 @@ CORRECTION_SCHEMA = {
             "explanation": {"type": "string"},
             "severity": {"type": "integer"},
             "recast": {"type": "string", "nullable": True},
+            "pattern": {"type": "string"},
         },
-        "required": ["kind", "original", "corrected", "explanation", "severity"],
+        "required": ["kind", "original", "corrected", "explanation", "severity",
+                     "pattern"],
     },
 }
 
@@ -75,8 +77,13 @@ class Analyst:
             except (KeyError, TypeError, ValueError):
                 continue
             severity = max(1, min(10, severity))
+            # A non-string recast is dropped, not stringified: str(["a","b"])
+            # would put the literal text "['a', 'b']" into the tutor's mouth.
             raw_recast = item.get("recast")
-            recast = str(raw_recast).strip() or None if raw_recast else None
+            recast = (raw_recast.strip() or None
+                      if isinstance(raw_recast, str) else None)
+            raw_pattern = item.get("pattern")
+            pattern = raw_pattern.strip() if isinstance(raw_pattern, str) else ""
             try:
                 out.append(Correction(
                     kind=kind,
@@ -85,6 +92,7 @@ class Analyst:
                     explanation=str(item["explanation"]),
                     severity=severity,
                     recast=recast,
+                    pattern=pattern,
                 ))
             except (KeyError, ValueError):
                 continue
