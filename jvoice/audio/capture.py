@@ -9,6 +9,7 @@ testable without a microphone.
 from __future__ import annotations
 
 import io
+import time
 import wave
 from collections.abc import Callable
 
@@ -39,7 +40,7 @@ class Recorder:
         stream = self.stream_factory(chunks.append, self.sample_rate)
         with stream:
             while not stop_predicate():
-                pass
+                time.sleep(0.01)
         return AudioTurn(pcm=b"".join(chunks), sample_rate=self.sample_rate)
 
 
