@@ -14,6 +14,17 @@ class RateLimited(RuntimeError):
 
 
 def _is_rate_limit(exc: Exception) -> bool:
+    # Prefer structured error information from the SDK.
+    code = getattr(exc, "code", None)
+    if code is not None:
+        return code == 429
+
+    status = getattr(exc, "status", None)
+    if status is not None:
+        return str(status).upper() == "RESOURCE_EXHAUSTED"
+
+    # If neither structured attribute is present, fall back to substring matching
+    # for plain exceptions (e.g., RuntimeError raised in tests).
     text = str(exc).lower()
     return "429" in text or "resource_exhausted" in text or "quota" in text
 
