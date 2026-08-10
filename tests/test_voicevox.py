@@ -84,6 +84,25 @@ def test_synthesize_posts_query_and_returns_wav_bytes():
     assert session.calls[0][1].endswith("/audio_query")
     assert session.calls[1][1].endswith("/synthesis")
     assert session.calls[1][2]["params"]["speaker"] == 3
+    # /synthesis must receive the query /audio_query returned. Without this the
+    # test passes on json={}, which the engine rejects - or worse, synthesizes
+    # with default prosody, losing every accent the query carried.
+    assert session.calls[1][2]["json"] == QUERY_JSON
+
+
+def test_prosody_drops_a_phrase_whose_moras_are_all_punctuation():
+    # AivisSpeech emits a bare 「、」 as its own accent phrase. Keeping it as an
+    # empty phrase would misalign phrase indices against the learner's audio.
+    query = {"accent_phrases": [
+        {"moras": [{"text": "、", "consonant": None, "vowel": "pau"}],
+         "accent": 0},
+        {"moras": [{"text": "ハ", "consonant": "h", "vowel": "a"}], "accent": 1},
+    ]}
+    session = FakeSession([FakeResponse(json_data=query)])
+    client = VoicevoxClient("http://x:50021", speaker_id=3, session=session)
+    prosody = client.prosody("、は")
+    assert len(prosody.phrases) == 1
+    assert prosody.kana == "ハ"
 
 
 def test_is_available_false_when_engine_unreachable():

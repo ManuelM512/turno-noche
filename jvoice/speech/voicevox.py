@@ -21,6 +21,10 @@ class VoicevoxClient:
         self.session = session or requests.Session()
 
     def is_available(self) -> bool:
+        # Deliberately shorter than TIMEOUT: this is a reachability probe, run
+        # at startup and again whenever we are about to speak. Waiting the full
+        # synthesis timeout to learn the engine is not running would stall
+        # preflight for half a minute on the commonest failure there is.
         try:
             r = self.session.get(f"{self.base_url}/version", timeout=5)
             r.raise_for_status()
