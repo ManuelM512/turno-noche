@@ -8,7 +8,12 @@ from __future__ import annotations
 import json
 
 from jvoice.brain.prompts import ANALYST_SYSTEM
-from jvoice.models import VALID_KINDS, Correction
+from jvoice.models import Correction
+
+# This analyst reads text only and must never emit pronunciation
+# corrections — VALID_KINDS in models.py also allows "pronunciation" for
+# the future pronunciation module, but that kind is not legitimate here.
+ANALYST_KINDS = frozenset({"grammar", "naturalness"})
 
 CORRECTION_SCHEMA = {
     "type": "array",
@@ -59,21 +64,24 @@ class Analyst:
         for item in items:
             if not isinstance(item, dict):
                 continue
-            if item.get("kind") not in VALID_KINDS:
+            kind = item.get("kind")
+            if not isinstance(kind, str) or kind not in ANALYST_KINDS:
                 continue
             try:
                 severity = int(item["severity"])
             except (KeyError, TypeError, ValueError):
                 continue
             severity = max(1, min(10, severity))
+            raw_recast = item.get("recast")
+            recast = str(raw_recast).strip() or None if raw_recast else None
             try:
                 out.append(Correction(
-                    kind=item["kind"],
+                    kind=kind,
                     original=str(item["original"]),
                     corrected=str(item["corrected"]),
                     explanation=str(item["explanation"]),
                     severity=severity,
-                    recast=item.get("recast") or None,
+                    recast=recast,
                 ))
             except (KeyError, ValueError):
                 continue
