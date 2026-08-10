@@ -7,6 +7,7 @@ import pytest
 
 from jvoice import cli
 from jvoice.config import parse_args
+from jvoice.models import Correction
 from jvoice.preflight import CheckResult
 from jvoice.session import Session
 from tests.fakes import FakeGemini, FakeVoicevox
@@ -108,6 +109,18 @@ def test_finish_session_writes_nothing_for_an_empty_session(tmp_path):
     session, cfg = _session(tmp_path)
     cli.finish_session(session, cfg)
     assert list(tmp_path.iterdir()) == []
+
+
+def test_finish_session_prints_the_recurring_error_patterns(tmp_path, capsys):
+    session, cfg = _session(tmp_path)
+    for said in ("公園に行きます", "友達に会いました"):
+        session.add_turn(said, "はい", [Correction(
+            "grammar", said, said.replace("に", "へ"),
+            "Fijate en la partícula.", 5, None, "partícula に")])
+    cli.finish_session(session, cfg)
+    out = capsys.readouterr().out
+    assert "Errores que repetiste" in out
+    assert "partícula に — 2 veces" in out
 
 
 def test_finish_session_survives_an_unwritable_sessions_dir(

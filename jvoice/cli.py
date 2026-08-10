@@ -6,6 +6,7 @@ the outer loop, which cannot be tested without a microphone and a keyboard.
 from __future__ import annotations
 
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
@@ -29,6 +30,9 @@ class Deps:
     reply_generator: object
     voicevox: object
     analyst: object | None = None
+    voicevox_warned: bool = False
+    """True once the learner has been told the engine is unavailable.
+    Preflight already says so at startup, so main() pre-sets it in that case."""
 
 
 @dataclass
@@ -37,6 +41,12 @@ class TurnResult:
     speech_text: str
     corrections: list[Correction] = field(default_factory=list)
     spoken_recasts: list[str] = field(default_factory=list)
+
+
+EMPTY_REPLY_NOTE = (
+    "  (el modelo no devolvió nada esta vez —  puede haber filtrado la "
+    "respuesta. Probá de decirlo otra vez.)"
+)
 
 
 def run_turn(deps: Deps, session: Session, learner_text: str) -> TurnResult:
@@ -49,14 +59,25 @@ def run_turn(deps: Deps, session: Session, learner_text: str) -> TurnResult:
     history = session.transcript_for_prompt()
     analysing = deps.config.mode == "professor" and deps.analyst is not None
 
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    pool = ThreadPoolExecutor(max_workers=2)
+    try:
         analyst_future = (
             pool.submit(deps.analyst.analyze, learner_text, history)
             if analysing else None
         )
         reply_future = pool.submit(deps.reply_generator.reply, history, learner_text)
 
-        display, speech = reply_future.result()
+        try:
+            display, speech = reply_future.result()
+        except BaseException:
+            # The reply is what matters. If it fails fast, the learner must
+            # hear about it now, not after the analyst finishes its ~14 s of
+            # rate-limit backoff -- which is what `with ThreadPoolExecutor`
+            # used to impose by joining every worker on the way out.
+            if analyst_future is not None:
+                analyst_future.cancel()
+            raise
+
         corrections: list[Correction] = []
         if analyst_future is not None:
             try:
@@ -64,7 +85,10 @@ def run_turn(deps: Deps, session: Session, learner_text: str) -> TurnResult:
             except Exception as exc:
                 # A failed analysis must never take the conversation down.
                 print(f"  (sin correcciones este turno: {exc})", file=sys.stderr)
+    finally:
+        pool.shutdown(wait=False)
 
+    reply_text = display
     recasts = [
         c.recast for c in corrections
         if c.recast and c.severity >= deps.config.recast_threshold
@@ -76,7 +100,12 @@ def run_turn(deps: Deps, session: Session, learner_text: str) -> TurnResult:
         speech = f"{prefix} {speech}"
 
     speak(deps, speech)
-    session.add_turn(learner_text, display, corrections)
+    # The recast belongs to this turn only. Storing the prefixed string would
+    # feed corrections back into the conversation history and list them under
+    # "lo que dijo el profesor" in the report.
+    session.add_turn(learner_text, reply_text, corrections)
+    if not reply_text.strip():
+        print(EMPTY_REPLY_NOTE)
     return TurnResult(display, speech, corrections, recasts)
 
 
@@ -89,16 +118,77 @@ def _wait_for_key(valid: str) -> str:
             key = msvcrt.getwch().lower()
             if key in valid:
                 return key
+        # This is where the app sits while the learner reads and thinks, i.e.
+        # most of a session. Without the sleep it pins a core the whole time.
+        time.sleep(0.01)
+
+
+VOICEVOX_LOST_NOTE = (
+    "  (se cayó el motor de voz: seguimos solo con texto. Fijate si VOICEVOX "
+    "o AivisSpeech sigue abierto.)"
+)
 
 
 def speak(deps: Deps, text: str) -> None:
-    """Synthesize and play, degrading silently if the engine is unavailable."""
-    if not text or not deps.voicevox.is_available():
+    """Synthesize and play, degrading to text-only if the engine is gone."""
+    if not text:
+        return
+    if not deps.voicevox.is_available():
+        # Once, not every turn: a tutor that went mute for no stated reason
+        # reads as a broken tool, but a warning per turn is just noise.
+        if not deps.voicevox_warned:
+            deps.voicevox_warned = True
+            print(VOICEVOX_LOST_NOTE, file=sys.stderr)
         return
     try:
         play_wav(deps.voicevox.synthesize(text))
     except Exception as exc:
         print(f"  (sin audio: {exc})", file=sys.stderr)
+
+
+def opening_turn(deps: Deps, session: Session) -> TurnResult:
+    """Let the tutor speak first, so the session does not open in silence.
+
+    Recorded like any other turn so it enters the conversation history. A
+    failure here is not worth refusing to start over: the learner can simply
+    open the conversation themselves.
+    """
+    try:
+        display, speech = deps.reply_generator.opening()
+    except Exception as exc:
+        print(f"  (no salió la apertura: {exc}. Arrancá vos.)\n", file=sys.stderr)
+        return TurnResult("", "")
+
+    if not display.strip():
+        return TurnResult("", "")
+
+    speak(deps, speech)
+    session.add_turn("", display, [])
+    print(f"  せんせい ▸ {display}\n")
+    return TurnResult(display, speech)
+
+
+TURN_PRESERVED_NOTE = (
+    "  Tu frase quedó guardada. Apretá [E] para reenviarla tal cual, "
+    "no hace falta que la digas de nuevo."
+)
+
+
+def submit_turn(deps: Deps, session: Session,
+                learner_text: str) -> tuple[TurnResult | None, str]:
+    """Run one turn, returning (result, pending_text).
+
+    On a rate limit the learner's transcript comes back as `pending` instead
+    of being dropped: composing an N4 sentence is the expensive part of the
+    turn, and making them say it again because Gemini was busy is the failure
+    the spec's "the learner's turn is preserved" rules out.
+    """
+    try:
+        return run_turn(deps, session, learner_text), ""
+    except RateLimited as exc:
+        print(f"  {exc}")
+        print(f"{TURN_PRESERVED_NOTE}\n")
+        return None, learner_text
 
 
 def finish_session(session: Session, config: Config) -> None:
@@ -129,11 +219,18 @@ def finish_session(session: Session, config: Config) -> None:
 def _conversation_loop(deps: Deps, session: Session, gemini,
                        recorder, transcriber) -> None:
     """The key-driven loop. Untestable here: it needs a keyboard and a mic."""
-    last = TurnResult("", "")
+    last = opening_turn(deps, session)
+    pending = ""
 
     while True:
-        print("  [ESPACIO] hablar   [T] traducción   [R] repetir   [Q] salir")
-        key = _wait_for_key(" trq")
+        if pending:
+            print(f"  Sin enviar: {pending}")
+            print("  [E] reenviar   [ESPACIO] hablar   [T] traducción   "
+                  "[R] repetir   [Q] salir")
+            key = _wait_for_key(" etrq")
+        else:
+            print("  [ESPACIO] hablar   [T] traducción   [R] repetir   [Q] salir")
+            key = _wait_for_key(" trq")
 
         if key == "q":
             return
@@ -148,32 +245,36 @@ def _conversation_loop(deps: Deps, session: Session, gemini,
                     print(f"  {exc}\n")
             continue
 
-        print("  ● grabando... [ESPACIO] para enviar")
-        pressed = {"stop": False}
+        if key == "e":
+            learner_text = pending
+        else:
+            print("  ● grabando... [ESPACIO] para enviar")
+            pressed = {"stop": False}
 
-        def stop() -> bool:
-            import msvcrt
-            if msvcrt.kbhit() and msvcrt.getwch() == " ":
-                pressed["stop"] = True
-            return pressed["stop"]
+            def stop() -> bool:
+                import msvcrt
+                if msvcrt.kbhit() and msvcrt.getwch() == " ":
+                    pressed["stop"] = True
+                return pressed["stop"]
 
-        turn = recorder.record_until(stop)
-        if is_probably_silence(turn):
-            print("  すみません、もう一度。\n")
+            turn = recorder.record_until(stop)
+            if is_probably_silence(turn):
+                print("  すみません、もう一度。\n")
+                continue
+
+            transcript = transcriber.transcribe(turn)
+            if not transcript.text:
+                print("  すみません、もう一度。\n")
+                continue
+            learner_text = transcript.text
+
+        print(f"  あなた ▸ {learner_text}")
+        result, pending = submit_turn(deps, session, learner_text)
+        if result is None:
             continue
-
-        transcript = transcriber.transcribe(turn)
-        if not transcript.text:
-            print("  すみません、もう一度。\n")
-            continue
-
-        print(f"  あなた ▸ {transcript.text}")
-        try:
-            last = run_turn(deps, session, transcript.text)
-        except RateLimited as exc:
-            print(f"  {exc}\n")
-            continue
-        print(f"  せんせい ▸ {last.display_text}\n")
+        last = result
+        if last.display_text:
+            print(f"  せんせい ▸ {last.display_text}\n")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -183,10 +284,12 @@ def main(argv: list[str] | None = None) -> int:
 
     print("Verificando...")
     fatal = False
+    voicevox_down = False
     for check in run_preflight(config, voicevox, gemini, list_input_devices):
         mark = "OK " if check.ok else ("!! " if check.fatal else " * ")
         print(f"  {mark}{check.message}")
         fatal = fatal or (check.fatal and not check.ok)
+        voicevox_down = voicevox_down or (check.name == "voicevox" and not check.ok)
     if fatal:
         print("\nNo se puede seguir. Arreglá lo de arriba y probá de nuevo.")
         return 1
@@ -198,6 +301,8 @@ def main(argv: list[str] | None = None) -> int:
         voicevox=voicevox,
         analyst=(Analyst(gemini, config.level, config.recast_threshold)
                  if config.mode == "professor" else None),
+        # Preflight already reported it; no need to say it again on turn one.
+        voicevox_warned=voicevox_down,
     )
     recorder = Recorder()
     transcriber = WhisperTranscriber(config.whisper_model)
