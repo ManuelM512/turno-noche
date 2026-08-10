@@ -11,6 +11,11 @@ class FakeGeminiModels:
         return self._models
 
 
+class FakeGeminiRaises:
+    def list_models(self):
+        raise RuntimeError("API unavailable")
+
+
 def _cfg(**kw):
     argv = ["--mode", "partner"]
     for k, v in kw.items():
@@ -45,6 +50,7 @@ def test_missing_api_key_is_fatal():
 def test_no_input_device_is_fatal():
     r = _results(_cfg(), FakeVoicevox(), FakeGeminiModels(["gemini-3.6-flash"]),
                  devices=())
+    assert r["microphone"].ok is False
     assert r["microphone"].fatal is True
 
 
@@ -61,3 +67,12 @@ def test_model_check_skipped_without_api_key():
     cfg = parse_args(["--mode", "partner"], env={})
     r = _results(cfg, FakeVoicevox(), FakeGeminiModels([]))
     assert "model" not in r
+
+
+def test_model_check_handles_exception_from_list_models():
+    # list_models() raising is a hard failure - the model list cannot be verified.
+    r = _results(_cfg(), FakeVoicevox(), FakeGeminiRaises())
+    assert r["model"].ok is False
+    assert r["model"].fatal is True
+    # Error message must indicate the underlying problem.
+    assert "API unavailable" in r["model"].message
