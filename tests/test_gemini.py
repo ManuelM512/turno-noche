@@ -1,0 +1,73 @@
+import pytest
+from jvoice.brain.gemini import GeminiClient, RateLimited
+
+
+class FakeModels:
+    def __init__(self, behaviours):
+        self.behaviours = list(behaviours)
+        self.calls = []
+
+    def generate_content(self, **kwargs):
+        self.calls.append(kwargs)
+        b = self.behaviours.pop(0)
+        if isinstance(b, Exception):
+            raise b
+        return type("R", (), {"text": b})()
+
+
+class FakeClient:
+    def __init__(self, behaviours):
+        self.models = FakeModels(behaviours)
+
+
+def test_generate_returns_text():
+    client = GeminiClient("k", "m", client=FakeClient(["そうですね"]))
+    assert client.generate("sys", "hola") == "そうですね"
+
+
+def test_system_instruction_is_passed_through():
+    fake = FakeClient(["ok"])
+    GeminiClient("k", "m", client=fake).generate("SYSTEM", "user text")
+    cfg = fake.models.calls[0]["config"]
+    assert cfg.system_instruction == "SYSTEM"
+
+
+def test_retries_on_rate_limit_then_succeeds():
+    slept = []
+    fake = FakeClient([RuntimeError("429 RESOURCE_EXHAUSTED"), "ok"])
+    client = GeminiClient("k", "m", client=fake, sleep=slept.append)
+    assert client.generate("s", "c") == "ok"
+    assert len(slept) == 1
+
+
+def test_backoff_grows_between_attempts():
+    slept = []
+    fake = FakeClient([
+        RuntimeError("429 quota"), RuntimeError("429 quota"), "ok",
+    ])
+    client = GeminiClient("k", "m", client=fake, sleep=slept.append)
+    client.generate("s", "c")
+    assert slept[1] > slept[0]
+
+
+def test_raises_rate_limited_after_exhausting_retries():
+    fake = FakeClient([RuntimeError("429 quota")] * 5)
+    client = GeminiClient("k", "m", client=fake, sleep=lambda s: None, max_retries=3)
+    with pytest.raises(RateLimited):
+        client.generate("s", "c")
+
+
+def test_non_rate_limit_errors_are_not_retried():
+    fake = FakeClient([ValueError("bad request"), "never reached"])
+    client = GeminiClient("k", "m", client=fake, sleep=lambda s: None)
+    with pytest.raises(ValueError):
+        client.generate("s", "c")
+
+
+def test_schema_requests_json_mime_type():
+    fake = FakeClient(['{"a": 1}'])
+    schema = {"type": "object"}
+    GeminiClient("k", "m", client=fake).generate("s", "c", schema=schema)
+    cfg = fake.models.calls[0]["config"]
+    assert cfg.response_mime_type == "application/json"
+    assert cfg.response_schema == schema
