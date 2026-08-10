@@ -48,9 +48,21 @@ Reglas para las explicaciones:
   "acordate"). Nunca español neutro ni peninsular.
 - Una o dos oraciones. Directo, sin sermones.
 
-Campo "recast": solo si severity >= 8. Es la corrección hablada, en japonés,
-muy corta, como la diría un profesor al pasar. Ejemplo: 「行きましたね」.
-Si severity < 8, poné null.
+Campo "recast": solo si severity >= {recast_threshold}. Es la corrección
+hablada, en japonés, muy corta, como la diría un profesor al pasar.
+Ejemplo: 「行きましたね」. Si severity < {recast_threshold}, poné null.
 
 No corrijas la pronunciación: no escuchás el audio, solo leés el texto.
 """
+
+
+def analyst_system_prompt(level: str, recast_threshold: int) -> str:
+    """The recast rule has to carry the *configured* threshold.
+
+    Hardcoding 8 here made `--recast-threshold 5` inert: the model returned
+    null for a severity-6 error, so the CLI filter had nothing to speak. The
+    severity BANDS above stay fixed — they anchor the scale itself, and moving
+    them with the threshold would make severity mean something different in
+    every session.
+    """
+    return ANALYST_SYSTEM.format(level=level, recast_threshold=recast_threshold)

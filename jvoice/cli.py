@@ -121,7 +121,8 @@ def main(argv: list[str] | None = None) -> int:
         config=config,
         reply_generator=ReplyGenerator(gemini, config.level, config.topic),
         voicevox=voicevox,
-        analyst=Analyst(gemini, config.level) if config.mode == "professor" else None,
+        analyst=(Analyst(gemini, config.level, config.recast_threshold)
+                 if config.mode == "professor" else None),
     )
     recorder = Recorder()
     transcriber = WhisperTranscriber(config.whisper_model)

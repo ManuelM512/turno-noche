@@ -64,6 +64,33 @@ def test_prompt_anchors_the_severity_bands():
     assert "8" in ANALYST_SYSTEM and "10" in ANALYST_SYSTEM
 
 
+def test_recast_rule_carries_the_configured_threshold():
+    # The prompt used to hardcode 8, so `--recast-threshold 5` was inert: the
+    # model returned recast=null for a severity-6 error and nothing was spoken.
+    gemini = FakeGemini([_payload([])])
+    Analyst(gemini, "N4", recast_threshold=5).analyze("はい", "")
+    system = gemini.calls[0]["system"]
+    assert "severity >= 5" in system
+    assert "severity < 5" in system
+    assert "severity >= 8" not in system
+
+
+def test_recast_rule_defaults_to_eight():
+    gemini = FakeGemini([_payload([])])
+    Analyst(gemini).analyze("はい", "")
+    assert "severity >= 8" in gemini.calls[0]["system"]
+
+
+def test_severity_bands_do_not_move_with_the_threshold():
+    # The bands anchor the meaning of the 1-10 scale; only the recast rule is
+    # configurable. If the bands shifted, severity would mean something
+    # different in every session and the report would be incomparable.
+    gemini = FakeGemini([_payload([])])
+    Analyst(gemini, "N4", recast_threshold=3).analyze("はい", "")
+    system = gemini.calls[0]["system"]
+    assert "1-3" in system and "4-7" in system and "8-10" in system
+
+
 def test_prompt_demands_rioplatense_explanations():
     assert "rioplatense" in ANALYST_SYSTEM.lower()
     assert "voseo" in ANALYST_SYSTEM.lower()

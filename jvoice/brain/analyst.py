@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 
-from jvoice.brain.prompts import ANALYST_SYSTEM
+from jvoice.brain.prompts import analyst_system_prompt
 from jvoice.models import Correction
 
 # This analyst reads text only and must never emit pronunciation
@@ -33,9 +33,12 @@ CORRECTION_SCHEMA = {
 
 
 class Analyst:
-    def __init__(self, gemini, level: str = "N4") -> None:
+    def __init__(self, gemini, level: str = "N4", recast_threshold: int = 8) -> None:
         self.gemini = gemini
         self.level = level
+        # The prompt must agree with the CLI's filter, or a lowered threshold
+        # changes nothing: the model would keep withholding the recast.
+        self.recast_threshold = recast_threshold
 
     def analyze(self, learner_text: str, history_text: str) -> list[Correction]:
         contents = (
@@ -45,7 +48,7 @@ class Analyst:
             else f"Frase del alumno: {learner_text}"
         )
         raw = self.gemini.generate(
-            system=ANALYST_SYSTEM.format(level=self.level),
+            system=analyst_system_prompt(self.level, self.recast_threshold),
             contents=contents,
             schema=CORRECTION_SCHEMA,
         )

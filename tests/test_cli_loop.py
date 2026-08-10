@@ -129,6 +129,13 @@ def test_correction_without_a_recast_is_never_spoken():
 
 
 def test_custom_threshold_is_honoured():
+    # NOTE: RecordingAnalyst fabricates a severity-6 correction that already
+    # carries a recast. The real analyst only emits one above the threshold it
+    # was prompted with -- and that prompt used to hardcode 8, so with
+    # --recast-threshold 5 it returned null and nothing was ever spoken. This
+    # fake papered over exactly that gap: the filter below was honouring a
+    # threshold the analyst never heard about. See
+    # test_analyst.py::test_recast_rule_carries_the_configured_threshold.
     cfg = parse_args(["--mode", "professor", "--recast-threshold", "5"],
                      env={"GEMINI_API_KEY": "k"})
     deps = Deps(config=cfg,
