@@ -16,6 +16,44 @@ from jvoice.models import AudioTurn, Transcript
 MIN_DURATION_SECONDS = 0.3
 SILENCE_RMS_THRESHOLD = 300  # int16 units
 
+# faster-whisper resolves bare model names to these Hugging Face repos.
+_REPO_TEMPLATES = (
+    "models--Systran--faster-whisper-{name}",
+    "models--Systran--faster-distil-whisper-{name}",
+    "models--openai--whisper-{name}",
+)
+
+
+def _hub_roots() -> list[Path]:
+    import os
+
+    explicit = os.environ.get("HF_HUB_CACHE") or os.environ.get(
+        "HUGGINGFACE_HUB_CACHE")
+    if explicit:
+        return [Path(explicit)]
+    hf_home = os.environ.get("HF_HOME")
+    base = Path(hf_home) if hf_home else Path.home() / ".cache" / "huggingface"
+    return [base / "hub", base]
+
+
+def is_model_cached(model_name: str) -> bool:
+    """True if the model is already on disk.
+
+    Preflight needs to warn the learner *before* a several-hundred-megabyte
+    download begins, so this inspects the cache directly and never touches the
+    network — asking faster-whisper would trigger the very download we are
+    trying to warn about.
+    """
+    local = Path(model_name)
+    if local.is_dir():  # an already-converted model directory
+        return True
+    for root in _hub_roots():
+        for template in _REPO_TEMPLATES:
+            repo = root / template.format(name=model_name)
+            if repo.is_dir() and any(repo.glob("snapshots/*/*")):
+                return True
+    return False
+
 
 def is_probably_silence(turn: AudioTurn) -> bool:
     """True if the recording is too short or too quiet to be a real utterance."""

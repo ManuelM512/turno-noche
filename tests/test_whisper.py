@@ -1,5 +1,9 @@
 from jvoice.models import AudioTurn
-from jvoice.asr.whisper import WhisperTranscriber, is_probably_silence
+from jvoice.asr.whisper import (
+    WhisperTranscriber,
+    is_model_cached,
+    is_probably_silence,
+)
 
 
 class FakeSegment:
@@ -61,3 +65,24 @@ def test_silence_not_detected_for_loud_audio():
 def test_very_short_recording_counts_as_silence():
     # A stray double-tap on SPACE produces a few milliseconds of audio.
     assert is_probably_silence(AudioTurn(pcm=b"\xff\x7f" * 10, sample_rate=16000))
+
+
+def test_model_reported_cached_when_a_snapshot_exists(tmp_path, monkeypatch):
+    monkeypatch.setenv("HF_HUB_CACHE", str(tmp_path))
+    snapshot = tmp_path / "models--Systran--faster-whisper-small" / "snapshots" / "abc"
+    snapshot.mkdir(parents=True)
+    (snapshot / "model.bin").write_bytes(b"x")
+    assert is_model_cached("small") is True
+
+
+def test_model_reported_uncached_when_the_cache_is_empty(tmp_path, monkeypatch):
+    monkeypatch.setenv("HF_HUB_CACHE", str(tmp_path))
+    assert is_model_cached("small") is False
+
+
+def test_empty_snapshot_directory_does_not_count_as_cached(tmp_path, monkeypatch):
+    # An interrupted download leaves the directory tree without the weights.
+    monkeypatch.setenv("HF_HUB_CACHE", str(tmp_path))
+    (tmp_path / "models--Systran--faster-whisper-small" / "snapshots").mkdir(
+        parents=True)
+    assert is_model_cached("small") is False
