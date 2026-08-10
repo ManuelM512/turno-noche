@@ -1,7 +1,12 @@
 import json
 from datetime import datetime
 from jvoice.models import Correction, SessionLog, Turn
-from jvoice.coach.report import recurring_errors, render_report, save_session
+from jvoice.coach.report import (
+    _kind_label,
+    recurring_errors,
+    render_report,
+    save_session,
+)
 
 
 def _c(kind="grammar", corrected="行きました", severity=5, original="行きます"):
@@ -54,6 +59,17 @@ def test_report_includes_turn_count_and_mode():
 def test_partner_session_report_says_no_corrections_were_made():
     log = SessionLog(mode="partner", model="m", turns=[Turn("a", "x", [])])
     assert "sin correcciones" in render_report(log).lower()
+
+
+def test_report_shows_spanish_label_for_correction_kind_not_the_raw_english():
+    log = _log([Turn("a", "x", [_c(kind="grammar")])])
+    report = render_report(log)
+    assert "gramática" in report
+    assert "grammar" not in report
+
+
+def test_kind_label_falls_back_to_raw_value_for_unrecognised_kind():
+    assert _kind_label("mystery") == "mystery"
 
 
 def test_save_session_writes_both_json_and_markdown(tmp_path):

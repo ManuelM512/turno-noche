@@ -14,6 +14,16 @@ from jvoice.models import SessionLog
 
 MIN_OCCURRENCES = 2
 
+KIND_LABELS = {
+    "grammar": "gramática",
+    "naturalness": "naturalidad",
+    "pronunciation": "pronunciación",
+}
+
+
+def _kind_label(kind: str) -> str:
+    return KIND_LABELS.get(kind, kind)
+
 
 def recurring_errors(log: SessionLog) -> list[tuple[str, int]]:
     counts = Counter(
@@ -49,7 +59,7 @@ def render_report(log: SessionLog) -> str:
         lines += ["## Todas las correcciones", ""]
         for c in sorted(all_corrections, key=lambda c: -c.severity):
             lines += [
-                f"### {c.corrected}  ·  severidad {c.severity}/10  ·  {c.kind}",
+                f"### {c.corrected}  ·  severidad {c.severity}/10  ·  {_kind_label(c.kind)}",
                 "",
                 f"- Dijiste: {c.original}",
                 f"- Mejor: {c.corrected}",
@@ -68,7 +78,7 @@ def render_report(log: SessionLog) -> str:
 
 def save_session(log: SessionLog, sessions_dir: Path) -> tuple[Path, Path]:
     sessions_dir.mkdir(parents=True, exist_ok=True)
-    stem = log.started_at.strftime("%Y-%m-%d-%H%M")
+    stem = log.started_at.strftime("%Y-%m-%d-%H%M%S")
 
     payload = {
         "mode": log.mode,
