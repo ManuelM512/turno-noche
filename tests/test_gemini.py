@@ -33,6 +33,14 @@ def test_generate_returns_text():
     assert client.generate("sys", "hola") == "そうですね"
 
 
+def test_generate_returns_empty_string_when_the_sdk_yields_no_text():
+    # google-genai sets response.text to None when a candidate is filtered
+    # (SAFETY/RECITATION) or truncated with no parts. generate() is annotated
+    # -> str, and callers do raw.strip() -- returning None crashed the turn.
+    client = GeminiClient("k", "m", client=FakeClient([None]))
+    assert client.generate("sys", "hola") == ""
+
+
 def test_system_instruction_is_passed_through():
     fake = FakeClient(["ok"])
     GeminiClient("k", "m", client=fake).generate("SYSTEM", "user text")

@@ -69,7 +69,11 @@ class GeminiClient:
                 response = self.client.models.generate_content(
                     model=self.model, contents=contents, config=config
                 )
-                return response.text
+                # response.text is None when the candidate was filtered
+                # (SAFETY/RECITATION) or truncated with no parts. Callers are
+                # promised a str, so absence of text is the empty string --
+                # not an AttributeError three frames away.
+                return response.text or ""
             except Exception as exc:
                 if not _is_rate_limit(exc):
                     raise

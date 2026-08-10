@@ -39,6 +39,16 @@ def test_prompt_transcript_is_capped_to_max_verbatim_turns():
     assert f"L{MAX_VERBATIM_TURNS + 9}" in text
 
 
+def test_prompt_transcript_omits_the_empty_half_of_a_half_turn():
+    # The tutor's opening has no learner line; a filtered reply has no tutor
+    # line. Emitting the blank half teaches the model that empty turns are fine.
+    s = Session(_cfg())
+    s.add_turn("", "こんにちは。始めましょう。", [])
+    s.add_turn("はい", "", [])
+    text = s.transcript_for_prompt()
+    assert text == "先生: こんにちは。始めましょう。\n学習者: はい"
+
+
 def test_prompt_transcript_labels_speakers():
     s = Session(_cfg())
     s.add_turn("おはよう", "おはようございます", [])

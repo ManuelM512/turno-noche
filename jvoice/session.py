@@ -36,8 +36,13 @@ class Session:
         return self.log.turns[-n:]
 
     def transcript_for_prompt(self) -> str:
+        # Half-turns are real: the tutor's opening has no learner line, and a
+        # filtered or empty model response has no tutor line. Emitting the
+        # empty half would teach the model that blank turns are acceptable.
         lines = []
         for turn in self.recent(MAX_VERBATIM_TURNS):
-            lines.append(f"学習者: {turn.learner_text}")
-            lines.append(f"先生: {turn.tutor_text}")
+            if turn.learner_text:
+                lines.append(f"学習者: {turn.learner_text}")
+            if turn.tutor_text:
+                lines.append(f"先生: {turn.tutor_text}")
         return "\n".join(lines)

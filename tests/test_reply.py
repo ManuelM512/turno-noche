@@ -28,6 +28,31 @@ def test_reply_strips_surrounding_whitespace():
     assert display == "そうですね。"
 
 
+def test_opening_asks_the_model_to_start_without_a_learner_turn():
+    gemini = FakeGemini(["こんにちは。今日はどうでしたか？"])
+    display, speech = ReplyGenerator(gemini).opening()
+    assert display == "こんにちは。今日はどうでしたか？"
+    assert "学習者:" not in gemini.calls[0]["contents"]
+
+
+def test_opening_names_the_topic_when_one_was_given():
+    gemini = FakeGemini(["旅行は好きですか？"])
+    ReplyGenerator(gemini, "N4", "旅行").opening()
+    assert "旅行" in gemini.calls[0]["contents"]
+
+
+def test_opening_strips_reading_annotations_from_the_speech_variant():
+    gemini = FakeGemini(["映画（えいが）は好きですか？"])
+    display, speech = ReplyGenerator(gemini).opening()
+    assert display == "映画（えいが）は好きですか？"
+    assert speech == "映画は好きですか？"
+
+
+def test_a_reply_with_no_text_does_not_crash():
+    # generate() returns "" for a filtered candidate; the caller decides.
+    assert ReplyGenerator(FakeGemini([""])).reply("", "はい") == ("", "")
+
+
 def test_translate_returns_spanish_text():
     gemini = FakeGemini(["¿Qué película viste?"])
     assert translate_to_spanish(gemini, "どんな映画を見ましたか？") == "¿Qué película viste?"
