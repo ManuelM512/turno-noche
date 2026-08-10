@@ -1,0 +1,63 @@
+from jvoice.config import parse_args
+from jvoice.preflight import run_preflight
+from tests.fakes import FakeVoicevox
+
+
+class FakeGeminiModels:
+    def __init__(self, models):
+        self._models = models
+
+    def list_models(self):
+        return self._models
+
+
+def _cfg(**kw):
+    argv = ["--mode", "partner"]
+    for k, v in kw.items():
+        argv += [f"--{k.replace('_', '-')}", str(v)]
+    return parse_args(argv, env={"GEMINI_API_KEY": "k"})
+
+
+def _results(cfg, voicevox, gemini, devices=("0: Mic",)):
+    return {r.name: r for r in run_preflight(cfg, voicevox, gemini, lambda: list(devices))}
+
+
+def test_all_checks_pass_in_the_happy_path():
+    r = _results(_cfg(), FakeVoicevox(), FakeGeminiModels(["gemini-3.6-flash"]))
+    assert all(c.ok for c in r.values())
+
+
+def test_voicevox_down_is_reported_but_not_fatal():
+    # The spec requires degrading to text-only rather than refusing to start.
+    r = _results(_cfg(), FakeVoicevox(available=False),
+                 FakeGeminiModels(["gemini-3.6-flash"]))
+    assert r["voicevox"].ok is False
+    assert r["voicevox"].fatal is False
+
+
+def test_missing_api_key_is_fatal():
+    cfg = parse_args(["--mode", "partner"], env={})
+    r = _results(cfg, FakeVoicevox(), FakeGeminiModels(["gemini-3.6-flash"]))
+    assert r["gemini_key"].ok is False
+    assert r["gemini_key"].fatal is True
+
+
+def test_no_input_device_is_fatal():
+    r = _results(_cfg(), FakeVoicevox(), FakeGeminiModels(["gemini-3.6-flash"]),
+                 devices=())
+    assert r["microphone"].fatal is True
+
+
+def test_unknown_model_is_fatal_and_lists_alternatives():
+    # Model ids change; the configured default must be verified, not trusted.
+    r = _results(_cfg(model="gemini-does-not-exist"),
+                 FakeVoicevox(), FakeGeminiModels(["gemini-3.6-flash"]))
+    assert r["model"].ok is False
+    assert r["model"].fatal is True
+    assert "gemini-3.6-flash" in r["model"].message
+
+
+def test_model_check_skipped_without_api_key():
+    cfg = parse_args(["--mode", "partner"], env={})
+    r = _results(cfg, FakeVoicevox(), FakeGeminiModels([]))
+    assert "model" not in r
