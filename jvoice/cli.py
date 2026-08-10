@@ -1,7 +1,8 @@
 """Terminal loop.
 
-Everything testable lives in run_turn. What remains here is key handling and
-the outer loop, which cannot be tested without a microphone and a keyboard.
+The testable parts live in run_turn, submit_turn, opening_turn and
+finish_session. What remains is key handling and the loop that drives them,
+which cannot be exercised without a microphone and a keyboard.
 """
 from __future__ import annotations
 
@@ -44,8 +45,8 @@ class TurnResult:
 
 
 EMPTY_REPLY_NOTE = (
-    "  (el modelo no devolvió nada esta vez —  puede haber filtrado la "
-    "respuesta. Probá de decirlo otra vez.)"
+    "  (el modelo no devolvió nada esta vez — puede que haya filtrado la "
+    "respuesta. Decilo otra vez y seguimos.)"
 )
 
 
