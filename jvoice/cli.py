@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from jvoice.audio.capture import Recorder, list_input_devices
 from jvoice.audio.playback import play_wav
 from jvoice.asr.whisper import WhisperTranscriber, is_probably_silence
+from jvoice.brain.analyst import Analyst
 from jvoice.brain.gemini import GeminiClient, RateLimited
 from jvoice.brain.reply import ReplyGenerator, translate_to_spanish
 from jvoice.config import Config, parse_args
@@ -119,7 +120,7 @@ def main(argv: list[str] | None = None) -> int:
         config=config,
         reply_generator=ReplyGenerator(gemini, config.level, config.topic),
         voicevox=voicevox,
-        analyst=None,  # wired in Task 11
+        analyst=Analyst(gemini, config.level) if config.mode == "professor" else None,
     )
     recorder = Recorder()
     transcriber = WhisperTranscriber(config.whisper_model)

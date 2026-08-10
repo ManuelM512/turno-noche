@@ -18,3 +18,5 @@ jvoice = "jvoice.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["live: hits the real Gemini API; run with -m live"]
+addopts = "-m 'not live'"
