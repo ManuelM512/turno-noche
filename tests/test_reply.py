@@ -42,8 +42,9 @@ def test_translate_asks_for_rioplatense():
 def test_system_prompt_states_the_level_and_sentence_cap():
     prompt = conversation_system_prompt(level="N4", topic=None)
     assert "N4" in prompt
-    # An unconstrained tutor monologues, which leaves nothing to practise against.
-    assert "2" in prompt and "3" in prompt
+    # The tutor's replies must be capped at 2-3 sentences. Without this constraint,
+    # an unconstrained tutor monologues, which leaves nothing to practise against.
+    assert "2〜3文" in prompt
 
 
 def test_system_prompt_includes_topic_when_given():
