@@ -101,6 +101,81 @@ def speak(deps: Deps, text: str) -> None:
         print(f"  (sin audio: {exc})", file=sys.stderr)
 
 
+def finish_session(session: Session, config: Config) -> None:
+    """Write the record and print the summary.
+
+    This runs on EVERY exit path, including an unexpected exception: the
+    written session is the tool's whole deliverable, and losing forty turns
+    of practice to a dropped connection is worse than the connection drop.
+    A failure to save is reported but never re-raised, so it cannot mask the
+    error that brought us here.
+    """
+    if not session.log.turns:
+        return
+    try:
+        _json_path, md_path = save_session(session.log, config.sessions_dir)
+    except Exception as exc:
+        print(f"\n  No se pudo guardar la sesión: {exc}", file=sys.stderr)
+        return
+
+    recurring = recurring_errors(session.log)
+    if recurring:
+        print("\n  Errores que repetiste:")
+        for form, n in recurring[:5]:
+            print(f"    {form} — {n} veces")
+    print(f"\n  Informe: {md_path}")
+
+
+def _conversation_loop(deps: Deps, session: Session, gemini,
+                       recorder, transcriber) -> None:
+    """The key-driven loop. Untestable here: it needs a keyboard and a mic."""
+    last = TurnResult("", "")
+
+    while True:
+        print("  [ESPACIO] hablar   [T] traducción   [R] repetir   [Q] salir")
+        key = _wait_for_key(" trq")
+
+        if key == "q":
+            return
+        if key == "r":
+            speak(deps, last.speech_text)
+            continue
+        if key == "t":
+            if last.display_text:
+                try:
+                    print(f"  ▸ {translate_to_spanish(gemini, last.speech_text)}\n")
+                except RateLimited as exc:
+                    print(f"  {exc}\n")
+            continue
+
+        print("  ● grabando... [ESPACIO] para enviar")
+        pressed = {"stop": False}
+
+        def stop() -> bool:
+            import msvcrt
+            if msvcrt.kbhit() and msvcrt.getwch() == " ":
+                pressed["stop"] = True
+            return pressed["stop"]
+
+        turn = recorder.record_until(stop)
+        if is_probably_silence(turn):
+            print("  すみません、もう一度。\n")
+            continue
+
+        transcript = transcriber.transcribe(turn)
+        if not transcript.text:
+            print("  すみません、もう一度。\n")
+            continue
+
+        print(f"  あなた ▸ {transcript.text}")
+        try:
+            last = run_turn(deps, session, transcript.text)
+        except RateLimited as exc:
+            print(f"  {exc}\n")
+            continue
+        print(f"  せんせい ▸ {last.display_text}\n")
+
+
 def main(argv: list[str] | None = None) -> int:
     config = parse_args(sys.argv[1:] if argv is None else argv)
     voicevox = VoicevoxClient(config.voicevox_url, config.speaker_id)
@@ -128,63 +203,25 @@ def main(argv: list[str] | None = None) -> int:
     transcriber = WhisperTranscriber(config.whisper_model)
 
     print(f"\nModo: {config.mode}. ESPACIO graba, ESPACIO otra vez envía.\n")
-    last = TurnResult("", "")
 
+    # [Q] and Ctrl+C are normal exits. Anything else is a bug or a dropped
+    # connection -- and the session still has to reach disk, so the save lives
+    # in `finally` rather than after the try block.
+    failure: BaseException | None = None
     try:
-        while True:
-            print("  [ESPACIO] hablar   [T] traducción   [R] repetir   [Q] salir")
-            key = _wait_for_key(" trq")
-
-            if key == "q":
-                break
-            if key == "r":
-                speak(deps, last.speech_text)
-                continue
-            if key == "t":
-                if last.display_text:
-                    try:
-                        print(f"  ▸ {translate_to_spanish(gemini, last.speech_text)}\n")
-                    except RateLimited as exc:
-                        print(f"  {exc}\n")
-                continue
-
-            print("  ● grabando... [ESPACIO] para enviar")
-            pressed = {"stop": False}
-
-            def stop() -> bool:
-                import msvcrt
-                if msvcrt.kbhit() and msvcrt.getwch() == " ":
-                    pressed["stop"] = True
-                return pressed["stop"]
-
-            turn = recorder.record_until(stop)
-            if is_probably_silence(turn):
-                print("  すみません、もう一度。\n")
-                continue
-
-            transcript = transcriber.transcribe(turn)
-            if not transcript.text:
-                print("  すみません、もう一度。\n")
-                continue
-
-            print(f"  あなた ▸ {transcript.text}")
-            try:
-                last = run_turn(deps, session, transcript.text)
-            except RateLimited as exc:
-                print(f"  {exc}\n")
-                continue
-            print(f"  せんせい ▸ {last.display_text}\n")
+        _conversation_loop(deps, session, gemini, recorder, transcriber)
     except KeyboardInterrupt:
         pass
+    except Exception as exc:
+        failure = exc
+    finally:
+        finish_session(session, config)
 
-    if session.log.turns:
-        _json_path, md_path = save_session(session.log, config.sessions_dir)
-        recurring = recurring_errors(session.log)
-        if recurring:
-            print("\n  Errores que repetiste:")
-            for form, n in recurring[:5]:
-                print(f"    {form} — {n} veces")
-        print(f"\n  Informe: {md_path}")
+    if failure is not None:
+        print(f"\n  Se cortó por un error inesperado: {failure}", file=sys.stderr)
+        print("  La sesión quedó guardada igual, no perdiste nada.",
+              file=sys.stderr)
+        return 1
 
     print("\nじゃあ、またね。")
     return 0
