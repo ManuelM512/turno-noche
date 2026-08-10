@@ -15,6 +15,7 @@ from jvoice.asr.whisper import WhisperTranscriber, is_probably_silence
 from jvoice.brain.analyst import Analyst
 from jvoice.brain.gemini import GeminiClient, RateLimited
 from jvoice.brain.reply import ReplyGenerator, translate_to_spanish
+from jvoice.coach.report import recurring_errors, save_session
 from jvoice.config import Config, parse_args
 from jvoice.models import Correction
 from jvoice.preflight import run_preflight
@@ -175,7 +176,16 @@ def main(argv: list[str] | None = None) -> int:
     except KeyboardInterrupt:
         pass
 
-    print("\n\nじゃあ、またね。")
+    if session.log.turns:
+        _json_path, md_path = save_session(session.log, config.sessions_dir)
+        recurring = recurring_errors(session.log)
+        if recurring:
+            print("\n  Errores que repetiste:")
+            for form, n in recurring[:5]:
+                print(f"    {form} — {n} veces")
+        print(f"\n  Informe: {md_path}")
+
+    print("\nじゃあ、またね。")
     return 0
 
 
