@@ -1802,12 +1802,32 @@ Create `tests/test_cli_loop.py`:
 ```python
 from jvoice.cli import Deps, TurnResult, run_turn
 from jvoice.config import parse_args
+from jvoice.models import Correction
 from jvoice.session import Session
 from jvoice.brain.reply import ReplyGenerator
 from tests.fakes import FakeGemini, FakeVoicevox
 
 
+class RecordingAnalyst:
+    """Records its calls and returns a fixed correction list."""
+
+    def __init__(self, corrections=None):
+        self.corrections = list(corrections or [])
+        self.calls = []
+
+    def analyze(self, learner_text, history_text):
+        self.calls.append((learner_text, history_text))
+        return list(self.corrections)
+
+
+class FailingAnalyst:
+    def analyze(self, *a, **k):
+        raise RuntimeError("analyst exploded")
+
+
 def _deps(mode="partner", gemini=None, voicevox=None, analyst=None):
+    # The reply generator gets its own fake: analyst and reply run on separate
+    # threads, and a shared response queue would be popped non-deterministically.
     cfg = parse_args(["--mode", mode], env={"GEMINI_API_KEY": "k"})
     return Deps(
         config=cfg,
@@ -1826,12 +1846,25 @@ def test_partner_mode_produces_a_reply_and_no_corrections():
 
 
 def test_partner_mode_never_calls_the_analyst():
-    class ExplodingAnalyst:
-        def analyze(self, *a, **k):
-            raise AssertionError("analyst must not run in partner mode")
-
-    deps = _deps(analyst=ExplodingAnalyst())
+    analyst = RecordingAnalyst()
+    deps = _deps(mode="partner", analyst=analyst)
     run_turn(deps, Session(deps.config), "こんにちは")
+    assert analyst.calls == []
+
+
+def test_professor_mode_calls_the_analyst_with_the_learner_text():
+    analyst = RecordingAnalyst()
+    deps = _deps(mode="professor", analyst=analyst)
+    run_turn(deps, Session(deps.config), "こんにちは")
+    assert analyst.calls[0][0] == "こんにちは"
+
+
+def test_a_failing_analyst_does_not_break_the_conversation():
+    # The reply matters more than the correction; analysis failure degrades.
+    deps = _deps(mode="professor", analyst=FailingAnalyst())
+    result = run_turn(deps, Session(deps.config), "こんにちは")
+    assert result.display_text == "はい、そうですね。"
+    assert result.corrections == []
 
 
 def test_turn_is_appended_to_the_session_log():
@@ -1865,6 +1898,47 @@ def test_history_is_included_in_the_second_turn():
     run_turn(deps, session, "最初")
     run_turn(deps, session, "次")
     assert "最初" in gemini.calls[1]["contents"]
+
+
+def _correction(severity, recast="行きましたね"):
+    return Correction("grammar", "行きます", "行きました",
+                      "Fijate que era pasado.", severity, recast=recast)
+
+
+def test_correction_at_threshold_is_spoken_inline():
+    analyst = RecordingAnalyst([_correction(8)])
+    deps = _deps(mode="professor", analyst=analyst)
+    result = run_turn(deps, Session(deps.config), "行きます")
+    assert result.spoken_recasts == ["行きましたね"]
+    assert result.display_text.startswith("行きましたね")
+
+
+def test_correction_below_threshold_is_not_spoken():
+    analyst = RecordingAnalyst([_correction(7)])
+    deps = _deps(mode="professor", analyst=analyst)
+    result = run_turn(deps, Session(deps.config), "行きます")
+    assert result.spoken_recasts == []
+    assert result.display_text == "はい、そうですね。"
+    # It still reaches the report.
+    assert len(result.corrections) == 1
+
+
+def test_correction_without_a_recast_is_never_spoken():
+    analyst = RecordingAnalyst([_correction(10, recast=None)])
+    deps = _deps(mode="professor", analyst=analyst)
+    result = run_turn(deps, Session(deps.config), "行きます")
+    assert result.spoken_recasts == []
+
+
+def test_custom_threshold_is_honoured():
+    cfg = parse_args(["--mode", "professor", "--recast-threshold", "5"],
+                     env={"GEMINI_API_KEY": "k"})
+    deps = Deps(config=cfg,
+                reply_generator=ReplyGenerator(FakeGemini(["はい。"])),
+                analyst=RecordingAnalyst([_correction(6)]),
+                voicevox=FakeVoicevox())
+    result = run_turn(deps, Session(cfg), "行きます")
+    assert result.spoken_recasts == ["行きましたね"]
 ```
 
 - [ ] **Step 2: Run the test to verify it fails**
@@ -1885,6 +1959,7 @@ the outer loop, which cannot be tested without a microphone and a keyboard.
 from __future__ import annotations
 
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 from jvoice.audio.capture import Recorder, list_input_devices
@@ -1916,19 +1991,35 @@ class TurnResult:
 
 
 def run_turn(deps: Deps, session: Session, learner_text: str) -> TurnResult:
-    """One full exchange: analyse (professor only), reply, speak, log."""
-    corrections: list[Correction] = []
-    if deps.config.mode == "professor" and deps.analyst is not None:
-        corrections = deps.analyst.analyze(learner_text, session.transcript_for_prompt())
+    """One full exchange: analyse (professor only), reply, speak, log.
+
+    The analyst and the reply are independent, so they run concurrently and
+    the analysis costs no extra latency. Total request count is unchanged, so
+    this adds no rate-limit pressure — only overlap.
+    """
+    history = session.transcript_for_prompt()
+    analysing = deps.config.mode == "professor" and deps.analyst is not None
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        analyst_future = (
+            pool.submit(deps.analyst.analyze, learner_text, history)
+            if analysing else None
+        )
+        reply_future = pool.submit(deps.reply_generator.reply, history, learner_text)
+
+        display, speech = reply_future.result()
+        corrections: list[Correction] = []
+        if analyst_future is not None:
+            try:
+                corrections = analyst_future.result()
+            except Exception as exc:
+                # A failed analysis must never take the conversation down.
+                print(f"  (sin correcciones este turno: {exc})", file=sys.stderr)
 
     recasts = [
         c.recast for c in corrections
         if c.recast and c.severity >= deps.config.recast_threshold
     ]
-
-    display, speech = deps.reply_generator.reply(
-        session.transcript_for_prompt(), learner_text
-    )
 
     if recasts:
         prefix = " ".join(recasts)
@@ -2047,7 +2138,7 @@ if __name__ == "__main__":
 - [ ] **Step 4: Run the tests to verify they pass**
 
 Run: `pytest tests/test_cli_loop.py -v`
-Expected: 6 passed
+Expected: 12 passed
 
 - [ ] **Step 5: Run the whole suite**
 
