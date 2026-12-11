@@ -51,7 +51,9 @@ export const welcomeScreen = {
         [1, 2, 3].map((n) => h('button.seg__btn', { dataset: { goal: String(n) }, 'aria-pressed': String(n === goal), class: n === goal ? 'is-on' : '',
           on: { click: () => { goal = n; goalSeg.querySelectorAll('button').forEach((b) => { const on = Number(b.dataset.goal) === n; b.setAttribute('aria-pressed', String(on)); b.classList.toggle('is-on', on); }); goalHelp.textContent = goalText(); } } },
         String(n))));
-      const goalText = () => (goal === 1 ? 'Uno por día alcanza: unos 5 minutos. Con eso se mantiene la racha.' : goal === 2 ? 'Dos por día: unos 10 minutos. Se aprende más rápido.' : 'Tres por día: unos 15 minutos. Ritmo de entrenamiento.');
+      // honest pace (tests/helpers/pacing.mjs, good learner on the real course): the 15 kana nights
+      // take about 150 days at one turn a day, 57 at two, 33 at three
+      const goalText = () => (goal === 1 ? 'Uno por día: unos 5 minutos. Mantiene la racha; a este paso leés todas las letras en unos 5 meses.' : goal === 2 ? 'Dos por día: unos 10 minutos. Todas las letras en unos 2 meses: el ritmo que recomienda 店長.' : 'Tres por día: unos 15 minutos. Todas las letras en poco más de un mes.');
       const goalHelp = h('p.bv-help', goalText());
       main.append(
         h('p.eyebrow', 'Turno noche · primer día'),

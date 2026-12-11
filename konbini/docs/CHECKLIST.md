@@ -48,7 +48,7 @@ Leyenda: ✅ verificado con evidencia · 🟡 hecho, verificación parcial · �
 | ✅ | "Carteles reales": 80 carteles auténticos de konbini y calle; el juego avisa cuando ya podés leer uno nuevo | `tests/realworld.test.mjs`; con la partida de prueba: 17 de 80 |
 | ✅ | Se instala como app y funciona sin conexión; ofrece agendar el turno en el calendario (.ics); recuerda exportar la partida | Probado de verdad: con el servidor **apagado** el juego recargó y abrió local, turno (con ilustración), sala de descanso, libreta y carteles, sin errores. La caché guarda 175 archivos (64 noches, 75 módulos, 21 imágenes) desde la primera visita. La hoja "Fichá en la puerta" apareció tras el primer turno |
 | 🟡 | Sin servidor no hay notificaciones push: el recordatorio depende del calendario del teléfono | Limitación asumida |
-| 🟡 | Ritmo honesto: con 1 turno/día el curso entero lleva ~3 años; con 2 turnos/día ~500 días (N5 ≈ 6–8 meses) | Extrapolación de simulaciones largas |
+| 🟡 | Ritmo honesto, y dicho en la bienvenida: con 1 turno diario (5 min) las 15 noches de letras llevan ~5 meses a quien aprende bien (~9 a quien le cuesta); con 2 turnos ~2 meses; con 3, ~1 mes. Todo N5 con 3 turnos diarios: ~5 meses. Es el costo real del repaso espaciado (≈2,5 cosas nuevas sostenibles por turno), no un freno artificial | Simulación sobre el curso real (`tests/helpers/pacing.mjs`); falta medirlo con gente |
 
 ## D. Robustez técnica
 
