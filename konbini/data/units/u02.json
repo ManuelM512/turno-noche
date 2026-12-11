@@ -1,0 +1,414 @@
+{
+ "id": "u02",
+ "n": 2,
+ "level": "kana",
+ "title": "Salmón para la abuela",
+ "theme": "Hiragana き く け さ し す せ そ",
+ "character": "c:sato",
+ "intro": "Entra Satō-san con su bolsa de tela y va directo a los onigiri. Te pregunta, despacito, si queda de salmón.",
+ "kana": [
+  "k:き",
+  "k:く",
+  "k:け",
+  "k:さ",
+  "k:し",
+  "k:す",
+  "k:せ",
+  "k:そ"
+ ],
+ "vocab": [
+  {
+   "id": "v:すし",
+   "jp": "すし",
+   "kana": "すし",
+   "es": [
+    "sushi"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さけ",
+   "jp": "さけ",
+   "kana": "さけ",
+   "es": [
+    "salmón"
+   ],
+   "pos": "n",
+   "note": "también \"sake/alcohol\" (おさけ); acá, el relleno de onigiri"
+  },
+  {
+   "id": "v:かさ",
+   "jp": "かさ",
+   "kana": "かさ",
+   "es": [
+    "paraguas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いす",
+   "jp": "いす",
+   "kana": "いす",
+   "es": [
+    "silla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:すき",
+   "jp": "すき",
+   "kana": "すき",
+   "es": [
+    "me gusta",
+    "gustar"
+   ],
+   "pos": "adj-na",
+   "note": "en japonés es adjetivo: すきです = me gusta"
+  },
+  {
+   "id": "v:そこ",
+   "jp": "そこ",
+   "kana": "そこ",
+   "es": [
+    "ahí"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:おかし",
+   "jp": "おかし",
+   "kana": "おかし",
+   "es": [
+    "golosinas",
+    "dulces"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おいしい",
+   "jp": "おいしい",
+   "kana": "おいしい",
+   "es": [
+    "rico",
+    "sabroso"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:しお",
+   "jp": "しお",
+   "kana": "しお",
+   "es": [
+    "sal"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:すいか",
+   "jp": "すいか",
+   "kana": "すいか",
+   "es": [
+    "sandía"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あさ",
+   "jp": "あさ",
+   "kana": "あさ",
+   "es": [
+    "mañana (temprano)"
+   ],
+   "pos": "n",
+   "note": "la mañana del día, no \"mañana\" = día siguiente"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u02-01",
+   "jp": "さけ？",
+   "es": "¿Salmón?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "さけ",
+     "v": "v:さけ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-02",
+   "jp": "さけ、ここ。",
+   "es": "Salmón, acá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さけ",
+     "v": "v:さけ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-03",
+   "jp": "すき？",
+   "es": "¿Le gusta?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-04",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-05",
+   "jp": "すし、おかし、すき。",
+   "es": "Me gustan el sushi y las golosinas.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "すし",
+     "v": "v:すし"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-06",
+   "jp": "いす、そこ。",
+   "es": "La silla, ahí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いす",
+     "v": "v:いす"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-07",
+   "jp": "あおいかさ。",
+   "es": "¡Su paraguas azul!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あおい",
+     "v": "v:あおい"
+    },
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-08",
+   "jp": "すいか、おいしい。",
+   "es": "La sandía es rica.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "すいか",
+     "v": "v:すいか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-09",
+   "jp": "あさ、さけ。",
+   "es": "Es para la mañana, el salmón.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さけ",
+     "v": "v:さけ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u02-10",
+   "jp": "しお？",
+   "es": "¿De sal?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しお",
+     "v": "v:しお"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "El salmón de Satō-san",
+  "lines": [
+   {
+    "narr": "Pasada la medianoche entra Satō-san con su bolsa de tela y va directo a los onigiri. Mira un rato la góndola, despacito, y levanta la vista hacia vos."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u02-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u02-02"
+   },
+   {
+    "narr": "Se lleva un onigiri de salmón a la caja, contando las monedas chiquitas. Mientras cobrás, le preguntás con curiosidad."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u02-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u02-04"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u02-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u02-09"
+   },
+   {
+    "narr": "Guarda el onigiri en la bolsa con mucho cuidado, como si fuera frágil, y camina hacia la puerta. Se le queda el paraguas junto a la caja."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u02-07"
+   }
+  ],
+  "hook": "Satō-san dice que el salmón no le gusta, pero lo guarda como si fuera frágil. ¿Para quién lo compra todas las noches?",
+  "questions": [
+   {
+    "q": "¿Qué pregunta Satō-san apenas llega a los onigiri?",
+    "options": [
+     "Si queda de salmón (さけ)",
+     "Si queda de sal (しお)",
+     "Si queda sandía (すいか)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cuando le preguntás すき？, ¿qué contesta?",
+    "options": [
+     "いい。",
+     "いいえ。",
+     "ここ。"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué se olvida en el local Satō-san?",
+    "options": [
+     "La bolsa de tela",
+     "Las monedas",
+     "El paraguas (かさ)"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,1421 @@
+{
+ "id": "u27",
+ "n": 27,
+ "level": "N5",
+ "title": "La foto en el monedero",
+ "theme": "Familia; 〜ています (en curso y estado); unir con 〜くて／〜で",
+ "character": "c:sato",
+ "intro": "Satō-san saca del monedero una foto doblada: su familia en un cumpleaños. Te va señalando a cada uno.",
+ "vocab": [
+  {
+   "id": "v:父",
+   "jp": "父",
+   "kana": "ちち",
+   "es": [
+    "(mi) padre"
+   ],
+   "pos": "n",
+   "note": "el propio; el de otro: お父さん"
+  },
+  {
+   "id": "v:母",
+   "jp": "母",
+   "kana": "はは",
+   "es": [
+    "(mi) madre"
+   ],
+   "pos": "n",
+   "note": "la propia; la de otro: お母さん"
+  },
+  {
+   "id": "v:お父さん",
+   "jp": "お父さん",
+   "kana": "おとうさん",
+   "es": [
+    "padre (de otro)",
+    "papá"
+   ],
+   "pos": "n",
+   "note": "también para llamar a tu papá a la cara"
+  },
+  {
+   "id": "v:お母さん",
+   "jp": "お母さん",
+   "kana": "おかあさん",
+   "es": [
+    "madre (de otro)",
+    "mamá"
+   ],
+   "pos": "n",
+   "note": "también para llamar a tu mamá a la cara"
+  },
+  {
+   "id": "v:お子さん",
+   "jp": "お子さん",
+   "kana": "おこさん",
+   "es": [
+    "hijo o hija (de otro, cortés)"
+   ],
+   "pos": "n",
+   "note": "el hijo o la hija de la otra persona; el propio es こども"
+  },
+  {
+   "id": "v:名前",
+   "jp": "名前",
+   "kana": "なまえ",
+   "es": [
+    "nombre"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あに",
+   "jp": "あに",
+   "kana": "あに",
+   "es": [
+    "(mi) hermano mayor"
+   ],
+   "pos": "n",
+   "note": "el propio; el de otro: おにいさん"
+  },
+  {
+   "id": "v:あね",
+   "jp": "あね",
+   "kana": "あね",
+   "es": [
+    "(mi) hermana mayor"
+   ],
+   "pos": "n",
+   "note": "la propia; la de otro: おねえさん"
+  },
+  {
+   "id": "v:おにいさん",
+   "jp": "おにいさん",
+   "kana": "おにいさん",
+   "es": [
+    "hermano mayor (de otro)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おねえさん",
+   "jp": "おねえさん",
+   "kana": "おねえさん",
+   "es": [
+    "hermana mayor (de otro)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おとうと",
+   "jp": "おとうと",
+   "kana": "おとうと",
+   "es": [
+    "hermano menor"
+   ],
+   "pos": "n",
+   "note": "el propio; el de otro: おとうとさん"
+  },
+  {
+   "id": "v:いもうと",
+   "jp": "いもうと",
+   "kana": "いもうと",
+   "es": [
+    "hermana menor"
+   ],
+   "pos": "n",
+   "note": "la propia; la de otro: いもうとさん"
+  },
+  {
+   "id": "v:おじいさん",
+   "jp": "おじいさん",
+   "kana": "おじいさん",
+   "es": [
+    "abuelo",
+    "señor mayor"
+   ],
+   "pos": "n",
+   "note": "también para cualquier señor mayor"
+  },
+  {
+   "id": "v:おばあさん",
+   "jp": "おばあさん",
+   "kana": "おばあさん",
+   "es": [
+    "abuela",
+    "señora mayor"
+   ],
+   "pos": "n",
+   "note": "también para cualquier señora mayor"
+  },
+  {
+   "id": "v:きょうだい",
+   "jp": "きょうだい",
+   "kana": "きょうだい",
+   "es": [
+    "hermanos"
+   ],
+   "pos": "n",
+   "note": "incluye hermanos y hermanas"
+  },
+  {
+   "id": "v:すむ",
+   "jp": "すむ",
+   "kana": "すむ",
+   "es": [
+    "vivir (en un lugar)"
+   ],
+   "pos": "v5",
+   "note": "〜に すんでいます"
+  },
+  {
+   "id": "v:けっこん",
+   "jp": "けっこん",
+   "kana": "けっこん",
+   "es": [
+    "casamiento",
+    "casarse"
+   ],
+   "pos": "vs",
+   "note": "けっこんしています = ya se casó y sigue así (estado)"
+  },
+  {
+   "id": "v:しる",
+   "jp": "しる",
+   "kana": "しる",
+   "es": [
+    "conocer",
+    "saber"
+   ],
+   "pos": "v5",
+   "note": "godan: しっています; negativo: しりません"
+  },
+  {
+   "id": "v:めがね",
+   "jp": "めがね",
+   "kana": "めがね",
+   "es": [
+    "anteojos"
+   ],
+   "pos": "n",
+   "note": "los anteojos se \"cuelgan\": めがねを かけます"
+  },
+  {
+   "id": "v:かける",
+   "jp": "かける",
+   "kana": "かける",
+   "es": [
+    "ponerse (anteojos)",
+    "llamar (por teléfono)"
+   ],
+   "pos": "v1",
+   "note": "めがねを かける = ponerse anteojos; でんわを かける = llamar"
+  },
+  {
+   "id": "v:きる",
+   "jp": "きる",
+   "kana": "きる",
+   "es": [
+    "ponerse (ropa de la cintura para arriba)"
+   ],
+   "pos": "v1",
+   "note": "ichidan"
+  },
+  {
+   "id": "v:はく",
+   "jp": "はく",
+   "kana": "はく",
+   "es": [
+    "ponerse (zapatos, pantalones, polleras)"
+   ],
+   "pos": "v5",
+   "note": "くつ, ズボン, スカート: lo que se calza o se mete por las piernas"
+  },
+  {
+   "id": "v:ぼうし",
+   "jp": "ぼうし",
+   "kana": "ぼうし",
+   "es": [
+    "sombrero",
+    "gorra"
+   ],
+   "pos": "n",
+   "note": "ぼうしを かぶる (ponerse) se aprende más adelante"
+  },
+  {
+   "id": "v:〜さい",
+   "jp": "〜さい",
+   "kana": "さい",
+   "es": [
+    "año de edad"
+   ],
+   "pos": "ctr",
+   "note": "いっさい, はっさい, じゅっさい; 20 = はたち"
+  },
+  {
+   "id": "v:生まれる",
+   "jp": "生まれる",
+   "kana": "うまれる",
+   "es": [
+    "nacer"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:まご",
+   "jp": "まご",
+   "kana": "まご",
+   "es": [
+    "nieto",
+    "nieta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:メキシコ",
+   "jp": "メキシコ",
+   "kana": "メキシコ",
+   "es": [
+    "México"
+   ],
+   "pos": "n",
+   "note": "se escribe en katakana"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:父",
+   "ch": "父",
+   "es": [
+    "padre"
+   ],
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "ちち"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "八",
+     "es": "dos trazos abiertos, como brazos"
+    },
+    {
+     "p": "乂",
+     "es": "herramientas cruzadas"
+    }
+   ],
+   "mn": "Arriba, dos brazos abiertos (八); abajo, herramientas cruzadas (乂): el papá que sale a trabajar con todo a cuestas. Tu propio papá es ちち; el de otro, お父さん (おとうさん, lectura especial).",
+   "words": [
+    "v:父",
+    "v:お父さん"
+   ]
+  },
+  {
+   "id": "j:母",
+   "ch": "母",
+   "es": [
+    "madre"
+   ],
+   "on": [
+    "ボ"
+   ],
+   "kun": [
+    "はは"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "母",
+     "es": "una mujer (女) con dos puntos: la que da de mamar"
+    }
+   ],
+   "mn": "Una mujer (女) con dos puntos en el medio: la que alimenta a sus hijos. Ojo, se parece a 毎, que lleva un sombrerito arriba. Mi mamá es はは; la de otro, お母さん (おかあさん, lectura especial).",
+   "words": [
+    "v:母",
+    "v:お母さん"
+   ],
+   "confuse": [
+    "j:毎"
+   ]
+  },
+  {
+   "id": "j:子",
+   "ch": "子",
+   "es": [
+    "niño",
+    "hijo"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "こ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "子",
+     "es": "un bebé con la cabeza grande y los brazos abiertos"
+    }
+   ],
+   "mn": "Un bebé con la cabeza grande y los bracitos abiertos, pidiendo upa. En お子さん se lee こ: el hijo o la hija de otra persona.",
+   "words": [
+    "v:お子さん"
+   ]
+  },
+  {
+   "id": "j:名",
+   "ch": "名",
+   "es": [
+    "nombre"
+   ],
+   "on": [
+    "メイ"
+   ],
+   "kun": [
+    "な"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "夕",
+     "es": "atardecer, noche"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "De noche (夕) no se ve la cara, así que hay que decir el nombre con la boca (口). Se lee な: 名前 (なまえ), el nombre de cada uno.",
+   "words": [
+    "v:名前"
+   ],
+   "confuse": [
+    "j:各"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-iru-progressive",
+   "title": "〜ています — acción en curso",
+   "pattern": "[verbo]て います",
+   "explain": "Verbo en forma て + います dice que algo está pasando ahora mismo: 食べています es \"está comiendo\", 飲んでいます es \"está tomando\". Es lo que decís cuando ves a alguien haciendo algo, o cuando contás qué estás haciendo en este momento (いま ayuda). El error típico es usar solo 〜ます, que habla de lo que hacés siempre o de lo que vas a hacer, no de lo que ocurre ahora.",
+   "contrast": "食べます = como (de costumbre) o voy a comer; 食べています = estoy comiendo, ahora."
+  },
+  {
+   "id": "g:te-iru-state",
+   "title": "〜ています — estado resultante y hábito (すんでいます, けっこんしています)",
+   "pattern": "[verbo]て います",
+   "explain": "Con muchos verbos, 〜ています no es \"estar haciendo\" sino \"quedó así y sigue así\": すんでいます (vivo ahí), けっこんしています (ya se casó), めがねを かけています (tiene los anteojos puestos), はたらいています (trabaja ahí, de manera habitual). El error típico es decir すみます para \"vivo en…\": すみます sería \"me voy a mudar\". Y con しる ojo: \"conozco\" es しっています, pero \"no conozco\" es しりません, no しっていません.",
+   "contrast": "きます (me pongo el suéter, la acción) frente a きています (lo llevo puesto, el estado). Y para la ropa, el verbo cambia según el cuerpo: きる arriba, はく abajo, かける anteojos."
+  },
+  {
+   "id": "g:te-adj-noun",
+   "title": "〜くて／〜で — unir adjetivos y sustantivos",
+   "pattern": "[adj]くて、…／[sust]で、…",
+   "explain": "Para decir \"es A y B\", el adjetivo い cambia い por くて (大きくて おもしろい: grande y divertido), y el adjetivo な o el sustantivo toma で (げんきで やさしい; かいしゃいんで、けっこんしています). Solo el último tramo lleva la cortesía y el tiempo. El error típico es poner と (\"y\") entre adjetivos o entre frases: と une sustantivos, no descripciones.",
+   "contrast": "と une cosas (父と 母); くて／で une descripciones o datos de una misma persona (あには げんきで、めがねを かけています)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u27-01",
+   "jp": "これはきょうだいとまごのしゃしんです。",
+   "es": "Esta es la foto de mis hermanos y mi nieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "きょうだい",
+     "v": "v:きょうだい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u27-02",
+   "jp": "この人はお子さんですか。",
+   "es": "¿Es su hijo?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "お子さん",
+     "r": "おこさん",
+     "v": "v:お子さん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u27-03",
+   "jp": "いいえ、まごです。",
+   "es": "No, es mi nieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u27-04",
+   "jp": "まごの名前はハルトです。",
+   "es": "Mi nieto se llama Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u27-05",
+   "jp": "まごはメキシコにすんでいます。",
+   "es": "Mi nieto vive en México.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "メキシコ",
+     "v": "v:メキシコ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "す",
+     "v": "v:すむ"
+    },
+    {
+     "t": "んで"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-state"
+   ],
+   "build": {
+    "chunks": [
+     "まごは",
+     "メキシコに",
+     "すんでいます"
+    ],
+    "alts": [
+     [
+      "メキシコに",
+      "まごは",
+      "すんでいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u27-06",
+   "jp": "メキシコの店ではたらいています。",
+   "es": "Trabaja en un local de México.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "メキシコ",
+     "v": "v:メキシコ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたら",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "いて"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-state"
+   ],
+   "build": {
+    "chunks": [
+     "メキシコの",
+     "店で",
+     "はたらいています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u27-07",
+   "jp": "まごはさけがだいすきです。",
+   "es": "A mi nieto le encanta el salmón.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "さけ",
+     "v": "v:さけ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だいすき",
+     "v": "v:だいすき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "まごは",
+     "さけが",
+     "だいすきです"
+    ],
+    "alts": [
+     [
+      "さけが",
+      "まごは",
+      "だいすきです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u27-08",
+   "jp": "このぼうしは大きくておもしろいでしょう？",
+   "es": "Este gorro es grande y divertido, ¿no?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ぼうし",
+     "v": "v:ぼうし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大き",
+     "r": "おおき",
+     "v": "v:大きい"
+    },
+    {
+     "t": "くて",
+     "g": "g:te-adj-noun"
+    },
+    {
+     "t": "おもしろい",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-adj-noun"
+   ]
+  },
+  {
+   "id": "s:u27-09",
+   "jp": "このおじいさんはあにで、めがねをかけています。",
+   "es": "Este señor mayor es mi hermano mayor, y lleva puestos anteojos.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "おじいさん",
+     "v": "v:おじいさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あに",
+     "v": "v:あに"
+    },
+    {
+     "t": "で",
+     "g": "g:te-adj-noun"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "めがね",
+     "v": "v:めがね"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かけ",
+     "v": "v:かける"
+    },
+    {
+     "t": "て"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-adj-noun",
+    "g:te-iru-state"
+   ]
+  },
+  {
+   "id": "s:u27-10",
+   "jp": "このおばあさんはあねで、あかいセーターをきています。",
+   "es": "Esta señora mayor es mi hermana mayor, y lleva puesto un suéter rojo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "おばあさん",
+     "v": "v:おばあさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あね",
+     "v": "v:あね"
+    },
+    {
+     "t": "で",
+     "g": "g:te-adj-noun"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あかい",
+     "v": "v:あかい"
+    },
+    {
+     "t": "セーター",
+     "v": "v:セーター"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "き",
+     "v": "v:きる"
+    },
+    {
+     "t": "て"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-adj-noun",
+    "g:te-iru-state"
+   ]
+  },
+  {
+   "id": "s:u27-11",
+   "jp": "いもうとはかいしゃいんで、けっこんしています。",
+   "es": "Mi hermana menor es oficinista y ya está casada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いもうと",
+     "v": "v:いもうと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "かいしゃいん",
+     "v": "v:かいしゃいん"
+    },
+    {
+     "t": "で",
+     "g": "g:te-adj-noun"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けっこん",
+     "v": "v:けっこん"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-adj-noun",
+    "g:te-iru-state"
+   ]
+  },
+  {
+   "id": "s:u27-12",
+   "jp": "おとうとはビールを飲んでいます。",
+   "es": "Mi hermano menor está tomando cerveza.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おとうと",
+     "v": "v:おとうと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ビール",
+     "v": "v:ビール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲",
+     "r": "の",
+     "v": "v:飲む"
+    },
+    {
+     "t": "んで"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-progressive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-progressive"
+   ],
+   "build": {
+    "chunks": [
+     "おとうとは",
+     "ビールを",
+     "飲んでいます"
+    ],
+    "alts": [
+     [
+      "ビールを",
+      "おとうとは",
+      "飲んでいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u27-13",
+   "jp": "このこどもは八さいで、ケーキを食べています。",
+   "es": "Este niño tiene ocho años y está comiendo torta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "八",
+     "r": "はっ",
+     "v": "v:八"
+    },
+    {
+     "t": "さい",
+     "v": "v:〜さい"
+    },
+    {
+     "t": "で",
+     "g": "g:te-adj-noun"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケーキ",
+     "v": "v:ケーキ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食",
+     "r": "た",
+     "v": "v:食べる"
+    },
+    {
+     "t": "べて"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-progressive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-adj-noun",
+    "g:te-iru-progressive"
+   ],
+   "build": {
+    "chunks": [
+     "このこどもは",
+     "八さいで",
+     "ケーキを",
+     "食べています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u27-14",
+   "jp": "今、まごのてがみをまっています。",
+   "es": "Ahora estoy esperando una carta de mi nieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ま",
+     "v": "v:まつ"
+    },
+    {
+     "t": "って"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-progressive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-progressive"
+   ],
+   "build": {
+    "chunks": [
+     "今",
+     "まごの",
+     "てがみを",
+     "まっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u27-15",
+   "jp": "お父さんとお母さんはどこにすんでいますか。",
+   "es": "¿Dónde viven tu papá y tu mamá?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "お父さん",
+     "r": "おとうさん",
+     "v": "v:お父さん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "す",
+     "v": "v:すむ"
+    },
+    {
+     "t": "んで"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-state"
+   ]
+  },
+  {
+   "id": "s:u27-16",
+   "jp": "父と母は日本にすんでいません。",
+   "es": "Mi papá y mi mamá no viven en Japón.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "父",
+     "r": "ちち",
+     "v": "v:父"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "す",
+     "v": "v:すむ"
+    },
+    {
+     "t": "んで"
+    },
+    {
+     "t": "いません",
+     "v": "v:いる",
+     "g": "g:te-iru-state"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-state"
+   ],
+   "build": {
+    "chunks": [
+     "父と",
+     "母は",
+     "日本に",
+     "すんでいません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u27-17",
+   "jp": "まごは日本で生まれました。",
+   "es": "Mi nieto nació en Japón.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "生まれました",
+     "r": "うまれました",
+     "v": "v:生まれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u27-18",
+   "jp": "いもうとはごはんをつくっています。",
+   "es": "Mi hermana menor está preparando la comida.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いもうと",
+     "v": "v:いもうと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つく",
+     "v": "v:つくる"
+    },
+    {
+     "t": "って"
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:te-iru-progressive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iru-progressive"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La foto doblada",
+  "lines": [
+   {
+    "narr": "Satō-san saca del monedero una foto doblada y la alisa sobre el mostrador: una mesa larga, un cumpleaños, mucha gente. En una punta, un chico con gorro de cocinero."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u27-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-04"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-07"
+   },
+   {
+    "narr": "Salmón. Por fin entendés para quién es ese onigiri de siempre, el que ella dice que no le gusta tanto. Y el ramen que le gustaba \"a él\" también era de Haruto, que de chico vivió con ella."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u27-14"
+   }
+  ],
+  "recap": "Con el tifón el correo no pasó. Satō-san contó que cada verano le llegaba una carta, pero este año no llegó ninguna.",
+  "hook": "¿Por qué Haruto dejó de escribir justo este año?",
+  "questions": [
+   {
+    "q": "¿Quién es el chico de la foto?",
+    "options": [
+     "El hijo de Satō-san",
+     "Su nieto",
+     "Un cliente del local"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Dónde vive y qué hace?",
+    "options": [
+     "Vive en México y trabaja en un local",
+     "Vive en Japón y estudia",
+     "Vive en México y no trabaja"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le gusta mucho?",
+    "options": [
+     "El salmón",
+     "El pulpo",
+     "La carne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué está esperando Satō-san ahora?",
+    "options": [
+     "Un paquete del correo",
+     "Una carta de su nieto",
+     "Una llamada de su hermano"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

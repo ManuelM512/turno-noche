@@ -1,0 +1,1635 @@
+{
+ "id": "u62",
+ "n": 62,
+ "level": "N4",
+ "title": "La víspera",
+ "theme": "Órdenes y obligaciones: causativo-pasivo (reconocer), imperativo, 〜ように言う",
+ "character": "c:tao",
+ "intro": "Mañana a las diez es la entrevista de Tao. Vino igual a su turno: dice que acá se calma más que en su cuarto.",
+ "vocab": [
+  {
+   "id": "v:長所",
+   "jp": "長所",
+   "kana": "ちょうしょ",
+   "es": [
+    "punto fuerte (virtud)"
+   ],
+   "pos": "n",
+   "note": "contrario: 短所"
+  },
+  {
+   "id": "v:短所",
+   "jp": "短所",
+   "kana": "たんしょ",
+   "es": [
+    "punto débil (defecto)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:体験",
+   "jp": "体験",
+   "kana": "たいけん",
+   "es": [
+    "vivencia (experiencia directa)"
+   ],
+   "pos": "vs",
+   "note": "体験する = vivir algo en carne propia (un trabajo, una clase de prueba)"
+  },
+  {
+   "id": "v:店頭",
+   "jp": "店頭",
+   "kana": "てんとう",
+   "es": [
+    "frente de la tienda (a la vista del público)"
+   ],
+   "pos": "n",
+   "note": "el frente de la tienda, donde la ven los clientes"
+  },
+  {
+   "id": "v:気軽に",
+   "jp": "気軽に",
+   "kana": "きがるに",
+   "es": [
+    "sin vueltas (con confianza)"
+   ],
+   "pos": "adv",
+   "note": "お気軽に どうぞ"
+  },
+  {
+   "id": "v:今回",
+   "jp": "今回",
+   "kana": "こんかい",
+   "es": [
+    "esta vez"
+   ],
+   "pos": "n",
+   "note": "esta vez, en contraste con otras veces"
+  },
+  {
+   "id": "v:〜回",
+   "jp": "〜回",
+   "kana": "かい",
+   "es": [
+    "vez (veces)"
+   ],
+   "pos": "ctr",
+   "note": "三回 = tres veces"
+  },
+  {
+   "id": "v:早口",
+   "jp": "早口",
+   "kana": "はやくち",
+   "es": [
+    "hablar rápido"
+   ],
+   "pos": "n",
+   "note": "早口で 話す / 早口に なる"
+  },
+  {
+   "id": "v:意見",
+   "jp": "意見",
+   "kana": "いけん",
+   "es": [
+    "opinión"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:楽しみ",
+   "jp": "楽しみ",
+   "kana": "たのしみ",
+   "es": [
+    "ilusión (esperar algo con ganas)"
+   ],
+   "pos": "n",
+   "note": "楽しみに して います"
+  },
+  {
+   "id": "v:しぼう",
+   "jp": "しぼう",
+   "kana": "しぼう",
+   "es": [
+    "aspirar a (querer entrar)"
+   ],
+   "pos": "vs",
+   "note": "〜を しぼうする: ホテルを しぼうして います"
+  },
+  {
+   "id": "v:りれきしょ",
+   "jp": "りれきしょ",
+   "kana": "りれきしょ",
+   "es": [
+    "currículum"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スーツ",
+   "jp": "スーツ",
+   "kana": "スーツ",
+   "es": [
+    "traje"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あいて",
+   "jp": "あいて",
+   "kana": "あいて",
+   "es": [
+    "la otra persona"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たいど",
+   "jp": "たいど",
+   "kana": "たいど",
+   "es": [
+    "actitud"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ことばづかい",
+   "jp": "ことばづかい",
+   "kana": "ことばづかい",
+   "es": [
+    "manera de hablar (vocabulario, registro)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:くせ",
+   "jp": "くせ",
+   "kana": "くせ",
+   "es": [
+    "manía (costumbre)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:がまん",
+   "jp": "がまん",
+   "kana": "がまん",
+   "es": [
+    "aguantar"
+   ],
+   "pos": "vs",
+   "note": "がまんする = aguantar sin quejarse"
+  },
+  {
+   "id": "v:ほんばん",
+   "jp": "ほんばん",
+   "kana": "ほんばん",
+   "es": [
+    "el momento de la verdad"
+   ],
+   "pos": "n",
+   "note": "el día en que de verdad cuenta (examen, entrevista, función)"
+  },
+  {
+   "id": "v:あせ",
+   "jp": "あせ",
+   "kana": "あせ",
+   "es": [
+    "sudor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おじぎ",
+   "jp": "おじぎ",
+   "kana": "おじぎ",
+   "es": [
+    "reverencia"
+   ],
+   "pos": "vs",
+   "note": "おじぎを する"
+  },
+  {
+   "id": "v:ノック",
+   "jp": "ノック",
+   "kana": "ノック",
+   "es": [
+    "golpear (la puerta)"
+   ],
+   "pos": "vs",
+   "note": "ドアを ノックする"
+  },
+  {
+   "id": "v:しんこきゅう",
+   "jp": "しんこきゅう",
+   "kana": "しんこきゅう",
+   "es": [
+    "respiración profunda"
+   ],
+   "pos": "vs",
+   "note": "しんこきゅうを する"
+  },
+  {
+   "id": "v:おちつく",
+   "jp": "おちつく",
+   "kana": "おちつく",
+   "es": [
+    "calmarse"
+   ],
+   "pos": "v5",
+   "note": "godan: おちつけ (imperativo), おちつかない"
+  },
+  {
+   "id": "v:はげます",
+   "jp": "はげます",
+   "kana": "はげます",
+   "es": [
+    "dar ánimo"
+   ],
+   "pos": "v5",
+   "note": "godan: はげまして"
+  },
+  {
+   "id": "v:おうえん",
+   "jp": "おうえん",
+   "kana": "おうえん",
+   "es": [
+    "alentar (apoyar)"
+   ],
+   "pos": "vs",
+   "note": "〜を おうえんする"
+  },
+  {
+   "id": "v:せいかつ",
+   "jp": "せいかつ",
+   "kana": "せいかつ",
+   "es": [
+    "vida (cotidiana)"
+   ],
+   "pos": "vs"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:短",
+   "ch": "短",
+   "es": [
+    "corto"
+   ],
+   "on": [
+    "タン"
+   ],
+   "kun": [
+    "みじか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "矢",
+     "es": "una flecha"
+    },
+    {
+     "p": "豆",
+     "es": "un poroto"
+    }
+   ],
+   "mn": "Una flecha (矢) al lado de un poroto (豆): las dos cosas son cortitas y chicas, nada largo. En 短所 se lee タン.",
+   "words": [
+    "v:短所"
+   ],
+   "confuse": [
+    "j:知"
+   ]
+  },
+  {
+   "id": "j:験",
+   "ch": "験",
+   "es": [
+    "prueba",
+    "comprobar"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "験",
+     "es": "a la izquierda un caballo (馬); a la derecha, varias cosas juntas"
+    }
+   ],
+   "mn": "Un caballo (馬) al que se pone a prueba delante de todos (el grupo de la derecha): así se comprueba lo que vale. Se lee ケン en 体験.",
+   "words": [
+    "v:体験"
+   ],
+   "confuse": [
+    "j:検"
+   ]
+  },
+  {
+   "id": "j:頭",
+   "ch": "頭",
+   "es": [
+    "cabeza"
+   ],
+   "on": [
+    "トウ",
+    "ズ"
+   ],
+   "kun": [
+    "あたま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "豆",
+     "es": "un poroto"
+    },
+    {
+     "p": "頁",
+     "es": "una cabeza sobre su cuerpo"
+    }
+   ],
+   "mn": "A la izquierda un poroto (豆) y a la derecha 頁, una cabeza sobre su cuerpo: lo que va arriba de todo. En 店頭 se lee トウ: la \"cabeza\" de la tienda, su frente.",
+   "words": [
+    "v:店頭"
+   ],
+   "confuse": [
+    "j:顔",
+    "j:題"
+   ]
+  },
+  {
+   "id": "j:軽",
+   "ch": "軽",
+   "es": [
+    "liviano"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "かる"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "車",
+     "es": "un carro"
+    },
+    {
+     "p": "圣",
+     "es": "una carga chiquita"
+    }
+   ],
+   "mn": "Un carro (車) con una carga chiquita (圣): va liviano y sin esfuerzo, de ahí lo \"sin vueltas\". En 気軽に la lectura es がる (かる con sonido sonoro).",
+   "words": [
+    "v:気軽に"
+   ],
+   "confuse": [
+    "j:転",
+    "j:経"
+   ]
+  },
+  {
+   "id": "j:回",
+   "ch": "回",
+   "es": [
+    "vez",
+    "dar vueltas"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "まわ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "un recuadro grande"
+    },
+    {
+     "p": "口",
+     "es": "un recuadro adentro"
+    }
+   ],
+   "mn": "Un cuadrado dentro de otro, como un remolino: dar una vuelta completa. Cada vuelta es una vez. Se lee カイ en 今回 y 〜回.",
+   "words": [
+    "v:今回",
+    "v:〜回"
+   ],
+   "confuse": [
+    "j:国"
+   ]
+  },
+  {
+   "id": "j:楽",
+   "ch": "楽",
+   "es": [
+    "disfrutar",
+    "cómodo (sin esfuerzo)",
+    "música"
+   ],
+   "on": [
+    "ガク",
+    "ラク"
+   ],
+   "kun": [
+    "たの"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "楽",
+     "es": "arriba un tambor (白) con dos adornos a los costados; abajo un soporte de madera (木)"
+    }
+   ],
+   "mn": "Un tambor (白) con sus adornos sobre un soporte de madera (木): música, fiesta y diversión. En 楽しみ se lee たの.",
+   "words": [
+    "v:楽しみ"
+   ],
+   "confuse": [
+    "j:薬"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:causative-passive",
+   "title": "Causativo-pasivo: 〜させられる — me hicieron (sin querer)",
+   "pattern": "[godan あ]せられる／される／[ichidan]させられる",
+   "explain": "Con 〜させられる contás que alguien te hizo hacer algo que no querías: おじぎを百回させられました es \"me hicieron hacer la reverencia cien veces\". Con los verbos ichidan siempre es 〜させられる (食べさせられる); los godan casi siempre usan la forma corta 〜される (言わされる, またされる), y する da させられる. Por ahora solo hay que reconocerlo: lleva la queja de quien tuvo que aguantar, y no se usa para cosas que uno hace con gusto.",
+   "contrast": "〜させる (u56) es \"hacer o dejar que otro haga\"; 〜られる (u55) es \"me pasó algo\". El causativo-pasivo junta las dos cosas: otro te obligó y vos lo hiciste. Si querías hacerlo, no se usa."
+  },
+  {
+   "id": "g:imperative",
+   "title": "Imperativo y prohibición: 〜ろ／〜え, 〜な, 〜なさい (reconocer)",
+   "pattern": "[godan え]／[ichidan]ろ／[dic.] な／[raíz] なさい",
+   "explain": "El imperativo seco es el de los carteles, el deporte y los padres: 止まれ, がんばれ, おちつけ. En los godan la última sílaba pasa a la fila え (がんばる → がんばれ); en los ichidan la る pasa a ろ (ねる → ねろ). La prohibición es el verbo de diccionario más な (きんちょうするな), y なさい es la versión suave de padres y maestros (ねなさい). Mucho cuidado: se reconoce, pero nunca se le dice a un cliente ni a un superior.",
+   "contrast": "〜てください y 〜ないでください piden con cortesía; 〜ろ, 〜な y 〜なさい mandan. A un cliente le decís がんばってください, no がんばれ."
+  },
+  {
+   "id": "g:you-ni-iu",
+   "title": "〜ように言う — decir que (haga o no haga algo)",
+   "pattern": "[verbo dic.／ない] ように 言われました",
+   "explain": "Para contar el pedido o la instrucción de otra persona no repetís sus palabras: ponés el verbo en forma de diccionario (o en ない para \"que no\") y agregás ように言う. ゆっくり話すように言われました es \"me dijeron que hable despacio\", y きんちょうしないように言われました es \"me dijeron que no me ponga nerviosa\". El que lo dijo va con に. El error típico es dejar el verbo en forma ます o en て: antes de ように va la forma simple.",
+   "contrast": "〜と言う (u34) cita las palabras exactas (\"ゆっくり話してください\"と言われました); 〜ように言う cuenta el contenido del pedido. Con たのむ y つたえる se arma igual."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u62-01",
+   "jp": "かぞくも、わたしをおうえんしてくれます。",
+   "es": "Mi familia también me apoya.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "かぞく",
+     "v": "v:かぞく"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おうえんして",
+     "v": "v:おうえん"
+    },
+    {
+     "t": "くれます",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u62-02",
+   "jp": "学校で、おじぎを百回させられましたが、がまんしました。",
+   "es": "En la escuela me hicieron hacer la reverencia cien veces, pero aguanté.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "百回",
+     "r": "ひゃっかい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "させられました",
+     "v": "v:する",
+     "g": "g:causative-passive"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "がまん",
+     "v": "v:がまん"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative-passive"
+   ],
+   "build": {
+    "chunks": [
+     "学校で",
+     "おじぎを",
+     "百回",
+     "させられましたが",
+     "がまんしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u62-03",
+   "jp": "まちがえると、おなじことを何回も言わされました。",
+   "es": "Cuando me equivocaba, me hacían decir lo mismo muchas veces.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "まちがえる",
+     "v": "v:まちがえる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "回",
+     "r": "かい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言わされました",
+     "r": "いわされました",
+     "v": "v:言う",
+     "g": "g:causative-passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative-passive"
+   ]
+  },
+  {
+   "id": "s:u62-04",
+   "jp": "父は電話で、「がんばれ」とはげましてくれました。",
+   "es": "Por teléfono, mi papá me animó: «¡Ánimo!».",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "父",
+     "r": "ちち",
+     "v": "v:父"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "がんばれ",
+     "v": "v:がんばる",
+     "g": "g:imperative"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "はげまして",
+     "v": "v:はげます"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:imperative"
+   ]
+  },
+  {
+   "id": "s:u62-05",
+   "jp": "「きんちょうするな」と言われても、むりです。",
+   "es": "Aunque me digan «no te pongas nerviosa», es imposible.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "きんちょう",
+     "v": "v:きんちょう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "な",
+     "g": "g:imperative"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われても",
+     "r": "いわれても",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:imperative"
+   ]
+  },
+  {
+   "id": "s:u62-06",
+   "jp": "めんせつの前に、何をするように言われましたか。",
+   "es": "¿Qué te dijeron que hagas antes de la entrevista?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "めんせつ",
+     "v": "v:めんせつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-iu"
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-iu"
+   ],
+   "build": {
+    "chunks": [
+     "めんせつの前に",
+     "何を",
+     "するように",
+     "言われましたか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u62-07",
+   "jp": "りれきしょとスーツを用意するように言われました。",
+   "es": "Me dijeron que prepare el currículum y el traje.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "りれきしょ",
+     "v": "v:りれきしょ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "スーツ",
+     "v": "v:スーツ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "用意",
+     "r": "ようい",
+     "v": "v:用意"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-iu"
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-iu"
+   ],
+   "build": {
+    "chunks": [
+     "りれきしょと",
+     "スーツを",
+     "用意するように",
+     "言われました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u62-08",
+   "jp": "あいてを見て、自分の意見を話すように言われました。",
+   "es": "Me dijeron que mire a la otra persona y hable de mi propia opinión.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "あいて",
+     "v": "v:あいて"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "意見",
+     "r": "いけん",
+     "v": "v:意見"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-iu"
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-iu"
+   ]
+  },
+  {
+   "id": "s:u62-09",
+   "jp": "店長に、店頭であいさつするように言われました。",
+   "es": "El encargado me dijo que salude en el frente de la tienda.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店頭",
+     "r": "てんとう",
+     "v": "v:店頭"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-iu"
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-iu"
+   ],
+   "build": {
+    "chunks": [
+     "店長に",
+     "店頭で",
+     "あいさつするように",
+     "言われました"
+    ],
+    "alts": [
+     [
+      "店頭で",
+      "店長に",
+      "あいさつするように",
+      "言われました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u62-10",
+   "jp": "小さいとき、母にやさいをたくさん食べさせられました。",
+   "es": "De chica, mi mamá me hacía comer muchas verduras.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "やさい",
+     "v": "v:やさい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "食べさせられました",
+     "r": "たべさせられました",
+     "v": "v:食べる",
+     "g": "g:causative-passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative-passive"
+   ],
+   "build": {
+    "chunks": [
+     "小さいとき",
+     "母に",
+     "やさいを",
+     "たくさん",
+     "食べさせられました"
+    ],
+    "alts": [
+     [
+      "母に",
+      "小さいとき",
+      "やさいを",
+      "たくさん",
+      "食べさせられました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u62-11",
+   "jp": "めんせつの前に、長くまたされるかもしれません。",
+   "es": "Puede que me hagan esperar mucho antes de la entrevista.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "めんせつ",
+     "v": "v:めんせつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "長く",
+     "r": "ながく",
+     "v": "v:長い"
+    },
+    {
+     "t": "またされる",
+     "v": "v:まつ",
+     "g": "g:causative-passive"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative-passive"
+   ]
+  },
+  {
+   "id": "s:u62-12",
+   "jp": "しんこきゅうをして、おちつけ、おちつけ。",
+   "es": "Respirá hondo y calmate, calmate.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "しんこきゅう",
+     "v": "v:しんこきゅう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちつけ",
+     "v": "v:おちつく",
+     "g": "g:imperative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちつけ",
+     "v": "v:おちつく",
+     "g": "g:imperative"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:imperative"
+   ]
+  },
+  {
+   "id": "s:u62-13",
+   "jp": "手があせでぬれていますが、ほんばんが少し楽しみです。",
+   "es": "Tengo las manos mojadas de sudor, pero el momento de la verdad me da un poco de ilusión.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あせ",
+     "v": "v:あせ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ぬれて",
+     "v": "v:ぬれる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほんばん",
+     "v": "v:ほんばん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "楽しみ",
+     "r": "たのしみ",
+     "v": "v:楽しみ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "手が",
+     "あせで",
+     "ぬれていますが",
+     "ほんばんが",
+     "少し楽しみです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u62-14",
+   "jp": "長所は、よくはたらくことです。",
+   "es": "Mi punto fuerte es que trabajo mucho.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "長所",
+     "r": "ちょうしょ",
+     "v": "v:長所"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "はたらく",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u62-15",
+   "jp": "短所は、きんちょうすると早口になるくせです。",
+   "es": "Mi punto débil es la manía de hablar rápido cuando me pongo nerviosa.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "短所",
+     "r": "たんしょ",
+     "v": "v:短所"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きんちょう",
+     "v": "v:きんちょう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "早口",
+     "r": "はやくち",
+     "v": "v:早口"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "くせ",
+     "v": "v:くせ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u62-16",
+   "jp": "ここではたらいた体験から、ホテルのせんもん学校をしぼうしました。",
+   "es": "Por mi vivencia trabajando acá, me postulé a una escuela de hotelería.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらいた",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "体験",
+     "r": "たいけん",
+     "v": "v:体験"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せんもん学校",
+     "r": "せんもんがっこう",
+     "v": "v:せんもん学校"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しぼう",
+     "v": "v:しぼう"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ここで",
+     "はたらいた体験から",
+     "ホテルのせんもん学校を",
+     "しぼうしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u62-17",
+   "jp": "今回は、ことばづかいにも、たいどにも気をつけます。",
+   "es": "Esta vez voy a cuidar también mi manera de hablar y mi actitud.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "今回",
+     "r": "こんかい",
+     "v": "v:今回"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ことばづかい",
+     "v": "v:ことばづかい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たいど",
+     "v": "v:たいど"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "気をつけます",
+     "r": "きをつけます",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u62-18",
+   "jp": "五時ですから、はやくねなさい。",
+   "es": "Son las cinco, así que acostate ya.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はやく",
+     "v": "v:はやい"
+    },
+    {
+     "t": "ね",
+     "v": "v:ねる"
+    },
+    {
+     "t": "なさい",
+     "g": "g:imperative"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:imperative"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La víspera",
+  "lines": [
+   {
+    "narr": "Mañana a las diez es la entrevista de Tao para la escuela de hotelería. Igual vino a su turno, con la libreta bajo el brazo: acá, dice, se calma más que en su cuarto."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-02"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-04"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-05"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-01"
+   },
+   {
+    "narr": "Ensayan. Vos hacés de entrevistador y le pedís el punto fuerte y el punto débil."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-14"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-15"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u62-12"
+   },
+   {
+    "narr": "Son las cinco y afuera ya clarea. Le decís, medio en broma, como quien manda a dormir a un chico, lo que hace falta."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u62-18"
+   },
+   {
+    "narr": "Tao se va con la libreta llena de frases. Al final queda una página en blanco."
+   }
+  ],
+  "recap": "La última vez, Tao te contó que eligió la noche porque paga más y junta para la escuela de hotelería, y te pidió una noche sola. La tuvo: vos en la trastienda sin salir, ella sola con la fila del primer tren. No te llamó ni una vez.",
+  "hook": "Tao se fue a dormir con la libreta llena y una sola página en blanco al final. Mañana a las diez, ¿qué le van a preguntar que no esté en ninguna de las otras?",
+  "questions": [
+   {
+    "q": "¿Cuántas veces le hicieron hacer la reverencia en la escuela?",
+    "options": [
+     "Diez veces",
+     "Cien veces",
+     "Mil veces"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuál es el punto débil de Tao?",
+    "options": [
+     "Se pone a hablar rápido cuando está nerviosa",
+     "Llega tarde a los turnos",
+     "No puede mirar a la gente a los ojos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dice el jugador a las cinco?",
+    "options": [
+     "Que ensaye otra vez",
+     "Que se acueste ya",
+     "Que se quede un rato más"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

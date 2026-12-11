@@ -1,0 +1,1519 @@
+{
+ "id": "u45",
+ "n": 45,
+ "level": "N4",
+ "title": "Perdón por la espera",
+ "theme": "Frases del mostrador: お〜ください, お〜します; 〜ておく; と (siempre que)",
+ "character": "c:tao",
+ "intro": "Tao ya no se asusta con la caja, pero hoy se traba la máquina de café justo antes del primer tren. Repasan las frases que se dicen cien veces por noche.",
+ "vocab": [
+  {
+   "id": "v:お待たせしました",
+   "jp": "お待たせしました",
+   "kana": "おまたせしました",
+   "es": [
+    "perdón por la espera"
+   ],
+   "pos": "exp",
+   "note": "se dice al terminar de hacer esperar al cliente; antes de la espera: お待ちください"
+  },
+  {
+   "id": "v:開く",
+   "jp": "開く",
+   "kana": "あく",
+   "es": [
+    "abrirse"
+   ],
+   "pos": "v5",
+   "note": "intransitivo; par de あける (u24)"
+  },
+  {
+   "id": "v:止まる",
+   "jp": "止まる",
+   "kana": "とまる",
+   "es": [
+    "detenerse",
+    "pararse (algo que se mueve)"
+   ],
+   "pos": "v5",
+   "note": "intransitivo; ≠ とまる (alojarse)"
+  },
+  {
+   "id": "v:止める",
+   "jp": "止める",
+   "kana": "とめる",
+   "es": [
+    "detener",
+    "parar (una máquina, un auto)"
+   ],
+   "pos": "v1",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:品物",
+   "jp": "品物",
+   "kana": "しなもの",
+   "es": [
+    "mercadería",
+    "artículo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:売る",
+   "jp": "売る",
+   "kana": "うる",
+   "es": [
+    "vender"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:用意",
+   "jp": "用意",
+   "kana": "ようい",
+   "es": [
+    "tener listo",
+    "preparación"
+   ],
+   "pos": "vs",
+   "note": "ようい する = tener listo; ご用意ください = \"tenga listo\""
+  },
+  {
+   "id": "v:引き出し",
+   "jp": "引き出し",
+   "kana": "ひきだし",
+   "es": [
+    "cajón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:入れる",
+   "jp": "入れる",
+   "kana": "いれる",
+   "es": [
+    "meter",
+    "poner (adentro)"
+   ],
+   "pos": "v1",
+   "note": "par de 入る"
+  },
+  {
+   "id": "v:ボタン",
+   "jp": "ボタン",
+   "kana": "ボタン",
+   "es": [
+    "botón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おす",
+   "jp": "おす",
+   "kana": "おす",
+   "es": [
+    "apretar",
+    "empujar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:レンジ",
+   "jp": "レンジ",
+   "kana": "レンジ",
+   "es": [
+    "microondas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きかい",
+   "jp": "きかい",
+   "kana": "きかい",
+   "es": [
+    "máquina"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こわれる",
+   "jp": "こわれる",
+   "kana": "こわれる",
+   "es": [
+    "romperse"
+   ],
+   "pos": "v1",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:こわす",
+   "jp": "こわす",
+   "kana": "こわす",
+   "es": [
+    "romper"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:なおる",
+   "jp": "なおる",
+   "kana": "なおる",
+   "es": [
+    "quedar arreglado"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:なおす",
+   "jp": "なおす",
+   "kana": "なおす",
+   "es": [
+    "arreglar",
+    "corregir"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:はこぶ",
+   "jp": "はこぶ",
+   "kana": "はこぶ",
+   "es": [
+    "llevar (cargando)",
+    "transportar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:はらう",
+   "jp": "はらう",
+   "kana": "はらう",
+   "es": [
+    "pagar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:りょうしゅうしょ",
+   "jp": "りょうしゅうしょ",
+   "kana": "りょうしゅうしょ",
+   "es": [
+    "factura (recibo formal)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:わりばし",
+   "jp": "わりばし",
+   "kana": "わりばし",
+   "es": [
+    "palitos descartables"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:わりびき",
+   "jp": "わりびき",
+   "kana": "わりびき",
+   "es": [
+    "descuento"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ポイントカード",
+   "jp": "ポイントカード",
+   "kana": "ポイントカード",
+   "es": [
+    "tarjeta de puntos"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しょうしょう",
+   "jp": "しょうしょう",
+   "kana": "しょうしょう",
+   "es": [
+    "un momento (muy cortés)"
+   ],
+   "pos": "adv",
+   "note": "más formal que ちょっと; solo se usa con el cliente: しょうしょう お待ちください"
+  },
+  {
+   "id": "v:かしこまりました",
+   "jp": "かしこまりました",
+   "kana": "かしこまりました",
+   "es": [
+    "entendido (al cliente)"
+   ],
+   "pos": "exp",
+   "note": "respuesta del que atiende a un pedido del cliente; no se usa entre amigos"
+  },
+  {
+   "id": "v:おそれいります",
+   "jp": "おそれいります",
+   "kana": "おそれいります",
+   "es": [
+    "disculpe (muy cortés)"
+   ],
+   "pos": "exp",
+   "note": "se usa antes de pedir algo o al agradecer con humildad; más fino que すみません"
+  },
+  {
+   "id": "v:大体",
+   "jp": "大体",
+   "kana": "だいたい",
+   "es": [
+    "más o menos",
+    "casi siempre"
+   ],
+   "pos": "adv",
+   "note": "acá \"casi siempre\" (hábito); con cantidades significa \"más o menos\""
+  },
+  {
+   "id": "v:けいさん",
+   "jp": "けいさん",
+   "kana": "けいさん",
+   "es": [
+    "cálculo",
+    "hacer la cuenta"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:まず",
+   "jp": "まず",
+   "kana": "まず",
+   "es": [
+    "primero (antes que nada)"
+   ],
+   "pos": "adv"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:待",
+   "ch": "待",
+   "es": [
+    "esperar"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "un paso en el camino"
+    },
+    {
+     "p": "寺",
+     "es": "templo"
+    }
+   ],
+   "mn": "Das un paso por el camino (彳) hasta el templo (寺) y ahí te quedás esperando a que abran. El cliente que espera es el que oye お待たせしました.",
+   "words": [
+    "v:お待たせしました"
+   ],
+   "confuse": [
+    "j:持",
+    "j:特"
+   ]
+  },
+  {
+   "id": "j:開",
+   "ch": "開",
+   "es": [
+    "abrir",
+    "abrirse"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "あ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "portón de dos hojas"
+    },
+    {
+     "p": "开",
+     "es": "el travesaño que levantan dos manos"
+    }
+   ],
+   "mn": "Dentro del portón (門) hay un travesaño que dos manos levantan para dejarlo libre: el portón se abre. Es el あく de la puerta que se abre sola.",
+   "words": [
+    "v:開く"
+   ],
+   "confuse": [
+    "j:閉",
+    "j:間"
+   ]
+  },
+  {
+   "id": "j:止",
+   "ch": "止",
+   "es": [
+    "detener",
+    "parar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "と"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "止",
+     "es": "una huella de pie plantada en el suelo"
+    }
+   ],
+   "mn": "Una huella de pie bien plantada en el suelo: el pie que frena y se queda quieto. Con una máquina o un auto se lee と: とまる, とめる.",
+   "words": [
+    "v:止まる",
+    "v:止める"
+   ],
+   "confuse": [
+    "j:正",
+    "j:上"
+   ]
+  },
+  {
+   "id": "j:品",
+   "ch": "品",
+   "es": [
+    "artículo",
+    "mercadería"
+   ],
+   "on": [
+    "ヒン"
+   ],
+   "kun": [
+    "しな"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "品",
+     "es": "tres cajas (口): una arriba y dos abajo, lado a lado"
+    }
+   ],
+   "mn": "Tres cajas (口) apiladas en el estante, una arriba y dos abajo: la mercadería de la góndola. En 品物 se lee しな.",
+   "words": [
+    "v:品物"
+   ]
+  },
+  {
+   "id": "j:売",
+   "ch": "売",
+   "es": [
+    "vender"
+   ],
+   "on": [
+    "バイ"
+   ],
+   "kun": [
+    "う"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "士",
+     "es": "un vendedor de pie"
+    },
+    {
+     "p": "冖",
+     "es": "un toldo"
+    },
+    {
+     "p": "儿",
+     "es": "dos piernas que van y vienen"
+    }
+   ],
+   "mn": "Un vendedor (士) bajo un toldo (冖) y dos piernas (儿) de clientes que van y vienen: el puesto donde se vende. 売る es vender.",
+   "words": [
+    "v:売る"
+   ],
+   "confuse": [
+    "j:読"
+   ]
+  },
+  {
+   "id": "j:用",
+   "ch": "用",
+   "es": [
+    "uso",
+    "asunto"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "用",
+     "es": "un cajón con divisiones"
+    }
+   ],
+   "mn": "Un cajón con divisiones, donde cada cosa tiene su lugar para cuando la necesitás: el uso, el asunto. En 用意 se lee ヨウ (よう).",
+   "words": [
+    "v:用意"
+   ],
+   "confuse": [
+    "j:月"
+   ]
+  },
+  {
+   "id": "j:意",
+   "ch": "意",
+   "es": [
+    "intención",
+    "sentido"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "音",
+     "es": "sonido, voz"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "La voz (音) que sale del corazón (心): lo que uno quiere decir, la intención. 用意 es tener todo listo con intención, de antemano.",
+   "words": [
+    "v:用意"
+   ],
+   "confuse": [
+    "j:音"
+   ]
+  },
+  {
+   "id": "j:引",
+   "ch": "引",
+   "es": [
+    "tirar (de algo)"
+   ],
+   "on": [
+    "イン"
+   ],
+   "kun": [
+    "ひ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "弓",
+     "es": "arco"
+    },
+    {
+     "p": "丨",
+     "es": "la cuerda que se tira"
+    }
+   ],
+   "mn": "Un arco (弓) con la cuerda (丨) tirada hacia atrás: tirar de algo hacia vos. 引き出し es el cajón que tirás para sacarlo.",
+   "words": [
+    "v:引き出し"
+   ],
+   "confuse": [
+    "j:弓"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:o-stem-kudasai",
+   "title": "お〜ください — pedido muy cortés al cliente",
+   "pattern": "お[raíz]ください／ご[sust]ください",
+   "explain": "お〜ください es el \"por favor\" del mostrador, mucho más fino que 〜てください: con un verbo japonés tomás la raíz del ます (待ちます → お待ちください) y con una palabra de origen chino ponés ご (ご用意ください). Lo decís al cliente, nunca a un amigo ni a un compañero. El error típico es hacer la forma て (✗ お待って ください) o ponerlo en todos los verbos: hay verbos que tienen su propia forma especial, así que aprendé primero los que escuchás todos los días.",
+   "contrast": "〜てください (u24) es el pedido de todos los días; お〜ください suena a mostrador y se reserva para quien está del otro lado."
+  },
+  {
+   "id": "g:o-shimasu",
+   "title": "お〜します — ofrecerse (forma humilde)",
+   "pattern": "お[raíz]します",
+   "explain": "Con お〜します te ofrecés a hacer algo por el otro y, al mismo tiempo, te hacés chiquito: お持ちします, お入れしますか. Tomás la raíz del ます, le ponés お adelante y cerrás con します. Solo sirve para lo que hacés vos por el cliente; el error típico es usarlo para lo que hace la otra persona (✗ お客さんが お入れします).",
+   "contrast": "〜ましょうか (u21) también ofrece ayuda, pero entre iguales; お〜しますか es la versión de mostrador. Y la pareja es clara: lo que hace el cliente va con お〜ください, lo que hacés vos va con お〜します."
+  },
+  {
+   "id": "g:te-oku",
+   "title": "〜ておく — dejar hecho de antemano",
+   "pattern": "[verbo て] おきます",
+   "explain": "〜ておく se pega a la forma て y significa hacer algo ahora para que quede listo para después: ふくろを 用意して おきます = \"dejo las bolsas listas\". Pensalo como \"dejar hecho\" antes de que llegue el momento. El error típico es usarlo para una acción cualquiera, sin ese \"para más tarde\": si solo preparás algo y ya está, alcanza con 用意します.",
+   "contrast": "用意します es preparar sin más; 用意しておきます pone el acento en que lo hacés antes, para que después esté listo."
+  },
+  {
+   "id": "g:conditional-to",
+   "title": "〜と — siempre que…, y entonces (consecuencia automática)",
+   "pattern": "[verbo dic.] と、…",
+   "explain": "La forma de diccionario + と cuenta algo que pasa siempre o automáticamente: この ボタンを おすと、止まります = \"si apretás este botón, se detiene\". Sirve para máquinas, hábitos y hechos de todos los días. Lo que viene después no puede ser un pedido ni una intención: ✗ 着くと 電話して ください (ahí va 〜たら).",
+   "contrast": "〜たら (u43) sirve para una vez concreta y admite pedidos o planes; 〜と es la consecuencia que siempre se repite."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u45-01",
+   "jp": "かしこまりました。しょうしょうお待ちください。",
+   "es": "Entendido. Un momento, por favor.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "かしこまりました",
+     "v": "v:かしこまりました"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "しょうしょう",
+     "v": "v:しょうしょう"
+    },
+    {
+     "t": "お待ち",
+     "r": "おまち",
+     "v": "v:まつ",
+     "g": "g:o-stem-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-stem-kudasai"
+   ]
+  },
+  {
+   "id": "s:u45-02",
+   "jp": "お待たせしました。",
+   "es": "Perdón por la espera.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "お待たせしました",
+     "r": "おまたせしました",
+     "v": "v:お待たせしました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u45-03",
+   "jp": "ポイントカードをご用意ください。",
+   "es": "Tenga lista su tarjeta de puntos, por favor.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ポイントカード",
+     "v": "v:ポイントカード"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ご用意",
+     "r": "ごようい",
+     "v": "v:用意",
+     "g": "g:o-stem-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-stem-kudasai"
+   ]
+  },
+  {
+   "id": "s:u45-04",
+   "jp": "お金をこちらにお入れください。",
+   "es": "Por favor, ponga el dinero acá.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "お入れ",
+     "r": "おいれ",
+     "v": "v:入れる",
+     "g": "g:o-stem-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-stem-kudasai"
+   ]
+  },
+  {
+   "id": "s:u45-05",
+   "jp": "おそれいります、もう少しお待ちください。",
+   "es": "Disculpe, espere un poquito más, por favor.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おそれいります",
+     "v": "v:おそれいります"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "お待ち",
+     "r": "おまち",
+     "v": "v:まつ",
+     "g": "g:o-stem-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-stem-kudasai"
+   ]
+  },
+  {
+   "id": "s:u45-06",
+   "jp": "ふくろにわりばしもお入れしますか。",
+   "es": "¿Le pongo también los palitos descartables en la bolsa?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "わりばし",
+     "v": "v:わりばし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "お入れ",
+     "r": "おいれ",
+     "v": "v:入れる",
+     "g": "g:o-shimasu"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-shimasu"
+   ],
+   "build": {
+    "chunks": [
+     "ふくろに",
+     "わりばしも",
+     "お入れしますか"
+    ],
+    "alts": [
+     [
+      "わりばしも",
+      "ふくろに",
+      "お入れしますか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u45-07",
+   "jp": "おつりをおかえしします。",
+   "es": "Le devuelvo el vuelto.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おかえし",
+     "v": "v:かえす",
+     "g": "g:o-shimasu"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-shimasu"
+   ]
+  },
+  {
+   "id": "s:u45-08",
+   "jp": "ふくろがおもいので、おてつだいします。",
+   "es": "La bolsa pesa, así que le doy una mano.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おてつだい",
+     "v": "v:てつだう",
+     "g": "g:o-shimasu"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-shimasu"
+   ]
+  },
+  {
+   "id": "s:u45-09",
+   "jp": "りょうしゅうしょをおわたしします。",
+   "es": "Le entrego la factura.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "りょうしゅうしょ",
+     "v": "v:りょうしゅうしょ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おわたし",
+     "v": "v:わたす",
+     "g": "g:o-shimasu"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-shimasu"
+   ]
+  },
+  {
+   "id": "s:u45-10",
+   "jp": "電車が来る前に、ふくろを用意しておいてください。",
+   "es": "Antes de que llegue el tren, dejá listas las bolsas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "用意",
+     "r": "ようい",
+     "v": "v:用意"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "おいて",
+     "v": "v:おく",
+     "g": "g:te-oku"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-oku"
+   ],
+   "build": {
+    "chunks": [
+     "電車が",
+     "来る前に",
+     "ふくろを",
+     "用意して",
+     "おいてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u45-11",
+   "jp": "新しい品物をたなにはこんでおいてください。",
+   "es": "Llevá la mercadería nueva a los estantes de antemano.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "品物",
+     "r": "しなもの",
+     "v": "v:品物"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "はこんで",
+     "v": "v:はこぶ"
+    },
+    {
+     "t": "おいて",
+     "v": "v:おく",
+     "g": "g:te-oku"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-oku"
+   ]
+  },
+  {
+   "id": "s:u45-12",
+   "jp": "はい、ふくろは引き出しに入れておきます。",
+   "es": "Sí, dejo las bolsas guardadas en el cajón.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "引き出し",
+     "r": "ひきだし",
+     "v": "v:引き出し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入れて",
+     "r": "いれて",
+     "v": "v:入れる"
+    },
+    {
+     "t": "おきます",
+     "v": "v:おく",
+     "g": "g:te-oku"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-oku"
+   ],
+   "build": {
+    "chunks": [
+     "はい",
+     "ふくろは",
+     "引き出しに",
+     "入れて",
+     "おきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u45-13",
+   "jp": "けいさんのまちがいを、なおしておきます。",
+   "es": "Dejo corregido el error de la cuenta.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "けいさん",
+     "v": "v:けいさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "まちがい",
+     "v": "v:まちがい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なおして",
+     "v": "v:なおす"
+    },
+    {
+     "t": "おきます",
+     "v": "v:おく",
+     "g": "g:te-oku"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-oku"
+   ]
+  },
+  {
+   "id": "s:u45-14",
+   "jp": "まず、このボタンをおすと、きかいが止まります。",
+   "es": "Primero: si apretás este botón, la máquina se detiene.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まず",
+     "v": "v:まず"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ボタン",
+     "v": "v:ボタン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おす",
+     "v": "v:おす"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:conditional-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きかい",
+     "v": "v:きかい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "止まります",
+     "r": "とまります",
+     "v": "v:止まる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-to"
+   ],
+   "build": {
+    "chunks": [
+     "まず",
+     "このボタンを",
+     "おすと",
+     "きかいが",
+     "止まります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u45-15",
+   "jp": "このボタンをおすと、レンジのドアが開きます。",
+   "es": "Si apretás este botón, se abre la puerta del microondas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ボタン",
+     "v": "v:ボタン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おす",
+     "v": "v:おす"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:conditional-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レンジ",
+     "v": "v:レンジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "開きます",
+     "r": "あきます",
+     "v": "v:開く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-to"
+   ]
+  },
+  {
+   "id": "s:u45-16",
+   "jp": "お金をはらうと、レシートが出ます。",
+   "es": "Cuando se paga, sale el ticket.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はらう",
+     "v": "v:はらう"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:conditional-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レシート",
+     "v": "v:レシート"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出ます",
+     "r": "でます",
+     "v": "v:出る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-to"
+   ]
+  },
+  {
+   "id": "s:u45-17",
+   "jp": "大体よるおそくなると、おべんとうをわりびきで売ります。",
+   "es": "Por lo general, cuando se hace tarde de noche, vendemos las viandas con descuento.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "大体",
+     "r": "だいたい",
+     "v": "v:大体"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "おそく",
+     "v": "v:おそい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:conditional-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わりびき",
+     "v": "v:わりびき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "売ります",
+     "r": "うります",
+     "v": "v:売る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-to"
+   ],
+   "build": {
+    "chunks": [
+     "大体",
+     "よるおそくなると",
+     "おべんとうを",
+     "わりびきで",
+     "売ります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u45-18",
+   "jp": "すみません、きかいがこわれて、あわてて止めました。",
+   "es": "Perdón, la máquina se rompió y, del apuro, la paré.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きかい",
+     "v": "v:きかい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こわれて",
+     "v": "v:こわれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あわてて",
+     "v": "v:あわてる"
+    },
+    {
+     "t": "止めました",
+     "r": "とめました",
+     "v": "v:止める"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Perdón por la espera",
+  "lines": [
+   {
+    "narr": "Casi las cinco de la mañana, la hora más tranquila antes del primer tren. Tao atiende sola el mostrador y vos acomodás el estante de al lado. Una clienta pide un café de la máquina."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u45-01"
+   },
+   {
+    "narr": "La máquina tose, suelta vapor y se queda trabada a la mitad del vaso. Tao se sobresalta, busca el enchufe y la apaga del todo."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u45-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u45-14"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u45-05"
+   },
+   {
+    "narr": "Apretás el botón, la máquina se calma, la volvés a prender y el café empieza a caer otra vez. Tao lo lleva con las dos manos."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u45-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u45-10"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u45-12"
+   },
+   {
+    "narr": "Con la tienda en calma, Tao abre su libreta para anotar lo que pasó. Entre las frases de konbini, en una página de atrás, hay una que ningún konbini usa; ella la tapa con la mano antes de que llegues a leerla."
+   }
+  ],
+  "recap": "En su primera noche, Tao anotó todo en su libreta, le diste consejos y le dijiste que, cuando un cliente habla rápido, no hace falta entender todo: alcanza con preguntar con calma.",
+  "hook": "En una página de atrás de la libreta, entre «Perdón por la espera» y «Le devuelvo el vuelto», hay una frase que ningún konbini usa, y Tao la tapó con la mano. ¿Qué dice, y para qué la está practicando?",
+  "questions": [
+   {
+    "q": "¿Qué hace Tao cuando la máquina se traba?",
+    "options": [
+     "La apaga del todo, del apuro",
+     "Te llama a vos",
+     "Sigue sirviendo café"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le enseñás a Tao sobre el botón?",
+    "options": [
+     "Que no hay que tocarlo",
+     "Que si lo apretás la máquina se detiene",
+     "Que abre la puerta del microondas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pedís a Tao antes de que llegue el tren?",
+    "options": [
+     "Que deje listas las bolsas",
+     "Que limpie la máquina",
+     "Que cuente el dinero"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

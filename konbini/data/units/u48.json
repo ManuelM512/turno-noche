@@ -1,0 +1,1714 @@
+{
+ "id": "u48",
+ "n": 48,
+ "level": "N4",
+ "title": "Entre todos",
+ "theme": "Favores: 〜てあげる, 〜てくれる, 〜てもらう",
+ "character": "c:ken",
+ "intro": "Ken trae una casita de cartón pintada a mano para mostrártela. Quiere que sepas quién hizo cada parte.",
+ "vocab": [
+  {
+   "id": "v:子犬",
+   "jp": "子犬",
+   "kana": "こいぬ",
+   "es": [
+    "cachorro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:小鳥",
+   "jp": "小鳥",
+   "kana": "ことり",
+   "es": [
+    "pajarito"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:お兄ちゃん",
+   "jp": "お兄ちゃん",
+   "kana": "おにいちゃん",
+   "es": [
+    "hermano mayor (cariñoso)"
+   ],
+   "pos": "n",
+   "note": "también para un chico mayor cercano; no se lo digas a un cliente: es cariñoso, de familia"
+  },
+  {
+   "id": "v:お姉ちゃん",
+   "jp": "お姉ちゃん",
+   "kana": "おねえちゃん",
+   "es": [
+    "hermana mayor (cariñoso)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:弟さん",
+   "jp": "弟さん",
+   "kana": "おとうとさん",
+   "es": [
+    "hermano menor (de otro)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:妹さん",
+   "jp": "妹さん",
+   "kana": "いもうとさん",
+   "es": [
+    "hermana menor (de otro)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:親",
+   "jp": "親",
+   "kana": "おや",
+   "es": [
+    "padre o madre",
+    "los padres"
+   ],
+   "pos": "n",
+   "note": "los padres de alguien; también cada uno de los dos"
+  },
+  {
+   "id": "v:もうふ",
+   "jp": "もうふ",
+   "kana": "もうふ",
+   "es": [
+    "frazada"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ダンボール",
+   "jp": "ダンボール",
+   "kana": "ダンボール",
+   "es": [
+    "cartón",
+    "caja de cartón"
+   ],
+   "pos": "n",
+   "note": "la caja o el cartón corrugado de embalar"
+  },
+  {
+   "id": "v:くばる",
+   "jp": "くばる",
+   "kana": "くばる",
+   "es": [
+    "repartir"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:かざる",
+   "jp": "かざる",
+   "kana": "かざる",
+   "es": [
+    "decorar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:えらい",
+   "jp": "えらい",
+   "kana": "えらい",
+   "es": [
+    "admirable (¡qué bien!)"
+   ],
+   "pos": "adj-i",
+   "note": "se le dice a quien hizo algo bien (a un chico, por ejemplo); no se usa hacia un superior"
+  },
+  {
+   "id": "v:なでる",
+   "jp": "なでる",
+   "kana": "なでる",
+   "es": [
+    "acariciar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:だく",
+   "jp": "だく",
+   "kana": "だく",
+   "es": [
+    "alzar en brazos",
+    "abrazar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:ひろう",
+   "jp": "ひろう",
+   "kana": "ひろう",
+   "es": [
+    "levantar (del suelo)",
+    "encontrarse (algo)"
+   ],
+   "pos": "v5",
+   "note": "levantar del suelo; también encontrar algo tirado"
+  },
+  {
+   "id": "v:すてる",
+   "jp": "すてる",
+   "kana": "すてる",
+   "es": [
+    "tirar (a la basura)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ごみ",
+   "jp": "ごみ",
+   "kana": "ごみ",
+   "es": [
+    "basura"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:そだてる",
+   "jp": "そだてる",
+   "kana": "そだてる",
+   "es": [
+    "criar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:やくそく",
+   "jp": "やくそく",
+   "kana": "やくそく",
+   "es": [
+    "promesa",
+    "prometer"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:まもる",
+   "jp": "まもる",
+   "kana": "まもる",
+   "es": [
+    "cumplir (una promesa)",
+    "proteger"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:るす",
+   "jp": "るす",
+   "kana": "るす",
+   "es": [
+    "ausencia (no estar en casa)"
+   ],
+   "pos": "n",
+   "note": "お母さんが るすです = mamá no está en casa"
+  },
+  {
+   "id": "v:るすばん",
+   "jp": "るすばん",
+   "kana": "るすばん",
+   "es": [
+    "quedarse cuidando la casa"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:おこる",
+   "jp": "おこる",
+   "kana": "おこる",
+   "es": [
+    "enojarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:あやまる",
+   "jp": "あやまる",
+   "kana": "あやまる",
+   "es": [
+    "pedir perdón"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:なかなおり",
+   "jp": "なかなおり",
+   "kana": "なかなおり",
+   "es": [
+    "reconciliarse"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:かわりに",
+   "jp": "かわりに",
+   "kana": "かわりに",
+   "es": [
+    "en lugar de",
+    "a cambio"
+   ],
+   "pos": "adv",
+   "note": "じぶんが 〜た かわりに、…: \"yo hice esto y, a cambio, aquello\""
+  },
+  {
+   "id": "v:たまに",
+   "jp": "たまに",
+   "kana": "たまに",
+   "es": [
+    "de vez en cuando"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:いっしょうけんめい",
+   "jp": "いっしょうけんめい",
+   "kana": "いっしょうけんめい",
+   "es": [
+    "con todas las fuerzas"
+   ],
+   "pos": "adv",
+   "note": "con todo el esfuerzo; va antes del verbo"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:犬",
+   "ch": "犬",
+   "es": [
+    "perro"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "いぬ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "犬",
+     "es": "un cuerpo grande (大) con una orejita parada: el puntito arriba a la derecha"
+    }
+   ],
+   "mn": "Es un 大 (grande) con una orejita que se le para arriba a la derecha: un perro atento. Ojo con 大 y 太: el perro es el que tiene el puntito en la oreja, arriba a la derecha.",
+   "words": [
+    "v:子犬"
+   ],
+   "confuse": [
+    "j:大",
+    "j:太"
+   ]
+  },
+  {
+   "id": "j:鳥",
+   "ch": "鳥",
+   "es": [
+    "pájaro",
+    "ave"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "とり"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "鳥",
+     "es": "un pájaro de perfil: la cabeza con el ojo arriba, el cuerpo en el medio y, abajo, las puntitas de las patas"
+    }
+   ],
+   "mn": "Mirá al pájaro de perfil: arriba la cabeza con su ojito, en el medio el cuerpo, y abajo los cuatro puntitos de las patitas posadas en una rama.",
+   "words": [
+    "v:小鳥"
+   ],
+   "confuse": [
+    "j:島",
+    "j:馬"
+   ]
+  },
+  {
+   "id": "j:兄",
+   "ch": "兄",
+   "es": [
+    "hermano mayor"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "あに"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "口",
+     "es": "la boca que da las órdenes"
+    },
+    {
+     "p": "儿",
+     "es": "las piernas firmes"
+    }
+   ],
+   "mn": "Una boca (口) grande arriba y dos piernas fuertes (儿) abajo: el hermano mayor es el que habla primero y va adelante. No lo confundas con 見: ahí arriba hay un ojo (目), no una boca.",
+   "words": [
+    "v:お兄ちゃん"
+   ],
+   "confuse": [
+    "j:見",
+    "j:元"
+   ]
+  },
+  {
+   "id": "j:弟",
+   "ch": "弟",
+   "es": [
+    "hermano menor"
+   ],
+   "on": [
+    "ダイ"
+   ],
+   "kun": [
+    "おとうと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "弟",
+     "es": "una correa que se va enrollando, vuelta tras vuelta, alrededor de un palo"
+    }
+   ],
+   "mn": "Imaginá una correa enrollada vuelta tras vuelta en un palo: cada vuelta viene después de la anterior, igual que el hermano menor viene después del mayor.",
+   "words": [
+    "v:弟さん"
+   ],
+   "confuse": [
+    "j:第"
+   ]
+  },
+  {
+   "id": "j:姉",
+   "ch": "姉",
+   "es": [
+    "hermana mayor"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "あね"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "mujer"
+    },
+    {
+     "p": "市",
+     "es": "mercado"
+    }
+   ],
+   "mn": "Una mujer (女) que ya va sola al mercado (市): la hermana mayor que hace las compras de la casa. El 市 (し) te da la lectura シ.",
+   "words": [
+    "v:お姉ちゃん"
+   ],
+   "confuse": [
+    "j:妹"
+   ]
+  },
+  {
+   "id": "j:妹",
+   "ch": "妹",
+   "es": [
+    "hermana menor"
+   ],
+   "on": [
+    "マイ"
+   ],
+   "kun": [
+    "いもうと"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "mujer"
+    },
+    {
+     "p": "未",
+     "es": "todavía no"
+    }
+   ],
+   "mn": "Una mujer (女) que todavía no (未) creció: la hermana menor. Fijate que 未 tiene el palito de arriba más corto que el de abajo.",
+   "words": [
+    "v:妹さん"
+   ],
+   "confuse": [
+    "j:姉",
+    "j:味"
+   ]
+  },
+  {
+   "id": "j:親",
+   "ch": "親",
+   "es": [
+    "padre o madre",
+    "padres"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "おや"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "親",
+     "es": "a la izquierda 立 (de pie) sobre 木 (árbol); a la derecha 見 (mirar)"
+    }
+   ],
+   "mn": "Los padres se paran (立) junto a un árbol (木) y te miran (見) crecer. Se parece a 新, que tiene el mismo 立 y 木 a la izquierda pero un hacha (斤) a la derecha.",
+   "words": [
+    "v:親"
+   ],
+   "confuse": [
+    "j:新"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-ageru",
+   "title": "〜てあげる — hacer algo por otro",
+   "pattern": "[persona] に [verbo て] あげます",
+   "explain": "〜てあげる es \"hacer algo por otra persona\": ねこの なで方を おしえて あげた = le enseñé (por ella) cómo acariciar al gato. Quien hace es \"yo\" o alguien de mi lado, y quien se beneficia va con に. Ojo: hacia alguien mayor o un cliente suena a que le hacés un favor desde arriba; en la tienda decimos お持ちします, nunca 持って あげます. El error típico es usarlo con cualquiera, como si fuera un simple \"dar\".",
+   "contrast": "あげる solo es dar una cosa (本を あげる); 〜てあげる es dar una acción (本を よんで あげる)."
+  },
+  {
+   "id": "g:te-kureru",
+   "title": "〜てくれる — alguien hace algo por mí (o los míos)",
+   "pattern": "[persona] が [verbo て] くれます",
+   "explain": "〜てくれる es \"alguien hace algo por mí (o por los míos)\", y quien lo hace va con が. Trae agradecimiento: 母が つくりました es un dato frío, mientras que 母が つくって くれました dice \"y se lo agradezco\". El error típico es usar あげる cuando el favor me lo hacen a mí: 母が つくって あげた sonaría a que mamá se lo hizo a otro.",
+   "contrast": "くれる lo hace el otro hacia mí; あげる lo hago yo (o alguien de mi lado) hacia el otro. Mirá la dirección del favor, no el verbo."
+  },
+  {
+   "id": "g:te-morau",
+   "title": "〜てもらう — conseguir que alguien haga algo por mí",
+   "pattern": "[persona] に [verbo て] もらいます",
+   "explain": "〜てもらう es \"conseguir que alguien haga algo por mí\", y quien lo hace va con に, no con が. Es el mismo favor que くれる pero contado desde mí, el que lo recibe: 母が つくって くれた = 母に つくって もらった. Muchas veces implica que lo pediste o que lo recibiste con gusto. El error típico es poner が en lugar de に.",
+   "contrast": "つくって くれた pone el foco en lo que hizo ella (が); つくって もらった lo pone en mí (に). Son dos maneras de contar lo mismo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u48-01",
+   "jp": "ケンくんがぜんぶつくったんですか。",
+   "es": "¿La hiciste toda vos, Ken?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "つくった",
+     "v": "v:つくる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ケンくんが",
+     "ぜんぶ",
+     "つくったんですか"
+    ],
+    "alts": [
+     [
+      "ぜんぶ",
+      "ケンくんが",
+      "つくったんですか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u48-02",
+   "jp": "ううん、お母さんがダンボールでつくってくれた。",
+   "es": "No, me la hizo mamá con cartón.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ううん",
+     "v": "v:ううん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ダンボール",
+     "v": "v:ダンボール"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つくって",
+     "v": "v:つくる"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる",
+     "g": "g:te-kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kureru"
+   ]
+  },
+  {
+   "id": "s:u48-03",
+   "jp": "さとうさんには何をしてもらいましたか。",
+   "es": "¿Y qué hizo Satō-san por vos?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう",
+     "g": "g:te-morau"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-morau"
+   ],
+   "build": {
+    "chunks": [
+     "さとうさんには",
+     "何を",
+     "して",
+     "もらいましたか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-04",
+   "jp": "さとうさんが古いもうふをもって来てくれた。",
+   "es": "Satō-san me trajo una frazada vieja.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "もうふ",
+     "v": "v:もうふ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる",
+     "g": "g:te-kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kureru"
+   ]
+  },
+  {
+   "id": "s:u48-05",
+   "jp": "もうふはさとうさんにあらってもらったから、いいにおいがする。",
+   "es": "Satō-san me lavó la frazada, por eso huele bien.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "もうふ",
+     "v": "v:もうふ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あらって",
+     "v": "v:あらう"
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう",
+     "g": "g:te-morau"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "におい",
+     "v": "v:におい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-morau"
+   ]
+  },
+  {
+   "id": "s:u48-06",
+   "jp": "小鳥のしゃしんをかざったら、お母さんにほめてもらった。",
+   "es": "Cuando puse de adorno fotos de pajaritos, mamá me elogió.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "小鳥",
+     "r": "ことり",
+     "v": "v:小鳥"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かざったら",
+     "v": "v:かざる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ほめて",
+     "v": "v:ほめる"
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう",
+     "g": "g:te-morau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-morau"
+   ],
+   "build": {
+    "chunks": [
+     "小鳥のしゃしんを",
+     "かざったら",
+     "お母さんに",
+     "ほめてもらった"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-07",
+   "jp": "お母さんにてつだってもらったかわりに、ごみをひろってすてる。",
+   "es": "Mamá me ayudó y, a cambio, yo recojo la basura y la tiro.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "てつだって",
+     "v": "v:てつだう"
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう",
+     "g": "g:te-morau"
+    },
+    {
+     "t": "かわりに",
+     "v": "v:かわりに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ごみ",
+     "v": "v:ごみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ひろって",
+     "v": "v:ひろう"
+    },
+    {
+     "t": "すてる",
+     "v": "v:すてる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-morau"
+   ],
+   "build": {
+    "chunks": [
+     "お母さんに",
+     "てつだってもらった",
+     "かわりに",
+     "ごみを",
+     "ひろってすてる"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-08",
+   "jp": "となりの女の子にいっしょうけんめいねこのなで方をおしえてあげた。",
+   "es": "Le enseñé con todas mis fuerzas a la nena de al lado cómo acariciar al gato.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "となり",
+     "v": "v:となり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いっしょうけんめい",
+     "v": "v:いっしょうけんめい"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "なで",
+     "v": "v:なでる"
+    },
+    {
+     "t": "方",
+     "r": "かた"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "あげた",
+     "v": "v:あげる",
+     "g": "g:te-ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-ageru"
+   ],
+   "build": {
+    "chunks": [
+     "となりの女の子に",
+     "いっしょうけんめい",
+     "ねこのなで方を",
+     "おしえてあげた"
+    ],
+    "alts": [
+     [
+      "いっしょうけんめい",
+      "となりの女の子に",
+      "ねこのなで方を",
+      "おしえてあげた"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u48-09",
+   "jp": "ケンくんはえらいですね。",
+   "es": "¡Qué bien, Ken!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "えらい",
+     "v": "v:えらい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u48-10",
+   "jp": "その女の子はケンくんの妹さんですか。",
+   "es": "Esa nena, ¿es tu hermana menor, Ken?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "妹さん",
+     "r": "いもうとさん",
+     "v": "v:妹さん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u48-11",
+   "jp": "ううん、あの女の子はぼくをお兄ちゃんとよぶから、なんでもおしえてあげる。",
+   "es": "No, como esa nena me llama \"hermano mayor\", le enseño lo que sea.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ううん",
+     "v": "v:ううん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "お兄ちゃん",
+     "r": "おにいちゃん",
+     "v": "v:お兄ちゃん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "よぶ",
+     "v": "v:よぶ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なんでも",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "あげる",
+     "v": "v:あげる",
+     "g": "g:te-ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-ageru"
+   ]
+  },
+  {
+   "id": "s:u48-12",
+   "jp": "その女の子の弟さんにも、なで方をおしえてあげましたか。",
+   "es": "¿Y a su hermanito también le enseñaste a acariciar al gato?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "弟さん",
+     "r": "おとうとさん",
+     "v": "v:弟さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なで",
+     "v": "v:なでる"
+    },
+    {
+     "t": "方",
+     "r": "かた"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "あげました",
+     "v": "v:あげる",
+     "g": "g:te-ageru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-ageru"
+   ]
+  },
+  {
+   "id": "s:u48-13",
+   "jp": "ううん、まだ小さいから、お姉ちゃんがだいて来るよ。",
+   "es": "No, todavía es chiquito: su hermana mayor lo trae alzado.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ううん",
+     "v": "v:ううん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お姉ちゃん",
+     "r": "おねえちゃん",
+     "v": "v:お姉ちゃん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だいて",
+     "v": "v:だく"
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ううん",
+     "まだ小さいから",
+     "お姉ちゃんが",
+     "だいて来るよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-14",
+   "jp": "あの女の子の親はたまにるすだから、ぼくがあそんであげる。",
+   "es": "Los padres de esa nena a veces no están en casa, así que juego con ella.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たまに",
+     "v": "v:たまに"
+    },
+    {
+     "t": "るす",
+     "v": "v:るす"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あそんで",
+     "v": "v:あそぶ"
+    },
+    {
+     "t": "あげる",
+     "v": "v:あげる",
+     "g": "g:te-ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-ageru"
+   ],
+   "build": {
+    "chunks": [
+     "あの女の子の親は",
+     "たまに",
+     "るすだから",
+     "ぼくが",
+     "あそんであげる"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-15",
+   "jp": "きのう、店長がみんなにおかしをくばってくれた。",
+   "es": "Ayer Mori nos repartió golosinas a todos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くばって",
+     "v": "v:くばる"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる",
+     "g": "g:te-kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kureru"
+   ]
+  },
+  {
+   "id": "s:u48-16",
+   "jp": "あの女の子はおこったけど、ぼくがあやまったら、なかなおりしてくれた。",
+   "es": "Esa nena se enojó, pero cuando le pedí perdón, se reconcilió conmigo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おこった",
+     "v": "v:おこる"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あやまったら",
+     "v": "v:あやまる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なかなおり",
+     "v": "v:なかなおり"
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる",
+     "g": "g:te-kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kureru"
+   ]
+  },
+  {
+   "id": "s:u48-17",
+   "jp": "ねこをそだてるやくそくはちゃんとまもるよ。",
+   "es": "La promesa de criar al gato la cumplo como corresponde.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "そだてる",
+     "v": "v:そだてる"
+    },
+    {
+     "t": "やくそく",
+     "v": "v:やくそく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "まもる",
+     "v": "v:まもる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ねこをそだてる",
+     "やくそくは",
+     "ちゃんと",
+     "まもるよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u48-18",
+   "jp": "ごはんを少なくしたけど、ねこはまたたくさん食べる。",
+   "es": "Le di menos comida, pero el gato otra vez come mucho.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "少なく",
+     "r": "すくなく",
+     "v": "v:少ない"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Entre todos",
+  "lines": [
+   {
+    "narr": "Ken entra con una casita de cartón pintada a mano y la apoya con cuidado sobre el mostrador. Quiere que sepas quién hizo cada parte."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u48-01"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u48-03"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-04"
+   },
+   {
+    "narr": "Ken acomoda la frazada dentro de la casita: es para el gato. Y sigue contando, sin que le preguntes, lo de la nena de al lado."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-08"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u48-10"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-11"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u48-09"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-17"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u48-18"
+   },
+   {
+    "narr": "Ken suspira. En primavera descubrió quién más le daba de comer: la nena de al lado, a escondidas, la mitad de su almuerzo. Eso se terminó, y el gato hasta había bajado un poco. Pero ahora come el doble, busca los rincones más oscuros de la casa y se queda ahí, quieto."
+   }
+  ],
+  "recap": "Ken sacó cien puntos con una redacción sobre el gato, tan gordo que ya no podía saltar a su caja, y juró ponerlo a dieta aunque el gato no estaba enterado.",
+  "hook": "Ya nadie le da de comer a escondidas, y aun así el gato come el doble y se mete en el rincón más oscuro de la casa. ¿Qué le está pasando a Mochi?",
+  "questions": [
+   {
+    "q": "¿Quién hizo la casita de cartón?",
+    "options": [
+     "Ken, él solo",
+     "La mamá de Ken",
+     "Satō-san"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué hizo Satō-san por Ken?",
+    "options": [
+     "Le trajo una frazada vieja",
+     "Le pintó la casita",
+     "Le regaló comida para el gato"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo le va a Ken con la dieta del gato?",
+    "options": [
+     "El gato adelgazó",
+     "El gato vuelve a comer mucho",
+     "Ken dejó la dieta"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

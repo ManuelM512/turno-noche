@@ -1,0 +1,1437 @@
+{
+ "id": "u19",
+ "n": 19,
+ "level": "N5",
+ "title": "La agenda de Yuki",
+ "theme": "Días de la semana; pasado 〜ました; で (lugar), と, から〜まで",
+ "character": "c:yuki",
+ "intro": "Yuki abre su agenda sobre el mostrador: facultad, trabajo de medio tiempo, biblioteca. Te pregunta qué días trabajás vos.",
+ "vocab": [
+  {
+   "id": "v:日曜日",
+   "jp": "日曜日",
+   "kana": "にちようび",
+   "es": [
+    "domingo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:月曜日",
+   "jp": "月曜日",
+   "kana": "げつようび",
+   "es": [
+    "lunes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:火曜日",
+   "jp": "火曜日",
+   "kana": "かようび",
+   "es": [
+    "martes"
+   ],
+   "pos": "n",
+   "note": "か, no ひ"
+  },
+  {
+   "id": "v:水曜日",
+   "jp": "水曜日",
+   "kana": "すいようび",
+   "es": [
+    "miércoles"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:木曜日",
+   "jp": "木曜日",
+   "kana": "もくようび",
+   "es": [
+    "jueves"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:金曜日",
+   "jp": "金曜日",
+   "kana": "きんようび",
+   "es": [
+    "viernes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:土曜日",
+   "jp": "土曜日",
+   "kana": "どようび",
+   "es": [
+    "sábado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:何曜日",
+   "jp": "何曜日",
+   "kana": "なんようび",
+   "es": [
+    "¿qué día (de la semana)?"
+   ],
+   "pos": "n",
+   "note": "se lee なんようび; con に: 何曜日に = ¿qué día?"
+  },
+  {
+   "id": "v:水",
+   "jp": "水",
+   "kana": "みず",
+   "es": [
+    "agua"
+   ],
+   "pos": "n",
+   "note": "el agua fría; caliente es おゆ"
+  },
+  {
+   "id": "v:する",
+   "jp": "する",
+   "kana": "する",
+   "es": [
+    "hacer"
+   ],
+   "pos": "vs",
+   "note": "irregular: します, しない; con sustantivo: べんきょうする, しゅくだいをする"
+  },
+  {
+   "id": "v:べんきょう",
+   "jp": "べんきょう",
+   "kana": "べんきょう",
+   "es": [
+    "estudio",
+    "estudiar"
+   ],
+   "pos": "n",
+   "note": "con します = estudiar: べんきょうします"
+  },
+  {
+   "id": "v:としょかん",
+   "jp": "としょかん",
+   "kana": "としょかん",
+   "es": [
+    "biblioteca"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:アルバイト",
+   "jp": "アルバイト",
+   "kana": "アルバイト",
+   "es": [
+    "trabajo de medio tiempo",
+    "changa"
+   ],
+   "pos": "n",
+   "note": "se dice también バイト; ojo: no es 'albañil', es una changa de medio tiempo"
+  },
+  {
+   "id": "v:しゅくだい",
+   "jp": "しゅくだい",
+   "kana": "しゅくだい",
+   "es": [
+    "tarea"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:レポート",
+   "jp": "レポート",
+   "kana": "レポート",
+   "es": [
+    "informe",
+    "trabajo práctico"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きのう",
+   "jp": "きのう",
+   "kana": "きのう",
+   "es": [
+    "ayer"
+   ],
+   "pos": "n",
+   "note": "sin に: きのう、行きました"
+  },
+  {
+   "id": "v:あした",
+   "jp": "あした",
+   "kana": "あした",
+   "es": [
+    "mañana (el día siguiente)"
+   ],
+   "pos": "n",
+   "note": "sin に: あした、行きます"
+  },
+  {
+   "id": "v:今日",
+   "jp": "今日",
+   "kana": "きょう",
+   "es": [
+    "hoy"
+   ],
+   "pos": "n",
+   "note": "lectura especial"
+  },
+  {
+   "id": "v:一人",
+   "jp": "一人",
+   "kana": "ひとり",
+   "es": [
+    "una persona",
+    "solo (sin compañía)"
+   ],
+   "pos": "n",
+   "note": "ひとりで = solo"
+  },
+  {
+   "id": "v:二人",
+   "jp": "二人",
+   "kana": "ふたり",
+   "es": [
+    "dos personas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜人",
+   "jp": "〜人",
+   "kana": "にん",
+   "es": [
+    "(contador de personas desde tres)"
+   ],
+   "pos": "ctr",
+   "note": "さんにん, よにん"
+  },
+  {
+   "id": "v:いっしょに",
+   "jp": "いっしょに",
+   "kana": "いっしょに",
+   "es": [
+    "juntos"
+   ],
+   "pos": "adv"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:月",
+   "ch": "月",
+   "es": [
+    "luna",
+    "mes"
+   ],
+   "on": [
+    "ゲツ",
+    "ガツ"
+   ],
+   "kun": [
+    "つき"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "月",
+     "es": "una luna creciente con dos rayitas de luz adentro"
+    }
+   ],
+   "mn": "Una luna en cuarto creciente con dos rayitas de luz: la luna que se ve cuando abrís la tienda a la noche. Es la de げつようび, el lunes.",
+   "words": [
+    "v:月曜日"
+   ]
+  },
+  {
+   "id": "j:火",
+   "ch": "火",
+   "es": [
+    "fuego"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "ひ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "火",
+     "es": "una llama con dos chispas saltando a los costados"
+    }
+   ],
+   "mn": "Una llama en el centro y dos chispas que saltan a los costados: fuego que crepita. En かようび, el martes, suena como el \"ka\" de calor.",
+   "words": [
+    "v:火曜日"
+   ]
+  },
+  {
+   "id": "j:水",
+   "ch": "水",
+   "es": [
+    "agua"
+   ],
+   "on": [
+    "スイ"
+   ],
+   "kun": [
+    "みず"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "水",
+     "es": "un río con una corriente en el medio y salpicaduras a los lados"
+    }
+   ],
+   "mn": "Una corriente central con gotas que salpican a los dos lados: agua que corre. Es la みず de la heladera y el すい de すいようび, el miércoles.",
+   "words": [
+    "v:水",
+    "v:水曜日"
+   ]
+  },
+  {
+   "id": "j:木",
+   "ch": "木",
+   "es": [
+    "árbol",
+    "madera"
+   ],
+   "on": [
+    "モク"
+   ],
+   "kun": [
+    "き"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un tronco con ramas arriba y raíces abajo"
+    }
+   ],
+   "mn": "Un tronco recto con ramas que se abren arriba y raíces que se abren abajo: un árbol. Es el もく de もくようび, el jueves.",
+   "words": [
+    "v:木曜日"
+   ],
+   "confuse": [
+    "j:本",
+    "j:休"
+   ]
+  },
+  {
+   "id": "j:土",
+   "ch": "土",
+   "es": [
+    "tierra"
+   ],
+   "on": [
+    "ド"
+   ],
+   "kun": [
+    "つち"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "土",
+     "es": "un brote que sale de la tierra: una cruz sobre una base"
+    }
+   ],
+   "mn": "Un brote en cruz que sale del suelo y se apoya en una línea ancha de tierra. Si la raya de abajo es más larga que la de arriba, es tierra: ど de どようび, el sábado.",
+   "words": [
+    "v:土曜日"
+   ],
+   "confuse": [
+    "j:士",
+    "j:上"
+   ]
+  },
+  {
+   "id": "j:曜",
+   "ch": "曜",
+   "es": [
+    "día de la semana"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol, día"
+    },
+    {
+     "p": "翟",
+     "es": "faisán de plumas largas"
+    }
+   ],
+   "mn": "A la izquierda el sol 日 y a la derecha un pájaro con plumas que brilla al volar: los días que se suceden uno tras otro. Va en todos los días de la semana: ようび.",
+   "words": [
+    "v:日曜日",
+    "v:月曜日",
+    "v:火曜日",
+    "v:水曜日",
+    "v:木曜日",
+    "v:金曜日",
+    "v:土曜日",
+    "v:何曜日"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:mashita",
+   "title": "〜ました／〜ませんでした — pasado cortés",
+   "pattern": "[verbo]ました",
+   "explain": "〜ました es el pasado cortés: tomás la forma ます y cambiás ます por ました (行きます → 行きました, します → しました). Para negar en pasado va 〜ませんでした (しませんでした = no hice). El error típico es mezclar los tiempos: ませんでした ya contiene el \"no\", así que no se le agrega nada más.",
+   "contrast": "〜ます cubre presente y futuro; 〜ました es solo pasado. きのう y あした no llevan に: きのう、行きました。"
+  },
+  {
+   "id": "g:de-place",
+   "title": "で — lugar donde se hace algo",
+   "pattern": "[lugar] で [verbo]",
+   "explain": "で marca el lugar donde pasa la acción: としょかんで べんきょうします = \"estudio EN la biblioteca\". Va justo después del lugar y antes del verbo de acción. El error típico es usar へ o に porque en español \"en\" sirve para todo: へ/に marcan hacia dónde vas, で dónde hacés algo.",
+   "contrast": "へ/に = destino del movimiento (としょかんへ行きます); で = escenario de la acción (としょかんでべんきょうします). Más adelante vas a ver cómo se compara con に de existencia."
+  },
+  {
+   "id": "g:to-with",
+   "title": "と — \"y\" (lista completa) y \"con\" (alguien)",
+   "pattern": "[A] と [B]／[persona] と [verbo]",
+   "explain": "と tiene dos usos. Une sustantivos cuando nombrás la lista completa: 月曜日と火曜日 = \"lunes y martes\" (y nada más). Y marca con quién hacés algo: ともだちと べんきょうします = \"estudio con una amiga o amigo\". El error típico es usar と como el \"y\" español para unir oraciones; solo une sustantivos.",
+   "contrast": "も = \"también\" (se suma algo más); と = lista cerrada o compañía. Para unir dos oraciones no se usa と."
+  },
+  {
+   "id": "g:kara-made",
+   "title": "から〜まで — desde… hasta…",
+   "pattern": "[A] から [B] まで",
+   "explain": "[A]から[B]まで dice \"desde A hasta B\" y sirve para horas y días: 九時から十時まで, 月曜日から金曜日まで. Cada parte puede ir sola: 十時から = \"desde las diez\"; 金曜日まで = \"hasta el viernes\" (como plazo). El error típico es poner に con la hora o el día cuando ya está から/まで: no hace falta.",
+   "contrast": "に marca un momento puntual (九時に = a las nueve); から〜まで marca un tramo, un desde-hasta."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u19-01",
+   "jp": "あのう、何曜日にはたらきますか。",
+   "es": "Eh… ¿qué días trabajás vos?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何曜日",
+     "r": "なんようび",
+     "v": "v:何曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "はたらきます",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u19-02",
+   "jp": "月曜日から金曜日まで、ヨルマートではたらきます。",
+   "es": "De lunes a viernes trabajo en ヨルマート.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "v": "v:月曜日"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "金曜日",
+     "r": "きんようび",
+     "v": "v:金曜日"
+    },
+    {
+     "t": "まで",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "はたらきます",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-made",
+    "g:de-place"
+   ],
+   "build": {
+    "chunks": [
+     "月曜日から",
+     "金曜日まで",
+     "ヨルマートで",
+     "はたらきます"
+    ],
+    "alts": [
+     [
+      "ヨルマートで",
+      "月曜日から",
+      "金曜日まで",
+      "はたらきます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u19-03",
+   "jp": "月曜日と火曜日に、としょかんでべんきょうします。",
+   "es": "Los lunes y martes estudio en la biblioteca.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "v": "v:月曜日"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with",
+    "g:de-place"
+   ]
+  },
+  {
+   "id": "s:u19-04",
+   "jp": "土曜日は、アルバイトです。",
+   "es": "Los sábados trabajo de medio tiempo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アルバイト",
+     "v": "v:アルバイト"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u19-05",
+   "jp": "日曜日は、一人でべんきょうします。",
+   "es": "Los domingos estudio sola.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "v": "v:日曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u19-06",
+   "jp": "きのうは、としょかんでべんきょうしました。",
+   "es": "Ayer estudié en la biblioteca.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "しました",
+     "v": "v:する",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita",
+    "g:de-place"
+   ],
+   "build": {
+    "chunks": [
+     "きのうは",
+     "としょかんで",
+     "べんきょうしました"
+    ],
+    "alts": [
+     [
+      "としょかんで",
+      "きのうは",
+      "べんきょうしました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u19-07",
+   "jp": "木曜日に、ともだちとしゅくだいをしました。",
+   "es": "El jueves hice la tarea con una amiga.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "しゅくだい",
+     "v": "v:しゅくだい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita",
+    "g:to-with"
+   ],
+   "build": {
+    "chunks": [
+     "木曜日に",
+     "ともだちと",
+     "しゅくだいを",
+     "しました"
+    ],
+    "alts": [
+     [
+      "ともだちと",
+      "木曜日に",
+      "しゅくだいを",
+      "しました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u19-08",
+   "jp": "金曜日は、ともだちと三人でとしょかんへ行きました。",
+   "es": "El viernes fui a la biblioteca con amigos: éramos tres en total.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "金曜日",
+     "r": "きんようび",
+     "v": "v:金曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "三人",
+     "r": "さんにん",
+     "v": "v:〜人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "v": "v:行く",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita",
+    "g:to-with"
+   ]
+  },
+  {
+   "id": "s:u19-09",
+   "jp": "でも、きのうはしゅくだいはしませんでした。",
+   "es": "Pero ayer no hice la tarea.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しゅくだい",
+     "v": "v:しゅくだい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しませんでした",
+     "v": "v:する",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita"
+   ],
+   "build": {
+    "chunks": [
+     "でも",
+     "きのうは",
+     "しゅくだいは",
+     "しませんでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u19-10",
+   "jp": "きのうも、ヨルマートではたらきました。",
+   "es": "Ayer también trabajé en ヨルマート.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "はたらきました",
+     "v": "v:はたらく",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita",
+    "g:de-place"
+   ]
+  },
+  {
+   "id": "s:u19-11",
+   "jp": "木曜日に、わたしといっしょにべんきょうしますか。",
+   "es": "¿Estudiás conmigo los jueves?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with"
+   ],
+   "build": {
+    "chunks": [
+     "木曜日に",
+     "わたしと",
+     "いっしょに",
+     "べんきょうしますか"
+    ],
+    "alts": [
+     [
+      "わたしと",
+      "木曜日に",
+      "いっしょに",
+      "べんきょうしますか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u19-12",
+   "jp": "はい、何時から何時までですか。",
+   "es": "Sí. ¿De qué hora a qué hora?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "v": "v:何時"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "v": "v:何時"
+    },
+    {
+     "t": "まで",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-made"
+   ],
+   "build": {
+    "chunks": [
+     "はい",
+     "何時から",
+     "何時までですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u19-13",
+   "jp": "十時から十一時までです。",
+   "es": "De diez a once.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "まで",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-made"
+   ]
+  },
+  {
+   "id": "s:u19-14",
+   "jp": "はい、ここでいっしょにべんきょうします。",
+   "es": "Dale, estudiamos acá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-place"
+   ]
+  },
+  {
+   "id": "s:u19-15",
+   "jp": "レポートは、金曜日までです。",
+   "es": "El informe es para el viernes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "レポート",
+     "v": "v:レポート"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "金曜日",
+     "r": "きんようび",
+     "v": "v:金曜日"
+    },
+    {
+     "t": "まで",
+     "p": true,
+     "g": "g:kara-made"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-made"
+   ]
+  },
+  {
+   "id": "s:u19-16",
+   "jp": "今日は火曜日、あしたは水曜日です。",
+   "es": "Hoy es martes y mañana es miércoles.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "水曜日",
+     "r": "すいようび",
+     "v": "v:水曜日"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u19-17",
+   "jp": "あしたは、ともだちと二人でべんきょうします。",
+   "es": "Mañana estudio con una amiga: somos dos en total.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with"
+   ]
+  },
+  {
+   "id": "s:u19-18",
+   "jp": "水を二本ください。",
+   "es": "Dos aguas, por favor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:〜本",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-kudasai",
+    "g:counter-tsu"
+   ],
+   "build": {
+    "chunks": [
+     "水を",
+     "二本",
+     "ください"
+    ],
+    "alts": [
+     [
+      "二本",
+      "水を",
+      "ください"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La agenda sobre el mostrador",
+  "lines": [
+   {
+    "narr": "Yuki abre su agenda sobre el mostrador: facultad, trabajo de medio tiempo, biblioteca. Hoy no compra nada; viene a preguntarte algo."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u19-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u19-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u19-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u19-06"
+   },
+   {
+    "narr": "Yuki pasa las hojas hasta marzo. El viernes 3 está marcado en rojo: \"examen oral de español\", el examen para un intercambio de seis meses en Buenos Aires. Faltan meses, y ya le tiembla la voz. Levanta la vista."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u19-11"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u19-12"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u19-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u19-14"
+   }
+  ],
+  "recap": "Yuki descubrió que hablás español, el idioma que estudia, y abrió los ojos enormes: no se lo esperaba.",
+  "hook": "Yuki tiene un jueves por semana hasta el 3 de marzo para perderle el miedo a hablar. ¿Alcanzará?",
+  "questions": [
+   {
+    "q": "¿Qué días trabajás vos en ヨルマート?",
+    "options": [
+     "De lunes a viernes",
+     "Solo los sábados y domingos",
+     "Los martes y los jueves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Dónde estudió Yuki ayer?",
+    "options": [
+     "En su casa",
+     "En la biblioteca",
+     "En el local"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pide Yuki a vos?",
+    "options": [
+     "Que le cambie el turno",
+     "Que estudie con ella los jueves",
+     "Que le preste el informe"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

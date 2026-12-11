@@ -1,0 +1,399 @@
+{
+ "id": "u09",
+ "n": 9,
+ "level": "kana",
+ "title": "La revista de la una",
+ "theme": "っ pequeña (consonante doble) y vocales largas",
+ "character": "c:yuki",
+ "intro": "Yuki hojea una revista en el estante mientras el café se enfría. Te pregunta si podés guardarle el boleto del tren que se le cayó.",
+ "kana": [
+  "k:っ"
+ ],
+ "vocab": [
+  {
+   "id": "v:ざっし",
+   "jp": "ざっし",
+   "kana": "ざっし",
+   "es": [
+    "revista"
+   ],
+   "pos": "n",
+   "note": "la っ pequeña es una pausa breve: za-s-shi"
+  },
+  {
+   "id": "v:きっぷ",
+   "jp": "きっぷ",
+   "kana": "きっぷ",
+   "es": [
+    "boleto (de tren)"
+   ],
+   "pos": "n",
+   "note": "la っ pequeña duplica la consonante: ki-p-pu"
+  },
+  {
+   "id": "v:もっと",
+   "jp": "もっと",
+   "kana": "もっと",
+   "es": [
+    "más"
+   ],
+   "pos": "adv",
+   "note": "sin la pausa de っ sería otra palabra: duración distinta, palabra distinta"
+  },
+  {
+   "id": "v:ずっと",
+   "jp": "ずっと",
+   "kana": "ずっと",
+   "es": [
+    "todo el tiempo",
+    "mucho más"
+   ],
+   "pos": "adv",
+   "note": "cuidado: ずと no existe; la pausa de っ es obligatoria"
+  },
+  {
+   "id": "v:とおい",
+   "jp": "とおい",
+   "kana": "とおい",
+   "es": [
+    "lejos",
+    "lejano"
+   ],
+   "pos": "adj-i",
+   "note": "おお largo escrito con お (excepción)"
+  },
+  {
+   "id": "v:けいたい",
+   "jp": "けいたい",
+   "kana": "けいたい",
+   "es": [
+    "celular"
+   ],
+   "pos": "n",
+   "note": "えい se pronuncia \"ee\""
+  },
+  {
+   "id": "v:えいが",
+   "jp": "えいが",
+   "kana": "えいが",
+   "es": [
+    "película"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こうえん",
+   "jp": "こうえん",
+   "kana": "こうえん",
+   "es": [
+    "parque"
+   ],
+   "pos": "n",
+   "note": "おう se pronuncia \"oo\""
+  },
+  {
+   "id": "v:せっけん",
+   "jp": "せっけん",
+   "kana": "せっけん",
+   "es": [
+    "jabón"
+   ],
+   "pos": "n",
+   "note": "pausa de っ antes de け"
+  },
+  {
+   "id": "v:ふつう",
+   "jp": "ふつう",
+   "kana": "ふつう",
+   "es": [
+    "normal",
+    "común"
+   ],
+   "pos": "adj-na",
+   "note": "también sustantivo/adverbio; suena \"futsuu\" (la う alarga la つ)"
+  },
+  {
+   "id": "v:とうふ",
+   "jp": "とうふ",
+   "kana": "とうふ",
+   "es": [
+    "tofu"
+   ],
+   "pos": "n",
+   "note": "とう suena \"too\""
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u09-01",
+   "jp": "きっぷ、おねがいします。",
+   "es": "Este boleto, ¿me lo guardás, por favor?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "きっぷ",
+     "v": "v:きっぷ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-02",
+   "jp": "はい。",
+   "es": "Sí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-03",
+   "jp": "ありがとうございます。",
+   "es": "Muchas gracias.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-04",
+   "jp": "おもしろいざっし。",
+   "es": "Qué revista divertida.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "おもしろい",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "ざっし",
+     "v": "v:ざっし"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-05",
+   "jp": "えいが？",
+   "es": "¿Películas?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "えいが",
+     "v": "v:えいが"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-06",
+   "jp": "えいが、すき。",
+   "es": "Me gusta el cine.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "えいが",
+     "v": "v:えいが"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-07",
+   "jp": "それ？",
+   "es": "¿Eso?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-08",
+   "jp": "ふつう。",
+   "es": "Nada especial.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ふつう",
+     "v": "v:ふつう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-09",
+   "jp": "こうえん、とおい。",
+   "es": "El parque queda lejos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "こうえん",
+     "v": "v:こうえん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とおい",
+     "v": "v:とおい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u09-10",
+   "jp": "ずっと、ここ。",
+   "es": "Estoy acá todo el tiempo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La revista de la una",
+  "lines": [
+   {
+    "narr": "Es la una de la mañana. Yuki hojea una revista en el estante mientras el café se enfría. Se le cayó el boleto de tren; lo levanta y te lo alcanza."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u09-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u09-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u09-03"
+   },
+   {
+    "narr": "Vuelve a la revista, con una sonrisa cansada. Se detiene en una página con fotos de un estreno."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u09-05"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u09-06"
+   },
+   {
+    "narr": "De entre las páginas se asoma una ficha escrita a mano. Alcanzás a leer \"examen oral, 3 de marzo\"."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u09-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u09-08"
+   }
+  ],
+  "recap": "Yuki compró un mochi dulce \"para aguantar despierta\" y dejó sobre el mostrador un libro con palabras en español.",
+  "hook": "¿Qué examen es ese que la pone tan nerviosa?",
+  "questions": [
+   {
+    "q": "¿Qué le pide Yuki al jugador?",
+    "options": [
+     "Que le guarde el boleto",
+     "Que le venda la revista",
+     "Que le cobre el café"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cuando el jugador pregunta えいが？, ¿qué contesta Yuki?",
+    "options": [
+     "Que le gusta el cine",
+     "Que el cine queda lejos",
+     "Que nunca va al cine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "El jugador señala la ficha con それ？. ¿Qué responde Yuki?",
+    "options": [
+     "Que es muy importante",
+     "Que no es nada especial",
+     "Que no sabe qué es"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

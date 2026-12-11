@@ -1,0 +1,782 @@
+{
+ "id": "u20",
+ "n": 20,
+ "level": "kana",
+ "title": "Una tarjeta en blanco",
+ "theme": "Katakana extendido: ファ フィ フェ フォ ティ ディ ウィ ウェ ウォ チェ シェ",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san compra una tarjeta de cumpleaños y un café para llevar. Se sienta en la barra con una lapicera y no escribe nada.",
+ "kana": [
+  "k:ァ",
+  "k:ィ",
+  "k:ゥ",
+  "k:ェ",
+  "k:ォ",
+  "k:ファ",
+  "k:フィ",
+  "k:フェ",
+  "k:フォ",
+  "k:ティ",
+  "k:ディ",
+  "k:ウィ",
+  "k:ウェ",
+  "k:ウォ",
+  "k:チェ",
+  "k:シェ",
+  "k:ジェ"
+ ],
+ "vocab": [
+  {
+   "id": "v:フォーク",
+   "jp": "フォーク",
+   "kana": "フォーク",
+   "es": [
+    "tenedor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:パーティー",
+   "jp": "パーティー",
+   "kana": "パーティー",
+   "es": [
+    "fiesta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ティッシュ",
+   "jp": "ティッシュ",
+   "kana": "ティッシュ",
+   "es": [
+    "pañuelos de papel"
+   ],
+   "pos": "n",
+   "note": "pañuelos de papel: los reparten gratis por la calle como publicidad"
+  },
+  {
+   "id": "v:カフェ",
+   "jp": "カフェ",
+   "kana": "カフェ",
+   "es": [
+    "café (el local)"
+   ],
+   "pos": "n",
+   "note": "el local; la bebida es コーヒー"
+  },
+  {
+   "id": "v:チェック",
+   "jp": "チェック",
+   "kana": "チェック",
+   "es": [
+    "revisión",
+    "chequear"
+   ],
+   "pos": "n",
+   "note": "チェックする = revisar, chequear (como verbo se le agrega する)"
+  },
+  {
+   "id": "v:ファイル",
+   "jp": "ファイル",
+   "kana": "ファイル",
+   "es": [
+    "archivo",
+    "carpeta"
+   ],
+   "pos": "n",
+   "note": "el archivo de la computadora; también la carpeta de plástico transparente"
+  },
+  {
+   "id": "v:ミネラルウォーター",
+   "jp": "ミネラルウォーター",
+   "kana": "ミネラルウォーター",
+   "es": [
+    "agua mineral"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ソフトクリーム",
+   "jp": "ソフトクリーム",
+   "kana": "ソフトクリーム",
+   "es": [
+    "helado de máquina"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スプーン",
+   "jp": "スプーン",
+   "kana": "スプーン",
+   "es": [
+    "cuchara"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ストロー",
+   "jp": "ストロー",
+   "kana": "ストロー",
+   "es": [
+    "sorbete",
+    "pajita"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ナイフ",
+   "jp": "ナイフ",
+   "kana": "ナイフ",
+   "es": [
+    "cuchillo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ファミレス",
+   "jp": "ファミレス",
+   "kana": "ファミレス",
+   "es": [
+    "restaurante familiar"
+   ],
+   "pos": "n",
+   "note": "abreviatura de ファミリーレストラン"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u20-01",
+   "jp": "このカードとコーヒーをおねがいします。",
+   "es": "Esta tarjeta y un café, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "カード",
+     "v": "v:カード"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono",
+    "g:to-with",
+    "g:o-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "このカードと",
+     "コーヒーを",
+     "おねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u20-02",
+   "jp": "コーヒーはホットですか、アイスですか？",
+   "es": "¿El café lo quiere caliente o frío?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "ホット",
+     "v": "v:ホット"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question"
+   ]
+  },
+  {
+   "id": "s:u20-03",
+   "jp": "ホットをおねがいします。",
+   "es": "Caliente, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ホット",
+     "v": "v:ホット"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-kudasai"
+   ]
+  },
+  {
+   "id": "s:u20-04",
+   "jp": "日曜日にミカのパーティーへ行きます。",
+   "es": "El domingo voy a la fiesta de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "v": "v:日曜日"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "パーティー",
+     "v": "v:パーティー"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-time",
+    "g:no-possessive",
+    "g:he-destination",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "日曜日に",
+     "ミカの",
+     "パーティーへ",
+     "行きます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u20-05",
+   "jp": "そうですか。",
+   "es": "Ah, ¿sí?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そうですか",
+     "v": "v:そうですか"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u20-06",
+   "jp": "だいじょうぶですか？",
+   "es": "¿Está bien?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu",
+    "g:ka-question"
+   ]
+  },
+  {
+   "id": "s:u20-07",
+   "jp": "ええ、だいじょうぶです。",
+   "es": "Sí, estoy bien.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ええ",
+     "v": "v:ええ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u20-08",
+   "jp": "ナイフとフォークとスプーンはそこです。",
+   "es": "El cuchillo, el tenedor y la cuchara están ahí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ナイフ",
+     "v": "v:ナイフ"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "フォーク",
+     "v": "v:フォーク"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "スプーン",
+     "v": "v:スプーン"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with",
+    "g:wa-topic",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "ナイフと",
+     "フォークと",
+     "スプーンは",
+     "そこです"
+    ],
+    "alts": [
+     [
+      "フォークと",
+      "ナイフと",
+      "スプーンは",
+      "そこです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u20-09",
+   "jp": "ミネラルウォーターとソフトクリームをおねがいします。",
+   "es": "Un agua mineral y un helado de máquina, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ミネラルウォーター",
+     "v": "v:ミネラルウォーター"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "ソフトクリーム",
+     "v": "v:ソフトクリーム"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with",
+    "g:o-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "ミネラルウォーターと",
+     "ソフトクリームを",
+     "おねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u20-10",
+   "jp": "ストローとティッシュをください。",
+   "es": "Un sorbete y pañuelos de papel, por favor.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ストロー",
+     "v": "v:ストロー"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-with"
+    },
+    {
+     "t": "ティッシュ",
+     "v": "v:ティッシュ"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-with",
+    "g:o-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "ストローと",
+     "ティッシュを",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u20-11",
+   "jp": "ファミレスでレポートのファイルをチェックしました。",
+   "es": "Revisé el archivo del informe en el ファミレス (restaurante familiar).",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ファミレス",
+     "v": "v:ファミレス"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "レポート",
+     "v": "v:レポート"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "ファイル",
+     "v": "v:ファイル"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "チェック",
+     "v": "v:チェック"
+    },
+    {
+     "t": "しました",
+     "v": "v:する",
+     "g": "g:mashita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-place",
+    "g:no-possessive",
+    "g:mashita"
+   ],
+   "build": {
+    "chunks": [
+     "ファミレスで",
+     "レポートの",
+     "ファイルを",
+     "チェックしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u20-12",
+   "jp": "土曜日にカフェでアルバイトをします。",
+   "es": "El sábado trabajo medio tiempo en un café.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "カフェ",
+     "v": "v:カフェ"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-place"
+    },
+    {
+     "t": "アルバイト",
+     "v": "v:アルバイト"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-time",
+    "g:de-place",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "土曜日に",
+     "カフェで",
+     "アルバイトを",
+     "します"
+    ],
+    "alts": [
+     [
+      "カフェで",
+      "土曜日に",
+      "アルバイトを",
+      "します"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Una tarjeta en blanco",
+  "lines": [
+   {
+    "narr": "Tanaka-san entra apurado, como siempre, y deja sobre el mostrador una tarjeta de cumpleaños."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u20-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u20-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u20-03"
+   },
+   {
+    "narr": "Con el café en la mano se sienta en la barra de la ventana y destapa la lapicera. Escribe «ミカ» arriba de la tarjeta, lo tacha, lo vuelve a escribir. Mika cumple diecisiete en marzo: faltan meses. Después te dice, sin levantar la vista:"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u20-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u20-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u20-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u20-07"
+   },
+   {
+    "narr": "Tapa la lapicera, guarda la tarjeta en blanco en el bolsillo del saco y se va con el café, ya tibio."
+   }
+  ],
+  "recap": "Esperando un taxi, Tanaka-san contó que la casa de Mika está lejos («とおいです») y que hace mucho que no va.",
+  "hook": "¿Qué no se anima a escribirle Tanaka-san a su hija, y cuánto tiempo va a llevar esa tarjeta en blanco en el bolsillo?",
+  "questions": [
+   {
+    "q": "¿Qué compra Tanaka-san?",
+    "options": [
+     "Una tarjeta y un café",
+     "Un ramen y un pan",
+     "Una lapicera y una carpeta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuándo es la fiesta de Mika?",
+    "options": [
+     "El sábado",
+     "El domingo",
+     "El lunes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué pasa con la tarjeta al final?",
+    "options": [
+     "Se la deja a Mika en el local",
+     "La tira a la basura",
+     "Se la lleva en blanco"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

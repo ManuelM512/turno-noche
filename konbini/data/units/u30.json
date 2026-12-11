@@ -1,0 +1,1417 @@
+{
+ "id": "u30",
+ "n": 30,
+ "level": "N5",
+ "title": "Ken habla como Ken",
+ "theme": "Forma de diccionario; habla casual (だ); 〜ことができる; けど",
+ "character": "c:ken",
+ "intro": "Ken ya entra al local como si fuera su casa y habla con vos en casual, como con un hermano mayor. Hoy te cuenta qué sabe hacer.",
+ "vocab": [
+  {
+   "id": "v:白い",
+   "jp": "白い",
+   "kana": "しろい",
+   "es": [
+    "blanco"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:新しい",
+   "jp": "新しい",
+   "kana": "あたらしい",
+   "es": [
+    "nuevo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:古い",
+   "jp": "古い",
+   "kana": "ふるい",
+   "es": [
+    "viejo (cosas)"
+   ],
+   "pos": "adj-i",
+   "note": "para personas: としを とった (N4)"
+  },
+  {
+   "id": "v:長い",
+   "jp": "長い",
+   "kana": "ながい",
+   "es": [
+    "largo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:新聞",
+   "jp": "新聞",
+   "kana": "しんぶん",
+   "es": [
+    "diario",
+    "periódico"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:店長",
+   "jp": "店長",
+   "kana": "てんちょう",
+   "es": [
+    "encargado",
+    "gerente (de tienda)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:社長",
+   "jp": "社長",
+   "kana": "しゃちょう",
+   "es": [
+    "presidente (de empresa)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:みじかい",
+   "jp": "みじかい",
+   "kana": "みじかい",
+   "es": [
+    "corto"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:くろい",
+   "jp": "くろい",
+   "kana": "くろい",
+   "es": [
+    "negro"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:きいろい",
+   "jp": "きいろい",
+   "kana": "きいろい",
+   "es": [
+    "amarillo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:いろ",
+   "jp": "いろ",
+   "kana": "いろ",
+   "es": [
+    "color"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:みどり",
+   "jp": "みどり",
+   "kana": "みどり",
+   "es": [
+    "verde"
+   ],
+   "pos": "n",
+   "note": "sustantivo: みどりの"
+  },
+  {
+   "id": "v:およぐ",
+   "jp": "およぐ",
+   "kana": "およぐ",
+   "es": [
+    "nadar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:あそぶ",
+   "jp": "あそぶ",
+   "kana": "あそぶ",
+   "es": [
+    "jugar",
+    "divertirse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:はしる",
+   "jp": "はしる",
+   "kana": "はしる",
+   "es": [
+    "correr"
+   ],
+   "pos": "v5",
+   "note": "godan aunque termine en -iru: はしります"
+  },
+  {
+   "id": "v:うたう",
+   "jp": "うたう",
+   "kana": "うたう",
+   "es": [
+    "cantar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:うた",
+   "jp": "うた",
+   "kana": "うた",
+   "es": [
+    "canción"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひく",
+   "jp": "ひく",
+   "kana": "ひく",
+   "es": [
+    "tocar (un instrumento de cuerda o teclado)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:ギター",
+   "jp": "ギター",
+   "kana": "ギター",
+   "es": [
+    "guitarra"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ピアノ",
+   "jp": "ピアノ",
+   "kana": "ピアノ",
+   "es": [
+    "piano"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:サッカー",
+   "jp": "サッカー",
+   "kana": "サッカー",
+   "es": [
+    "fútbol"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スポーツ",
+   "jp": "スポーツ",
+   "kana": "スポーツ",
+   "es": [
+    "deporte"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ドラマ",
+   "jp": "ドラマ",
+   "kana": "ドラマ",
+   "es": [
+    "serie",
+    "telenovela"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:うん",
+   "jp": "うん",
+   "kana": "うん",
+   "es": [
+    "sí (casual)"
+   ],
+   "pos": "int"
+  },
+  {
+   "id": "v:ううん",
+   "jp": "ううん",
+   "kana": "ううん",
+   "es": [
+    "no (casual)"
+   ],
+   "pos": "int"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:白",
+   "ch": "白",
+   "es": [
+    "blanco"
+   ],
+   "on": [
+    "ハク"
+   ],
+   "kun": [
+    "しろ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "白",
+     "es": "un sol (日) con un rayito de luz arriba"
+    }
+   ],
+   "mn": "Un sol (日) con un rayito de luz que le brota por arriba: tanta luz que todo queda blanco. Ojo con 日 (sol) y 百 (cien), que lo llevan casi igual.",
+   "words": [
+    "v:白い"
+   ],
+   "confuse": [
+    "j:日",
+    "j:百",
+    "j:自"
+   ]
+  },
+  {
+   "id": "j:新",
+   "ch": "新",
+   "es": [
+    "nuevo"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "あたら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亲",
+     "es": "立 (parado) sobre 木 (árbol)"
+    },
+    {
+     "p": "斤",
+     "es": "hacha"
+    }
+   ],
+   "mn": "A la izquierda alguien parado (立) sobre un tronco (木), a la derecha el hacha (斤) que lo corta: la madera recién cortada es nueva. Y en 新聞 (しんぶん) lo nuevo es lo que pasó hoy.",
+   "words": [
+    "v:新しい",
+    "v:新聞"
+   ]
+  },
+  {
+   "id": "j:古",
+   "ch": "古",
+   "es": [
+    "viejo"
+   ],
+   "on": [
+    "コ"
+   ],
+   "kun": [
+    "ふる"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "十",
+     "es": "diez"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "Diez (十) bocas (口) se pasaron la historia de generación en generación: una cosa que ya la cuentan hace mucho es vieja.",
+   "words": [
+    "v:古い"
+   ]
+  },
+  {
+   "id": "j:長",
+   "ch": "長",
+   "es": [
+    "largo",
+    "jefe"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "なが"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "長",
+     "es": "una persona de pelo larguísimo, apoyada en un bastón"
+    }
+   ],
+   "mn": "Una persona mayor con el pelo larguísimo y un bastón: lo largo, y también el que manda, el jefe. Por eso está en 店長 y 社長, y ahí se lee チョウ (ten-chō, sha-chō).",
+   "words": [
+    "v:長い",
+    "v:店長",
+    "v:社長"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:dictionary-form",
+   "title": "Forma de diccionario (forma simple no pasada) y cómo sale de ます",
+   "pattern": "[verbo]る／う",
+   "explain": "Es la forma que encontrás en el diccionario y la que usan los amigos. Sale de ます así: en los verbos del grupo 1 la última sílaba pasa de fila い a fila う (およぎます → およぐ, あそびます → あそぶ, ひきます → ひく); en los del grupo 2 se saca ます y se pone る (たべます → たべる); y los irregulares cambian entero (します → する, きます → くる). Cuidado con los que parecen del grupo 2 pero son del 1: はしる, かえる, はいる, しる.",
+   "contrast": "ひきます es el trato cortés del mostrador; ひく es el mismo verbo, sin ceremonia, para Ken y los amigos."
+  },
+  {
+   "id": "g:plain-speech",
+   "title": "Habla casual: だ, formas simples, sin です/ます",
+   "pattern": "[sust] だ／[verbo dic.]",
+   "explain": "Entre amigos y con los chicos se habla sin です ni ます. Con sustantivos y adjetivos な se usa だ (すきだ, みどりだ); los adjetivos い quedan tal cual, sin だ (ふるい); los verbos van en forma de diccionario. Para preguntar no hace falta か: se sube la voz (ひくことができる？). El error típico es ponerle だ a un adjetivo い (ふるいだ no existe).",
+   "contrast": "です es para clientes y compañeros; だ, para Ken. Vos seguí con です y ます con los clientes, y recién después probá el casual con él."
+  },
+  {
+   "id": "g:koto-ga-dekiru",
+   "title": "〜ことができる — poder, saber hacer",
+   "pattern": "[verbo dic.] ことが できます",
+   "explain": "Para decir qué sabés o podés hacer, ponés el verbo en forma de diccionario, le sumás ことが y cerrás con できます (casual: できる). Es \"poder hacer la acción de…\": およぐことができます, \"sé nadar\". Se puede cambiar が por も o は: はしることもできます. El error típico es ponerle が directo al verbo (ひくができます): primero hay que convertir el verbo en \"el acto de…\" con こと.",
+   "contrast": "ギターが できます (u26) usa un sustantivo; con un verbo necesitás こと: ギターを ひくことが できます."
+  },
+  {
+   "id": "g:kedo",
+   "title": "けど — \"pero\" (coloquial)",
+   "pattern": "[oración] けど、[oración]",
+   "explain": "けど pega dos ideas que chocan: \"es X, pero Y\". Se pone al final de la primera parte, justo antes de la coma, y se usa en el habla de todos los días. Lo mismo que が (u23), pero más suelto: Ken lo usa todo el tiempo. Error típico: ponerlo al comienzo de la oración nueva como si fuera \"pero\" suelto.",
+   "contrast": "が es el \"pero\" de la cortesía y la carta; けど es el de la charla diaria. Para empezar una oración con \"pero\" se usa でも."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u30-01",
+   "jp": "スポーツはサッカーがすきだ。",
+   "es": "De los deportes, me gusta el fútbol.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "スポーツ",
+     "v": "v:スポーツ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "サッカー",
+     "v": "v:サッカー"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "だ",
+     "g": "g:plain-speech"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:plain-speech"
+   ]
+  },
+  {
+   "id": "s:u30-02",
+   "jp": "ともだちとこうえんであそぶ。",
+   "es": "Juego con mis amigos en el parque.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "こうえん",
+     "v": "v:こうえん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "あそぶ",
+     "v": "v:あそぶ",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dictionary-form"
+   ],
+   "build": {
+    "chunks": [
+     "ともだちと",
+     "こうえんで",
+     "あそぶ"
+    ],
+    "alts": [
+     [
+      "こうえんで",
+      "ともだちと",
+      "あそぶ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u30-03",
+   "jp": "およぐことができる。",
+   "es": "Sé nadar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "およぐ",
+     "v": "v:およぐ",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru",
+    "g:dictionary-form"
+   ]
+  },
+  {
+   "id": "s:u30-04",
+   "jp": "ケンくんははしることもできますか。",
+   "es": "Ken, ¿vos también sabés correr?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "はしる",
+     "v": "v:はしる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "できます",
+     "v": "v:できる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru"
+   ],
+   "build": {
+    "chunks": [
+     "ケンくんは",
+     "はしることも",
+     "できますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-05",
+   "jp": "うん、はしることもできる。",
+   "es": "Sí, correr también sé.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "うん",
+     "v": "v:うん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はしる",
+     "v": "v:はしる",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru",
+    "g:dictionary-form",
+    "g:plain-speech"
+   ]
+  },
+  {
+   "id": "s:u30-06",
+   "jp": "ぼくのギターは古いけど、くろくていいギターだ。",
+   "es": "Mi guitarra es vieja, pero es una guitarra negra y buena.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ギター",
+     "v": "v:ギター"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くろくて",
+     "v": "v:くろい"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "ギター",
+     "v": "v:ギター"
+    },
+    {
+     "t": "だ",
+     "g": "g:plain-speech"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kedo",
+    "g:plain-speech"
+   ]
+  },
+  {
+   "id": "s:u30-07",
+   "jp": "うたうことができますか。",
+   "es": "¿Sabés cantar?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "うたう",
+     "v": "v:うたう"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できます",
+     "v": "v:できる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru",
+    "g:dictionary-form"
+   ]
+  },
+  {
+   "id": "s:u30-08",
+   "jp": "うん、みじかいうたはうたうことができるけど、長いうたはむずかしい。",
+   "es": "Sí, las canciones cortas las puedo cantar, pero las largas son difíciles.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "うん",
+     "v": "v:うん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みじかい",
+     "v": "v:みじかい"
+    },
+    {
+     "t": "うた",
+     "v": "v:うた"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "うたう",
+     "v": "v:うたう"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "うた",
+     "v": "v:うた"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru",
+    "g:kedo",
+    "g:plain-speech"
+   ]
+  },
+  {
+   "id": "s:u30-09",
+   "jp": "新しいてんいんは、ギターやピアノをひくことができる？",
+   "es": "Y vos, que recién entraste a la tienda, ¿sabés tocar la guitarra o el piano?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "てんいん",
+     "v": "v:てんいん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ギター",
+     "v": "v:ギター"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "ピアノ",
+     "v": "v:ピアノ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ひく",
+     "v": "v:ひく",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru",
+    "g:dictionary-form",
+    "g:plain-speech"
+   ],
+   "build": {
+    "chunks": [
+     "新しいてんいんは",
+     "ギターやピアノを",
+     "ひくことが",
+     "できる"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-10",
+   "jp": "ギターは少しひくことができます。",
+   "es": "La guitarra la sé tocar un poco.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ギター",
+     "v": "v:ギター"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "ひく",
+     "v": "v:ひく"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-dekiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できます",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-dekiru"
+   ],
+   "build": {
+    "chunks": [
+     "ギターは",
+     "少し",
+     "ひくことが",
+     "できます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-11",
+   "jp": "店長はいつも新聞を読む。",
+   "es": "El encargado siempre lee el diario.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "新聞",
+     "r": "しんぶん",
+     "v": "v:新聞"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読む",
+     "r": "よむ",
+     "v": "v:読む",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dictionary-form"
+   ],
+   "build": {
+    "chunks": [
+     "店長は",
+     "いつも",
+     "新聞を",
+     "読む"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-12",
+   "jp": "店長はこの店の社長？",
+   "es": "¿El encargado es el presidente de este local?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "社長",
+     "r": "しゃちょう",
+     "v": "v:社長"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u30-13",
+   "jp": "店長は社長じゃありませんよ。",
+   "es": "El encargado no es el presidente, ¿sabés?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "社長",
+     "r": "しゃちょう",
+     "v": "v:社長"
+    },
+    {
+     "t": "じゃありません"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u30-14",
+   "jp": "あの道に白いねこがいる。",
+   "es": "En esa calle hay un gato blanco.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "v": "v:白い"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dictionary-form",
+    "g:plain-speech"
+   ],
+   "build": {
+    "chunks": [
+     "あの道に",
+     "白いねこが",
+     "いる"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-15",
+   "jp": "ねこはだいすきだけど、うちはせまい。",
+   "es": "Me encantan los gatos, pero mi casa es chiquita.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だいすき",
+     "v": "v:だいすき"
+    },
+    {
+     "t": "だ",
+     "g": "g:plain-speech"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "せまい",
+     "v": "v:せまい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kedo",
+    "g:plain-speech"
+   ],
+   "build": {
+    "chunks": [
+     "ねこは",
+     "だいすきだけど",
+     "うちは",
+     "せまい"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u30-16",
+   "jp": "ねこはぼくのきいろいはこでねる。",
+   "es": "El gato duerme en mi caja amarilla.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きいろい",
+     "v": "v:きいろい"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ねる",
+     "v": "v:ねる",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dictionary-form"
+   ]
+  },
+  {
+   "id": "s:u30-17",
+   "jp": "すきないろはみどりだけど、今日のふくはあかい。",
+   "es": "Mi color preferido es el verde, pero hoy la ropa que tengo es roja.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "いろ",
+     "v": "v:いろ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "みどり",
+     "v": "v:みどり"
+    },
+    {
+     "t": "だ",
+     "g": "g:plain-speech"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ふく",
+     "v": "v:ふく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あかい",
+     "v": "v:あかい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kedo",
+    "g:plain-speech"
+   ]
+  },
+  {
+   "id": "s:u30-18",
+   "jp": "お母さんはよるにドラマを見る。",
+   "es": "Mi mamá mira telenovelas de noche.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ドラマ",
+     "v": "v:ドラマ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る",
+     "g": "g:dictionary-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dictionary-form"
+   ],
+   "build": {
+    "chunks": [
+     "お母さんは",
+     "よるに",
+     "ドラマを",
+     "見る"
+    ],
+    "alts": [
+     [
+      "お母さんは",
+      "ドラマを",
+      "よるに",
+      "見る"
+     ],
+     [
+      "よるに",
+      "お母さんは",
+      "ドラマを",
+      "見る"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Ken habla como Ken",
+  "lines": [
+   {
+    "narr": "Ken entra al local como si fuera su casa: deja la mochila sobre el mostrador y te habla en casual, como a un hermano mayor. Hoy te cuenta qué sabe hacer."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u30-04"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-06"
+   },
+   {
+    "narr": "De golpe Ken se calla y mira por la ventana hacia el callejón."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-14"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-15"
+   },
+   {
+    "narr": "No dice más, pero se entiende: su mamá ya le dijo que no, que en un departamento tan chico no entra un gato."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u30-16"
+   },
+   {
+    "narr": "Es la caja de cartón que Mori sacó al callejón la noche del gato. Ken la pintó de amarillo."
+   }
+  ],
+  "recap": "La última vez, Ken preguntó dónde estaba la comida de gato, miró el precio y sus monedas de diez no le alcanzaron por poco.",
+  "hook": "Afuera ya hiela de noche. ¿Cuánto más puede aguantar el gato blanco en una caja de cartón?",
+  "questions": [
+   {
+    "q": "¿Qué más sabe hacer Ken, además de nadar?",
+    "options": [
+     "Cantar canciones largas",
+     "Correr",
+     "Tocar el piano"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿De qué color es el gato del callejón?",
+    "options": [
+     "Negro",
+     "Amarillo",
+     "Blanco"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Dónde duerme el gato?",
+    "options": [
+     "En la caja de Ken",
+     "En la casa de Ken",
+     "En la tienda"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

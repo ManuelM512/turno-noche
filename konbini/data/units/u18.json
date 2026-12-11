@@ -1,0 +1,891 @@
+{
+ "id": "u18",
+ "n": 18,
+ "level": "kana",
+ "title": "El buzón vacío",
+ "theme": "Katakana ヤ〜ヨ, ラ〜ロ, ワ, ヲ y ャ ュ ョ",
+ "character": "c:sato",
+ "intro": "Satō-san compra ramen instantáneo y champú. Antes de pagar mira por la vidriera el buzón rojo de la esquina, donde echó su carta. Todavía no hay respuesta.",
+ "kana": [
+  "k:ヤ",
+  "k:ユ",
+  "k:ヨ",
+  "k:ラ",
+  "k:リ",
+  "k:ル",
+  "k:レ",
+  "k:ロ",
+  "k:ワ",
+  "k:ヲ",
+  "k:ャ",
+  "k:ュ",
+  "k:ョ",
+  "k:シャ",
+  "k:シュ",
+  "k:ショ",
+  "k:チャ",
+  "k:チュ",
+  "k:チョ",
+  "k:ジャ",
+  "k:ジュ",
+  "k:ジョ",
+  "k:キャ",
+  "k:ニュ"
+ ],
+ "vocab": [
+  {
+   "id": "v:レジ",
+   "jp": "レジ",
+   "kana": "レジ",
+   "es": [
+    "caja (registradora)"
+   ],
+   "pos": "n",
+   "note": "del inglés \"register\""
+  },
+  {
+   "id": "v:トイレ",
+   "jp": "トイレ",
+   "kana": "トイレ",
+   "es": [
+    "baño"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ビール",
+   "jp": "ビール",
+   "kana": "ビール",
+   "es": [
+    "cerveza"
+   ],
+   "pos": "n",
+   "note": "sale del neerlandés \"bier\""
+  },
+  {
+   "id": "v:ワイン",
+   "jp": "ワイン",
+   "kana": "ワイン",
+   "es": [
+    "vino"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ラーメン",
+   "jp": "ラーメン",
+   "kana": "ラーメン",
+   "es": [
+    "ramen"
+   ],
+   "pos": "n",
+   "note": "el instantáneo de vaso o de paquete es de lo más vendido de la noche"
+  },
+  {
+   "id": "v:カレー",
+   "jp": "カレー",
+   "kana": "カレー",
+   "es": [
+    "curry"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:サラダ",
+   "jp": "サラダ",
+   "kana": "サラダ",
+   "es": [
+    "ensalada"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:レシート",
+   "jp": "レシート",
+   "kana": "レシート",
+   "es": [
+    "ticket",
+    "comprobante"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ジュース",
+   "jp": "ジュース",
+   "kana": "ジュース",
+   "es": [
+    "jugo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:チョコレート",
+   "jp": "チョコレート",
+   "kana": "チョコレート",
+   "es": [
+    "chocolate"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ミルク",
+   "jp": "ミルク",
+   "kana": "ミルク",
+   "es": [
+    "leche (en café, etc.)"
+   ],
+   "pos": "n",
+   "note": "ぎゅうにゅう es la leche como bebida"
+  },
+  {
+   "id": "v:ヨーグルト",
+   "jp": "ヨーグルト",
+   "kana": "ヨーグルト",
+   "es": [
+    "yogur"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:シャンプー",
+   "jp": "シャンプー",
+   "kana": "シャンプー",
+   "es": [
+    "champú"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:プリン",
+   "jp": "プリン",
+   "kana": "プリン",
+   "es": [
+    "flan"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゼロ",
+   "jp": "ゼロ",
+   "kana": "ゼロ",
+   "es": [
+    "cero"
+   ],
+   "pos": "num",
+   "note": "también existe れい; para puntos, temperaturas y teléfonos se usa mucho ゼロ"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u18-01",
+   "jp": "このラーメンを一つ、それからシャンプーをおねがいします。",
+   "es": "Un ramen de estos y, después, un champú, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "ラーメン",
+     "v": "v:ラーメン"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "それから",
+     "v": "v:それから"
+    },
+    {
+     "t": "シャンプー",
+     "v": "v:シャンプー"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono",
+    "g:o-kudasai",
+    "g:counter-tsu"
+   ],
+   "build": {
+    "chunks": [
+     "このラーメンを",
+     "一つ",
+     "それから",
+     "シャンプーを",
+     "おねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u18-02",
+   "jp": "ぜんぶで九百円です。",
+   "es": "En total son novecientos yenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "九",
+     "r": "きゅう",
+     "v": "v:九"
+    },
+    {
+     "t": "百",
+     "r": "ひゃく",
+     "v": "v:百"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u18-03",
+   "jp": "ポイントはいくつですか？",
+   "es": "¿Cuántos puntos tengo?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ポイント",
+     "v": "v:ポイント"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "いくつ",
+     "v": "v:いくつ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question"
+   ]
+  },
+  {
+   "id": "s:u18-04",
+   "jp": "ゼロです。",
+   "es": "Cero.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゼロ",
+     "v": "v:ゼロ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u18-05",
+   "jp": "レシートをどうぞ。",
+   "es": "Acá tiene el ticket.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "レシート",
+     "v": "v:レシート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u18-06",
+   "jp": "チョコレートもプリンも、すき！",
+   "es": "¡Me gustan el chocolate y el flan!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "チョコレート",
+     "v": "v:チョコレート"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "プリン",
+     "v": "v:プリン"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also"
+   ],
+   "build": {
+    "chunks": [
+     "チョコレートも",
+     "プリンも",
+     "すき"
+    ],
+    "alts": [
+     [
+      "プリンも",
+      "チョコレートも",
+      "すき"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-07",
+   "jp": "ビールを一つ、ワインも一つください。",
+   "es": "Una cerveza y también un vino, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ビール",
+     "v": "v:ビール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ワイン",
+     "v": "v:ワイン"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:counter-tsu",
+    "g:mo-also",
+    "g:o-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "ビールを一つ",
+     "ワインも一つ",
+     "ください"
+    ],
+    "alts": [
+     [
+      "ワインも一つ",
+      "ビールを一つ",
+      "ください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-08",
+   "jp": "カレーもサラダも、いくらですか？",
+   "es": "¿Cuánto salen el curry y la ensalada?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "カレー",
+     "v": "v:カレー"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "サラダ",
+     "v": "v:サラダ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu",
+    "g:ka-question"
+   ],
+   "build": {
+    "chunks": [
+     "カレーも",
+     "サラダも",
+     "いくらですか"
+    ],
+    "alts": [
+     [
+      "サラダも",
+      "カレーも",
+      "いくらですか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-09",
+   "jp": "トイレもレジも、しごとです。",
+   "es": "El baño y la caja: las dos cosas son parte del trabajo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "トイレ",
+     "v": "v:トイレ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "トイレも",
+     "レジも",
+     "しごとです"
+    ],
+    "alts": [
+     [
+      "レジも",
+      "トイレも",
+      "しごとです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-10",
+   "jp": "ジュースもミルクもヨーグルトも、ここです。",
+   "es": "Los jugos, la leche y los yogures están acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ジュース",
+     "v": "v:ジュース"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "ミルク",
+     "v": "v:ミルク"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "ヨーグルト",
+     "v": "v:ヨーグルト"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "ジュースも",
+     "ミルクも",
+     "ヨーグルトも",
+     "ここです"
+    ],
+    "alts": [
+     [
+      "ミルクも",
+      "ヨーグルトも",
+      "ジュースも",
+      "ここです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-11",
+   "jp": "十二時にうちへかえります。",
+   "es": "A las doce vuelvo a casa.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "かえります",
+     "v": "v:かえる",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-time",
+    "g:he-destination",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "十二時に",
+     "うちへ",
+     "かえります"
+    ],
+    "alts": [
+     [
+      "うちへ",
+      "十二時に",
+      "かえります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u18-12",
+   "jp": "しゅうでんは十二時十五分です。",
+   "es": "El último tren sale a las doce y cuarto.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゅうでん",
+     "v": "v:しゅうでん"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "分",
+     "r": "ふん",
+     "v": "v:〜分",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:time-telling",
+    "g:desu"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "El buzón vacío",
+  "lines": [
+   {
+    "narr": "Satō-san entra con paso lento. Antes de entrar se quedó un momento frente al buzón rojo de la esquina, donde echó su carta para tan lejos. Todavía no hay respuesta."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u18-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u18-02"
+   },
+   {
+    "narr": "Sobre el mostrador, el ramen instantáneo: de los que le gustaban a él. Satō-san lo toca con la punta de los dedos y suspira."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u18-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u18-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u18-05"
+   },
+   {
+    "narr": "Sale despacio, con la bolsa en una mano. Se detiene un instante frente al buzón y lo mira, como si pudiera contestarle, antes de seguir camino a casa."
+   }
+  ],
+  "recap": "En el episodio anterior, Satō-san apartó del vuelto unas monedas «para la carta» y preguntó cuánto cuesta mandar algo a un país muy lejano.",
+  "hook": "¿Quién es «él», el que comía ese ramen?",
+  "questions": [
+   {
+    "q": "¿Qué compra Satō-san además del ramen?",
+    "options": [
+     "Un champú",
+     "Una cerveza",
+     "Un yogur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuánto es el total que le decís a Satō-san?",
+    "options": [
+     "90 yenes",
+     "900 yenes",
+     "9.000 yenes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuántos puntos tiene Satō-san en la tarjeta?",
+    "options": [
+     "Diez",
+     "Cien",
+     "Cero"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

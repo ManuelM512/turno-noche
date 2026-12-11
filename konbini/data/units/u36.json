@@ -1,0 +1,1252 @@
+{
+ "id": "u36",
+ "n": 36,
+ "level": "N5",
+ "title": "Llegó la carta",
+ "theme": "Dar y recibir: あげる, もらう, くれる",
+ "character": "c:sato",
+ "intro": "El cartero deja en ヨルマート un sobre con estampillas mexicanas, a nombre de Satō-san. La llamás y viene en pantuflas.",
+ "vocab": [
+  {
+   "id": "v:男",
+   "jp": "男",
+   "kana": "おとこ",
+   "es": [
+    "hombre",
+    "varón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:女",
+   "jp": "女",
+   "kana": "おんな",
+   "es": [
+    "mujer"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:男の子",
+   "jp": "男の子",
+   "kana": "おとこのこ",
+   "es": [
+    "nene",
+    "chico (varón)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:女の子",
+   "jp": "女の子",
+   "kana": "おんなのこ",
+   "es": [
+    "chica",
+    "nena"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:男の人",
+   "jp": "男の人",
+   "kana": "おとこのひと",
+   "es": [
+    "hombre (señor)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:女の人",
+   "jp": "女の人",
+   "kana": "おんなのひと",
+   "es": [
+    "mujer (señora)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:花",
+   "jp": "花",
+   "kana": "はな",
+   "es": [
+    "flor"
+   ],
+   "pos": "n",
+   "note": "≠ はな (nariz, u31)"
+  },
+  {
+   "id": "v:花火",
+   "jp": "花火",
+   "kana": "はなび",
+   "es": [
+    "fuegos artificiales"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あげる",
+   "jp": "あげる",
+   "kana": "あげる",
+   "es": [
+    "dar (yo → otro)"
+   ],
+   "pos": "v1",
+   "note": "yo → otro; si alguien te da a vos, es くれる"
+  },
+  {
+   "id": "v:もらう",
+   "jp": "もらう",
+   "kana": "もらう",
+   "es": [
+    "recibir"
+   ],
+   "pos": "v5",
+   "note": "el sujeto es quien recibe; quien da lleva に o から"
+  },
+  {
+   "id": "v:くれる",
+   "jp": "くれる",
+   "kana": "くれる",
+   "es": [
+    "dar (otro → yo / los míos)"
+   ],
+   "pos": "v1",
+   "note": "quien recibe sos vos o alguien de tu grupo"
+  },
+  {
+   "id": "v:かす",
+   "jp": "かす",
+   "kana": "かす",
+   "es": [
+    "prestar"
+   ],
+   "pos": "v5",
+   "note": "かして ください = prestame, prestá"
+  },
+  {
+   "id": "v:かりる",
+   "jp": "かりる",
+   "kana": "かりる",
+   "es": [
+    "pedir prestado"
+   ],
+   "pos": "v1",
+   "note": "quien presta lleva に o から"
+  },
+  {
+   "id": "v:かえす",
+   "jp": "かえす",
+   "kana": "かえす",
+   "es": [
+    "devolver"
+   ],
+   "pos": "v5",
+   "note": "devolver una cosa (no ir de vuelta: eso es かえる)"
+  },
+  {
+   "id": "v:わたす",
+   "jp": "わたす",
+   "kana": "わたす",
+   "es": [
+    "entregar"
+   ],
+   "pos": "v5",
+   "note": "pasar o entregar algo con la mano"
+  },
+  {
+   "id": "v:おみやげ",
+   "jp": "おみやげ",
+   "kana": "おみやげ",
+   "es": [
+    "regalo de viaje",
+    "recuerdo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おれい",
+   "jp": "おれい",
+   "kana": "おれい",
+   "es": [
+    "agradecimiento",
+    "regalo de agradecimiento"
+   ],
+   "pos": "n",
+   "note": "también un regalito en señal de agradecimiento"
+  },
+  {
+   "id": "v:きもち",
+   "jp": "きもち",
+   "kana": "きもち",
+   "es": [
+    "sentimiento",
+    "sensación"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かわいい",
+   "jp": "かわいい",
+   "kana": "かわいい",
+   "es": [
+    "tierno",
+    "lindo (adorable)"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:どういたしまして",
+   "jp": "どういたしまして",
+   "kana": "どういたしまして",
+   "es": [
+    "de nada"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:おめでとうございます",
+   "jp": "おめでとうございます",
+   "kana": "おめでとうございます",
+   "es": [
+    "¡felicitaciones!"
+   ],
+   "pos": "exp",
+   "note": "informal: おめでとう"
+  },
+  {
+   "id": "v:かみ",
+   "jp": "かみ",
+   "kana": "かみ",
+   "es": [
+    "papel"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:シャツ",
+   "jp": "シャツ",
+   "kana": "シャツ",
+   "es": [
+    "camisa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ズボン",
+   "jp": "ズボン",
+   "kana": "ズボン",
+   "es": [
+    "pantalón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スカート",
+   "jp": "スカート",
+   "kana": "スカート",
+   "es": [
+    "pollera",
+    "falda"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:男",
+   "ch": "男",
+   "es": [
+    "hombre",
+    "varón"
+   ],
+   "on": [
+    "ダン",
+    "ナン"
+   ],
+   "kun": [
+    "おとこ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "田",
+     "es": "arrozal"
+    },
+    {
+     "p": "力",
+     "es": "fuerza"
+    }
+   ],
+   "mn": "Arriba el arrozal, abajo la fuerza: el que se deja los brazos trabajando el campo es el hombre de la casa.",
+   "words": [
+    "v:男",
+    "v:男の子",
+    "v:男の人"
+   ]
+  },
+  {
+   "id": "j:女",
+   "ch": "女",
+   "es": [
+    "mujer"
+   ],
+   "on": [
+    "ジョ"
+   ],
+   "kun": [
+    "おんな"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "女",
+     "es": "una mujer arrodillada con los brazos cruzados sobre el pecho"
+    }
+   ],
+   "mn": "Imaginá a una mujer sentada con las rodillas dobladas y los brazos cruzados, serena: ese dibujo es 女. Además aparece dentro de 安, la mujer bajo el techo.",
+   "words": [
+    "v:女",
+    "v:女の子",
+    "v:女の人"
+   ]
+  },
+  {
+   "id": "j:花",
+   "ch": "花",
+   "es": [
+    "flor"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "はな"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas, una planta"
+    },
+    {
+     "p": "化",
+     "es": "cambiar, transformarse"
+    }
+   ],
+   "mn": "Una planta (艹) que se transforma (化): el brote cambia y se vuelve flor. Y en 花火, la flor se abre de noche en el cielo como fuego.",
+   "words": [
+    "v:花",
+    "v:花火"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ageru",
+   "title": "あげる — dar (yo/nosotros → otro)",
+   "pattern": "[persona] に [cosa] を あげます",
+   "explain": "あげる es dar cuando el que da sos vos (o alguien de tu grupo) y el que recibe es otra persona: わたしは ともだちに 花を あげます. Quien recibe va con に y la cosa con を. El error típico es usarlo cuando alguien te da algo a vos, porque en español \"dar\" sirve para los dos sentidos; en japonés eso ya no es あげる.",
+   "contrast": "あげる va hacia afuera, くれる viene hacia vos. Si la cosa llega a tu mano, nunca あげる."
+  },
+  {
+   "id": "g:morau",
+   "title": "もらう — recibir",
+   "pattern": "[persona] に／から [cosa] を もらいます",
+   "explain": "もらう mira la escena desde quien recibe: わたしは ともだちに スカートを もらいました, \"yo recibí\". Quien recibe es el sujeto (は) y quien da va con に o から; から suena a \"de parte de\" y se usa mucho con una persona o una empresa. El error típico es poner al que da como sujeto con が, como en español \"mi amiga me dio\".",
+   "contrast": "もらう y くれる cuentan lo mismo desde dos lados: ともだちが くれました = ともだちに もらいました. Con もらう empezás por quien recibe."
+  },
+  {
+   "id": "g:kureru",
+   "title": "くれる — dar (otro → yo / los míos)",
+   "pattern": "[persona] が (わたしに) [cosa] を くれます",
+   "explain": "くれる es dar cuando el que da es otra persona y el que recibe sos vos o alguien de tu grupo, como tu familia: ハルトが 花を くれました. Quien da lleva が, y わたしに casi siempre se omite porque se entiende. El error típico es decir あげる cuando te dan algo a vos; si el regalo llega hacia vos, es くれる.",
+   "contrast": "くれる = hacia mí; あげる = desde mí hacia otro. Ken dice お父さんが くれた porque su papá es de su grupo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u36-01",
+   "jp": "このてがみをさとうさんにわたしてください。",
+   "es": "Por favor, entregale esta carta a Satō-san.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "わたして",
+     "v": "v:わたす"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "このてがみを",
+     "さとうさんに",
+     "わたしてください"
+    ],
+    "alts": [
+     [
+      "さとうさんに",
+      "このてがみを",
+      "わたしてください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u36-02",
+   "jp": "ハルトからてがみをもらいました。",
+   "es": "Recibí una carta de Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう",
+     "g": "g:morau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:morau"
+   ],
+   "build": {
+    "chunks": [
+     "ハルトから",
+     "てがみを",
+     "もらいました"
+    ],
+    "alts": [
+     [
+      "てがみを",
+      "ハルトから",
+      "もらいました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u36-03",
+   "jp": "ハルトさんは何をくれましたか。",
+   "es": "¿Qué le mandó Haruto?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる",
+     "g": "g:kureru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kureru"
+   ],
+   "build": {
+    "chunks": [
+     "ハルトさんは",
+     "何を",
+     "くれましたか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-04",
+   "jp": "けっこんのしゃしんと花をくれました。",
+   "es": "Me dio una foto de la boda y una flor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "けっこん",
+     "v": "v:けっこん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "花",
+     "r": "はな",
+     "v": "v:花"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる",
+     "g": "g:kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kureru"
+   ],
+   "build": {
+    "chunks": [
+     "けっこんのしゃしんと",
+     "花を",
+     "くれました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-05",
+   "jp": "おめでとうございます。",
+   "es": "¡Felicitaciones!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おめでとうございます",
+     "v": "v:おめでとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u36-06",
+   "jp": "このおにぎりをあげます。",
+   "es": "Te regalo este onigiri.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あげます",
+     "v": "v:あげる",
+     "g": "g:ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ageru"
+   ]
+  },
+  {
+   "id": "s:u36-07",
+   "jp": "ハルトのきもちです。",
+   "es": "Es el cariño de Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u36-08",
+   "jp": "小さい女の子がかわいい花をくれました。",
+   "es": "Una nena me dio una flor muy linda.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かわいい",
+     "v": "v:かわいい"
+    },
+    {
+     "t": "花",
+     "r": "はな",
+     "v": "v:花"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる",
+     "g": "g:kureru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kureru"
+   ],
+   "build": {
+    "chunks": [
+     "小さい女の子が",
+     "かわいい花を",
+     "くれました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-09",
+   "jp": "わたしはともだちにスカートをもらいました。",
+   "es": "Una amiga me dio una pollera.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "スカート",
+     "v": "v:スカート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう",
+     "g": "g:morau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:morau"
+   ],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "ともだちに",
+     "スカートを",
+     "もらいました"
+    ],
+    "alts": [
+     [
+      "ともだちに",
+      "わたしは",
+      "スカートを",
+      "もらいました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u36-10",
+   "jp": "このズボン、お父さんがくれたよ。",
+   "es": "Este pantalón me lo dio papá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ズボン",
+     "v": "v:ズボン"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お父さん",
+     "r": "おとうさん",
+     "v": "v:お父さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる",
+     "g": "g:kureru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kureru"
+   ]
+  },
+  {
+   "id": "s:u36-11",
+   "jp": "わたしはまごにシャツをあげて、まごから花をもらいました。",
+   "es": "Yo le di una camisa a mi nieto y él me dio una flor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "シャツ",
+     "v": "v:シャツ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あげて",
+     "v": "v:あげる",
+     "g": "g:ageru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "花",
+     "r": "はな",
+     "v": "v:花"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう",
+     "g": "g:morau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ageru",
+    "g:morau"
+   ]
+  },
+  {
+   "id": "s:u36-12",
+   "jp": "あの男の子におまけをあげました。",
+   "es": "A ese nene le di un extra.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "男の子",
+     "r": "おとこのこ",
+     "v": "v:男の子"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あげました",
+     "v": "v:あげる",
+     "g": "g:ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ageru"
+   ],
+   "build": {
+    "chunks": [
+     "あの男の子に",
+     "おまけを",
+     "あげました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-13",
+   "jp": "ともだちにおみやげをあげます。",
+   "es": "Les voy a dar un recuerdo a mis amigos.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おみやげ",
+     "v": "v:おみやげ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あげます",
+     "v": "v:あげる",
+     "g": "g:ageru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ageru"
+   ],
+   "build": {
+    "chunks": [
+     "ともだちに",
+     "おみやげを",
+     "あげます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-14",
+   "jp": "あの女の人にかさをかりました。",
+   "es": "Le pedí prestado el paraguas a esa señora.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "女の人",
+     "r": "おんなのひと",
+     "v": "v:女の人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かりました",
+     "v": "v:かりる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あの女の人に",
+     "かさを",
+     "かりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-15",
+   "jp": "あしたかさをかえします。",
+   "es": "Mañana devuelvo el paraguas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かえします",
+     "v": "v:かえす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あした",
+     "かさを",
+     "かえします"
+    ],
+    "alts": [
+     [
+      "かさを",
+      "あした",
+      "かえします"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u36-16",
+   "jp": "かみとペンをかしてください。",
+   "es": "Prestame papel y lapicera, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "かみ",
+     "v": "v:かみ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ペン",
+     "v": "v:ペン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かして",
+     "v": "v:かす"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "かみと",
+     "ペンを",
+     "かしてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-17",
+   "jp": "きのう男の人におみやげをもらいました。",
+   "es": "Ayer un señor me regaló un recuerdo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "男の人",
+     "r": "おとこのひと",
+     "v": "v:男の人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おみやげ",
+     "v": "v:おみやげ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう",
+     "g": "g:morau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:morau"
+   ],
+   "build": {
+    "chunks": [
+     "きのう",
+     "男の人に",
+     "おみやげを",
+     "もらいました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u36-18",
+   "jp": "どういたしまして。",
+   "es": "De nada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どういたしまして",
+     "v": "v:どういたしまして"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Una carta de México",
+  "lines": [
+   {
+    "narr": "El cartero dejó en el mostrador un sobre con estampillas mexicanas, a nombre de Satō-san y con la dirección de ヨルマート: ella se la había dado a Haruto en su carta, \"porque el local nunca cierra\". Mori lo mira y te dice:"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u36-01"
+   },
+   {
+    "narr": "Llamás a Satō-san. Llega en pantuflas, casi sin aliento, y abre el sobre con las manos temblando."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u36-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u36-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u36-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u36-05"
+   },
+   {
+    "narr": "En la foto, Haruto de traje y una mujer de pelo oscuro con un ramo: Sofía, dice atrás. Haruto se casó en México y no sabía cómo contárselo a su abuela. Satō-san llora y se ríe a la vez. Después saca de la bolsa un onigiri de salmón y te lo pone en la mano."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u36-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u36-07"
+   }
+  ],
+  "recap": "La última vez, Satō-san tenía fiebre pero no quería quedarse en cama por si llegaba la carta; le prometiste avisarle si llegaba al local.",
+  "hook": "En el sobre queda una hoja que Satō-san guardó sin leerla en voz alta. ¿Qué más le cuenta Haruto?",
+  "questions": [
+   {
+    "q": "¿Qué le mandó Haruto a Satō-san?",
+    "options": [
+     "Una foto de su casamiento y una flor",
+     "Dinero y un onigiri",
+     "Un libro y un paraguas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le decís vos a Satō-san cuando ve la foto?",
+    "options": [
+     "Que se mejore",
+     "Felicitaciones",
+     "De nada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué hace Satō-san con el onigiri?",
+    "options": [
+     "Se lo come ella",
+     "Te lo regala, de parte de Haruto",
+     "Se lo guarda para Haruto"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

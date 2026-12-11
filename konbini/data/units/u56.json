@@ -1,0 +1,1724 @@
+{
+ "id": "u56",
+ "n": 56,
+ "level": "N4",
+ "title": "Una noche sola",
+ "theme": "Hacer hacer y dejar hacer: causativo, 〜させてください, 〜ために",
+ "character": "c:tao",
+ "intro": "Noviembre. Tao llega con la libreta cerrada, lo cual es raro, y espera a que se vaya el último cliente para hablar.",
+ "vocab": [
+  {
+   "id": "v:計画",
+   "jp": "計画",
+   "kana": "けいかく",
+   "es": [
+    "plan (proyecto)"
+   ],
+   "pos": "vs",
+   "note": "también verbo: 計画する"
+  },
+  {
+   "id": "v:始発",
+   "jp": "始発",
+   "kana": "しはつ",
+   "es": [
+    "primer tren (del día)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:終点",
+   "jp": "終点",
+   "kana": "しゅうてん",
+   "es": [
+    "terminal (última parada)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:乗り物",
+   "jp": "乗り物",
+   "kana": "のりもの",
+   "es": [
+    "medio de transporte"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:乗り場",
+   "jp": "乗り場",
+   "kana": "のりば",
+   "es": [
+    "parada (de taxis, colectivos)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:地元",
+   "jp": "地元",
+   "kana": "じもと",
+   "es": [
+    "lugar de origen (mi ciudad)"
+   ],
+   "pos": "n",
+   "note": "la ciudad o el pueblo donde uno creció"
+  },
+  {
+   "id": "v:〜台",
+   "jp": "〜台",
+   "kana": "だい",
+   "es": [
+    "(contador de máquinas y vehículos)"
+   ],
+   "pos": "ctr",
+   "note": "二台 (にだい), 三台 (さんだい)"
+  },
+  {
+   "id": "v:駅員",
+   "jp": "駅員",
+   "kana": "えきいん",
+   "es": [
+    "empleado de la estación"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せんもん学校",
+   "jp": "せんもん学校",
+   "kana": "せんもんがっこう",
+   "es": [
+    "escuela técnica (terciario)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:入学",
+   "jp": "入学",
+   "kana": "にゅうがく",
+   "es": [
+    "ingreso (a una escuela)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:社会",
+   "jp": "社会",
+   "kana": "しゃかい",
+   "es": [
+    "sociedad"
+   ],
+   "pos": "n",
+   "note": "社会に 出る: empezar la vida laboral"
+  },
+  {
+   "id": "v:本気",
+   "jp": "本気",
+   "kana": "ほんき",
+   "es": [
+    "en serio (de verdad)"
+   ],
+   "pos": "n",
+   "note": "本気で はたらく"
+  },
+  {
+   "id": "v:やる気",
+   "jp": "やる気",
+   "kana": "やるき",
+   "es": [
+    "ganas (motivación)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:通う",
+   "jp": "通う",
+   "kana": "かよう",
+   "es": [
+    "ir (con regularidad)"
+   ],
+   "pos": "v5",
+   "note": "学校に 通う"
+  },
+  {
+   "id": "v:空く",
+   "jp": "空く",
+   "kana": "あく",
+   "es": [
+    "quedar libre (vacío)"
+   ],
+   "pos": "v5",
+   "note": "席が 空いて いる; ≠ 開く"
+  },
+  {
+   "id": "v:がくひ",
+   "jp": "がくひ",
+   "kana": "がくひ",
+   "es": [
+    "cuota de estudios"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ためる",
+   "jp": "ためる",
+   "kana": "ためる",
+   "es": [
+    "juntar (ahorrar)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:せきにん",
+   "jp": "せきにん",
+   "kana": "せきにん",
+   "es": [
+    "responsabilidad"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まかせる",
+   "jp": "まかせる",
+   "kana": "まかせる",
+   "es": [
+    "dejar en manos de",
+    "confiar (una tarea)"
+   ],
+   "pos": "v1",
+   "note": "〜に まかせる"
+  },
+  {
+   "id": "v:しんじる",
+   "jp": "しんじる",
+   "kana": "しんじる",
+   "es": [
+    "creer (confiar en)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かわる",
+   "jp": "かわる",
+   "kana": "かわる",
+   "es": [
+    "cambiar(se)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:こうたい",
+   "jp": "こうたい",
+   "kana": "こうたい",
+   "es": [
+    "relevo (turnarse)"
+   ],
+   "pos": "vs",
+   "note": "〜と こうたいする"
+  },
+  {
+   "id": "v:シフト",
+   "jp": "シフト",
+   "kana": "シフト",
+   "es": [
+    "turno (horario de trabajo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じきゅう",
+   "jp": "じきゅう",
+   "kana": "じきゅう",
+   "es": [
+    "pago por hora"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:どりょく",
+   "jp": "どりょく",
+   "kana": "どりょく",
+   "es": [
+    "esfuerzo"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:さぼる",
+   "jp": "さぼる",
+   "kana": "さぼる",
+   "es": [
+    "faltar (sin motivo)",
+    "haraganear"
+   ],
+   "pos": "v5",
+   "note": "coloquial; se dice del que falta o se hace el vago"
+  },
+  {
+   "id": "v:りゆう",
+   "jp": "りゆう",
+   "kana": "りゆう",
+   "es": [
+    "motivo (razón)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たしかに",
+   "jp": "たしかに",
+   "kana": "たしかに",
+   "es": [
+    "es cierto"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:どんどん",
+   "jp": "どんどん",
+   "kana": "どんどん",
+   "es": [
+    "cada vez más",
+    "a toda marcha"
+   ],
+   "pos": "adv"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:画",
+   "ch": "画",
+   "es": [
+    "dibujo",
+    "plan (trazado)"
+   ],
+   "on": [
+    "ガ",
+    "カク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "画",
+     "es": "un cuadro con su marco: una imagen dibujada con trazos"
+    }
+   ],
+   "mn": "Un cuadro con su marco, dibujado trazo por trazo: así se traza de antemano un plan. En 計画 se lee カク.",
+   "words": [
+    "v:計画"
+   ],
+   "confuse": [
+    "j:面"
+   ]
+  },
+  {
+   "id": "j:始",
+   "ch": "始",
+   "es": [
+    "empezar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "はじ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "una mujer"
+    },
+    {
+     "p": "台",
+     "es": "una plataforma"
+    }
+   ],
+   "mn": "Una mujer (女) se sube a una plataforma (台) y empieza a hablar: así arranca todo. En 始発 se lee シ.",
+   "words": [
+    "v:始発"
+   ],
+   "confuse": [
+    "j:治"
+   ]
+  },
+  {
+   "id": "j:終",
+   "ch": "終",
+   "es": [
+    "terminar",
+    "final"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [
+    "お"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "un hilo"
+    },
+    {
+     "p": "冬",
+     "es": "el invierno"
+    }
+   ],
+   "mn": "El hilo (糸) se corta cuando llega el invierno (冬): se acabó, es el final. En 終点 se lee シュウ.",
+   "words": [
+    "v:終点"
+   ]
+  },
+  {
+   "id": "j:乗",
+   "ch": "乗",
+   "es": [
+    "subirse",
+    "montar"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "の"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "乗",
+     "es": "alguien trepado a un árbol (木) con los pies bien apoyados: montado"
+    }
+   ],
+   "mn": "Pensá en alguien trepado a un árbol (木), bien montado arriba. En 乗り物 y 乗り場 se lee の (のる: subirse).",
+   "words": [
+    "v:乗り物",
+    "v:乗り場"
+   ],
+   "confuse": [
+    "j:来"
+   ]
+  },
+  {
+   "id": "j:元",
+   "ch": "元",
+   "es": [
+    "origen",
+    "principio"
+   ],
+   "on": [
+    "ゲン",
+    "ガン"
+   ],
+   "kun": [
+    "もと"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "二",
+     "es": "dos rayas, como la cabeza"
+    },
+    {
+     "p": "儿",
+     "es": "unas piernas"
+    }
+   ],
+   "mn": "Dos rayas arriba como una cabeza y debajo dos piernas (儿): la persona tal como empieza, en su origen. En 地元, tu lugar de origen, se lee もと.",
+   "words": [
+    "v:地元"
+   ],
+   "confuse": [
+    "j:完",
+    "j:兄"
+   ]
+  },
+  {
+   "id": "j:台",
+   "ch": "台",
+   "es": [
+    "plataforma",
+    "contador de máquinas"
+   ],
+   "on": [
+    "ダイ",
+    "タイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "厶",
+     "es": "un gancho"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Un gancho (厶) sobre una boca (口): imaginá a alguien parado en una plataforma. Para contar máquinas y autos se usa 台: 二台 (にだい), dos taxis.",
+   "words": [
+    "v:〜台"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:causative",
+   "title": "Causativo: 〜せる／〜させる — hacer que; dejar que",
+   "pattern": "[godan あ]せる／[ichidan]させる／させる／こさせる",
+   "explain": "〜せる／〜させる sirve para hacer que otra persona haga algo, sea obligándola o dejándola: 母は わたしに べんきょうさせました (me hicieron estudiar), 親は わたしを 行かせて くれました (me dejaron ir). Los verbos en る de grupo ichidan sacan る y agregan させる (考える→考えさせる), los que terminan en u cambian a a + せる (待つ→待たせる, 行く→行かせる), する pasa a させる y 来る a こさせる. La persona que hace la acción lleva に si el verbo ya tiene objeto (わたしに 日本語を) y lo más natural es を si no lo tiene (子どもを 行かせる). El error típico es confundirlo con la pasiva: acá manda el que habla, no el que recibe la acción.",
+   "contrast": "La pasiva (〜れる／〜られる, u55) es lo que le hacen a uno: しかられる es \"que te reten\". El causativo es lo que uno hace hacer o deja hacer a otro: 行かせる es \"hacer ir\" o \"dejar ir\"."
+  },
+  {
+   "id": "g:sasete-kudasai",
+   "title": "〜させてください — dejame…, permítame…",
+   "pattern": "[causativo て] ください",
+   "explain": "〜させてください es pedir permiso para hacer algo uno mismo: 一人で はたらかせてください, 説明させてください. Se forma con el causativo en forma て y ください: la acción la hacés vos, pero le pedís al otro que te la deje hacer. En el trabajo se usa muchísimo, y 考えさせてください es la forma cortés de ganar tiempo. El error típico es decir 〜てください a secas, que le pide al otro que haga la acción.",
+   "contrast": "〜てもいいですか es una pregunta, \"¿puedo?\"; 〜させてください es un pedido más humilde y decidido, \"déjeme hacerlo\". Con 聞かせてください no pedís escuchar vos: le pedís al otro que te cuente."
+  },
+  {
+   "id": "g:tame-ni",
+   "title": "〜ために — para (meta voluntaria); por (causa)",
+   "pattern": "[verbo dic.／sust の] ために",
+   "explain": "〜ために expresa la meta de algo que uno hace a propósito: せんもん学校に 入学する ために、じきゅうの 高い シフトを えらびました. El verbo de la meta va en forma de diccionario, con un sustantivo lleva の (じぶんの ために), y los dos verbos tienen el mismo sujeto. También puede indicar causa, sobre todo con sustantivos: じこの ために, \"por el accidente\". El error típico es poner ます antes de ために.",
+   "contrast": "Con ように (u50) la meta no depende solo de uno (話せる ように); con ために depende de tu voluntad (話す ために)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u56-01",
+   "jp": "あのう、一度、一人ではたらかせてください。",
+   "es": "Eh… dejame trabajar sola una vez, por favor.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらかせて",
+     "v": "v:はたらく",
+     "g": "g:sasete-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-kudasai"
+   ]
+  },
+  {
+   "id": "s:u56-02",
+   "jp": "りゆうを聞かせてください。",
+   "es": "Contame el motivo, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "りゆう",
+     "v": "v:りゆう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞かせて",
+     "r": "きかせて",
+     "v": "v:聞く",
+     "g": "g:sasete-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-kudasai"
+   ]
+  },
+  {
+   "id": "s:u56-03",
+   "jp": "せんもん学校に入学するために、じきゅうの高いよるのシフトをえらびました。",
+   "es": "Para entrar a la escuela de hotelería, elegí el turno de noche, que paga más por hora.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "せんもん学校",
+     "r": "せんもんがっこう",
+     "v": "v:せんもん学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入学",
+     "r": "にゅうがく",
+     "v": "v:入学"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ために",
+     "g": "g:tame-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じきゅう",
+     "v": "v:じきゅう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "高い",
+     "r": "たかい",
+     "v": "v:高い"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "シフト",
+     "v": "v:シフト"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "えらびました",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tame-ni"
+   ],
+   "build": {
+    "chunks": [
+     "せんもん学校に",
+     "入学するために",
+     "じきゅうの高い",
+     "よるのシフトを",
+     "えらびました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u56-04",
+   "jp": "父と母は、十五さいのときから、わたしに日本語をべんきょうさせました。",
+   "es": "Mi papá y mi mamá me hicieron estudiar japonés desde que tenía quince años.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "父",
+     "r": "ちち",
+     "v": "v:父"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "さい",
+     "v": "v:〜さい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "v": "v:日本語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "させました",
+     "v": "v:する",
+     "g": "g:causative"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative"
+   ],
+   "build": {
+    "chunks": [
+     "父と母は",
+     "十五さいのときから",
+     "わたしに",
+     "日本語を",
+     "べんきょうさせました"
+    ],
+    "alts": [
+     [
+      "十五さいのときから",
+      "父と母は",
+      "わたしに",
+      "日本語を",
+      "べんきょうさせました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u56-05",
+   "jp": "がくひをためるために、本気でどりょくしています。",
+   "es": "Me esfuerzo en serio para juntar la cuota de estudios.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "がくひ",
+     "v": "v:がくひ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ためる",
+     "v": "v:ためる"
+    },
+    {
+     "t": "ために",
+     "g": "g:tame-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本気",
+     "r": "ほんき",
+     "v": "v:本気"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "どりょく",
+     "v": "v:どりょく"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tame-ni"
+   ],
+   "build": {
+    "chunks": [
+     "がくひを",
+     "ためるために",
+     "本気で",
+     "どりょくしています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u56-06",
+   "jp": "四月からせんもん学校に通って、社会に出るじゅんびをします。",
+   "es": "Desde abril voy a la escuela técnica y me preparo para salir al mundo laboral.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "せんもん学校",
+     "r": "せんもんがっこう",
+     "v": "v:せんもん学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "通って",
+     "r": "かよって",
+     "v": "v:通う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "社会",
+     "r": "しゃかい",
+     "v": "v:社会"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "出る",
+     "r": "でる",
+     "v": "v:出る"
+    },
+    {
+     "t": "じゅんび",
+     "v": "v:じゅんび"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "四月から",
+     "せんもん学校に",
+     "通って",
+     "社会に出る",
+     "じゅんびをします"
+    ],
+    "alts": [
+     [
+      "せんもん学校に",
+      "四月から",
+      "通って",
+      "社会に出る",
+      "じゅんびをします"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u56-07",
+   "jp": "来週の火曜日は、シフトが空いています。",
+   "es": "El martes de la semana que viene el turno está libre.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "シフト",
+     "v": "v:シフト"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "空いて",
+     "r": "あいて",
+     "v": "v:空く"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u56-08",
+   "jp": "たしかに、やる気はありますが、せきにんは大きいですよ。",
+   "es": "Es cierto que tenés ganas, pero la responsabilidad es grande.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たしかに",
+     "v": "v:たしかに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やる気",
+     "r": "やるき",
+     "v": "v:やる気"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せきにん",
+     "v": "v:せきにん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u56-09",
+   "jp": "少し、考えさせてください。",
+   "es": "Dejame pensarlo un poco.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "考えさせて",
+     "r": "かんがえさせて",
+     "v": "v:考える",
+     "g": "g:sasete-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-kudasai"
+   ]
+  },
+  {
+   "id": "s:u56-10",
+   "jp": "タオさんをしんじているので、火曜日は一人でレジをさせます。",
+   "es": "Tao, como confío en vos, el martes te dejo hacer la caja sola.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しんじて",
+     "v": "v:しんじる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "させます",
+     "v": "v:する",
+     "g": "g:causative"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative"
+   ],
+   "build": {
+    "chunks": [
+     "タオさんを",
+     "しんじているので",
+     "火曜日は",
+     "一人で",
+     "レジを",
+     "させます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u56-11",
+   "jp": "あさのシフトの人とこうたいするまで、後ろのへやから出ません。",
+   "es": "Hasta hacer el relevo con la persona del turno de la mañana, no salgo de la trastienda.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "シフト",
+     "v": "v:シフト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "こうたい",
+     "v": "v:こうたい"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "後ろ",
+     "r": "うしろ",
+     "v": "v:後ろ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "へや",
+     "v": "v:へや"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "出ません",
+     "r": "でません",
+     "v": "v:出る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あさのシフトの人と",
+     "こうたいするまで",
+     "後ろのへやから",
+     "出ません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u56-12",
+   "jp": "まかせてくださって、ありがとうございます。",
+   "es": "Gracias por dejarlo en mis manos.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "まかせて",
+     "v": "v:まかせる"
+    },
+    {
+     "t": "くださって",
+     "v": "v:くださる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u56-13",
+   "jp": "始発までの計画を、説明させてください。",
+   "es": "Dejame explicarte el plan hasta el primer tren.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "始発",
+     "r": "しはつ",
+     "v": "v:始発"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "計画",
+     "r": "けいかく",
+     "v": "v:計画"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "させて",
+     "v": "v:する",
+     "g": "g:sasete-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-kudasai"
+   ]
+  },
+  {
+   "id": "s:u56-14",
+   "jp": "地元にいる親をしんぱいさせたくないので、電話ではいつもげんきに話します。",
+   "es": "Como no quiero preocupar a mis padres, que están en mi ciudad, por teléfono siempre hablo con ánimo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "地元",
+     "r": "じもと",
+     "v": "v:地元"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "させたくない",
+     "v": "v:する",
+     "g": "g:causative"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "げんき",
+     "v": "v:げんき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話します",
+     "r": "はなします",
+     "v": "v:話す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative"
+   ]
+  },
+  {
+   "id": "s:u56-15",
+   "jp": "おきゃくさんをまたせたくないので、じゅんびはいそいでします。",
+   "es": "Como no quiero hacer esperar a los clientes, hago los preparativos apurada.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "またせたくない",
+     "v": "v:まつ",
+     "g": "g:causative"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じゅんび",
+     "v": "v:じゅんび"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いそいで",
+     "v": "v:いそぐ"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:causative"
+   ]
+  },
+  {
+   "id": "s:u56-16",
+   "jp": "タクシーにのるために、人が乗り場にならんでいます。",
+   "es": "La gente hace fila en la parada para tomar un taxi.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のる",
+     "v": "v:のる"
+    },
+    {
+     "t": "ために",
+     "g": "g:tame-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "乗り場",
+     "r": "のりば",
+     "v": "v:乗り場"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならんで",
+     "v": "v:ならぶ"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tame-ni"
+   ],
+   "build": {
+    "chunks": [
+     "タクシーに",
+     "のるために",
+     "人が",
+     "乗り場に",
+     "ならんでいます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u56-17",
+   "jp": "駅員さんは、乗り物のことをどんどん聞かれます。",
+   "es": "Al empleado de la estación le preguntan un montón de cosas sobre los medios de transporte, una tras otra.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "駅員",
+     "r": "えきいん",
+     "v": "v:駅員"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "乗り物",
+     "r": "のりもの",
+     "v": "v:乗り物"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "どんどん",
+     "v": "v:どんどん"
+    },
+    {
+     "t": "聞かれます",
+     "r": "きかれます",
+     "v": "v:聞く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u56-18",
+   "jp": "バスの終点には、いつもタクシーが二台止まっています。",
+   "es": "En la última parada del colectivo siempre hay dos taxis estacionados.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "終点",
+     "r": "しゅうてん",
+     "v": "v:終点"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二台",
+     "r": "にだい",
+     "v": "v:〜台"
+    },
+    {
+     "t": "止まって",
+     "r": "とまって",
+     "v": "v:止まる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Una noche sola",
+  "lines": [
+   {
+    "narr": "Noviembre, casi las tres de la madrugada. Se fue el último cliente y Tao, con la libreta cerrada contra el pecho, se queda parada frente al mostrador. Se nota que ensayó la frase."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u56-02"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-03"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u56-09"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u56-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u56-11"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-12"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u56-13"
+   },
+   {
+    "narr": "Por fin abre la libreta: una página entera con el plan hora por hora hasta el primer tren. En el margen hay una línea tachada con tinta fuerte: «llamar a la trastienda»."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué le pide Tao al principio?",
+    "options": [
+     "Que la deje trabajar sola una vez",
+     "Que le cambie el turno",
+     "Que le suba el pago por hora"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué eligió Tao el turno de noche?",
+    "options": [
+     "Paga más por hora y junta para la escuela de hotelería",
+     "Le gusta más la noche que el día",
+     "Sus padres se lo pidieron"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le prometés a Tao?",
+    "options": [
+     "No salir de la trastienda hasta el relevo de la mañana",
+     "Volver a casa a dormir",
+     "Atender la caja junto a ella"
+    ],
+    "answer": 0
+   }
+  ],
+  "recap": "La última vez, Tao te contó que quiere entrar a una escuela de hotelería para trabajar en una recepción, y ensayaron la entrevista de marzo: usó まいる para el amigo del huésped, se rieron y lo repitió hasta que le salió.",
+  "hook": "El martes que viene, Tao tiene la caja para ella sola, y vos prometiste no salir de la trastienda hasta el relevo. Cuando llegue la fila del primer tren, ¿va a aguantar sin llamarte?"
+ }
+}

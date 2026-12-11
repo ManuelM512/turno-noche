@@ -1,0 +1,1333 @@
+{
+ "id": "u24",
+ "n": 24,
+ "level": "N5",
+ "title": "Escribí acá, por favor",
+ "theme": "Forma て; 〜てください; 〜ませんか",
+ "character": "c:tencho",
+ "intro": "Llega un pedido grande y Mori te da instrucciones rápidas: esperá, mostrá, escribí, sentate. Todo en forma て.",
+ "vocab": [
+  {
+   "id": "v:見る",
+   "jp": "見る",
+   "kana": "みる",
+   "es": [
+    "ver",
+    "mirar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:聞く",
+   "jp": "聞く",
+   "kana": "きく",
+   "es": [
+    "escuchar",
+    "preguntar"
+   ],
+   "pos": "v5",
+   "note": "Sirve para \"escuchar\" y para \"preguntar\" (alguien)."
+  },
+  {
+   "id": "v:読む",
+   "jp": "読む",
+   "kana": "よむ",
+   "es": [
+    "leer"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:書く",
+   "jp": "書く",
+   "kana": "かく",
+   "es": [
+    "escribir"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:立つ",
+   "jp": "立つ",
+   "kana": "たつ",
+   "es": [
+    "pararse",
+    "ponerse de pie"
+   ],
+   "pos": "v5",
+   "note": "Ponerse de pie (no \"estar parado\" de manera permanente)."
+  },
+  {
+   "id": "v:すわる",
+   "jp": "すわる",
+   "kana": "すわる",
+   "es": [
+    "sentarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:まつ",
+   "jp": "まつ",
+   "kana": "まつ",
+   "es": [
+    "esperar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:もつ",
+   "jp": "もつ",
+   "kana": "もつ",
+   "es": [
+    "tener (en la mano)",
+    "llevar"
+   ],
+   "pos": "v5",
+   "note": "Tener algo en la mano o llevarlo encima."
+  },
+  {
+   "id": "v:おく",
+   "jp": "おく",
+   "kana": "おく",
+   "es": [
+    "poner",
+    "dejar"
+   ],
+   "pos": "v5",
+   "note": "Poner algo en un lugar y dejarlo ahí."
+  },
+  {
+   "id": "v:おしえる",
+   "jp": "おしえる",
+   "kana": "おしえる",
+   "es": [
+    "enseñar",
+    "decir (información)"
+   ],
+   "pos": "v1",
+   "note": "Enseñar, pero también decir/indicar algo (un camino, un nombre)."
+  },
+  {
+   "id": "v:あける",
+   "jp": "あける",
+   "kana": "あける",
+   "es": [
+    "abrir"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:しめる",
+   "jp": "しめる",
+   "kana": "しめる",
+   "es": [
+    "cerrar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:つかう",
+   "jp": "つかう",
+   "kana": "つかう",
+   "es": [
+    "usar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:テレビ",
+   "jp": "テレビ",
+   "kana": "テレビ",
+   "es": [
+    "televisión"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まんが",
+   "jp": "まんが",
+   "kana": "まんが",
+   "es": [
+    "historieta",
+    "manga"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ことば",
+   "jp": "ことば",
+   "kana": "ことば",
+   "es": [
+    "palabra",
+    "idioma"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ページ",
+   "jp": "ページ",
+   "kana": "ページ",
+   "es": [
+    "página"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かんじ",
+   "jp": "かんじ",
+   "kana": "かんじ",
+   "es": [
+    "kanji"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひらがな",
+   "jp": "ひらがな",
+   "kana": "ひらがな",
+   "es": [
+    "hiragana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おんがく",
+   "jp": "おんがく",
+   "kana": "おんがく",
+   "es": [
+    "música"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:てがみ",
+   "jp": "てがみ",
+   "kana": "てがみ",
+   "es": [
+    "carta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かばん",
+   "jp": "かばん",
+   "kana": "かばん",
+   "es": [
+    "bolso",
+    "mochila"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:けしゴム",
+   "jp": "けしゴム",
+   "kana": "けしごむ",
+   "es": [
+    "goma de borrar"
+   ],
+   "pos": "n",
+   "note": "La goma de borrar; en japonés se escribe mitad hiragana, mitad katakana."
+  },
+  {
+   "id": "v:ボールペン",
+   "jp": "ボールペン",
+   "kana": "ボールペン",
+   "es": [
+    "birome",
+    "bolígrafo"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:見",
+   "ch": "見",
+   "es": [
+    "ver",
+    "mirar"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "み"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "目",
+     "es": "ojo"
+    },
+    {
+     "p": "儿",
+     "es": "piernas"
+    }
+   ],
+   "mn": "Un ojo grande arriba que camina sobre dos piernitas: alguien que sale a ver el mundo con sus propios ojos.",
+   "words": [
+    "v:見る"
+   ],
+   "confuse": [
+    "j:貝",
+    "j:目"
+   ]
+  },
+  {
+   "id": "j:聞",
+   "ch": "聞",
+   "es": [
+    "oír",
+    "escuchar",
+    "preguntar"
+   ],
+   "on": [
+    "ブン",
+    "モン"
+   ],
+   "kun": [
+    "き"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "portón"
+    },
+    {
+     "p": "耳",
+     "es": "oreja"
+    }
+   ],
+   "mn": "Una oreja pegada al portón para oír lo que pasa del otro lado: escuchar (y de ahí, preguntar). Primo de 門, y los dos se leen モン.",
+   "words": [
+    "v:聞く"
+   ],
+   "confuse": [
+    "j:間",
+    "j:問",
+    "j:門"
+   ]
+  },
+  {
+   "id": "j:読",
+   "ch": "読",
+   "es": [
+    "leer"
+   ],
+   "on": [
+    "ドク"
+   ],
+   "kun": [
+    "よ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "売",
+     "es": "vender"
+    }
+   ],
+   "mn": "A la izquierda las palabras, a la derecha algo que se vende: leer es como \"vender\" en voz alta las palabras de la página.",
+   "words": [
+    "v:読む"
+   ],
+   "confuse": [
+    "j:語",
+    "j:話"
+   ]
+  },
+  {
+   "id": "j:書",
+   "ch": "書",
+   "es": [
+    "escribir"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "聿",
+     "es": "mano que sostiene un pincel"
+    },
+    {
+     "p": "日",
+     "es": "sol (acá, la hoja)"
+    }
+   ],
+   "mn": "Arriba una mano con el pincel, abajo la hoja donde se apoya: la mano escribe sobre el papel. Un libro, una carta, una nota: todo es 書.",
+   "words": [
+    "v:書く"
+   ],
+   "confuse": [
+    "j:事",
+    "j:昼"
+   ]
+  },
+  {
+   "id": "j:立",
+   "ch": "立",
+   "es": [
+    "pararse",
+    "ponerse de pie"
+   ],
+   "on": [
+    "リツ"
+   ],
+   "kun": [
+    "た"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "立",
+     "es": "una persona con los brazos abiertos parada sobre una línea de suelo"
+    }
+   ],
+   "mn": "Una persona con los brazos abiertos, bien plantada sobre la línea del piso: de pie, firme, lista para atender.",
+   "words": [
+    "v:立つ"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-form",
+   "title": "Forma て: cómo se forma (〜って, 〜んで, 〜いて, 〜して…)",
+   "pattern": "[verbo]て／で",
+   "explain": "La forma て es el verbo \"listo para conectarse\": pedidos, invitaciones y, más adelante, muchas cosas más. En los verbos con る al final (ichidan: 見る, あける) se cambia る por て; en los otros depende de la terminación: う・つ・る → って, む・ぶ・ぬ → んで, く → いて (ぐ → いで), す → して. Lo que más se olvida es el sonido: 読む → 読んで (con ん), no 読って; y 行く es la excepción: 行って, no 行いて.",
+   "contrast": "来る → 来て y する → して no siguen ninguna regla, así que se memorizan. Ojo con los dos る: 見る → 見て (ichidan), pero つくる → つくって y かえる → かえって (godan)."
+  },
+  {
+   "id": "g:te-kudasai",
+   "title": "〜てください — pedido cortés",
+   "pattern": "[verbo]て ください",
+   "explain": "Verbo en forma て + ください es el pedido cortés de todos los días: \"hacé tal cosa, por favor\". Es lo que decís al cliente (\"ちょっとまってください\") y lo que te dice Mori en el mostrador. Se usa con quien está a tu nivel o más arriba; con amigos alcanza con la forma て sola. El error típico es agregar を antes de ください como en \"〜をください\": acá no, el verbo va solo y pegado a ください.",
+   "contrast": "〜をください pide una cosa (水をください); 〜てください pide una acción (まってください). Primero el qué, después el hacer."
+  },
+  {
+   "id": "g:masenka",
+   "title": "〜ませんか — invitar",
+   "pattern": "[verbo]ませんか",
+   "explain": "〜ませんか es la invitación amable: \"¿no querés…?\", \"¿por qué no…?\". Se dice con los verbos en ます cambiando ます por ませんか, y suena mucho más suave que preguntar directo. Lo típico es traducirlo literal como pregunta negativa; en japonés es una invitación. La respuesta cálida es ええ、〜ましょう o はい、いただきます.",
+   "contrast": "〜ませんか invita (¿no querés ver?) y 〜ましょう acepta o propone (¡veamos!). 見ませんか → ええ、見ましょう."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u24-01",
+   "jp": "ちょっとまってください。",
+   "es": "Esperá un momentito, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "ま",
+     "v": "v:まつ"
+    },
+    {
+     "t": "って",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-02",
+   "jp": "このノートを見てください。",
+   "es": "Mirá este cuaderno, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "て",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "このノートを",
+     "見て",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u24-03",
+   "jp": "このページを読んでください。",
+   "es": "Leé esta página, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読",
+     "r": "よ",
+     "v": "v:読む"
+    },
+    {
+     "t": "んで",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "このページを",
+     "読んで",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u24-04",
+   "jp": "ここにひらがなを書いてください。",
+   "es": "Escribí acá en hiragana, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ひらがな",
+     "v": "v:ひらがな"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書",
+     "r": "か",
+     "v": "v:書く"
+    },
+    {
+     "t": "いて",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "ここに",
+     "ひらがなを",
+     "書いて",
+     "ください"
+    ],
+    "alts": [
+     [
+      "ひらがなを",
+      "ここに",
+      "書いて",
+      "ください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u24-05",
+   "jp": "このボールペンとけしゴムをつかってください。",
+   "es": "Usá esta birome y esta goma, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ボールペン",
+     "v": "v:ボールペン"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "けしゴム",
+     "v": "v:けしゴム"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つか",
+     "v": "v:つかう"
+    },
+    {
+     "t": "って",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-06",
+   "jp": "レジの前に立ってください。",
+   "es": "Ponete de pie delante de la caja, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "立",
+     "r": "た",
+     "v": "v:立つ"
+    },
+    {
+     "t": "って",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "レジの前に",
+     "立って",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u24-07",
+   "jp": "どうぞ、すわってください。",
+   "es": "Adelante, sentate, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すわ",
+     "v": "v:すわる"
+    },
+    {
+     "t": "って",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-08",
+   "jp": "かばんをここにおいてください。",
+   "es": "Dejá el bolso acá, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "かばん",
+     "v": "v:かばん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "お",
+     "v": "v:おく"
+    },
+    {
+     "t": "いて",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "かばんを",
+     "ここに",
+     "おいて",
+     "ください"
+    ],
+    "alts": [
+     [
+      "ここに",
+      "かばんを",
+      "おいて",
+      "ください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u24-09",
+   "jp": "すみません、まどをあけてください。",
+   "es": "Disculpá, abrí la ventana, por favor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あけ",
+     "v": "v:あける"
+    },
+    {
+     "t": "て",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-10",
+   "jp": "すみません、ドアをしめてください。",
+   "es": "Disculpá, cerrá la puerta, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しめ",
+     "v": "v:しめる"
+    },
+    {
+     "t": "て",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-11",
+   "jp": "すみません、このことばをおしえてください。",
+   "es": "Disculpe, ¿me enseña esta palabra, por favor?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえ",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "て",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u24-12",
+   "jp": "いっしょにおんがくを聞きませんか。",
+   "es": "¿Escuchamos música?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "おんがく",
+     "v": "v:おんがく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞き",
+     "r": "きき",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ませんか",
+     "g": "g:masenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masenka"
+   ],
+   "build": {
+    "chunks": [
+     "いっしょに",
+     "おんがくを",
+     "聞きませんか"
+    ],
+    "alts": [
+     [
+      "おんがくを",
+      "いっしょに",
+      "聞きませんか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u24-13",
+   "jp": "ええ、聞きましょう。",
+   "es": "Sí, escuchemos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ええ",
+     "v": "v:ええ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "聞き",
+     "r": "きき",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ましょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u24-14",
+   "jp": "みかんを食べませんか。",
+   "es": "¿No querés comer una mandarina?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "みかん",
+     "v": "v:みかん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べ",
+     "r": "たべ",
+     "v": "v:食べる"
+    },
+    {
+     "t": "ませんか",
+     "g": "g:masenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masenka"
+   ]
+  },
+  {
+   "id": "s:u24-15",
+   "jp": "いっしょにビールを飲みませんか。",
+   "es": "¿Tomamos una cerveza juntos?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "ビール",
+     "v": "v:ビール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "ませんか",
+     "g": "g:masenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masenka"
+   ],
+   "build": {
+    "chunks": [
+     "いっしょに",
+     "ビールを",
+     "飲みませんか"
+    ],
+    "alts": [
+     [
+      "ビールを",
+      "いっしょに",
+      "飲みませんか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u24-16",
+   "jp": "いっしょにおちゃを飲みませんか。",
+   "es": "¿Tomamos un té juntos?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "ませんか",
+     "g": "g:masenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masenka"
+   ],
+   "build": {
+    "chunks": [
+     "いっしょに",
+     "おちゃを",
+     "飲みませんか"
+    ],
+    "alts": [
+     [
+      "おちゃを",
+      "いっしょに",
+      "飲みませんか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u24-17",
+   "jp": "このまんが、もって！",
+   "es": "¡Agarrame este manga!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まんが",
+     "v": "v:まんが"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "も",
+     "v": "v:もつ"
+    },
+    {
+     "t": "って",
+     "g": "g:te-form"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form"
+   ]
+  },
+  {
+   "id": "s:u24-18",
+   "jp": "すみません、このてがみを読んでください。",
+   "es": "Disculpá, leeme esta carta, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読",
+     "r": "よ",
+     "v": "v:読む"
+    },
+    {
+     "t": "んで",
+     "g": "g:te-form"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-form",
+    "g:te-kudasai"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Un pedido grande",
+  "lines": [
+   {
+    "narr": "Llega un pedido grande para la mañana: cajas, bolsas, un montón de papeles. Mori te hace señas desde el mostrador y habla rápido, con calma."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-01"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-03"
+   },
+   {
+    "narr": "Leés en voz alta. Es la primera página del cuaderno del turno, la que la primera noche no podías leer: una receta de té escrita a mano, con letra prolija. Al pie hay un nombre, \"Hana\", y una dirección vieja, de una calle que no conocés. Mori escucha sin decir nada."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-04"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-06"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-07"
+   },
+   {
+    "narr": "Cuando termina el apuro, Mori apaga la luz de la trastienda y pone el agua a calentar."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u24-16"
+   }
+  ],
+  "recap": "Mori preparó té siguiendo una receta escrita a mano en el cuaderno y aclaró que esa receta no era suya.",
+  "hook": "¿Quién es Hana, y por qué Mori guarda su cuaderno desde hace tantos años?",
+  "questions": [
+   {
+    "q": "¿Qué te pide Mori que hagas con la página?",
+    "options": [
+     "Que la leas",
+     "Que la copies",
+     "Que la guardes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué te pide Mori que escribas?",
+    "options": [
+     "Hiragana",
+     "Un número",
+     "Una dirección"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Al final, ¿qué te propone Mori?",
+    "options": [
+     "Tomar un té juntos",
+     "Salir a comprar",
+     "Escuchar música"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

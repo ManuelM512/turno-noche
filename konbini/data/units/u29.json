@@ -1,0 +1,1463 @@
+{
+ "id": "u29",
+ "n": 29,
+ "level": "N5",
+ "title": "Tren perdido",
+ "theme": "Transporte; で (medio); ごろ／ぐらい; 〜に行く (propósito)",
+ "character": "c:yuki",
+ "intro": "Yuki perdió el tren por quedarse repasando y tiene que cruzar la ciudad. Le ayudás a ver cuánto tarda cada opción.",
+ "vocab": [
+  {
+   "id": "v:電車",
+   "jp": "電車",
+   "kana": "でんしゃ",
+   "es": [
+    "tren"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:車",
+   "jp": "車",
+   "kana": "くるま",
+   "es": [
+    "auto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:駅",
+   "jp": "駅",
+   "kana": "えき",
+   "es": [
+    "estación"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:道",
+   "jp": "道",
+   "kana": "みち",
+   "es": [
+    "camino",
+    "calle"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:電気",
+   "jp": "電気",
+   "kana": "でんき",
+   "es": [
+    "luz",
+    "electricidad"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:時間",
+   "jp": "時間",
+   "kana": "じかん",
+   "es": [
+    "tiempo",
+    "horas"
+   ],
+   "pos": "n",
+   "note": "〜時間 = (duración) horas"
+  },
+  {
+   "id": "v:間",
+   "jp": "間",
+   "kana": "あいだ",
+   "es": [
+    "entre",
+    "intervalo"
+   ],
+   "pos": "n",
+   "note": "A と B の 間"
+  },
+  {
+   "id": "v:バス",
+   "jp": "バス",
+   "kana": "バス",
+   "es": [
+    "colectivo",
+    "autobús"
+   ],
+   "pos": "n",
+   "note": "colectivo o autobús, según el país"
+  },
+  {
+   "id": "v:タクシー",
+   "jp": "タクシー",
+   "kana": "タクシー",
+   "es": [
+    "taxi"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちかてつ",
+   "jp": "ちかてつ",
+   "kana": "ちかてつ",
+   "es": [
+    "subte",
+    "metro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じてんしゃ",
+   "jp": "じてんしゃ",
+   "kana": "じてんしゃ",
+   "es": [
+    "bicicleta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひこうき",
+   "jp": "ひこうき",
+   "kana": "ひこうき",
+   "es": [
+    "avión"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:のる",
+   "jp": "のる",
+   "kana": "のる",
+   "es": [
+    "subirse",
+    "tomar (un transporte)"
+   ],
+   "pos": "v5",
+   "note": "〜に のります"
+  },
+  {
+   "id": "v:おりる",
+   "jp": "おりる",
+   "kana": "おりる",
+   "es": [
+    "bajarse"
+   ],
+   "pos": "v1",
+   "note": "〜を おります"
+  },
+  {
+   "id": "v:のりかえる",
+   "jp": "のりかえる",
+   "kana": "のりかえる",
+   "es": [
+    "hacer transbordo"
+   ],
+   "pos": "v1",
+   "note": "〜で のりかえます = hago transbordo en…"
+  },
+  {
+   "id": "v:あるく",
+   "jp": "あるく",
+   "kana": "あるく",
+   "es": [
+    "caminar"
+   ],
+   "pos": "v5",
+   "note": "あるいて 行きます = voy a pie (no se dice あしで)"
+  },
+  {
+   "id": "v:かかる",
+   "jp": "かかる",
+   "kana": "かかる",
+   "es": [
+    "tardar",
+    "costar (tiempo, dinero)"
+   ],
+   "pos": "v5",
+   "note": "〜時間が かかります = tarda… horas"
+  },
+  {
+   "id": "v:ばんごう",
+   "jp": "ばんごう",
+   "kana": "ばんごう",
+   "es": [
+    "número"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せき",
+   "jp": "せき",
+   "kana": "せき",
+   "es": [
+    "asiento"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こむ",
+   "jp": "こむ",
+   "kana": "こむ",
+   "es": [
+    "estar lleno de gente"
+   ],
+   "pos": "v5",
+   "note": "こんでいます"
+  },
+  {
+   "id": "v:まんいん",
+   "jp": "まんいん",
+   "kana": "まんいん",
+   "es": [
+    "lleno (de pasajeros)"
+   ],
+   "pos": "n",
+   "note": "cartel de \"completo\"; también se dice del colectivo o tren repleto"
+  },
+  {
+   "id": "v:つける",
+   "jp": "つける",
+   "kana": "つける",
+   "es": [
+    "prender",
+    "encender"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:けす",
+   "jp": "けす",
+   "kana": "けす",
+   "es": [
+    "apagar",
+    "borrar"
+   ],
+   "pos": "v5"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:電",
+   "ch": "電",
+   "es": [
+    "electricidad"
+   ],
+   "on": [
+    "デン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "雨",
+     "es": "lluvia"
+    },
+    {
+     "p": "电",
+     "es": "rayo (申) con la cola en gancho"
+    }
+   ],
+   "mn": "Arriba la lluvia (雨) de una tormenta, abajo el rayo que cae y termina en gancho: esa es la electricidad (デン). Con 車 hace 電車, el tren que corre con ella.",
+   "words": [
+    "v:電車",
+    "v:電気"
+   ],
+   "confuse": [
+    "j:雷",
+    "j:雨"
+   ]
+  },
+  {
+   "id": "j:車",
+   "ch": "車",
+   "es": [
+    "auto",
+    "vehículo"
+   ],
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "くるま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "車",
+     "es": "un carro visto desde arriba: la cabina en el medio, un eje y una rueda a cada lado"
+    }
+   ],
+   "mn": "Mirá un carro desde arriba: la cabina en el centro y el eje que cruza con una rueda a cada lado. Solo es くるま (auto); dentro de 電車 se lee しゃ.",
+   "words": [
+    "v:車",
+    "v:電車"
+   ],
+   "confuse": [
+    "j:東"
+   ]
+  },
+  {
+   "id": "j:駅",
+   "ch": "駅",
+   "es": [
+    "estación"
+   ],
+   "on": [
+    "エキ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "馬",
+     "es": "caballo"
+    },
+    {
+     "p": "尺",
+     "es": "tramo, medida de camino"
+    }
+   ],
+   "mn": "En cada tramo (尺) del camino había una posta donde se cambiaban los caballos (馬): la estación. Hoy en vez de caballos hay trenes, pero sigue siendo el 駅 (えき).",
+   "words": [
+    "v:駅"
+   ]
+  },
+  {
+   "id": "j:道",
+   "ch": "道",
+   "es": [
+    "camino",
+    "calle"
+   ],
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "みち"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "andar, avanzar por el camino"
+    },
+    {
+     "p": "首",
+     "es": "cabeza"
+    }
+   ],
+   "mn": "Una cabeza (首) que avanza (辶) por delante de los pies: andás con la vista puesta en el camino. Las calles del barrio son みち.",
+   "words": [
+    "v:道"
+   ]
+  },
+  {
+   "id": "j:間",
+   "ch": "間",
+   "es": [
+    "entre",
+    "intervalo"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "あいだ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "portón"
+    },
+    {
+     "p": "日",
+     "es": "sol"
+    }
+   ],
+   "mn": "El sol (日) que se cuela por la rendija entre las dos hojas del portón (門): el espacio de en medio. Por eso 間 es \"entre\" y también el intervalo de tiempo, como en 時間.",
+   "words": [
+    "v:間",
+    "v:時間"
+   ],
+   "confuse": [
+    "j:聞",
+    "j:問",
+    "j:門"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:de-means",
+   "title": "で — medio, herramienta, idioma",
+   "pattern": "[medio] で [verbo]",
+   "explain": "で dice con qué o en qué hacés algo: 電車で 行きます (voy en tren), スマホで れんしゅうします (practico por celular). Se pega al medio, sin pensar en \"en\" o \"con\": un solo で cubre los dos. El error típico es usar に porque el español dice \"voy a la estación\": に marca el destino, y el medio va con で. Y para ir a pie no hay で: あるいて 行きます.",
+   "contrast": "Ya conocés で de lugar (としょかんで べんきょうします: dónde). Si lo que va antes responde \"¿dónde?\" es lugar; si responde \"¿cómo / con qué?\" es medio. Ojo: のる lleva に (電車に のります) y おりる lleva を (バスを おります), porque ahí el tren no es el medio sino aquello a lo que subís o de lo que bajás."
+  },
+  {
+   "id": "g:goro-gurai",
+   "title": "ごろ／ぐらい — hora aproximada y cantidad aproximada",
+   "pattern": "[hora] ごろ／[cantidad] ぐらい",
+   "explain": "Los dos significan \"más o menos\", pero cada uno tiene su lugar. ごろ va después de un momento del reloj: 一時ごろ es \"hacia la una\". ぐらい va después de una cantidad o una duración: 一時間ぐらい es \"como una hora\", 十分ぐらい \"unos diez minutos\". El error de siempre es decir 一時間ごろ o 一時ぐらい; fijate si hablás de un punto del reloj o de cuánto dura algo.",
+   "contrast": "一時 es \"la una\" (un punto) y 一時間 es \"una hora\" (una duración): ese 間 (かん) cambia todo. Los japoneses a veces mezclan ごろ y ぐらい, pero acá usamos cada uno donde corresponde."
+  },
+  {
+   "id": "g:ni-iku-purpose",
+   "title": "〜に行く・〜に来る — ir a hacer algo",
+   "pattern": "[raíz del verbo] に 行きます",
+   "explain": "Para decir \"voy a hacer algo\" sacás el ます del verbo y pegás に antes de 行きます o 来ます: 買います → 買いに 行きます (voy a comprar). Con verbos de acción como 買い物 o れんしゅう también va directo: 買い物に 来ます. No lleva \"para\": el に ya lo dice. El error típico es poner el verbo en forma て (買って 行きます), que significa otra cosa.",
+   "contrast": "買いに 行きます es \"voy con el propósito de comprar\"; 買って 行きます es \"compro y después me voy (con eso)\". En la primera, el motivo del viaje es el verbo; en la segunda, son dos acciones seguidas."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u29-01",
+   "jp": "あのう、電車がもうありません。",
+   "es": "Eh… ya no hay más trenes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-02",
+   "jp": "ゆきさん、うちまで何でかえりますか。",
+   "es": "Yuki, ¿en qué volvés a casa?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-means"
+    },
+    {
+     "t": "かえります",
+     "v": "v:かえる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-means"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさん",
+     "うちまで",
+     "何で",
+     "かえりますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-03",
+   "jp": "バスでかえりますが、一時間半ぐらいかかります。",
+   "es": "Voy a volver en colectivo, pero tarda como una hora y media.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-means"
+    },
+    {
+     "t": "かえります",
+     "v": "v:かえる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "半",
+     "r": "はん",
+     "v": "v:半"
+    },
+    {
+     "t": "ぐらい",
+     "p": true,
+     "g": "g:goro-gurai"
+    },
+    {
+     "t": "かかります",
+     "v": "v:かかる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-means",
+    "g:goro-gurai"
+   ],
+   "build": {
+    "chunks": [
+     "バスで",
+     "かえりますが",
+     "一時間半ぐらい",
+     "かかります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-04",
+   "jp": "ちかてつは一時ごろまでありますよ。",
+   "es": "El subte funciona hasta la una, más o menos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ちかてつ",
+     "v": "v:ちかてつ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "ごろ",
+     "p": true,
+     "g": "g:goro-gurai"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goro-gurai"
+   ]
+  },
+  {
+   "id": "s:u29-05",
+   "jp": "じゃあ、ちかてつにのって、駅でのりかえます。",
+   "es": "Entonces me tomo el subte y hago el transbordo en una estación.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "じゃあ",
+     "v": "v:じゃあ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちかてつ",
+     "v": "v:ちかてつ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のって",
+     "v": "v:のる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "のりかえます",
+     "v": "v:のりかえる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-06",
+   "jp": "あのう、けいたいのばんごうをおしえてください。",
+   "es": "Eh… ¿me decís el número de tu celular?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいたい",
+     "v": "v:けいたい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ばんごう",
+     "v": "v:ばんごう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-07",
+   "jp": "かえってから、スマホでれんしゅうしませんか。",
+   "es": "Después de llegar a casa, ¿practicamos por celular?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-means"
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "しません",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-means"
+   ],
+   "build": {
+    "chunks": [
+     "かえってから",
+     "スマホで",
+     "れんしゅうしませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-08",
+   "jp": "あした、れんしゅうに来ます。",
+   "es": "Mañana vengo a practicar.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-iku-purpose"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-iku-purpose"
+   ]
+  },
+  {
+   "id": "s:u29-09",
+   "jp": "しゅうでんにおくれましたから、タクシーでかえります。",
+   "es": "Perdí el último tren, así que me vuelvo en taxi.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゅうでん",
+     "v": "v:しゅうでん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おくれました",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-means"
+    },
+    {
+     "t": "かえります",
+     "v": "v:かえる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-means"
+   ],
+   "build": {
+    "chunks": [
+     "しゅうでんに",
+     "おくれましたから",
+     "タクシーで",
+     "かえります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-10",
+   "jp": "よくじてんしゃで買い物に来ます。",
+   "es": "Vengo seguido en bicicleta a hacer las compras.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "じてんしゃ",
+     "v": "v:じてんしゃ"
+    },
+    {
+     "t": "で",
+     "p": true,
+     "g": "g:de-means"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "v": "v:買い物"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-iku-purpose"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-means",
+    "g:ni-iku-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "よく",
+     "じてんしゃで",
+     "買い物に",
+     "来ます"
+    ],
+    "alts": [
+     [
+      "じてんしゃで",
+      "よく",
+      "買い物に",
+      "来ます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u29-11",
+   "jp": "ひこうきを見に行きます！",
+   "es": "¡Voy a ver los aviones!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-iku-purpose"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-iku-purpose"
+   ]
+  },
+  {
+   "id": "s:u29-12",
+   "jp": "すみません、ここの電気をつけてもいいですか。",
+   "es": "Disculpe, ¿puedo prender la luz de acá?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つけて",
+     "v": "v:つける"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-13",
+   "jp": "れんしゅうがおわってから、電気をけしてねます。",
+   "es": "Cuando termine de practicar, apago la luz y me duermo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おわって",
+     "v": "v:おわる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "けして",
+     "v": "v:けす"
+    },
+    {
+     "t": "ねます",
+     "v": "v:ねる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-14",
+   "jp": "店と駅の間は、あるいて十分ぐらいです。",
+   "es": "Entre el local y la estación hay unos diez minutos a pie.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "間",
+     "r": "あいだ",
+     "v": "v:間"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あるいて",
+     "v": "v:あるく"
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "ぐらい",
+     "p": true,
+     "g": "g:goro-gurai"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goro-gurai"
+   ],
+   "build": {
+    "chunks": [
+     "店と駅の間は",
+     "あるいて",
+     "十分ぐらい",
+     "です"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-15",
+   "jp": "バスをおりて、せまい道を十分ぐらいあるきます。",
+   "es": "Me bajo del colectivo y camino unos diez minutos por una calle angosta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おりて",
+     "v": "v:おりる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せまい",
+     "v": "v:せまい"
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "ぐらい",
+     "p": true,
+     "g": "g:goro-gurai"
+    },
+    {
+     "t": "あるきます",
+     "v": "v:あるく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goro-gurai"
+   ],
+   "build": {
+    "chunks": [
+     "バスをおりて",
+     "せまい道を",
+     "十分ぐらい",
+     "あるきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-16",
+   "jp": "おにぎりを買いに来ました。",
+   "es": "Vine a comprar onigiri.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買い",
+     "r": "かい",
+     "v": "v:買う"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-iku-purpose"
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-iku-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "おにぎりを",
+     "買いに",
+     "来ました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u29-17",
+   "jp": "ゆうがたのバスはいつもまんいんで、せきがありません。",
+   "es": "El colectivo de la tarde siempre va lleno y no hay asientos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゆうがた",
+     "v": "v:ゆうがた"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "まんいん",
+     "v": "v:まんいん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せき",
+     "v": "v:せき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u29-18",
+   "jp": "道がこんでいますから、車はおそいですよ。",
+   "es": "Como hay mucho tránsito, ir en auto es lento.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こんでいます",
+     "v": "v:こむ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "車",
+     "r": "くるま",
+     "v": "v:車"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おそい",
+     "v": "v:おそい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Práctica por teléfono",
+  "lines": [
+   {
+    "narr": "Yuki se pasó la noche repasando en la barra de la ventana. De golpe mira el reloj y cierra el cuaderno."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u29-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u29-04"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-05"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u29-08"
+   },
+   {
+    "narr": "Le dictás tu número. Pasadas las dos, en un rato sin clientes, suena tu celular: es Yuki, ya en su casa. Habla en español cinco minutos seguidos, sin trabarse ni una vez."
+   }
+  ],
+  "recap": "En la práctica Yuki se trabó y confesó que le da miedo quedarse en blanco en el examen oral, donde no se puede usar diccionario.",
+  "hook": "Faltan días para el 3 de marzo. ¿Le saldrá igual de bien frente a la profesora, sin un teléfono en la mano?",
+  "questions": [
+   {
+    "q": "Al principio, ¿cómo piensa volver a casa Yuki?",
+    "options": [
+     "En colectivo, y tarda una hora y media",
+     "En subte, con transbordo",
+     "En taxi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le avisás sobre el subte?",
+    "options": [
+     "Que funciona hasta la una más o menos",
+     "Que ya no funciona",
+     "Que tarda tres horas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué te pide Yuki antes de irse?",
+    "options": [
+     "Que le prestes un diccionario",
+     "El número de tu celular, para practicar por teléfono",
+     "Que llames un taxi"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

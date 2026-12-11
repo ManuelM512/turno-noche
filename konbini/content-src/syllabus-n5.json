@@ -1,0 +1,5792 @@
+{
+  "units": [
+    {
+      "id": "u11",
+      "n": 11,
+      "level": "N5",
+      "title": "El delantal con nombre",
+      "theme": "Presentarse: は, です, か, じゃありません… y los tratamientos",
+      "character": "c:tencho",
+      "intro": "Mori te presenta a los habituales con tu nombre recién bordado en el delantal. Hoy vas a decir quién sos y qué hacés en ヨルマート.",
+      "vocab": [
+        {
+          "jp": "日本",
+          "kana": "にほん",
+          "es": [
+            "Japón"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "日本人",
+          "kana": "にほんじん",
+          "es": [
+            "japonés",
+            "japonesa (persona)"
+          ],
+          "pos": "n",
+          "note": "〜じん = nacionalidad"
+        },
+        {
+          "jp": "人",
+          "kana": "ひと",
+          "es": [
+            "persona",
+            "gente"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "本",
+          "kana": "ほん",
+          "es": [
+            "libro"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "何",
+          "kana": "なに",
+          "es": [
+            "qué"
+          ],
+          "pos": "pn",
+          "note": "se lee なん antes de です, の y contadores"
+        },
+        {
+          "jp": "店",
+          "kana": "みせ",
+          "es": [
+            "tienda",
+            "local"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しごと",
+          "kana": "しごと",
+          "es": [
+            "trabajo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "てんいん",
+          "kana": "てんいん",
+          "es": [
+            "empleado de tienda",
+            "empleada de tienda"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かいしゃいん",
+          "kana": "かいしゃいん",
+          "es": [
+            "empleado de empresa",
+            "oficinista"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "こちら",
+          "kana": "こちら",
+          "es": [
+            "esta persona (cortés)",
+            "por aquí"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "こちらこそ",
+          "kana": "こちらこそ",
+          "es": [
+            "el gusto es mío",
+            "igualmente"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "どなた",
+          "kana": "どなた",
+          "es": [
+            "¿quién? (cortés)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "そう",
+          "kana": "そう",
+          "es": [
+            "así"
+          ],
+          "pos": "adv",
+          "note": "そうです = así es"
+        },
+        {
+          "jp": "そうですか",
+          "kana": "そうですか",
+          "es": [
+            "ah, ¿sí?",
+            "ya veo"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "ええ",
+          "kana": "ええ",
+          "es": [
+            "sí (más suave que はい)"
+          ],
+          "pos": "int"
+        },
+        {
+          "jp": "あのう",
+          "kana": "あのう",
+          "es": [
+            "eh… (para llamar la atención con cortesía)"
+          ],
+          "pos": "int"
+        },
+        {
+          "jp": "ほんとう",
+          "kana": "ほんとう",
+          "es": [
+            "verdad"
+          ],
+          "pos": "n",
+          "note": "ほんとうですか = ¿en serio?"
+        },
+        {
+          "jp": "おつかれさまです",
+          "kana": "おつかれさまです",
+          "es": [
+            "buen trabajo",
+            "(saludo entre compañeros)"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "しつれいします",
+          "kana": "しつれいします",
+          "es": [
+            "con permiso"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "みなさん",
+          "kana": "みなさん",
+          "es": [
+            "todos (ustedes)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "せんぱい",
+          "kana": "せんぱい",
+          "es": [
+            "compañero con más antigüedad",
+            "superior"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "よる",
+          "kana": "よる",
+          "es": [
+            "noche"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "こんばん",
+          "kana": "こんばん",
+          "es": [
+            "esta noche"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ようこそ",
+          "kana": "ようこそ",
+          "es": [
+            "bienvenido"
+          ],
+          "pos": "exp"
+        }
+      ],
+      "kanji": [
+        "日",
+        "本",
+        "人",
+        "何",
+        "店"
+      ],
+      "grammar": [
+        {
+          "id": "g:wa-topic",
+          "title": "は — tema de la oración",
+          "pattern": "[tema] は …"
+        },
+        {
+          "id": "g:desu",
+          "title": "です — \"es / soy\" (cópula cortés)",
+          "pattern": "[A] は [B] です"
+        },
+        {
+          "id": "g:ka-question",
+          "title": "か — pregunta",
+          "pattern": "[oración] か。"
+        },
+        {
+          "id": "g:name-suffixes",
+          "title": "〜さん・〜くん・〜ちゃん — tratamientos",
+          "pattern": "[nombre]さん"
+        }
+      ],
+      "episode": {
+        "arc": "El cuaderno del turno",
+        "beat": "Yuki pregunta si el local es de Mori; él contesta \"いいえ\" con una sonrisa, mira hacia el depósito y no explica más.",
+        "hook": "Si ヨルマート no es de Mori, ¿de quién es, y de quién fue antes?"
+      },
+      "author_notes": "Diálogo de cierre: Mori presenta al jugador a Tanaka (かいしゃいん) y a Yuki; todos dicen はじめまして / よろしくおねがいします (unidad 7). Reciclar あなた, わたし, これ/それ, はい/いいえ. Errores típicos: usar あなた con clientes (usar el nombre + さん), olvidar que さん nunca se usa para uno mismo, decir は como \"ha\". じゃありません se ve en u15; aquí solo afirmativo e interrogativo. El nombre del jugador va en katakana como préstamo: el escritor puede usar la forma \"わたしは [nombre] です\" sin escribir el nombre en kana."
+    },
+    {
+      "id": "u13",
+      "n": 13,
+      "level": "N5",
+      "title": "Diez monedas de diez",
+      "theme": "Números 1–10 en kanji; これ/この, の, も",
+      "character": "c:ken",
+      "intro": "Ken vacía su bolsillo sobre el mostrador: un puñado de monedas de diez. Las cuentan juntos, una por una.",
+      "vocab": [
+        {
+          "jp": "一",
+          "kana": "いち",
+          "es": [
+            "uno"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "二",
+          "kana": "に",
+          "es": [
+            "dos"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "三",
+          "kana": "さん",
+          "es": [
+            "tres"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "四",
+          "kana": "よん",
+          "es": [
+            "cuatro"
+          ],
+          "pos": "num",
+          "note": "también し; para horas y meses: よ・し"
+        },
+        {
+          "jp": "五",
+          "kana": "ご",
+          "es": [
+            "cinco"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "六",
+          "kana": "ろく",
+          "es": [
+            "seis"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "七",
+          "kana": "なな",
+          "es": [
+            "siete"
+          ],
+          "pos": "num",
+          "note": "también しち"
+        },
+        {
+          "jp": "八",
+          "kana": "はち",
+          "es": [
+            "ocho"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "九",
+          "kana": "きゅう",
+          "es": [
+            "nueve"
+          ],
+          "pos": "num",
+          "note": "también く"
+        },
+        {
+          "jp": "十",
+          "kana": "じゅう",
+          "es": [
+            "diez"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "どの",
+          "kana": "どの",
+          "es": [
+            "¿cuál? (+ sustantivo)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "こども",
+          "kana": "こども",
+          "es": [
+            "niño",
+            "niña",
+            "hijo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ぼく",
+          "kana": "ぼく",
+          "es": [
+            "yo (varón, informal)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "ふくろ",
+          "kana": "ふくろ",
+          "es": [
+            "bolsa"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ぜんぶ",
+          "kana": "ぜんぶ",
+          "es": [
+            "todo",
+            "en total"
+          ],
+          "pos": "n",
+          "note": "ぜんぶで = en total"
+        },
+        {
+          "jp": "もういちど",
+          "kana": "もういちど",
+          "es": [
+            "otra vez",
+            "una vez más"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "ゆっくり",
+          "kana": "ゆっくり",
+          "es": [
+            "despacio"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "それから",
+          "kana": "それから",
+          "es": [
+            "y después",
+            "además"
+          ],
+          "pos": "conj"
+        },
+        {
+          "jp": "ええと",
+          "kana": "ええと",
+          "es": [
+            "eh…",
+            "a ver…"
+          ],
+          "pos": "int"
+        },
+        {
+          "jp": "おまけ",
+          "kana": "おまけ",
+          "es": [
+            "regalo extra",
+            "yapa"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ともだち",
+          "kana": "ともだち",
+          "es": [
+            "amigo",
+            "amiga"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おもちゃ",
+          "kana": "おもちゃ",
+          "es": [
+            "juguete"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "一",
+        "二",
+        "三",
+        "四",
+        "五",
+        "六",
+        "七",
+        "八",
+        "九",
+        "十"
+      ],
+      "grammar": [
+        {
+          "id": "g:kosoado-kore",
+          "title": "これ・それ・あれ・どれ — esto, eso, aquello",
+          "pattern": "これ は [cosa] です"
+        },
+        {
+          "id": "g:kosoado-kono",
+          "title": "この・その・あの・どの + sustantivo",
+          "pattern": "この [cosa] は …"
+        },
+        {
+          "id": "g:no-possessive",
+          "title": "の — de (posesión, pertenencia)",
+          "pattern": "[A] の [B]"
+        },
+        {
+          "id": "g:mo-also",
+          "title": "も — también",
+          "pattern": "[A] も [B] です"
+        }
+      ],
+      "episode": {
+        "arc": "La alcancía de Ken",
+        "beat": "Ken cuenta diez monedas de diez, las mira, y se las vuelve a guardar: \"これは ぼくの…\" y no termina la frase.",
+        "hook": "¿Para qué cosa exactamente está juntando plata Ken?"
+      },
+      "author_notes": "Los números se escriben con kanji desde ya, pero el escritor puede mostrar precios con dígitos arábigos (como en las etiquetas reales). Alternancias し/よん, しち/なな, く/きゅう: enseñar que con gente y horas se prefiere よん/なな/きゅう salvo excepciones (u17). の posesivo: error hispano de invertir el orden (\"libro de Ken\" = ケンくん の 本). も reemplaza a は/が, no se agrega. Cierre: Ken pregunta \"これは だれの ふくろ？\" y el jugador responde con の."
+    },
+    {
+      "id": "u15",
+      "n": 15,
+      "level": "N5",
+      "title": "Monedas sobre el mostrador",
+      "theme": "Dinero: 百・千・万・円; pedir con を ください; contar con 〜つ y contadores",
+      "character": "c:sato",
+      "intro": "Satō-san paga siempre con monedas chiquitas, contándolas sin apuro aunque haya fila. Hoy te pide ayuda para contar.",
+      "vocab": [
+        {
+          "jp": "百",
+          "kana": "ひゃく",
+          "es": [
+            "cien"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "千",
+          "kana": "せん",
+          "es": [
+            "mil"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "万",
+          "kana": "まん",
+          "es": [
+            "diez mil"
+          ],
+          "pos": "num",
+          "note": "1万 = 10.000: el japonés agrupa de a cuatro cifras"
+        },
+        {
+          "jp": "〜円",
+          "kana": "えん",
+          "es": [
+            "yen (moneda)"
+          ],
+          "pos": "ctr"
+        },
+        {
+          "jp": "お金",
+          "kana": "おかね",
+          "es": [
+            "dinero",
+            "plata"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "一つ",
+          "kana": "ひとつ",
+          "es": [
+            "uno (objeto)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "二つ",
+          "kana": "ふたつ",
+          "es": [
+            "dos (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "三つ",
+          "kana": "みっつ",
+          "es": [
+            "tres (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "四つ",
+          "kana": "よっつ",
+          "es": [
+            "cuatro (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "五つ",
+          "kana": "いつつ",
+          "es": [
+            "cinco (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "六つ",
+          "kana": "むっつ",
+          "es": [
+            "seis (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "七つ",
+          "kana": "ななつ",
+          "es": [
+            "siete (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "八つ",
+          "kana": "やっつ",
+          "es": [
+            "ocho (objetos)"
+          ],
+          "pos": "num"
+        },
+        {
+          "jp": "九つ",
+          "kana": "ここのつ",
+          "es": [
+            "nueve (objetos)"
+          ],
+          "pos": "num",
+          "note": "\"diez objetos\" = 十 (とお)"
+        },
+        {
+          "jp": "カード",
+          "kana": "カード",
+          "es": [
+            "tarjeta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "げんきん",
+          "kana": "げんきん",
+          "es": [
+            "efectivo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "こぜに",
+          "kana": "こぜに",
+          "es": [
+            "monedas sueltas",
+            "cambio chico"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おつり",
+          "kana": "おつり",
+          "es": [
+            "vuelto"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜こ",
+          "kana": "こ",
+          "es": [
+            "(contador de objetos pequeños)"
+          ],
+          "pos": "ctr",
+          "note": "いっこ, にこ, さんこ… ろっこ, はっこ, じゅっこ"
+        },
+        {
+          "jp": "〜まい",
+          "kana": "まい",
+          "es": [
+            "(contador de cosas planas: billetes, bolsas, hojas)"
+          ],
+          "pos": "ctr"
+        },
+        {
+          "jp": "〜本",
+          "kana": "ほん",
+          "es": [
+            "(contador de cosas largas: botellas, lapiceras)"
+          ],
+          "pos": "ctr",
+          "note": "いっぽん, にほん, さんぼん, ろっぽん, はっぽん, じゅっぽん"
+        },
+        {
+          "jp": "いじょう",
+          "kana": "いじょう",
+          "es": [
+            "eso es todo"
+          ],
+          "pos": "n",
+          "note": "いじょうです = nada más"
+        }
+      ],
+      "kanji": [
+        "百",
+        "千",
+        "万",
+        "円",
+        "金"
+      ],
+      "grammar": [
+        {
+          "id": "g:o-kudasai",
+          "title": "〜をください／〜をおねがいします — pedir algo",
+          "pattern": "[cosa] を ください"
+        },
+        {
+          "id": "g:counter-tsu",
+          "title": "ひとつ・ふたつ… y dónde va la cantidad",
+          "pattern": "[cosa] を [número+contador] ください"
+        },
+        {
+          "id": "g:number-sound-changes",
+          "title": "Cambios de sonido: さんびゃく, ろっぴゃく, はっぴゃく, さんぜん, はっせん",
+          "pattern": "[número] + 百／千"
+        },
+        {
+          "id": "g:ja-arimasen",
+          "title": "じゃありません — \"no es\"",
+          "pattern": "[A] は [B] じゃありません"
+        }
+      ],
+      "episode": {
+        "arc": "La carta que no llega",
+        "beat": "Satō-san aparta del cambio unas monedas \"para la carta\" y pregunta cuánto cuesta mandar algo a un país muy lejano.",
+        "hook": "¿A qué país quiere escribir, y a quién?"
+      },
+      "author_notes": "Cierre: la abuela compra dos onigiri y una botella (〜本), paga con monedas, el jugador dice el total y el vuelto. La cantidad va después del objeto y su partícula (おにぎりを 二つ ください): error hispano de anteponerla. 万: 1万 = 10.000, enseñar a leer 10.000円 como いちまんえん. Practicar cambios fonéticos con precios reales (300, 600, 800, 3000, 8000). じゃありません: \"カードじゃありません、げんきんです\"."
+    },
+    {
+      "id": "u17",
+      "n": 17,
+      "level": "N5",
+      "title": "El último tren",
+      "theme": "La hora; verbos en 〜ます; に (tiempo) y へ (destino)",
+      "character": "c:tanaka",
+      "intro": "Son las 0:40 y Tanaka-san entra jadeando: perdió el último tren otra vez. Mira el reloj del local como si fuera un enemigo.",
+      "vocab": [
+        {
+          "jp": "〜時",
+          "kana": "じ",
+          "es": [
+            "(hora del reloj)"
+          ],
+          "pos": "ctr",
+          "note": "よじ, しちじ, くじ"
+        },
+        {
+          "jp": "〜分",
+          "kana": "ふん",
+          "es": [
+            "minuto"
+          ],
+          "pos": "ctr",
+          "note": "ぷん tras 1, 3, 4, 6, 8, 10: いっぷん, さんぷん, よんぷん"
+        },
+        {
+          "jp": "半",
+          "kana": "はん",
+          "es": [
+            "media (hora)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "今",
+          "kana": "いま",
+          "es": [
+            "ahora"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "何時",
+          "kana": "なんじ",
+          "es": [
+            "¿qué hora?"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "行く",
+          "kana": "いく",
+          "es": [
+            "ir"
+          ],
+          "pos": "v5",
+          "note": "forma て irregular: いって"
+        },
+        {
+          "jp": "来る",
+          "kana": "くる",
+          "es": [
+            "venir"
+          ],
+          "pos": "vk",
+          "note": "irregular: きます, こない"
+        },
+        {
+          "jp": "かえる",
+          "kana": "かえる",
+          "es": [
+            "volver (a casa)"
+          ],
+          "pos": "v5",
+          "note": "godan aunque termine en -eru: かえります"
+        },
+        {
+          "jp": "おきる",
+          "kana": "おきる",
+          "es": [
+            "levantarse",
+            "despertarse"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "ねる",
+          "kana": "ねる",
+          "es": [
+            "acostarse",
+            "dormir"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "はたらく",
+          "kana": "はたらく",
+          "es": [
+            "trabajar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "いそぐ",
+          "kana": "いそぐ",
+          "es": [
+            "apurarse"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おくれる",
+          "kana": "おくれる",
+          "es": [
+            "llegar tarde",
+            "atrasarse"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "うち",
+          "kana": "うち",
+          "es": [
+            "casa",
+            "hogar"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひる",
+          "kana": "ひる",
+          "es": [
+            "mediodía",
+            "día"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いつ",
+          "kana": "いつ",
+          "es": [
+            "¿cuándo?"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "だいじょうぶ",
+          "kana": "だいじょうぶ",
+          "es": [
+            "bien",
+            "no hay problema"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "たいへん",
+          "kana": "たいへん",
+          "es": [
+            "difícil",
+            "terrible",
+            "¡qué lío!"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "しゅうでん",
+          "kana": "しゅうでん",
+          "es": [
+            "último tren"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "行ってきます",
+          "kana": "いってきます",
+          "es": [
+            "me voy (y vuelvo)"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "行ってらっしゃい",
+          "kana": "いってらっしゃい",
+          "es": [
+            "que te vaya bien (al que sale)"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "ただいま",
+          "kana": "ただいま",
+          "es": [
+            "ya llegué"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "おかえりなさい",
+          "kana": "おかえりなさい",
+          "es": [
+            "bienvenido (a casa)"
+          ],
+          "pos": "exp"
+        }
+      ],
+      "kanji": [
+        "時",
+        "分",
+        "半",
+        "今",
+        "行",
+        "来"
+      ],
+      "grammar": [
+        {
+          "id": "g:time-telling",
+          "title": "〜時〜分・半 — decir la hora",
+          "pattern": "[número]時[número]分 です"
+        },
+        {
+          "id": "g:masu-form",
+          "title": "〜ます／〜ません — verbo cortés (presente y futuro)",
+          "pattern": "[verbo]ます／ません"
+        },
+        {
+          "id": "g:ni-time",
+          "title": "に — momento puntual",
+          "pattern": "[hora] に [verbo]"
+        },
+        {
+          "id": "g:he-destination",
+          "title": "へ／に — destino del movimiento",
+          "pattern": "[lugar] へ 行きます"
+        }
+      ],
+      "episode": {
+        "arc": "El regalo de Mika",
+        "beat": "Esperando un taxi, Tanaka cuenta que la casa de Mika está lejos (\"とおいです\") y que hace mucho que no va.",
+        "hook": "¿Por qué no va a verla, si se nota que la extraña?"
+      },
+      "author_notes": "Primer contacto con verbos: solo formas ます (el lema se guarda en forma de diccionario, pero en oraciones solo ます/ません). Marcar que かえる es godan aunque termine en -eru. Horas irregulares: よじ, しちじ, くじ; minutos con ぷん. に no se usa con いま, まいにち, あした (error típico: \"今に\"). へ se lee \"e\". Cierre: Tanaka dice a qué hora se levanta, a qué hora vuelve, y el jugador le contesta qué hora es."
+    },
+    {
+      "id": "u19",
+      "n": 19,
+      "level": "N5",
+      "title": "La agenda de Yuki",
+      "theme": "Días de la semana; pasado 〜ました; で (lugar), と, から〜まで",
+      "character": "c:yuki",
+      "intro": "Yuki abre su agenda sobre el mostrador: facultad, trabajo de medio tiempo, biblioteca. Te pregunta qué días trabajás vos.",
+      "vocab": [
+        {
+          "jp": "日曜日",
+          "kana": "にちようび",
+          "es": [
+            "domingo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "月曜日",
+          "kana": "げつようび",
+          "es": [
+            "lunes"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "火曜日",
+          "kana": "かようび",
+          "es": [
+            "martes"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "水曜日",
+          "kana": "すいようび",
+          "es": [
+            "miércoles"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "木曜日",
+          "kana": "もくようび",
+          "es": [
+            "jueves"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "金曜日",
+          "kana": "きんようび",
+          "es": [
+            "viernes"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "土曜日",
+          "kana": "どようび",
+          "es": [
+            "sábado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "何曜日",
+          "kana": "なんようび",
+          "es": [
+            "¿qué día (de la semana)?"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "水",
+          "kana": "みず",
+          "es": [
+            "agua"
+          ],
+          "pos": "n",
+          "note": "el agua fría; caliente es おゆ"
+        },
+        {
+          "jp": "する",
+          "kana": "する",
+          "es": [
+            "hacer"
+          ],
+          "pos": "vs",
+          "note": "irregular: します, しない"
+        },
+        {
+          "jp": "べんきょう",
+          "kana": "べんきょう",
+          "es": [
+            "estudio",
+            "estudiar"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "としょかん",
+          "kana": "としょかん",
+          "es": [
+            "biblioteca"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "アルバイト",
+          "kana": "アルバイト",
+          "es": [
+            "trabajo de medio tiempo",
+            "changa"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しゅくだい",
+          "kana": "しゅくだい",
+          "es": [
+            "tarea"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "レポート",
+          "kana": "レポート",
+          "es": [
+            "informe",
+            "trabajo práctico"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "きのう",
+          "kana": "きのう",
+          "es": [
+            "ayer"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あした",
+          "kana": "あした",
+          "es": [
+            "mañana (el día siguiente)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "今日",
+          "kana": "きょう",
+          "es": [
+            "hoy"
+          ],
+          "pos": "n",
+          "note": "lectura especial"
+        },
+        {
+          "jp": "一人",
+          "kana": "ひとり",
+          "es": [
+            "una persona",
+            "solo/a"
+          ],
+          "pos": "n",
+          "note": "ひとりで = solo"
+        },
+        {
+          "jp": "二人",
+          "kana": "ふたり",
+          "es": [
+            "dos personas"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜人",
+          "kana": "にん",
+          "es": [
+            "(contador de personas desde tres)"
+          ],
+          "pos": "ctr",
+          "note": "さんにん, よにん"
+        },
+        {
+          "jp": "いっしょに",
+          "kana": "いっしょに",
+          "es": [
+            "juntos"
+          ],
+          "pos": "adv"
+        }
+      ],
+      "kanji": [
+        "月",
+        "火",
+        "水",
+        "木",
+        "土",
+        "曜"
+      ],
+      "grammar": [
+        {
+          "id": "g:mashita",
+          "title": "〜ました／〜ませんでした — pasado cortés",
+          "pattern": "[verbo]ました"
+        },
+        {
+          "id": "g:de-place",
+          "title": "で — lugar donde se hace algo",
+          "pattern": "[lugar] で [verbo]"
+        },
+        {
+          "id": "g:to-with",
+          "title": "と — \"y\" (lista completa) y \"con\" (alguien)",
+          "pattern": "[A] と [B]／[persona] と [verbo]"
+        },
+        {
+          "id": "g:kara-made",
+          "title": "から〜まで — desde… hasta…",
+          "pattern": "[A] から [B] まで"
+        }
+      ],
+      "episode": {
+        "arc": "El examen de Yuki",
+        "beat": "En la agenda, el viernes está marcado en rojo: \"examen oral de español\". Yuki te pregunta si podés practicar con ella el jueves.",
+        "hook": "¿Alcanza una sola práctica para perder el miedo a hablar?"
+      },
+      "author_notes": "Contraste に/で (lugar de existencia vs lugar de acción) se completa en u22; aquí solo で con verbos de acción. と une sustantivos, nunca oraciones (error hispano: \"y\" para todo). 今日/あした/きのう no llevan に. 一人/二人 son irregulares; desde 三人 regular. Cierre: Yuki y el jugador comparan agendas; usar から〜まで con horas (u17) y días."
+    },
+    {
+      "id": "u21",
+      "n": 21,
+      "level": "N5",
+      "title": "¿Se lo caliento?",
+      "theme": "Comer y beber: を, 〜ましょう(か), adverbios de frecuencia, や",
+      "character": "c:tencho",
+      "intro": "Mori te enseña la pregunta más repetida de la noche: si el cliente quiere que le calienten el bentō. Mientras tanto, prepara té en la trastienda.",
+      "vocab": [
+        {
+          "jp": "食べる",
+          "kana": "たべる",
+          "es": [
+            "comer"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "飲む",
+          "kana": "のむ",
+          "es": [
+            "tomar",
+            "beber"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "買う",
+          "kana": "かう",
+          "es": [
+            "comprar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "食べ物",
+          "kana": "たべもの",
+          "es": [
+            "comida"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "飲み物",
+          "kana": "のみもの",
+          "es": [
+            "bebida"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "買い物",
+          "kana": "かいもの",
+          "es": [
+            "compras"
+          ],
+          "pos": "n",
+          "note": "かいものを する = hacer las compras"
+        },
+        {
+          "jp": "毎日",
+          "kana": "まいにち",
+          "es": [
+            "todos los días"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あたためる",
+          "kana": "あたためる",
+          "es": [
+            "calentar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "つくる",
+          "kana": "つくる",
+          "es": [
+            "hacer",
+            "preparar",
+            "fabricar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "たまご",
+          "kana": "たまご",
+          "es": [
+            "huevo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "くだもの",
+          "kana": "くだもの",
+          "es": [
+            "fruta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あさごはん",
+          "kana": "あさごはん",
+          "es": [
+            "desayuno"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひるごはん",
+          "kana": "ひるごはん",
+          "es": [
+            "almuerzo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ばんごはん",
+          "kana": "ばんごはん",
+          "es": [
+            "cena"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "サンドイッチ",
+          "kana": "サンドイッチ",
+          "es": [
+            "sándwich"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "コップ",
+          "kana": "コップ",
+          "es": [
+            "vaso"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おさら",
+          "kana": "おさら",
+          "es": [
+            "plato"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あまり",
+          "kana": "あまり",
+          "es": [
+            "(no) mucho"
+          ],
+          "pos": "adv",
+          "note": "siempre con negativo"
+        },
+        {
+          "jp": "よく",
+          "kana": "よく",
+          "es": [
+            "a menudo",
+            "bien"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "ときどき",
+          "kana": "ときどき",
+          "es": [
+            "a veces"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "いつも",
+          "kana": "いつも",
+          "es": [
+            "siempre"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "ぜんぜん",
+          "kana": "ぜんぜん",
+          "es": [
+            "(no) para nada"
+          ],
+          "pos": "adv",
+          "note": "con negativo"
+        },
+        {
+          "jp": "たくさん",
+          "kana": "たくさん",
+          "es": [
+            "mucho",
+            "muchos"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "いかが",
+          "kana": "いかが",
+          "es": [
+            "¿qué tal…? (cortés)"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "おなかがすく",
+          "kana": "おなかがすく",
+          "es": [
+            "tener hambre"
+          ],
+          "pos": "exp",
+          "note": "おなかが すきました = tengo hambre"
+        }
+      ],
+      "kanji": [
+        "食",
+        "飲",
+        "物",
+        "買",
+        "毎"
+      ],
+      "grammar": [
+        {
+          "id": "g:wo-object",
+          "title": "を — objeto directo",
+          "pattern": "[cosa] を [verbo]"
+        },
+        {
+          "id": "g:mashou",
+          "title": "〜ましょう／〜ましょうか — proponer y ofrecerse",
+          "pattern": "[verbo]ましょう(か)"
+        },
+        {
+          "id": "g:adverb-frequency",
+          "title": "いつも・よく・ときどき・あまり〜ません・ぜんぜん〜ません",
+          "pattern": "[adverbio] [verbo]ます／ません"
+        },
+        {
+          "id": "g:ya-etc",
+          "title": "や — \"y\" (entre otras cosas)",
+          "pattern": "[A] や [B] (など)"
+        }
+      ],
+      "episode": {
+        "arc": "El cuaderno del turno",
+        "beat": "Mori prepara té siguiendo una receta escrita a mano en el cuaderno, y aclara: \"わたしのじゃありません\".",
+        "hook": "Si la receta no es de Mori, ¿de quién es?"
+      },
+      "author_notes": "を se lee \"o\". Error típico: usar を con ある/いる o con lugares de movimiento. La fórmula real de konbini es \"あたためますか\"; enseñar también \"あたためましょうか\" como ofrecimiento. あまり/ぜんぜん piden negativo; ぜんぜん con afirmativo es coloquial y conviene no enseñarlo. や implica \"entre otros\", と es lista completa. Cierre: Mori atiende a un cliente que compra un bentō y una bebida; el jugador ofrece calentar y pregunta por palitos (おはし, u04)."
+    },
+    {
+      "id": "u22",
+      "n": 22,
+      "level": "N5",
+      "title": "¿Dónde está la comida de gato?",
+      "theme": "あります／います; に (ubicación); posiciones; ここ・そこ・あそこ・どこ",
+      "character": "c:ken",
+      "intro": "Ken te tira de la manga y pregunta en voz baja dónde están las cosas para mascotas. Recorren la góndola juntos.",
+      "vocab": [
+        {
+          "jp": "ある",
+          "kana": "ある",
+          "es": [
+            "haber",
+            "estar (cosas)"
+          ],
+          "pos": "v5",
+          "note": "negativo irregular: ない"
+        },
+        {
+          "jp": "いる",
+          "kana": "いる",
+          "es": [
+            "haber",
+            "estar (personas y animales)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "要る",
+          "kana": "いる",
+          "es": [
+            "necesitar"
+          ],
+          "pos": "v5",
+          "note": "godan: いります; ≠ いる (estar), que es ichidan"
+        },
+        {
+          "jp": "上",
+          "kana": "うえ",
+          "es": [
+            "arriba",
+            "encima"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "下",
+          "kana": "した",
+          "es": [
+            "abajo",
+            "debajo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "中",
+          "kana": "なか",
+          "es": [
+            "adentro",
+            "dentro"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "前",
+          "kana": "まえ",
+          "es": [
+            "delante",
+            "antes"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "後ろ",
+          "kana": "うしろ",
+          "es": [
+            "detrás"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あそこ",
+          "kana": "あそこ",
+          "es": [
+            "allá"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "となり",
+          "kana": "となり",
+          "es": [
+            "al lado (contiguo)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "よこ",
+          "kana": "よこ",
+          "es": [
+            "al costado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ちかく",
+          "kana": "ちかく",
+          "es": [
+            "cerca",
+            "las cercanías"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "たな",
+          "kana": "たな",
+          "es": [
+            "estante",
+            "góndola"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "れいぞうこ",
+          "kana": "れいぞうこ",
+          "es": [
+            "heladera"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ゴミばこ",
+          "kana": "ごみばこ",
+          "es": [
+            "tacho de basura"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ガム",
+          "kana": "ガム",
+          "es": [
+            "chicle"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あめ",
+          "kana": "あめ",
+          "es": [
+            "caramelo"
+          ],
+          "pos": "n",
+          "note": "≠ 雨 (lluvia, u25), mismo sonido"
+        },
+        {
+          "jp": "とり",
+          "kana": "とり",
+          "es": [
+            "pájaro"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "へや",
+          "kana": "へや",
+          "es": [
+            "habitación",
+            "cuarto"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ベッド",
+          "kana": "ベッド",
+          "es": [
+            "cama"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "テーブル",
+          "kana": "テーブル",
+          "es": [
+            "mesa"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "まど",
+          "kana": "まど",
+          "es": [
+            "ventana"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ペット",
+          "kana": "ペット",
+          "es": [
+            "mascota"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "どうぶつ",
+          "kana": "どうぶつ",
+          "es": [
+            "animal"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "上",
+        "下",
+        "中",
+        "前",
+        "後",
+        "要"
+      ],
+      "grammar": [
+        {
+          "id": "g:aru-iru",
+          "title": "あります／います — hay, estar (cosas vs. seres vivos)",
+          "pattern": "[cosa] が あります／[ser vivo] が います"
+        },
+        {
+          "id": "g:ni-location",
+          "title": "に — lugar donde algo está",
+          "pattern": "[lugar] に [cosa] が あります"
+        },
+        {
+          "id": "g:position-words",
+          "title": "の上・の下・の中・の前・の後ろ・のとなり — posiciones",
+          "pattern": "[cosa] の 上 に あります"
+        },
+        {
+          "id": "g:kosoado-koko",
+          "title": "ここ・そこ・あそこ・どこ — lugares",
+          "pattern": "[cosa] は どこ ですか"
+        }
+      ],
+      "episode": {
+        "arc": "La alcancía de Ken",
+        "beat": "Ken pregunta dónde hay comida para gatos, mira el precio, y saca sus monedas de diez: no le alcanza por poco.",
+        "hook": "¿Ken tiene un gato, o está cuidando a uno que no es suyo?"
+      },
+      "author_notes": "あります para cosas y plantas, います para personas y animales: error típico con el gato (いる). Dos estructuras: \"たなの上に ガムが あります\" (qué hay) vs \"ガムは たなの上に あります\" (dónde está algo conocido). Contraste いる (v1, estar) / 要る (v5, necesitar): en caja \"ふくろ 要りますか\". となり = contiguo; よこ = al costado en general. Cierre: Ken y el jugador buscan cosas con あそこ/どこ, y aparece el gato del callejón (ねこ, u04) detrás de la puerta."
+    },
+    {
+      "id": "u23",
+      "n": 23,
+      "level": "N5",
+      "title": "¿Grande o chico?",
+      "theme": "Adjetivos い y な (presente y negativo); ね／よ; が (pero)",
+      "character": "c:tanaka",
+      "intro": "Tanaka-san pone sobre el mostrador dos cajitas de regalo, una grande y otra chica, y te pide opinión sincera.",
+      "vocab": [
+        {
+          "jp": "大きい",
+          "kana": "おおきい",
+          "es": [
+            "grande"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "小さい",
+          "kana": "ちいさい",
+          "es": [
+            "chico",
+            "pequeño"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "高い",
+          "kana": "たかい",
+          "es": [
+            "caro",
+            "alto"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "安い",
+          "kana": "やすい",
+          "es": [
+            "barato"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "少し",
+          "kana": "すこし",
+          "es": [
+            "un poco"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "少ない",
+          "kana": "すくない",
+          "es": [
+            "poco",
+            "pocos"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "だいすき",
+          "kana": "だいすき",
+          "es": [
+            "me encanta"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "きらい",
+          "kana": "きらい",
+          "es": [
+            "no me gusta",
+            "detestar"
+          ],
+          "pos": "adj-na",
+          "note": "termina en い pero es adjetivo な"
+        },
+        {
+          "jp": "ひろい",
+          "kana": "ひろい",
+          "es": [
+            "amplio",
+            "espacioso"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "せまい",
+          "kana": "せまい",
+          "es": [
+            "estrecho",
+            "chico (lugar)"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "おもい",
+          "kana": "おもい",
+          "es": [
+            "pesado"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "かるい",
+          "kana": "かるい",
+          "es": [
+            "liviano"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "からい",
+          "kana": "からい",
+          "es": [
+            "picante"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "むずかしい",
+          "kana": "むずかしい",
+          "es": [
+            "difícil"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "かんたん",
+          "kana": "かんたん",
+          "es": [
+            "fácil",
+            "sencillo"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "べんり",
+          "kana": "べんり",
+          "es": [
+            "práctico",
+            "cómodo"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "しずか",
+          "kana": "しずか",
+          "es": [
+            "tranquilo",
+            "silencioso"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "にぎやか",
+          "kana": "にぎやか",
+          "es": [
+            "animado",
+            "concurrido"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "げんき",
+          "kana": "げんき",
+          "es": [
+            "sano",
+            "con energía"
+          ],
+          "pos": "adj-na",
+          "note": "おげんきですか = ¿cómo está?"
+        },
+        {
+          "jp": "ひま",
+          "kana": "ひま",
+          "es": [
+            "libre",
+            "desocupado"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "ゆうめい",
+          "kana": "ゆうめい",
+          "es": [
+            "famoso"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "やさしい",
+          "kana": "やさしい",
+          "es": [
+            "amable",
+            "fácil"
+          ],
+          "pos": "adj-i",
+          "note": "dos palabras con el mismo sonido (優しい / 易しい)"
+        },
+        {
+          "jp": "とても",
+          "kana": "とても",
+          "es": [
+            "muy"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "どう",
+          "kana": "どう",
+          "es": [
+            "¿cómo?",
+            "¿qué tal?"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "どんな",
+          "kana": "どんな",
+          "es": [
+            "¿qué clase de…?"
+          ],
+          "pos": "pn"
+        }
+      ],
+      "kanji": [
+        "大",
+        "小",
+        "高",
+        "安",
+        "少"
+      ],
+      "grammar": [
+        {
+          "id": "g:adj-i",
+          "title": "Adjetivos い: presente y negativo (〜くない)",
+          "pattern": "[adj]い です／[adj]くないです"
+        },
+        {
+          "id": "g:adj-na",
+          "title": "Adjetivos な: presente, negativo y delante del sustantivo",
+          "pattern": "[adj] です／[adj] な [sustantivo]"
+        },
+        {
+          "id": "g:ne-yo",
+          "title": "ね・よ — buscar acuerdo / dar información nueva",
+          "pattern": "[oración] ね／よ"
+        },
+        {
+          "id": "g:ga-but",
+          "title": "が — \"pero\" (cortés)",
+          "pattern": "[oración 1] が、[oración 2]"
+        }
+      ],
+      "episode": {
+        "arc": "El regalo de Mika",
+        "beat": "Tanaka duda entre una caja grande y cara y una chica y barata; elige la chica \"porque a Mika le gustan las cosas pequeñas\", y se sorprende de saberlo.",
+        "hook": "¿Qué más recuerda Tanaka de su hija sin darse cuenta?"
+      },
+      "author_notes": "いい → よくない (irregular, avisado en u01). きれい/きらい/ゆうめい son な aunque terminen en い. Error típico: \"たかいじゃありません\" en vez de たかくないです. 高い = caro y alto: el contexto decide. ね busca complicidad, よ informa: el hispanohablante tiende a abusar de ね. Cierre: diálogo comparando las cajas con ね/よ y が; recuperar あかい/あおい (u01) como adjetivos de color."
+    },
+    {
+      "id": "u24",
+      "n": 24,
+      "level": "N5",
+      "title": "Escribí acá, por favor",
+      "theme": "Forma て; 〜てください; 〜ませんか",
+      "character": "c:tencho",
+      "intro": "Llega un pedido grande y Mori te da instrucciones rápidas: esperá, mostrá, escribí, sentate. Todo en forma て.",
+      "vocab": [
+        {
+          "jp": "見る",
+          "kana": "みる",
+          "es": [
+            "ver",
+            "mirar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "聞く",
+          "kana": "きく",
+          "es": [
+            "escuchar",
+            "preguntar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "読む",
+          "kana": "よむ",
+          "es": [
+            "leer"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "書く",
+          "kana": "かく",
+          "es": [
+            "escribir"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "立つ",
+          "kana": "たつ",
+          "es": [
+            "pararse",
+            "ponerse de pie"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "すわる",
+          "kana": "すわる",
+          "es": [
+            "sentarse"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "まつ",
+          "kana": "まつ",
+          "es": [
+            "esperar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "もつ",
+          "kana": "もつ",
+          "es": [
+            "tener (en la mano)",
+            "llevar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おく",
+          "kana": "おく",
+          "es": [
+            "poner",
+            "dejar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おしえる",
+          "kana": "おしえる",
+          "es": [
+            "enseñar",
+            "decir (información)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "あける",
+          "kana": "あける",
+          "es": [
+            "abrir"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "しめる",
+          "kana": "しめる",
+          "es": [
+            "cerrar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "つかう",
+          "kana": "つかう",
+          "es": [
+            "usar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "テレビ",
+          "kana": "テレビ",
+          "es": [
+            "televisión"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "まんが",
+          "kana": "まんが",
+          "es": [
+            "historieta",
+            "manga"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ことば",
+          "kana": "ことば",
+          "es": [
+            "palabra",
+            "idioma"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ページ",
+          "kana": "ページ",
+          "es": [
+            "página"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かんじ",
+          "kana": "かんじ",
+          "es": [
+            "kanji"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひらがな",
+          "kana": "ひらがな",
+          "es": [
+            "hiragana"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おんがく",
+          "kana": "おんがく",
+          "es": [
+            "música"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "てがみ",
+          "kana": "てがみ",
+          "es": [
+            "carta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かばん",
+          "kana": "かばん",
+          "es": [
+            "bolso",
+            "mochila"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "けしゴム",
+          "kana": "けしごむ",
+          "es": [
+            "goma de borrar"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ボールペン",
+          "kana": "ボールペン",
+          "es": [
+            "birome",
+            "bolígrafo"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "見",
+        "聞",
+        "読",
+        "書",
+        "立"
+      ],
+      "grammar": [
+        {
+          "id": "g:te-form",
+          "title": "Forma て: cómo se forma (〜って, 〜んで, 〜いて, 〜して…)",
+          "pattern": "[verbo]て／で"
+        },
+        {
+          "id": "g:te-kudasai",
+          "title": "〜てください — pedido cortés",
+          "pattern": "[verbo]て ください"
+        },
+        {
+          "id": "g:masenka",
+          "title": "〜ませんか — invitar",
+          "pattern": "[verbo]ませんか"
+        }
+      ],
+      "episode": {
+        "arc": "El cuaderno del turno",
+        "beat": "Mori te pide que leas en voz alta la primera página del cuaderno: es una receta de té firmada por una mujer, \"Hana\", con una dirección vieja.",
+        "hook": "¿Quién es Hana, y por qué Mori guarda su cuaderno desde hace tantos años?"
+      },
+      "author_notes": "Reglas de la forma て por terminación (う・つ・る→って; む・ぶ・ぬ→んで; く→いて; ぐ→いで; す→して) y excepción 行く→行って. Ichidan: る→て. Dar tabla de los verbos ya vistos (u17, u21, u24). Nada de ている todavía (u27). ませんか invita, ましょう (u21) acepta: \"見ませんか\" \"ええ、見ましょう\". Cierre: Mori da instrucciones y luego invita al jugador a tomar té (ませんか)."
+    },
+    {
+      "id": "u25",
+      "n": 25,
+      "level": "N5",
+      "title": "Noche de tifón",
+      "theme": "Clima y estaciones; pasado de adjetivos; でした; でしょう; から (razón)",
+      "character": "c:sato",
+      "intro": "Afuera llueve de costado y Satō-san entra empapada a comprar velas y pilas. Se queda un rato, mirando la lluvia y hablando del verano de antes.",
+      "vocab": [
+        {
+          "jp": "天気",
+          "kana": "てんき",
+          "es": [
+            "tiempo (clima)"
+          ],
+          "pos": "n",
+          "note": "いい天気 = buen tiempo"
+        },
+        {
+          "jp": "雨",
+          "kana": "あめ",
+          "es": [
+            "lluvia"
+          ],
+          "pos": "n",
+          "note": "≠ あめ (caramelo, u22)"
+        },
+        {
+          "jp": "気分",
+          "kana": "きぶん",
+          "es": [
+            "ánimo",
+            "cómo se siente uno"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "はれ",
+          "kana": "はれ",
+          "es": [
+            "cielo despejado",
+            "buen tiempo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "くもり",
+          "kana": "くもり",
+          "es": [
+            "nublado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ゆき",
+          "kana": "ゆき",
+          "es": [
+            "nieve"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ふる",
+          "kana": "ふる",
+          "es": [
+            "caer (lluvia, nieve)"
+          ],
+          "pos": "v5",
+          "note": "雨が ふります = llueve"
+        },
+        {
+          "jp": "はる",
+          "kana": "はる",
+          "es": [
+            "primavera"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "なつ",
+          "kana": "なつ",
+          "es": [
+            "verano"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あき",
+          "kana": "あき",
+          "es": [
+            "otoño"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ふゆ",
+          "kana": "ふゆ",
+          "es": [
+            "invierno"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "きせつ",
+          "kana": "きせつ",
+          "es": [
+            "estación (del año)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あたたかい",
+          "kana": "あたたかい",
+          "es": [
+            "templado",
+            "cálido"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "つめたい",
+          "kana": "つめたい",
+          "es": [
+            "frío (al tacto)"
+          ],
+          "pos": "adj-i",
+          "note": "さむい es para el clima"
+        },
+        {
+          "jp": "たぶん",
+          "kana": "たぶん",
+          "es": [
+            "probablemente",
+            "quizás"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "〜ど",
+          "kana": "ど",
+          "es": [
+            "grado (temperatura)"
+          ],
+          "pos": "ctr"
+        },
+        {
+          "jp": "むしあつい",
+          "kana": "むしあつい",
+          "es": [
+            "húmedo y caluroso",
+            "bochornoso"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "たいふう",
+          "kana": "たいふう",
+          "es": [
+            "tifón"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おまつり",
+          "kana": "おまつり",
+          "es": [
+            "festival",
+            "fiesta popular"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ゆうがた",
+          "kana": "ゆうがた",
+          "es": [
+            "atardecer"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あさって",
+          "kana": "あさって",
+          "es": [
+            "pasado mañana"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おととい",
+          "kana": "おととい",
+          "es": [
+            "anteayer"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "だから",
+          "kana": "だから",
+          "es": [
+            "por eso"
+          ],
+          "pos": "conj"
+        }
+      ],
+      "kanji": [
+        "天",
+        "気",
+        "雨"
+      ],
+      "grammar": [
+        {
+          "id": "g:adj-past",
+          "title": "Adjetivos en pasado: 〜かったです／〜でした",
+          "pattern": "[adj]かったです／[adj な]でした"
+        },
+        {
+          "id": "g:deshita",
+          "title": "でした／じゃありませんでした — sustantivos en pasado",
+          "pattern": "[sust] でした"
+        },
+        {
+          "id": "g:deshou",
+          "title": "でしょう — probablemente",
+          "pattern": "[oración] でしょう"
+        },
+        {
+          "id": "g:kara-reason",
+          "title": "から — porque (razón)",
+          "pattern": "[razón] から、[resultado]"
+        }
+      ],
+      "episode": {
+        "arc": "La carta que no llega",
+        "beat": "Con el tifón el correo no pasó. Satō-san cuenta que cada verano le llegaba una carta (てがみ), pero este año ninguna.",
+        "hook": "¿Quién le escribía cada verano, y por qué dejó de hacerlo?"
+      },
+      "author_notes": "Error típico: \"さむいでした\" en vez de さむかったです; いい → よかったです. つめたい (al tacto) vs さむい (ambiente): par contrastivo. でしょう para pronóstico; con たぶん. から va después de la razón (orden inverso al \"porque\" español en cuanto a posición, pero la razón primero): \"雨ですから、かさを 買います\". Cierre: pronóstico de la tele (テレビ u24) y la abuela recordando el verano pasado en pasado."
+    },
+    {
+      "id": "u26",
+      "n": 26,
+      "level": "N5",
+      "title": "El miedo a hablar",
+      "theme": "Escuela e idiomas; 〜てもいい／〜てはいけません; が con すき・分かる・できる",
+      "character": "c:yuki",
+      "intro": "Yuki llega con los apuntes del examen oral y una lista de reglas de la facultad. Practica con vos entre cliente y cliente.",
+      "vocab": [
+        {
+          "jp": "学生",
+          "kana": "がくせい",
+          "es": [
+            "estudiante"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "学校",
+          "kana": "がっこう",
+          "es": [
+            "escuela"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "先生",
+          "kana": "せんせい",
+          "es": [
+            "profesor",
+            "profesora",
+            "doctor"
+          ],
+          "pos": "n",
+          "note": "no se usa para uno mismo"
+        },
+        {
+          "jp": "大学",
+          "kana": "だいがく",
+          "es": [
+            "universidad"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "大学生",
+          "kana": "だいがくせい",
+          "es": [
+            "estudiante universitario"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "日本語",
+          "kana": "にほんご",
+          "es": [
+            "idioma japonés"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜語",
+          "kana": "ご",
+          "es": [
+            "idioma (de…)"
+          ],
+          "pos": "ctr",
+          "note": "スペイン語, えいご"
+        },
+        {
+          "jp": "分かる",
+          "kana": "わかる",
+          "es": [
+            "entender"
+          ],
+          "pos": "v5",
+          "note": "〜が 分かります"
+        },
+        {
+          "jp": "ならう",
+          "kana": "ならう",
+          "es": [
+            "aprender (de alguien)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おぼえる",
+          "kana": "おぼえる",
+          "es": [
+            "memorizar",
+            "recordar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "わすれる",
+          "kana": "わすれる",
+          "es": [
+            "olvidar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "しつもん",
+          "kana": "しつもん",
+          "es": [
+            "pregunta"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "こたえる",
+          "kana": "こたえる",
+          "es": [
+            "responder"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "れんしゅう",
+          "kana": "れんしゅう",
+          "es": [
+            "práctica",
+            "practicar"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "クラス",
+          "kana": "クラス",
+          "es": [
+            "clase",
+            "curso"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "じゅぎょう",
+          "kana": "じゅぎょう",
+          "es": [
+            "clase (lección)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しけん",
+          "kana": "しけん",
+          "es": [
+            "examen"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いみ",
+          "kana": "いみ",
+          "es": [
+            "significado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "えいご",
+          "kana": "えいご",
+          "es": [
+            "idioma inglés"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "スペイン語",
+          "kana": "スペインご",
+          "es": [
+            "idioma español"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "じしょ",
+          "kana": "じしょ",
+          "es": [
+            "diccionario"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ぶんぽう",
+          "kana": "ぶんぽう",
+          "es": [
+            "gramática"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "できる",
+          "kana": "できる",
+          "es": [
+            "poder",
+            "saber hacer",
+            "estar listo"
+          ],
+          "pos": "v1",
+          "note": "〜が できます"
+        }
+      ],
+      "kanji": [
+        "学",
+        "校",
+        "生",
+        "先",
+        "語"
+      ],
+      "grammar": [
+        {
+          "id": "g:te-mo-ii",
+          "title": "〜てもいいです — pedir y dar permiso",
+          "pattern": "[verbo]ても いいですか"
+        },
+        {
+          "id": "g:te-wa-ikenai",
+          "title": "〜てはいけません — prohibición",
+          "pattern": "[verbo]ては いけません"
+        },
+        {
+          "id": "g:suki-ga",
+          "title": "が con すき・きらい・分かる・できる・じょうず",
+          "pattern": "[persona] は [cosa] が すきです"
+        }
+      ],
+      "episode": {
+        "arc": "El examen de Yuki",
+        "beat": "En la práctica Yuki se traba y se pone roja: \"en el examen no se puede usar diccionario\". Le dice al jugador que tiene miedo de quedarse en blanco.",
+        "hook": "¿Cómo va a ganarle Yuki al miedo antes del viernes?"
+      },
+      "author_notes": "すき/分かる/できる marcan el objeto con が, no con を: error muy frecuente. 先生 no se usa para hablar de uno mismo. ならう (de alguien) vs べんきょうする (estudiar por cuenta propia). Cierre: el jugador pregunta \"じしょを 見ても いいですか\" y Yuki responde que no está permitido (〜ては いけません); recordar して/見て de u24."
+    },
+    {
+      "id": "u27",
+      "n": 27,
+      "level": "N5",
+      "title": "La foto en el monedero",
+      "theme": "Familia; 〜ています (en curso y estado); unir con 〜くて／〜で",
+      "character": "c:sato",
+      "intro": "Satō-san saca del monedero una foto doblada: su familia en un cumpleaños. Te va señalando a cada uno.",
+      "vocab": [
+        {
+          "jp": "父",
+          "kana": "ちち",
+          "es": [
+            "(mi) padre"
+          ],
+          "pos": "n",
+          "note": "el propio; el de otro: お父さん"
+        },
+        {
+          "jp": "母",
+          "kana": "はは",
+          "es": [
+            "(mi) madre"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "お父さん",
+          "kana": "おとうさん",
+          "es": [
+            "padre (de otro)",
+            "papá"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "お母さん",
+          "kana": "おかあさん",
+          "es": [
+            "madre (de otro)",
+            "mamá"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "お子さん",
+          "kana": "おこさん",
+          "es": [
+            "hijo/a (de otro, cortés)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "名前",
+          "kana": "なまえ",
+          "es": [
+            "nombre"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あに",
+          "kana": "あに",
+          "es": [
+            "(mi) hermano mayor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あね",
+          "kana": "あね",
+          "es": [
+            "(mi) hermana mayor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おにいさん",
+          "kana": "おにいさん",
+          "es": [
+            "hermano mayor (de otro)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おねえさん",
+          "kana": "おねえさん",
+          "es": [
+            "hermana mayor (de otro)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おとうと",
+          "kana": "おとうと",
+          "es": [
+            "hermano menor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いもうと",
+          "kana": "いもうと",
+          "es": [
+            "hermana menor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おじいさん",
+          "kana": "おじいさん",
+          "es": [
+            "abuelo",
+            "señor mayor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おばあさん",
+          "kana": "おばあさん",
+          "es": [
+            "abuela",
+            "señora mayor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "きょうだい",
+          "kana": "きょうだい",
+          "es": [
+            "hermanos"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "すむ",
+          "kana": "すむ",
+          "es": [
+            "vivir (en un lugar)"
+          ],
+          "pos": "v5",
+          "note": "〜に すんでいます"
+        },
+        {
+          "jp": "けっこん",
+          "kana": "けっこん",
+          "es": [
+            "casamiento",
+            "casarse"
+          ],
+          "pos": "vs",
+          "note": "けっこんしています = está casado/a"
+        },
+        {
+          "jp": "しる",
+          "kana": "しる",
+          "es": [
+            "conocer",
+            "saber"
+          ],
+          "pos": "v5",
+          "note": "godan: しっています; negativo: しりません"
+        },
+        {
+          "jp": "めがね",
+          "kana": "めがね",
+          "es": [
+            "anteojos"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かける",
+          "kana": "かける",
+          "es": [
+            "ponerse (anteojos)",
+            "llamar (por teléfono)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "きる",
+          "kana": "きる",
+          "es": [
+            "ponerse (ropa de la cintura para arriba)"
+          ],
+          "pos": "v1",
+          "note": "ichidan"
+        },
+        {
+          "jp": "はく",
+          "kana": "はく",
+          "es": [
+            "ponerse (zapatos, pantalones, polleras)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "ぼうし",
+          "kana": "ぼうし",
+          "es": [
+            "sombrero",
+            "gorra"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜さい",
+          "kana": "さい",
+          "es": [
+            "año de edad"
+          ],
+          "pos": "ctr",
+          "note": "いっさい, はっさい, じゅっさい; 20 = はたち"
+        },
+        {
+          "jp": "生まれる",
+          "kana": "うまれる",
+          "es": [
+            "nacer"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "まご",
+          "kana": "まご",
+          "es": [
+            "nieto",
+            "nieta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "メキシコ",
+          "kana": "メキシコ",
+          "es": [
+            "México"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "父",
+        "母",
+        "子",
+        "名"
+      ],
+      "grammar": [
+        {
+          "id": "g:te-iru-progressive",
+          "title": "〜ています — acción en curso",
+          "pattern": "[verbo]て います"
+        },
+        {
+          "id": "g:te-iru-state",
+          "title": "〜ています — estado resultante y hábito (すんでいます, けっこんしています)",
+          "pattern": "[verbo]て います"
+        },
+        {
+          "id": "g:te-adj-noun",
+          "title": "〜くて／〜で — unir adjetivos y sustantivos",
+          "pattern": "[adj]くて、…／[sust]で、…"
+        }
+      ],
+      "episode": {
+        "arc": "La carta que no llega",
+        "beat": "En la foto, un chico de gorro de cocinero: su nieto Haruto, que vive en México y trabaja en un restaurante. \"Le gusta el salmón\", dice, y por fin entendés las onigiri.",
+        "hook": "¿Por qué Haruto dejó de escribir justo este año?"
+      },
+      "author_notes": "Vocabulario familiar en dos juegos (propio humilde / ajeno cortés): tabla. ている no es solo \"estar haciendo\": すんでいます, しっています, けっこんしています son estados. しる: しっています pero en negativo しりません (no しっていません). Verbos de vestir según la parte del cuerpo (きる/はく/かける/ぼうしを かぶる queda para N4). Cierre: la abuela describe a cada persona de la foto con ている y 〜くて."
+    },
+    {
+      "id": "u28",
+      "n": 28,
+      "level": "N5",
+      "title": "Horas extra",
+      "theme": "Oficina; encadenar con 〜て; 〜てから; もう／まだ",
+      "character": "c:tanaka",
+      "intro": "Tanaka-san compra tres bebidas energizantes. El jefe le pidió quedarse toda la semana, justo la semana del cumpleaños.",
+      "vocab": [
+        {
+          "jp": "会社",
+          "kana": "かいしゃ",
+          "es": [
+            "empresa",
+            "oficina"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "会う",
+          "kana": "あう",
+          "es": [
+            "encontrarse (con alguien)",
+            "ver a alguien"
+          ],
+          "pos": "v5",
+          "note": "[persona] に 会います"
+        },
+        {
+          "jp": "出る",
+          "kana": "でる",
+          "es": [
+            "salir"
+          ],
+          "pos": "v1",
+          "note": "[lugar] を 出ます"
+        },
+        {
+          "jp": "入る",
+          "kana": "はいる",
+          "es": [
+            "entrar"
+          ],
+          "pos": "v5",
+          "note": "godan: はいります"
+        },
+        {
+          "jp": "休む",
+          "kana": "やすむ",
+          "es": [
+            "descansar",
+            "faltar (al trabajo)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "休み",
+          "kana": "やすみ",
+          "es": [
+            "descanso",
+            "día libre",
+            "vacaciones"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "出かける",
+          "kana": "でかける",
+          "es": [
+            "salir (a pasear, de casa)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "おわる",
+          "kana": "おわる",
+          "es": [
+            "terminar(se)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "はじまる",
+          "kana": "はじまる",
+          "es": [
+            "empezar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "つとめる",
+          "kana": "つとめる",
+          "es": [
+            "trabajar (para una empresa)"
+          ],
+          "pos": "v1",
+          "note": "〜に つとめています"
+        },
+        {
+          "jp": "かいぎ",
+          "kana": "かいぎ",
+          "es": [
+            "reunión"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ざんぎょう",
+          "kana": "ざんぎょう",
+          "es": [
+            "horas extra"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "つかれる",
+          "kana": "つかれる",
+          "es": [
+            "cansarse"
+          ],
+          "pos": "v1",
+          "note": "つかれました = estoy cansado"
+        },
+        {
+          "jp": "いそがしい",
+          "kana": "いそがしい",
+          "es": [
+            "ocupado"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "もう",
+          "kana": "もう",
+          "es": [
+            "ya"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "まだ",
+          "kana": "まだ",
+          "es": [
+            "todavía"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "メール",
+          "kana": "メール",
+          "es": [
+            "correo electrónico",
+            "mensaje"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しゅっちょう",
+          "kana": "しゅっちょう",
+          "es": [
+            "viaje de trabajo"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "はやい",
+          "kana": "はやい",
+          "es": [
+            "temprano",
+            "rápido"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "おそい",
+          "kana": "おそい",
+          "es": [
+            "tarde",
+            "lento"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "もうすぐ",
+          "kana": "もうすぐ",
+          "es": [
+            "dentro de poco"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "すぐ",
+          "kana": "すぐ",
+          "es": [
+            "enseguida"
+          ],
+          "pos": "adv"
+        }
+      ],
+      "kanji": [
+        "会",
+        "社",
+        "出",
+        "入",
+        "休"
+      ],
+      "grammar": [
+        {
+          "id": "g:te-sequence",
+          "title": "〜て、〜て… — encadenar acciones en orden",
+          "pattern": "[verbo]て、[verbo]ます"
+        },
+        {
+          "id": "g:te-kara",
+          "title": "〜てから — después de hacer…",
+          "pattern": "[verbo]てから、[verbo]"
+        },
+        {
+          "id": "g:mou-mada",
+          "title": "もう〜ました／まだ〜ていません",
+          "pattern": "もう [verbo]ました／まだ [verbo]ていません"
+        }
+      ],
+      "episode": {
+        "arc": "El regalo de Mika",
+        "beat": "Tanaka ya compró el regalo pero todavía no pidió el día libre; el jefe le acaba de mandar otra reunión justo para el cumpleaños.",
+        "hook": "¿Elegirá Tanaka el trabajo, como siempre, o a su hija?"
+      },
+      "author_notes": "入る es godan aunque termine en -iru (はいります): marcarlo. 会う lleva に (no を): error hispano por \"ver a alguien\". 出る lleva を con el lugar que se deja. まだ〜ていません (no まだ〜ませんでした) para \"todavía no\". Cierre: Tanaka cuenta su día encadenando con て; el jugador pregunta \"もう 休みを…?\"."
+    },
+    {
+      "id": "u29",
+      "n": 29,
+      "level": "N5",
+      "title": "Tren perdido",
+      "theme": "Transporte; で (medio); ごろ／ぐらい; 〜に行く (propósito)",
+      "character": "c:yuki",
+      "intro": "Yuki perdió el tren por quedarse repasando y tiene que cruzar la ciudad. Le ayudás a ver cuánto tarda cada opción.",
+      "vocab": [
+        {
+          "jp": "電車",
+          "kana": "でんしゃ",
+          "es": [
+            "tren"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "車",
+          "kana": "くるま",
+          "es": [
+            "auto"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "駅",
+          "kana": "えき",
+          "es": [
+            "estación"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "道",
+          "kana": "みち",
+          "es": [
+            "camino",
+            "calle"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "電気",
+          "kana": "でんき",
+          "es": [
+            "luz",
+            "electricidad"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "時間",
+          "kana": "じかん",
+          "es": [
+            "tiempo",
+            "horas"
+          ],
+          "pos": "n",
+          "note": "〜時間 = (duración) horas"
+        },
+        {
+          "jp": "間",
+          "kana": "あいだ",
+          "es": [
+            "entre",
+            "intervalo"
+          ],
+          "pos": "n",
+          "note": "A と B の 間"
+        },
+        {
+          "jp": "バス",
+          "kana": "バス",
+          "es": [
+            "colectivo",
+            "autobús"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "タクシー",
+          "kana": "タクシー",
+          "es": [
+            "taxi"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ちかてつ",
+          "kana": "ちかてつ",
+          "es": [
+            "subte",
+            "metro"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "じてんしゃ",
+          "kana": "じてんしゃ",
+          "es": [
+            "bicicleta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひこうき",
+          "kana": "ひこうき",
+          "es": [
+            "avión"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "のる",
+          "kana": "のる",
+          "es": [
+            "subirse",
+            "tomar (un transporte)"
+          ],
+          "pos": "v5",
+          "note": "〜に のります"
+        },
+        {
+          "jp": "おりる",
+          "kana": "おりる",
+          "es": [
+            "bajarse"
+          ],
+          "pos": "v1",
+          "note": "〜を おります"
+        },
+        {
+          "jp": "のりかえる",
+          "kana": "のりかえる",
+          "es": [
+            "hacer transbordo"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "あるく",
+          "kana": "あるく",
+          "es": [
+            "caminar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "かかる",
+          "kana": "かかる",
+          "es": [
+            "tardar",
+            "costar (tiempo, dinero)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "ばんごう",
+          "kana": "ばんごう",
+          "es": [
+            "número"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "せき",
+          "kana": "せき",
+          "es": [
+            "asiento"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "こむ",
+          "kana": "こむ",
+          "es": [
+            "estar lleno de gente"
+          ],
+          "pos": "v5",
+          "note": "こんでいます"
+        },
+        {
+          "jp": "まんいん",
+          "kana": "まんいん",
+          "es": [
+            "lleno (de pasajeros)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "つける",
+          "kana": "つける",
+          "es": [
+            "prender",
+            "encender"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "けす",
+          "kana": "けす",
+          "es": [
+            "apagar",
+            "borrar"
+          ],
+          "pos": "v5"
+        }
+      ],
+      "kanji": [
+        "電",
+        "車",
+        "駅",
+        "道",
+        "間"
+      ],
+      "grammar": [
+        {
+          "id": "g:de-means",
+          "title": "で — medio, herramienta, idioma",
+          "pattern": "[medio] で [verbo]"
+        },
+        {
+          "id": "g:goro-gurai",
+          "title": "ごろ／ぐらい — hora aproximada y cantidad aproximada",
+          "pattern": "[hora] ごろ／[cantidad] ぐらい"
+        },
+        {
+          "id": "g:ni-iku-purpose",
+          "title": "〜に行く・〜に来る — ir a hacer algo",
+          "pattern": "[raíz del verbo] に 行きます"
+        }
+      ],
+      "episode": {
+        "arc": "El examen de Yuki",
+        "beat": "Yuki te pide tu número para practicar por teléfono antes del examen. Esa noche, por primera vez, habla cinco minutos sin parar.",
+        "hook": "¿Le saldrá igual de bien frente a la profesora?"
+      },
+      "author_notes": "のる lleva に (電車に のる), おりる lleva を: errores típicos. で = medio de transporte; あるいて (no \"あしで\") para \"a pie\". ごろ para la hora, ぐらい para duración/cantidad (los nativos mezclan, pero enseñar la distinción). Propósito: raíz ます + に 行く (\"買いに 行きます\"). Cierre: el jugador explica dos rutas (電車 vs バス) con 時間が かかります."
+    },
+    {
+      "id": "u30",
+      "n": 30,
+      "level": "N5",
+      "title": "Ken habla como Ken",
+      "theme": "Forma de diccionario; habla casual (だ); 〜ことができる; けど",
+      "character": "c:ken",
+      "intro": "Ken ya entra al local como si fuera su casa y habla con vos en casual, como con un hermano mayor. Hoy te cuenta qué sabe hacer.",
+      "vocab": [
+        {
+          "jp": "白い",
+          "kana": "しろい",
+          "es": [
+            "blanco"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "新しい",
+          "kana": "あたらしい",
+          "es": [
+            "nuevo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "古い",
+          "kana": "ふるい",
+          "es": [
+            "viejo (cosas)"
+          ],
+          "pos": "adj-i",
+          "note": "para personas: としを とった (N4)"
+        },
+        {
+          "jp": "長い",
+          "kana": "ながい",
+          "es": [
+            "largo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "新聞",
+          "kana": "しんぶん",
+          "es": [
+            "diario",
+            "periódico"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "店長",
+          "kana": "てんちょう",
+          "es": [
+            "encargado",
+            "gerente (de tienda)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "社長",
+          "kana": "しゃちょう",
+          "es": [
+            "presidente (de empresa)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "みじかい",
+          "kana": "みじかい",
+          "es": [
+            "corto"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "くろい",
+          "kana": "くろい",
+          "es": [
+            "negro"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "きいろい",
+          "kana": "きいろい",
+          "es": [
+            "amarillo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "いろ",
+          "kana": "いろ",
+          "es": [
+            "color"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "みどり",
+          "kana": "みどり",
+          "es": [
+            "verde"
+          ],
+          "pos": "n",
+          "note": "sustantivo: みどりの"
+        },
+        {
+          "jp": "およぐ",
+          "kana": "およぐ",
+          "es": [
+            "nadar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "あそぶ",
+          "kana": "あそぶ",
+          "es": [
+            "jugar",
+            "divertirse"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "はしる",
+          "kana": "はしる",
+          "es": [
+            "correr"
+          ],
+          "pos": "v5",
+          "note": "godan aunque termine en -iru: はしります"
+        },
+        {
+          "jp": "うたう",
+          "kana": "うたう",
+          "es": [
+            "cantar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "うた",
+          "kana": "うた",
+          "es": [
+            "canción"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひく",
+          "kana": "ひく",
+          "es": [
+            "tocar (un instrumento de cuerda o teclado)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "ギター",
+          "kana": "ギター",
+          "es": [
+            "guitarra"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ピアノ",
+          "kana": "ピアノ",
+          "es": [
+            "piano"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "サッカー",
+          "kana": "サッカー",
+          "es": [
+            "fútbol"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "スポーツ",
+          "kana": "スポーツ",
+          "es": [
+            "deporte"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ドラマ",
+          "kana": "ドラマ",
+          "es": [
+            "serie",
+            "telenovela"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "うん",
+          "kana": "うん",
+          "es": [
+            "sí (casual)"
+          ],
+          "pos": "int"
+        },
+        {
+          "jp": "ううん",
+          "kana": "ううん",
+          "es": [
+            "no (casual)"
+          ],
+          "pos": "int"
+        }
+      ],
+      "kanji": [
+        "白",
+        "新",
+        "古",
+        "長"
+      ],
+      "grammar": [
+        {
+          "id": "g:dictionary-form",
+          "title": "Forma de diccionario (forma simple no pasada) y cómo sale de ます",
+          "pattern": "[verbo]る／う"
+        },
+        {
+          "id": "g:plain-speech",
+          "title": "Habla casual: だ, formas simples, sin です/ます",
+          "pattern": "[sust] だ／[verbo dic.]"
+        },
+        {
+          "id": "g:koto-ga-dekiru",
+          "title": "〜ことができる — poder, saber hacer",
+          "pattern": "[verbo dic.] ことが できます"
+        },
+        {
+          "id": "g:kedo",
+          "title": "けど — \"pero\" (coloquial)",
+          "pattern": "[oración] けど、[oración]"
+        }
+      ],
+      "episode": {
+        "arc": "La alcancía de Ken",
+        "beat": "Ken confiesa en casual que en su casa no se puede tener gatos. El gato blanco del callejón duerme en una caja que él le armó.",
+        "hook": "¿Qué va a pasar con el gato cuando llegue el invierno?"
+      },
+      "author_notes": "Grupo 1 (godan) / 2 (ichidan) / irregulares: dar la regla para pasar de ます a diccionario y la lista de trampas: かえる, はいる, はしる, しる, 切る (u38), 要る son godan. Casual: だ con sustantivos y な; adjetivos い sin だ. El jugador sigue respondiendo cortés a clientes; casual solo con Ken (y Yuki más tarde). ことができる con forma de diccionario. Cierre: Ken enumera lo que sabe hacer (およぐ, ギターを ひく) y lo que no; usar けど."
+    },
+    {
+      "id": "u31",
+      "n": 31,
+      "level": "N5",
+      "title": "La abuela tiene fiebre",
+      "theme": "Cuerpo y salud; forma ない; 〜ないでください; 〜なければなりません",
+      "character": "c:sato",
+      "intro": "Satō-san entra tosiendo a comprar remedios. Vos la retás con cariño: tiene que descansar, no tiene que salir con este frío.",
+      "vocab": [
+        {
+          "jp": "手",
+          "kana": "て",
+          "es": [
+            "mano"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "足",
+          "kana": "あし",
+          "es": [
+            "pie",
+            "pierna"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "目",
+          "kana": "め",
+          "es": [
+            "ojo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "耳",
+          "kana": "みみ",
+          "es": [
+            "oreja",
+            "oído"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "口",
+          "kana": "くち",
+          "es": [
+            "boca"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "上手",
+          "kana": "じょうず",
+          "es": [
+            "hábil",
+            "bueno (para algo)"
+          ],
+          "pos": "adj-na",
+          "note": "no se usa para uno mismo"
+        },
+        {
+          "jp": "下手",
+          "kana": "へた",
+          "es": [
+            "malo (para algo)",
+            "torpe"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "出口",
+          "kana": "でぐち",
+          "es": [
+            "salida"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "入口",
+          "kana": "いりぐち",
+          "es": [
+            "entrada"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あたま",
+          "kana": "あたま",
+          "es": [
+            "cabeza"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "はな",
+          "kana": "はな",
+          "es": [
+            "nariz"
+          ],
+          "pos": "n",
+          "note": "≠ 花 (flor, u36)"
+        },
+        {
+          "jp": "からだ",
+          "kana": "からだ",
+          "es": [
+            "cuerpo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いたい",
+          "kana": "いたい",
+          "es": [
+            "doloroso",
+            "me duele"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "びょうき",
+          "kana": "びょうき",
+          "es": [
+            "enfermedad",
+            "enfermo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "びょういん",
+          "kana": "びょういん",
+          "es": [
+            "hospital"
+          ],
+          "pos": "n",
+          "note": "≠ びよういん (peluquería, u10)"
+        },
+        {
+          "jp": "くすり",
+          "kana": "くすり",
+          "es": [
+            "remedio",
+            "medicamento"
+          ],
+          "pos": "n",
+          "note": "くすりを のむ = tomar un remedio"
+        },
+        {
+          "jp": "ねつ",
+          "kana": "ねつ",
+          "es": [
+            "fiebre"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かぜをひく",
+          "kana": "かぜをひく",
+          "es": [
+            "resfriarse"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "あらう",
+          "kana": "あらう",
+          "es": [
+            "lavar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "みがく",
+          "kana": "みがく",
+          "es": [
+            "cepillar",
+            "pulir"
+          ],
+          "pos": "v5",
+          "note": "はを みがく = cepillarse los dientes"
+        },
+        {
+          "jp": "すう",
+          "kana": "すう",
+          "es": [
+            "fumar",
+            "aspirar"
+          ],
+          "pos": "v5",
+          "note": "たばこを すう"
+        },
+        {
+          "jp": "シャワー",
+          "kana": "シャワー",
+          "es": [
+            "ducha"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あびる",
+          "kana": "あびる",
+          "es": [
+            "ducharse (シャワーを〜)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "おふろ",
+          "kana": "おふろ",
+          "es": [
+            "baño (bañera)"
+          ],
+          "pos": "n",
+          "note": "おふろに はいる"
+        },
+        {
+          "jp": "おだいじに",
+          "kana": "おだいじに",
+          "es": [
+            "que se mejore"
+          ],
+          "pos": "exp"
+        }
+      ],
+      "kanji": [
+        "手",
+        "足",
+        "目",
+        "耳",
+        "口"
+      ],
+      "grammar": [
+        {
+          "id": "g:nai-form",
+          "title": "Forma ない (negativo simple)",
+          "pattern": "[verbo]ない"
+        },
+        {
+          "id": "g:naide-kudasai",
+          "title": "〜ないでください — pedir que no se haga algo",
+          "pattern": "[verbo]ないで ください"
+        },
+        {
+          "id": "g:nakereba-naranai",
+          "title": "〜なければなりません — obligación",
+          "pattern": "[verbo]なければ なりません"
+        }
+      ],
+      "episode": {
+        "arc": "La carta que no llega",
+        "beat": "Con fiebre, la abuela no quiere quedarse en cama: \"si no estoy, el cartero no deja la carta\". Le prometés avisarle si llega algo al local.",
+        "hook": "¿Llegará la carta mientras ella está enferma?"
+      },
+      "author_notes": "Forma ない: godan cambia う→あ (かう→かわない, ojo con う→わ), ichidan saca る, する→しない, 来る→こない, ある→ない. くすりを のむ (no たべる): error típico. 上手/下手 no se usan para uno mismo (usar とくい en N4). Cierre: el jugador da consejos con ないでください y なければなりません; la abuela contesta con humor. Recordar びょういん/びよういん (u10)."
+    },
+    {
+      "id": "u32",
+      "n": 32,
+      "level": "N5",
+      "title": "El resultado",
+      "theme": "Calendario (semanas, meses, años); forma た; 〜たことがある; 〜たり〜たり",
+      "character": "c:yuki",
+      "intro": "Yuki llega corriendo, con el sobre del resultado sin abrir. Quiere abrirlo en el local, con alguien al lado.",
+      "vocab": [
+        {
+          "jp": "今週",
+          "kana": "こんしゅう",
+          "es": [
+            "esta semana"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "先週",
+          "kana": "せんしゅう",
+          "es": [
+            "la semana pasada"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "来週",
+          "kana": "らいしゅう",
+          "es": [
+            "la semana que viene"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "毎週",
+          "kana": "まいしゅう",
+          "es": [
+            "todas las semanas"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しゅうまつ",
+          "kana": "しゅうまつ",
+          "es": [
+            "fin de semana"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "午前",
+          "kana": "ごぜん",
+          "es": [
+            "de la mañana (a. m.)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "午後",
+          "kana": "ごご",
+          "es": [
+            "de la tarde (p. m.)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "今年",
+          "kana": "ことし",
+          "es": [
+            "este año"
+          ],
+          "pos": "n",
+          "note": "lectura especial"
+        },
+        {
+          "jp": "来年",
+          "kana": "らいねん",
+          "es": [
+            "el año que viene"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "毎年",
+          "kana": "まいとし",
+          "es": [
+            "todos los años"
+          ],
+          "pos": "n",
+          "note": "también まいねん"
+        },
+        {
+          "jp": "きょねん",
+          "kana": "きょねん",
+          "es": [
+            "el año pasado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜年",
+          "kana": "ねん",
+          "es": [
+            "año (número de)"
+          ],
+          "pos": "ctr",
+          "note": "よねん"
+        },
+        {
+          "jp": "〜週間",
+          "kana": "しゅうかん",
+          "es": [
+            "semana(s) (duración)"
+          ],
+          "pos": "ctr"
+        },
+        {
+          "jp": "先月",
+          "kana": "せんげつ",
+          "es": [
+            "el mes pasado"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "来月",
+          "kana": "らいげつ",
+          "es": [
+            "el mes que viene"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "今月",
+          "kana": "こんげつ",
+          "es": [
+            "este mes"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "毎月",
+          "kana": "まいつき",
+          "es": [
+            "todos los meses"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜月",
+          "kana": "がつ",
+          "es": [
+            "(nombre del mes)"
+          ],
+          "pos": "ctr",
+          "note": "しがつ, しちがつ, くがつ"
+        },
+        {
+          "jp": "〜か月",
+          "kana": "かげつ",
+          "es": [
+            "mes(es) (duración)"
+          ],
+          "pos": "ctr",
+          "note": "いっかげつ, ろっかげつ"
+        },
+        {
+          "jp": "〜日",
+          "kana": "にち",
+          "es": [
+            "día (del mes)",
+            "días"
+          ],
+          "pos": "ctr",
+          "note": "1–10 irregulares: ついたち, ふつか, みっか…"
+        },
+        {
+          "jp": "のぼる",
+          "kana": "のぼる",
+          "es": [
+            "subir (montaña, escalera)"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "とる",
+          "kana": "とる",
+          "es": [
+            "agarrar",
+            "sacar (una foto)"
+          ],
+          "pos": "v5",
+          "note": "しゃしんを とる"
+        },
+        {
+          "jp": "たのしい",
+          "kana": "たのしい",
+          "es": [
+            "divertido",
+            "agradable"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "つまらない",
+          "kana": "つまらない",
+          "es": [
+            "aburrido"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "アルゼンチン",
+          "kana": "アルゼンチン",
+          "es": [
+            "Argentina"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "週",
+        "午",
+        "年"
+      ],
+      "grammar": [
+        {
+          "id": "g:ta-form",
+          "title": "Forma た (pasado simple) y 〜なかった",
+          "pattern": "[verbo]た／[verbo]なかった"
+        },
+        {
+          "id": "g:ta-koto-ga-aru",
+          "title": "〜たことがある — experiencia",
+          "pattern": "[verbo]た ことが あります"
+        },
+        {
+          "id": "g:tari",
+          "title": "〜たり〜たりする — enumerar actividades",
+          "pattern": "[verbo]たり、[verbo]たり します"
+        }
+      ],
+      "episode": {
+        "arc": "El examen de Yuki",
+        "beat": "Yuki abre el sobre: aprobó. En abril se va seis meses a estudiar a Buenos Aires, y te pide que le enseñes cómo se dice \"che\".",
+        "hook": "¿Volverá Yuki al local antes de irse?"
+      },
+      "author_notes": "La forma た se arma igual que la て (cambiar て→た, で→だ): apoyarse en u24. Fechas 1–10 y 14, 20, 24 irregulares (ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか, はつか): presentarlas como tabla, sin exigir producción todavía. 〜月 vs 〜か月 (nombre vs duración). Cierre: Yuki cuenta su examen en casual con た y たり; el jugador pregunta \"〜たことが ありますか\" sobre Argentina."
+    },
+    {
+      "id": "u33",
+      "n": 33,
+      "level": "N5",
+      "title": "Una turista con una foto vieja",
+      "theme": "Direcciones; países; 〜んです; なにか／なにも",
+      "character": "c:lucia",
+      "intro": "A las dos de la mañana entra una mujer con mochila, mapa en el celular sin batería y una foto en blanco y negro. Pregunta en un japonés de manual: \"すみません、えきは どこですか\". Es argentina.",
+      "vocab": [
+        {
+          "jp": "右",
+          "kana": "みぎ",
+          "es": [
+            "derecha"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "左",
+          "kana": "ひだり",
+          "es": [
+            "izquierda"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "国",
+          "kana": "くに",
+          "es": [
+            "país"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "外国",
+          "kana": "がいこく",
+          "es": [
+            "el exterior",
+            "país extranjero"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "外国人",
+          "kana": "がいこくじん",
+          "es": [
+            "extranjero",
+            "extranjera"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "まっすぐ",
+          "kana": "まっすぐ",
+          "es": [
+            "derecho",
+            "recto"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "まがる",
+          "kana": "まがる",
+          "es": [
+            "doblar (una esquina)"
+          ],
+          "pos": "v5",
+          "note": "かどを まがる"
+        },
+        {
+          "jp": "わたる",
+          "kana": "わたる",
+          "es": [
+            "cruzar"
+          ],
+          "pos": "v5",
+          "note": "みちを わたる"
+        },
+        {
+          "jp": "かど",
+          "kana": "かど",
+          "es": [
+            "esquina"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "しんごう",
+          "kana": "しんごう",
+          "es": [
+            "semáforo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "こうばん",
+          "kana": "こうばん",
+          "es": [
+            "puesto de policía"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "まよう",
+          "kana": "まよう",
+          "es": [
+            "perderse"
+          ],
+          "pos": "v5",
+          "note": "みちに まよう"
+        },
+        {
+          "jp": "〜目",
+          "kana": "め",
+          "es": [
+            "(ordinal) …º"
+          ],
+          "pos": "ctr",
+          "note": "二つ目の かど = la segunda esquina"
+        },
+        {
+          "jp": "スペイン",
+          "kana": "スペイン",
+          "es": [
+            "España"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "アメリカ",
+          "kana": "アメリカ",
+          "es": [
+            "Estados Unidos"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "パスポート",
+          "kana": "パスポート",
+          "es": [
+            "pasaporte"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ホテル",
+          "kana": "ホテル",
+          "es": [
+            "hotel"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "むこう",
+          "kana": "むこう",
+          "es": [
+            "del otro lado",
+            "allá enfrente"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "そちら",
+          "kana": "そちら",
+          "es": [
+            "ese lado",
+            "ahí (cortés)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "あちら",
+          "kana": "あちら",
+          "es": [
+            "aquel lado",
+            "allá (cortés)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "どちら",
+          "kana": "どちら",
+          "es": [
+            "¿dónde? (cortés)",
+            "¿cuál de los dos?"
+          ],
+          "pos": "pn"
+        }
+      ],
+      "kanji": [
+        "右",
+        "左",
+        "国",
+        "外"
+      ],
+      "grammar": [
+        {
+          "id": "g:n-desu",
+          "title": "〜んです — explicar, dar contexto",
+          "pattern": "[forma simple] んです"
+        },
+        {
+          "id": "g:interrogative-ka-mo",
+          "title": "なにか・だれか・どこか / なにも・だれも・どこも〜ない",
+          "pattern": "[interrogativo] か／[interrogativo] も ＋ negativo"
+        }
+      ],
+      "episode": {
+        "arc": "La dirección de la foto",
+        "beat": "Lucía busca la dirección escrita detrás de una foto de su bisabuela, joven, frente a una casa de té. El jugador traduce para ella con el policía del puesto, pero la dirección ya no figura en el mapa.",
+        "hook": "¿Dónde estaba esa casa de té, si la calle ya no existe?"
+      },
+      "author_notes": "Primera aparición de Lucía: el jugador hace de intérprete (Lucía habla en español; las líneas en japonés son del jugador con el policía o con Mori). Indicaciones: まっすぐ 行って、二つ目の かどを 右に まがって ください (て de u24/u28). んです para explicar el problema (\"みちに まよったんです\"). なにも + negativo: \"なにも ありません\", error hispano de doble negación correcta en español pero no en estructura. Cierre: el policía (こうばん) y el jugador hablan del mapa; Lucía muestra la foto."
+    },
+    {
+      "id": "u34",
+      "n": 34,
+      "level": "N5",
+      "title": "Lo que Ken quería",
+      "theme": "Deseos: 〜たい, ほしい; citar con 〜と言う",
+      "character": "c:ken",
+      "intro": "Ken llega con la alcancía en las dos manos y la apoya en el mostrador. Hoy sí va a decir qué quiere.",
+      "vocab": [
+        {
+          "jp": "話す",
+          "kana": "はなす",
+          "es": [
+            "hablar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "話",
+          "kana": "はなし",
+          "es": [
+            "charla",
+            "historia"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "電話",
+          "kana": "でんわ",
+          "es": [
+            "teléfono",
+            "llamada"
+          ],
+          "pos": "n",
+          "note": "でんわを かける = llamar; 電話が ある = hay una llamada"
+        },
+        {
+          "jp": "言う",
+          "kana": "いう",
+          "es": [
+            "decir"
+          ],
+          "pos": "v5",
+          "note": "se pronuncia ゆう; て: いって"
+        },
+        {
+          "jp": "友人",
+          "kana": "ゆうじん",
+          "es": [
+            "amigo (formal)"
+          ],
+          "pos": "n",
+          "note": "en el habla común: ともだち"
+        },
+        {
+          "jp": "ほしい",
+          "kana": "ほしい",
+          "es": [
+            "querer (una cosa)"
+          ],
+          "pos": "adj-i",
+          "note": "[cosa] が ほしい"
+        },
+        {
+          "jp": "たんじょうび",
+          "kana": "たんじょうび",
+          "es": [
+            "cumpleaños"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "プレゼント",
+          "kana": "プレゼント",
+          "es": [
+            "regalo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "なつやすみ",
+          "kana": "なつやすみ",
+          "es": [
+            "vacaciones de verano"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "どうぶつえん",
+          "kana": "どうぶつえん",
+          "es": [
+            "zoológico"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ゆうえんち",
+          "kana": "ゆうえんち",
+          "es": [
+            "parque de diversiones"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "うみ",
+          "kana": "うみ",
+          "es": [
+            "mar"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "プール",
+          "kana": "プール",
+          "es": [
+            "pileta"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "うそ",
+          "kana": "うそ",
+          "es": [
+            "mentira"
+          ],
+          "pos": "n",
+          "note": "うそ！ = ¡no te creo!"
+        },
+        {
+          "jp": "すごい",
+          "kana": "すごい",
+          "es": [
+            "increíble",
+            "tremendo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "かっこいい",
+          "kana": "かっこいい",
+          "es": [
+            "lindo",
+            "facha",
+            "genial"
+          ],
+          "pos": "adj-i",
+          "note": "irregular como いい: かっこよくない"
+        },
+        {
+          "jp": "こわい",
+          "kana": "こわい",
+          "es": [
+            "que da miedo",
+            "tener miedo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "うれしい",
+          "kana": "うれしい",
+          "es": [
+            "contento",
+            "feliz"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "ロボット",
+          "kana": "ロボット",
+          "es": [
+            "robot"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "えいがかん",
+          "kana": "えいがかん",
+          "es": [
+            "cine (la sala)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "大人",
+          "kana": "おとな",
+          "es": [
+            "adulto"
+          ],
+          "pos": "n",
+          "note": "lectura especial"
+        },
+        {
+          "jp": "〜たち",
+          "kana": "たち",
+          "es": [
+            "(plural de personas)"
+          ],
+          "pos": "ctr",
+          "note": "ぼくたち, こどもたち"
+        },
+        {
+          "jp": "みんな",
+          "kana": "みんな",
+          "es": [
+            "todos"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "話",
+        "言",
+        "友"
+      ],
+      "grammar": [
+        {
+          "id": "g:tai",
+          "title": "〜たい — querer hacer algo",
+          "pattern": "[raíz del verbo]たい です"
+        },
+        {
+          "id": "g:hoshii",
+          "title": "ほしい — querer una cosa",
+          "pattern": "[cosa] が ほしい です"
+        },
+        {
+          "id": "g:to-iu",
+          "title": "〜と言う — citar lo que alguien dice",
+          "pattern": "[cita] と 言いました"
+        }
+      ],
+      "episode": {
+        "arc": "La alcancía de Ken",
+        "beat": "Ken por fin lo dice: \"ねこが ほしい\". Su mamá llamó por teléfono y dijo que sí, si él lo cuida; la alcancía alcanza justo para la comida y un plato.",
+        "hook": "¿Qué nombre le va a poner Ken al gato del callejón?"
+      },
+      "author_notes": "たい para acciones del hablante; para terceros se evita (たがる, N4): mencionarlo solo en nota. ほしい es adjetivo い: ほしくない. La cosa deseada va con が. と言いました con cita directa (「…」と) e indirecta simple. 言う se pronuncia ゆう. Cierre (payoff del arco de Ken): Ken cuenta lo que dijo su mamá con と言いました; el jugador le pregunta qué quiere comprar (たい/ほしい)."
+    },
+    {
+      "id": "u35",
+      "n": 35,
+      "level": "N5",
+      "title": "El río de la foto",
+      "theme": "Comparar: より, のほうが, いちばん; だけ",
+      "character": "c:lucia",
+      "intro": "Lucía vuelve con un café y la foto. Compara el paisaje de la foto con el barrio: el río, el árbol grande, la colina.",
+      "vocab": [
+        {
+          "jp": "山",
+          "kana": "やま",
+          "es": [
+            "montaña"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "川",
+          "kana": "かわ",
+          "es": [
+            "río"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "魚",
+          "kana": "さかな",
+          "es": [
+            "pescado",
+            "pez"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "空",
+          "kana": "そら",
+          "es": [
+            "cielo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "木",
+          "kana": "き",
+          "es": [
+            "árbol"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "どっち",
+          "kana": "どっち",
+          "es": [
+            "¿cuál? (de dos, coloquial)"
+          ],
+          "pos": "pn"
+        },
+        {
+          "jp": "ほう",
+          "kana": "ほう",
+          "es": [
+            "(el) lado",
+            "(la) opción"
+          ],
+          "pos": "n",
+          "note": "〜の ほうが = es más…"
+        },
+        {
+          "jp": "いちばん",
+          "kana": "いちばん",
+          "es": [
+            "el más",
+            "número uno"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "ぎゅうにく",
+          "kana": "ぎゅうにく",
+          "es": [
+            "carne de vaca"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ぶたにく",
+          "kana": "ぶたにく",
+          "es": [
+            "carne de cerdo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "とりにく",
+          "kana": "とりにく",
+          "es": [
+            "carne de pollo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おさけ",
+          "kana": "おさけ",
+          "es": [
+            "sake",
+            "bebida alcohólica"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いなか",
+          "kana": "いなか",
+          "es": [
+            "campo",
+            "pueblo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "まち",
+          "kana": "まち",
+          "es": [
+            "ciudad",
+            "barrio"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あかるい",
+          "kana": "あかるい",
+          "es": [
+            "luminoso",
+            "alegre"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "くらい",
+          "kana": "くらい",
+          "es": [
+            "oscuro"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "ひくい",
+          "kana": "ひくい",
+          "es": [
+            "bajo"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "つよい",
+          "kana": "つよい",
+          "es": [
+            "fuerte"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "よわい",
+          "kana": "よわい",
+          "es": [
+            "débil"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "きたない",
+          "kana": "きたない",
+          "es": [
+            "sucio"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "わかい",
+          "kana": "わかい",
+          "es": [
+            "joven"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "おなじ",
+          "kana": "おなじ",
+          "es": [
+            "igual",
+            "el mismo"
+          ],
+          "pos": "adj-na",
+          "note": "delante de sustantivo sin な: おなじ人"
+        },
+        {
+          "jp": "ちがう",
+          "kana": "ちがう",
+          "es": [
+            "ser distinto",
+            "estar equivocado"
+          ],
+          "pos": "v5"
+        }
+      ],
+      "kanji": [
+        "山",
+        "川",
+        "魚",
+        "空"
+      ],
+      "grammar": [
+        {
+          "id": "g:comparison-yori",
+          "title": "より／のほうが — comparar dos cosas",
+          "pattern": "[A] は [B] より [adj]／[B] より [A] の ほうが [adj]"
+        },
+        {
+          "id": "g:ichiban",
+          "title": "〜で…がいちばん — el más…",
+          "pattern": "[grupo] で [A] が いちばん [adj]"
+        },
+        {
+          "id": "g:dake",
+          "title": "だけ — solo",
+          "pattern": "[cosa] だけ"
+        }
+      ],
+      "episode": {
+        "arc": "La dirección de la foto",
+        "beat": "Lucía compara la foto con la calle: el río es el mismo, el árbol grande también. Solo cambió la casa de té, que ahora es… un konbini.",
+        "hook": "¿Puede ser que la casa de té de su bisabuela estuviera justo acá?"
+      },
+      "author_notes": "Pregunta: AとBと どちらが…; respuesta: Aの ほうが…; どっち es casual. いちばん con で (grupo) y が (elegido). だけ reemplaza o se suma a la partícula (ガムだけ ください). Lucía compara la carne argentina con la japonesa: escena graciosa con ぎゅうにく. おなじ es irregular (sin な ante sustantivo). Cierre: el jugador traduce una comparación entre Tokio y Buenos Aires."
+    },
+    {
+      "id": "u36",
+      "n": 36,
+      "level": "N5",
+      "title": "Llegó la carta",
+      "theme": "Dar y recibir: あげる, もらう, くれる",
+      "character": "c:sato",
+      "intro": "El cartero deja un sobre con estampillas mexicanas en el local, como prometiste. Llamás a Satō-san y viene en pantuflas.",
+      "vocab": [
+        {
+          "jp": "男",
+          "kana": "おとこ",
+          "es": [
+            "hombre",
+            "varón"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "女",
+          "kana": "おんな",
+          "es": [
+            "mujer"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "男の子",
+          "kana": "おとこのこ",
+          "es": [
+            "chico",
+            "nene"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "女の子",
+          "kana": "おんなのこ",
+          "es": [
+            "chica",
+            "nena"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "男の人",
+          "kana": "おとこのひと",
+          "es": [
+            "hombre (señor)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "女の人",
+          "kana": "おんなのひと",
+          "es": [
+            "mujer (señora)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "花",
+          "kana": "はな",
+          "es": [
+            "flor"
+          ],
+          "pos": "n",
+          "note": "≠ はな (nariz, u31)"
+        },
+        {
+          "jp": "花火",
+          "kana": "はなび",
+          "es": [
+            "fuegos artificiales"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "あげる",
+          "kana": "あげる",
+          "es": [
+            "dar (yo → otro)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "もらう",
+          "kana": "もらう",
+          "es": [
+            "recibir"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "くれる",
+          "kana": "くれる",
+          "es": [
+            "dar (otro → yo / los míos)"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "かす",
+          "kana": "かす",
+          "es": [
+            "prestar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "かりる",
+          "kana": "かりる",
+          "es": [
+            "pedir prestado"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "かえす",
+          "kana": "かえす",
+          "es": [
+            "devolver"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "わたす",
+          "kana": "わたす",
+          "es": [
+            "entregar"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おみやげ",
+          "kana": "おみやげ",
+          "es": [
+            "regalo de viaje",
+            "recuerdo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "おれい",
+          "kana": "おれい",
+          "es": [
+            "agradecimiento",
+            "regalo de agradecimiento"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "きもち",
+          "kana": "きもち",
+          "es": [
+            "sentimiento",
+            "sensación"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かわいい",
+          "kana": "かわいい",
+          "es": [
+            "lindo",
+            "tierno"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "どういたしまして",
+          "kana": "どういたしまして",
+          "es": [
+            "de nada"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "おめでとうございます",
+          "kana": "おめでとうございます",
+          "es": [
+            "¡felicitaciones!"
+          ],
+          "pos": "exp",
+          "note": "informal: おめでとう"
+        },
+        {
+          "jp": "かみ",
+          "kana": "かみ",
+          "es": [
+            "papel"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "シャツ",
+          "kana": "シャツ",
+          "es": [
+            "camisa"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ズボン",
+          "kana": "ズボン",
+          "es": [
+            "pantalón"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "スカート",
+          "kana": "スカート",
+          "es": [
+            "pollera",
+            "falda"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "男",
+        "女",
+        "花"
+      ],
+      "grammar": [
+        {
+          "id": "g:ageru",
+          "title": "あげる — dar (yo/nosotros → otro)",
+          "pattern": "[persona] に [cosa] を あげます"
+        },
+        {
+          "id": "g:morau",
+          "title": "もらう — recibir",
+          "pattern": "[persona] に／から [cosa] を もらいます"
+        },
+        {
+          "id": "g:kureru",
+          "title": "くれる — dar (otro → yo / los míos)",
+          "pattern": "[persona] が (わたしに) [cosa] を くれます"
+        }
+      ],
+      "episode": {
+        "arc": "La carta que no llega",
+        "beat": "Haruto se casó en México y no sabía cómo contarlo: en la carta manda una foto de la boda y una flor seca. Satō-san llora y se ríe, y te regala la onigiri de salmón \"de parte de Haruto\".",
+        "hook": "¿Vendrá Haruto con su esposa a visitarla el verano que viene?"
+      },
+      "author_notes": "Payoff del arco de Satō. Sistema de dar/recibir: la dirección importa (くれる solo hacia el hablante o su grupo). Error hispano: usar あげる cuando alguien me da algo. Con もらう, la fuente con に o から. かす/かりる/かえす como trío. Cierre: la abuela cuenta quién le dio qué (くれました / もらいました) y el jugador felicita (おめでとうございます)."
+    },
+    {
+      "id": "u37",
+      "n": 37,
+      "level": "N5",
+      "title": "La casa de té",
+      "theme": "Viajes y opiniones: 〜と思う; ので; puntos cardinales",
+      "character": "c:lucia",
+      "intro": "Lucía vuelve de día libre con un plano antiguo del barrio. Esta vez Mori está en el local.",
+      "vocab": [
+        {
+          "jp": "東",
+          "kana": "ひがし",
+          "es": [
+            "este (punto cardinal)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "西",
+          "kana": "にし",
+          "es": [
+            "oeste"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "南",
+          "kana": "みなみ",
+          "es": [
+            "sur"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "北",
+          "kana": "きた",
+          "es": [
+            "norte"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "東口",
+          "kana": "ひがしぐち",
+          "es": [
+            "salida este (de la estación)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "西口",
+          "kana": "にしぐち",
+          "es": [
+            "salida oeste"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "りょこう",
+          "kana": "りょこう",
+          "es": [
+            "viaje"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "おもう",
+          "kana": "おもう",
+          "es": [
+            "pensar",
+            "creer"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "おてら",
+          "kana": "おてら",
+          "es": [
+            "templo (budista)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "じんじゃ",
+          "kana": "じんじゃ",
+          "es": [
+            "santuario (sintoísta)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "すてき",
+          "kana": "すてき",
+          "es": [
+            "precioso",
+            "encantador"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "どうして",
+          "kana": "どうして",
+          "es": [
+            "¿por qué?"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "なぜ",
+          "kana": "なぜ",
+          "es": [
+            "¿por qué? (formal)"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "きっと",
+          "kana": "きっと",
+          "es": [
+            "seguro",
+            "sin duda"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "あんない",
+          "kana": "あんない",
+          "es": [
+            "guiar",
+            "mostrar (un lugar)"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "にもつ",
+          "kana": "にもつ",
+          "es": [
+            "equipaje",
+            "paquete"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "つうやく",
+          "kana": "つうやく",
+          "es": [
+            "interpretación",
+            "interpretar"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "はじめて",
+          "kana": "はじめて",
+          "es": [
+            "por primera vez"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "また",
+          "kana": "また",
+          "es": [
+            "otra vez",
+            "de nuevo"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "ぜひ",
+          "kana": "ぜひ",
+          "es": [
+            "sin falta",
+            "de todas maneras"
+          ],
+          "pos": "adv"
+        },
+        {
+          "jp": "ほか",
+          "kana": "ほか",
+          "es": [
+            "otro",
+            "lo demás"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "たいしかん",
+          "kana": "たいしかん",
+          "es": [
+            "embajada"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "東",
+        "西",
+        "南",
+        "北"
+      ],
+      "grammar": [
+        {
+          "id": "g:to-omou",
+          "title": "〜と思う — opinar, creer",
+          "pattern": "[forma simple] と おもいます"
+        },
+        {
+          "id": "g:node",
+          "title": "ので — porque (más suave y cortés que から)",
+          "pattern": "[razón] ので、[resultado]"
+        }
+      ],
+      "episode": {
+        "arc": "La dirección de la foto",
+        "beat": "En el plano viejo, la casa de té estaba al norte del río, justo donde está ヨルマート. Mori mira la foto de Lucía y saca del depósito la misma foto: la dueña era Hana, la bisabuela de Lucía.",
+        "hook": "¿Qué relación tenía Mori con Hana, y por qué guardó su cuaderno?"
+      },
+      "author_notes": "と思う con forma simple (casual de u30/u32): \"たぶん ここだと 思います\" (sustantivo + だ + と). ので suaviza: preferirlo al dar razones a clientes. Puntos cardinales con 口 de estación (東口/西口) que el jugador indica a menudo. El jugador hace de intérprete (つうやく) entre Lucía y Mori. Cierre (payoff del arco de Lucía): Mori y Lucía comparan las fotos con と思います."
+    },
+    {
+      "id": "u38",
+      "n": 38,
+      "level": "N5",
+      "title": "El tren de la mañana",
+      "theme": "Planes: 〜つもり; 〜前に／〜後で; oraciones que modifican sustantivos",
+      "character": "c:tanaka",
+      "intro": "Tanaka-san llega de traje pero sin apuro: compra estampillas para la tarjeta y un café. Mañana a la mañana toma el tren a Osaka.",
+      "vocab": [
+        {
+          "jp": "切る",
+          "kana": "きる",
+          "es": [
+            "cortar"
+          ],
+          "pos": "v5",
+          "note": "godan: きります; ≠ きる (ponerse ropa, v1)"
+        },
+        {
+          "jp": "切手",
+          "kana": "きって",
+          "es": [
+            "estampilla"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "はがき",
+          "kana": "はがき",
+          "es": [
+            "postal"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かみのけ",
+          "kana": "かみのけ",
+          "es": [
+            "pelo (de la cabeza)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "よてい",
+          "kana": "よてい",
+          "es": [
+            "plan",
+            "agenda"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ひっこす",
+          "kana": "ひっこす",
+          "es": [
+            "mudarse"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "アパート",
+          "kana": "アパート",
+          "es": [
+            "departamento (edificio bajo)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "やめる",
+          "kana": "やめる",
+          "es": [
+            "dejar (de hacer)",
+            "renunciar"
+          ],
+          "pos": "v1"
+        },
+        {
+          "jp": "はじめる",
+          "kana": "はじめる",
+          "es": [
+            "empezar (algo)"
+          ],
+          "pos": "v1",
+          "note": "transitivo; はじまる es intransitivo"
+        },
+        {
+          "jp": "ゆうびんきょく",
+          "kana": "ゆうびんきょく",
+          "es": [
+            "correo (oficina)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ぎんこう",
+          "kana": "ぎんこう",
+          "es": [
+            "banco"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "たてもの",
+          "kana": "たてもの",
+          "es": [
+            "edificio"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "ビル",
+          "kana": "ビル",
+          "es": [
+            "edificio (moderno)"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "エレベーター",
+          "kana": "エレベーター",
+          "es": [
+            "ascensor"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "かいだん",
+          "kana": "かいだん",
+          "es": [
+            "escalera"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "〜かい",
+          "kana": "かい",
+          "es": [
+            "piso (de un edificio)"
+          ],
+          "pos": "ctr",
+          "note": "いっかい, さんがい, ろっかい"
+        },
+        {
+          "jp": "大切",
+          "kana": "たいせつ",
+          "es": [
+            "importante",
+            "valioso"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "こんど",
+          "kana": "こんど",
+          "es": [
+            "la próxima vez",
+            "esta vez"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "そうじ",
+          "kana": "そうじ",
+          "es": [
+            "limpieza",
+            "limpiar"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "せんたく",
+          "kana": "せんたく",
+          "es": [
+            "lavado de ropa",
+            "lavar la ropa"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "りょうり",
+          "kana": "りょうり",
+          "es": [
+            "cocina",
+            "cocinar",
+            "plato"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "おわり",
+          "kana": "おわり",
+          "es": [
+            "fin",
+            "final"
+          ],
+          "pos": "n"
+        }
+      ],
+      "kanji": [
+        "切"
+      ],
+      "grammar": [
+        {
+          "id": "g:tsumori",
+          "title": "〜つもり — tener la intención de",
+          "pattern": "[verbo dic.] つもりです"
+        },
+        {
+          "id": "g:mae-ni",
+          "title": "〜前に — antes de",
+          "pattern": "[verbo dic.／sust の] 前に"
+        },
+        {
+          "id": "g:ato-de",
+          "title": "〜後で — después de",
+          "pattern": "[verbo た／sust の] 後で"
+        },
+        {
+          "id": "g:noun-modify-clause",
+          "title": "Oraciones que modifican sustantivos (\"el regalo que compré\")",
+          "pattern": "[oración simple] [sustantivo]"
+        }
+      ],
+      "episode": {
+        "arc": "El regalo de Mika",
+        "beat": "Tanaka se tomó el día: va a llevarle el regalo en persona. Antes de irse se cortó el pelo y escribió por fin la tarjeta; te pide que la leas y digas si está bien.",
+        "hook": "¿Qué le contestará Mika cuando lo vea en la puerta?"
+      },
+      "author_notes": "Payoff del arco de Tanaka. 切る es godan (きります) y su homófono 着る (u27) es ichidan (きます): contraste explícito. つもり con forma de diccionario o ない. 前に con diccionario (aunque la acción ya pasó) y 後で con た: error típico invertirlos. Oraciones relativas sin pronombre: \"きのう 買った プレゼント\". Cierre: Tanaka repasa sus planes con つもり/前に/後で; la tarjeta usa oraciones relativas sencillas."
+    },
+    {
+      "id": "u39",
+      "n": 39,
+      "level": "N5",
+      "title": "Encargado de turno",
+      "theme": "Cambios: 〜になる／〜くなる; 〜すぎる; adjetivos como adverbios",
+      "character": "c:tencho",
+      "intro": "Es la última noche del invierno. Mori junta a los habituales en el local: tiene algo que anunciar y algo que devolver.",
+      "vocab": [
+        {
+          "jp": "多い",
+          "kana": "おおい",
+          "es": [
+            "mucho",
+            "muchos"
+          ],
+          "pos": "adj-i",
+          "note": "no va directamente ante sustantivo: 人が 多い"
+        },
+        {
+          "jp": "なる",
+          "kana": "なる",
+          "es": [
+            "volverse",
+            "llegar a ser"
+          ],
+          "pos": "v5"
+        },
+        {
+          "jp": "さびしい",
+          "kana": "さびしい",
+          "es": [
+            "solo",
+            "triste (por soledad)"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "かなしい",
+          "kana": "かなしい",
+          "es": [
+            "triste"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "こまる",
+          "kana": "こまる",
+          "es": [
+            "estar en apuros",
+            "complicarse"
+          ],
+          "pos": "v5",
+          "note": "こまっています"
+        },
+        {
+          "jp": "がんばる",
+          "kana": "がんばる",
+          "es": [
+            "esforzarse",
+            "¡fuerza!"
+          ],
+          "pos": "v5",
+          "note": "がんばって！"
+        },
+        {
+          "jp": "しんぱい",
+          "kana": "しんぱい",
+          "es": [
+            "preocupación",
+            "preocuparse"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "ねむい",
+          "kana": "ねむい",
+          "es": [
+            "con sueño"
+          ],
+          "pos": "adj-i"
+        },
+        {
+          "jp": "おなかいっぱい",
+          "kana": "おなかいっぱい",
+          "es": [
+            "lleno (de comer)"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "のどがかわく",
+          "kana": "のどがかわく",
+          "es": [
+            "tener sed"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "いや",
+          "kana": "いや",
+          "es": [
+            "desagradable",
+            "no querer"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "そつぎょう",
+          "kana": "そつぎょう",
+          "es": [
+            "graduarse",
+            "graduación"
+          ],
+          "pos": "vs"
+        },
+        {
+          "jp": "しょうらい",
+          "kana": "しょうらい",
+          "es": [
+            "futuro"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "いしゃ",
+          "kana": "いしゃ",
+          "es": [
+            "médico"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "つぎ",
+          "kana": "つぎ",
+          "es": [
+            "siguiente",
+            "próximo"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "さいご",
+          "kana": "さいご",
+          "es": [
+            "último",
+            "al final"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "さいしょ",
+          "kana": "さいしょ",
+          "es": [
+            "primero",
+            "al principio"
+          ],
+          "pos": "n"
+        },
+        {
+          "jp": "じょうぶ",
+          "kana": "じょうぶ",
+          "es": [
+            "resistente",
+            "sano"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "よかった",
+          "kana": "よかった",
+          "es": [
+            "¡qué bueno!",
+            "menos mal"
+          ],
+          "pos": "exp"
+        },
+        {
+          "jp": "ざんねん",
+          "kana": "ざんねん",
+          "es": [
+            "¡qué lástima!"
+          ],
+          "pos": "adj-na"
+        },
+        {
+          "jp": "ひさしぶり",
+          "kana": "ひさしぶり",
+          "es": [
+            "¡tanto tiempo!"
+          ],
+          "pos": "exp"
+        }
+      ],
+      "kanji": [
+        "多"
+      ],
+      "grammar": [
+        {
+          "id": "g:ni-naru",
+          "title": "〜になる／〜くなる — volverse, llegar a ser",
+          "pattern": "[sust／adj な] に なる／[adj]く なる"
+        },
+        {
+          "id": "g:sugiru",
+          "title": "〜すぎる — demasiado",
+          "pattern": "[raíz del verbo／adj sin い] すぎます"
+        },
+        {
+          "id": "g:adverb-ku-ni",
+          "title": "〜く／〜に — adjetivos usados como adverbios",
+          "pattern": "[adj]く／[adj な]に + verbo"
+        }
+      ],
+      "episode": {
+        "arc": "El cuaderno del turno",
+        "beat": "Mori cuenta que de joven fue aprendiz en la casa de té de Hana y que guardó su cuaderno para devolverlo a la familia. Se lo entrega a Lucía, y a vos te da su llave: desde hoy sos encargado de turno.",
+        "hook": "Ahora que el cuaderno es tuyo, ¿quién va a entrar mañana por esa puerta?"
+      },
+      "author_notes": "Cierre de N5 con todos los habituales (Tanaka vuelve de Osaka, Yuki pasa antes de viajar, Ken trae al gato en una caja, Satō con la carta). になる con sustantivos (\"店長に なりました\") y くなる con adjetivos い (\"さむく なりました\"). すぎる: 食べすぎました, たかすぎます; いい → よすぎる. Adverbios: はやく, しずかに. 多い no modifica directamente al sustantivo (多い人 ✗ → 多くの人 N4): advertencia. Usar el diálogo final como repaso amplio de N5."
+    }
+  ]
+}

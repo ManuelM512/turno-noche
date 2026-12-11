@@ -1,0 +1,1807 @@
+{
+ "id": "u61",
+ "n": 61,
+ "level": "N4",
+ "title": "El sabor de Hana",
+ "theme": "Percibir y momentos justos: 〜ところ, 〜がする, 〜ないで",
+ "character": "c:lucia",
+ "intro": "Son las cuatro de la mañana y estás contando la caja cuando entra Lucía con un termo y dos vasos de papel. Mori viene detrás, con bufanda.",
+ "vocab": [
+  {
+   "id": "v:昼間",
+   "jp": "昼間",
+   "kana": "ひるま",
+   "es": [
+    "durante el día"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:菜の花",
+   "jp": "菜の花",
+   "kana": "なのはな",
+   "es": [
+    "flor de colza (nanohana)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:池",
+   "jp": "池",
+   "kana": "いけ",
+   "es": [
+    "estanque"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:電池",
+   "jp": "電池",
+   "kana": "でんち",
+   "es": [
+    "pila"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:映る",
+   "jp": "映る",
+   "kana": "うつる",
+   "es": [
+    "reflejarse",
+    "aparecer (en pantalla)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:銀色",
+   "jp": "銀色",
+   "kana": "ぎんいろ",
+   "es": [
+    "plateado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:建てる",
+   "jp": "建てる",
+   "kana": "たてる",
+   "es": [
+    "construir"
+   ],
+   "pos": "v1",
+   "note": "transitivo: を 建てる"
+  },
+  {
+   "id": "v:花見",
+   "jp": "花見",
+   "kana": "はなみ",
+   "es": [
+    "hanami (mirar los cerezos)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かおり",
+   "jp": "かおり",
+   "kana": "かおり",
+   "es": [
+    "aroma"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はっぱ",
+   "jp": "はっぱ",
+   "kana": "はっぱ",
+   "es": [
+    "hoja (de planta)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さとう",
+   "jp": "さとう",
+   "kana": "さとう",
+   "es": [
+    "azúcar"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こおり",
+   "jp": "こおり",
+   "kana": "こおり",
+   "es": [
+    "hielo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゆげ",
+   "jp": "ゆげ",
+   "kana": "ゆげ",
+   "es": [
+    "vapor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さめる",
+   "jp": "さめる",
+   "kana": "さめる",
+   "es": [
+    "enfriarse (comida, bebida)",
+    "despertarse (de un sueño)"
+   ],
+   "pos": "v1",
+   "note": "para bebidas y comida; también \"despertarse de un sueño\""
+  },
+  {
+   "id": "v:つぐ",
+   "jp": "つぐ",
+   "kana": "つぐ",
+   "es": [
+    "servir (una bebida)"
+   ],
+   "pos": "v5",
+   "note": "servir té, sake, etc. en un vaso o taza"
+  },
+  {
+   "id": "v:ふかい",
+   "jp": "ふかい",
+   "kana": "ふかい",
+   "es": [
+    "profundo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:あさい",
+   "jp": "あさい",
+   "kana": "あさい",
+   "es": [
+    "poco profundo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:れきし",
+   "jp": "れきし",
+   "kana": "れきし",
+   "es": [
+    "historia (del pasado)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:でんとう",
+   "jp": "でんとう",
+   "kana": "でんとう",
+   "es": [
+    "tradición"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぴったり",
+   "jp": "ぴったり",
+   "kana": "ぴったり",
+   "es": [
+    "justo (exacto)"
+   ],
+   "pos": "adv",
+   "note": "〜に ぴったり = justo para…"
+  },
+  {
+   "id": "v:とうとう",
+   "jp": "とうとう",
+   "kana": "とうとう",
+   "es": [
+    "al final (después de mucho)"
+   ],
+   "pos": "adv",
+   "note": "al final de una espera larga"
+  },
+  {
+   "id": "v:おきゃくさま",
+   "jp": "おきゃくさま",
+   "kana": "おきゃくさま",
+   "es": [
+    "cliente (muy cortés)"
+   ],
+   "pos": "n",
+   "note": "la forma que usa el personal al hablar con clientes"
+  },
+  {
+   "id": "v:まるで",
+   "jp": "まるで",
+   "kana": "まるで",
+   "es": [
+    "como si (igualito a)"
+   ],
+   "pos": "adv",
+   "note": "va con ようだ／みたい: まるで 〜のようだ"
+  },
+  {
+   "id": "v:みせる",
+   "jp": "みせる",
+   "kana": "みせる",
+   "es": [
+    "mostrar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ためす",
+   "jp": "ためす",
+   "kana": "ためす",
+   "es": [
+    "probar (poner a prueba)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:おもいきって",
+   "jp": "おもいきって",
+   "kana": "おもいきって",
+   "es": [
+    "animándose (de una vez)"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:かんばん",
+   "jp": "かんばん",
+   "kana": "かんばん",
+   "es": [
+    "cartel (de un negocio)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:のれん",
+   "jp": "のれん",
+   "kana": "のれん",
+   "es": [
+    "cortina de entrada (noren)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せんでん",
+   "jp": "せんでん",
+   "kana": "せんでん",
+   "es": [
+    "publicidad",
+    "promocionar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:さんか",
+   "jp": "さんか",
+   "kana": "さんか",
+   "es": [
+    "participar"
+   ],
+   "pos": "vs"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:昼",
+   "ch": "昼",
+   "es": [
+    "mediodía",
+    "día (de día)"
+   ],
+   "on": [
+    "チュウ"
+   ],
+   "kun": [
+    "ひる"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "昼",
+     "es": "arriba una regla (尺); abajo el sol (日) sobre una raya (一)"
+    }
+   ],
+   "mn": "El sol (日) sentado sobre una raya (一) y una regla (尺) que lo mide: el sol alto, el mediodía. En 昼間 se lee ひる.",
+   "words": [
+    "v:昼間"
+   ],
+   "confuse": [
+    "j:書",
+    "j:屋"
+   ]
+  },
+  {
+   "id": "j:菜",
+   "ch": "菜",
+   "es": [
+    "verdura",
+    "hojas comestibles"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "な"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas"
+    },
+    {
+     "p": "采",
+     "es": "una mano que recoge de un árbol"
+    }
+   ],
+   "mn": "Hierbas (艹) que se recogen (采) con la mano: las verduras de hoja. En 菜の花 se lee な.",
+   "words": [
+    "v:菜の花"
+   ],
+   "confuse": [
+    "j:茶"
+   ]
+  },
+  {
+   "id": "j:池",
+   "ch": "池",
+   "es": [
+    "estanque"
+   ],
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "いけ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "也",
+     "es": "una serpiente que se arrastra (da el sonido チ, como en 地)"
+    }
+   ],
+   "mn": "Agua (氵) quieta donde se arrastra una serpiente (也): un estanque. Se lee いけ solo y チ en 電池, igual que 地.",
+   "words": [
+    "v:池",
+    "v:電池"
+   ],
+   "confuse": [
+    "j:地",
+    "j:他"
+   ]
+  },
+  {
+   "id": "j:映",
+   "ch": "映",
+   "es": [
+    "reflejarse",
+    "proyectar"
+   ],
+   "on": [
+    "エイ"
+   ],
+   "kun": [
+    "うつ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol, la luz"
+    },
+    {
+     "p": "央",
+     "es": "el centro"
+    }
+   ],
+   "mn": "La luz (日) cae justo en el centro (央) y la imagen aparece: se refleja. En 映る se lee うつ.",
+   "words": [
+    "v:映る"
+   ],
+   "confuse": [
+    "j:英"
+   ]
+  },
+  {
+   "id": "j:銀",
+   "ch": "銀",
+   "es": [
+    "plata"
+   ],
+   "on": [
+    "ギン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "金",
+     "es": "metal"
+    },
+    {
+     "p": "艮",
+     "es": "una mirada fija sobre un trazo"
+    }
+   ],
+   "mn": "Un metal (金) que te devuelve la mirada (艮) como un espejo: la plata. En 銀色 se lee ギン.",
+   "words": [
+    "v:銀色"
+   ]
+  },
+  {
+   "id": "j:建",
+   "ch": "建",
+   "es": [
+    "construir"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "た"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "廴",
+     "es": "un camino largo (abajo y a la izquierda)"
+    },
+    {
+     "p": "聿",
+     "es": "un pincel en la mano"
+    }
+   ],
+   "mn": "Con un pincel (聿) se traza el plano sobre el camino (廴), y después se levanta lo planeado: construir. En 建てる se lee た.",
+   "words": [
+    "v:建てる"
+   ],
+   "confuse": [
+    "j:健"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:tokoro",
+   "title": "〜ところ — a punto de / justo en / recién (る・ている・た ところ)",
+   "pattern": "[verbo dic.／ている／た] ところです",
+   "explain": "ところ marca en qué punto de la acción estás parado. Con el verbo en forma de diccionario es \"estoy por…\" (つぐところです), con ている es \"justo estoy en eso\" (考えているところです) y con た es \"recién terminé\" (さめたところです). El error típico es usarlo para algo que pasó hace rato: ahí hay que usar el pasado común.",
+   "contrast": "〜たところ es \"ahora mismo terminé\", un instante medible; 〜たばかり es \"hace poco\", según cómo lo sentís vos."
+  },
+  {
+   "id": "g:ga-suru",
+   "title": "〜がする — se siente (olor, sabor, sonido)",
+   "pattern": "[におい／味／音／声] が します",
+   "explain": "Cuando algo llega por la nariz, la boca o el oído, en japonés se \"siente\": いい かおりが します, ハナさんの 味が します, 雨の 音が します. Lo que percibís lleva が, no を. El error típico es traducir \"huele a té\" con を o con です.",
+   "contrast": "〜がする es lo que percibís directamente; 〜みたい y 〜ようだ son \"parece\", una opinión que armás vos."
+  },
+  {
+   "id": "g:nai-de",
+   "title": "〜ないで — sin hacer…; en lugar de",
+   "pattern": "[verbo ない]で [verbo]",
+   "explain": "ないで cuenta una acción hecha sin otra: さとうを 入れないで 飲みます es \"lo tomo sin ponerle azúcar\". También sirve para \"en lugar de\": だれにも たのまないで 自分で つぎます. El error típico es usar なくて, que da la causa: ないで habla de cómo hacés algo.",
+   "contrast": "ないで es una manera (\"sin…\"); なくて es un motivo (\"como no vino, me preocupé\"); ないでください es un pedido."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u61-01",
+   "jp": "ちょうど、レジのお金をけいさんしているところでした。",
+   "es": "Justo estaba contando la plata de la caja.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "けいさん",
+     "v": "v:けいさん"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro"
+   ]
+  },
+  {
+   "id": "s:u61-02",
+   "jp": "さいしょのページのよこの字を、もりさんにみせたかったんです。",
+   "es": "Quería mostrarle a Mori la letra que está al margen de la primera página.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よこ",
+     "v": "v:よこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "字",
+     "r": "じ",
+     "v": "v:字"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もりさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "みせ",
+     "v": "v:みせる"
+    },
+    {
+     "t": "たかった"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-03",
+   "jp": "さとうを入れないで、おゆをわかしすぎないで、さめるのをまつんです。",
+   "es": "Es así: sin ponerle azúcar, sin dejar que el agua hierva de más, se espera a que se enfríe.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "さとう",
+     "v": "v:さとう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "ないで",
+     "g": "g:nai-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おゆ",
+     "v": "v:おゆ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わかし",
+     "v": "v:わかす"
+    },
+    {
+     "t": "すぎ"
+    },
+    {
+     "t": "ないで"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さめる",
+     "v": "v:さめる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "まつ",
+     "v": "v:まつ"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-de"
+   ],
+   "build": {
+    "chunks": [
+     "さとうを",
+     "入れないで",
+     "おゆを",
+     "わかしすぎないで",
+     "さめるのを",
+     "まつんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u61-04",
+   "jp": "ゆげが出なくなって、ちょうどさめたところです。",
+   "es": "Ya no sale vapor: recién se enfrió.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ゆげ",
+     "v": "v:ゆげ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出",
+     "r": "で",
+     "v": "v:出る"
+    },
+    {
+     "t": "なくなって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "さめた",
+     "v": "v:さめる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro"
+   ]
+  },
+  {
+   "id": "s:u61-05",
+   "jp": "だれにもたのまないで、今、自分でつぐところです。",
+   "es": "Sin pedirle ayuda a nadie, estoy por servirlo yo misma.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "たのま",
+     "v": "v:たのむ"
+    },
+    {
+     "t": "ないで",
+     "g": "g:nai-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つぐ",
+     "v": "v:つぐ"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-de",
+    "g:tokoro"
+   ]
+  },
+  {
+   "id": "s:u61-06",
+   "jp": "何も入れないで飲むと、はっぱのかおりがしますよ。",
+   "es": "Si lo tomás sin agregarle nada, se siente el aroma de las hojas.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "ないで",
+     "g": "g:nai-de"
+    },
+    {
+     "t": "飲む",
+     "r": "のむ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はっぱ",
+     "v": "v:はっぱ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かおり",
+     "v": "v:かおり"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-suru"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-de",
+    "g:ga-suru"
+   ],
+   "build": {
+    "chunks": [
+     "何も入れないで",
+     "飲むと",
+     "はっぱの",
+     "かおりが",
+     "しますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u61-07",
+   "jp": "どんな味がしますか。",
+   "es": "¿A qué sabe?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "味",
+     "r": "あじ",
+     "v": "v:味"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-suru"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ga-suru"
+   ]
+  },
+  {
+   "id": "s:u61-08",
+   "jp": "ハナさんの味がします。",
+   "es": "Tiene el sabor de Hana.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "味",
+     "r": "あじ",
+     "v": "v:味"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-suru"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ga-suru"
+   ],
+   "build": {
+    "chunks": [
+     "ハナさんの",
+     "味が",
+     "します"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u61-09",
+   "jp": "ヨルマートを建てる前の道は、昼間、菜の花のかおりがしました。",
+   "es": "Antes de que construyeran ヨルマート, el camino olía de día a flor de colza.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "建てる",
+     "r": "たてる",
+     "v": "v:建てる"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "昼間",
+     "r": "ひるま",
+     "v": "v:昼間"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "菜の花",
+     "r": "なのはな",
+     "v": "v:菜の花"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かおり",
+     "v": "v:かおり"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-suru"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ga-suru"
+   ],
+   "build": {
+    "chunks": [
+     "ヨルマートを建てる前の道は",
+     "昼間",
+     "菜の花の",
+     "かおりが",
+     "しました"
+    ],
+    "alts": [
+     [
+      "昼間",
+      "ヨルマートを建てる前の道は",
+      "菜の花の",
+      "かおりが",
+      "しました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u61-10",
+   "jp": "でんとうもれきしも分かりませんが、もりさんのかおを見て、いみが分かりました。",
+   "es": "No entiendo de tradición ni de historia, pero al ver la cara de Mori entendí el significado.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "でんとう",
+     "v": "v:でんとう"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "れきし",
+     "v": "v:れきし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "分かり",
+     "r": "わかり",
+     "v": "v:分かる"
+    },
+    {
+     "t": "ません"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もりさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いみ",
+     "v": "v:いみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "分かり",
+     "r": "わかり",
+     "v": "v:分かる"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-11",
+   "jp": "とうとう、まるでハナさんがいるような味を出せました。",
+   "es": "Por fin logré un sabor como si Hana estuviera.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "とうとう",
+     "v": "v:とうとう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まるで",
+     "v": "v:まるで"
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ような"
+    },
+    {
+     "t": "味",
+     "r": "あじ",
+     "v": "v:味"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出せ",
+     "r": "だせ",
+     "v": "v:出す"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-12",
+   "jp": "こおりに電気が映って、銀色に光っていますね。",
+   "es": "En el hielo se refleja la luz y brilla plateado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "こおり",
+     "v": "v:こおり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "映って",
+     "r": "うつって",
+     "v": "v:映る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "銀色",
+     "r": "ぎんいろ",
+     "v": "v:銀色"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "光って",
+     "r": "ひかって",
+     "v": "v:光る"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-13",
+   "jp": "花見にぴったりのおちゃですから、おもいきってさんかすることにしました。",
+   "es": "Como es un té justo para el hanami, me animé y decidí participar.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "花見",
+     "r": "はなみ",
+     "v": "v:花見"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ぴったり",
+     "v": "v:ぴったり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもいきって",
+     "v": "v:おもいきって"
+    },
+    {
+     "t": "さんか",
+     "v": "v:さんか"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "花見に",
+     "ぴったりの",
+     "おちゃですから",
+     "おもいきって",
+     "さんかする",
+     "ことにしました"
+    ],
+    "alts": [
+     [
+      "おもいきって",
+      "花見に",
+      "ぴったりの",
+      "おちゃですから",
+      "さんかする",
+      "ことにしました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u61-14",
+   "jp": "せんでんは、おきゃくさまにためしてもらうのがいちばんです。",
+   "es": "Para la publicidad, lo mejor es que los clientes lo prueben.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "せんでん",
+     "v": "v:せんでん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ためして",
+     "v": "v:ためす"
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-15",
+   "jp": "あの池はあさいですが、川はふかいので、気をつけてください。",
+   "es": "Ese estanque es poco profundo, pero el río es profundo, así que tenga cuidado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "池",
+     "r": "いけ",
+     "v": "v:池"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あさい",
+     "v": "v:あさい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ふかい",
+     "v": "v:ふかい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気をつけて",
+     "r": "きをつけて",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u61-16",
+   "jp": "かんばんはつくらないで、のれんだけにしますか。",
+   "es": "¿Quiere dejar solo la cortina, sin hacer un cartel?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "かんばん",
+     "v": "v:かんばん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つくら",
+     "v": "v:つくる"
+    },
+    {
+     "t": "ないで",
+     "g": "g:nai-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のれん",
+     "v": "v:のれん"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-de"
+   ],
+   "build": {
+    "chunks": [
+     "かんばんは",
+     "つくらないで",
+     "のれんだけに",
+     "しますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u61-17",
+   "jp": "名前はハナにするか、ルシアにするか、考えているところです。",
+   "es": "Estoy pensando si el nombre va a ser Hana o Lucía.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ハナ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ルシア"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "考えて",
+     "r": "かんがえて",
+     "v": "v:考える"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro"
+   ],
+   "build": {
+    "chunks": [
+     "名前は",
+     "ハナにするか",
+     "ルシアにするか",
+     "考えているところです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u61-18",
+   "jp": "よるの花見なら、電池も要りますね。",
+   "es": "Si es un hanami de noche, también vas a necesitar pilas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "花見",
+     "r": "はなみ",
+     "v": "v:花見"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電池",
+     "r": "でんち",
+     "v": "v:電池"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "要り",
+     "r": "いり",
+     "v": "v:要る"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "El sabor de Hana",
+  "lines": [
+   {
+    "narr": "Las cuatro de la mañana. Estás contando la caja cuando entra Lucía con un termo y dos vasos de papel; Mori viene detrás, con bufanda, a una hora en que ya no le toca estar acá."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u61-01"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-02"
+   },
+   {
+    "narr": "Desde junio, Mori le fue leyendo la primera página kanji por kanji, tomando té. Los últimos, unos chiquitos al margen, junto a la dirección vieja, Lucía los descifró sola: no eran parte de la dirección. Eran una nota de Hana."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-03"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-05"
+   },
+   {
+    "narr": "Lucía sirve un vaso: el té esperó en el termo, con las hojas adentro, hasta enfriarse, y salió de un marrón oscuro. Mori toma un sorbo y se queda callado un largo rato, con la bufanda todavía puesta."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u61-08"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u61-09"
+   },
+   {
+    "narr": "Por la ventana se ve el árbol grande de enfrente y, más allá, los cerezos del barrio, casi en flor. El permiso ya lo tiene: en otoño, Mori la acompañó negocio por negocio, el verdulero pidió una segunda taza y la calle comercial le selló el formulario. Lo único que faltaba era el sabor."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-13"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u61-16"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u61-17"
+   }
+  ],
+  "recap": "En otoño, Lucía quería un puesto en la fiesta del hanami del barrio y no entendía los papeles de la municipalidad. Le leíste el formulario: el permiso se pedía en la calle comercial, faltaban dos semanas, y Mori se ofreció a acompañarla a saludar a todos.",
+  "hook": "El hanami está a días, Mori le aconsejó colgar solo una cortina, sin cartel, y la tela sigue en blanco. ¿Qué nombre va a escribir Lucía en ella: el de Hana o el suyo?",
+  "questions": [
+   {
+    "q": "¿Qué dice Mori después de probar el té?",
+    "options": [
+     "Que tiene el sabor de Hana",
+     "Que está demasiado amargo",
+     "Que le falta azúcar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Según la nota del cuaderno, ¿cómo se prepara este té?",
+    "options": [
+     "Sin azúcar, sin dejar que el agua hierva de más y esperando que se enfríe",
+     "Con mucho azúcar y agua hirviendo",
+     "Con hielo desde el principio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué está pensando Lucía al final?",
+    "options": [
+     "Qué nombre le va a poner a su puesto: el de Hana o el suyo",
+     "Cuándo vuelve a la Argentina",
+     "Dónde comprar más té"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

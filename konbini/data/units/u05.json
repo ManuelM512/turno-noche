@@ -1,0 +1,364 @@
+{
+ "id": "u05",
+ "n": 5,
+ "level": "kana",
+ "title": "Noche de frío",
+ "theme": "Hiragana ま み む め も や ゆ よ",
+ "character": "c:yuki",
+ "intro": "Pasada la medianoche entra Yuki, estudiante universitaria, con bufanda hasta la nariz y un libro bajo el brazo. Se frota las manos junto a la caja.",
+ "kana": [
+  "k:ま",
+  "k:み",
+  "k:む",
+  "k:め",
+  "k:も",
+  "k:や",
+  "k:ゆ",
+  "k:よ"
+ ],
+ "vocab": [
+  {
+   "id": "v:もしもし",
+   "jp": "もしもし",
+   "kana": "もしもし",
+   "es": [
+    "hola (al teléfono)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:あまい",
+   "jp": "あまい",
+   "kana": "あまい",
+   "es": [
+    "dulce"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:さむい",
+   "jp": "さむい",
+   "kana": "さむい",
+   "es": [
+    "frío (clima)",
+    "hace frío"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:やさい",
+   "jp": "やさい",
+   "kana": "やさい",
+   "es": [
+    "verdura"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さしみ",
+   "jp": "さしみ",
+   "kana": "さしみ",
+   "es": [
+    "sashimi"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:もも",
+   "jp": "もも",
+   "kana": "もも",
+   "es": [
+    "durazno"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゆめ",
+   "jp": "ゆめ",
+   "kana": "ゆめ",
+   "es": [
+    "sueño (al dormir)",
+    "sueño (meta)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:むし",
+   "jp": "むし",
+   "kana": "むし",
+   "es": [
+    "bicho",
+    "insecto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おはよう",
+   "jp": "おはよう",
+   "kana": "おはよう",
+   "es": [
+    "buen día (informal)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:まめ",
+   "jp": "まめ",
+   "kana": "まめ",
+   "es": [
+    "poroto",
+    "legumbre"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:もち",
+   "jp": "もち",
+   "kana": "もち",
+   "es": [
+    "mochi (pastel de arroz)"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u05-01",
+   "jp": "おはよう。",
+   "es": "Buen día.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おはよう",
+     "v": "v:おはよう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-02",
+   "jp": "さむい！",
+   "es": "¡Qué frío!",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "さむい",
+     "v": "v:さむい"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-03",
+   "jp": "もしもし。",
+   "es": "¿Hola? (al teléfono)",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "もしもし",
+     "v": "v:もしもし"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-04",
+   "jp": "さしみ？",
+   "es": "¿Sashimi?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さしみ",
+     "v": "v:さしみ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-05",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-06",
+   "jp": "もち。",
+   "es": "Mochi.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "もち",
+     "v": "v:もち"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-07",
+   "jp": "あまい？",
+   "es": "¿Dulce?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あまい",
+     "v": "v:あまい"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-08",
+   "jp": "あまい！",
+   "es": "¡Dulce!",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あまい",
+     "v": "v:あまい"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-09",
+   "jp": "やさい？",
+   "es": "¿Verdura?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "やさい",
+     "v": "v:やさい"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u05-10",
+   "jp": "もも？",
+   "es": "¿Durazno?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もも",
+     "v": "v:もも"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Un mochi para aguantar",
+  "lines": [
+   {
+    "who": "c:tencho",
+    "s": "s:u05-01"
+   },
+   {
+    "narr": "Así te saluda Mori al empezar el turno, aunque sea de noche. Pasada la medianoche la puerta se abre con un soplido de aire helado. Entra Yuki, con la bufanda hasta la nariz y un libro bajo el brazo."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u05-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u05-03"
+   },
+   {
+    "narr": "Yuki habla bajito con el celular pegado a la oreja y, mientras tanto, camina por la heladera. Cuando corta, te mira."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u05-04"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u05-05"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u05-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u05-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u05-08"
+   },
+   {
+    "narr": "Paga el mochi y se queda en el mostrador, desenvolviéndolo con los dedos tiesos de frío. Deja el libro abierto al lado de la caja: en la página hay una lista de palabras escritas en español."
+   }
+  ],
+  "hook": "¿Por qué una estudiante japonesa estudia español a la una de la mañana?",
+  "questions": [
+   {
+    "q": "¿Qué hace Yuki apenas entra?",
+    "options": [
+     "Dice que tiene frío",
+     "Pide sashimi",
+     "Pregunta por la verdura"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le ofrece primero el jugador a Yuki?",
+    "options": [
+     "Mochi",
+     "Sashimi",
+     "Un durazno"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué compra Yuki?",
+    "options": [
+     "Un mochi dulce",
+     "Una bolsa de verdura",
+     "Un poroto"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

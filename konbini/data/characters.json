@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c:tencho",
+    "name": "店長（森さん）",
+    "kana": "てんちょう（もりさん）",
+    "emoji": "🏪",
+    "color": "#2F6F4E",
+    "bio": "El encargado de ヨルマート, sesentón y paciente: tu tutor, que guarda un cuaderno viejo y una historia de antes del local.",
+    "speech": "keigo"
+  },
+  {
+    "id": "c:tanaka",
+    "name": "田中さん",
+    "kana": "たなかさん",
+    "emoji": "👔",
+    "color": "#2E5AAC",
+    "bio": "Oficinista de cuarenta y pico que siempre llega tarde y pierde el último tren; busca un regalo para la hija que casi no ve.",
+    "speech": "formal"
+  },
+  {
+    "id": "c:yuki",
+    "name": "ゆきさん",
+    "kana": "ゆきさん",
+    "emoji": "📚",
+    "color": "#8E44AD",
+    "bio": "Estudiante universitaria que estudia de noche en el local; se prepara para un examen oral de español y pasa del formal al casual con vos.",
+    "speech": "formal"
+  },
+  {
+    "id": "c:sato",
+    "name": "佐藤さん",
+    "kana": "さとうさん",
+    "emoji": "👵",
+    "color": "#C0392B",
+    "bio": "Abuela charlatana del barrio que paga con monedas chiquitas y espera una carta de su nieto que vive en México.",
+    "speech": "formal"
+  },
+  {
+    "id": "c:ken",
+    "name": "ケンくん",
+    "kana": "けんくん",
+    "emoji": "🎒",
+    "color": "#27AE60",
+    "bio": "Nene de diez años que pasa por golosinas, habla en casual y junta monedas para algo que no quiere decir.",
+    "speech": "casual"
+  },
+  {
+    "id": "c:lucia",
+    "name": "ルシア",
+    "kana": "るしあ",
+    "emoji": "🧳",
+    "color": "#E67E22",
+    "bio": "Turista argentina perdida de madrugada, con un japonés de manual y una foto vieja de su bisabuela; vos le hacés de intérprete.",
+    "speech": "formal"
+  },
+  {
+    "id": "c:tao",
+    "name": "タオさん",
+    "kana": "たおさん",
+    "emoji": "📝",
+    "color": "#B7950B",
+    "bio": "Estudiante vietnamita de veinte años, nueva en el turno noche: anota cada frase en una libreta y practica keigo para entrar a una escuela de hotelería.",
+    "speech": "formal"
+  },
+  {
+    "id": "c:you",
+    "name": "あなた",
+    "kana": "あなた",
+    "emoji": "🧑‍🍳",
+    "color": "#1F7A8C",
+    "bio": "Vos, detrás del mostrador de ヨルマート.",
+    "speech": "formal"
+  }
+]

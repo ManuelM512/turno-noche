@@ -1,0 +1,1300 @@
+{
+ "id": "u21",
+ "n": 21,
+ "level": "N5",
+ "title": "¿Se lo caliento?",
+ "theme": "Comer y beber: を, 〜ましょう(か), adverbios de frecuencia, や",
+ "character": "c:tencho",
+ "intro": "Mori te enseña la pregunta más repetida de la noche: si el cliente quiere que le calienten el bentō. Mientras tanto, prepara té en la trastienda.",
+ "vocab": [
+  {
+   "id": "v:食べる",
+   "jp": "食べる",
+   "kana": "たべる",
+   "es": [
+    "comer"
+   ],
+   "pos": "v1",
+   "note": "に 食べます = come; 何を 食べますか = ¿qué comés?"
+  },
+  {
+   "id": "v:飲む",
+   "jp": "飲む",
+   "kana": "のむ",
+   "es": [
+    "tomar",
+    "beber"
+   ],
+   "pos": "v5",
+   "note": "sirve para té, agua, jugo… y también sopa: se \"toma\", no se \"come\""
+  },
+  {
+   "id": "v:買う",
+   "jp": "買う",
+   "kana": "かう",
+   "es": [
+    "comprar"
+   ],
+   "pos": "v5",
+   "note": "かいます = compro; 買い物 = las compras"
+  },
+  {
+   "id": "v:食べ物",
+   "jp": "食べ物",
+   "kana": "たべもの",
+   "es": [
+    "comida (alimento)",
+    "cosas de comer"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:飲み物",
+   "jp": "飲み物",
+   "kana": "のみもの",
+   "es": [
+    "bebida"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:買い物",
+   "jp": "買い物",
+   "kana": "かいもの",
+   "es": [
+    "compras"
+   ],
+   "pos": "n",
+   "note": "かいものを する = hacer las compras"
+  },
+  {
+   "id": "v:毎日",
+   "jp": "毎日",
+   "kana": "まいにち",
+   "es": [
+    "todos los días"
+   ],
+   "pos": "n",
+   "note": "se usa sin partícula: 毎日 買います"
+  },
+  {
+   "id": "v:あたためる",
+   "jp": "あたためる",
+   "kana": "あたためる",
+   "es": [
+    "calentar"
+   ],
+   "pos": "v1",
+   "note": "la pregunta del mostrador: おべんとうを あたためますか"
+  },
+  {
+   "id": "v:つくる",
+   "jp": "つくる",
+   "kana": "つくる",
+   "es": [
+    "preparar",
+    "hacer (fabricar)",
+    "fabricar"
+   ],
+   "pos": "v5",
+   "note": "もの hecho en casa o en el momento: おちゃを つくる"
+  },
+  {
+   "id": "v:たまご",
+   "jp": "たまご",
+   "kana": "たまご",
+   "es": [
+    "huevo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:くだもの",
+   "jp": "くだもの",
+   "kana": "くだもの",
+   "es": [
+    "fruta"
+   ],
+   "pos": "n",
+   "note": "fruta en general"
+  },
+  {
+   "id": "v:あさごはん",
+   "jp": "あさごはん",
+   "kana": "あさごはん",
+   "es": [
+    "desayuno"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひるごはん",
+   "jp": "ひるごはん",
+   "kana": "ひるごはん",
+   "es": [
+    "almuerzo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ばんごはん",
+   "jp": "ばんごはん",
+   "kana": "ばんごはん",
+   "es": [
+    "cena"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:サンドイッチ",
+   "jp": "サンドイッチ",
+   "kana": "サンドイッチ",
+   "es": [
+    "sándwich"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:コップ",
+   "jp": "コップ",
+   "kana": "コップ",
+   "es": [
+    "vaso"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おさら",
+   "jp": "おさら",
+   "kana": "おさら",
+   "es": [
+    "plato"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あまり",
+   "jp": "あまり",
+   "kana": "あまり",
+   "es": [
+    "(no) mucho"
+   ],
+   "pos": "adv",
+   "note": "siempre con negativo"
+  },
+  {
+   "id": "v:よく",
+   "jp": "よく",
+   "kana": "よく",
+   "es": [
+    "a menudo",
+    "bien"
+   ],
+   "pos": "adv",
+   "note": "a menudo (con ます); también \"bien\" (よく わかります)"
+  },
+  {
+   "id": "v:ときどき",
+   "jp": "ときどき",
+   "kana": "ときどき",
+   "es": [
+    "a veces"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:いつも",
+   "jp": "いつも",
+   "kana": "いつも",
+   "es": [
+    "siempre"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:ぜんぜん",
+   "jp": "ぜんぜん",
+   "kana": "ぜんぜん",
+   "es": [
+    "(no) para nada"
+   ],
+   "pos": "adv",
+   "note": "con negativo"
+  },
+  {
+   "id": "v:たくさん",
+   "jp": "たくさん",
+   "kana": "たくさん",
+   "es": [
+    "mucho",
+    "muchos"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:いかが",
+   "jp": "いかが",
+   "kana": "いかが",
+   "es": [
+    "¿qué tal…? (cortés)"
+   ],
+   "pos": "adv",
+   "note": "versión cortés de どう; para ofrecer algo: おちゃは いかがですか"
+  },
+  {
+   "id": "v:おなかがすく",
+   "jp": "おなかがすく",
+   "kana": "おなかがすく",
+   "es": [
+    "tener hambre"
+   ],
+   "pos": "exp",
+   "note": "おなかが すきました = tengo hambre"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:食",
+   "ch": "食",
+   "es": [
+    "comer",
+    "comida"
+   ],
+   "on": [
+    "ショク"
+   ],
+   "kun": [
+    "た"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "人",
+     "es": "tapa o techo (arriba)"
+    },
+    {
+     "p": "良",
+     "es": "bueno (abajo)"
+    }
+   ],
+   "mn": "Una tapa (arriba) cubriendo algo bueno (良): el plato servido y listo para comer. Las comidas del día son 〜しょく y el verbo es たべる.",
+   "words": [
+    "v:食べる",
+    "v:食べ物"
+   ]
+  },
+  {
+   "id": "j:飲",
+   "ch": "飲",
+   "es": [
+    "beber",
+    "tomar"
+   ],
+   "on": [
+    "イン"
+   ],
+   "kun": [
+    "の"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "飠",
+     "es": "comida (versión de 食 a la izquierda)"
+    },
+    {
+     "p": "欠",
+     "es": "persona con la boca abierta"
+    }
+   ],
+   "mn": "A la izquierda la comida (食 aplastado) y a la derecha una persona con la boca bien abierta (欠): alguien que se manda un trago. En のむ, el の suena a \"¡nooo, no me lo saques!\".",
+   "words": [
+    "v:飲む",
+    "v:飲み物"
+   ]
+  },
+  {
+   "id": "j:物",
+   "ch": "物",
+   "es": [
+    "cosa",
+    "objeto"
+   ],
+   "on": [
+    "ブツ",
+    "モツ"
+   ],
+   "kun": [
+    "もの"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "牜",
+     "es": "vaca (ganado)"
+    },
+    {
+     "p": "勿",
+     "es": "\"no\" antiguo, con rayas que se agitan"
+    }
+   ],
+   "mn": "Una vaca (牜) y unas rayas que flamean (勿): imaginá un mercado donde cualquier cosa se cambia por ganado. En 食べ物 y 飲み物 es もの: \"lo que se come\" y \"lo que se toma\".",
+   "words": [
+    "v:食べ物",
+    "v:飲み物",
+    "v:買い物"
+   ]
+  },
+  {
+   "id": "j:買",
+   "ch": "買",
+   "es": [
+    "comprar"
+   ],
+   "on": [
+    "バイ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "罒",
+     "es": "red (arriba)"
+    },
+    {
+     "p": "貝",
+     "es": "concha (antiguo dinero)"
+    }
+   ],
+   "mn": "Una red (罒) llena de conchas (貝), que antes eran dinero: salís con el dinero en la red y volvés con algo comprado. か(う): \"¡cá, lo compro!\".",
+   "words": [
+    "v:買う",
+    "v:買い物"
+   ],
+   "confuse": [
+    "j:貸",
+    "j:員"
+   ]
+  },
+  {
+   "id": "j:毎",
+   "ch": "毎",
+   "es": [
+    "cada",
+    "todos los"
+   ],
+   "on": [
+    "マイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "𠂉",
+     "es": "peine o adorno en la cabeza"
+    },
+    {
+     "p": "母",
+     "es": "madre"
+    }
+   ],
+   "mn": "Una madre (母) con un peine en la cabeza (𠂉), arreglándose como todas las mañanas: cada día lo mismo. 毎日 (まいにち) es \"todos los días\". Ojo: sin el peine es 母, mamá.",
+   "words": [
+    "v:毎日"
+   ],
+   "confuse": [
+    "j:母"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:wo-object",
+   "title": "を — objeto directo",
+   "pattern": "[cosa] を [verbo]",
+   "explain": "を marca lo que recibe la acción: la cosa que comés, comprás o calentás. Va pegada al sustantivo y antes del verbo: おちゃを のみます. Se escribe を pero suena \"o\". El error típico es ponerla con ある/いる o con lugares de movimiento (acá usás へ o に, no を), y olvidarla porque en español no hay partícula.",
+   "contrast": "を marca la cosa, で marca el lugar donde pasa: ここで おべんとうを 買います = compro el bentō acá."
+  },
+  {
+   "id": "g:mashou",
+   "title": "〜ましょう／〜ましょうか — proponer y ofrecerse",
+   "pattern": "[verbo]ましょう(か)",
+   "explain": "Con ましょう proponés hacer algo juntos: \"hagamos…\" (いっしょに 飲みましょう). Con ましょうか te ofrecés vos: \"¿te lo caliento?\" (あたためましょうか). Se forma cambiando ます por ましょう; el か es lo que lo vuelve ofrecimiento. Mucha gente lo confunde con ますか: eso es una pregunta, no una propuesta.",
+   "contrast": "あたためますか = ¿lo caliento? (la fórmula fija del mostrador, pregunta lo que quiere el cliente); あたためましょうか = me ofrezco a hacerlo, más amable y personal."
+  },
+  {
+   "id": "g:adverb-frequency",
+   "title": "いつも・よく・ときどき・あまり〜ません・ぜんぜん〜ません",
+   "pattern": "[adverbio] [verbo]ます／ません",
+   "explain": "Estos adverbios dicen cuántas veces: いつも (siempre), よく (a menudo), ときどき (a veces), あまり (no mucho), ぜんぜん (para nada). Van antes del verbo. あまり y ぜんぜん siempre piden ません al final: あまり 食べません. El error típico es decir ぜんぜん con un verbo afirmativo, como \"en absoluto\" en español; acá no se hace.",
+   "contrast": "ぜんぜん es más fuerte que あまり: あまり 食べません = casi no como; ぜんぜん 食べません = no como nada."
+  },
+  {
+   "id": "g:ya-etc",
+   "title": "や — \"y\" (entre otras cosas)",
+   "pattern": "[A] や [B] (など)",
+   "explain": "や une cosas de una lista incompleta: \"A, B, entre otras\". おにぎりや サンドイッチを 食べます = como onigiri, sándwich y quizás algo más. Va entre los sustantivos, y la partícula (を, は) queda recién después del último. El error es usarla como と cuando la lista está completa.",
+   "contrast": "と cierra la lista (A y B, nada más); や la deja abierta (A, B y otras cosas)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u21-01",
+   "jp": "おべんとうをあたためますか。",
+   "es": "¿Le caliento el bentō?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "あたためます",
+     "v": "v:あたためる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-object"
+   ]
+  },
+  {
+   "id": "s:u21-02",
+   "jp": "ゆきさん、おちゃをつくりましょうか。",
+   "es": "Yuki, ¿le preparo un té?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "つくり",
+     "v": "v:つくる"
+    },
+    {
+     "t": "ましょう",
+     "g": "g:mashou"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-object",
+    "g:mashou"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさん",
+     "おちゃを",
+     "つくりましょうか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u21-03",
+   "jp": "はい、いっしょに飲みましょう。",
+   "es": "Sí, tomémoslo juntos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "ましょう",
+     "g": "g:mashou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashou"
+   ]
+  },
+  {
+   "id": "s:u21-04",
+   "jp": "これはもりさんのですか。",
+   "es": "¿Esto es suyo, Mori?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もり"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u21-05",
+   "jp": "いいえ、わたしのじゃありません。",
+   "es": "No, no es mío.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "じゃありません",
+     "g": "g:ja-arimasen"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ja-arimasen"
+   ]
+  },
+  {
+   "id": "s:u21-06",
+   "jp": "いつもここでおべんとうを買います。",
+   "es": "Siempre compro el bentō acá.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いつも",
+     "v": "v:いつも",
+     "g": "g:adverb-frequency"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "買います",
+     "r": "かいます",
+     "v": "v:買う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-frequency",
+    "g:wo-object"
+   ],
+   "build": {
+    "chunks": [
+     "いつも",
+     "ここで",
+     "おべんとうを",
+     "買います"
+    ],
+    "alts": [
+     [
+      "ここで",
+      "いつも",
+      "おべんとうを",
+      "買います"
+     ],
+     [
+      "いつも",
+      "おべんとうを",
+      "ここで",
+      "買います"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u21-07",
+   "jp": "ぼくはよくここでアイスを買います。",
+   "es": "Yo compro helado acá a cada rato.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく",
+     "g": "g:adverb-frequency"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "買います",
+     "r": "かいます",
+     "v": "v:買う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-frequency",
+    "g:wo-object"
+   ]
+  },
+  {
+   "id": "s:u21-08",
+   "jp": "わたしはあまりおべんとうを食べません。",
+   "es": "Yo no como mucho bentō.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あまり",
+     "v": "v:あまり",
+     "g": "g:adverb-frequency"
+    },
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-frequency",
+    "g:wo-object"
+   ],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "あまり",
+     "おべんとうを",
+     "食べません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u21-09",
+   "jp": "あさごはんはぜんぜん食べません。",
+   "es": "El desayuno no lo como para nada.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あさごはん",
+     "v": "v:あさごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぜんぜん",
+     "v": "v:ぜんぜん",
+     "g": "g:adverb-frequency"
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-frequency"
+   ]
+  },
+  {
+   "id": "s:u21-10",
+   "jp": "ひるごはんはときどきたまごやくだものを食べます。",
+   "es": "De almuerzo, a veces como huevo y fruta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ひるごはん",
+     "v": "v:ひるごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ときどき",
+     "v": "v:ときどき",
+     "g": "g:adverb-frequency"
+    },
+    {
+     "t": "たまご",
+     "v": "v:たまご"
+    },
+    {
+     "t": "や",
+     "p": true,
+     "g": "g:ya-etc"
+    },
+    {
+     "t": "くだもの",
+     "v": "v:くだもの"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "食べます",
+     "r": "たべます",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-frequency",
+    "g:ya-etc",
+    "g:wo-object"
+   ],
+   "build": {
+    "chunks": [
+     "ひるごはんは",
+     "ときどき",
+     "たまごや",
+     "くだものを",
+     "食べます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u21-11",
+   "jp": "ばんごはんはおにぎりやサンドイッチを食べます。",
+   "es": "De cena como onigiri y sándwich, entre otras cosas.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ばんごはん",
+     "v": "v:ばんごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "や",
+     "p": true,
+     "g": "g:ya-etc"
+    },
+    {
+     "t": "サンドイッチ",
+     "v": "v:サンドイッチ"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "食べます",
+     "r": "たべます",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ya-etc",
+    "g:wo-object"
+   ],
+   "build": {
+    "chunks": [
+     "ばんごはんは",
+     "おにぎりや",
+     "サンドイッチを",
+     "食べます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u21-12",
+   "jp": "きのう、ビールやおかしをたくさん買いました。",
+   "es": "Ayer compré un montón de cerveza, golosinas y otras cosas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ビール",
+     "v": "v:ビール"
+    },
+    {
+     "t": "や",
+     "p": true,
+     "g": "g:ya-etc"
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "買いました",
+     "r": "かいました",
+     "v": "v:買う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ya-etc",
+    "g:wo-object"
+   ],
+   "build": {
+    "chunks": [
+     "きのう",
+     "ビールやおかしを",
+     "たくさん",
+     "買いました"
+    ],
+    "alts": [
+     [
+      "ビールやおかしを",
+      "きのう",
+      "たくさん",
+      "買いました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u21-13",
+   "jp": "食べ物や飲み物はここです。",
+   "es": "La comida, las bebidas y demás están acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "食べ物",
+     "r": "たべもの",
+     "v": "v:食べ物"
+    },
+    {
+     "t": "や",
+     "p": true,
+     "g": "g:ya-etc"
+    },
+    {
+     "t": "飲み物",
+     "r": "のみもの",
+     "v": "v:飲み物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ya-etc"
+   ]
+  },
+  {
+   "id": "s:u21-14",
+   "jp": "毎日ここで買い物をします。",
+   "es": "Todos los días hago las compras acá.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "v": "v:買い物"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-object"
+   ]
+  },
+  {
+   "id": "s:u21-15",
+   "jp": "おなかがすきました。",
+   "es": "Tengo hambre.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "おなかがすきました",
+     "v": "v:おなかがすく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u21-16",
+   "jp": "ゆっくり飲みましょう。",
+   "es": "Tomémoslo despacito.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "ましょう",
+     "g": "g:mashou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashou"
+   ]
+  },
+  {
+   "id": "s:u21-17",
+   "jp": "おべんとうをあたためましょうか。",
+   "es": "¿Le caliento el bentō?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:wo-object"
+    },
+    {
+     "t": "あたため",
+     "v": "v:あたためる"
+    },
+    {
+     "t": "ましょう",
+     "g": "g:mashou"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-object",
+    "g:mashou"
+   ]
+  },
+  {
+   "id": "s:u21-18",
+   "jp": "おはしはいかがですか。",
+   "es": "¿Quiere palitos?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おはし",
+     "v": "v:おはし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いかが",
+     "v": "v:いかが"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "La receta que no es de Mori",
+  "lines": [
+   {
+    "narr": "Mori te muestra, junto a la caja, la pregunta que más vas a repetir esta noche. Mientras tanto, Yuki llega con ojeras de estudiar."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u21-01"
+   },
+   {
+    "narr": "Después Mori se asoma a la trastienda y le habla a Yuki."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u21-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u21-03"
+   },
+   {
+    "narr": "En la trastienda, Mori abre el cuaderno del turno: en la primera página hay una receta de té escrita a mano, con letra prolija. Él la sigue paso a paso. Yuki la mira de reojo."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u21-04"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u21-05"
+   },
+   {
+    "narr": "Cuando volvés al mostrador, Tanaka-san espera con un bentō y una bebida."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u21-17"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u21-18"
+   }
+  ],
+  "recap": "Yuki le preguntó a Mori si el local era suyo; él dijo que no con una sonrisa y miró hacia la trastienda.",
+  "hook": "Si la receta no es de Mori, ¿de quién es?",
+  "questions": [
+   {
+    "q": "¿Qué le ofrece Mori a Yuki?",
+    "options": [
+     "Calentarle el bentō",
+     "Prepararle un té",
+     "Comprarle un sándwich"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Yuki pregunta por la receta del cuaderno. ¿Qué contesta Mori?",
+    "options": [
+     "Que no sabe de quién es",
+     "Que es suya",
+     "Que no es suya"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué le ofrecés vos a Tanaka-san?",
+    "options": [
+     "Calentarle el bentō y darle palitos",
+     "Prepararle té",
+     "Cobrarle la bebida"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

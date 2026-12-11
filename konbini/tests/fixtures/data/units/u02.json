@@ -1,0 +1,46 @@
+{ "id": "u02", "n": 2, "level": "N5", "title": "Noche de lluvia", "theme": "bebidas", "character": "c:tanaka",
+  "intro": "Llueve y entra gente a comprar algo caliente.",
+  "vocab": [
+    { "id": "v:水", "jp": "水", "kana": "みず", "es": ["agua"], "pos": "n" },
+    { "id": "v:お冷", "jp": "お冷", "kana": "おひや", "es": ["agua fría", "agua"], "pos": "n", "note": "el vaso de agua que te sirven gratis" },
+    { "id": "v:火", "jp": "火", "kana": "ひ", "es": ["fuego"], "pos": "n" },
+    { "id": "v:木", "jp": "木", "kana": "き", "es": ["árbol"], "pos": "n" },
+    { "id": "v:本", "jp": "本", "kana": "ほん", "es": ["libro"], "pos": "n" },
+    { "id": "v:人", "jp": "人", "kana": "ひと", "es": ["persona"], "pos": "n" },
+    { "id": "v:男", "jp": "男", "kana": "おとこ", "es": ["hombre"], "pos": "n" },
+    { "id": "v:お茶", "jp": "お茶", "kana": "おちゃ", "es": ["té"], "pos": "n" },
+    { "id": "v:コーヒー", "jp": "コーヒー", "kana": "コーヒー", "es": ["café"], "pos": "n" },
+    { "id": "v:食べる", "jp": "食べる", "kana": "たべる", "es": ["comer"], "pos": "v1" },
+    { "id": "v:飲む", "jp": "飲む", "kana": "のむ", "es": ["beber", "tomar"], "pos": "v5" },
+    { "id": "v:見る", "jp": "見る", "kana": "みる", "es": ["ver", "mirar"], "pos": "v1" },
+    { "id": "v:休む", "jp": "休む", "kana": "やすむ", "es": ["descansar"], "pos": "v5" },
+    { "id": "v:大きい", "jp": "大きい", "kana": "おおきい", "es": ["grande"], "pos": "adj-i" },
+    { "id": "v:ください", "jp": "ください", "kana": "ください", "es": ["por favor (deme)"], "pos": "exp" }
+  ],
+  "kanji": [
+    { "id": "j:水", "ch": "水", "es": ["agua"], "on": ["スイ"], "kun": ["みず"], "layout": "single", "parts": [{ "p": "水", "es": "agua" }], "mn": "Un chorro central con salpicaduras a los costados.", "words": ["v:水"] },
+    { "id": "j:木", "ch": "木", "es": ["árbol"], "on": ["モク"], "kun": ["き"], "layout": "single", "parts": [{ "p": "木", "es": "árbol" }], "mn": "Tronco, ramas y raíces.", "words": ["v:木"], "confuse": ["j:本"] },
+    { "id": "j:本", "ch": "本", "es": ["libro", "origen"], "on": ["ホン"], "kun": ["もと"], "layout": "single", "parts": [{ "p": "本", "es": "libro" }], "mn": "Un árbol con una raya en la raíz: el origen.", "words": ["v:本"], "confuse": ["j:木"] },
+    { "id": "j:人", "ch": "人", "es": ["persona"], "on": ["ジン"], "kun": ["ひと"], "layout": "single", "parts": [{ "p": "人", "es": "persona" }], "mn": "Dos piernas caminando.", "words": ["v:人"] },
+    { "id": "j:休", "ch": "休", "es": ["descanso"], "on": ["キュウ"], "kun": ["やす"], "layout": "lr", "parts": [{ "p": "亻", "es": "persona" }, { "p": "木", "es": "árbol" }], "mn": "Una persona apoyada en un árbol: descansa.", "words": ["v:休む"] },
+    { "id": "j:男", "ch": "男", "es": ["hombre"], "on": ["ダン"], "kun": ["おとこ"], "layout": "tb", "parts": [{ "p": "田", "es": "campo" }, { "p": "力", "es": "fuerza" }], "mn": "La fuerza que trabaja el campo.", "words": ["v:男"] }
+  ],
+  "grammar": [],
+  "sentences": [
+    { "id": "s:u02-01", "jp": "水、ください。", "es": "Agua, por favor.", "who": "c:tanaka",
+      "tokens": [ { "t": "水", "r": "みず", "v": "v:水" }, { "t": "、", "x": true }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ], "g": [] },
+    { "id": "s:u02-02", "jp": "コーヒー、ください。", "es": "Un café, por favor.", "who": "c:tanaka",
+      "tokens": [ { "t": "コーヒー", "v": "v:コーヒー" }, { "t": "、", "x": true }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ], "g": [] },
+    { "id": "s:u02-03", "jp": "大きい木。", "es": "Un árbol grande.", "who": "c:yuki",
+      "tokens": [ { "t": "大きい", "r": "おおきい", "v": "v:大きい" }, { "t": "木", "r": "き", "v": "v:木" }, { "t": "。", "x": true } ], "g": [] },
+    { "id": "s:u02-04", "jp": "お茶、ください。", "es": "Un té, por favor.", "who": "c:sato",
+      "tokens": [ { "t": "お茶", "r": "おちゃ", "v": "v:お茶" }, { "t": "、", "x": true }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ], "g": [] },
+    { "id": "s:u02-05", "jp": "本、ください。", "es": "Un libro, por favor.", "who": "c:yuki",
+      "tokens": [ { "t": "本", "r": "ほん", "v": "v:本" }, { "t": "、", "x": true }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ], "g": [] }
+  ],
+  "dialogue": { "title": "Paraguas olvidado",
+    "lines": [ { "who": "c:tanaka", "s": "s:u02-01" }, { "who": "c:tanaka", "s": "s:u02-02" } ],
+    "questions": [ { "q": "¿Qué pidió primero Tanaka?", "options": ["agua", "café", "té"], "answer": 0 } ],
+    "recap": "Tanaka entró empapado por la lluvia.",
+    "hook": "Tanaka se olvidó el paraguas. ¿Volverá a buscarlo?" }
+}

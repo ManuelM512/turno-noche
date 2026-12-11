@@ -1,0 +1,1623 @@
+{
+ "id": "u44",
+ "n": 44,
+ "level": "N4",
+ "title": "Una invitación de México",
+ "theme": "Planes e intenciones: forma volitiva, 〜ようと思う, かもしれない, 〜よてい",
+ "character": "c:sato",
+ "intro": "Satō-san llega con otra carta con estampillas mexicanas y la deja sobre el mostrador sin abrirla del todo. Esta vez no es una foto: es una invitación.",
+ "vocab": [
+  {
+   "id": "v:海外",
+   "jp": "海外",
+   "kana": "かいがい",
+   "es": [
+    "el extranjero (para viajar)",
+    "ultramar"
+   ],
+   "pos": "n",
+   "note": "外国 = otro país; 海外 = \"más allá del mar\""
+  },
+  {
+   "id": "v:世界",
+   "jp": "世界",
+   "kana": "せかい",
+   "es": [
+    "mundo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:赤ちゃん",
+   "jp": "赤ちゃん",
+   "kana": "あかちゃん",
+   "es": [
+    "bebé"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:出産",
+   "jp": "出産",
+   "kana": "しゅっさん",
+   "es": [
+    "parto",
+    "dar a luz"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:不安",
+   "jp": "不安",
+   "kana": "ふあん",
+   "es": [
+    "inquietud",
+    "ansiedad"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:死ぬ",
+   "jp": "死ぬ",
+   "kana": "しぬ",
+   "es": [
+    "morir"
+   ],
+   "pos": "v5",
+   "note": "único verbo en ぬ: 死んだ, 死なない"
+  },
+  {
+   "id": "v:一度",
+   "jp": "一度",
+   "kana": "いちど",
+   "es": [
+    "una vez"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:考える",
+   "jp": "考える",
+   "kana": "かんがえる",
+   "es": [
+    "pensar (reflexionar)",
+    "considerar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:年",
+   "jp": "年",
+   "kana": "とし",
+   "es": [
+    "edad",
+    "año"
+   ],
+   "pos": "n",
+   "note": "年を とる = envejecer"
+  },
+  {
+   "id": "v:ひまご",
+   "jp": "ひまご",
+   "kana": "ひまご",
+   "es": [
+    "bisnieto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おくさん",
+   "jp": "おくさん",
+   "kana": "おくさん",
+   "es": [
+    "esposa (de otro)"
+   ],
+   "pos": "n",
+   "note": "para la esposa de otro; la propia es つま"
+  },
+  {
+   "id": "v:つま",
+   "jp": "つま",
+   "kana": "つま",
+   "es": [
+    "(mi) esposa"
+   ],
+   "pos": "n",
+   "note": "la propia; la de otro es おくさん"
+  },
+  {
+   "id": "v:おっと",
+   "jp": "おっと",
+   "kana": "おっと",
+   "es": [
+    "(mi) esposo"
+   ],
+   "pos": "n",
+   "note": "el propio; el de otro es ご主人 (más adelante)"
+  },
+  {
+   "id": "v:しょうたい",
+   "jp": "しょうたい",
+   "kana": "しょうたい",
+   "es": [
+    "invitación (formal)"
+   ],
+   "pos": "vs",
+   "note": "más formal que さそう: una invitación por carta o tarjeta"
+  },
+  {
+   "id": "v:さそう",
+   "jp": "さそう",
+   "kana": "さそう",
+   "es": [
+    "invitar (a hacer algo)"
+   ],
+   "pos": "v5",
+   "note": "さそう = proponerle a alguien que haga algo con vos"
+  },
+  {
+   "id": "v:ことわる",
+   "jp": "ことわる",
+   "kana": "ことわる",
+   "es": [
+    "rechazar (una invitación)"
+   ],
+   "pos": "v5",
+   "note": "rechazar una invitación o un pedido"
+  },
+  {
+   "id": "v:なやむ",
+   "jp": "なやむ",
+   "kana": "なやむ",
+   "es": [
+    "darle vueltas",
+    "no saber qué hacer"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:そうだん",
+   "jp": "そうだん",
+   "kana": "そうだん",
+   "es": [
+    "consulta",
+    "pedir consejo"
+   ],
+   "pos": "vs",
+   "note": "そうだんする = consultar, pedir consejo"
+  },
+  {
+   "id": "v:ゆうき",
+   "jp": "ゆうき",
+   "kana": "ゆうき",
+   "es": [
+    "coraje",
+    "valor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:むり",
+   "jp": "むり",
+   "kana": "むり",
+   "es": [
+    "imposible",
+    "demasiado (no se puede)"
+   ],
+   "pos": "adj-na",
+   "note": "むりです = no se puede / es demasiado"
+  },
+  {
+   "id": "v:びっくり",
+   "jp": "びっくり",
+   "kana": "びっくり",
+   "es": [
+    "sorprenderse (de golpe)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:なみだ",
+   "jp": "なみだ",
+   "kana": "なみだ",
+   "es": [
+    "lágrimas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:よぶ",
+   "jp": "よぶ",
+   "kana": "よぶ",
+   "es": [
+    "llamar (a alguien)",
+    "invitar"
+   ],
+   "pos": "v5",
+   "note": "también \"invitar a casa\": うちに よぶ"
+  },
+  {
+   "id": "v:もしかしたら",
+   "jp": "もしかしたら",
+   "kana": "もしかしたら",
+   "es": [
+    "a lo mejor"
+   ],
+   "pos": "adv",
+   "note": "va con かもしれません: a lo mejor, tal vez"
+  },
+  {
+   "id": "v:たしか",
+   "jp": "たしか",
+   "kana": "たしか",
+   "es": [
+    "si mal no recuerdo"
+   ],
+   "pos": "adv",
+   "note": "cuando no estás del todo seguro de un recuerdo"
+  },
+  {
+   "id": "v:いつか",
+   "jp": "いつか",
+   "kana": "いつか",
+   "es": [
+    "algún día"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:やっぱり",
+   "jp": "やっぱり",
+   "kana": "やっぱり",
+   "es": [
+    "después de todo",
+    "como pensaba"
+   ],
+   "pos": "adv",
+   "note": "やはり es la versión más formal"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:海",
+   "ch": "海",
+   "es": [
+    "mar"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "うみ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "毎",
+     "es": "cada (día)"
+    }
+   ],
+   "mn": "El agua (氵) de cada (毎) día: el mar siempre está ahí, ola tras ola. 海外 es lo que queda más allá del mar.",
+   "words": [
+    "v:海外"
+   ],
+   "confuse": [
+    "j:毎"
+   ]
+  },
+  {
+   "id": "j:界",
+   "ch": "界",
+   "es": [
+    "mundo",
+    "límite"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "田",
+     "es": "campo"
+    },
+    {
+     "p": "介",
+     "es": "alguien parado entre dos lados"
+    }
+   ],
+   "mn": "Un campo (田) con una persona parada entre dos lados (介): ahí está el límite. Todos los límites juntos forman el mundo, 世界.",
+   "words": [
+    "v:世界"
+   ]
+  },
+  {
+   "id": "j:赤",
+   "ch": "赤",
+   "es": [
+    "rojo"
+   ],
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "あか"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "赤",
+     "es": "una figura grande sobre una llama"
+    }
+   ],
+   "mn": "Una figura grande parada sobre el fuego: todo queda rojo. Así se ve al bebé recién nacido, 赤ちゃん.",
+   "words": [
+    "v:赤ちゃん"
+   ]
+  },
+  {
+   "id": "j:産",
+   "ch": "産",
+   "es": [
+    "dar a luz",
+    "producir"
+   ],
+   "on": [
+    "サン"
+   ],
+   "kun": [
+    "う"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "産",
+     "es": "arriba algo como 立 (de pie) bajo un alero; debajo del alero, la vida (生) que brota"
+    }
+   ],
+   "mn": "Arriba alguien de pie (立) bajo un alero, y abajo la vida (生) que brota: nace algo nuevo. 出産 es el parto.",
+   "words": [
+    "v:出産"
+   ]
+  },
+  {
+   "id": "j:不",
+   "ch": "不",
+   "es": [
+    "no (negación)"
+   ],
+   "on": [
+    "フ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "不",
+     "es": "una raya arriba y debajo algo que se abre"
+    }
+   ],
+   "mn": "Una raya cruzada arriba, como una barra que cierra el paso: \"no se pasa\". 不 niega lo que sigue: 不安 es \"sin calma\".",
+   "words": [
+    "v:不安"
+   ]
+  },
+  {
+   "id": "j:死",
+   "ch": "死",
+   "es": [
+    "morir",
+    "muerte"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "し"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "歹",
+     "es": "huesos"
+    },
+    {
+     "p": "匕",
+     "es": "una persona que se inclina"
+    }
+   ],
+   "mn": "A la izquierda unos huesos (歹), a la derecha una persona (匕) que se inclina: alguien que ya no está. En 死ぬ se lee し.",
+   "words": [
+    "v:死ぬ"
+   ]
+  },
+  {
+   "id": "j:度",
+   "ch": "度",
+   "es": [
+    "vez",
+    "grado"
+   ],
+   "on": [
+    "ド"
+   ],
+   "kun": [
+    "たび"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "度",
+     "es": "bajo un techo (广), unas rayas cruzadas y abajo una mano (又)"
+    }
+   ],
+   "mn": "Bajo un techo (广), una mano (又) va marcando rayitas una por una: cada vez que pasa algo. 一度 es \"una vez\".",
+   "words": [
+    "v:一度"
+   ],
+   "confuse": [
+    "j:席"
+   ]
+  },
+  {
+   "id": "j:考",
+   "ch": "考",
+   "es": [
+    "pensar"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "かんが"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "耂",
+     "es": "un anciano"
+    },
+    {
+     "p": "丂",
+     "es": "un bastón torcido"
+    }
+   ],
+   "mn": "Un anciano (耂) apoyado en su bastón (丂) piensa y piensa: los mayores saben reflexionar. 考える.",
+   "words": [
+    "v:考える"
+   ],
+   "confuse": [
+    "j:者",
+    "j:老"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:volitional",
+   "title": "Forma volitiva: 〜よう／〜おう — \"vamos a…\" en casual",
+   "pattern": "[godan う→おう]／[ichidan る→よう]／しよう／こよう",
+   "explain": "La forma volitiva es el \"vamos a…\" entre amigos, y también el \"voy a…\" que te decís a vos mismo. Los verbos en う cambian la última sílaba a お: 行く → 行こう, 飲む → 飲もう, 買う → 買おう; los de る hacen 食べる → 食べよう; y los dos raros son する → しよう y 来る → 来よう (こよう). El error típico es pegar よう a la raíz y decir 行きよう: se cambia la última sílaba del diccionario, no se usa la raíz de ます.",
+   "contrast": "ましょう es lo mismo pero cortés (clientes, mayores); 〜よう／〜おう es para amigos, chicos y para vos mismo."
+  },
+  {
+   "id": "g:you-to-omou",
+   "title": "〜(よ)うと思う — pensar hacer (intención)",
+   "pattern": "[volitiva] と 思って います",
+   "explain": "Con 〜(よ)うと思っています contás que venís pensando en hacer algo: 行こうと思っています = \"estoy pensando en ir\". Se arma con la forma volitiva + と + 思っています, y lo normal es ています porque es un pensamiento que ya traés dando vueltas. El error típico es usarlo para algo ya resuelto o con fecha: para eso hay otras formas.",
+   "contrast": "つもり es una decisión firme; ようと思う es una intención todavía abierta; よてい es algo ya programado, con fecha."
+  },
+  {
+   "id": "g:kamoshirenai",
+   "title": "かもしれない — quizás",
+   "pattern": "[forma simple; sust／adj な sin だ] かもしれません",
+   "explain": "かもしれません significa \"puede ser que…\", algo posible pero no seguro. Va después de la forma simple: 行くかもしれません, 高いかもしれません, 行かないかもしれません. Con sustantivo y adjetivo な se saca だ: むりかもしれません, no むりだかもしれません.",
+   "contrast": "でしょう es \"probablemente sí\"; かもしれません deja la puerta abierta a las dos cosas."
+  },
+  {
+   "id": "g:yotei",
+   "title": "〜よてい — estar previsto",
+   "pattern": "[verbo dic.／sust の] よていです",
+   "explain": "よていです dice que algo está previsto: con verbo en forma de diccionario (来週、行くよていです) o con sustantivo + の (十一月のよていです). Es un plan ya armado, normalmente con fecha, y a veces lo armaron otros: el hospital, la empresa. El error típico es usarlo para un simple deseo o una idea sin fecha.",
+   "contrast": "つもり es lo que vos decidiste; よてい es lo que está en la agenda; ようと思う es lo que todavía estás pensando."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u44-01",
+   "jp": "ハルトからしょうたいのてがみが来て、びっくりしました。",
+   "es": "Me llegó una carta de invitación de Haruto y me llevé una sorpresa.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "しょうたい",
+     "v": "v:しょうたい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "びっくり",
+     "v": "v:びっくり"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ハルトから",
+     "しょうたいのてがみが",
+     "来て",
+     "びっくりしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-02",
+   "jp": "ソフィアさんの出産は、十一月のよていです。",
+   "es": "El parto de Sofía está previsto para noviembre.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "出産",
+     "r": "しゅっさん",
+     "v": "v:出産"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "十一月",
+     "r": "じゅういちがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい",
+     "g": "g:yotei"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yotei"
+   ],
+   "build": {
+    "chunks": [
+     "ソフィアさんの出産は",
+     "十一月の",
+     "よていです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-03",
+   "jp": "ハルトさんのおくさんに、赤ちゃんが生まれるんですね。おめでとうございます。",
+   "es": "Entonces la esposa de Haruto va a tener un bebé, ¿no? ¡Felicitaciones!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おくさん",
+     "v": "v:おくさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "赤ちゃん",
+     "r": "あかちゃん",
+     "v": "v:赤ちゃん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "生まれる",
+     "r": "うまれる",
+     "v": "v:生まれる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "おめでとうございます",
+     "v": "v:おめでとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u44-04",
+   "jp": "つまと二人で、まっています。",
+   "es": "Mi esposa y yo te esperamos.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "つま",
+     "v": "v:つま"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まって",
+     "v": "v:まつ"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "つまと",
+     "二人で",
+     "まっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-05",
+   "jp": "ひこうきで死ぬかもしれませんよ。",
+   "es": "A lo mejor me muero en el avión.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "死ぬ",
+     "r": "しぬ",
+     "v": "v:死ぬ"
+    },
+    {
+     "t": "かもしれません",
+     "g": "g:kamoshirenai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kamoshirenai"
+   ]
+  },
+  {
+   "id": "s:u44-06",
+   "jp": "年だから、むりかもしれません。",
+   "es": "Como ya tengo mis años, a lo mejor no puedo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "年",
+     "r": "とし",
+     "v": "v:年"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "かもしれません",
+     "g": "g:kamoshirenai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kamoshirenai"
+   ]
+  },
+  {
+   "id": "s:u44-07",
+   "jp": "ことわったほうがいいかもしれません。",
+   "es": "Quizás sea mejor rechazar la invitación.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ことわった",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "かもしれません",
+     "g": "g:kamoshirenai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kamoshirenai"
+   ]
+  },
+  {
+   "id": "s:u44-08",
+   "jp": "一度考えてみませんか。",
+   "es": "¿No quiere probar a pensarlo bien, aunque sea una vez?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "考えて",
+     "r": "かんがえて",
+     "v": "v:考える"
+    },
+    {
+     "t": "みませんか",
+     "v": "v:見る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u44-09",
+   "jp": "なみだが出そうです。",
+   "es": "Se me van a salir las lágrimas.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "なみだ",
+     "v": "v:なみだ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出そう",
+     "r": "でそう",
+     "v": "v:出る"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u44-10",
+   "jp": "やっぱり、ひまごのかおを見に行こうと思っています。",
+   "es": "Al final, pienso ir a ver la cara de mi bisnieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "やっぱり",
+     "v": "v:やっぱり"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行こう",
+     "r": "いこう",
+     "v": "v:行く",
+     "g": "g:volitional"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "思って",
+     "r": "おもって",
+     "v": "v:おもう",
+     "g": "g:you-to-omou"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:volitional",
+    "g:you-to-omou"
+   ],
+   "build": {
+    "chunks": [
+     "やっぱり",
+     "ひまごの",
+     "かおを",
+     "見に",
+     "行こうと",
+     "思っています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-11",
+   "jp": "たしか、タオさんは来週、先生にそうだんするよていですね。",
+   "es": "Si mal no recuerdo, Tao tiene previsto consultar con su profesor la semana que viene, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たしか",
+     "v": "v:たしか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "そうだん",
+     "v": "v:そうだん"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい",
+     "g": "g:yotei"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yotei"
+   ]
+  },
+  {
+   "id": "s:u44-12",
+   "jp": "来週の火曜日に、しゅっちょうに行くよていです。",
+   "es": "El martes de la semana que viene tengo previsto ir de viaje de trabajo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゅっちょう",
+     "v": "v:しゅっちょう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい",
+     "g": "g:yotei"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yotei"
+   ],
+   "build": {
+    "chunks": [
+     "来週の火曜日に",
+     "しゅっちょうに",
+     "行くよていです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-13",
+   "jp": "海外へ行くよていだけど、少し不安。",
+   "es": "Tengo previsto viajar al extranjero, pero estoy un poco inquieta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "海外",
+     "r": "かいがい",
+     "v": "v:海外"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい",
+     "g": "g:yotei"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "不安",
+     "r": "ふあん",
+     "v": "v:不安"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yotei"
+   ]
+  },
+  {
+   "id": "s:u44-14",
+   "jp": "むすめにプレゼントを買おうと思っていますが、なやんでいます。",
+   "es": "Estoy pensando en comprarle un regalo a mi hija, pero no sé qué hacer.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "むすめ",
+     "v": "v:むすめ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "プレゼント",
+     "v": "v:プレゼント"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買おう",
+     "r": "かおう",
+     "v": "v:買う",
+     "g": "g:volitional"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "思って",
+     "r": "おもって",
+     "v": "v:おもう",
+     "g": "g:you-to-omou"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なやんで",
+     "v": "v:なやむ"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:volitional",
+    "g:you-to-omou"
+   ],
+   "build": {
+    "chunks": [
+     "むすめに",
+     "プレゼントを",
+     "買おうと",
+     "思っていますが",
+     "なやんでいます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-15",
+   "jp": "いつか、世界のホテルではたらこうと思っています。",
+   "es": "Algún día pienso trabajar en hoteles del mundo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "いつか",
+     "v": "v:いつか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "世界",
+     "r": "せかい",
+     "v": "v:世界"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらこう",
+     "v": "v:はたらく",
+     "g": "g:volitional"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "思って",
+     "r": "おもって",
+     "v": "v:おもう",
+     "g": "g:you-to-omou"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:volitional",
+    "g:you-to-omou"
+   ],
+   "build": {
+    "chunks": [
+     "いつか",
+     "世界の",
+     "ホテルで",
+     "はたらこうと",
+     "思っています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-16",
+   "jp": "ゆうきが出たら、ひこうきのきっぷを買おうと思っています。",
+   "es": "Si me sale el coraje, pienso comprar el pasaje de avión.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ゆうき",
+     "v": "v:ゆうき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出たら",
+     "r": "でたら",
+     "v": "v:出る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きっぷ",
+     "v": "v:きっぷ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買おう",
+     "r": "かおう",
+     "v": "v:買う",
+     "g": "g:volitional"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "思って",
+     "r": "おもって",
+     "v": "v:おもう",
+     "g": "g:you-to-omou"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:volitional",
+    "g:you-to-omou"
+   ],
+   "build": {
+    "chunks": [
+     "ゆうきが出たら",
+     "ひこうきの",
+     "きっぷを",
+     "買おうと",
+     "思っています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u44-17",
+   "jp": "もしかしたら、たなかさんはまたタクシーをよぶかもしれませんね。",
+   "es": "A lo mejor Tanaka vuelve a llamar un taxi, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "もしかしたら",
+     "v": "v:もしかしたら"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "よぶ",
+     "v": "v:よぶ"
+    },
+    {
+     "t": "かもしれません",
+     "g": "g:kamoshirenai"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kamoshirenai"
+   ]
+  },
+  {
+   "id": "s:u44-18",
+   "jp": "タオさんもさそって、いっしょにごはんを食べよう。",
+   "es": "Invitemos también a Tao y comamos juntos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "さそって",
+     "v": "v:さそう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べよう",
+     "r": "たべよう",
+     "v": "v:食べる",
+     "g": "g:volitional"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:volitional"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Una invitación de México",
+  "lines": [
+   {
+    "narr": "Satō-san deja sobre el mostrador un sobre con estampillas mexicanas, abierto solo a medias. Es la letra de Haruto, y esta vez no hay ninguna foto: es una invitación a México."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-01"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u44-03"
+   },
+   {
+    "narr": "Satō-san busca la última línea de la carta de Haruto y la lee en voz alta. Después tapa la hoja con la mano: nunca subió a un avión."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-04"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u44-08"
+   },
+   {
+    "narr": "Satō-san se queda mirando las estampillas. Se le humedecen los ojos, pero sonríe."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-09"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u44-10"
+   }
+  ],
+  "recap": "En la última carta, Haruto contaba que se había casado en México y mandaba una foto de la boda y una flor seca. Satō-san lloró y se rió a la vez, y te regaló un onigiri de salmón \"de parte de Haruto\".",
+  "hook": "Satō-san dice que piensa ir, pero nunca subió a un avión y la carta le tiembla en las manos. La próxima vez que entre, ¿va a traer un pasaje, o una carta para decirle a Haruto que no?",
+  "questions": [
+   {
+    "q": "¿Para cuándo está previsto el parto de Sofía?",
+    "options": [
+     "Para noviembre",
+     "Para la semana que viene",
+     "Para el verano"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dice Satō-san de la invitación a México?",
+    "options": [
+     "Que a lo mejor no puede, porque ya tiene sus años",
+     "Que ya compró el pasaje",
+     "Que no le interesa en absoluto"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dice Satō-san al final?",
+    "options": [
+     "Que va a rechazar la invitación",
+     "Que piensa ir a ver a su bisnieto",
+     "Que prefiere que Haruto vuelva a Japón"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

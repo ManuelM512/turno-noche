@@ -1,0 +1,2509 @@
+[
+ {
+  "id": "k:あ",
+  "ch": "あ",
+  "ro": "a",
+  "script": "h",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un ancla torcida: una cruz arriba y un lazo abajo. ¡A-ncla!",
+  "confuse": [
+   "k:お"
+  ]
+ },
+ {
+  "id": "k:い",
+  "ch": "い",
+  "ro": "i",
+  "script": "h",
+  "kind": "base",
+  "row": "a",
+  "mn": "Dos iguanas paradas: la grande a la izquierda, la cría a la derecha. ¡I-guana!",
+  "confuse": [
+   "k:り"
+  ]
+ },
+ {
+  "id": "k:う",
+  "ch": "う",
+  "ro": "u",
+  "script": "h",
+  "kind": "base",
+  "row": "a",
+  "mn": "Una uva con su cabito arriba y el racimo curvo colgando abajo. ¡U-va!",
+  "confuse": []
+ },
+ {
+  "id": "k:え",
+  "ch": "え",
+  "ro": "e",
+  "script": "h",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un elefante de perfil: la cabeza arriba y la trompa que se curva y se levanta. ¡E-lefante!",
+  "confuse": []
+ },
+ {
+  "id": "k:お",
+  "ch": "お",
+  "ro": "o",
+  "script": "h",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un oso: la panza redonda es la \"o\" y la mancha arriba a la derecha, su ojo. ¡O-so!",
+  "confuse": [
+   "k:あ"
+  ]
+ },
+ {
+  "id": "k:か",
+  "ch": "か",
+  "ro": "ka",
+  "script": "h",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Un cangrejo: el cuerpo con su cruz y la pinza que cuelga a la derecha. ¡Ca-ngrejo!",
+  "confuse": [
+   "k:カ"
+  ]
+ },
+ {
+  "id": "k:き",
+  "ch": "き",
+  "ro": "ki",
+  "script": "h",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Poste de quiosco con dos carteles (dos rayas); さ tiene uno solo. ¡Qui-osco!",
+  "confuse": [
+   "k:さ",
+   "k:ち",
+   "k:キ"
+  ]
+ },
+ {
+  "id": "k:く",
+  "ch": "く",
+  "ro": "ku",
+  "script": "h",
+  "kind": "base",
+  "row": "ka",
+  "mn": "El pico abierto de un cuco que canta: ¡cu-cu!",
+  "confuse": []
+ },
+ {
+  "id": "k:け",
+  "ch": "け",
+  "ro": "ke",
+  "script": "h",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Una quena parada a la izquierda y, a la derecha, el atril en cruz. ¡Que-na!",
+  "confuse": []
+ },
+ {
+  "id": "k:こ",
+  "ch": "こ",
+  "ro": "ko",
+  "script": "h",
+  "kind": "base",
+  "row": "ka",
+  "mn": "La boca de un cocodrilo abierta de costado: mandíbula arriba y abajo. ¡Co-codrilo!",
+  "confuse": [
+   "k:に",
+   "k:た"
+  ]
+ },
+ {
+  "id": "k:さ",
+  "ch": "さ",
+  "ro": "sa",
+  "script": "h",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Un saxo: el pico arriba y la campana curva abajo; una sola raya, no dos como き. ¡Sa-xo!",
+  "confuse": [
+   "k:き",
+   "k:ち"
+  ]
+ },
+ {
+  "id": "k:し",
+  "ch": "し",
+  "ro": "shi",
+  "script": "h",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Un anzuelo vacío: pescá en silencio, ¡shhh!",
+  "confuse": []
+ },
+ {
+  "id": "k:す",
+  "ch": "す",
+  "ro": "su",
+  "script": "h",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Una barra de la que cuelga un rulo, suspendido en el aire. ¡Su-spendido!",
+  "confuse": []
+ },
+ {
+  "id": "k:せ",
+  "ch": "せ",
+  "ro": "se",
+  "script": "h",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Una serpiente que trepa por un tronco, con la cabeza arriba a la derecha. ¡Se-rpiente!",
+  "confuse": [
+   "k:セ"
+  ]
+ },
+ {
+  "id": "k:そ",
+  "ch": "そ",
+  "ro": "so",
+  "script": "h",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Una soga en zigzag que cae de un gancho. ¡So-ga!",
+  "confuse": []
+ },
+ {
+  "id": "k:た",
+  "ch": "た",
+  "ro": "ta",
+  "script": "h",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Una T y una a pegadas: cruz y lazo. ¡Ta! に y こ no tienen esa cruz.",
+  "confuse": [
+   "k:こ",
+   "k:に"
+  ]
+ },
+ {
+  "id": "k:ち",
+  "ch": "ち",
+  "ro": "chi",
+  "script": "h",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un chivo de perfil: cuernito arriba y la barba que se curva abajo. ¡Chi-vo!",
+  "confuse": [
+   "k:さ",
+   "k:き"
+  ]
+ },
+ {
+  "id": "k:つ",
+  "ch": "つ",
+  "ro": "tsu",
+  "script": "h",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Una ola de tsunami a punto de romper. ¡Tsu-nami!",
+  "confuse": []
+ },
+ {
+  "id": "k:て",
+  "ch": "て",
+  "ro": "te",
+  "script": "h",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un tendedero con una tela que cae doblada en la punta. ¡Te-la!",
+  "confuse": []
+ },
+ {
+  "id": "k:と",
+  "ch": "と",
+  "ro": "to",
+  "script": "h",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un toro de perfil: un cuernito arriba y el lomo curvo. ¡To-ro!",
+  "confuse": []
+ },
+ {
+  "id": "k:な",
+  "ch": "な",
+  "ro": "na",
+  "script": "h",
+  "kind": "base",
+  "row": "na",
+  "mn": "Una naranja con su ramita en cruz y la hoja enroscada abajo. ¡Na-ranja!",
+  "confuse": []
+ },
+ {
+  "id": "k:に",
+  "ch": "に",
+  "ro": "ni",
+  "script": "h",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un nicho: la pared a la izquierda y dos estantes. Sin la pared sería こ. ¡Ni-cho!",
+  "confuse": [
+   "k:こ",
+   "k:た"
+  ]
+ },
+ {
+  "id": "k:ぬ",
+  "ch": "ぬ",
+  "ro": "nu",
+  "script": "h",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un nudo: dos trazos cruzados y un rulo al final. ¡Nu-do!",
+  "confuse": [
+   "k:め"
+  ]
+ },
+ {
+  "id": "k:ね",
+  "ch": "ね",
+  "ro": "ne",
+  "script": "h",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un gato negro sentado al lado de un poste, con la cola en rulo. ¡Ne-gro!",
+  "confuse": [
+   "k:れ",
+   "k:わ"
+  ]
+ },
+ {
+  "id": "k:の",
+  "ch": "の",
+  "ro": "no",
+  "script": "h",
+  "kind": "base",
+  "row": "na",
+  "mn": "La espiral de un caracol: dibujala con el dedo diciendo ¡no, no!",
+  "confuse": []
+ },
+ {
+  "id": "k:は",
+  "ch": "は",
+  "ro": "ha",
+  "script": "h",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Un señor que se ríe ¡ja-ja!: cuerpo recto y el lazo de la boca. Sin la barra de ほ.",
+  "confuse": [
+   "k:ほ",
+   "k:ま"
+  ]
+ },
+ {
+  "id": "k:ひ",
+  "ch": "ひ",
+  "ro": "hi",
+  "script": "h",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una sonrisa ancha de costado: ¡ji, ji, ji!",
+  "confuse": []
+ },
+ {
+  "id": "k:ふ",
+  "ch": "ふ",
+  "ro": "fu",
+  "script": "h",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una vela que soplás: el humo sale en hilos y suena ¡fu!",
+  "confuse": []
+ },
+ {
+  "id": "k:へ",
+  "ch": "へ",
+  "ro": "he",
+  "script": "h",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una montaña baja: al subirla se te escapa un 'je'.",
+  "confuse": [
+   "k:ヘ"
+  ]
+ },
+ {
+  "id": "k:ほ",
+  "ch": "ほ",
+  "ro": "ho",
+  "script": "h",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Papá Noel con su cinto: la barra extra que は no tiene. ¡Jo, jo, jo!",
+  "confuse": [
+   "k:は",
+   "k:ま"
+  ]
+ },
+ {
+  "id": "k:ま",
+  "ch": "ま",
+  "ro": "ma",
+  "script": "h",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un mástil con dos travesaños y la soga enroscada en un lazo al pie. ¡Má-stil!",
+  "confuse": [
+   "k:は",
+   "k:ほ"
+  ]
+ },
+ {
+  "id": "k:み",
+  "ch": "み",
+  "ro": "mi",
+  "script": "h",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un chorro de miel que hace un rulo al caer, y una cuchara que lo corta. ¡Mi-el!",
+  "confuse": []
+ },
+ {
+  "id": "k:む",
+  "ch": "む",
+  "ro": "mu",
+  "script": "h",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Una vaca que muge ¡mu!: cuernos en cruz, cola en rulo y una mosca (el punto).",
+  "confuse": []
+ },
+ {
+  "id": "k:め",
+  "ch": "め",
+  "ro": "me",
+  "script": "h",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un ojo con su pupila: ¡me miro! Cierra sin el rulo final de ぬ.",
+  "confuse": [
+   "k:ぬ"
+  ]
+ },
+ {
+  "id": "k:も",
+  "ch": "も",
+  "ro": "mo",
+  "script": "h",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un mono colgado de un gancho con los dos brazos (las rayitas). ¡Mo-no!",
+  "confuse": [
+   "k:モ"
+  ]
+ },
+ {
+  "id": "k:や",
+  "ch": "や",
+  "ro": "ya",
+  "script": "h",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Un yacaré: la cola en punta, el lomo inclinado y un diente. ¡Ya-caré!",
+  "confuse": [
+   "k:ヤ",
+   "k:ゃ"
+  ]
+ },
+ {
+  "id": "k:ゆ",
+  "ch": "ゆ",
+  "ro": "yu",
+  "script": "h",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Un yuyo con la raíz en rulo y una hoja que lo cruza. ¡Yu-yo!",
+  "confuse": [
+   "k:ゅ"
+  ]
+ },
+ {
+  "id": "k:よ",
+  "ch": "よ",
+  "ro": "yo",
+  "script": "h",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Un yoyó: el palo y, abajo, el hilo enroscado. ¡Yo-yó!",
+  "confuse": [
+   "k:ょ"
+  ]
+ },
+ {
+  "id": "k:ら",
+  "ch": "ら",
+  "ro": "ra",
+  "script": "h",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una rana sentada: la cabecita arriba y el lomo curvo. ¡Ra-na!",
+  "confuse": []
+ },
+ {
+  "id": "k:り",
+  "ch": "り",
+  "ro": "ri",
+  "script": "h",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Un río: la orilla izquierda corta y la derecha larga, que baja al mar. ¡Ri-o!",
+  "confuse": [
+   "k:い",
+   "k:リ"
+  ]
+ },
+ {
+  "id": "k:る",
+  "ch": "る",
+  "ro": "ru",
+  "script": "h",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una ruta que se enrosca y cierra el lazo abajo. ¡Ru-ta!",
+  "confuse": [
+   "k:ろ"
+  ]
+ },
+ {
+  "id": "k:れ",
+  "ch": "れ",
+  "ro": "re",
+  "script": "h",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una regla con la punta doblada hacia afuera, sin rulo (ね sí lo tiene). ¡Re-gla!",
+  "confuse": [
+   "k:ね",
+   "k:わ"
+  ]
+ },
+ {
+  "id": "k:ろ",
+  "ch": "ろ",
+  "ro": "ro",
+  "script": "h",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una rosca de pan abierta: es る sin el lazo. ¡Ro-sca!",
+  "confuse": [
+   "k:る"
+  ]
+ },
+ {
+  "id": "k:わ",
+  "ch": "わ",
+  "ro": "wa",
+  "script": "h",
+  "kind": "base",
+  "row": "wa",
+  "mn": "Un perro que ladra ¡gua!: la cola se abre y no hace rulo, como en ね.",
+  "confuse": [
+   "k:ね",
+   "k:れ"
+  ]
+ },
+ {
+  "id": "k:を",
+  "ch": "を",
+  "ro": "wo",
+  "script": "h",
+  "kind": "base",
+  "row": "wa",
+  "mn": "Alguien con los brazos arriba, asombrado: ¡oh! Se escribe wo, se dice o.",
+  "confuse": []
+ },
+ {
+  "id": "k:ん",
+  "ch": "ん",
+  "ro": "n",
+  "script": "h",
+  "kind": "base",
+  "row": "n",
+  "mn": "La \"n\" final de \"pan\", escrita estirada y con cola. ¡N!",
+  "confuse": []
+ },
+ {
+  "id": "k:が",
+  "ch": "が",
+  "ro": "ga",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "か + ゛ = ga: las dos comillas le dan voz.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぎ",
+  "ch": "ぎ",
+  "ro": "gi",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "き + ゛ = gi: las comillas hacen sonar la k como g.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぐ",
+  "ch": "ぐ",
+  "ro": "gu",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "く + ゛ = gu: la k se vuelve g con las comillas.",
+  "confuse": []
+ },
+ {
+  "id": "k:げ",
+  "ch": "げ",
+  "ro": "ge",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "け + ゛ = ge: con comillas, ke pasa a ge.",
+  "confuse": []
+ },
+ {
+  "id": "k:ご",
+  "ch": "ご",
+  "ro": "go",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "こ + ゛ = go: las comillas convierten ko en go.",
+  "confuse": []
+ },
+ {
+  "id": "k:ざ",
+  "ch": "ざ",
+  "ro": "za",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "さ + ゛ = za: las comillas vuelven la s una z zumbada.",
+  "confuse": []
+ },
+ {
+  "id": "k:じ",
+  "ch": "じ",
+  "ro": "ji",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "し + ゛ = ji: suena como un \"yi\" suave.",
+  "confuse": []
+ },
+ {
+  "id": "k:ず",
+  "ch": "ず",
+  "ro": "zu",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "す + ゛ = zu: suena a zumbido: ¡zzzu!",
+  "confuse": []
+ },
+ {
+  "id": "k:ぜ",
+  "ch": "ぜ",
+  "ro": "ze",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "せ + ゛ = ze: las comillas le ponen zumbido a se.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぞ",
+  "ch": "ぞ",
+  "ro": "zo",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "そ + ゛ = zo: con comillas, so zumba como zo.",
+  "confuse": []
+ },
+ {
+  "id": "k:だ",
+  "ch": "だ",
+  "ro": "da",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "た + ゛ = da: las comillas ablandan la t en d.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぢ",
+  "ch": "ぢ",
+  "ro": "ji",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "ち + ゛ = ji: suena igual que じ; se usa poco.",
+  "confuse": []
+ },
+ {
+  "id": "k:づ",
+  "ch": "づ",
+  "ro": "zu",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "つ + ゛ = zu: suena igual que ず; se usa poco.",
+  "confuse": []
+ },
+ {
+  "id": "k:で",
+  "ch": "で",
+  "ro": "de",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "て + ゛ = de: la t se ablanda en d con las comillas.",
+  "confuse": []
+ },
+ {
+  "id": "k:ど",
+  "ch": "ど",
+  "ro": "do",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "と + ゛ = do: con comillas, to pasa a do.",
+  "confuse": []
+ },
+ {
+  "id": "k:ば",
+  "ch": "ば",
+  "ro": "ba",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "は + ゛ = ba: las comillas cambian la h por una b.",
+  "confuse": []
+ },
+ {
+  "id": "k:び",
+  "ch": "び",
+  "ro": "bi",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ひ + ゛ = bi: con comillas, hi pasa a bi.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぶ",
+  "ch": "ぶ",
+  "ro": "bu",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ふ + ゛ = bu: las comillas convierten fu en bu.",
+  "confuse": []
+ },
+ {
+  "id": "k:べ",
+  "ch": "べ",
+  "ro": "be",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "へ + ゛ = be: con comillas, he pasa a be.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぼ",
+  "ch": "ぼ",
+  "ro": "bo",
+  "script": "h",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ほ + ゛ = bo: las comillas cambian ho por bo.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぱ",
+  "ch": "ぱ",
+  "ro": "pa",
+  "script": "h",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "は + ゜ = pa: el circulito vuelve la h una p que explota.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぴ",
+  "ch": "ぴ",
+  "ro": "pi",
+  "script": "h",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ひ + ゜ = pi: el circulito la hace p: hi pasa a pi.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぷ",
+  "ch": "ぷ",
+  "ro": "pu",
+  "script": "h",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ふ + ゜ = pu: el circulito convierte fu en pu.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぺ",
+  "ch": "ぺ",
+  "ro": "pe",
+  "script": "h",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "へ + ゜ = pe: con el circulito, he pasa a pe.",
+  "confuse": []
+ },
+ {
+  "id": "k:ぽ",
+  "ch": "ぽ",
+  "ro": "po",
+  "script": "h",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ほ + ゜ = po: el circulito cambia ho por po.",
+  "confuse": []
+ },
+ {
+  "id": "k:きゃ",
+  "ch": "きゃ",
+  "ro": "kya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "き + ゃ chiquita = kya: una sola sílaba, no \"ki-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:きゅ",
+  "ch": "きゅ",
+  "ro": "kyu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "き + ゅ chiquita = kyu: una sola sílaba, no \"ki-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:きょ",
+  "ch": "きょ",
+  "ro": "kyo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "き + ょ chiquita = kyo: una sola sílaba, no \"ki-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:しゃ",
+  "ch": "しゃ",
+  "ro": "sha",
+  "script": "h",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "し + ゃ chiquita = sha: una sola sílaba, no \"shi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:しゅ",
+  "ch": "しゅ",
+  "ro": "shu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "し + ゅ chiquita = shu: una sola sílaba, no \"shi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:しょ",
+  "ch": "しょ",
+  "ro": "sho",
+  "script": "h",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "し + ょ chiquita = sho: una sola sílaba, no \"shi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ちゃ",
+  "ch": "ちゃ",
+  "ro": "cha",
+  "script": "h",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "ち + ゃ chiquita = cha: una sola sílaba, no \"chi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ちゅ",
+  "ch": "ちゅ",
+  "ro": "chu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "ち + ゅ chiquita = chu: una sola sílaba, no \"chi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ちょ",
+  "ch": "ちょ",
+  "ro": "cho",
+  "script": "h",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "ち + ょ chiquita = cho: una sola sílaba, no \"chi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:にゃ",
+  "ch": "にゃ",
+  "ro": "nya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "に + ゃ chiquita = nya: una sola sílaba, no \"ni-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:にゅ",
+  "ch": "にゅ",
+  "ro": "nyu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "に + ゅ chiquita = nyu: una sola sílaba, no \"ni-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:にょ",
+  "ch": "にょ",
+  "ro": "nyo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "に + ょ chiquita = nyo: una sola sílaba, no \"ni-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ひゃ",
+  "ch": "ひゃ",
+  "ro": "hya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ひ + ゃ chiquita = hya: una sola sílaba, no \"hi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ひゅ",
+  "ch": "ひゅ",
+  "ro": "hyu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ひ + ゅ chiquita = hyu: una sola sílaba, no \"hi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ひょ",
+  "ch": "ひょ",
+  "ro": "hyo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ひ + ょ chiquita = hyo: una sola sílaba, no \"hi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:みゃ",
+  "ch": "みゃ",
+  "ro": "mya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "み + ゃ chiquita = mya: una sola sílaba, no \"mi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:みゅ",
+  "ch": "みゅ",
+  "ro": "myu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "み + ゅ chiquita = myu: una sola sílaba, no \"mi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:みょ",
+  "ch": "みょ",
+  "ro": "myo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "み + ょ chiquita = myo: una sola sílaba, no \"mi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:りゃ",
+  "ch": "りゃ",
+  "ro": "rya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "り + ゃ chiquita = rya: una sola sílaba, no \"ri-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:りゅ",
+  "ch": "りゅ",
+  "ro": "ryu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "り + ゅ chiquita = ryu: una sola sílaba, no \"ri-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:りょ",
+  "ch": "りょ",
+  "ro": "ryo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "り + ょ chiquita = ryo: una sola sílaba, no \"ri-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぎゃ",
+  "ch": "ぎゃ",
+  "ro": "gya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ぎ + ゃ chiquita = gya: una sola sílaba, no \"gi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぎゅ",
+  "ch": "ぎゅ",
+  "ro": "gyu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ぎ + ゅ chiquita = gyu: una sola sílaba, no \"gi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぎょ",
+  "ch": "ぎょ",
+  "ro": "gyo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ぎ + ょ chiquita = gyo: una sola sílaba, no \"gi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:じゃ",
+  "ch": "じゃ",
+  "ro": "ja",
+  "script": "h",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "じ + ゃ chiquita = ja: una sola sílaba, no \"ji-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:じゅ",
+  "ch": "じゅ",
+  "ro": "ju",
+  "script": "h",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "じ + ゅ chiquita = ju: una sola sílaba, no \"ji-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:じょ",
+  "ch": "じょ",
+  "ro": "jo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "じ + ょ chiquita = jo: una sola sílaba, no \"ji-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:びゃ",
+  "ch": "びゃ",
+  "ro": "bya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "び + ゃ chiquita = bya: una sola sílaba, no \"bi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:びゅ",
+  "ch": "びゅ",
+  "ro": "byu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "び + ゅ chiquita = byu: una sola sílaba, no \"bi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:びょ",
+  "ch": "びょ",
+  "ro": "byo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "び + ょ chiquita = byo: una sola sílaba, no \"bi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぴゃ",
+  "ch": "ぴゃ",
+  "ro": "pya",
+  "script": "h",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ぴ + ゃ chiquita = pya: una sola sílaba, no \"pi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぴゅ",
+  "ch": "ぴゅ",
+  "ro": "pyu",
+  "script": "h",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ぴ + ゅ chiquita = pyu: una sola sílaba, no \"pi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ぴょ",
+  "ch": "ぴょ",
+  "ro": "pyo",
+  "script": "h",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ぴ + ょ chiquita = pyo: una sola sílaba, no \"pi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:っ",
+  "ch": "っ",
+  "ro": "(pausa)",
+  "script": "h",
+  "kind": "special",
+  "row": "special",
+  "mn": "っ chiquita no suena: frena y duplica la consonante que sigue (きって = kitte).",
+  "confuse": []
+ },
+ {
+  "id": "k:ア",
+  "ch": "ア",
+  "ro": "a",
+  "script": "k",
+  "kind": "base",
+  "row": "a",
+  "mn": "Una azada: el mango cruza la hoja plana. ¡A-zada!",
+  "confuse": [
+   "k:マ",
+   "k:ァ"
+  ]
+ },
+ {
+  "id": "k:イ",
+  "ch": "イ",
+  "ro": "i",
+  "script": "k",
+  "kind": "base",
+  "row": "a",
+  "mn": "Una isla con una palmera inclinada junto al tronco recto. ¡I-sla!",
+  "confuse": [
+   "k:ィ"
+  ]
+ },
+ {
+  "id": "k:ウ",
+  "ch": "ウ",
+  "ro": "u",
+  "script": "k",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un unicornio: el cuernito arriba y la cabeza como un techo. ¡U-nicornio!",
+  "confuse": [
+   "k:ワ",
+   "k:フ",
+   "k:ゥ"
+  ]
+ },
+ {
+  "id": "k:エ",
+  "ch": "エ",
+  "ro": "e",
+  "script": "k",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un eje de carro: la barra larga y los dos topes. ¡E-je!",
+  "confuse": [
+   "k:ェ"
+  ]
+ },
+ {
+  "id": "k:オ",
+  "ch": "オ",
+  "ro": "o",
+  "script": "k",
+  "kind": "base",
+  "row": "a",
+  "mn": "Un olmo: el tronco recto, la rama cruzada y la raíz torcida. ¡Ol-mo!",
+  "confuse": [
+   "k:ォ"
+  ]
+ },
+ {
+  "id": "k:カ",
+  "ch": "カ",
+  "ro": "ka",
+  "script": "k",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Una carretilla de costado: la caja y la pata que baja. Es か sin la gotita.",
+  "confuse": [
+   "k:か"
+  ]
+ },
+ {
+  "id": "k:キ",
+  "ch": "キ",
+  "ro": "ki",
+  "script": "k",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Poste de quincho con dos travesaños: es き, pero recto y sin curvas. ¡Quin-cho!",
+  "confuse": [
+   "k:き"
+  ]
+ },
+ {
+  "id": "k:ク",
+  "ch": "ク",
+  "ro": "ku",
+  "script": "k",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Un cucurucho: el cono con un pico torcido. ¡Cu-curucho!",
+  "confuse": [
+   "k:タ",
+   "k:ケ"
+  ]
+ },
+ {
+  "id": "k:ケ",
+  "ch": "ケ",
+  "ro": "ke",
+  "script": "k",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Un quebracho: tronco inclinado y una rama al costado. ¡Que-bracho!",
+  "confuse": [
+   "k:ク",
+   "k:タ"
+  ]
+ },
+ {
+  "id": "k:コ",
+  "ch": "コ",
+  "ro": "ko",
+  "script": "k",
+  "kind": "base",
+  "row": "ka",
+  "mn": "Un cofre abierto de lado: tapa, fondo y pared. ¡Co-fre!",
+  "confuse": [
+   "k:ユ",
+   "k:ヨ"
+  ]
+ },
+ {
+  "id": "k:サ",
+  "ch": "サ",
+  "ro": "sa",
+  "script": "k",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Un sapo agachado: el lomo plano y dos patas que saltan. ¡Sa-po!",
+  "confuse": []
+ },
+ {
+  "id": "k:シ",
+  "ch": "シ",
+  "ro": "shi",
+  "script": "k",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Una cara que asiente de costado: dos ojos y la raya que sube desde abajo. ¡Sí-shi!",
+  "confuse": [
+   "k:ツ"
+  ]
+ },
+ {
+  "id": "k:ス",
+  "ch": "ス",
+  "ro": "su",
+  "script": "k",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Alguien que sube corriendo: el cuerpo inclinado y la pierna que empuja atrás. ¡Su-be!",
+  "confuse": [
+   "k:ヌ"
+  ]
+ },
+ {
+  "id": "k:セ",
+  "ch": "セ",
+  "ro": "se",
+  "script": "k",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Un semáforo con su brazo: palo, travesaño y base curva. Más simple que せ. ¡Se-máforo!",
+  "confuse": [
+   "k:せ"
+  ]
+ },
+ {
+  "id": "k:ソ",
+  "ch": "ソ",
+  "ro": "so",
+  "script": "k",
+  "kind": "base",
+  "row": "sa",
+  "mn": "Un rayo de sol que cae en diagonal, con su puntito. ¡So-l! En ン la raya sube.",
+  "confuse": [
+   "k:ン"
+  ]
+ },
+ {
+  "id": "k:タ",
+  "ch": "タ",
+  "ro": "ta",
+  "script": "k",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un taladro: el motor arriba y la mecha cruzada. ¡Ta-ladro! Es ク con una cruz.",
+  "confuse": [
+   "k:ク",
+   "k:ケ"
+  ]
+ },
+ {
+  "id": "k:チ",
+  "ch": "チ",
+  "ro": "chi",
+  "script": "k",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Una chimenea con humito inclinado arriba. ¡Chi-menea! テ tiene dos barras.",
+  "confuse": [
+   "k:テ"
+  ]
+ },
+ {
+  "id": "k:ツ",
+  "ch": "ツ",
+  "ro": "tsu",
+  "script": "k",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Tres gotas que caen de arriba abajo: llueve vertical, ¡tss-tsu! シ va de costado.",
+  "confuse": [
+   "k:シ"
+  ]
+ },
+ {
+  "id": "k:テ",
+  "ch": "テ",
+  "ro": "te",
+  "script": "k",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un tenedor: dos dientes arriba y el mango que baja. ¡Te-nedor!",
+  "confuse": [
+   "k:チ"
+  ]
+ },
+ {
+  "id": "k:ト",
+  "ch": "ト",
+  "ro": "to",
+  "script": "k",
+  "kind": "base",
+  "row": "ta",
+  "mn": "Un tótem: el poste con un brazo a la derecha. ¡To-tem!",
+  "confuse": []
+ },
+ {
+  "id": "k:ナ",
+  "ch": "ナ",
+  "ro": "na",
+  "script": "k",
+  "kind": "base",
+  "row": "na",
+  "mn": "Una navaja: el mango horizontal y la hoja que cae. ¡Na-vaja!",
+  "confuse": [
+   "k:メ"
+  ]
+ },
+ {
+  "id": "k:ニ",
+  "ch": "ニ",
+  "ro": "ni",
+  "script": "k",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un nivel de albañil: dos barras paralelas. ¡Ni-vel!",
+  "confuse": []
+ },
+ {
+  "id": "k:ヌ",
+  "ch": "ヌ",
+  "ro": "nu",
+  "script": "k",
+  "kind": "base",
+  "row": "na",
+  "mn": "Una nube cruzada por un tajo extra. ¡Nu-be! Es ス más ese tajo.",
+  "confuse": [
+   "k:ス"
+  ]
+ },
+ {
+  "id": "k:ネ",
+  "ch": "ネ",
+  "ro": "ne",
+  "script": "k",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un nenúfar: tallo, flor en cruz y hojas flotando. ¡Ne-núfar!",
+  "confuse": []
+ },
+ {
+  "id": "k:ノ",
+  "ch": "ノ",
+  "ro": "no",
+  "script": "k",
+  "kind": "base",
+  "row": "na",
+  "mn": "Un nogal talado: el tronco cae en diagonal. ¡No-gal!",
+  "confuse": []
+ },
+ {
+  "id": "k:ハ",
+  "ch": "ハ",
+  "ro": "ha",
+  "script": "k",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una jaula en forma de carpa: dos lados que se abren. ¡Ja-ula!",
+  "confuse": []
+ },
+ {
+  "id": "k:ヒ",
+  "ch": "ヒ",
+  "ro": "hi",
+  "script": "k",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una jirafa mirando de costado: cabeza a la izquierda, cuello recto. ¡Ji-rafa!",
+  "confuse": []
+ },
+ {
+  "id": "k:フ",
+  "ch": "フ",
+  "ro": "fu",
+  "script": "k",
+  "kind": "base",
+  "row": "ha",
+  "mn": "El chorro de una fuente: sale derecho y cae en arco hacia abajo. ¡Fu-ente!",
+  "confuse": [
+   "k:ウ",
+   "k:ワ"
+  ]
+ },
+ {
+  "id": "k:ヘ",
+  "ch": "ヘ",
+  "ro": "he",
+  "script": "k",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Un sombrero de jefe en punta. ¡Je-fe! Es へ, pero con el ángulo más filoso.",
+  "confuse": [
+   "k:へ"
+  ]
+ },
+ {
+  "id": "k:ホ",
+  "ch": "ホ",
+  "ro": "ho",
+  "script": "k",
+  "kind": "base",
+  "row": "ha",
+  "mn": "Una cruz de oro con dos joyas colgando. ¡Jo-ya!",
+  "confuse": []
+ },
+ {
+  "id": "k:マ",
+  "ch": "マ",
+  "ro": "ma",
+  "script": "k",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un martillo de costado: cabeza arriba y mango torcido hacia el otro lado que ア. ¡Ma-rtillo!",
+  "confuse": [
+   "k:ア"
+  ]
+ },
+ {
+  "id": "k:ミ",
+  "ch": "ミ",
+  "ro": "mi",
+  "script": "k",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Tres milanesas apiladas, en diagonal. ¡Mi-lanesas!",
+  "confuse": []
+ },
+ {
+  "id": "k:ム",
+  "ch": "ム",
+  "ro": "mu",
+  "script": "k",
+  "kind": "base",
+  "row": "ma",
+  "mn": "La cabeza de un mulo: oreja en punta y hocico. ¡Mu-lo!",
+  "confuse": []
+ },
+ {
+  "id": "k:メ",
+  "ch": "メ",
+  "ro": "me",
+  "script": "k",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Dos mechas cruzadas en X. ¡Me-cha! ナ no se cruza así.",
+  "confuse": [
+   "k:ナ"
+  ]
+ },
+ {
+  "id": "k:モ",
+  "ch": "モ",
+  "ro": "mo",
+  "script": "k",
+  "kind": "base",
+  "row": "ma",
+  "mn": "Un moño: dos lazos horizontales y la caída del nudo. ¡Mo-ño! Es も sin rulo.",
+  "confuse": [
+   "k:も"
+  ]
+ },
+ {
+  "id": "k:ヤ",
+  "ch": "ヤ",
+  "ro": "ya",
+  "script": "k",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Un yate: el mástil cruza la vela y el casco se tuerce. ¡Ya-te! Es や más simple.",
+  "confuse": [
+   "k:や",
+   "k:ャ"
+  ]
+ },
+ {
+  "id": "k:ユ",
+  "ch": "ユ",
+  "ro": "yu",
+  "script": "k",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Un yunque: la mesa y la base más larga. ¡Yu-nque! コ no tiene base.",
+  "confuse": [
+   "k:コ",
+   "k:ヨ",
+   "k:ュ"
+  ]
+ },
+ {
+  "id": "k:ヨ",
+  "ch": "ヨ",
+  "ro": "yo",
+  "script": "k",
+  "kind": "base",
+  "row": "ya",
+  "mn": "Tres dedos que me apuntan al pecho, unidos por la palma a la derecha: ¡yo! (コ tiene dos, ユ uno largo abajo).",
+  "confuse": [
+   "k:コ",
+   "k:ユ",
+   "k:ョ"
+  ]
+ },
+ {
+  "id": "k:ラ",
+  "ch": "ラ",
+  "ro": "ra",
+  "script": "k",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una rampa: techo corto, techo largo y la bajada curva. ¡Ram-pa!",
+  "confuse": []
+ },
+ {
+  "id": "k:リ",
+  "ch": "リ",
+  "ro": "ri",
+  "script": "k",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Un riel: dos barras, la derecha más larga. Es り con los trazos sueltos. ¡Ri-el!",
+  "confuse": [
+   "k:り"
+  ]
+ },
+ {
+  "id": "k:ル",
+  "ch": "ル",
+  "ro": "ru",
+  "script": "k",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Una garra de león: un zarpazo recto y otro curvo. ¡Ru-gido!",
+  "confuse": []
+ },
+ {
+  "id": "k:レ",
+  "ch": "レ",
+  "ro": "re",
+  "script": "k",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Un remo: el palo recto y la pala que se curva. ¡Re-mo!",
+  "confuse": []
+ },
+ {
+  "id": "k:ロ",
+  "ch": "ロ",
+  "ro": "ro",
+  "script": "k",
+  "kind": "base",
+  "row": "ra",
+  "mn": "Un robot de cabeza cuadrada. ¡Ro-bot! Cerrado, a diferencia de コ.",
+  "confuse": []
+ },
+ {
+  "id": "k:ワ",
+  "ch": "ワ",
+  "ro": "wa",
+  "script": "k",
+  "kind": "base",
+  "row": "wa",
+  "mn": "Un guante: un dedo arriba y la palma curva. ¡Gua-nte! ウ lleva punta de más.",
+  "confuse": [
+   "k:ウ",
+   "k:フ"
+  ]
+ },
+ {
+  "id": "k:ヲ",
+  "ch": "ヲ",
+  "ro": "wo",
+  "script": "k",
+  "kind": "base",
+  "row": "wa",
+  "mn": "Una ola que rompe hacia la izquierda con dos crestas arriba. Se dice \"o\": ¡o-la!",
+  "confuse": []
+ },
+ {
+  "id": "k:ン",
+  "ch": "ン",
+  "ro": "n",
+  "script": "k",
+  "kind": "base",
+  "row": "n",
+  "mn": "Una nariz respingada de perfil: el punto es el ojo y la raya sube a la punta. ¡N-ariz! En ソ la raya baja.",
+  "confuse": [
+   "k:ソ"
+  ]
+ },
+ {
+  "id": "k:ガ",
+  "ch": "ガ",
+  "ro": "ga",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "カ + ゛ = ga: las dos comillas le dan voz.",
+  "confuse": []
+ },
+ {
+  "id": "k:ギ",
+  "ch": "ギ",
+  "ro": "gi",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "キ + ゛ = gi: las comillas hacen sonar la k como g.",
+  "confuse": []
+ },
+ {
+  "id": "k:グ",
+  "ch": "グ",
+  "ro": "gu",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "ク + ゛ = gu: la k se vuelve g con las comillas.",
+  "confuse": []
+ },
+ {
+  "id": "k:ゲ",
+  "ch": "ゲ",
+  "ro": "ge",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "ケ + ゛ = ge: con comillas, ke pasa a ge.",
+  "confuse": []
+ },
+ {
+  "id": "k:ゴ",
+  "ch": "ゴ",
+  "ro": "go",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ga",
+  "mn": "コ + ゛ = go: las comillas convierten ko en go.",
+  "confuse": []
+ },
+ {
+  "id": "k:ザ",
+  "ch": "ザ",
+  "ro": "za",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "サ + ゛ = za: las comillas vuelven la s una z zumbada.",
+  "confuse": []
+ },
+ {
+  "id": "k:ジ",
+  "ch": "ジ",
+  "ro": "ji",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "シ + ゛ = ji: suena como un \"yi\" suave.",
+  "confuse": []
+ },
+ {
+  "id": "k:ズ",
+  "ch": "ズ",
+  "ro": "zu",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "ス + ゛ = zu: suena a zumbido: ¡zzzu!",
+  "confuse": []
+ },
+ {
+  "id": "k:ゼ",
+  "ch": "ゼ",
+  "ro": "ze",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "セ + ゛ = ze: las comillas le ponen zumbido a se.",
+  "confuse": []
+ },
+ {
+  "id": "k:ゾ",
+  "ch": "ゾ",
+  "ro": "zo",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "za",
+  "mn": "ソ + ゛ = zo: con comillas, so zumba como zo.",
+  "confuse": []
+ },
+ {
+  "id": "k:ダ",
+  "ch": "ダ",
+  "ro": "da",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "タ + ゛ = da: las comillas ablandan la t en d.",
+  "confuse": []
+ },
+ {
+  "id": "k:ヂ",
+  "ch": "ヂ",
+  "ro": "ji",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "チ + ゛ = ji: suena igual que じ; se usa poco.",
+  "confuse": []
+ },
+ {
+  "id": "k:ヅ",
+  "ch": "ヅ",
+  "ro": "zu",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "ツ + ゛ = zu: suena igual que ず; se usa poco.",
+  "confuse": []
+ },
+ {
+  "id": "k:デ",
+  "ch": "デ",
+  "ro": "de",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "テ + ゛ = de: la t se ablanda en d con las comillas.",
+  "confuse": []
+ },
+ {
+  "id": "k:ド",
+  "ch": "ド",
+  "ro": "do",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "da",
+  "mn": "ト + ゛ = do: con comillas, to pasa a do.",
+  "confuse": []
+ },
+ {
+  "id": "k:バ",
+  "ch": "バ",
+  "ro": "ba",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ハ + ゛ = ba: las comillas cambian la h por una b.",
+  "confuse": []
+ },
+ {
+  "id": "k:ビ",
+  "ch": "ビ",
+  "ro": "bi",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ヒ + ゛ = bi: con comillas, hi pasa a bi.",
+  "confuse": []
+ },
+ {
+  "id": "k:ブ",
+  "ch": "ブ",
+  "ro": "bu",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "フ + ゛ = bu: las comillas convierten fu en bu.",
+  "confuse": []
+ },
+ {
+  "id": "k:ベ",
+  "ch": "ベ",
+  "ro": "be",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ヘ + ゛ = be: con comillas, he pasa a be.",
+  "confuse": []
+ },
+ {
+  "id": "k:ボ",
+  "ch": "ボ",
+  "ro": "bo",
+  "script": "k",
+  "kind": "dakuten",
+  "row": "ba",
+  "mn": "ホ + ゛ = bo: las comillas cambian ho por bo.",
+  "confuse": []
+ },
+ {
+  "id": "k:パ",
+  "ch": "パ",
+  "ro": "pa",
+  "script": "k",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ハ + ゜ = pa: el circulito vuelve la h una p que explota.",
+  "confuse": []
+ },
+ {
+  "id": "k:ピ",
+  "ch": "ピ",
+  "ro": "pi",
+  "script": "k",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ヒ + ゜ = pi: el circulito la hace p: hi pasa a pi.",
+  "confuse": []
+ },
+ {
+  "id": "k:プ",
+  "ch": "プ",
+  "ro": "pu",
+  "script": "k",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "フ + ゜ = pu: el circulito convierte fu en pu.",
+  "confuse": []
+ },
+ {
+  "id": "k:ペ",
+  "ch": "ペ",
+  "ro": "pe",
+  "script": "k",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ヘ + ゜ = pe: con el circulito, he pasa a pe.",
+  "confuse": []
+ },
+ {
+  "id": "k:ポ",
+  "ch": "ポ",
+  "ro": "po",
+  "script": "k",
+  "kind": "handakuten",
+  "row": "pa",
+  "mn": "ホ + ゜ = po: el circulito cambia ho por po.",
+  "confuse": []
+ },
+ {
+  "id": "k:キャ",
+  "ch": "キャ",
+  "ro": "kya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "キ + ャ chiquita = kya: una sola sílaba, no \"ki-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:キュ",
+  "ch": "キュ",
+  "ro": "kyu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "キ + ュ chiquita = kyu: una sola sílaba, no \"ki-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:キョ",
+  "ch": "キョ",
+  "ro": "kyo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "kya",
+  "mn": "キ + ョ chiquita = kyo: una sola sílaba, no \"ki-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:シャ",
+  "ch": "シャ",
+  "ro": "sha",
+  "script": "k",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "シ + ャ chiquita = sha: una sola sílaba, no \"shi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:シュ",
+  "ch": "シュ",
+  "ro": "shu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "シ + ュ chiquita = shu: una sola sílaba, no \"shi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ショ",
+  "ch": "ショ",
+  "ro": "sho",
+  "script": "k",
+  "kind": "yoon",
+  "row": "sha",
+  "mn": "シ + ョ chiquita = sho: una sola sílaba, no \"shi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:チャ",
+  "ch": "チャ",
+  "ro": "cha",
+  "script": "k",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "チ + ャ chiquita = cha: una sola sílaba, no \"chi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:チュ",
+  "ch": "チュ",
+  "ro": "chu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "チ + ュ chiquita = chu: una sola sílaba, no \"chi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:チョ",
+  "ch": "チョ",
+  "ro": "cho",
+  "script": "k",
+  "kind": "yoon",
+  "row": "cha",
+  "mn": "チ + ョ chiquita = cho: una sola sílaba, no \"chi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ニャ",
+  "ch": "ニャ",
+  "ro": "nya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "ニ + ャ chiquita = nya: una sola sílaba, no \"ni-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ニュ",
+  "ch": "ニュ",
+  "ro": "nyu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "ニ + ュ chiquita = nyu: una sola sílaba, no \"ni-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ニョ",
+  "ch": "ニョ",
+  "ro": "nyo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "nya",
+  "mn": "ニ + ョ chiquita = nyo: una sola sílaba, no \"ni-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ヒャ",
+  "ch": "ヒャ",
+  "ro": "hya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ヒ + ャ chiquita = hya: una sola sílaba, no \"hi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ヒュ",
+  "ch": "ヒュ",
+  "ro": "hyu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ヒ + ュ chiquita = hyu: una sola sílaba, no \"hi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ヒョ",
+  "ch": "ヒョ",
+  "ro": "hyo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "hya",
+  "mn": "ヒ + ョ chiquita = hyo: una sola sílaba, no \"hi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ミャ",
+  "ch": "ミャ",
+  "ro": "mya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "ミ + ャ chiquita = mya: una sola sílaba, no \"mi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ミュ",
+  "ch": "ミュ",
+  "ro": "myu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "ミ + ュ chiquita = myu: una sola sílaba, no \"mi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ミョ",
+  "ch": "ミョ",
+  "ro": "myo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "mya",
+  "mn": "ミ + ョ chiquita = myo: una sola sílaba, no \"mi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:リャ",
+  "ch": "リャ",
+  "ro": "rya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "リ + ャ chiquita = rya: una sola sílaba, no \"ri-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:リュ",
+  "ch": "リュ",
+  "ro": "ryu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "リ + ュ chiquita = ryu: una sola sílaba, no \"ri-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:リョ",
+  "ch": "リョ",
+  "ro": "ryo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "rya",
+  "mn": "リ + ョ chiquita = ryo: una sola sílaba, no \"ri-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ギャ",
+  "ch": "ギャ",
+  "ro": "gya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ギ + ャ chiquita = gya: una sola sílaba, no \"gi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ギュ",
+  "ch": "ギュ",
+  "ro": "gyu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ギ + ュ chiquita = gyu: una sola sílaba, no \"gi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ギョ",
+  "ch": "ギョ",
+  "ro": "gyo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "gya",
+  "mn": "ギ + ョ chiquita = gyo: una sola sílaba, no \"gi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ジャ",
+  "ch": "ジャ",
+  "ro": "ja",
+  "script": "k",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "ジ + ャ chiquita = ja: una sola sílaba, no \"ji-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ジュ",
+  "ch": "ジュ",
+  "ro": "ju",
+  "script": "k",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "ジ + ュ chiquita = ju: una sola sílaba, no \"ji-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ジョ",
+  "ch": "ジョ",
+  "ro": "jo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "ja",
+  "mn": "ジ + ョ chiquita = jo: una sola sílaba, no \"ji-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ビャ",
+  "ch": "ビャ",
+  "ro": "bya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "ビ + ャ chiquita = bya: una sola sílaba, no \"bi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ビュ",
+  "ch": "ビュ",
+  "ro": "byu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "ビ + ュ chiquita = byu: una sola sílaba, no \"bi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ビョ",
+  "ch": "ビョ",
+  "ro": "byo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "bya",
+  "mn": "ビ + ョ chiquita = byo: una sola sílaba, no \"bi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ピャ",
+  "ch": "ピャ",
+  "ro": "pya",
+  "script": "k",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ピ + ャ chiquita = pya: una sola sílaba, no \"pi-ya\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ピュ",
+  "ch": "ピュ",
+  "ro": "pyu",
+  "script": "k",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ピ + ュ chiquita = pyu: una sola sílaba, no \"pi-yu\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ピョ",
+  "ch": "ピョ",
+  "ro": "pyo",
+  "script": "k",
+  "kind": "yoon",
+  "row": "pya",
+  "mn": "ピ + ョ chiquita = pyo: una sola sílaba, no \"pi-yo\".",
+  "confuse": []
+ },
+ {
+  "id": "k:ッ",
+  "ch": "ッ",
+  "ro": "(pausa)",
+  "script": "k",
+  "kind": "special",
+  "row": "special",
+  "mn": "ッ chiquita no suena: frena y duplica la consonante que sigue (キット = kitto).",
+  "confuse": []
+ },
+ {
+  "id": "k:ー",
+  "ch": "ー",
+  "ro": "(alarga)",
+  "script": "k",
+  "kind": "special",
+  "row": "special",
+  "mn": "La raya ー alarga la vocal anterior: ケーキ = kēki, con la e larga.",
+  "confuse": []
+ },
+ {
+  "id": "k:ゃ",
+  "ch": "ゃ",
+  "ro": "ya (chica)",
+  "script": "h",
+  "kind": "small",
+  "row": "small",
+  "mn": "や chiquita: se pega a la sílaba anterior y suenan como una sola: きゃ = kya, no \"ki-ya\".",
+  "confuse": [
+   "k:や"
+  ]
+ },
+ {
+  "id": "k:ゅ",
+  "ch": "ゅ",
+  "ro": "yu (chica)",
+  "script": "h",
+  "kind": "small",
+  "row": "small",
+  "mn": "ゆ chiquita: se pega a la sílaba anterior y suenan como una sola: きゅ = kyu, no \"ki-yu\".",
+  "confuse": [
+   "k:ゆ"
+  ]
+ },
+ {
+  "id": "k:ょ",
+  "ch": "ょ",
+  "ro": "yo (chica)",
+  "script": "h",
+  "kind": "small",
+  "row": "small",
+  "mn": "よ chiquita: se pega a la sílaba anterior y suenan como una sola: きょ = kyo, no \"ki-yo\".",
+  "confuse": [
+   "k:よ"
+  ]
+ },
+ {
+  "id": "k:ャ",
+  "ch": "ャ",
+  "ro": "ya (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "ヤ chiquita: se pega a la sílaba anterior y suenan como una sola: キャ = kya.",
+  "confuse": [
+   "k:ヤ"
+  ]
+ },
+ {
+  "id": "k:ュ",
+  "ch": "ュ",
+  "ro": "yu (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "ユ chiquita: se pega a la sílaba anterior y suenan como una sola: キュ = kyu.",
+  "confuse": [
+   "k:ユ"
+  ]
+ },
+ {
+  "id": "k:ョ",
+  "ch": "ョ",
+  "ro": "yo (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "ヨ chiquita: se pega a la sílaba anterior y suenan como una sola: キョ = kyo.",
+  "confuse": [
+   "k:ヨ"
+  ]
+ },
+ {
+  "id": "k:ァ",
+  "ch": "ァ",
+  "ro": "a (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "ア chiquita: le cambia la vocal a la sílaba anterior para sonidos extranjeros: ファ = fa.",
+  "confuse": [
+   "k:ア"
+  ]
+ },
+ {
+  "id": "k:ィ",
+  "ch": "ィ",
+  "ro": "i (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "イ chiquita: le cambia la vocal a la sílaba anterior para sonidos extranjeros: ティ = ti.",
+  "confuse": [
+   "k:イ"
+  ]
+ },
+ {
+  "id": "k:ゥ",
+  "ch": "ゥ",
+  "ro": "u (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "ウ chiquita: le cambia la vocal a la sílaba anterior para sonidos extranjeros: トゥ = tu.",
+  "confuse": [
+   "k:ウ"
+  ]
+ },
+ {
+  "id": "k:ェ",
+  "ch": "ェ",
+  "ro": "e (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "エ chiquita: le cambia la vocal a la sílaba anterior para sonidos extranjeros: チェ = che.",
+  "confuse": [
+   "k:エ"
+  ]
+ },
+ {
+  "id": "k:ォ",
+  "ch": "ォ",
+  "ro": "o (chica)",
+  "script": "k",
+  "kind": "small",
+  "row": "small",
+  "mn": "オ chiquita: le cambia la vocal a la sílaba anterior para sonidos extranjeros: フォ = fo.",
+  "confuse": [
+   "k:オ"
+  ]
+ },
+ {
+  "id": "k:ファ",
+  "ch": "ファ",
+  "ro": "fa",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "フ + ァ chiquita = fa: una sola sílaba, para palabras extranjeras como ファイル (archivo).",
+  "confuse": []
+ },
+ {
+  "id": "k:フィ",
+  "ch": "フィ",
+  "ro": "fi",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "フ + ィ chiquita = fi: una sola sílaba, para palabras extranjeras como フィルム (película de fotos).",
+  "confuse": []
+ },
+ {
+  "id": "k:フェ",
+  "ch": "フェ",
+  "ro": "fe",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "フ + ェ chiquita = fe: una sola sílaba, para palabras extranjeras como カフェ (café, el lugar).",
+  "confuse": []
+ },
+ {
+  "id": "k:フォ",
+  "ch": "フォ",
+  "ro": "fo",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "フ + ォ chiquita = fo: una sola sílaba, para palabras extranjeras como フォーク (tenedor).",
+  "confuse": []
+ },
+ {
+  "id": "k:ティ",
+  "ch": "ティ",
+  "ro": "ti",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "テ + ィ chiquita = ti: una sola sílaba, para palabras extranjeras como パーティー (fiesta).",
+  "confuse": []
+ },
+ {
+  "id": "k:ディ",
+  "ch": "ディ",
+  "ro": "di",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "デ + ィ chiquita = di: una sola sílaba, para palabras extranjeras como ディズニー (Disney).",
+  "confuse": []
+ },
+ {
+  "id": "k:ウィ",
+  "ch": "ウィ",
+  "ro": "wi",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "ウ + ィ chiquita = wi: una sola sílaba, para palabras extranjeras como ウィスキー (whisky).",
+  "confuse": []
+ },
+ {
+  "id": "k:ウェ",
+  "ch": "ウェ",
+  "ro": "we",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "ウ + ェ chiquita = we: una sola sílaba, para palabras extranjeras como ウェブ (web).",
+  "confuse": []
+ },
+ {
+  "id": "k:ウォ",
+  "ch": "ウォ",
+  "ro": "wo",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "ウ + ォ chiquita = wo: una sola sílaba, para palabras extranjeras como ウォーター (water).",
+  "confuse": []
+ },
+ {
+  "id": "k:チェ",
+  "ch": "チェ",
+  "ro": "che",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "チ + ェ chiquita = che: una sola sílaba, para palabras extranjeras como チェック (control).",
+  "confuse": []
+ },
+ {
+  "id": "k:シェ",
+  "ch": "シェ",
+  "ro": "she",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "シ + ェ chiquita = she: una sola sílaba, para palabras extranjeras como シェフ (chef).",
+  "confuse": []
+ },
+ {
+  "id": "k:ジェ",
+  "ch": "ジェ",
+  "ro": "je",
+  "script": "k",
+  "kind": "ext",
+  "row": "ext",
+  "mn": "ジ + ェ chiquita = je: una sola sílaba, para palabras extranjeras como ジェット (jet).",
+  "confuse": []
+ }
+]

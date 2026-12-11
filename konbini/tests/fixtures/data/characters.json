@@ -1,0 +1,6 @@
+[
+ { "id": "c:tencho", "name": "店長", "kana": "てんちょう", "emoji": "🧑‍💼", "color": "#f5c542", "bio": "El encargado.", "speech": "casual" },
+ { "id": "c:tanaka", "name": "田中さん", "kana": "たなかさん", "emoji": "👔", "color": "#3a6ea5", "bio": "Oficinista.", "speech": "formal" },
+ { "id": "c:yuki", "name": "ゆきちゃん", "kana": "ゆきちゃん", "emoji": "🎒", "color": "#e07a9b", "bio": "Estudiante.", "speech": "casual" },
+ { "id": "c:sato", "name": "佐藤さん", "kana": "さとうさん", "emoji": "🧓", "color": "#7a9e7e", "bio": "Jubilado del barrio.", "speech": "keigo" }
+]

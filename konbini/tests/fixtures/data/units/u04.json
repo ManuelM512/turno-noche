@@ -1,0 +1,42 @@
+{ "id": "u04", "n": 4, "level": "N5", "title": "El gato del depósito", "theme": "pedidos", "character": "c:sato",
+  "intro": "Algo se mueve en el depósito.",
+  "vocab": [
+    { "id": "v:これ", "jp": "これ", "kana": "これ", "es": ["esto"], "pos": "pn" },
+    { "id": "v:それ", "jp": "それ", "kana": "それ", "es": ["eso"], "pos": "pn" },
+    { "id": "v:猫", "jp": "猫", "kana": "ねこ", "es": ["gato"], "pos": "n" },
+    { "id": "v:いる", "jp": "いる", "kana": "いる", "es": ["estar (seres vivos)", "haber"], "pos": "v1" },
+    { "id": "v:待つ", "jp": "待つ", "kana": "まつ", "es": ["esperar"], "pos": "v5" }
+  ],
+  "kanji": [],
+  "grammar": [
+    { "id": "g:desu", "title": "です — es", "pattern": "[A] は [B] です", "explain": "です cierra la oración con cortesía: «es». No es un verbo de acción." },
+    { "id": "g:ga-sujeto", "title": "が — sujeto / lo que hay", "pattern": "[algo] が います/あります", "explain": "が marca qué hay o quién hace algo nuevo en la charla.", "contrast": "は presenta el tema; が marca lo nuevo: 猫がいます = hay un gato." },
+    { "id": "g:te-kudasai", "title": "〜てください — pedir", "pattern": "[verbo en て] ください", "explain": "La forma て más ください pide algo con cortesía: «por favor, hacé…»." }
+  ],
+  "sentences": [
+    { "id": "s:u04-01", "jp": "これはパンです。", "es": "Esto es pan.", "who": "c:sato",
+      "tokens": [ { "t": "これ", "v": "v:これ" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "パン", "v": "v:パン" }, { "t": "です", "g": "g:desu" }, { "t": "。", "x": true } ], "g": ["g:wa-tema", "g:desu"],
+      "build": { "chunks": ["これは", "パン", "です"], "alts": [] } },
+    { "id": "s:u04-02", "jp": "それは水です。", "es": "Eso es agua.", "who": "c:sato",
+      "tokens": [ { "t": "それ", "v": "v:それ" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "水", "r": "みず", "v": "v:水" }, { "t": "です", "g": "g:desu" }, { "t": "。", "x": true } ], "g": ["g:wa-tema", "g:desu"] },
+    { "id": "s:u04-03", "jp": "これは猫です。", "es": "Esto es un gato.", "who": "c:yuki",
+      "tokens": [ { "t": "これ", "v": "v:これ" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "猫", "r": "ねこ", "v": "v:猫" }, { "t": "です", "g": "g:desu" }, { "t": "。", "x": true } ], "g": ["g:wa-tema", "g:desu"] },
+    { "id": "s:u04-04", "jp": "待ってください。", "es": "Espere, por favor.", "who": "c:sato",
+      "tokens": [ { "t": "待って", "r": "まって", "v": "v:待つ", "g": "g:te-kudasai" }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ], "g": ["g:te-kudasai"] },
+    { "id": "s:u04-05", "jp": "水を飲んでください。", "es": "Tome agua, por favor.", "who": "c:sato",
+      "tokens": [ { "t": "水", "r": "みず", "v": "v:水" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "飲んで", "r": "のんで", "v": "v:飲む", "g": "g:te-kudasai" }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ],
+      "g": ["g:wo-objeto", "g:te-kudasai"], "build": { "chunks": ["水を", "飲んで", "ください"], "alts": [] } },
+    { "id": "s:u04-06", "jp": "パンを食べてください。", "es": "Coma pan, por favor.", "who": "c:tanaka",
+      "tokens": [ { "t": "パン", "v": "v:パン" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "食べて", "r": "たべて", "v": "v:食べる", "g": "g:te-kudasai" }, { "t": "ください", "v": "v:ください" }, { "t": "。", "x": true } ],
+      "g": ["g:wo-objeto", "g:te-kudasai"], "build": { "chunks": ["パンを", "食べて", "ください"], "alts": [] } },
+    { "id": "s:u04-07", "jp": "猫がいます。", "es": "Hay un gato.", "who": "c:yuki",
+      "tokens": [ { "t": "猫", "r": "ねこ", "v": "v:猫" }, { "t": "が", "p": true, "g": "g:ga-sujeto" }, { "t": "います", "v": "v:いる", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:ga-sujeto", "g:masu"] },
+    { "id": "s:u04-08", "jp": "人がいます。", "es": "Hay una persona.", "who": "c:sato",
+      "tokens": [ { "t": "人", "r": "ひと", "v": "v:人" }, { "t": "が", "p": true, "g": "g:ga-sujeto" }, { "t": "います", "v": "v:いる", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:ga-sujeto", "g:masu"] }
+  ],
+  "dialogue": { "title": "El ruido del depósito",
+    "lines": [ { "who": "c:sato", "s": "s:u04-04" }, { "who": "c:yuki", "s": "s:u04-07" }, { "who": "c:yuki", "s": "s:u04-03" } ],
+    "questions": [ { "q": "¿Qué había en el depósito?", "options": ["un gato", "una persona", "pan"], "answer": 0 } ],
+    "recap": "Yuki escuchó un ruido raro en el depósito.",
+    "hook": "Sato quiere adoptar al gato, pero falta convencer a 店長." }
+}

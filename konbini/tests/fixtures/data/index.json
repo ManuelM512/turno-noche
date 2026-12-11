@@ -1,0 +1,6 @@
+{ "units": [
+ { "id": "u01", "n": 1, "level": "kana", "title": "Primeras etiquetas", "theme": "kana", "character": "c:tencho", "counts": { "kana": 12, "vocab": 0, "kanji": 0, "grammar": 0, "sentences": 0 } },
+ { "id": "u02", "n": 2, "level": "N5", "title": "Noche de lluvia", "theme": "bebidas", "character": "c:tanaka", "counts": { "kana": 0, "vocab": 15, "kanji": 6, "grammar": 0, "sentences": 5 } },
+ { "id": "u03", "n": 3, "level": "N5", "title": "Llegó el camión", "theme": "comida", "character": "c:yuki", "counts": { "kana": 0, "vocab": 3, "kanji": 0, "grammar": 3, "sentences": 7 } },
+ { "id": "u04", "n": 4, "level": "N5", "title": "El gato del depósito", "theme": "pedidos", "character": "c:sato", "counts": { "kana": 0, "vocab": 5, "kanji": 0, "grammar": 3, "sentences": 8 } }
+] }

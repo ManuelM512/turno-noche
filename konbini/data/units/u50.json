@@ -1,0 +1,1720 @@
+{
+ "id": "u50",
+ "n": 50,
+ "level": "N4",
+ "title": "Una frase por noche",
+ "theme": "Metas y hábitos: 〜ように, 〜ようになる, 〜ようにする",
+ "character": "c:sato",
+ "intro": "Satō-san ya compró el pasaje para noviembre. Desde entonces viene cada noche con un cuaderno chiquito y una pregunta: \"¿cómo se dice…?\".",
+ "vocab": [
+  {
+   "id": "v:習い事",
+   "jp": "習い事",
+   "kana": "ならいごと",
+   "es": [
+    "clase extra (música, idiomas…)"
+   ],
+   "pos": "n",
+   "note": "ならいごと: clases por gusto fuera de la escuela (piano, inglés, caligrafía…); en japonés todo suena a \"hobby con profesor\""
+  },
+  {
+   "id": "v:食事",
+   "jp": "食事",
+   "kana": "しょくじ",
+   "es": [
+    "comida (formal)",
+    "comer (formal)"
+   ],
+   "pos": "vs",
+   "note": "más formal que ごはん; sirve como sustantivo (食事) y con する (食事をする)"
+  },
+  {
+   "id": "v:用事",
+   "jp": "用事",
+   "kana": "ようじ",
+   "es": [
+    "algo que hacer",
+    "un trámite"
+   ],
+   "pos": "n",
+   "note": "algo concreto que te toca hacer ese día (un trámite, un mandado); no es \"trabajo\""
+  },
+  {
+   "id": "v:大事",
+   "jp": "大事",
+   "kana": "だいじ",
+   "es": [
+    "importante (de cuidar)",
+    "querido"
+   ],
+   "pos": "adj-na",
+   "note": "大事な ノート = un cuaderno que cuidás; también 大事に = con cuidado"
+  },
+  {
+   "id": "v:歩道",
+   "jp": "歩道",
+   "kana": "ほどう",
+   "es": [
+    "vereda"
+   ],
+   "pos": "n",
+   "note": "la parte de la calle para caminar; ほどう"
+  },
+  {
+   "id": "v:一歩",
+   "jp": "一歩",
+   "kana": "いっぽ",
+   "es": [
+    "un paso"
+   ],
+   "pos": "n",
+   "note": "いっぽ (cambio de sonido: 一 + 歩 → いっぽ)"
+  },
+  {
+   "id": "v:発音",
+   "jp": "発音",
+   "kana": "はつおん",
+   "es": [
+    "pronunciación"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:字",
+   "jp": "字",
+   "kana": "じ",
+   "es": [
+    "letra (escritura a mano)"
+   ],
+   "pos": "n",
+   "note": "la letra de cada persona: 字が きれい／へた"
+  },
+  {
+   "id": "v:文字",
+   "jp": "文字",
+   "kana": "もじ",
+   "es": [
+    "letra (signo escrito)",
+    "carácter"
+   ],
+   "pos": "n",
+   "note": "cada signo de un sistema de escritura (ひらがな, la letra \"ñ\"…)"
+  },
+  {
+   "id": "v:英会話",
+   "jp": "英会話",
+   "kana": "えいかいわ",
+   "es": [
+    "conversación en inglés"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:音",
+   "jp": "音",
+   "kana": "おと",
+   "es": [
+    "sonido",
+    "ruido"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:少しずつ",
+   "jp": "少しずつ",
+   "kana": "すこしずつ",
+   "es": [
+    "de a poco"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:にっき",
+   "jp": "にっき",
+   "kana": "にっき",
+   "es": [
+    "diario (personal)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふくしゅう",
+   "jp": "ふくしゅう",
+   "kana": "ふくしゅう",
+   "es": [
+    "repaso",
+    "repasar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:さんぽ",
+   "jp": "さんぽ",
+   "kana": "さんぽ",
+   "es": [
+    "paseo (a pie)"
+   ],
+   "pos": "vs",
+   "note": "pasear sin apuro, sin destino fijo; さんぽを する"
+  },
+  {
+   "id": "v:けんこう",
+   "jp": "けんこう",
+   "kana": "けんこう",
+   "es": [
+    "salud"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちょきん",
+   "jp": "ちょきん",
+   "kana": "ちょきん",
+   "es": [
+    "ahorro",
+    "ahorrar"
+   ],
+   "pos": "vs",
+   "note": "ちょきんを する = ahorrar plata en el banco o en una alcancía"
+  },
+  {
+   "id": "v:つづける",
+   "jp": "つづける",
+   "kana": "つづける",
+   "es": [
+    "seguir (algo)",
+    "continuar (algo)"
+   ],
+   "pos": "v1",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:つづく",
+   "jp": "つづく",
+   "kana": "つづく",
+   "es": [
+    "seguir",
+    "continuar"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:たりる",
+   "jp": "たりる",
+   "kana": "たりる",
+   "es": [
+    "alcanzar (ser suficiente)"
+   ],
+   "pos": "v1",
+   "note": "お金が たりる = alcanza la plata; たりない = no alcanza"
+  },
+  {
+   "id": "v:くりかえす",
+   "jp": "くりかえす",
+   "kana": "くりかえす",
+   "es": [
+    "repetir"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:まね",
+   "jp": "まね",
+   "kana": "まね",
+   "es": [
+    "imitar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:ちょうし",
+   "jp": "ちょうし",
+   "kana": "ちょうし",
+   "es": [
+    "estado (cómo anda algo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はっきり",
+   "jp": "はっきり",
+   "kana": "はっきり",
+   "es": [
+    "claramente"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:なるべく",
+   "jp": "なるべく",
+   "kana": "なるべく",
+   "es": [
+    "en lo posible"
+   ],
+   "pos": "adv",
+   "note": "\"en lo posible\"; algo más suave que できるだけ"
+  },
+  {
+   "id": "v:できるだけ",
+   "jp": "できるだけ",
+   "kana": "できるだけ",
+   "es": [
+    "lo más posible"
+   ],
+   "pos": "adv",
+   "note": "\"lo más posible\"; muy común con ように する"
+  },
+  {
+   "id": "v:ひつよう",
+   "jp": "ひつよう",
+   "kana": "ひつよう",
+   "es": [
+    "necesario"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:じゅうぶん",
+   "jp": "じゅうぶん",
+   "kana": "じゅうぶん",
+   "es": [
+    "suficiente"
+   ],
+   "pos": "adj-na",
+   "note": "también adverbio: じゅうぶん ねむる = dormir lo suficiente"
+  },
+  {
+   "id": "v:さか",
+   "jp": "さか",
+   "kana": "さか",
+   "es": [
+    "cuesta (pendiente)"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:事",
+   "ch": "事",
+   "es": [
+    "asunto",
+    "cosa (que hacer)"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "こと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "事",
+     "es": "una mano que sostiene un palo clavado en una caja: algo que tenés entre manos"
+    }
+   ],
+   "mn": "Una mano agarra un palo clavado en una caja: tenés algo entre manos, un asunto. En 用事 se lee ジ; en 習い事 se vuelve ごと.",
+   "words": [
+    "v:習い事",
+    "v:食事",
+    "v:用事",
+    "v:大事"
+   ],
+   "confuse": [
+    "j:書"
+   ]
+  },
+  {
+   "id": "j:習",
+   "ch": "習",
+   "es": [
+    "aprender",
+    "practicar"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [
+    "なら"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "羽",
+     "es": "alas"
+    },
+    {
+     "p": "白",
+     "es": "blanco"
+    }
+   ],
+   "mn": "Un pichón bate las alas (羽) una y otra vez sobre el nido blanco (白): practica y practica hasta aprender a volar. Como en 習う: aprender repitiendo.",
+   "words": [
+    "v:習い事"
+   ]
+  },
+  {
+   "id": "j:歩",
+   "ch": "歩",
+   "es": [
+    "paso",
+    "caminar"
+   ],
+   "on": [
+    "ホ"
+   ],
+   "kun": [
+    "ある"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "止",
+     "es": "detenerse"
+    },
+    {
+     "p": "少",
+     "es": "poco"
+    }
+   ],
+   "mn": "Pararse (止) un poquito (少) a cada paso: así se camina, un pie se apoya mientras el otro avanza. Está en 歩道 y en 一歩.",
+   "words": [
+    "v:歩道",
+    "v:一歩"
+   ]
+  },
+  {
+   "id": "j:音",
+   "ch": "音",
+   "es": [
+    "sonido",
+    "ruido"
+   ],
+   "on": [
+    "オン"
+   ],
+   "kun": [
+    "おと"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "立",
+     "es": "estar de pie"
+    },
+    {
+     "p": "日",
+     "es": "sol, o una boca abierta"
+    }
+   ],
+   "mn": "Alguien de pie (立) con la boca abierta como un sol (日): lo que sale de ahí es un sonido. En 発音 se lee オン, solo se dice おと.",
+   "words": [
+    "v:発音",
+    "v:音"
+   ],
+   "confuse": [
+    "j:意"
+   ]
+  },
+  {
+   "id": "j:字",
+   "ch": "字",
+   "es": [
+    "letra",
+    "carácter"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "子",
+     "es": "niño"
+    }
+   ],
+   "mn": "Un niño (子) bajo un techo (宀): en casa o en la escuela, aprendiendo sus letras. Es la letra que cada persona escribe: 字が へた, 字が きれい.",
+   "words": [
+    "v:字",
+    "v:文字"
+   ],
+   "confuse": [
+    "j:学"
+   ]
+  },
+  {
+   "id": "j:英",
+   "ch": "英",
+   "es": [
+    "inglés",
+    "excelente"
+   ],
+   "on": [
+    "エイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierba, planta"
+    },
+    {
+     "p": "央",
+     "es": "centro"
+    }
+   ],
+   "mn": "Una planta (艹) que crece en el centro (央) del jardín y sobresale: lo excelente. También es el primer kanji de 英国 (Inglaterra), y 英会話 es conversación en inglés.",
+   "words": [
+    "v:英会話"
+   ],
+   "confuse": [
+    "j:映"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:you-ni-purpose",
+   "title": "〜ように — para que… (meta que no depende solo de uno)",
+   "pattern": "[verbo dic.／ない／potencial] ように",
+   "explain": "ように dice para qué hacés algo cuando la meta no depende solo de vos: poder hablar, entender, no olvidar, que alcance la plata. Va después del verbo en diccionario, en ない o en potencial: 話せるように、わすれないように、たりるように. El error típico es usarlo con una acción que decidís vos del todo (\"para comprar\", \"para ir\"): para eso hay otra forma, que ves más adelante.",
+   "contrast": "En español todo es \"para (que)\". En japonés ように mira un estado que querés lograr (poder, entender); la otra forma, ために, mira una acción que elegís directamente. Si en el medio hay un verbo como できる, 分かる, わすれない o たりる, casi siempre es ように."
+  },
+  {
+   "id": "g:you-ni-naru",
+   "title": "〜ようになる — llegar a (poder) hacer",
+   "pattern": "[verbo dic.／potencial] ように なりました",
+   "explain": "ようになりました cuenta un cambio: antes no podías (o no lo hacías) y ahora sí. Con el potencial habla de capacidad: 話せるように なりました = ya puedo hablar. Con el verbo en diccionario habla de hábito: 早く おきるように なりました = ahora me levanto temprano. El error típico es decir 話すに なりました, porque に なる va solo con sustantivos y adjetivos.",
+   "contrast": "に なる (u39) es para sustantivos y adjetivos: 先生に なる, さむく なる. Con un verbo hace falta ように: 話せる ように なる."
+  },
+  {
+   "id": "g:you-ni-suru",
+   "title": "〜ようにする — procurar (hacer o no hacer)",
+   "pattern": "[verbo dic.／ない] ように して います",
+   "explain": "ようにしています dice que procurás hacer algo (o no hacerlo) de forma habitual: 毎朝 歩くように しています = me esfuerzo por caminar todas las mañanas. El verbo va en diccionario o en ない: 休まないように しています. No es lo mismo que 歩いています (estoy caminando ahora): acá hay intención y constancia.",
+   "contrast": "ように なる cuenta un cambio ya logrado (\"ahora puedo\"); ように する cuenta el esfuerzo que seguís haciendo (\"procuro\"). Uno es resultado, el otro es hábito."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u50-01",
+   "jp": "こんばんは、今夜もスペイン語のことばを一つおしえてください。",
+   "es": "Buenas noches. Esta noche también enseñame una palabra en español.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "こんばんは",
+     "v": "v:こんばんは"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u50-02",
+   "jp": "べんきょうのちょうしはどうですか。",
+   "es": "¿Cómo le va con el estudio?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ちょうし",
+     "v": "v:ちょうし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "べんきょうの",
+     "ちょうしは",
+     "どうですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-03",
+   "jp": "少しずつ話せるようになりました。",
+   "es": "De a poco ya puedo hablar.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "話せる",
+     "r": "はなせる",
+     "v": "v:話す"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "少しずつ",
+     "話せるように",
+     "なりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-04",
+   "jp": "きれいに発音できるようになりましたね。",
+   "es": "Ya puede pronunciar lindo, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きれいに",
+     "v": "v:きれい"
+    },
+    {
+     "t": "発音",
+     "r": "はつおん",
+     "v": "v:発音"
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-naru"
+   ]
+  },
+  {
+   "id": "s:u50-05",
+   "jp": "ノートを見なくても、あいさつが言えるようになりました。",
+   "es": "Ya puedo decir el saludo sin mirar el cuaderno.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見なく",
+     "r": "みなく",
+     "v": "v:見る"
+    },
+    {
+     "t": "ても"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "言える",
+     "r": "いえる",
+     "v": "v:言う"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "ノートを",
+     "見なくても",
+     "あいさつが",
+     "言えるように",
+     "なりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-06",
+   "jp": "字は下手ですが、スペイン語の文字も書けるようになりました。",
+   "es": "Mi letra no es buena, pero ya puedo escribir también las letras del español.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "字",
+     "r": "じ",
+     "v": "v:字"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "下手",
+     "r": "へた",
+     "v": "v:下手"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "文字",
+     "r": "もじ",
+     "v": "v:文字"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "書ける",
+     "r": "かける",
+     "v": "v:書く"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-naru"
+   ]
+  },
+  {
+   "id": "s:u50-07",
+   "jp": "スペイン語の音をよく聞いて、できるだけまねするようにしています。",
+   "es": "Escucho bien los sonidos del español y procuro imitarlos lo más posible.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "音",
+     "r": "おと",
+     "v": "v:音"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "できるだけ",
+     "v": "v:できるだけ"
+    },
+    {
+     "t": "まね",
+     "v": "v:まね"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-suru"
+   ]
+  },
+  {
+   "id": "s:u50-08",
+   "jp": "さとうさんがじゅうぶん分かるように、ゆっくり言いますね。",
+   "es": "Voy a hablar despacio para que usted entienda bien, ¿sí?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "じゅうぶん",
+     "v": "v:じゅうぶん"
+    },
+    {
+     "t": "分かる",
+     "r": "わかる",
+     "v": "v:分かる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "言います",
+     "r": "いいます",
+     "v": "v:言う"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-purpose"
+   ]
+  },
+  {
+   "id": "s:u50-09",
+   "jp": "はっきり発音できるように、おなじことばをくりかえして言います。",
+   "es": "Para poder pronunciar con claridad, repito la misma palabra.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "はっきり",
+     "v": "v:はっきり"
+    },
+    {
+     "t": "発音",
+     "r": "はつおん",
+     "v": "v:発音"
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くりかえして",
+     "v": "v:くりかえす"
+    },
+    {
+     "t": "言います",
+     "r": "いいます",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-purpose"
+   ]
+  },
+  {
+   "id": "s:u50-10",
+   "jp": "わすれないように、ならったことばはにっきに書きます。",
+   "es": "Para no olvidarme, las palabras que aprendí las anoto en el diario.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "わすれない",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ならった",
+     "v": "v:ならう"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "にっき",
+     "v": "v:にっき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "書きます",
+     "r": "かきます",
+     "v": "v:書く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-purpose"
+   ]
+  },
+  {
+   "id": "s:u50-11",
+   "jp": "りょこうのお金がたりるように、少しずつちょきんしました。",
+   "es": "Ahorré de a poco para que alcanzara el dinero del viaje.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "りょこう",
+     "v": "v:りょこう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "たりる",
+     "v": "v:たりる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "ちょきん",
+     "v": "v:ちょきん"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "りょこうのお金が",
+     "たりるように",
+     "少しずつ",
+     "ちょきんしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-12",
+   "jp": "りょこうには足の力がひつようなので、毎朝川まであるくようにしています。",
+   "es": "Para viajar hace falta fuerza en las piernas, así que procuro caminar hasta el río todas las mañanas.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "りょこう",
+     "v": "v:りょこう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "力",
+     "r": "ちから",
+     "v": "v:力"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎朝",
+     "r": "まいあさ",
+     "v": "v:毎朝"
+    },
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "あるく",
+     "v": "v:あるく"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-suru"
+   ]
+  },
+  {
+   "id": "s:u50-13",
+   "jp": "川までは歩道がつづいていますが、さかが一つあります。",
+   "es": "La vereda sigue hasta el río, pero hay una cuesta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "歩道",
+     "r": "ほどう",
+     "v": "v:歩道"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つづいて",
+     "v": "v:つづく"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さか",
+     "v": "v:さか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u50-14",
+   "jp": "用事があっても、さんぽは休まないようにしています。",
+   "es": "Aunque tenga algo que hacer, procuro no faltar a la caminata.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "用事",
+     "r": "ようじ",
+     "v": "v:用事"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あって",
+     "v": "v:ある"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さんぽ",
+     "v": "v:さんぽ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "休まない",
+     "r": "やすまない",
+     "v": "v:休む"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "用事があっても",
+     "さんぽは",
+     "休まないように",
+     "しています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-15",
+   "jp": "わたしもけんこうが大事ですから、毎日ちゃんと食事をするようにしています。",
+   "es": "Para mí también la salud es importante, así que procuro comer bien todos los días.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "けんこう",
+     "v": "v:けんこう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大事",
+     "r": "だいじ",
+     "v": "v:大事"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "v": "v:食事"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-suru"
+   ]
+  },
+  {
+   "id": "s:u50-16",
+   "jp": "むかし習い事で英会話をしていましたが、すぐやめました。",
+   "es": "Hace mucho iba a una clase de conversación en inglés, pero la dejé enseguida.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "習い事",
+     "r": "ならいごと",
+     "v": "v:習い事"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "英会話",
+     "r": "えいかいわ",
+     "v": "v:英会話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "い",
+     "v": "v:いる"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "やめ",
+     "v": "v:やめる"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u50-17",
+   "jp": "でも、なるべく毎日ふくしゅうをつづけるようにしています。",
+   "es": "Pero procuro seguir repasando todos los días, en lo posible.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なるべく",
+     "v": "v:なるべく"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "ふくしゅう",
+     "v": "v:ふくしゅう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つづける",
+     "v": "v:つづける"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "でも",
+     "なるべく",
+     "毎日",
+     "ふくしゅうを",
+     "つづけるように",
+     "しています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u50-18",
+   "jp": "うちを出る一歩がいちばんむずかしいです。",
+   "es": "Lo más difícil es el paso de salir de casa.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出る",
+     "r": "でる",
+     "v": "v:出る"
+    },
+    {
+     "t": "一歩",
+     "r": "いっぽ",
+     "v": "v:一歩"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "うちを出る",
+     "一歩が",
+     "いちばん",
+     "むずかしいです"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Ya sin leer",
+  "lines": [
+   {
+    "narr": "Satō-san entra con un cuaderno chiquito apretado contra el pecho. El pasaje para noviembre ya está comprado y, desde entonces, cada noche trae una pregunta: \"¿cómo se dice…?\"."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-01"
+   },
+   {
+    "narr": "Le decís una frase corta en español. Ella la repite despacio, moviendo los labios, y la anota."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u50-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u50-04"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-05"
+   },
+   {
+    "narr": "Es verdad: te dice \"mucho gusto\" en español, de corrido, sin bajar la vista al cuaderno."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-07"
+   },
+   {
+    "narr": "Junto a su cuaderno chiquito, sobre el mostrador, asoma la punta del pasaje. Satō lo toca sin darse cuenta y te habla de sus mañanas."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-11"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-12"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u50-18"
+   },
+   {
+    "narr": "Antes de irse, Satō abre la última página de su cuaderno chiquito y escribe una línea más larga que todas las otras. La lee sin voz, tacha cada palabra con un solo trazo y cierra el cuaderno antes de que alcances a ver. \"Hasta mañana\", dice en español. Vos no preguntás."
+   }
+  ],
+  "recap": "Haruto escribió desde México: Sofía espera un bebé para noviembre y la invitan a México. Satō, que nunca subió a un avión, dudó, pero antes de irse dijo, con los ojos húmedos, que piensa ir.",
+  "hook": "Satō-san escribió en su cuaderno chiquito la línea más larga de todas y la tachó palabra por palabra, sin preguntarte cómo se dice. ¿Qué quiere decir en México que no se anima a pedirte acá?",
+  "questions": [
+   {
+    "q": "¿Qué logra hacer ahora Satō con el cuaderno?",
+    "options": [
+     "Leer todo el cuaderno en voz alta",
+     "Decir el saludo en español sin mirar el cuaderno",
+     "Escribir cartas en español"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué camina hasta el río cada mañana?",
+    "options": [
+     "Porque hace falta fuerza en las piernas para el viaje",
+     "Porque tiene que mandar una carta",
+     "Porque se lo pidió Tao"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Para qué ahorró Satō de a poco?",
+    "options": [
+     "Para que alcance la plata del viaje",
+     "Para comprar un cuaderno nuevo",
+     "Para pagar las clases de español"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "id": "u03",
+ "n": 3,
+ "level": "kana",
+ "title": "Tanaka llega corriendo",
+ "theme": "Hiragana た ち つ て と な に",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san entra a las apuradas, con la corbata floja y la frente transpirada. Mira el reloj de la pared y suspira.",
+ "kana": [
+  "k:た",
+  "k:ち",
+  "k:つ",
+  "k:て",
+  "k:と",
+  "k:な",
+  "k:に"
+ ],
+ "vocab": [
+  {
+   "id": "v:あなた",
+   "jp": "あなた",
+   "kana": "あなた",
+   "es": [
+    "vos",
+    "usted",
+    "tú"
+   ],
+   "pos": "pn",
+   "note": "se usa poco: mejor el nombre de la persona"
+  },
+  {
+   "id": "v:くつ",
+   "jp": "くつ",
+   "kana": "くつ",
+   "es": [
+    "zapatos"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あつい",
+   "jp": "あつい",
+   "kana": "あつい",
+   "es": [
+    "caluroso",
+    "caliente"
+   ],
+   "pos": "adj-i",
+   "note": "暑い (clima) y 熱い (cosas) suenan igual"
+  },
+  {
+   "id": "v:おなか",
+   "jp": "おなか",
+   "kana": "おなか",
+   "es": [
+    "panza",
+    "estómago"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いくつ",
+   "jp": "いくつ",
+   "kana": "いくつ",
+   "es": [
+    "¿cuántos?"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:つくえ",
+   "jp": "つくえ",
+   "kana": "つくえ",
+   "es": [
+    "escritorio"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たこ",
+   "jp": "たこ",
+   "kana": "たこ",
+   "es": [
+    "pulpo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こたえ",
+   "jp": "こたえ",
+   "kana": "こたえ",
+   "es": [
+    "respuesta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちかい",
+   "jp": "ちかい",
+   "kana": "ちかい",
+   "es": [
+    "cerca",
+    "cercano"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:とけい",
+   "jp": "とけい",
+   "kana": "とけい",
+   "es": [
+    "reloj"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:にく",
+   "jp": "にく",
+   "kana": "にく",
+   "es": [
+    "carne"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u03-01",
+   "jp": "あつい。",
+   "es": "¡Qué calor!",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あつい",
+     "v": "v:あつい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-02",
+   "jp": "とけい！",
+   "es": "¡El reloj!",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "とけい",
+     "v": "v:とけい"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-03",
+   "jp": "いくつ？",
+   "es": "¿Cuántos?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いくつ",
+     "v": "v:いくつ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-04",
+   "jp": "にく、すき。",
+   "es": "Me gusta la carne.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "にく",
+     "v": "v:にく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-05",
+   "jp": "ここ、ちかい。",
+   "es": "Acá queda cerca.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちかい",
+     "v": "v:ちかい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-06",
+   "jp": "あかい。",
+   "es": "Rojo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あかい",
+     "v": "v:あかい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-07",
+   "jp": "いい？",
+   "es": "¿Está bien?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-08",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u03-09",
+   "jp": "たこ、おいしい。",
+   "es": "El pulpo es rico.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "たこ",
+     "v": "v:たこ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Tanaka-san llega corriendo",
+  "lines": [
+   {
+    "narr": "Tanaka-san entra a las apuradas, con la corbata floja y la frente transpirada. Mira el reloj de la pared y suspira: el último tren sale pronto."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-02"
+   },
+   {
+    "narr": "Agarra dos onigiri y un paquete de snacks de la góndola y los apoya en la caja, sin mirar bien cuáles son. Mientras los pasás por el lector, él sigue mirando el reloj."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-04"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-05"
+   },
+   {
+    "narr": "Mientras buscás el cambio, se queda un segundo quieto frente a la vitrina de hebillas para el pelo que está junto a la caja. Mira una roja."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u03-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u03-08"
+   }
+  ],
+  "hook": "Tanaka-san sigue de largo, pero se da vuelta una vez más. ¿Para quién miraba esas hebillas un oficinista apurado?",
+  "questions": [
+   {
+    "q": "¿Qué mira Tanaka-san en la pared al entrar?",
+    "options": [
+     "El reloj (とけい)",
+     "La silla (いす)",
+     "El paraguas (かさ)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dice Tanaka-san que le gusta?",
+    "options": [
+     "La sandía (すいか)",
+     "El calamar (いか)",
+     "La carne (にく)"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Cuando le preguntás いい？ frente a las hebillas, ¿qué responde?",
+    "options": [
+     "いいえ。",
+     "いい。",
+     "あつい。"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,1369 @@
+{
+ "id": "u26",
+ "n": 26,
+ "level": "N5",
+ "title": "El miedo a hablar",
+ "theme": "Escuela e idiomas; 〜てもいい／〜てはいけません; が con すき・分かる・できる",
+ "character": "c:yuki",
+ "intro": "Yuki llega con los apuntes del examen oral y una lista de reglas de la facultad. Practica con vos entre cliente y cliente.",
+ "vocab": [
+  {
+   "id": "v:学生",
+   "jp": "学生",
+   "kana": "がくせい",
+   "es": [
+    "estudiante"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:学校",
+   "jp": "学校",
+   "kana": "がっこう",
+   "es": [
+    "escuela"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:先生",
+   "jp": "先生",
+   "kana": "せんせい",
+   "es": [
+    "profesor",
+    "profesora",
+    "doctor"
+   ],
+   "pos": "n",
+   "note": "no se usa para uno mismo"
+  },
+  {
+   "id": "v:大学",
+   "jp": "大学",
+   "kana": "だいがく",
+   "es": [
+    "universidad"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:大学生",
+   "jp": "大学生",
+   "kana": "だいがくせい",
+   "es": [
+    "estudiante universitario"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:日本語",
+   "jp": "日本語",
+   "kana": "にほんご",
+   "es": [
+    "idioma japonés"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜語",
+   "jp": "〜語",
+   "kana": "ご",
+   "es": [
+    "idioma (de…)"
+   ],
+   "pos": "ctr",
+   "note": "se pega a un país o nombre: 何語 = ¿qué idioma?"
+  },
+  {
+   "id": "v:分かる",
+   "jp": "分かる",
+   "kana": "わかる",
+   "es": [
+    "entender"
+   ],
+   "pos": "v5",
+   "note": "〜が 分かります"
+  },
+  {
+   "id": "v:ならう",
+   "jp": "ならう",
+   "kana": "ならう",
+   "es": [
+    "aprender (de alguien)"
+   ],
+   "pos": "v5",
+   "note": "se aprende de alguien: 先生に ならう"
+  },
+  {
+   "id": "v:おぼえる",
+   "jp": "おぼえる",
+   "kana": "おぼえる",
+   "es": [
+    "memorizar",
+    "recordar"
+   ],
+   "pos": "v1",
+   "note": "sirve para \"memorizar\" y para \"recordar\""
+  },
+  {
+   "id": "v:わすれる",
+   "jp": "わすれる",
+   "kana": "わすれる",
+   "es": [
+    "olvidar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:しつもん",
+   "jp": "しつもん",
+   "kana": "しつもん",
+   "es": [
+    "pregunta"
+   ],
+   "pos": "vs",
+   "note": "しつもんを します = hacer una pregunta"
+  },
+  {
+   "id": "v:こたえる",
+   "jp": "こたえる",
+   "kana": "こたえる",
+   "es": [
+    "responder"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:れんしゅう",
+   "jp": "れんしゅう",
+   "kana": "れんしゅう",
+   "es": [
+    "práctica",
+    "practicar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:クラス",
+   "jp": "クラス",
+   "kana": "クラス",
+   "es": [
+    "clase (grupo)",
+    "curso"
+   ],
+   "pos": "n",
+   "note": "el grupo de alumnos; じゅぎょう es cada lección"
+  },
+  {
+   "id": "v:じゅぎょう",
+   "jp": "じゅぎょう",
+   "kana": "じゅぎょう",
+   "es": [
+    "clase (lección)"
+   ],
+   "pos": "n",
+   "note": "la lección o clase en sí"
+  },
+  {
+   "id": "v:しけん",
+   "jp": "しけん",
+   "kana": "しけん",
+   "es": [
+    "examen"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いみ",
+   "jp": "いみ",
+   "kana": "いみ",
+   "es": [
+    "significado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:えいご",
+   "jp": "えいご",
+   "kana": "えいご",
+   "es": [
+    "idioma inglés"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スペイン語",
+   "jp": "スペイン語",
+   "kana": "スペインご",
+   "es": [
+    "idioma español"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じしょ",
+   "jp": "じしょ",
+   "kana": "じしょ",
+   "es": [
+    "diccionario"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぶんぽう",
+   "jp": "ぶんぽう",
+   "kana": "ぶんぽう",
+   "es": [
+    "gramática"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:できる",
+   "jp": "できる",
+   "kana": "できる",
+   "es": [
+    "poder",
+    "saber hacer",
+    "estar listo"
+   ],
+   "pos": "v1",
+   "note": "〜が できます: saber hacer algo, poder"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:学",
+   "ch": "学",
+   "es": [
+    "estudiar",
+    "aprender"
+   ],
+   "on": [
+    "ガク"
+   ],
+   "kun": [
+    "まな"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "⺍",
+     "es": "tres rayitas"
+    },
+    {
+     "p": "冖",
+     "es": "techo"
+    },
+    {
+     "p": "子",
+     "es": "niño"
+    }
+   ],
+   "mn": "Un niño (子) bajo el techo (冖) de la escuela, con destellos de saber (⺍) cayéndole encima: así se estudia.",
+   "words": [
+    "v:学生",
+    "v:学校",
+    "v:大学",
+    "v:大学生"
+   ],
+   "confuse": [
+    "j:字"
+   ]
+  },
+  {
+   "id": "j:校",
+   "ch": "校",
+   "es": [
+    "escuela"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol, madera"
+    },
+    {
+     "p": "交",
+     "es": "cruzarse"
+    }
+   ],
+   "mn": "Un edificio de madera (木) donde los chicos se cruzan (交) cada mañana: la escuela. Suena コウ, como el \"ko\" de こうえん.",
+   "words": [
+    "v:学校"
+   ]
+  },
+  {
+   "id": "j:生",
+   "ch": "生",
+   "es": [
+    "vida",
+    "nacer",
+    "crudo"
+   ],
+   "on": [
+    "セイ",
+    "ショウ"
+   ],
+   "kun": [
+    "い",
+    "う",
+    "なま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "生",
+     "es": "un brote que sale de la tierra"
+    }
+   ],
+   "mn": "Un brote verde que asoma de la tierra: vida que nace. De ahí 学生 (el que está brotando en el estudio) y 先生 (el que nació antes).",
+   "words": [
+    "v:学生",
+    "v:先生",
+    "v:大学生"
+   ]
+  },
+  {
+   "id": "j:先",
+   "ch": "先",
+   "es": [
+    "antes",
+    "delante"
+   ],
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "さき"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "⺧",
+     "es": "pie (forma de 止)"
+    },
+    {
+     "p": "儿",
+     "es": "piernas"
+    }
+   ],
+   "mn": "Un pie (⺧) que se adelanta sobre las piernas (儿) de alguien que abre camino: el que va adelante. 先生 es quien llegó antes que vos a lo que enseña.",
+   "words": [
+    "v:先生"
+   ]
+  },
+  {
+   "id": "j:語",
+   "ch": "語",
+   "es": [
+    "idioma",
+    "palabra"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "吾",
+     "es": "yo"
+    }
+   ],
+   "mn": "Palabras (言) que salen de mí (吾): mi idioma. Se lee ゴ, como en 日本語 y スペイン語.",
+   "words": [
+    "v:日本語",
+    "v:〜語",
+    "v:スペイン語"
+   ],
+   "confuse": [
+    "j:話",
+    "j:読"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-mo-ii",
+   "title": "〜てもいいです — pedir y dar permiso",
+   "pattern": "[verbo]ても いいですか",
+   "explain": "Para pedir permiso ponés el verbo en forma て y agregás もいいですか: ここで れんしゅうしても いいですか = ¿puedo practicar acá? Para darlo, contestás ええ、いいですよ o repetís el verbo: すわっても いいですよ. El error típico es usar できます o ください, que suenan a \"soy capaz\" o a \"dame\": acá preguntás si el otro lo permite.",
+   "contrast": "〜てください es un pedido para que el otro haga algo (見てください = mirá); 〜てもいいですか pide permiso para que lo hagas vos (見てもいいですか = ¿puedo mirar?)."
+  },
+  {
+   "id": "g:te-wa-ikenai",
+   "title": "〜てはいけません — prohibición",
+   "pattern": "[verbo]ては いけません",
+   "explain": "Es el cartel de las reglas: verbo en forma て + は + いけません, \"no se debe / está prohibido\". Lo dice una regla, un profesor o un encargado, y no es una opinión tuya: しけんで じしょを つかっては いけません. El error típico es usarlo para \"no quiero\" o para negar un hecho; para eso están 〜ません y 〜くない.",
+   "contrast": "〜ません dice que algo no pasa (のみません = no tomo); 〜てはいけません dice que está prohibido (のんではいけません = no se debe tomar)."
+  },
+  {
+   "id": "g:suki-ga",
+   "title": "が con すき・きらい・分かる・できる",
+   "pattern": "[persona] は [cosa] が すきです",
+   "explain": "Con すき, きらい, 分かる y できる la cosa que te gusta, que entendés o que sabés hacer lleva が, no を: わたしは スペイン語が すきです. El は marca quién habla (el tema) y が marca el objeto del gusto o de la capacidad. El error típico es copiar el español y poner を, como si \"gustar\" fuera una acción sobre la cosa.",
+   "contrast": "を va con verbos de acción (たべます, よみます); が va con estados y capacidades (すき, 分かる, できる)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u26-01",
+   "jp": "わたしは大学生です。",
+   "es": "Soy estudiante universitaria.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大学生",
+     "r": "だいがくせい",
+     "v": "v:大学生"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u26-02",
+   "jp": "大学のしけんは金曜日です。",
+   "es": "El examen de la universidad es el viernes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "金曜日",
+     "r": "きんようび",
+     "v": "v:金曜日"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "大学の",
+     "しけんは",
+     "金曜日です"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-03",
+   "jp": "日本の学校でえいごをならいました。",
+   "es": "Aprendí inglés en una escuela de Japón.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "えいご",
+     "v": "v:えいご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ならい",
+     "v": "v:ならう"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "日本の",
+     "学校で",
+     "えいごを",
+     "ならいました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-04",
+   "jp": "日本語のぶんぽうが分かりますか。",
+   "es": "¿Entendés la gramática del japonés?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "v": "v:日本語"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ぶんぽう",
+     "v": "v:ぶんぽう"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:suki-ga"
+    },
+    {
+     "t": "分かり",
+     "r": "わかり",
+     "v": "v:分かる"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suki-ga"
+   ]
+  },
+  {
+   "id": "s:u26-05",
+   "jp": "スペイン語のクラスの先生はやさしいですが、しけんはむずかしいです。",
+   "es": "El profesor de mi clase de español es amable, pero el examen es difícil.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "クラス",
+     "v": "v:クラス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やさしい",
+     "v": "v:やさしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u26-06",
+   "jp": "しつもんをしてもいいですか。",
+   "es": "¿Puedo hacerte una pregunta?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しつもん",
+     "v": "v:しつもん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:te-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo-ii"
+   ],
+   "build": {
+    "chunks": [
+     "しつもんを",
+     "しても",
+     "いいですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-07",
+   "jp": "ここでれんしゅうしてもいいですか。",
+   "es": "¿Puedo practicar acá?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "れんしゅうして",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:te-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo-ii"
+   ],
+   "build": {
+    "chunks": [
+     "ここで",
+     "れんしゅうしても",
+     "いいですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-08",
+   "jp": "じしょをつかってもいいですか。",
+   "es": "¿Puedo usar el diccionario?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "じしょ",
+     "v": "v:じしょ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかって",
+     "v": "v:つかう"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:te-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo-ii"
+   ]
+  },
+  {
+   "id": "s:u26-09",
+   "jp": "ええ、ここにすわってもいいですよ。",
+   "es": "Sí, podés sentarte acá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ええ",
+     "v": "v:ええ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "すわって",
+     "v": "v:すわる"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:te-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo-ii"
+   ]
+  },
+  {
+   "id": "s:u26-10",
+   "jp": "しけんでじしょをつかってはいけません。",
+   "es": "En el examen no se puede usar diccionario.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "じしょ",
+     "v": "v:じしょ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかって",
+     "v": "v:つかう"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:te-wa-ikenai"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-ikenai"
+   ],
+   "build": {
+    "chunks": [
+     "しけんで",
+     "じしょを",
+     "つかっては",
+     "いけません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-11",
+   "jp": "学生はじゅぎょうでスマホをつかってはいけません。",
+   "es": "Los estudiantes no pueden usar el celular en clase.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "v": "v:学生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "じゅぎょう",
+     "v": "v:じゅぎょう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかって",
+     "v": "v:つかう"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:te-wa-ikenai"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-ikenai"
+   ]
+  },
+  {
+   "id": "s:u26-12",
+   "jp": "ケンくん、ここでゲームをしてはいけませんよ。",
+   "es": "Ken, acá no se puede jugar.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ゲーム",
+     "v": "v:ゲーム"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:te-wa-ikenai"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-ikenai"
+   ]
+  },
+  {
+   "id": "s:u26-13",
+   "jp": "としょかんで食べてはいけません。",
+   "es": "En la biblioteca no se puede comer.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "v": "v:食べる"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:te-wa-ikenai"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-ikenai"
+   ]
+  },
+  {
+   "id": "s:u26-14",
+   "jp": "ことばはおぼえますが、しけんでわすれます。",
+   "es": "Memorizo las palabras, pero en el examen me las olvido.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おぼえ",
+     "v": "v:おぼえる"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "わすれ",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u26-15",
+   "jp": "このことばのいみが分かりません。",
+   "es": "No entiendo el significado de esta palabra.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いみ",
+     "v": "v:いみ"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:suki-ga"
+    },
+    {
+     "t": "分かり",
+     "r": "わかり",
+     "v": "v:分かる"
+    },
+    {
+     "t": "ません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suki-ga"
+   ],
+   "build": {
+    "chunks": [
+     "この",
+     "ことばの",
+     "いみが",
+     "分かりません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-16",
+   "jp": "えいごが少しできます。",
+   "es": "Sé un poco de inglés.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "えいご",
+     "v": "v:えいご"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:suki-ga"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "でき",
+     "v": "v:できる"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suki-ga"
+   ],
+   "build": {
+    "chunks": [
+     "えいごが",
+     "少し",
+     "できます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u26-17",
+   "jp": "わたしはスペイン語がすきですが、しけんがきらいです。",
+   "es": "Me gusta el español, pero no me gustan los exámenes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:suki-ga"
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:suki-ga"
+    },
+    {
+     "t": "きらい",
+     "v": "v:きらい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suki-ga"
+   ]
+  },
+  {
+   "id": "s:u26-18",
+   "jp": "しつもんにこたえてください。",
+   "es": "Respondé la pregunta, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しつもん",
+     "v": "v:しつもん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "こたえて",
+     "v": "v:こたえる"
+    },
+    {
+     "t": "ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "El miedo a hablar",
+  "lines": [
+   {
+    "narr": "Es la una de la mañana. Yuki deja sobre la barra de la ventana los apuntes del examen oral y una hoja con las reglas de la facultad."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u26-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u26-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u26-06"
+   },
+   {
+    "narr": "Hacés de docente y le preguntás algo en español. Yuki se traba, se queda mirando el cuaderno y empieza a buscar en el diccionario."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u26-08"
+   },
+   {
+    "narr": "Le decís que sí. Ella lo abre, pero enseguida lo cierra con un suspiro."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u26-10"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u26-14"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u26-17"
+   }
+  ],
+  "recap": "Yuki marcó en rojo el examen del 3 de marzo y te pidió practicar con ella los jueves.",
+  "hook": "Faltan pocas semanas para el 3 de marzo: ¿cómo va a ganarle Yuki al miedo a quedarse en blanco?",
+  "questions": [
+   {
+    "q": "¿Qué le pide Yuki al principio?",
+    "options": [
+     "Practicar ahí mismo, en el local",
+     "Comprar un diccionario",
+     "Que le cobres una torta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué no se puede usar en el examen?",
+    "options": [
+     "El celular",
+     "El diccionario",
+     "El cuaderno de apuntes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pasa a Yuki en el examen, según ella?",
+    "options": [
+     "Se olvida de las palabras",
+     "Llega tarde",
+     "No le gusta el español"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

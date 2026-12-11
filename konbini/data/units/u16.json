@@ -1,0 +1,846 @@
+{
+ "id": "u16",
+ "n": 16,
+ "level": "kana",
+ "title": "La moneda que sobra",
+ "theme": "Katakana ハ〜モ, バ〜ボ, パ〜ポ",
+ "character": "c:ken",
+ "intro": "Ken da tres vueltas por la góndola de juegos y de pan. Finalmente compra el pan más barato y sale rápido hacia el callejón.",
+ "kana": [
+  "k:ハ",
+  "k:ヒ",
+  "k:フ",
+  "k:ヘ",
+  "k:ホ",
+  "k:マ",
+  "k:ミ",
+  "k:ム",
+  "k:メ",
+  "k:モ",
+  "k:バ",
+  "k:ビ",
+  "k:ブ",
+  "k:ベ",
+  "k:ボ",
+  "k:パ",
+  "k:ピ",
+  "k:プ",
+  "k:ペ",
+  "k:ポ"
+ ],
+ "vocab": [
+  {
+   "id": "v:コーヒー",
+   "jp": "コーヒー",
+   "kana": "コーヒー",
+   "es": [
+    "café"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:パン",
+   "jp": "パン",
+   "kana": "パン",
+   "es": [
+    "pan"
+   ],
+   "pos": "n",
+   "note": "viene del portugués \"pão\": los comerciantes portugueses lo trajeron a Japón en el siglo XVI"
+  },
+  {
+   "id": "v:ペン",
+   "jp": "ペン",
+   "kana": "ペン",
+   "es": [
+    "lapicera",
+    "birome"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ハンバーガー",
+   "jp": "ハンバーガー",
+   "kana": "ハンバーガー",
+   "es": [
+    "hamburguesa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ホット",
+   "jp": "ホット",
+   "kana": "ホット",
+   "es": [
+    "caliente (bebida)"
+   ],
+   "pos": "n",
+   "note": "en caja: ホット o アイス para el café"
+  },
+  {
+   "id": "v:パスタ",
+   "jp": "パスタ",
+   "kana": "パスタ",
+   "es": [
+    "pasta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ポイント",
+   "jp": "ポイント",
+   "kana": "ポイント",
+   "es": [
+    "puntos (de tarjeta)"
+   ],
+   "pos": "n",
+   "note": "los puntos de la tarjeta del local: te los preguntan en la caja"
+  },
+  {
+   "id": "v:スマホ",
+   "jp": "スマホ",
+   "kana": "スマホ",
+   "es": [
+    "celular (smartphone)"
+   ],
+   "pos": "n",
+   "note": "abreviatura de スマートフォン"
+  },
+  {
+   "id": "v:パソコン",
+   "jp": "パソコン",
+   "kana": "パソコン",
+   "es": [
+    "computadora"
+   ],
+   "pos": "n",
+   "note": "abreviatura de パーソナルコンピューター"
+  },
+  {
+   "id": "v:コピー",
+   "jp": "コピー",
+   "kana": "コピー",
+   "es": [
+    "fotocopia",
+    "copia"
+   ],
+   "pos": "n",
+   "note": "el konbini tiene fotocopiadora"
+  },
+  {
+   "id": "v:マスク",
+   "jp": "マスク",
+   "kana": "マスク",
+   "es": [
+    "barbijo",
+    "mascarilla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ハンカチ",
+   "jp": "ハンカチ",
+   "kana": "ハンカチ",
+   "es": [
+    "pañuelo"
+   ],
+   "pos": "n",
+   "note": "del inglés \"handkerchief\""
+  },
+  {
+   "id": "v:ゲーム",
+   "jp": "ゲーム",
+   "kana": "ゲーム",
+   "es": [
+    "juego",
+    "videojuego"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:メモ",
+   "jp": "メモ",
+   "kana": "メモ",
+   "es": [
+    "nota",
+    "apunte"
+   ],
+   "pos": "n",
+   "note": "del inglés \"memo\": también se usa para el apunte rápido"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u16-01",
+   "jp": "このゲーム、いくら？",
+   "es": "¿Cuánto sale este juego?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "ゲーム",
+     "v": "v:ゲーム"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono"
+   ]
+  },
+  {
+   "id": "s:u16-02",
+   "jp": "そのゲームは五千円です。",
+   "es": "Ese juego sale cinco mil yenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "ゲーム",
+     "v": "v:ゲーム"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "千",
+     "r": "せん",
+     "v": "v:千"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono",
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u16-03",
+   "jp": "じゃあ、パンを一つください。",
+   "es": "Entonces, un pan, por favor.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "じゃあ",
+     "v": "v:じゃあ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "パン",
+     "v": "v:パン"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-kudasai",
+    "g:counter-tsu"
+   ],
+   "build": {
+    "chunks": [
+     "じゃあ",
+     "パンを",
+     "一つ",
+     "ください"
+    ],
+    "alts": [
+     [
+      "じゃあ",
+      "一つ",
+      "パンを",
+      "ください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u16-04",
+   "jp": "はい、九十円です。",
+   "es": "Sí, son noventa yenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "九",
+     "r": "きゅう",
+     "v": "v:九"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u16-05",
+   "jp": "おつりは十円です。",
+   "es": "El vuelto es de diez yenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u16-06",
+   "jp": "どうも。",
+   "es": "Gracias.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "どうも",
+     "v": "v:どうも"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u16-07",
+   "jp": "コーヒーはホットですか、アイスですか？",
+   "es": "¿El café lo quiere caliente o frío?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "ホット",
+     "v": "v:ホット"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question"
+   ],
+   "build": {
+    "chunks": [
+     "コーヒーは",
+     "ホットですか",
+     "アイスですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u16-08",
+   "jp": "コピーを三まいおねがいします。",
+   "es": "Tres fotocopias, por favor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "コピー",
+     "v": "v:コピー"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:o-kudasai"
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "まい",
+     "v": "v:〜まい",
+     "g": "g:counter-tsu"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:o-kudasai",
+    "g:counter-tsu"
+   ],
+   "build": {
+    "chunks": [
+     "コピーを",
+     "三まい",
+     "おねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u16-09",
+   "jp": "すみません、マスクもハンカチもどこですか？",
+   "es": "Disculpe, ¿dónde están los barbijos y los pañuelos?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "マスク",
+     "v": "v:マスク"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "ハンカチ",
+     "v": "v:ハンカチ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu",
+    "g:ka-question"
+   ],
+   "build": {
+    "chunks": [
+     "すみません",
+     "マスクも",
+     "ハンカチも",
+     "どこですか"
+    ],
+    "alts": [
+     [
+      "すみません",
+      "ハンカチも",
+      "マスクも",
+      "どこですか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u16-10",
+   "jp": "スマホもパソコンも、すきじゃありません。",
+   "es": "Ni el celular ni la computadora me gustan.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "パソコン",
+     "v": "v:パソコン"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "じゃありません",
+     "g": "g:ja-arimasen"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:ja-arimasen"
+   ],
+   "build": {
+    "chunks": [
+     "スマホも",
+     "パソコンも",
+     "すきじゃありません"
+    ],
+    "alts": [
+     [
+      "パソコンも",
+      "スマホも",
+      "すきじゃありません"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u16-11",
+   "jp": "パスタもハンバーガーもおいしいです。",
+   "es": "Tanto la pasta como la hamburguesa son ricas.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "パスタ",
+     "v": "v:パスタ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "ハンバーガー",
+     "v": "v:ハンバーガー"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "パスタも",
+     "ハンバーガーも",
+     "おいしいです"
+    ],
+    "alts": [
+     [
+      "ハンバーガーも",
+      "パスタも",
+      "おいしいです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u16-12",
+   "jp": "ペンもメモも、ここです。",
+   "es": "La lapicera y las notas están acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ペン",
+     "v": "v:ペン"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "メモ",
+     "v": "v:メモ"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "ペンも",
+     "メモも",
+     "ここです"
+    ],
+    "alts": [
+     [
+      "メモも",
+      "ペンも",
+      "ここです"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La moneda que sobra",
+  "lines": [
+   {
+    "narr": "Ken da tres vueltas entre la góndola de juegos y la de pan. Al final levanta un ゲーム y lo apoya en el mostrador."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u16-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u16-02"
+   },
+   {
+    "narr": "Ken cuenta sus monedas en silencio, mira el juego una vez más y lo deja en su lugar. Se lleva un pan de la góndola."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u16-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u16-04"
+   },
+   {
+    "narr": "Ken te alcanza diez monedas de diez yenes, una por una, sin decir nada."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u16-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u16-06"
+   },
+   {
+    "narr": "Sale rápido hacia el callejón. Desde la ventana lo ves partir el pan en pedacitos, con cuidado, sobre un cartón."
+   }
+  ],
+  "recap": "La última vez, Ken contó diez monedas de diez yenes, las miró y se las volvió a guardar: «これはぼくの…» y no terminó la frase.",
+  "hook": "Ken dejó un juego de cinco mil yenes por un pan para el gato. ¿Cuánto le falta para lo que de verdad quiere comprarle?",
+  "questions": [
+   {
+    "q": "¿Cuánto cuesta el juego que mira Ken?",
+    "options": [
+     "90 yenes",
+     "5.000 yenes",
+     "500 yenes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué se lleva Ken al final?",
+    "options": [
+     "El juego",
+     "Una hamburguesa",
+     "Un pan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿De cuánto es el vuelto que le das a Ken?",
+    "options": [
+     "10 yenes",
+     "90 yenes",
+     "100 yenes"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

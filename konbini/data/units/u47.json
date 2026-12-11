@@ -1,0 +1,1778 @@
+{
+ "id": "u47",
+ "n": 47,
+ "level": "N4",
+ "title": "Carta desde Buenos Aires",
+ "theme": "Contar un lugar nuevo: ばかり, 〜ていく／〜てくる, 〜という",
+ "character": "c:yuki",
+ "intro": "A las tres de la mañana vibra tu celular: un mail largo de Yuki, con fotos de una parrilla y de un colectivo lleno. Lo leés entre cliente y cliente.",
+ "vocab": [
+  {
+   "id": "v:冬休み",
+   "jp": "冬休み",
+   "kana": "ふゆやすみ",
+   "es": [
+    "vacaciones de invierno"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:牛",
+   "jp": "牛",
+   "kana": "うし",
+   "es": [
+    "vaca"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:肉屋",
+   "jp": "肉屋",
+   "kana": "にくや",
+   "es": [
+    "carnicería"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜屋",
+   "jp": "〜屋",
+   "kana": "や",
+   "es": [
+    "negocio de… (tienda)"
+   ],
+   "pos": "ctr",
+   "note": "se pega al rubro: 本屋, 肉屋"
+  },
+  {
+   "id": "v:教会",
+   "jp": "教会",
+   "kana": "きょうかい",
+   "es": [
+    "iglesia"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:夕飯",
+   "jp": "夕飯",
+   "kana": "ゆうはん",
+   "es": [
+    "la cena (más formal)"
+   ],
+   "pos": "n",
+   "note": "como ばんごはん, pero más formal; 夕＝tarde, 飯＝comida"
+  },
+  {
+   "id": "v:マテ",
+   "jp": "マテ",
+   "kana": "マテ",
+   "es": [
+    "mate (bebida)"
+   ],
+   "pos": "n",
+   "note": "infusión argentina que se comparte"
+  },
+  {
+   "id": "v:ホストファミリー",
+   "jp": "ホストファミリー",
+   "kana": "ホストファミリー",
+   "es": [
+    "familia anfitriona"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しゅうかん",
+   "jp": "しゅうかん",
+   "kana": "しゅうかん",
+   "es": [
+    "costumbre"
+   ],
+   "pos": "n",
+   "note": "ojo: 〜週間 (semanas) se lee igual; acá es \"costumbre\""
+  },
+  {
+   "id": "v:ぶんか",
+   "jp": "ぶんか",
+   "kana": "ぶんか",
+   "es": [
+    "cultura"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:めずらしい",
+   "jp": "めずらしい",
+   "kana": "めずらしい",
+   "es": [
+    "poco común",
+    "raro de ver"
+   ],
+   "pos": "adj-i",
+   "note": "algo que no se ve seguido; no es \"raro\" en mal sentido"
+  },
+  {
+   "id": "v:におい",
+   "jp": "におい",
+   "kana": "におい",
+   "es": [
+    "olor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:やく",
+   "jp": "やく",
+   "kana": "やく",
+   "es": [
+    "asar",
+    "hornear"
+   ],
+   "pos": "v5",
+   "note": "asar, hornear (carne, pan, pescado a la parrilla)"
+  },
+  {
+   "id": "v:だんぼう",
+   "jp": "だんぼう",
+   "kana": "だんぼう",
+   "es": [
+    "calefacción"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:キス",
+   "jp": "キス",
+   "kana": "キス",
+   "es": [
+    "beso"
+   ],
+   "pos": "vs",
+   "note": "キスする = dar un beso; aquí el beso de saludo"
+  },
+  {
+   "id": "v:あいさつ",
+   "jp": "あいさつ",
+   "kana": "あいさつ",
+   "es": [
+    "saludo",
+    "saludar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:さわぐ",
+   "jp": "さわぐ",
+   "kana": "さわぐ",
+   "es": [
+    "hacer bulla"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:おどる",
+   "jp": "おどる",
+   "kana": "おどる",
+   "es": [
+    "bailar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:タンゴ",
+   "jp": "タンゴ",
+   "kana": "タンゴ",
+   "es": [
+    "tango"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:うつくしい",
+   "jp": "うつくしい",
+   "kana": "うつくしい",
+   "es": [
+    "hermoso"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:けしき",
+   "jp": "けしき",
+   "kana": "けしき",
+   "es": [
+    "paisaje"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:わらう",
+   "jp": "わらう",
+   "kana": "わらう",
+   "es": [
+    "reír"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:なく",
+   "jp": "なく",
+   "kana": "なく",
+   "es": [
+    "llorar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:ふえる",
+   "jp": "ふえる",
+   "kana": "ふえる",
+   "es": [
+    "aumentar"
+   ],
+   "pos": "v1",
+   "note": "ふえる／へる: sube／baja (cantidad)"
+  },
+  {
+   "id": "v:へる",
+   "jp": "へる",
+   "kana": "へる",
+   "es": [
+    "disminuir"
+   ],
+   "pos": "v5",
+   "note": "ふえる／へる: sube／baja (cantidad)"
+  },
+  {
+   "id": "v:すっかり",
+   "jp": "すっかり",
+   "kana": "すっかり",
+   "es": [
+    "completamente"
+   ],
+   "pos": "adv",
+   "note": "del todo; suele ir con algo que ya cambió"
+  },
+  {
+   "id": "v:ほとんど",
+   "jp": "ほとんど",
+   "kana": "ほとんど",
+   "es": [
+    "casi todo",
+    "casi"
+   ],
+   "pos": "adv",
+   "note": "con afirmativo, casi todo; con negativo, casi nada"
+  },
+  {
+   "id": "v:ひるね",
+   "jp": "ひるね",
+   "kana": "ひるね",
+   "es": [
+    "siesta"
+   ],
+   "pos": "vs",
+   "note": "ひるねを する = dormir la siesta"
+  },
+  {
+   "id": "v:もどる",
+   "jp": "もどる",
+   "kana": "もどる",
+   "es": [
+    "volver (al lugar de antes)"
+   ],
+   "pos": "v5",
+   "note": "volver al lugar donde uno estaba antes; かえる es \"volver a casa\""
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:冬",
+   "ch": "冬",
+   "es": [
+    "invierno"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "ふゆ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "夂",
+     "es": "unos pies que bajan arrastrándose (arriba)"
+    },
+    {
+     "p": "冫",
+     "es": "dos gotas de hielo (abajo)"
+    }
+   ],
+   "mn": "Unos pasos lentos (夂) que pisan dos gotas de hielo (冫): así llega el invierno, caminando despacio sobre el hielo.",
+   "words": [
+    "v:冬休み"
+   ]
+  },
+  {
+   "id": "j:牛",
+   "ch": "牛",
+   "es": [
+    "vaca"
+   ],
+   "on": [
+    "ギュウ"
+   ],
+   "kun": [
+    "うし"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "牛",
+     "es": "la cabeza de una vaca con sus dos cuernos y el lomo"
+    }
+   ],
+   "mn": "Mirá los dos cuernos arriba y el lomo que baja: es una vaca de frente. El sonido ギュウ ya lo oíste en ぎゅうにゅう (leche) y ぎゅうどん.",
+   "words": [
+    "v:牛"
+   ],
+   "confuse": [
+    "j:午"
+   ]
+  },
+  {
+   "id": "j:肉",
+   "ch": "肉",
+   "es": [
+    "carne"
+   ],
+   "on": [
+    "ニク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "肉",
+     "es": "un trozo de carne con las vetas de grasa marcadas adentro"
+    }
+   ],
+   "mn": "Un corte de carne con las vetas dibujadas por dentro. Y la lectura ニク es justo la palabra にく de la parrilla.",
+   "words": [
+    "v:肉屋"
+   ],
+   "confuse": [
+    "j:内"
+   ]
+  },
+  {
+   "id": "j:屋",
+   "ch": "屋",
+   "es": [
+    "negocio",
+    "tienda"
+   ],
+   "on": [
+    "オク"
+   ],
+   "kun": [
+    "や"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "尸",
+     "es": "un techo que cubre desde arriba"
+    },
+    {
+     "p": "至",
+     "es": "llegar (adentro)"
+    }
+   ],
+   "mn": "Un techo (尸) bajo el que uno llega (至): el negocio de la esquina. や se pega al rubro: 肉屋, 本屋.",
+   "words": [
+    "v:肉屋",
+    "v:〜屋"
+   ],
+   "confuse": [
+    "j:室",
+    "j:昼"
+   ]
+  },
+  {
+   "id": "j:教",
+   "ch": "教",
+   "es": [
+    "enseñar",
+    "religión"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "おし"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "孝",
+     "es": "un chico (子) bajo un mayor (耂)"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    }
+   ],
+   "mn": "A la izquierda un chico al lado de un mayor; a la derecha una mano con una vara: el maestro que guía. En 教会 (iglesia) es el lugar donde se enseña la fe.",
+   "words": [
+    "v:教会"
+   ]
+  },
+  {
+   "id": "j:夕",
+   "ch": "夕",
+   "es": [
+    "tarde",
+    "atardecer"
+   ],
+   "on": [],
+   "kun": [
+    "ゆう"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "夕",
+     "es": "una luna creciente que recién asoma"
+    }
+   ],
+   "mn": "Una lunita creciente que recién sale al final del día: la tarde. Si la ponés dos veces, 多, tenés muchas lunas: muchas noches.",
+   "confuse": [
+    "j:多"
+   ],
+   "words": [
+    "v:夕飯"
+   ]
+  },
+  {
+   "id": "j:飯",
+   "ch": "飯",
+   "es": [
+    "comida",
+    "arroz cocido"
+   ],
+   "on": [
+    "ハン"
+   ],
+   "kun": [
+    "めし"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "飠",
+     "es": "comer (食 achicado, a la izquierda)"
+    },
+    {
+     "p": "反",
+     "es": "dar vuelta; aporta el sonido ハン"
+    }
+   ],
+   "mn": "La comida (飠) más 反, que da el sonido ハン: la comida de todos los días. 夕飯 es la comida que se sirve al caer la tarde.",
+   "confuse": [
+    "j:飲",
+    "j:板"
+   ],
+   "words": [
+    "v:夕飯"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:bakari",
+   "title": "ばかり — nada más que… (y 〜たばかり: recién)",
+   "pattern": "[sust] ばかり／[verbo て] ばかり いる／[verbo た] ばかり",
+   "explain": "ばかり dice \"no hay más que eso\" y casi siempre con un tonito de exageración: にくばかり 食べて いる es comer carne y nada más que carne. Con un verbo en て + いる, es no hacer otra cosa que eso (ひるねばかり して いる). Con un verbo en た, cambia de sentido: 着いた ばかり es \"recién llegué\". El error típico es usarlo como un simple \"solo\": para limitar sin carga se usa だけ.",
+   "contrast": "だけ limita en forma neutra (コーヒーだけ のんだ = tomé solo café); ばかり exagera o critica (コーヒーばかり のんでる = no hacés más que tomar café)."
+  },
+  {
+   "id": "g:te-iku-kuru",
+   "title": "〜ていく／〜てくる — cambios en el tiempo; ir y volver haciendo algo",
+   "pattern": "[verbo て] いきます／きます",
+   "explain": "Con て + くる contás un cambio que llega hasta ahora: さむく なって きた es \"se fue poniendo frío\". Con て + いく mirás hacia adelante: これから さむく なって いく es \"va a seguir poniéndose frío\". Y también sirven para ir o venir haciendo algo: 行って きた es \"fui y volví\". Los hispanohablantes tendemos a traducirlo palabra por palabra (\"ir\" y \"venir\") y se pierde el sentido de proceso.",
+   "contrast": "なる solo dice que algo cambió; 〜て くる／いく dice desde dónde lo mirás: el pasado hasta hoy (くる) o el futuro (いく)."
+  },
+  {
+   "id": "g:to-iu-noun",
+   "title": "〜という… — un… llamado",
+   "pattern": "[nombre] と いう [sust]",
+   "explain": "Cuando querés presentar algo que el otro quizás no conoce, ponés el nombre y después という y el sustantivo: マテという 飲み物 es \"una bebida que se llama mate\". El nombre va primero y という se queda pegado. El error típico es poner と 言います como si fuera \"dicen\": acá という no cuenta lo que alguien dijo, solo da el nombre.",
+   "contrast": "と 言う (u34) cita lo que alguien dice: \"ありがとう\" と 言いました. という + sustantivo solo etiqueta algo con su nombre."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u47-01",
+   "jp": "さいしょは分からないことばかりだったけど、もうすっかりなれたよ。",
+   "es": "Al principio no entendía más que cosas nuevas, pero ya me acostumbré del todo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "分からない",
+     "r": "わからない",
+     "v": "v:分かる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "ばかり",
+     "p": true,
+     "g": "g:bakari"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "すっかり",
+     "v": "v:すっかり"
+    },
+    {
+     "t": "なれた",
+     "v": "v:なれる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:bakari"
+   ]
+  },
+  {
+   "id": "s:u47-02",
+   "jp": "だんぼうをつけるよるがだんだんふえてきたよ。",
+   "es": "Cada vez hay más noches en que prendo la calefacción.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "だんぼう",
+     "v": "v:だんぼう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つける",
+     "v": "v:つける"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だんだん",
+     "v": "v:だんだん"
+    },
+    {
+     "t": "ふえて",
+     "v": "v:ふえる"
+    },
+    {
+     "t": "きた",
+     "v": "v:来る",
+     "g": "g:te-iku-kuru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iku-kuru"
+   ]
+  },
+  {
+   "id": "s:u47-03",
+   "jp": "六月からふゆだから、冬休みまでもっとさむくなっていくよ。",
+   "es": "Desde junio es invierno, así que hasta las vacaciones de invierno va a ir haciendo más frío.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "六月",
+     "r": "ろくがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ふゆ",
+     "v": "v:ふゆ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "冬休み",
+     "r": "ふゆやすみ",
+     "v": "v:冬休み"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "さむく",
+     "v": "v:さむい"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いく",
+     "v": "v:行く",
+     "g": "g:te-iku-kuru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iku-kuru"
+   ],
+   "build": {
+    "chunks": [
+     "六月からふゆだから",
+     "冬休みまで",
+     "もっと",
+     "さむくなっていくよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-04",
+   "jp": "ホストファミリーはほとんど毎日にくばかり食べているよ。",
+   "es": "La familia anfitriona, casi todos los días, no come más que carne.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ホストファミリー",
+     "v": "v:ホストファミリー"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ほとんど",
+     "v": "v:ほとんど"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "にく",
+     "v": "v:にく"
+    },
+    {
+     "t": "ばかり",
+     "p": true,
+     "g": "g:bakari"
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "v": "v:食べる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:bakari"
+   ],
+   "build": {
+    "chunks": [
+     "ホストファミリーは",
+     "ほとんど毎日",
+     "にくばかり",
+     "食べているよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-05",
+   "jp": "夕飯がよるの十時なのがここのしゅうかんなんだ。",
+   "es": "Que la cena sea a las diez de la noche es costumbre de acá.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "夕飯",
+     "r": "ゆうはん",
+     "v": "v:夕飯"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "十時",
+     "r": "じゅうじ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゅうかん",
+     "v": "v:しゅうかん"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u47-06",
+   "jp": "ぶんかがちがうから、めずらしいことばかりだよ。",
+   "es": "Como la cultura es distinta, no hay más que cosas poco comunes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ぶんか",
+     "v": "v:ぶんか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "めずらしい",
+     "v": "v:めずらしい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "ばかり",
+     "p": true,
+     "g": "g:bakari"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:bakari"
+   ]
+  },
+  {
+   "id": "s:u47-07",
+   "jp": "アサードというりょうりは、牛のにくをやいて食べるんだ。",
+   "es": "El plato que se llama «asado» consiste en asar carne de vaca y comerla.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アサード"
+    },
+    {
+     "t": "という",
+     "g": "g:to-iu-noun"
+    },
+    {
+     "t": "りょうり",
+     "v": "v:りょうり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "牛",
+     "r": "うし",
+     "v": "v:牛"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "にく",
+     "v": "v:にく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "やいて",
+     "v": "v:やく"
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-noun"
+   ],
+   "build": {
+    "chunks": [
+     "アサードというりょうりは",
+     "牛のにくを",
+     "やいて",
+     "食べるんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-08",
+   "jp": "まちのけしきはうつくしいし、にくをやくにおいもするよ。",
+   "es": "El paisaje de la ciudad es hermoso, y además hay olor a carne asada.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けしき",
+     "v": "v:けしき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "うつくしい",
+     "v": "v:うつくしい"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "にく",
+     "v": "v:にく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "やく",
+     "v": "v:やく"
+    },
+    {
+     "t": "におい",
+     "v": "v:におい"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "まちのけしきは",
+     "うつくしいし",
+     "にくをやくにおいも",
+     "するよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-09",
+   "jp": "ちかくに「ソル」という肉屋と、本屋があるよ。",
+   "es": "Cerca hay una carnicería que se llama «Sol», y también una librería.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "ソル"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "という",
+     "g": "g:to-iu-noun"
+    },
+    {
+     "t": "肉屋",
+     "r": "にくや",
+     "v": "v:肉屋"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "屋",
+     "r": "や",
+     "v": "v:〜屋"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-noun"
+   ]
+  },
+  {
+   "id": "s:u47-10",
+   "jp": "マテという飲み物は、一つのコップからみんなで飲むんだよ。",
+   "es": "La bebida llamada mate la tomamos entre todos del mismo vaso.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "マテ",
+     "v": "v:マテ"
+    },
+    {
+     "t": "という",
+     "g": "g:to-iu-noun"
+    },
+    {
+     "t": "飲み物",
+     "r": "のみもの",
+     "v": "v:飲み物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "コップ",
+     "v": "v:コップ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "飲む",
+     "r": "のむ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-noun"
+   ],
+   "build": {
+    "chunks": [
+     "マテという飲み物は",
+     "一つのコップから",
+     "みんなで",
+     "飲むんだよ"
+    ],
+    "alts": [
+     [
+      "マテという飲み物は",
+      "みんなで",
+      "一つのコップから",
+      "飲むんだよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u47-11",
+   "jp": "会うと、みんなキスであいさつするんだよ。",
+   "es": "Cuando nos encontramos, todos se saludan con un beso.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "会う",
+     "r": "あう",
+     "v": "v:会う"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "キス",
+     "v": "v:キス"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "会うと",
+     "みんな",
+     "キスで",
+     "あいさつするんだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-12",
+   "jp": "わたしが「チェ」ということばを言うと、みんなわらうんだ。",
+   "es": "Cuando digo la palabra «che», todos se ríen.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "チェ"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "という",
+     "g": "g:to-iu-noun"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "わらう",
+     "v": "v:わらう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-noun"
+   ],
+   "build": {
+    "chunks": [
+     "わたしが",
+     "チェということばを",
+     "言うと",
+     "みんな",
+     "わらうんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-13",
+   "jp": "日曜日にホストファミリーと教会へ行ってきたよ。",
+   "es": "El domingo fui a la iglesia con la familia anfitriona.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "v": "v:日曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ホストファミリー",
+     "v": "v:ホストファミリー"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "教会",
+     "r": "きょうかい",
+     "v": "v:教会"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "きた",
+     "v": "v:来る",
+     "g": "g:te-iku-kuru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iku-kuru"
+   ],
+   "build": {
+    "chunks": [
+     "日曜日に",
+     "ホストファミリーと",
+     "教会へ",
+     "行ってきたよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u47-14",
+   "jp": "休みはひるねばかりしているよ。",
+   "es": "En mis días libres no hago más que dormir la siesta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "休み",
+     "r": "やすみ",
+     "v": "v:休み"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ひるね",
+     "v": "v:ひるね"
+    },
+    {
+     "t": "ばかり",
+     "p": true,
+     "g": "g:bakari"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:bakari"
+   ]
+  },
+  {
+   "id": "s:u47-15",
+   "jp": "さびしくてなく日が、だんだんへってきたよ。",
+   "es": "Los días en que lloro de soledad son cada vez menos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "さびしくて",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "なく",
+     "v": "v:なく"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だんだん",
+     "v": "v:だんだん"
+    },
+    {
+     "t": "へって",
+     "v": "v:へる"
+    },
+    {
+     "t": "きた",
+     "v": "v:来る",
+     "g": "g:te-iku-kuru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-iku-kuru"
+   ]
+  },
+  {
+   "id": "s:u47-16",
+   "jp": "ときどきヨルマートのよるを思い出して、もどりたくなるよ。",
+   "es": "A veces me acuerdo de las noches de ヨルマート y me dan ganas de volver.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ときどき",
+     "v": "v:ときどき"
+    },
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出して",
+     "r": "おもいだして",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もどりたく",
+     "v": "v:もどる"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u47-17",
+   "jp": "それからね、ここですてきな人に会ったんだよ。",
+   "es": "Y además, acá conocí a una persona encantadora.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "それから",
+     "v": "v:それから"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "すてきな",
+     "v": "v:すてき"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会った",
+     "r": "あった",
+     "v": "v:会う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u47-18",
+   "jp": "パーティーではよるおそくまでさわいで、タンゴもおどるよ。",
+   "es": "En las fiestas hacemos bulla hasta tarde, y también se baila tango.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "パーティー",
+     "v": "v:パーティー"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "おそく",
+     "v": "v:おそい"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "さわいで",
+     "v": "v:さわぐ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タンゴ",
+     "v": "v:タンゴ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "おどる",
+     "v": "v:おどる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "パーティーでは",
+     "よるおそくまで",
+     "さわいで",
+     "タンゴも",
+     "おどるよ"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Carta desde Buenos Aires",
+  "lines": [
+   {
+    "narr": "Entre cliente y cliente abrís el mail de Yuki. Está escrito como ella te habla: sin vueltas, en casual. Lo vas leyendo en voz baja."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-01"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-03"
+   },
+   {
+    "narr": "La primera foto es una parrilla enorme, con humo y una mesa larga de gente."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-04"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-10"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-12"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-16"
+   },
+   {
+    "narr": "Hay una línea más, sola, al final de la pantalla."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u47-17"
+   },
+   {
+    "narr": "Levantás la vista: un cliente espera en la caja. Guardás el celular en el bolsillo, con una sonrisa."
+   }
+  ],
+  "recap": "La última noche antes del vuelo, Yuki vació la valija, dejó el abrigo y se llevó el diccionario viejo. Confesó que ya no le daba miedo hablar sino estar sola, y te pidió que le mandaras fotos del local.",
+  "hook": "Al final del mail, sola en la pantalla: «acá conocí a una persona encantadora». Ni un nombre, ni una foto. ¿Quién es la persona que Yuki conoció en Buenos Aires?",
+  "questions": [
+   {
+    "q": "¿Qué dice Yuki de la familia anfitriona?",
+    "options": [
+     "Que casi todos los días no come más que carne",
+     "Que cena a las seis de la tarde",
+     "Que no toma nada caliente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué es el mate, según Yuki?",
+    "options": [
+     "Un postre que se hornea",
+     "Una bebida que se toma entre todos del mismo vaso",
+     "Una forma de saludar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué pasa cuando Yuki dice «che»?",
+    "options": [
+     "Se ríen todos",
+     "Se enojan",
+     "Nadie la entiende"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pasa a Yuki a veces, según el final del mail?",
+    "options": [
+     "Quiere quedarse para siempre",
+     "Se acuerda del local y quiere volver",
+     "Se olvidó del japonés"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

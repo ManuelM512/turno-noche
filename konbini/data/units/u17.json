@@ -1,0 +1,1192 @@
+{
+ "id": "u17",
+ "n": 17,
+ "level": "N5",
+ "title": "El último tren",
+ "theme": "La hora; verbos en 〜ます; に (tiempo) y へ (destino)",
+ "character": "c:tanaka",
+ "intro": "Son las 0:40 y Tanaka-san entra jadeando: perdió el último tren otra vez. Mira el reloj del local como si fuera un enemigo.",
+ "vocab": [
+  {
+   "id": "v:〜時",
+   "jp": "〜時",
+   "kana": "じ",
+   "es": [
+    "(hora del reloj)"
+   ],
+   "pos": "ctr",
+   "note": "よじ, しちじ, くじ"
+  },
+  {
+   "id": "v:〜分",
+   "jp": "〜分",
+   "kana": "ふん",
+   "es": [
+    "minuto"
+   ],
+   "pos": "ctr",
+   "note": "ぷん tras 1, 3, 4, 6, 8, 10: いっぷん, さんぷん, よんぷん"
+  },
+  {
+   "id": "v:半",
+   "jp": "半",
+   "kana": "はん",
+   "es": [
+    "media (hora)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:今",
+   "jp": "今",
+   "kana": "いま",
+   "es": [
+    "ahora"
+   ],
+   "pos": "n",
+   "note": "sin に: 今 〜です, nunca 今に"
+  },
+  {
+   "id": "v:何時",
+   "jp": "何時",
+   "kana": "なんじ",
+   "es": [
+    "¿qué hora?"
+   ],
+   "pos": "n",
+   "note": "なんじ: ¿qué hora?"
+  },
+  {
+   "id": "v:行く",
+   "jp": "行く",
+   "kana": "いく",
+   "es": [
+    "ir"
+   ],
+   "pos": "v5",
+   "note": "forma て irregular: いって"
+  },
+  {
+   "id": "v:来る",
+   "jp": "来る",
+   "kana": "くる",
+   "es": [
+    "venir"
+   ],
+   "pos": "vk",
+   "note": "irregular: きます, こない; se escribe 来ます"
+  },
+  {
+   "id": "v:かえる",
+   "jp": "かえる",
+   "kana": "かえる",
+   "es": [
+    "volver (a casa)"
+   ],
+   "pos": "v5",
+   "note": "godan aunque termine en -eru: かえります"
+  },
+  {
+   "id": "v:おきる",
+   "jp": "おきる",
+   "kana": "おきる",
+   "es": [
+    "levantarse",
+    "despertarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ねる",
+   "jp": "ねる",
+   "kana": "ねる",
+   "es": [
+    "acostarse",
+    "dormir"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:はたらく",
+   "jp": "はたらく",
+   "kana": "はたらく",
+   "es": [
+    "trabajar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:いそぐ",
+   "jp": "いそぐ",
+   "kana": "いそぐ",
+   "es": [
+    "apurarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:おくれる",
+   "jp": "おくれる",
+   "kana": "おくれる",
+   "es": [
+    "llegar tarde",
+    "atrasarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:うち",
+   "jp": "うち",
+   "kana": "うち",
+   "es": [
+    "casa",
+    "hogar"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひる",
+   "jp": "ひる",
+   "kana": "ひる",
+   "es": [
+    "de día (horas de luz)",
+    "mediodía"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いつ",
+   "jp": "いつ",
+   "kana": "いつ",
+   "es": [
+    "¿cuándo?"
+   ],
+   "pos": "pn",
+   "note": "sin に: いつ 行きますか"
+  },
+  {
+   "id": "v:だいじょうぶ",
+   "jp": "だいじょうぶ",
+   "kana": "だいじょうぶ",
+   "es": [
+    "bien",
+    "no hay problema"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:たいへん",
+   "jp": "たいへん",
+   "kana": "たいへん",
+   "es": [
+    "pesado, duro",
+    "terrible",
+    "¡qué lío!"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:しゅうでん",
+   "jp": "しゅうでん",
+   "kana": "しゅうでん",
+   "es": [
+    "último tren"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:行ってきます",
+   "jp": "行ってきます",
+   "kana": "いってきます",
+   "es": [
+    "me voy (y vuelvo)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:行ってらっしゃい",
+   "jp": "行ってらっしゃい",
+   "kana": "いってらっしゃい",
+   "es": [
+    "que te vaya bien (al que sale)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:ただいま",
+   "jp": "ただいま",
+   "kana": "ただいま",
+   "es": [
+    "ya llegué"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:おかえりなさい",
+   "jp": "おかえりなさい",
+   "kana": "おかえりなさい",
+   "es": [
+    "bienvenido (a casa)"
+   ],
+   "pos": "exp"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:時",
+   "ch": "時",
+   "es": [
+    "hora",
+    "tiempo"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "とき"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "寺",
+     "es": "templo"
+    }
+   ],
+   "mn": "El sol (日) junto a un templo (寺): imaginá la campana del templo que suena a cada hora, siguiendo al sol. 時 es \"hora\" y se lee じ: 三時, 九時.",
+   "words": [
+    "v:〜時",
+    "v:何時"
+   ]
+  },
+  {
+   "id": "j:分",
+   "ch": "分",
+   "es": [
+    "minuto",
+    "dividir"
+   ],
+   "on": [
+    "フン",
+    "ブン"
+   ],
+   "kun": [
+    "わ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "八",
+     "es": "ocho, dos rayas que se separan"
+    },
+    {
+     "p": "刀",
+     "es": "cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刀) con dos rayas (八) que se abren: corta algo en partes. Cada hora se parte en minutos, 分: ごふん, じゅっぷん.",
+   "words": [
+    "v:〜分"
+   ]
+  },
+  {
+   "id": "j:半",
+   "ch": "半",
+   "es": [
+    "mitad",
+    "media"
+   ],
+   "on": [
+    "ハン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "半",
+     "es": "dos rayitas arriba, dos rayas y una raya larga que lo parte por el medio"
+    }
+   ],
+   "mn": "Una raya larga que baja justo por el medio y parte todo en dos lados iguales, con dos rayitas que se separan arriba: la mitad. 半 se lee はん: 三時半 son las tres y media.",
+   "words": [
+    "v:半"
+   ]
+  },
+  {
+   "id": "j:今",
+   "ch": "今",
+   "es": [
+    "ahora"
+   ],
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "いま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "今",
+     "es": "un techito (人) con una rayita y un gancho debajo"
+    }
+   ],
+   "mn": "Algo guardado bajo un techito, con un gancho bien agarrado: este instante que no querés soltar, el ahora. Se lee いま.",
+   "words": [
+    "v:今"
+   ]
+  },
+  {
+   "id": "j:行",
+   "ch": "行",
+   "es": [
+    "ir"
+   ],
+   "on": [
+    "コウ",
+    "ギョウ"
+   ],
+   "kun": [
+    "い"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "paso corto, la mitad izquierda de una calle"
+    },
+    {
+     "p": "亍",
+     "es": "paso corto, la mitad derecha"
+    }
+   ],
+   "mn": "Un cruce de calles visto desde arriba, con una mitad a cada lado: por una calle así se va. 行 es \"ir\" y se lee い en 行く.",
+   "words": [
+    "v:行く",
+    "v:行ってきます",
+    "v:行ってらっしゃい"
+   ]
+  },
+  {
+   "id": "j:来",
+   "ch": "来",
+   "es": [
+    "venir"
+   ],
+   "on": [
+    "ライ"
+   ],
+   "kun": [
+    "き",
+    "く",
+    "こ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "来",
+     "es": "una espiga de trigo que se acerca con el viento"
+    }
+   ],
+   "mn": "Una espiga de trigo que el viento trae hacia vos: algo que viene. 来 es \"venir\" y se lee き en 来ます, く en 来る.",
+   "words": [
+    "v:来る"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:time-telling",
+   "title": "〜時〜分・半 — decir la hora",
+   "pattern": "[número]時[número]分 です",
+   "explain": "Para la hora ponés el número y 時; para los minutos, número y 分, y para \"y media\", 半. Todo se cierra con です: 三時十分です. Ojo con los sonidos: 四時 es よじ, 七時 es しちじ, 九時 es くじ, y los minutos cambian a ぷん después de 一, 三, 四, 六, 八 y 十: いっぷん, さんぷん, よんぷん. Para preguntar: 何時ですか.",
+   "contrast": "時 es la hora del reloj (三時) y 分 los minutos. No lo confundas con 〜時間, que mide cuánto dura algo, y que todavía no aprendiste."
+  },
+  {
+   "id": "g:masu-form",
+   "title": "〜ます／〜ません — verbo cortés (presente y futuro)",
+   "pattern": "[verbo]ます／ません",
+   "explain": "Con ます el verbo queda cortés, y sirve tanto para lo que hacés siempre como para lo que vas a hacer: 行きます es \"voy\" o \"iré\". Para negar, cambiás ます por ません: 行きません. Los verbos van al final de la oración, siempre. Ojo con かえる: parece de los que cambian la -る, pero no, es かえります.",
+   "contrast": "行きます no distingue \"voy\" de \"iré\": el momento lo dice una palabra de tiempo, no el verbo. Y ません es la negación del verbo, mientras que じゃありません niega a です."
+  },
+  {
+   "id": "g:ni-time",
+   "title": "に — momento puntual",
+   "pattern": "[hora] に [verbo]",
+   "explain": "Cuando decís a qué hora pasa algo, ponés に detrás de la hora: 六時におきます. El error típico es poner に con todo lo que suena a tiempo. Con palabras como 今 (ahora) no va, no se dice 今に.",
+   "contrast": "に marca una hora concreta (七時に, 九時半に). Si la palabra no es una hora puntual, como 今, あさ o よる, se dice sin に."
+  },
+  {
+   "id": "g:he-destination",
+   "title": "へ／に — destino del movimiento",
+   "pattern": "[lugar] へ 行きます",
+   "explain": "Con verbos de ir, venir y volver, el lugar de llegada lleva へ: うちへかえります. Se escribe へ pero se lee \"e\". El error típico es leerlo \"he\", o querer traducirlo como \"a\" para todo. También podés decir に: うちにかえります suena igual de natural.",
+   "contrast": "へ y に son casi intercambiables para el destino. Pero に también marca la hora, y へ nunca: no se dice 九時へ."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u17-01",
+   "jp": "たいへんです！",
+   "es": "¡Qué lío!",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "たいへん",
+     "v": "v:たいへん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u17-02",
+   "jp": "だいじょうぶですか。",
+   "es": "¿Está bien?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u17-03",
+   "jp": "あのうちはとおいです。",
+   "es": "Esa casa queda lejos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "とおい",
+     "v": "v:とおい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u17-04",
+   "jp": "いつ行きますか。",
+   "es": "¿Cuándo va a ir?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いつ",
+     "v": "v:いつ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-form"
+   ]
+  },
+  {
+   "id": "s:u17-05",
+   "jp": "今何時ですか。",
+   "es": "¿Qué hora es ahora?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "v": "v:何時",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:time-telling"
+   ]
+  },
+  {
+   "id": "s:u17-06",
+   "jp": "今十二時四十分です。",
+   "es": "Ahora son las doce y cuarenta.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "四",
+     "r": "よん",
+     "v": "v:四"
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:time-telling"
+   ]
+  },
+  {
+   "id": "s:u17-07",
+   "jp": "六時におきます。",
+   "es": "Me levanto a las seis.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "おきます",
+     "v": "v:おきる",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-time",
+    "g:masu-form"
+   ]
+  },
+  {
+   "id": "s:u17-08",
+   "jp": "一時半にうちへかえります。",
+   "es": "A la una y media vuelvo a casa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "半",
+     "r": "はん",
+     "v": "v:半",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "かえります",
+     "v": "v:かえる",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:time-telling",
+    "g:ni-time",
+    "g:he-destination",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "一時半に",
+     "うちへ",
+     "かえります"
+    ],
+    "alts": [
+     [
+      "うちへ",
+      "一時半に",
+      "かえります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u17-09",
+   "jp": "どこへ行きますか。",
+   "es": "¿Adónde vas?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:he-destination",
+    "g:masu-form"
+   ]
+  },
+  {
+   "id": "s:u17-10",
+   "jp": "ゆきさんは九時半にここへ来ます。",
+   "es": "Yuki viene acá a las nueve y media.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "九",
+     "r": "く",
+     "v": "v:九"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "半",
+     "r": "はん",
+     "v": "v:半",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:time-telling",
+    "g:ni-time",
+    "g:he-destination",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさんは",
+     "九時半に",
+     "ここへ",
+     "来ます"
+    ],
+    "alts": [
+     [
+      "ゆきさんは",
+      "ここへ",
+      "九時半に",
+      "来ます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u17-11",
+   "jp": "わたしは十時にここへ来ます。",
+   "es": "Yo llego acá a las diez.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-time"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-time",
+    "g:he-destination",
+    "g:masu-form"
+   ],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "十時に",
+     "ここへ",
+     "来ます"
+    ],
+    "alts": [
+     [
+      "わたしは",
+      "ここへ",
+      "十時に",
+      "来ます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u17-12",
+   "jp": "ひるはねます。",
+   "es": "De día duermo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ひる",
+     "v": "v:ひる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ねます",
+     "v": "v:ねる",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-form"
+   ]
+  },
+  {
+   "id": "s:u17-13",
+   "jp": "しゅうでんは十二時十五分です。",
+   "es": "El último tren sale a las doce y cuarto.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゅうでん",
+     "v": "v:しゅうでん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "分",
+     "r": "ふん",
+     "v": "v:〜分",
+     "g": "g:time-telling"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:time-telling"
+   ]
+  },
+  {
+   "id": "s:u17-14",
+   "jp": "いそぎません。",
+   "es": "No me apuro.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いそぎません",
+     "v": "v:いそぐ",
+     "g": "g:masu-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-form"
+   ]
+  },
+  {
+   "id": "s:u17-15",
+   "jp": "ちょっとこうえんへ行ってきます。",
+   "es": "Voy un ratito al parque (y vuelvo).",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "こうえん",
+     "v": "v:こうえん"
+    },
+    {
+     "t": "へ",
+     "p": true,
+     "g": "g:he-destination"
+    },
+    {
+     "t": "行ってきます",
+     "r": "いってきます",
+     "v": "v:行ってきます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:he-destination"
+   ],
+   "build": {
+    "chunks": [
+     "ちょっと",
+     "こうえんへ",
+     "行ってきます"
+    ],
+    "alts": [
+     [
+      "こうえんへ",
+      "ちょっと",
+      "行ってきます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u17-16",
+   "jp": "行ってらっしゃい。",
+   "es": "Que te vaya bien.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "行ってらっしゃい",
+     "r": "いってらっしゃい",
+     "v": "v:行ってらっしゃい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u17-17",
+   "jp": "ただいま。",
+   "es": "Ya llegué.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ただいま",
+     "v": "v:ただいま"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u17-18",
+   "jp": "おかえりなさい。",
+   "es": "Bienvenida de vuelta.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おかえりなさい",
+     "v": "v:おかえりなさい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Esperando el taxi",
+  "lines": [
+   {
+    "narr": "Son las 0:40. Tanaka-san entra jadeando, con la corbata torcida: el último tren ya salió. Otra vez."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u17-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u17-02"
+   },
+   {
+    "narr": "Tanaka-san llama un taxi y, mientras espera, abre en el celular la foto de una casa con jardín. Es la de Mika, su hija."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u17-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u17-04"
+   },
+   {
+    "narr": "Tanaka-san no contesta. Hace mucho que no va. Mira el reloj de la pared como si fuera un enemigo y hace la cuenta de las horas de sueño que le quedan."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u17-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u17-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u17-07"
+   }
+  ],
+  "recap": "Tanaka-san buscaba entradas para el recital de un grupo que le gusta a su hija, pero la fecha caía un día de semana.",
+  "hook": "¿Por qué no va a ver a Mika, si se nota que la extraña?",
+  "questions": [
+   {
+    "q": "¿Qué dice Tanaka-san de la casa de la foto?",
+    "options": [
+     "Que está cerca",
+     "Que queda lejos",
+     "Que es muy linda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué hora es según el jugador?",
+    "options": [
+     "Las doce y cuarenta",
+     "Las seis y cuarenta",
+     "La una y media"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿A qué hora se levanta Tanaka-san?",
+    "options": [
+     "A las siete",
+     "A las cinco",
+     "A las seis"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

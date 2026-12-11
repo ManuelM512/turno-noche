@@ -1,0 +1,2075 @@
+{
+ "units": [
+  {
+   "id": "u01",
+   "n": 1,
+   "level": "kana",
+   "title": "La primera noche",
+   "theme": "Hiragana あいうえお + か・こ",
+   "character": "c:tencho",
+   "intro": "Son las diez de la noche y el encargado Mori te da el delantal de ヨルマート. Antes de tocar la caja, te muestra las primeras letras de los carteles.",
+   "kana": [
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お",
+    "か",
+    "こ"
+   ],
+   "vocab": [
+    {
+     "jp": "かお",
+     "kana": "かお",
+     "es": [
+      "cara"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "あかい",
+     "kana": "あかい",
+     "es": [
+      "rojo"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "あおい",
+     "kana": "あおい",
+     "es": [
+      "azul"
+     ],
+     "pos": "adj-i",
+     "note": "también \"verde\" en semáforos y hojas"
+    },
+    {
+     "jp": "いい",
+     "kana": "いい",
+     "es": [
+      "bueno",
+      "bien"
+     ],
+     "pos": "adj-i",
+     "note": "irregular: いくない no existe → よくない"
+    },
+    {
+     "jp": "いいえ",
+     "kana": "いいえ",
+     "es": [
+      "no"
+     ],
+     "pos": "int"
+    },
+    {
+     "jp": "ここ",
+     "kana": "ここ",
+     "es": [
+      "acá",
+      "aquí"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "いか",
+     "kana": "いか",
+     "es": [
+      "calamar"
+     ],
+     "pos": "n",
+     "note": "snack seco muy vendido en konbini"
+    },
+    {
+     "jp": "こえ",
+     "kana": "こえ",
+     "es": [
+      "voz"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El cuaderno del turno",
+    "beat": "Mori te entrega un cuaderno de turno viejo y gastado; en la primera página hay una letra que no es la suya.",
+    "hook": "¿De quién es esa letra prolija en la primera página?"
+   },
+   "author_notes": "Escena mínima: Mori señala carteles (あかい, あおい) y dice ここ. Contrastar あ/お (el trazo final de あ cruza; お tiene un punto aparte) y い/こ (vertical vs horizontal). Para el hispanohablante: las vocales japonesas son casi las del español, pero う no se redondea tanto. いい es irregular: avisarlo ya, aunque la negación llegue en N5."
+  },
+  {
+   "id": "u02",
+   "n": 2,
+   "level": "kana",
+   "title": "Salmón para la abuela",
+   "theme": "Hiragana き く け さ し す せ そ",
+   "character": "c:sato",
+   "intro": "Entra la señora Satō con su bolsa de tela y va directo a las onigiri. Te pregunta, despacito, si queda de salmón.",
+   "kana": [
+    "き",
+    "く",
+    "け",
+    "さ",
+    "し",
+    "す",
+    "せ",
+    "そ"
+   ],
+   "vocab": [
+    {
+     "jp": "すし",
+     "kana": "すし",
+     "es": [
+      "sushi"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "さけ",
+     "kana": "さけ",
+     "es": [
+      "salmón"
+     ],
+     "pos": "n",
+     "note": "también \"sake/alcohol\" (おさけ); acá, el relleno de onigiri"
+    },
+    {
+     "jp": "かさ",
+     "kana": "かさ",
+     "es": [
+      "paraguas"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "いす",
+     "kana": "いす",
+     "es": [
+      "silla"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "すき",
+     "kana": "すき",
+     "es": [
+      "me gusta",
+      "gustar"
+     ],
+     "pos": "adj-na",
+     "note": "en japonés es adjetivo: すきです = me gusta"
+    },
+    {
+     "jp": "そこ",
+     "kana": "そこ",
+     "es": [
+      "ahí"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "おかし",
+     "kana": "おかし",
+     "es": [
+      "golosinas",
+      "dulces"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "おいしい",
+     "kana": "おいしい",
+     "es": [
+      "rico",
+      "sabroso"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "しお",
+     "kana": "しお",
+     "es": [
+      "sal"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "すいか",
+     "kana": "すいか",
+     "es": [
+      "sandía"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "あさ",
+     "kana": "あさ",
+     "es": [
+      "mañana (temprano)"
+     ],
+     "pos": "n",
+     "note": "la mañana del día, no \"mañana\" = día siguiente"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La carta que no llega",
+    "beat": "Satō-san compra siempre una onigiri de salmón aunque dice que a ella no le gusta tanto.",
+    "hook": "¿Para quién compra el salmón, si ella no lo come?"
+   },
+   "author_notes": "Confusables: さ/き (き tiene dos trazos horizontales), し/つ (つ llega en la unidad 3: anticipar), す/む más adelante. あさ ≠ \"mañana (el día siguiente)\": error clásico del hispanohablante. すき es adjetivo な, no verbo; no forzar gramática todavía, basta すき como palabra suelta."
+  },
+  {
+   "id": "u03",
+   "n": 3,
+   "level": "kana",
+   "title": "Tanaka llega corriendo",
+   "theme": "Hiragana た ち つ て と な に",
+   "character": "c:tanaka",
+   "intro": "Tanaka-san entra a las apuradas, con la corbata floja y la frente transpirada. Mira el reloj de la pared y suspira.",
+   "kana": [
+    "た",
+    "ち",
+    "つ",
+    "て",
+    "と",
+    "な",
+    "に"
+   ],
+   "vocab": [
+    {
+     "jp": "あなた",
+     "kana": "あなた",
+     "es": [
+      "vos",
+      "usted",
+      "tú"
+     ],
+     "pos": "pn",
+     "note": "se usa poco: mejor el nombre de la persona"
+    },
+    {
+     "jp": "くつ",
+     "kana": "くつ",
+     "es": [
+      "zapatos"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "あつい",
+     "kana": "あつい",
+     "es": [
+      "caluroso",
+      "caliente"
+     ],
+     "pos": "adj-i",
+     "note": "暑い (clima) y 熱い (cosas) suenan igual"
+    },
+    {
+     "jp": "おなか",
+     "kana": "おなか",
+     "es": [
+      "panza",
+      "estómago"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "いくつ",
+     "kana": "いくつ",
+     "es": [
+      "¿cuántos?"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "つくえ",
+     "kana": "つくえ",
+     "es": [
+      "escritorio"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "たこ",
+     "kana": "たこ",
+     "es": [
+      "pulpo"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "こたえ",
+     "kana": "こたえ",
+     "es": [
+      "respuesta"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ちかい",
+     "kana": "ちかい",
+     "es": [
+      "cerca",
+      "cercano"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "とけい",
+     "kana": "とけい",
+     "es": [
+      "reloj"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "にく",
+     "kana": "にく",
+     "es": [
+      "carne"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El regalo de Mika",
+    "beat": "Tanaka se detiene un segundo frente a una vitrina con hebillas para el pelo, de colores, y sigue de largo.",
+    "hook": "¿Para quién miraba esas hebillas un oficinista apurado?"
+   },
+   "author_notes": "Contrastar た/な (な lleva el lazo abajo), ち/さ (espejo), つ/し (curva hacia arriba vs abajo) y て/と. La ち se pronuncia \"chi\" y la つ \"tsu\", sonido que no existe en español: insistir en que no es \"tu\". あなた suena descortés con desconocidos: nota cultural."
+  },
+  {
+   "id": "u04",
+   "n": 4,
+   "level": "kana",
+   "title": "El gato del callejón",
+   "theme": "Hiragana ぬ ね の は ひ ふ へ ほ",
+   "character": "c:ken",
+   "intro": "Ken, un nene de diez años con la mochila del colegio, pega la cara al vidrio. Del otro lado, en el callejón, maúlla un gato flaco.",
+   "kana": [
+    "ぬ",
+    "ね",
+    "の",
+    "は",
+    "ひ",
+    "ふ",
+    "へ",
+    "ほ"
+   ],
+   "vocab": [
+    {
+     "jp": "はい",
+     "kana": "はい",
+     "es": [
+      "sí"
+     ],
+     "pos": "int"
+    },
+    {
+     "jp": "ねこ",
+     "kana": "ねこ",
+     "es": [
+      "gato"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "いぬ",
+     "kana": "いぬ",
+     "es": [
+      "perro"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "さいふ",
+     "kana": "さいふ",
+     "es": [
+      "billetera"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "はこ",
+     "kana": "はこ",
+     "es": [
+      "caja"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ふね",
+     "kana": "ふね",
+     "es": [
+      "barco"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ほし",
+     "kana": "ほし",
+     "es": [
+      "estrella"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "この",
+     "kana": "この",
+     "es": [
+      "este",
+      "esta (+ sustantivo)"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "その",
+     "kana": "その",
+     "es": [
+      "ese",
+      "esa (+ sustantivo)"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "あの",
+     "kana": "あの",
+     "es": [
+      "aquel",
+      "aquella (+ sustantivo)"
+     ],
+     "pos": "pn",
+     "note": "あのう (pausa) es otra palabra"
+    },
+    {
+     "jp": "おはし",
+     "kana": "おはし",
+     "es": [
+      "palitos (para comer)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ふく",
+     "kana": "ふく",
+     "es": [
+      "ropa"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La alcancía de Ken",
+    "beat": "Ken mira al gato del callejón, abre su billetera, cuenta algo y la vuelve a guardar sin comprar nada.",
+    "hook": "¿Por qué Ken junta monedas en vez de gastarlas en golosinas?"
+   },
+   "author_notes": "Contrastar ぬ/め (め llega en la unidad 5) y は/ほ (ほ tiene el trazo extra arriba). ふ se dice entre \"fu\" y \"ju\" suave, con los labios apenas juntos. この/その/あの van siempre pegados a un sustantivo; esto se formaliza en N5 (g:kosoado-kono): aquí solo como palabras."
+  },
+  {
+   "id": "u05",
+   "n": 5,
+   "level": "kana",
+   "title": "Noche de frío",
+   "theme": "Hiragana ま み む め も や ゆ よ",
+   "character": "c:yuki",
+   "intro": "Pasada la medianoche entra Yuki, estudiante universitaria, con bufanda hasta la nariz y un libro bajo el brazo. Se frota las manos junto a la caja.",
+   "kana": [
+    "ま",
+    "み",
+    "む",
+    "め",
+    "も",
+    "や",
+    "ゆ",
+    "よ"
+   ],
+   "vocab": [
+    {
+     "jp": "もしもし",
+     "kana": "もしもし",
+     "es": [
+      "hola (al teléfono)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "あまい",
+     "kana": "あまい",
+     "es": [
+      "dulce"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "さむい",
+     "kana": "さむい",
+     "es": [
+      "frío (clima)",
+      "hace frío"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "やさい",
+     "kana": "やさい",
+     "es": [
+      "verdura"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "さしみ",
+     "kana": "さしみ",
+     "es": [
+      "sashimi"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "もも",
+     "kana": "もも",
+     "es": [
+      "durazno"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ゆめ",
+     "kana": "ゆめ",
+     "es": [
+      "sueño (al dormir)",
+      "sueño (meta)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "むし",
+     "kana": "むし",
+     "es": [
+      "bicho",
+      "insecto"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "おはよう",
+     "kana": "おはよう",
+     "es": [
+      "buen día (informal)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "まめ",
+     "kana": "まめ",
+     "es": [
+      "poroto",
+      "legumbre"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "もち",
+     "kana": "もち",
+     "es": [
+      "mochi (pastel de arroz)"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El examen de Yuki",
+    "beat": "Yuki compra un mochi dulce \"para aguantar despierta\" y deja sobre el mostrador un libro con palabras en español.",
+    "hook": "¿Por qué una estudiante japonesa estudia español a la una de la mañana?"
+   },
+   "author_notes": "Contrastar ま/も (も no tiene el trazo vertical que sobresale arriba), め/ぬ (ぬ termina en rulo), ゆ/よ. おはよう es informal: entre compañeros de trabajo de noche se usa igual al empezar el turno. さむい es frío del clima; el frío de las cosas (つめたい) llega en N5."
+  },
+  {
+   "id": "u06",
+   "n": 6,
+   "level": "kana",
+   "title": "Cierre de caja",
+   "theme": "Hiragana ら り る れ ろ わ を ん",
+   "character": "c:tencho",
+   "intro": "A las cuatro de la madrugada Mori cuenta la caja en voz baja. Te enseña a despedir a los clientes y a señalar las cosas del local.",
+   "kana": [
+    "ら",
+    "り",
+    "る",
+    "れ",
+    "ろ",
+    "わ",
+    "を",
+    "ん"
+   ],
+   "vocab": [
+    {
+     "jp": "これ",
+     "kana": "これ",
+     "es": [
+      "esto"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "それ",
+     "kana": "それ",
+     "es": [
+      "eso"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "あれ",
+     "kana": "あれ",
+     "es": [
+      "aquello"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "わたし",
+     "kana": "わたし",
+     "es": [
+      "yo"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "きれい",
+     "kana": "きれい",
+     "es": [
+      "lindo",
+      "limpio"
+     ],
+     "pos": "adj-na",
+     "note": "termina en い pero es adjetivo な"
+    },
+    {
+     "jp": "おもしろい",
+     "kana": "おもしろい",
+     "es": [
+      "divertido",
+      "interesante"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "わるい",
+     "kana": "わるい",
+     "es": [
+      "malo"
+     ],
+     "pos": "adj-i"
+    },
+    {
+     "jp": "みかん",
+     "kana": "みかん",
+     "es": [
+      "mandarina"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "すみません",
+     "kana": "すみません",
+     "es": [
+      "disculpe",
+      "perdón",
+      "gracias (por la molestia)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "こんにちは",
+     "kana": "こんにちは",
+     "es": [
+      "hola",
+      "buenas tardes"
+     ],
+     "pos": "exp",
+     "note": "la は se lee \"wa\""
+    },
+    {
+     "jp": "おやすみなさい",
+     "kana": "おやすみなさい",
+     "es": [
+      "buenas noches (al irse a dormir)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "さようなら",
+     "kana": "さようなら",
+     "es": [
+      "adiós"
+     ],
+     "pos": "exp",
+     "note": "tiene tono de despedida larga; en el local casi no se usa"
+    },
+    {
+     "jp": "いくら",
+     "kana": "いくら",
+     "es": [
+      "¿cuánto (cuesta)?"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El cuaderno del turno",
+    "beat": "Al cerrar la caja, Mori se queda mirando una foto vieja pegada detrás de la puerta del depósito: una casa de té con un cartel de madera.",
+    "hook": "¿Qué tiene que ver esa casa de té con ヨルマート?"
+   },
+   "author_notes": "Contrastar ね/れ/わ (mismo trazo izquierdo, distinto final), る/ろ (る termina en rulo), り/い. を se enseña como carácter pero no tiene palabra propia: es la partícula de objeto (g:wo-object en N5); explicar que suena \"o\". こんにちは: la は final se lee \"wa\" (es partícula fosilizada). きれい es trampa clásica: parece adjetivo い y no lo es."
+  },
+  {
+   "id": "u07",
+   "n": 7,
+   "level": "kana",
+   "title": "Gracias, abuela",
+   "theme": "Dakuten: が ぎ ぐ げ ご ざ じ ず ぜ ぞ",
+   "character": "c:sato",
+   "intro": "Satō-san vuelve con un paraguas mojado y te regala una mandarina por haberla ayudado ayer. Te enseña a agradecer como corresponde.",
+   "kana": [
+    "が",
+    "ぎ",
+    "ぐ",
+    "げ",
+    "ご",
+    "ざ",
+    "じ",
+    "ず",
+    "ぜ",
+    "ぞ"
+   ],
+   "vocab": [
+    {
+     "jp": "ありがとう",
+     "kana": "ありがとう",
+     "es": [
+      "gracias (informal)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "ありがとうございます",
+     "kana": "ありがとうございます",
+     "es": [
+      "muchas gracias (cortés)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "おはようございます",
+     "kana": "おはようございます",
+     "es": [
+      "buen día (cortés)",
+      "hola (al empezar el turno)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "おねがいします",
+     "kana": "おねがいします",
+     "es": [
+      "por favor (al pedir algo)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "よろしくおねがいします",
+     "kana": "よろしくおねがいします",
+     "es": [
+      "encantado/a",
+      "cuento con usted"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "はじめまして",
+     "kana": "はじめまして",
+     "es": [
+      "mucho gusto (al conocerse)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "りんご",
+     "kana": "りんご",
+     "es": [
+      "manzana"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "おにぎり",
+     "kana": "おにぎり",
+     "es": [
+      "onigiri (bola de arroz)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "かぎ",
+     "kana": "かぎ",
+     "es": [
+      "llave"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "かぜ",
+     "kana": "かぜ",
+     "es": [
+      "viento"
+     ],
+     "pos": "n",
+     "note": "\"resfrío\" (風邪) se lee igual: かぜをひく llega en N5"
+    },
+    {
+     "jp": "ちず",
+     "kana": "ちず",
+     "es": [
+      "mapa"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "かぞく",
+     "kana": "かぞく",
+     "es": [
+      "familia"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ごはん",
+     "kana": "ごはん",
+     "es": [
+      "comida",
+      "arroz cocido"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "すずしい",
+     "kana": "すずしい",
+     "es": [
+      "fresco (agradable)"
+     ],
+     "pos": "adj-i"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La carta que no llega",
+    "beat": "Satō-san cuenta que su familia vive lejos y pregunta, como al pasar, si el correo deja cartas en el local.",
+    "hook": "¿Qué carta espera Satō-san con tanta paciencia?"
+   },
+   "author_notes": "Dakuten: las dos comillas convierten k→g, s→z, (sh→j). じ y ず son los sonidos más usados de su fila. Insistir en que おはようございます se usa al empezar cualquier turno, aunque sea de noche (costumbre laboral). よろしくおねがいします no tiene traducción directa: explicar la idea de \"cuento con usted\"."
+  },
+  {
+   "id": "u08",
+   "n": 8,
+   "level": "kana",
+   "title": "¡Itadakimasu!",
+   "theme": "Dakuten y handakuten: だ ぢ づ で ど ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ",
+   "character": "c:ken",
+   "intro": "Ken come su bentō en la mesita del local, porque en su casa no hay nadie hasta tarde. Antes de comer junta las manos.",
+   "kana": [
+    "だ",
+    "ぢ",
+    "づ",
+    "で",
+    "ど",
+    "ば",
+    "び",
+    "ぶ",
+    "べ",
+    "ぼ",
+    "ぱ",
+    "ぴ",
+    "ぷ",
+    "ぺ",
+    "ぽ"
+   ],
+   "vocab": [
+    {
+     "jp": "どこ",
+     "kana": "どこ",
+     "es": [
+      "¿dónde?"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "どれ",
+     "kana": "どれ",
+     "es": [
+      "¿cuál? (entre varios)"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "だれ",
+     "kana": "だれ",
+     "es": [
+      "¿quién?"
+     ],
+     "pos": "pn"
+    },
+    {
+     "jp": "どうぞ",
+     "kana": "どうぞ",
+     "es": [
+      "adelante",
+      "sírvase",
+      "por favor (al ofrecer)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "どうも",
+     "kana": "どうも",
+     "es": [
+      "gracias",
+      "hola (informal)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "こんばんは",
+     "kana": "こんばんは",
+     "es": [
+      "buenas noches (saludo al llegar)"
+     ],
+     "pos": "exp",
+     "note": "la は se lee \"wa\""
+    },
+    {
+     "jp": "いただきます",
+     "kana": "いただきます",
+     "es": [
+      "(fórmula antes de comer)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "ごちそうさまでした",
+     "kana": "ごちそうさまでした",
+     "es": [
+      "(fórmula al terminar de comer)",
+      "gracias por la comida"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "ください",
+     "kana": "ください",
+     "es": [
+      "deme",
+      "por favor"
+     ],
+     "pos": "exp",
+     "note": "\"[cosa] をください\" se formaliza en N5"
+    },
+    {
+     "jp": "おべんとう",
+     "kana": "おべんとう",
+     "es": [
+      "bentō",
+      "vianda"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "たばこ",
+     "kana": "たばこ",
+     "es": [
+      "cigarrillos",
+      "tabaco"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ぶどう",
+     "kana": "ぶどう",
+     "es": [
+      "uva"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "えんぴつ",
+     "kana": "えんぴつ",
+     "es": [
+      "lápiz"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "てんぷら",
+     "kana": "てんぷら",
+     "es": [
+      "tempura"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "でも",
+     "kana": "でも",
+     "es": [
+      "pero"
+     ],
+     "pos": "conj"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La alcancía de Ken",
+    "beat": "Ken comparte en silencio un pedacito de su bentō con el gato del callejón, del otro lado de la puerta.",
+    "hook": "¿Por qué Ken come solo en el local todas las noches?"
+   },
+   "author_notes": "ぢ y づ casi no se usan (suenan como じ y ず); mencionarlas pero no ejercitarlas. Handakuten (el circulito) solo va en la fila は: ぱ ぴ ぷ ぺ ぽ. Contrastar ば/ぱ y は/ば/ぱ. こんばんは vs おやすみなさい: el primero es saludo al llegar, el segundo al irse a dormir; los hispanohablantes los confunden porque ambos son \"buenas noches\"."
+  },
+  {
+   "id": "u09",
+   "n": 9,
+   "level": "kana",
+   "title": "La revista de la una",
+   "theme": "っ pequeña (consonante doble) y vocales largas",
+   "character": "c:yuki",
+   "intro": "Yuki hojea una revista en el estante mientras el café se enfría. Te pregunta si podés guardarle el ticket del tren que se le cayó.",
+   "kana": [
+    "っ"
+   ],
+   "vocab": [
+    {
+     "jp": "ざっし",
+     "kana": "ざっし",
+     "es": [
+      "revista"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "きっぷ",
+     "kana": "きっぷ",
+     "es": [
+      "boleto (de tren)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "もっと",
+     "kana": "もっと",
+     "es": [
+      "más"
+     ],
+     "pos": "adv"
+    },
+    {
+     "jp": "ずっと",
+     "kana": "ずっと",
+     "es": [
+      "todo el tiempo",
+      "mucho más"
+     ],
+     "pos": "adv"
+    },
+    {
+     "jp": "とおい",
+     "kana": "とおい",
+     "es": [
+      "lejos",
+      "lejano"
+     ],
+     "pos": "adj-i",
+     "note": "おお largo escrito con お (excepción)"
+    },
+    {
+     "jp": "けいたい",
+     "kana": "けいたい",
+     "es": [
+      "celular"
+     ],
+     "pos": "n",
+     "note": "えい se pronuncia \"ee\""
+    },
+    {
+     "jp": "えいが",
+     "kana": "えいが",
+     "es": [
+      "película"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "こうえん",
+     "kana": "こうえん",
+     "es": [
+      "parque"
+     ],
+     "pos": "n",
+     "note": "おう se pronuncia \"oo\""
+    },
+    {
+     "jp": "せっけん",
+     "kana": "せっけん",
+     "es": [
+      "jabón"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ふつう",
+     "kana": "ふつう",
+     "es": [
+      "normal",
+      "común"
+     ],
+     "pos": "adj-na",
+     "note": "también sustantivo/adverbio"
+    },
+    {
+     "jp": "とうふ",
+     "kana": "とうふ",
+     "es": [
+      "tofu"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El examen de Yuki",
+    "beat": "Entre las páginas de la revista Yuki esconde una ficha: \"examen oral, 3 de marzo\". La guarda rápido cuando ve que la miraste.",
+    "hook": "¿Qué examen es ese que la pone tan nerviosa?"
+   },
+   "author_notes": "っ pequeña = pausa de una sílaba antes de la consonante (ざっし: za-s-shi). Contrastar きっぷ/きぷ inexistente y, más útil, la っ pequeña con つ grande. Vocales largas: en hiragana se escriben agregando vocal; えい suena \"ee\" y おう suena \"oo\" (けいたい, こうえん); excepciones con おお (とおい). La duración cambia el significado: es un error de pronunciación muy común en hispanohablantes."
+  },
+  {
+   "id": "u10",
+   "n": 10,
+   "level": "kana",
+   "title": "¡Irasshaimase!",
+   "theme": "Yōon: ゃ ゅ ょ (きゃ, しゅ, ちょ…)",
+   "character": "c:tanaka",
+   "intro": "Tanaka-san aparece justo cuando aprendés a decir \"irasshaimase\". Pide un gyūdon, un té y, \"ya que estamos\", algo más que no se anima a decir.",
+   "kana": [
+    "ゃ",
+    "ゅ",
+    "ょ",
+    "きゃ",
+    "きゅ",
+    "きょ",
+    "しゃ",
+    "しゅ",
+    "しょ",
+    "ちゃ",
+    "ちゅ",
+    "ちょ",
+    "じゃ",
+    "じゅ",
+    "じょ",
+    "りょ",
+    "ひゃ",
+    "ぎゅ"
+   ],
+   "vocab": [
+    {
+     "jp": "いらっしゃいませ",
+     "kana": "いらっしゃいませ",
+     "es": [
+      "¡bienvenido! (al cliente)"
+     ],
+     "pos": "exp"
+    },
+    {
+     "jp": "おちゃ",
+     "kana": "おちゃ",
+     "es": [
+      "té verde",
+      "té"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ちょっと",
+     "kana": "ちょっと",
+     "es": [
+      "un poco",
+      "un momento"
+     ],
+     "pos": "adv"
+    },
+    {
+     "jp": "ちょうど",
+     "kana": "ちょうど",
+     "es": [
+      "justo",
+      "exacto"
+     ],
+     "pos": "adv",
+     "note": "en caja: \"ちょうど\" = pagó justo"
+    },
+    {
+     "jp": "しょうゆ",
+     "kana": "しょうゆ",
+     "es": [
+      "salsa de soja"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ぎゅうにゅう",
+     "kana": "ぎゅうにゅう",
+     "es": [
+      "leche"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ぎゅうどん",
+     "kana": "ぎゅうどん",
+     "es": [
+      "gyūdon (bol de arroz con carne)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "おきゃくさん",
+     "kana": "おきゃくさん",
+     "es": [
+      "cliente"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "しゃしん",
+     "kana": "しゃしん",
+     "es": [
+      "foto"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "じゃあ",
+     "kana": "じゃあ",
+     "es": [
+      "bueno, entonces"
+     ],
+     "pos": "conj"
+    },
+    {
+     "jp": "きゅうり",
+     "kana": "きゅうり",
+     "es": [
+      "pepino"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "びよういん",
+     "kana": "びよういん",
+     "es": [
+      "peluquería"
+     ],
+     "pos": "n",
+     "note": "¡no confundir con びょういん (hospital)!"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El regalo de Mika",
+    "beat": "Tanaka muestra en el celular la foto de una nena de uniforme escolar y pregunta, avergonzado, qué les gusta a las chicas de doce años.",
+    "hook": "¿Por qué un padre no sabe qué le gusta a su propia hija?"
+   },
+   "author_notes": "Yōon: い-fila + ゃゅょ pequeñas = una sola sílaba (きゃ = kya, no ki-ya). Contraste estrella: びよういん (peluquería) vs びょういん (hospital, llega en N5). Escribir la pequeña más chica y más abajo. いらっしゃいませ no se responde: el cliente no contesta, y eso no es descortés."
+  },
+  {
+   "id": "u12",
+   "n": 12,
+   "level": "kana",
+   "title": "Helado a medianoche",
+   "theme": "Katakana ア〜ソ, ン, ー (y sus dakuten ガ〜ゾ)",
+   "character": "c:yuki",
+   "intro": "Yuki vuelve por un helado \"de premio\" después de estudiar. Te muestra que en los envases todo lo extranjero está escrito con otras letras: katakana.",
+   "kana": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ",
+    "カ",
+    "キ",
+    "ク",
+    "ケ",
+    "コ",
+    "サ",
+    "シ",
+    "ス",
+    "セ",
+    "ソ",
+    "ン",
+    "ー",
+    "ガ",
+    "ギ",
+    "グ",
+    "ゲ",
+    "ゴ",
+    "ザ",
+    "ジ",
+    "ズ",
+    "ゼ",
+    "ゾ"
+   ],
+   "vocab": [
+    {
+     "jp": "アイス",
+     "kana": "アイス",
+     "es": [
+      "helado"
+     ],
+     "pos": "n",
+     "note": "abreviatura de アイスクリーム"
+    },
+    {
+     "jp": "ケーキ",
+     "kana": "ケーキ",
+     "es": [
+      "torta",
+      "pastel"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ココア",
+     "kana": "ココア",
+     "es": [
+      "chocolatada caliente",
+      "cacao"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ソース",
+     "kana": "ソース",
+     "es": [
+      "salsa (tipo inglesa)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "サイズ",
+     "kana": "サイズ",
+     "es": [
+      "talle",
+      "tamaño"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "スイカ",
+     "kana": "スイカ",
+     "es": [
+      "Suica (tarjeta de transporte)"
+     ],
+     "pos": "n",
+     "note": "tarjeta IC para tren y pagos; ≠ すいか (sandía)"
+    },
+    {
+     "jp": "ウイスキー",
+     "kana": "ウイスキー",
+     "es": [
+      "whisky"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "エアコン",
+     "kana": "エアコン",
+     "es": [
+      "aire acondicionado"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "コイン",
+     "kana": "コイン",
+     "es": [
+      "moneda"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "サイン",
+     "kana": "サイン",
+     "es": [
+      "firma"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ガス",
+     "kana": "ガス",
+     "es": [
+      "gas"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "スキー",
+     "kana": "スキー",
+     "es": [
+      "esquí"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ジーンズ",
+     "kana": "ジーンズ",
+     "es": [
+      "jean",
+      "vaqueros"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El examen de Yuki",
+    "beat": "Yuki te escucha decir \"gracias\" en español y abre los ojos enormes: no sabía que hablabas su idioma de estudio.",
+    "hook": "¿Se animará Yuki a pedirte ayuda con su examen?"
+   },
+   "author_notes": "Katakana para préstamos y nombres extranjeros. ー alarga la vocal anterior (ケーキ). Confusables dentro de la unidad: シ/ソ/ン (シ y ン tienen trazos que suben desde abajo; ソ y ン bajan... mostrar dirección del trazo), ク/ケ, ウ/ワ (ワ llega en la unidad 18). Contraste divertido: スイカ (tarjeta) vs すいか (sandía, unidad 2)."
+  },
+  {
+   "id": "u14",
+   "n": 14,
+   "level": "kana",
+   "title": "La máquina de entradas",
+   "theme": "Katakana タ〜ノ, ダ〜ド y ッ pequeña",
+   "character": "c:tanaka",
+   "intro": "Tanaka-san se queda diez minutos frente a la terminal de entradas del local. Te pide ayuda con una pantalla llena de katakana.",
+   "kana": [
+    "タ",
+    "チ",
+    "ツ",
+    "テ",
+    "ト",
+    "ナ",
+    "ニ",
+    "ヌ",
+    "ネ",
+    "ノ",
+    "ダ",
+    "ヂ",
+    "ヅ",
+    "デ",
+    "ド",
+    "ッ"
+   ],
+   "vocab": [
+    {
+     "jp": "テスト",
+     "kana": "テスト",
+     "es": [
+      "prueba",
+      "examen"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ノート",
+     "kana": "ノート",
+     "es": [
+      "cuaderno"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ネクタイ",
+     "kana": "ネクタイ",
+     "es": [
+      "corbata"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "チキン",
+     "kana": "チキン",
+     "es": [
+      "pollo (frito)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "セーター",
+     "kana": "セーター",
+     "es": [
+      "suéter",
+      "pulóver"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "コンセント",
+     "kana": "コンセント",
+     "es": [
+      "enchufe (de pared)"
+     ],
+     "pos": "n",
+     "note": "falso amigo: no es \"consentimiento\""
+    },
+    {
+     "jp": "デザート",
+     "kana": "デザート",
+     "es": [
+      "postre"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ドーナツ",
+     "kana": "ドーナツ",
+     "es": [
+      "dona",
+      "rosquilla"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "テニス",
+     "kana": "テニス",
+     "es": [
+      "tenis"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ドア",
+     "kana": "ドア",
+     "es": [
+      "puerta"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "カタカナ",
+     "kana": "カタカナ",
+     "es": [
+      "katakana"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "チケット",
+     "kana": "チケット",
+     "es": [
+      "entrada",
+      "ticket"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "インターネット",
+     "kana": "インターネット",
+     "es": [
+      "internet"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El regalo de Mika",
+    "beat": "Tanaka busca entradas para el recital de un grupo que le gusta a su hija, pero la fecha cae un día de semana.",
+    "hook": "¿Podrá un hombre que siempre trabaja tomarse un día para ella?"
+   },
+   "author_notes": "シ/ツ y ソ/ン son LA trampa del katakana: シ y ン tienen trazos más horizontales que se escriben de abajo hacia arriba; ツ y ソ, verticales de arriba hacia abajo. Programar estos pares juntos. ッ pequeña igual que en hiragana (チケット). チ/テ también se confunden. コンセント es un falso amigo útil para la escena del celular cargándose."
+  },
+  {
+   "id": "u16",
+   "n": 16,
+   "level": "kana",
+   "title": "La moneda que sobra",
+   "theme": "Katakana ハ〜モ, バ〜ボ, パ〜ポ",
+   "character": "c:ken",
+   "intro": "Ken da tres vueltas por la góndola de juegos y de pan. Finalmente compra el pan más barato y sale rápido hacia el callejón.",
+   "kana": [
+    "ハ",
+    "ヒ",
+    "フ",
+    "ヘ",
+    "ホ",
+    "マ",
+    "ミ",
+    "ム",
+    "メ",
+    "モ",
+    "バ",
+    "ビ",
+    "ブ",
+    "ベ",
+    "ボ",
+    "パ",
+    "ピ",
+    "プ",
+    "ペ",
+    "ポ"
+   ],
+   "vocab": [
+    {
+     "jp": "コーヒー",
+     "kana": "コーヒー",
+     "es": [
+      "café"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "パン",
+     "kana": "パン",
+     "es": [
+      "pan"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ペン",
+     "kana": "ペン",
+     "es": [
+      "lapicera",
+      "birome"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ハンバーガー",
+     "kana": "ハンバーガー",
+     "es": [
+      "hamburguesa"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ホット",
+     "kana": "ホット",
+     "es": [
+      "caliente (bebida)"
+     ],
+     "pos": "n",
+     "note": "en caja: ホット o アイス para el café"
+    },
+    {
+     "jp": "パスタ",
+     "kana": "パスタ",
+     "es": [
+      "pasta"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ポイント",
+     "kana": "ポイント",
+     "es": [
+      "puntos (de tarjeta)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "スマホ",
+     "kana": "スマホ",
+     "es": [
+      "celular (smartphone)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "パソコン",
+     "kana": "パソコン",
+     "es": [
+      "computadora"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "コピー",
+     "kana": "コピー",
+     "es": [
+      "fotocopia",
+      "copia"
+     ],
+     "pos": "n",
+     "note": "el konbini tiene fotocopiadora"
+    },
+    {
+     "jp": "マスク",
+     "kana": "マスク",
+     "es": [
+      "barbijo",
+      "mascarilla"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ハンカチ",
+     "kana": "ハンカチ",
+     "es": [
+      "pañuelo"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ゲーム",
+     "kana": "ゲーム",
+     "es": [
+      "juego",
+      "videojuego"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "メモ",
+     "kana": "メモ",
+     "es": [
+      "nota",
+      "apunte"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La alcancía de Ken",
+    "beat": "Ken mira un videojuego largo rato pero se lleva solo pan; desde la ventana lo ves partirlo en pedacitos en el callejón.",
+    "hook": "¿A quién le está dando de comer Ken?"
+   },
+   "author_notes": "ヘ es casi idéntica a へ hiragana: buena noticia. Confusables: マ/ム, フ/ウ/ワ, ホ con el kanji 木 (más adelante). パン viene del portugués: contar la anécdota. ホット/アイス es la pregunta real de la caja para bebidas: dejarla lista para N5."
+  },
+  {
+   "id": "u18",
+   "n": 18,
+   "level": "kana",
+   "title": "El buzón vacío",
+   "theme": "Katakana ヤ〜ヨ, ラ〜ロ, ワ, ヲ y ャ ュ ョ",
+   "character": "c:sato",
+   "intro": "Satō-san compra ramen instantáneo y champú, y antes de pagar mira de reojo el buzón rojo de la esquina. Hoy tampoco hubo nada.",
+   "kana": [
+    "ヤ",
+    "ユ",
+    "ヨ",
+    "ラ",
+    "リ",
+    "ル",
+    "レ",
+    "ロ",
+    "ワ",
+    "ヲ",
+    "ャ",
+    "ュ",
+    "ョ",
+    "シャ",
+    "シュ",
+    "ショ",
+    "チャ",
+    "チュ",
+    "チョ",
+    "ジャ",
+    "ジュ",
+    "ジョ",
+    "キャ",
+    "ニュ"
+   ],
+   "vocab": [
+    {
+     "jp": "レジ",
+     "kana": "レジ",
+     "es": [
+      "caja (registradora)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "トイレ",
+     "kana": "トイレ",
+     "es": [
+      "baño"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ビール",
+     "kana": "ビール",
+     "es": [
+      "cerveza"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ワイン",
+     "kana": "ワイン",
+     "es": [
+      "vino"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ラーメン",
+     "kana": "ラーメン",
+     "es": [
+      "ramen"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "カレー",
+     "kana": "カレー",
+     "es": [
+      "curry"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "サラダ",
+     "kana": "サラダ",
+     "es": [
+      "ensalada"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "レシート",
+     "kana": "レシート",
+     "es": [
+      "ticket",
+      "comprobante"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ジュース",
+     "kana": "ジュース",
+     "es": [
+      "jugo"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "チョコレート",
+     "kana": "チョコレート",
+     "es": [
+      "chocolate"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ミルク",
+     "kana": "ミルク",
+     "es": [
+      "leche (en café, etc.)"
+     ],
+     "pos": "n",
+     "note": "ぎゅうにゅう es la leche como bebida"
+    },
+    {
+     "jp": "ヨーグルト",
+     "kana": "ヨーグルト",
+     "es": [
+      "yogur"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "シャンプー",
+     "kana": "シャンプー",
+     "es": [
+      "champú"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "プリン",
+     "kana": "プリン",
+     "es": [
+      "flan"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ゼロ",
+     "kana": "ゼロ",
+     "es": [
+      "cero"
+     ],
+     "pos": "num"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "La carta que no llega",
+    "beat": "Satō-san compra un ramen instantáneo \"de los que le gustaban a él\" y suspira frente al buzón vacío.",
+    "hook": "¿Quién es \"él\", el que comía ese ramen?"
+   },
+   "author_notes": "Confusables: ル/レ, ユ/コ, ラ/ヲ, ロ con el kanji 口 (llega en N5: anticiparlo). ヲ casi no aparece fuera de la partícula. ミルク vs ぎゅうにゅう: el primero para \"con leche\", el segundo para el cartón de leche. レジ y レシート son palabras del día a día del jugador."
+  },
+  {
+   "id": "u20",
+   "n": 20,
+   "level": "kana",
+   "title": "Una tarjeta en blanco",
+   "theme": "Katakana extendido: ファ フィ フェ フォ ティ ディ ウィ ウェ ウォ チェ シェ",
+   "character": "c:tanaka",
+   "intro": "Tanaka-san compra una tarjeta de cumpleaños y un café para llevar. Se sienta en la barra con una lapicera y no escribe nada.",
+   "kana": [
+    "ァ",
+    "ィ",
+    "ゥ",
+    "ェ",
+    "ォ",
+    "ファ",
+    "フィ",
+    "フェ",
+    "フォ",
+    "ティ",
+    "ディ",
+    "ウィ",
+    "ウェ",
+    "ウォ",
+    "チェ",
+    "シェ",
+    "ジェ"
+   ],
+   "vocab": [
+    {
+     "jp": "フォーク",
+     "kana": "フォーク",
+     "es": [
+      "tenedor"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "パーティー",
+     "kana": "パーティー",
+     "es": [
+      "fiesta"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ティッシュ",
+     "kana": "ティッシュ",
+     "es": [
+      "pañuelos de papel"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "カフェ",
+     "kana": "カフェ",
+     "es": [
+      "café (el local)"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "チェック",
+     "kana": "チェック",
+     "es": [
+      "revisión",
+      "chequear"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ファイル",
+     "kana": "ファイル",
+     "es": [
+      "carpeta",
+      "archivo"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ミネラルウォーター",
+     "kana": "ミネラルウォーター",
+     "es": [
+      "agua mineral"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ソフトクリーム",
+     "kana": "ソフトクリーム",
+     "es": [
+      "helado de máquina"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "スプーン",
+     "kana": "スプーン",
+     "es": [
+      "cuchara"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ストロー",
+     "kana": "ストロー",
+     "es": [
+      "sorbete",
+      "pajita"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ナイフ",
+     "kana": "ナイフ",
+     "es": [
+      "cuchillo"
+     ],
+     "pos": "n"
+    },
+    {
+     "jp": "ファミレス",
+     "kana": "ファミレス",
+     "es": [
+      "restaurante familiar"
+     ],
+     "pos": "n"
+    }
+   ],
+   "kanji": [],
+   "grammar": [],
+   "episode": {
+    "arc": "El regalo de Mika",
+    "beat": "Tanaka escribe \"Mika\" en la tarjeta, la tacha, la vuelve a escribir. Al final guarda la tarjeta en blanco en el bolsillo.",
+    "hook": "¿Qué no se anima a escribirle Tanaka a su hija?"
+   },
+   "author_notes": "Vocales pequeñas ァィゥェォ para sonidos que el japonés no tenía: フォ, ティ, チェ. Es lo más fácil para un hispanohablante (son sonidos del español). Contrastar ア/ァ por tamaño. ヴ existe (ヴァイオリン) pero se mencionará solo en una nota. Con esta unidad termina el katakana: el resto de los préstamos entra con su tema en N5."
+  }
+ ]
+}

@@ -1,0 +1,1809 @@
+{
+ "id": "u63",
+ "n": 63,
+ "level": "N4",
+ "title": "Fotos de México",
+ "theme": "Contar un viaje: verbos compuestos (〜はじめる, 〜おわる, 〜つづける, 〜だす), 〜さ, 〜ことがある",
+ "character": "c:sato",
+ "intro": "Satō-san volvió hace dos días y todavía tiene el horario cambiado: aparece a las cuatro de la mañana, despierta como nunca, con el celular lleno de fotos.",
+ "vocab": [
+  {
+   "id": "v:下町",
+   "jp": "下町",
+   "kana": "したまち",
+   "es": [
+    "barrio tradicional (shitamachi)"
+   ],
+   "pos": "n",
+   "note": "barrio de casas bajas y comercios de barrio, de gente de toda la vida (como el de este local)"
+  },
+  {
+   "id": "v:村",
+   "jp": "村",
+   "kana": "むら",
+   "es": [
+    "pueblo (aldea)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:県",
+   "jp": "県",
+   "kana": "けん",
+   "es": [
+    "prefectura"
+   ],
+   "pos": "n",
+   "note": "cada una de las 47 divisiones de Japón; va después del nombre: 〜県"
+  },
+  {
+   "id": "v:田んぼ",
+   "jp": "田んぼ",
+   "kana": "たんぼ",
+   "es": [
+    "arrozal"
+   ],
+   "pos": "n",
+   "note": "campo de arroz inundado"
+  },
+  {
+   "id": "v:暑さ",
+   "jp": "暑さ",
+   "kana": "あつさ",
+   "es": [
+    "el calor"
+   ],
+   "pos": "n",
+   "note": "de あつい (clima); el sufijo 〜さ está en la gramática de esta noche"
+  },
+  {
+   "id": "v:大きさ",
+   "jp": "大きさ",
+   "kana": "おおきさ",
+   "es": [
+    "tamaño (lo grande que es)"
+   ],
+   "pos": "n",
+   "note": "de 大きい; ver 〜さ"
+  },
+  {
+   "id": "v:広場",
+   "jp": "広場",
+   "kana": "ひろば",
+   "es": [
+    "plaza"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:お正月",
+   "jp": "お正月",
+   "kana": "おしょうがつ",
+   "es": [
+    "Año Nuevo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:何度も",
+   "jp": "何度も",
+   "kana": "なんども",
+   "es": [
+    "muchas veces"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:何より",
+   "jp": "何より",
+   "kana": "なにより",
+   "es": [
+    "más que nada"
+   ],
+   "pos": "adv",
+   "note": "se usa al elegir lo más importante: 何よりうれしい = \"lo que más me alegra\""
+  },
+  {
+   "id": "v:見送る",
+   "jp": "見送る",
+   "kana": "みおくる",
+   "es": [
+    "despedir (acompañar hasta la salida)"
+   ],
+   "pos": "v5",
+   "note": "ir hasta la puerta, la estación o el aeropuerto a despedir a alguien"
+  },
+  {
+   "id": "v:じさ",
+   "jp": "じさ",
+   "kana": "じさ",
+   "es": [
+    "diferencia horaria"
+   ],
+   "pos": "n",
+   "note": "en kanji es 時差, que todavía no se estudia"
+  },
+  {
+   "id": "v:だきしめる",
+   "jp": "だきしめる",
+   "kana": "だきしめる",
+   "es": [
+    "abrazar fuerte"
+   ],
+   "pos": "v1",
+   "note": "abrazar apretando, con cariño"
+  },
+  {
+   "id": "v:おいわい",
+   "jp": "おいわい",
+   "kana": "おいわい",
+   "es": [
+    "festejo",
+    "regalo de felicitación"
+   ],
+   "pos": "n",
+   "note": "también el regalo o el detalle que se da en un festejo; お祝い"
+  },
+  {
+   "id": "v:いわう",
+   "jp": "いわう",
+   "kana": "いわう",
+   "es": [
+    "festejar"
+   ],
+   "pos": "v5",
+   "note": "se festeja un cumpleaños, un nacimiento, el Año Nuevo; 祝う"
+  },
+  {
+   "id": "v:おどろく",
+   "jp": "おどろく",
+   "kana": "おどろく",
+   "es": [
+    "asombrarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:にぎる",
+   "jp": "にぎる",
+   "kana": "にぎる",
+   "es": [
+    "apretar (con la mano)",
+    "hacer (onigiri)"
+   ],
+   "pos": "v5",
+   "note": "おにぎりを にぎる = \"hacer onigiri\" (se lo moldea con las manos)"
+  },
+  {
+   "id": "v:たずねる",
+   "jp": "たずねる",
+   "kana": "たずねる",
+   "es": [
+    "visitar (a alguien)",
+    "preguntar (formal)"
+   ],
+   "pos": "v1",
+   "note": "visitar a una persona o un lugar; también \"preguntar\" en lenguaje formal"
+  },
+  {
+   "id": "v:トウモロコシ",
+   "jp": "トウモロコシ",
+   "kana": "トウモロコシ",
+   "es": [
+    "choclo"
+   ],
+   "pos": "n",
+   "note": "choclo; el cereal también se llama \"maíz\""
+  },
+  {
+   "id": "v:タコス",
+   "jp": "タコス",
+   "kana": "タコス",
+   "es": [
+    "tacos"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちがい",
+   "jp": "ちがい",
+   "kana": "ちがい",
+   "es": [
+    "diferencia"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かんこう",
+   "jp": "かんこう",
+   "kana": "かんこう",
+   "es": [
+    "turismo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せなか",
+   "jp": "せなか",
+   "kana": "せなか",
+   "es": [
+    "espalda"
+   ],
+   "pos": "n",
+   "note": "parte de arriba de la espalda"
+  },
+  {
+   "id": "v:こし",
+   "jp": "こし",
+   "kana": "こし",
+   "es": [
+    "cintura (zona lumbar)"
+   ],
+   "pos": "n",
+   "note": "la zona lumbar; \"me duele la cintura\" es こしが いたい"
+  },
+  {
+   "id": "v:ぶじ",
+   "jp": "ぶじ",
+   "kana": "ぶじ",
+   "es": [
+    "sin problemas (sano y salvo)"
+   ],
+   "pos": "adj-na",
+   "note": "ぶじに もどる = \"volver sano y salvo\""
+  },
+  {
+   "id": "v:しあわせ",
+   "jp": "しあわせ",
+   "kana": "しあわせ",
+   "es": [
+    "felicidad",
+    "feliz (dichoso)"
+   ],
+   "pos": "adj-na",
+   "note": "adjetivo な: しあわせな ひと; también sustantivo: \"la felicidad\""
+  },
+  {
+   "id": "v:つうじる",
+   "jp": "つうじる",
+   "kana": "つうじる",
+   "es": [
+    "entenderse (comunicarse)"
+   ],
+   "pos": "v1",
+   "note": "ことばが つうじる = \"la gente te entiende / se entienden\""
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:町",
+   "ch": "町",
+   "es": [
+    "barrio",
+    "pueblito"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "まち"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "田",
+     "es": "un campo"
+    },
+    {
+     "p": "丁",
+     "es": "una calle recta, una cuadra"
+    }
+   ],
+   "mn": "Campos (田) y una calle recta (丁) que los cruza: así nace un pueblito con sus cuadras. En 下町 se lee まち.",
+   "words": [
+    "v:下町"
+   ]
+  },
+  {
+   "id": "j:村",
+   "ch": "村",
+   "es": [
+    "pueblo",
+    "aldea"
+   ],
+   "on": [
+    "ソン"
+   ],
+   "kun": [
+    "むら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "寸",
+     "es": "una mano que mide un poquito"
+    }
+   ],
+   "mn": "Un árbol (木) y una mano que mide un poquito (寸): un lugar chico donde se cuida cada árbol, un pueblo. Se lee むら.",
+   "words": [
+    "v:村"
+   ],
+   "confuse": [
+    "j:材"
+   ]
+  },
+  {
+   "id": "j:県",
+   "ch": "県",
+   "es": [
+    "prefectura"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "県",
+     "es": "un ojo (目) arriba y unas patitas que lo sostienen abajo"
+    }
+   ],
+   "mn": "Un ojo (目) enorme con patitas que recorre cada región: el ojo del gobierno sobre una prefectura. Se lee ケン (けん).",
+   "words": [
+    "v:県"
+   ],
+   "confuse": [
+    "j:具"
+   ]
+  },
+  {
+   "id": "j:田",
+   "ch": "田",
+   "es": [
+    "arrozal",
+    "campo de cultivo"
+   ],
+   "on": [
+    "デン"
+   ],
+   "kun": [
+    "た"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "el borde de la parcela"
+    },
+    {
+     "p": "十",
+     "es": "los canales que la cruzan"
+    }
+   ],
+   "mn": "Una parcela cuadrada (囗) cruzada por los canales de riego (十): un arrozal visto desde arriba. En 田んぼ se lee た.",
+   "words": [
+    "v:田んぼ"
+   ],
+   "confuse": [
+    "j:由",
+    "j:申"
+   ]
+  },
+  {
+   "id": "j:暑",
+   "ch": "暑",
+   "es": [
+    "calor (del clima)"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "あつ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol"
+    },
+    {
+     "p": "者",
+     "es": "una persona"
+    }
+   ],
+   "mn": "El sol (日) cae sobre una persona (者): ¡qué calor! Ojo con 書, que lleva el 日 abajo: en 暑 el sol va arriba. En 暑さ se lee あつ.",
+   "words": [
+    "v:暑さ"
+   ],
+   "confuse": [
+    "j:書",
+    "j:者"
+   ]
+  },
+  {
+   "id": "j:広",
+   "ch": "広",
+   "es": [
+    "amplio",
+    "ancho"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "ひろ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "广",
+     "es": "el techo de un galpón"
+    },
+    {
+     "p": "厶",
+     "es": "un solo rincón ocupado"
+    }
+   ],
+   "mn": "Un galpón (广) con un solo rincón ocupado (厶): todo el resto es espacio libre, amplio. En 広場 se lee ひろ.",
+   "words": [
+    "v:広場"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:compound-verbs",
+   "title": "Verbos compuestos: 〜はじめる, 〜おわる, 〜つづける, 〜だす",
+   "pattern": "[raíz] はじめる／おわる／つづける／だす",
+   "explain": "Para decir \"empezar a\", \"terminar de\", \"seguir\" o \"ponerse a\", pegás un segundo verbo a la raíz del primero (la forma ます sin ます): 食べ＋はじめる, 書き＋おわる, あるき＋つづける, なき＋だす. Todo el conjunto se conjuga como el segundo verbo: 食べはじめました, なきだして. Ojo con だす: no es un comienzo tranquilo sino un \"ponerse a\" de golpe, sin querer (なきだす, わらいだす). El error típico es poner el primer verbo en forma て (食べて はじめる) en lugar de la raíz.",
+   "contrast": "〜はじめる arranca algo con naturalidad; 〜だす arranca de golpe y sin control. Y 〜つづける no es 〜ています: el primero dice \"no parar, seguir y seguir\", el segundo solo \"estar en medio de la acción\"."
+  },
+  {
+   "id": "g:sa-nominal",
+   "title": "〜さ — sustantivo a partir de un adjetivo (暑さ, 大きさ)",
+   "pattern": "[adj sin い／adj な] さ",
+   "explain": "Con 〜さ convertís una cualidad en una medida, \"cuánto calor hace\" o \"lo grande que es\": 暑い→暑さ, 大きい→大きさ, おもい→おもさ, かわいい→かわいさ. En los adjetivos い le sacás la い y agregás さ; en los な se agrega directo (しずか→しずかさ). La única excepción es いい, que pasa a よさ. El error típico es dejar la い (暑いさ).",
+   "contrast": "暑さ habla del grado, de algo que se puede medir y comparar (暑さに おどろく: sorprenderse por el nivel de calor). 暑いこと solo dice que hace calor, como un dato."
+  },
+  {
+   "id": "g:koto-ga-aru-sometimes",
+   "title": "〜ことがある — a veces pasa que…",
+   "pattern": "[verbo dic.／ない] ことが あります",
+   "explain": "Con el verbo en forma de diccionario (o en ない) más ことが あります decís que algo pasa a veces, de manera repetida: ゆめを 見る ことが あります, \"a veces sueño\". Para negar o preguntar sirven ことは ありません y ことが ありますか. El error típico es mezclarlo con 〜た ことが あります: ese habla de una experiencia (alguna vez en la vida), este habla de algo que ocurre de vez en cuando.",
+   "contrast": "見た ことが あります es \"lo vi alguna vez\" y 見る ことが あります es \"a veces lo veo\". Y ときどき va suelto en la oración; ことが あります convierte esa situación en un hecho que se repite. En pasado, ことが ありました sigue diciendo \"había veces en que…\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u63-01",
+   "jp": "じさがあるので、まだぜんぜんねむくありません。",
+   "es": "Con la diferencia horaria, todavía no tengo nada de sueño.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "じさ",
+     "v": "v:じさ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "ぜんぜん",
+     "v": "v:ぜんぜん"
+    },
+    {
+     "t": "ねむく",
+     "v": "v:ねむい"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u63-02",
+   "jp": "見送ったときはしんぱいでしたが、ぶじでよかったです。",
+   "es": "Cuando la despedí me preocupaba, pero qué bueno que volvió sana y salva.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "見送った",
+     "r": "みおくった",
+     "v": "v:見送る"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぶじ",
+     "v": "v:ぶじ"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u63-03",
+   "jp": "メキシコの暑さの中を、広場まであるきつづけました。",
+   "es": "Caminé sin parar hasta la plaza, bajo el calor de México.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "メキシコ",
+     "v": "v:メキシコ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "暑",
+     "r": "あつ",
+     "v": "v:暑さ"
+    },
+    {
+     "t": "さ",
+     "g": "g:sa-nominal"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "広場",
+     "r": "ひろば",
+     "v": "v:広場"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "あるき",
+     "v": "v:あるく"
+    },
+    {
+     "t": "つづけました",
+     "v": "v:つづける",
+     "g": "g:compound-verbs"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sa-nominal",
+    "g:compound-verbs"
+   ],
+   "build": {
+    "chunks": [
+     "メキシコの暑さの中を",
+     "広場まで",
+     "あるきつづけました"
+    ],
+    "alts": [
+     [
+      "広場まで",
+      "メキシコの暑さの中を",
+      "あるきつづけました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u63-04",
+   "jp": "ソフィアさんの村の広場の大きさに、何度もおどろきました。",
+   "es": "Me asombré muchas veces por el tamaño de la plaza del pueblo de Sofía.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "村",
+     "r": "むら",
+     "v": "v:村"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "広場",
+     "r": "ひろば",
+     "v": "v:広場"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "大き",
+     "r": "おおき",
+     "v": "v:大きさ"
+    },
+    {
+     "t": "さ",
+     "g": "g:sa-nominal"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何度も",
+     "r": "なんども",
+     "v": "v:何度も"
+    },
+    {
+     "t": "おどろきました",
+     "v": "v:おどろく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sa-nominal"
+   ]
+  },
+  {
+   "id": "s:u63-06",
+   "jp": "トウモロコシのタコスは、食べはじめると止まりませんよ。",
+   "es": "Los tacos de maíz: cuando empezás a comerlos, no podés parar.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "トウモロコシ",
+     "v": "v:トウモロコシ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "タコス",
+     "v": "v:タコス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "食べ",
+     "r": "たべ",
+     "v": "v:食べる"
+    },
+    {
+     "t": "はじめる",
+     "v": "v:はじめる",
+     "g": "g:compound-verbs"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "止まりません",
+     "r": "とまりません",
+     "v": "v:止まる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:compound-verbs"
+   ],
+   "build": {
+    "chunks": [
+     "トウモロコシのタコスは",
+     "食べはじめると",
+     "止まりませんよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-07",
+   "jp": "スペイン語がつうじないことが、何度もありました。",
+   "es": "Hubo muchas veces en que el español no se entendía.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つうじない",
+     "v": "v:つうじる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-aru-sometimes"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何度も",
+     "r": "なんども",
+     "v": "v:何度も"
+    },
+    {
+     "t": "ありました",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-aru-sometimes"
+   ],
+   "build": {
+    "chunks": [
+     "スペイン語が",
+     "つうじないことが",
+     "何度も",
+     "ありました"
+    ],
+    "alts": [
+     [
+      "何度も",
+      "スペイン語が",
+      "つうじないことが",
+      "ありました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u63-08",
+   "jp": "ひまごをだいたら、わたしがなきだしました。",
+   "es": "Cuando alcé a mi bisnieto, me puse a llorar.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "だいたら",
+     "v": "v:だく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "なき",
+     "v": "v:なく"
+    },
+    {
+     "t": "だしました",
+     "g": "g:compound-verbs"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:compound-verbs"
+   ],
+   "build": {
+    "chunks": [
+     "ひまごを",
+     "だいたら",
+     "わたしが",
+     "なきだしました"
+    ],
+    "alts": [
+     [
+      "わたしが",
+      "ひまごを",
+      "だいたら",
+      "なきだしました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u63-09",
+   "jp": "ひまごをだきつづけたので、おもさでせなかとこしがいたいです。",
+   "es": "Como estuve alzando sin parar a mi bisnieto, por el peso me duelen la espalda y la cintura.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "だき",
+     "v": "v:だく"
+    },
+    {
+     "t": "つづけた",
+     "v": "v:つづける",
+     "g": "g:compound-verbs"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おも",
+     "v": "v:おもい"
+    },
+    {
+     "t": "さ",
+     "g": "g:sa-nominal"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "せなか",
+     "v": "v:せなか"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "こし",
+     "v": "v:こし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いたい",
+     "v": "v:いたい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:compound-verbs",
+    "g:sa-nominal"
+   ],
+   "build": {
+    "chunks": [
+     "ひまごを",
+     "だきつづけたので",
+     "おもさで",
+     "せなかとこしが",
+     "いたいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-10",
+   "jp": "これは、ひまごのおいわいでくばったチョコレートです。",
+   "es": "Este es un chocolate de los que repartieron en el festejo de mi bisnieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おいわい",
+     "v": "v:おいわい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "くばった",
+     "v": "v:くばる"
+    },
+    {
+     "t": "チョコレート",
+     "v": "v:チョコレート"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "これは",
+     "ひまごのおいわいで",
+     "くばった",
+     "チョコレートです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-11",
+   "jp": "ハルトがこどものとき、これでおにぎりをにぎっていたんです。",
+   "es": "Es que Haruto hacía onigiri con esto cuando era chico.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "にぎって",
+     "v": "v:にぎる"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u63-12",
+   "jp": "今は、ハルトがソフィアさんに、おにぎりのにぎり方をおしえています。",
+   "es": "Ahora Haruto le está enseñando a Sofía cómo apretar el onigiri.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "にぎり",
+     "v": "v:にぎる"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kata"
+   ],
+   "build": {
+    "chunks": [
+     "今は",
+     "ハルトが",
+     "ソフィアさんに",
+     "おにぎりの",
+     "にぎり方を",
+     "おしえています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-13",
+   "jp": "ひこうきの中で書きおわった文を、ソフィアさんに言いました。",
+   "es": "A Sofía le dije la frase que terminé de escribir en el avión.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "おわった",
+     "v": "v:おわる",
+     "g": "g:compound-verbs"
+    },
+    {
+     "t": "文",
+     "r": "ぶん",
+     "v": "v:文"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言いました",
+     "r": "いいました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:compound-verbs"
+   ]
+  },
+  {
+   "id": "s:u63-14",
+   "jp": "何より、ソフィアさんがだきしめてくれて、しあわせでした。",
+   "es": "Más que nada, me hizo feliz que Sofía me abrazara fuerte.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "何より",
+     "r": "なにより",
+     "v": "v:何より"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だきしめて",
+     "v": "v:だきしめる"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しあわせ",
+     "v": "v:しあわせ"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "何より",
+     "ソフィアさんが",
+     "だきしめてくれて",
+     "しあわせでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-15",
+   "jp": "お正月のいわい方は、日本とのちがいがおもしろかったです。",
+   "es": "En cuanto a cómo festejan el Año Nuevo, me resultaron divertidas las diferencias con Japón.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "お正月",
+     "r": "おしょうがつ",
+     "v": "v:お正月"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いわい",
+     "v": "v:いわう"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ちがい",
+     "v": "v:ちがい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもしろかった",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kata"
+   ]
+  },
+  {
+   "id": "s:u63-16",
+   "jp": "下町の家に一人でいると、さびしくなることはありませんか。",
+   "es": "Cuando está sola en su casa del barrio, ¿a veces no siente soledad?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "下町",
+     "r": "したまち",
+     "v": "v:下町"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さびしく",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-aru-sometimes"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-aru-sometimes"
+   ],
+   "build": {
+    "chunks": [
+     "下町の家に",
+     "一人でいると",
+     "さびしくなることは",
+     "ありませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-17",
+   "jp": "ねる前に、ひまごのかわいさを思い出すことがあります。",
+   "es": "Antes de dormir, a veces me acuerdo de lo lindo que es mi bisnieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ねる",
+     "v": "v:ねる"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かわい",
+     "v": "v:かわいい"
+    },
+    {
+     "t": "さ",
+     "g": "g:sa-nominal"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出す",
+     "r": "おもいだす",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-aru-sometimes"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sa-nominal",
+    "g:koto-ga-aru-sometimes"
+   ],
+   "build": {
+    "chunks": [
+     "ねる前に",
+     "ひまごの",
+     "かわいさを",
+     "思い出すことが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u63-18",
+   "jp": "日本でも、スペイン語でゆめを見ることがあります。",
+   "es": "Hasta acá, en Japón, a veces sueño en español.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ゆめ",
+     "v": "v:ゆめ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-ga-aru-sometimes"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ga-aru-sometimes"
+   ]
+  },
+  {
+   "id": "s:u63-19",
+   "jp": "いつか、かんこうでメキシコに行ったら、ハルトをたずねてください。",
+   "es": "Si algún día vas de turismo a México, andá a visitar a Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いつか",
+     "v": "v:いつか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんこう",
+     "v": "v:かんこう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "メキシコ",
+     "v": "v:メキシコ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行ったら",
+     "r": "いったら",
+     "v": "v:行く"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "たずねて",
+     "v": "v:たずねる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Fotos de México",
+  "lines": [
+   {
+    "narr": "Son las cuatro de la mañana y Satō-san entra como si fuera mediodía: volvió de México hace dos días y todavía tiene la hora cambiada. Trae el celular lleno de fotos."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u63-02"
+   },
+   {
+    "narr": "Pasa las fotos con el dedo: el sol, la plaza del pueblo de Sofía, un plato de tacos. Se detiene en una donde tiene a su bisnieto en brazos."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-08"
+   },
+   {
+    "narr": "Se seca los ojos riéndose. Le preguntás qué era lo que llevaba envuelto en el fondo de la valija, y ella pasa a otra foto: un molde de madera para onigiri, gastado de tanto uso."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-11"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-12"
+   },
+   {
+    "narr": "Y la línea tachada del cuaderno chiquito, la que no se animó a pedirte, la terminó de escribir sola, en el avión: «Gracias por cuidar a mi nieto»."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-13"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-14"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u63-16"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u63-17"
+   }
+  ],
+  "recap": "En la noche de la valija hecha, Satō-san dejó la luz prendida y la ventana abierta pensando en el avión, te dio la llave de su casa para que Ken riegue las plantas y llevaba en el fondo de la valija algo envuelto que no le mostró a nadie.",
+  "hook": "La casa de Satō-san vuelve a estar en silencio, y ella admite que antes de dormir piensa en el bebé. Ken todavía tiene la llave de su casa, y un gatito que nadie se llevó: ¿quién le va a hacer compañía a Satō-san?",
+  "questions": [
+   {
+    "q": "¿Por qué Satō-san no tiene sueño a esa hora?",
+    "options": [
+     "Por la diferencia horaria",
+     "Tomó demasiado café",
+     "Trabajó toda la noche"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pasó a Satō-san cuando alzó a su bisnieto?",
+    "options": [
+     "Se puso a llorar",
+     "Se quedó dormida",
+     "Se le cayó el celular"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hizo Sofía cuando Satō-san le dijo la frase en español?",
+    "options": [
+     "La abrazó fuerte",
+     "Le regaló el molde",
+     "Se fue de la plaza"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

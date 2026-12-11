@@ -1,0 +1,46 @@
+// Hand-written semantic categories for Conexiones, keyed by vocabulary id (nights 1-39).
+// Words are written without the "v:" prefix. A word may sit in several categories on purpose:
+// the generator never puts two categories on the same board when a tile would fit both.
+const RAW = {
+  'Para comer': 'すし さしみ てんぷら おにぎり ラーメン カレー パスタ サラダ ハンバーガー サンドイッチ ぎゅうどん とうふ もち ごはん おべんとう チキン たまご パン にく やさい',
+  'Frutas': 'すいか もも みかん りんご ぶどう くだもの',
+  'Para tomar': 'おちゃ ぎゅうにゅう ココア ウイスキー コーヒー ビール ワイン ジュース ミルク おさけ ミネラルウォーター 水',
+  'Dulces y postres': 'おかし アイス ケーキ チョコレート プリン あめ ガム ドーナツ デザート ソフトクリーム もち',
+  'La familia': '父 母 お父さん お母さん あに あね おにいさん おねえさん おとうと いもうと おじいさん おばあさん きょうだい まご かぞく お子さん',
+  'Partes del cuerpo': '手 足 目 耳 口 あたま はな からだ かお おなか',
+  'Colores': 'あかい あおい 白い くろい きいろい みどり',
+  'Números': '一 二 三 四 五 六 七 八 九 十 百 千 万 ゼロ',
+  'Días de la semana': '日曜日 月曜日 火曜日 水曜日 木曜日 金曜日 土曜日',
+  'Estaciones': 'はる なつ あき ふゆ きせつ',
+  'El clima': '雨 はれ くもり ゆき かぜ たいふう 天気',
+  'Para moverse': '電車 車 バス タクシー ちかてつ じてんしゃ ひこうき ふね',
+  'Lugares de la ciudad': '店 学校 駅 としょかん びょういん こうえん ホテル ぎんこう ゆうびんきょく おてら じんじゃ 会社 たいしかん えいがかん どうぶつえん ゆうえんち びよういん こうばん',
+  'Ropa': 'ふく くつ ぼうし シャツ ズボン スカート セーター ネクタイ ハンカチ マスク',
+  'Animales': 'ねこ いぬ とり むし いか たこ どうぶつ',
+  'Para escribir': 'えんぴつ ペン ボールペン ノート けしゴム かみ じしょ ひらがな カタカナ かんじ',
+  'Para la mesa': 'コップ おさら フォーク スプーン ナイフ ストロー おはし',
+  'En casa': 'いす つくえ ベッド テーブル まど ドア れいぞうこ エアコン たな へや',
+  'Aparatos': 'けいたい スマホ パソコン テレビ インターネット メール 電話 ゲーム',
+  'Deportes': 'サッカー テニス スキー スポーツ',
+  'Dónde está algo': '上 下 中 前 後ろ よこ となり ちかく あそこ',
+  'Para preguntar': 'どこ どれ だれ どの いくら いくつ 何 いつ どう どんな どうして なぜ どちら どっち どなた',
+  'Saludos y fórmulas': 'こんにちは こんばんは おはよう ありがとう すみません さようなら いただきます ごちそうさまでした ただいま おかえりなさい いらっしゃいませ おめでとうございます どういたしまして おだいじに',
+  'Cómo te sentís': 'さびしい かなしい うれしい ねむい こわい いたい たのしい つまらない いそがしい',
+  'Cuándo': 'きのう あした 今日 おととい あさって 今週 先週 来週 今年 来年 きょねん 先月 来月 今月 毎日 毎週 毎年 毎月',
+  'Países': '日本 スペイン アメリカ メキシコ アルゼンチン',
+  'En el trabajo': '会社 しごと かいぎ ざんぎょう しゅっちょう アルバイト メール つとめる',
+  'Direcciones': '東 西 南 北 右 左',
+  'Personas': '人 こども 先生 学生 おきゃくさん ともだち 男 女 大人 みんな',
+  'Comidas del día': 'あさごはん ひるごはん ばんごはん ごはん おべんとう',
+  'Salud': 'びょうき くすり ねつ びょういん いしゃ シャワー おふろ',
+  'Para leer': '本 新聞 ざっし まんが てがみ はがき ノート じしょ',
+  'Aseo': 'シャンプー せっけん ハンカチ ティッシュ マスク シャワー おふろ トイレ',
+  'Idiomas': '日本語 スペイン語 えいご 〜語 ことば',
+  'Edificios': 'ビル アパート たてもの エレベーター かいだん 店 うち',
+};
+
+export const CATEGORIES = Object.entries(RAW).map(([label, words]) => ({
+  key: 'sem:' + label,
+  label,
+  ids: words.split(/\s+/).filter(Boolean).map((w) => 'v:' + w),
+}));

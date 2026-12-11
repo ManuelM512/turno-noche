@@ -1,0 +1,1448 @@
+{
+ "id": "u52",
+ "n": 52,
+ "level": "N4",
+ "title": "Noche de tormenta",
+ "theme": "Habla de todos los días: contracciones (〜てる, 〜とく, 〜ちゃう, 〜なきゃ, 〜って), 〜かな, だろう",
+ "character": "c:ken",
+ "intro": "Truena tan fuerte que tiemblan los vidrios. Ken entra empapado, sin paraguas, con una linterna en la mano.",
+ "vocab": [
+  {
+   "id": "v:急に",
+   "jp": "急に",
+   "kana": "きゅうに",
+   "es": [
+    "de repente"
+   ],
+   "pos": "adv",
+   "note": "ふいに起きること。急ぐ(いそぐ)と同じ漢字"
+  },
+  {
+   "id": "v:真っ暗",
+   "jp": "真っ暗",
+   "kana": "まっくら",
+   "es": [
+    "totalmente oscuro"
+   ],
+   "pos": "adj-na",
+   "note": "oscuridad total; 暗い(くらい) es solo \"oscuro\""
+  },
+  {
+   "id": "v:真っ黒",
+   "jp": "真っ黒",
+   "kana": "まっくろ",
+   "es": [
+    "negrísimo"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:光る",
+   "jp": "光る",
+   "kana": "ひかる",
+   "es": [
+    "brillar"
+   ],
+   "pos": "v5",
+   "note": "かみなりが 光る = cae un rayo (se ve el destello)"
+  },
+  {
+   "id": "v:光",
+   "jp": "光",
+   "kana": "ひかり",
+   "es": [
+    "luz (brillo)"
+   ],
+   "pos": "n",
+   "note": "ひかり; el verbo es 光る(ひかる)"
+  },
+  {
+   "id": "v:通る",
+   "jp": "通る",
+   "kana": "とおる",
+   "es": [
+    "pasar (por un lugar)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:地下",
+   "jp": "地下",
+   "kana": "ちか",
+   "es": [
+    "subsuelo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:口答え",
+   "jp": "口答え",
+   "kana": "くちごたえ",
+   "es": [
+    "contestar mal (a un mayor)"
+   ],
+   "pos": "vs",
+   "note": "口答えする / 口答えして…: se dice de un hijo o un menor que le contesta mal a un mayor"
+  },
+  {
+   "id": "v:いなくなる",
+   "jp": "いなくなる",
+   "kana": "いなくなる",
+   "es": [
+    "desaparecer (irse)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:にげる",
+   "jp": "にげる",
+   "kana": "にげる",
+   "es": [
+    "escaparse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かくれる",
+   "jp": "かくれる",
+   "kana": "かくれる",
+   "es": [
+    "esconderse"
+   ],
+   "pos": "v1",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:かくす",
+   "jp": "かくす",
+   "kana": "かくす",
+   "es": [
+    "esconder"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:みつかる",
+   "jp": "みつかる",
+   "kana": "みつかる",
+   "es": [
+    "aparecer (ser encontrado)"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:みつける",
+   "jp": "みつける",
+   "kana": "みつける",
+   "es": [
+    "encontrar"
+   ],
+   "pos": "v1",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:かみなり",
+   "jp": "かみなり",
+   "kana": "かみなり",
+   "es": [
+    "trueno",
+    "rayo"
+   ],
+   "pos": "n",
+   "note": "lo que se ve y se oye de la tormenta: 光る (se ve) / なる (suena)"
+  },
+  {
+   "id": "v:けが",
+   "jp": "けが",
+   "kana": "けが",
+   "es": [
+    "herida",
+    "lastimarse"
+   ],
+   "pos": "vs",
+   "note": "けがは ない？ = ¿no te lastimaste?; けがを する = lastimarse"
+  },
+  {
+   "id": "v:ふるえる",
+   "jp": "ふるえる",
+   "kana": "ふるえる",
+   "es": [
+    "temblar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ポスター",
+   "jp": "ポスター",
+   "kana": "ポスター",
+   "es": [
+    "póster"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちらし",
+   "jp": "ちらし",
+   "kana": "ちらし",
+   "es": [
+    "volante (papel)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さっき",
+   "jp": "さっき",
+   "kana": "さっき",
+   "es": [
+    "hace un rato"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:いちおう",
+   "jp": "いちおう",
+   "kana": "いちおう",
+   "es": [
+    "por las dudas",
+    "en principio"
+   ],
+   "pos": "adv",
+   "note": "no es \"al menos\": es \"por las dudas, aunque quizá no haga falta\""
+  },
+  {
+   "id": "v:もしかして",
+   "jp": "もしかして",
+   "kana": "もしかして",
+   "es": [
+    "¿no será que…?"
+   ],
+   "pos": "adv",
+   "note": "al principio de una sospecha: ¿no será que…?"
+  },
+  {
+   "id": "v:どうしよう",
+   "jp": "どうしよう",
+   "kana": "どうしよう",
+   "es": [
+    "¿qué hago?"
+   ],
+   "pos": "exp",
+   "note": "dicho en voz alta, a uno mismo o a otro"
+  },
+  {
+   "id": "v:てきとう",
+   "jp": "てきとう",
+   "kana": "てきとう",
+   "es": [
+    "a la ligera",
+    "adecuado"
+   ],
+   "pos": "adj-na",
+   "note": "en el habla, casi siempre \"a la ligera\""
+  },
+  {
+   "id": "v:うるさい",
+   "jp": "うるさい",
+   "kana": "うるさい",
+   "es": [
+    "ruidoso",
+    "molesto"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:おれ",
+   "jp": "おれ",
+   "kana": "おれ",
+   "es": [
+    "yo (varón, muy casual)"
+   ],
+   "pos": "pn",
+   "note": "solo varones y entre confianza; con clientes, わたし／ぼく"
+  },
+  {
+   "id": "v:きみ",
+   "jp": "きみ",
+   "kana": "きみ",
+   "es": [
+    "vos (casual, de varón)"
+   ],
+   "pos": "pn",
+   "note": "de un mayor o un amigo a alguien de confianza; nunca a un cliente"
+  },
+  {
+   "id": "v:あちこち",
+   "jp": "あちこち",
+   "kana": "あちこち",
+   "es": [
+    "por todos lados"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:うら",
+   "jp": "うら",
+   "kana": "うら",
+   "es": [
+    "parte de atrás"
+   ],
+   "pos": "n",
+   "note": "la parte de atrás (del local, de una casa); contrario: おもて"
+  },
+  {
+   "id": "v:おもて",
+   "jp": "おもて",
+   "kana": "おもて",
+   "es": [
+    "frente (lado de adelante)"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:急",
+   "ch": "急",
+   "es": [
+    "apurarse",
+    "de repente"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "いそ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "急",
+     "es": "arriba una mano que alcanza (una ク sobre una ヨ); abajo el corazón (心)"
+    }
+   ],
+   "mn": "Algo te alcanza de golpe por detrás: arriba la mano que agarra, abajo el corazón (心) que se acelera. Apuro, de repente: 急に.",
+   "words": [
+    "v:急に"
+   ]
+  },
+  {
+   "id": "j:暗",
+   "ch": "暗",
+   "es": [
+    "oscuro"
+   ],
+   "on": [
+    "アン"
+   ],
+   "kun": [
+    "くら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "音",
+     "es": "sonido"
+    }
+   ],
+   "mn": "Se va el sol (日) y de la escena solo queda el sonido (音): sin luz no ves nada, solo oís. Oscuro: 真っ暗 (まっくら) es oscuro del todo.",
+   "words": [
+    "v:真っ暗"
+   ]
+  },
+  {
+   "id": "j:黒",
+   "ch": "黒",
+   "es": [
+    "negro"
+   ],
+   "on": [
+    "コク"
+   ],
+   "kun": [
+    "くろ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "黒",
+     "es": "una chimenea con fuego abajo (los cuatro puntitos): todo cubierto de hollín"
+    }
+   ],
+   "mn": "Imaginá una chimenea con el fuego encendido abajo, los cuatro puntitos: todo se llena de hollín y queda negro. 真っ黒 es negro de punta a punta.",
+   "words": [
+    "v:真っ黒"
+   ],
+   "confuse": [
+    "j:里"
+   ]
+  },
+  {
+   "id": "j:光",
+   "ch": "光",
+   "es": [
+    "luz",
+    "brillar"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "ひかり",
+    "ひか"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "光",
+     "es": "una persona de pie con rayos de luz sobre la cabeza"
+    }
+   ],
+   "mn": "Una persona de pie con rayos que le salen de la cabeza: brilla, es una luz. ひかる es el verbo y ひかり el sustantivo.",
+   "words": [
+    "v:光る",
+    "v:光"
+   ]
+  },
+  {
+   "id": "j:通",
+   "ch": "通",
+   "es": [
+    "pasar"
+   ],
+   "on": [
+    "ツウ"
+   ],
+   "kun": [
+    "とお",
+    "かよ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino por el que se avanza"
+    },
+    {
+     "p": "甬",
+     "es": "un pasaje angosto"
+    }
+   ],
+   "mn": "El camino (辶) que avanza por un pasaje angosto (甬) hasta salir del otro lado: pasar por un lugar. Ojo con 道 (camino): adentro de 道 va 首, en 通 va 甬.",
+   "words": [
+    "v:通る"
+   ],
+   "confuse": [
+    "j:道"
+   ]
+  },
+  {
+   "id": "j:地",
+   "ch": "地",
+   "es": [
+    "tierra",
+    "suelo"
+   ],
+   "on": [
+    "チ",
+    "ジ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "土",
+     "es": "tierra"
+    },
+    {
+     "p": "也",
+     "es": "una serpiente que se arrastra"
+    }
+   ],
+   "mn": "Tierra (土) con una serpiente (也) arrastrándose encima: el suelo. 地下 es lo que está debajo (下) del suelo.",
+   "words": [
+    "v:地下"
+   ],
+   "confuse": [
+    "j:池",
+    "j:他"
+   ]
+  },
+  {
+   "id": "j:答",
+   "ch": "答",
+   "es": [
+    "respuesta",
+    "responder"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "こた"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "竹",
+     "es": "bambú (arriba se escribe achatado)"
+    },
+    {
+     "p": "合",
+     "es": "encajar"
+    }
+   ],
+   "mn": "Bambú (竹) arriba y 合 (encajar) abajo: antes se escribía en tiras de bambú, y una respuesta es lo que encaja con la pregunta. Con 口 delante: 口答え, la respuesta de un hijo contestón.",
+   "words": [
+    "v:口答え"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:casual-contractions",
+   "title": "Contracciones del habla: 〜てる, 〜とく, 〜ちゃう, 〜なきゃ, 〜って",
+   "pattern": "[verbo]てる／とく／ちゃう／なきゃ; [sust] って",
+   "explain": "En el habla de todos los días las formas se acortan: 〜ている → 〜てる (ふるえてる), 〜ておく → 〜とく (つくっとく), 〜てしまう → 〜ちゃう (にげちゃった) y 〜なければ → 〜なきゃ (行かなきゃ). Con un sustantivo, って es \"eso de…\" o \"dicen que…\": ねこって (los gatos…), あした さがそうって 言った. Reconocelas, porque Ken y los amigos hablan así, pero con los clientes no las uses. El error típico es creer que son palabras nuevas: siempre son las formas que ya sabés, solo que dichas más rápido.",
+   "contrast": "ちゃう es 〜てしまう (del todo, y da pena); とく es 〜ておく (dejar hecho de antemano). Con verbos en 〜む／〜ぶ／〜ぬ sale じゃう: のんじゃった."
+  },
+  {
+   "id": "g:ka-na",
+   "title": "〜かな — me pregunto si… (casual)",
+   "pattern": "[forma simple] かな",
+   "explain": "かな es pensar en voz alta: \"me pregunto si…\", \"¿será que…?\". Se pega a la forma simple: だいじょうぶかな, さむくないかな, 来るかな. Es casual y no espera respuesta; en cortés se dice でしょうか. El error típico es ponerle です o か (さむいですかな) o usarlo con un cliente.",
+   "contrast": "かな duda de algo que no sabés y no pide respuesta; かもしれない dice \"puede ser\"; だろう supone con bastante seguridad."
+  },
+  {
+   "id": "g:darou",
+   "title": "だろう／でしょう？ — probablemente (simple) y pedir confirmación",
+   "pattern": "[forma simple] だろう",
+   "explain": "だろう es でしょう en forma simple: \"probablemente\". Lo usan sobre todo los varones y los textos, y va pegado a la forma simple (いるんだろう); con sustantivo o adjetivo な va sin だ delante: 女の子だろう. Si la voz sube (だろう？), pide que el otro confirme: \"es una nena, ¿no?\". El error típico es usarlo para algo que sabés seguro: だろう siempre es \"supongo\".",
+   "contrast": "でしょう es lo mismo en cortés (u25); かな es preguntarte a vos mismo, だろう es suponer (o pedir confirmación)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u52-01",
+   "jp": "空が真っ黒で、まどがふるえてるね。",
+   "es": "El cielo está negrísimo y la ventana está temblando, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "空",
+     "r": "そら",
+     "v": "v:空"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "真っ黒",
+     "r": "まっくろ",
+     "v": "v:真っ黒"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふるえ",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "てる",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions"
+   ]
+  },
+  {
+   "id": "s:u52-02",
+   "jp": "さっき、急にかみなりが光って、ねこがにげちゃった。",
+   "es": "Hace un rato, de repente brilló un rayo y el gato se escapó.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "急に",
+     "r": "きゅうに",
+     "v": "v:急に"
+    },
+    {
+     "t": "かみなり",
+     "v": "v:かみなり"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "光って",
+     "r": "ひかって",
+     "v": "v:光る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "にげ",
+     "v": "v:にげる"
+    },
+    {
+     "t": "ちゃった",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions"
+   ]
+  },
+  {
+   "id": "s:u52-03",
+   "jp": "きみ、けがはない？",
+   "es": "Vos, ¿no te lastimaste?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "きみ",
+     "v": "v:きみ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けが",
+     "v": "v:けが"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u52-04",
+   "jp": "お母さんに口答えして、出て来ちゃった。",
+   "es": "Le contesté mal a mamá y terminé saliendo de casa.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "口答え",
+     "r": "くちごたえ",
+     "v": "v:口答え"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "来",
+     "r": "き",
+     "v": "v:来る"
+    },
+    {
+     "t": "ちゃった",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions"
+   ],
+   "build": {
+    "chunks": [
+     "お母さんに",
+     "口答えして",
+     "出て来ちゃった"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-05",
+   "jp": "さっき、白いねこがおもてを通ったよ。",
+   "es": "Hace un rato pasó un gato blanco por el frente.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "v": "v:白い"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもて",
+     "v": "v:おもて"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通った",
+     "r": "とおった",
+     "v": "v:通る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "さっき",
+     "白いねこが",
+     "おもてを",
+     "通ったよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-06",
+   "jp": "おれ、さがしに行かなきゃ。",
+   "es": "Yo tengo que salir a buscar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "おれ",
+     "v": "v:おれ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さがし",
+     "v": "v:さがす"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行か",
+     "r": "いか",
+     "v": "v:行く"
+    },
+    {
+     "t": "なきゃ",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions"
+   ],
+   "build": {
+    "chunks": [
+     "おれ",
+     "さがしに",
+     "行かなきゃ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-07",
+   "jp": "いちおう、ポスターとちらしをつくっとくよ。",
+   "es": "Por las dudas, voy a ir preparando un póster y volantes.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いちおう",
+     "v": "v:いちおう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ポスター",
+     "v": "v:ポスター"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ちらし",
+     "v": "v:ちらし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つくっ",
+     "v": "v:つくる"
+    },
+    {
+     "t": "とく",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions"
+   ],
+   "build": {
+    "chunks": [
+     "いちおう",
+     "ポスターと",
+     "ちらしを",
+     "つくっとくよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-08",
+   "jp": "いっしょにみつけましょう。",
+   "es": "Encontrémoslo entre los dos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "みつけ",
+     "v": "v:みつける"
+    },
+    {
+     "t": "ましょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u52-09",
+   "jp": "地下は真っ暗だから、この光であちこち見てみよう。",
+   "es": "El subsuelo está totalmente oscuro, así que probemos mirar por todos lados con esta luz.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "地下",
+     "r": "ちか",
+     "v": "v:地下"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "真っ暗",
+     "r": "まっくら",
+     "v": "v:真っ暗"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "光",
+     "r": "ひかり",
+     "v": "v:光"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "あちこち",
+     "v": "v:あちこち"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "みよう",
+     "v": "v:見る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "地下は",
+     "真っ暗だから",
+     "この光で",
+     "あちこち",
+     "見てみよう"
+    ],
+    "alts": [
+     [
+      "地下は",
+      "真っ暗だから",
+      "あちこち",
+      "この光で",
+      "見てみよう"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u52-10",
+   "jp": "どこにいるんだろう。",
+   "es": "¿Dónde estará?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だろう",
+     "g": "g:darou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darou"
+   ]
+  },
+  {
+   "id": "s:u52-11",
+   "jp": "もしかして、うらにかくれてるのかな。",
+   "es": "¿No será que está escondido atrás?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "もしかして",
+     "v": "v:もしかして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うら",
+     "v": "v:うら"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かくれ",
+     "v": "v:かくれる"
+    },
+    {
+     "t": "てる",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "かな",
+     "g": "g:ka-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions",
+    "g:ka-na"
+   ],
+   "build": {
+    "chunks": [
+     "もしかして",
+     "うらに",
+     "かくれてるのかな"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-12",
+   "jp": "どうしていなくなったんだろう。",
+   "es": "¿Por qué habrá desaparecido?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "どうして",
+     "v": "v:どうして"
+    },
+    {
+     "t": "いなくなった",
+     "v": "v:いなくなる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だろう",
+     "g": "g:darou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darou"
+   ]
+  },
+  {
+   "id": "s:u52-13",
+   "jp": "ほんとうにみつかるかな。",
+   "es": "Me pregunto si de verdad va a aparecer.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ほんとうに",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "みつかる",
+     "v": "v:みつかる"
+    },
+    {
+     "t": "かな",
+     "g": "g:ka-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-na"
+   ]
+  },
+  {
+   "id": "s:u52-14",
+   "jp": "あのねこ、女の子だろう？",
+   "es": "Ese gato es hembra, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "女の子",
+     "r": "おんなのこ",
+     "v": "v:女の子"
+    },
+    {
+     "t": "だろう",
+     "g": "g:darou"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darou"
+   ]
+  },
+  {
+   "id": "s:u52-15",
+   "jp": "ねこって、おなかがすいたらかえって来るだろう。",
+   "es": "Los gatos, cuando les da hambre, seguro que vuelven.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "って",
+     "g": "g:casual-contractions"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなかがすいたら",
+     "v": "v:おなかがすく"
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "だろう",
+     "g": "g:darou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:casual-contractions",
+    "g:darou"
+   ],
+   "build": {
+    "chunks": [
+     "ねこって",
+     "おなかがすいたら",
+     "かえって来るだろう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u52-16",
+   "jp": "だいじょうぶかな。",
+   "es": "Me pregunto si estará bien.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "かな",
+     "g": "g:ka-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-na"
+   ]
+  },
+  {
+   "id": "s:u52-17",
+   "jp": "さむくないかな。",
+   "es": "¿No tendrá frío?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "さむく",
+     "v": "v:さむい"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "かな",
+     "g": "g:ka-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-na"
+   ]
+  },
+  {
+   "id": "s:u52-18",
+   "jp": "まだみつからないけど、こわくてにげたんじゃない。",
+   "es": "Todavía no aparece, pero no se escapó de miedo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "みつから",
+     "v": "v:みつかる"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こわく",
+     "v": "v:こわい"
+    },
+    {
+     "t": "て"
+    },
+    {
+     "t": "にげた",
+     "v": "v:にげる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "まだ",
+     "みつからないけど",
+     "こわくて",
+     "にげたんじゃない"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Noche de tormenta",
+  "lines": [
+   {
+    "narr": "Afuera, la tormenta de octubre es feroz. Mori pasó por el local y se quedó por el temporal: está con vos detrás de la caja, sin un solo cliente. De golpe se abre la puerta: es Ken, empapado, sin paraguas y con una linterna en la mano."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u52-01"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-02"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-04"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-06"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u52-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u52-08"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-09"
+   },
+   {
+    "narr": "Mori se queda en la caja con papel y marcadores. Ken y vos bajan con la linterna al subsuelo del edificio; después recorren el callejón, donde Mochi vivía antes, bajo la lluvia. Ni una huella, ni un maullido."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-10"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-16"
+   },
+   {
+    "narr": "Vuelven al local chorreando. Pegado en el vidrio de la entrada ya hay un póster hecho a mano, con un dibujo del gato. Mori levanta la vista del papel y mira a Ken."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u52-14"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u52-18"
+   }
+  ],
+  "recap": "Ken contó quién lo ayudó con el gato: su mamá le hizo la casita de cartón, Satō-san le trajo una frazada vieja y él le enseñó a la nena de al lado a acariciarlo. Pero la dieta no funciona: el gato vuelve a comer el doble y busca rincones oscuros.",
+  "hook": "Mori pegó el póster y preguntó si el gato es hembra; Ken jura que no se escapó de miedo. Si no huía de la tormenta, ¿qué salió a buscar Mochi en plena noche?",
+  "questions": [
+   {
+    "q": "¿Qué hizo Ken antes de salir a buscar al gato?",
+    "options": [
+     "Le pidió permiso a su mamá",
+     "Le contestó mal a su mamá",
+     "Se llevó el paraguas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pregunta Mori a Ken sobre el gato?",
+    "options": [
+     "Si es una hembra",
+     "Si es muy viejo",
+     "Si tiene dueño en el barrio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿De qué está seguro Ken?",
+    "options": [
+     "De que el gato se escapó por el miedo",
+     "De que el gato no se escapó por el miedo",
+     "De que el gato está en el subsuelo"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

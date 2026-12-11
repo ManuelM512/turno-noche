@@ -1,0 +1,1373 @@
+{
+ "id": "u13",
+ "n": 13,
+ "level": "N5",
+ "title": "Diez monedas de diez",
+ "theme": "Números 1–10 en kanji; これ/この, の, も",
+ "character": "c:ken",
+ "intro": "Ken vacía su bolsillo sobre el mostrador: un puñado de monedas de diez. Las cuentan una por una.",
+ "vocab": [
+  {
+   "id": "v:一",
+   "jp": "一",
+   "kana": "いち",
+   "es": [
+    "uno"
+   ],
+   "pos": "num",
+   "note": "en los precios y etiquetas también vas a ver 1, 2, 3… con dígitos"
+  },
+  {
+   "id": "v:二",
+   "jp": "二",
+   "kana": "に",
+   "es": [
+    "dos"
+   ],
+   "pos": "num"
+  },
+  {
+   "id": "v:三",
+   "jp": "三",
+   "kana": "さん",
+   "es": [
+    "tres"
+   ],
+   "pos": "num"
+  },
+  {
+   "id": "v:四",
+   "jp": "四",
+   "kana": "よん",
+   "es": [
+    "cuatro"
+   ],
+   "pos": "num",
+   "note": "también し; para horas y meses: よ・し"
+  },
+  {
+   "id": "v:五",
+   "jp": "五",
+   "kana": "ご",
+   "es": [
+    "cinco"
+   ],
+   "pos": "num"
+  },
+  {
+   "id": "v:六",
+   "jp": "六",
+   "kana": "ろく",
+   "es": [
+    "seis"
+   ],
+   "pos": "num"
+  },
+  {
+   "id": "v:七",
+   "jp": "七",
+   "kana": "なな",
+   "es": [
+    "siete"
+   ],
+   "pos": "num",
+   "note": "también しち"
+  },
+  {
+   "id": "v:八",
+   "jp": "八",
+   "kana": "はち",
+   "es": [
+    "ocho"
+   ],
+   "pos": "num"
+  },
+  {
+   "id": "v:九",
+   "jp": "九",
+   "kana": "きゅう",
+   "es": [
+    "nueve"
+   ],
+   "pos": "num",
+   "note": "también く"
+  },
+  {
+   "id": "v:十",
+   "jp": "十",
+   "kana": "じゅう",
+   "es": [
+    "diez"
+   ],
+   "pos": "num",
+   "note": "じゅう; con dígitos: 10"
+  },
+  {
+   "id": "v:どの",
+   "jp": "どの",
+   "kana": "どの",
+   "es": [
+    "¿cuál? (+ sustantivo)"
+   ],
+   "pos": "pn",
+   "note": "siempre va pegado a un sustantivo: どの おもちゃ = ¿qué juguete?"
+  },
+  {
+   "id": "v:こども",
+   "jp": "こども",
+   "kana": "こども",
+   "es": [
+    "niño",
+    "niña",
+    "hijo"
+   ],
+   "pos": "n",
+   "note": "también \"los chicos\" en general"
+  },
+  {
+   "id": "v:ぼく",
+   "jp": "ぼく",
+   "kana": "ぼく",
+   "es": [
+    "yo (varón, informal)"
+   ],
+   "pos": "pn",
+   "note": "lo usan los varones, sobre todo nenes y jóvenes; entre adultos y en el trabajo se prefiere わたし"
+  },
+  {
+   "id": "v:ふくろ",
+   "jp": "ふくろ",
+   "kana": "ふくろ",
+   "es": [
+    "bolsa"
+   ],
+   "pos": "n",
+   "note": "la bolsa del súper o de papel"
+  },
+  {
+   "id": "v:ぜんぶ",
+   "jp": "ぜんぶ",
+   "kana": "ぜんぶ",
+   "es": [
+    "todo",
+    "en total"
+   ],
+   "pos": "n",
+   "note": "ぜんぶで = en total"
+  },
+  {
+   "id": "v:もういちど",
+   "jp": "もういちど",
+   "kana": "もういちど",
+   "es": [
+    "una vez más",
+    "otra vez"
+   ],
+   "pos": "exp",
+   "note": "se usa para pedir que repitan"
+  },
+  {
+   "id": "v:ゆっくり",
+   "jp": "ゆっくり",
+   "kana": "ゆっくり",
+   "es": [
+    "despacio"
+   ],
+   "pos": "adv",
+   "note": "se oye mucho en \"ゆっくりおねがいします\" (más despacio, por favor)"
+  },
+  {
+   "id": "v:それから",
+   "jp": "それから",
+   "kana": "それから",
+   "es": [
+    "y después",
+    "además"
+   ],
+   "pos": "conj",
+   "note": "para sumar otra cosa: \"y después / y además\""
+  },
+  {
+   "id": "v:ええと",
+   "jp": "ええと",
+   "kana": "ええと",
+   "es": [
+    "eh…",
+    "a ver…"
+   ],
+   "pos": "int",
+   "note": "sonido para pensar mientras buscás qué decir"
+  },
+  {
+   "id": "v:おまけ",
+   "jp": "おまけ",
+   "kana": "おまけ",
+   "es": [
+    "regalo extra",
+    "yapa"
+   ],
+   "pos": "n",
+   "note": "lo que te da el local de yapa; en las golosinas suele ser un jueguito o juguete chiquito"
+  },
+  {
+   "id": "v:ともだち",
+   "jp": "ともだち",
+   "kana": "ともだち",
+   "es": [
+    "amigo",
+    "amiga"
+   ],
+   "pos": "n",
+   "note": "amigo o amiga; vale para los dos"
+  },
+  {
+   "id": "v:おもちゃ",
+   "jp": "おもちゃ",
+   "kana": "おもちゃ",
+   "es": [
+    "juguete"
+   ],
+   "pos": "n",
+   "note": "se pronuncia おもちゃ: o-mo-cha"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:一",
+   "ch": "一",
+   "es": [
+    "uno"
+   ],
+   "on": [
+    "イチ"
+   ],
+   "kun": [
+    "ひと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una sola raya horizontal"
+    }
+   ],
+   "mn": "Una raya sola: uno. Es el kanji más fácil, el que sirve de ejemplo para todos los demás.",
+   "words": [
+    "v:一"
+   ]
+  },
+  {
+   "id": "j:二",
+   "ch": "二",
+   "es": [
+    "dos"
+   ],
+   "on": [
+    "ニ"
+   ],
+   "kun": [
+    "ふた"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "二",
+     "es": "dos rayas horizontales"
+    }
+   ],
+   "mn": "Dos rayas, dos. La de abajo es más larga, como un piso que sostiene a la de arriba. Suena に: \"ni uno ni dos\".",
+   "words": [
+    "v:二"
+   ]
+  },
+  {
+   "id": "j:三",
+   "ch": "三",
+   "es": [
+    "tres"
+   ],
+   "on": [
+    "サン"
+   ],
+   "kun": [
+    "み"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "三",
+     "es": "tres rayas horizontales"
+    }
+   ],
+   "mn": "Tres rayas, tres, con la del medio más corta. En el cartel del local lo vas a ver siempre igual, y suena さん, como el \"san\" de たなかさん.",
+   "words": [
+    "v:三"
+   ]
+  },
+  {
+   "id": "j:四",
+   "ch": "四",
+   "es": [
+    "cuatro"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "よん",
+    "よ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "una caja o ventana cerrada"
+    },
+    {
+     "p": "儿",
+     "es": "dos patitas"
+    }
+   ],
+   "mn": "Una ventana cuadrada (囗) con dos patitas (儿) adentro, como el cuarto de una casa con cuatro paredes. Se dice よん para contar y し en unas pocas palabras fijas.",
+   "words": [
+    "v:四"
+   ],
+   "confuse": [
+    "j:西"
+   ]
+  },
+  {
+   "id": "j:五",
+   "ch": "五",
+   "es": [
+    "cinco"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [
+    "いつ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "五",
+     "es": "dos rayas con una cruz en el medio, como una mano"
+    }
+   ],
+   "mn": "Dos rayas con una cruz que las ata en el medio: imaginá una mano que agarra cinco dedos. Suena ご, como el \"go\" del juego de tablero.",
+   "words": [
+    "v:五"
+   ]
+  },
+  {
+   "id": "j:六",
+   "ch": "六",
+   "es": [
+    "seis"
+   ],
+   "on": [
+    "ロク"
+   ],
+   "kun": [
+    "む"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亠",
+     "es": "tapa o techito"
+    },
+    {
+     "p": "八",
+     "es": "dos patas abiertas"
+    }
+   ],
+   "mn": "Un techito (亠) sobre dos patas (八): una mesita con seis lugares. Suena ろく, como \"roc\" en rock.",
+   "words": [
+    "v:六"
+   ]
+  },
+  {
+   "id": "j:七",
+   "ch": "七",
+   "es": [
+    "siete"
+   ],
+   "on": [
+    "シチ"
+   ],
+   "kun": [
+    "なな"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "七",
+     "es": "una cruz con la raya de abajo doblada"
+    }
+   ],
+   "mn": "Parece un 7 con una rayita cruzada, como lo escriben algunos. Siete se dice なな, y しち solo en palabras fijas.",
+   "words": [
+    "v:七"
+   ]
+  },
+  {
+   "id": "j:八",
+   "ch": "八",
+   "es": [
+    "ocho"
+   ],
+   "on": [
+    "ハチ"
+   ],
+   "kun": [
+    "や"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "八",
+     "es": "dos trazos que se abren hacia abajo"
+    }
+   ],
+   "mn": "Dos trazos que se abren como las patas de un compás: se ensancha hacia abajo, y de ahí la idea de algo que crece. Suena はち, como \"hachís\" sin la s.",
+   "words": [
+    "v:八"
+   ],
+   "confuse": [
+    "j:人",
+    "j:入"
+   ]
+  },
+  {
+   "id": "j:九",
+   "ch": "九",
+   "es": [
+    "nueve"
+   ],
+   "on": [
+    "キュウ",
+    "ク"
+   ],
+   "kun": [
+    "ここの"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "九",
+     "es": "un 9 con gancho"
+    }
+   ],
+   "mn": "Un trazo que se dobla y termina en gancho, casi un 9 de costado. Suena きゅう, casi \"quiu\".",
+   "words": [
+    "v:九"
+   ]
+  },
+  {
+   "id": "j:十",
+   "ch": "十",
+   "es": [
+    "diez"
+   ],
+   "on": [
+    "ジュウ"
+   ],
+   "kun": [
+    "とお"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "十",
+     "es": "una cruz: raya horizontal y vertical"
+    }
+   ],
+   "mn": "Una cruz: diez, el número redondo, como las dos manos cruzadas con todos los dedos. Se lee じゅう y es la que vas a ver en las monedas de diez.",
+   "words": [
+    "v:十"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:kosoado-kore",
+   "title": "これ・それ・あれ・どれ — esto, eso, aquello",
+   "pattern": "これ は [cosa] です",
+   "explain": "Son palabras que reemplazan a la cosa: これ es lo que tengo cerca mío, それ lo que tiene cerca vos (la persona con la que hablo), あれ lo que está lejos de los dos y どれ es \"¿cuál?\" entre varios. Se usan solas, sin sustantivo atrás: これは ふくろです = esto es una bolsa. El error típico es usar それ para algo que está lejos de los dos: para eso va あれ.",
+   "contrast": "これ/それ/あれ van solas; si hay un sustantivo después (este libro) cambian a この/その/あの."
+  },
+  {
+   "id": "g:kosoado-kono",
+   "title": "この・その・あの・どの + sustantivo",
+   "pattern": "この [cosa] は …",
+   "explain": "Es la misma idea de これ/それ/あれ pero pegada a un sustantivo: この ふくろ = esta bolsa, その ふくろ = esa bolsa. No pueden quedar solas: siempre tiene que haber una cosa atrás. どの es \"¿cuál?\" cuando hay varias: どの おもちゃですか. Ojo: lo que vos llamás この ふくろ (cerca tuyo), la otra persona lo llama その ふくろ.",
+   "contrast": "これ va sola (これは…); この necesita sustantivo (この ふくろは…). El truco: si no hay sustantivo, これ."
+  },
+  {
+   "id": "g:no-possessive",
+   "title": "の — de (posesión, pertenencia)",
+   "pattern": "[A] の [B]",
+   "explain": "の une dos cosas: el primero es el dueño o el grupo, el segundo lo que le pertenece. ケンくんの ふくろ = la bolsa de Ken. El error típico es invertir el orden como en español (\"la bolsa de Ken\"): en japonés el dueño va primero. Si ya se sabe de qué hablamos, se puede cortar el segundo: これは ぼくのです = esto es mío.",
+   "contrast": "は marca de qué hablamos (これは…); の une dos cosas dentro de una misma frase (ぼくの ふくろ)."
+  },
+  {
+   "id": "g:mo-also",
+   "title": "も — también",
+   "pattern": "[A] も [B] です",
+   "explain": "も significa \"también\" y va pegada a la cosa que se suma: これも おまけです = esto también es yapa. Ocupa el lugar de は: nunca se escribe は y も juntos. Un error muy común es agregar も sin sacar は: se reemplaza, no se suma.",
+   "contrast": "これは… (esto, para empezar) / これも… (esto también). Ocupan el mismo lugar: se elige una."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u13-01",
+   "jp": "ケンくん、いらっしゃいませ。",
+   "es": "Ken, ¡bienvenido!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いらっしゃいませ",
+     "v": "v:いらっしゃいませ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u13-02",
+   "jp": "これはぜんぶぼくのです。",
+   "es": "Todo esto es mío.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ",
+     "g": "g:kosoado-kore"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kore",
+    "g:no-possessive"
+   ],
+   "build": {
+    "chunks": [
+     "これは",
+     "ぜんぶ",
+     "ぼくのです"
+    ],
+    "alts": [
+     [
+      "ぜんぶ",
+      "これは",
+      "ぼくのです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u13-03",
+   "jp": "ええと、一、二、三、四、五、六、七、八、九、十。",
+   "es": "A ver… uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ええと",
+     "v": "v:ええと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四",
+     "r": "よん",
+     "v": "v:四"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "七",
+     "r": "なな",
+     "v": "v:七"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "v": "v:八"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "九",
+     "r": "きゅう",
+     "v": "v:九"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u13-04",
+   "jp": "もういちど、ゆっくりおねがいします。",
+   "es": "Otra vez, más despacio, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もういちど",
+     "v": "v:もういちど"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "もういちど",
+     "ゆっくり",
+     "おねがいします"
+    ],
+    "alts": [
+     [
+      "ゆっくり",
+      "もういちど",
+      "おねがいします"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u13-05",
+   "jp": "ぜんぶ、十ですか。",
+   "es": "¿En total son diez?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u13-06",
+   "jp": "はい、ぜんぶ十です。",
+   "es": "Sí, son diez en total.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "はい",
+     "ぜんぶ",
+     "十です"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u13-07",
+   "jp": "このふくろはだれのですか。",
+   "es": "¿De quién es esta bolsa?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono",
+    "g:no-possessive"
+   ]
+  },
+  {
+   "id": "s:u13-08",
+   "jp": "そのふくろはさとうさんのです。",
+   "es": "Esa bolsa es de Satō-san.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "さとう"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono",
+    "g:no-possessive"
+   ]
+  },
+  {
+   "id": "s:u13-09",
+   "jp": "このおもちゃはおまけです。",
+   "es": "Este juguete es de yapa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "おもちゃ",
+     "v": "v:おもちゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono"
+   ]
+  },
+  {
+   "id": "s:u13-10",
+   "jp": "これもおまけですか。",
+   "es": "¿Esto también es de yapa?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ",
+     "g": "g:kosoado-kore"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kore",
+    "g:mo-also"
+   ]
+  },
+  {
+   "id": "s:u13-11",
+   "jp": "ええ、それもおまけです。",
+   "es": "Sí, eso también es de yapa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ええ",
+     "v": "v:ええ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "それ",
+     "v": "v:それ",
+     "g": "g:kosoado-kore"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kore",
+    "g:mo-also"
+   ],
+   "build": {
+    "chunks": [
+     "ええ",
+     "それも",
+     "おまけです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u13-12",
+   "jp": "おまけはこどものです。",
+   "es": "La yapa es para los chicos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-possessive"
+   ]
+  },
+  {
+   "id": "s:u13-13",
+   "jp": "ぼくもこどもです。",
+   "es": "Yo también soy un chico.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-also"
+   ]
+  },
+  {
+   "id": "s:u13-14",
+   "jp": "それから、これもおまけです。",
+   "es": "Y además, esto también es de yapa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それから",
+     "v": "v:それから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これ",
+     "v": "v:これ",
+     "g": "g:kosoado-kore"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "おまけ",
+     "v": "v:おまけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kore",
+    "g:mo-also"
+   ],
+   "build": {
+    "chunks": [
+     "それから",
+     "これも",
+     "おまけです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u13-15",
+   "jp": "ぼくのともだちもすきです。",
+   "es": "A mi amigo también le gusta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:mo-also"
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-possessive",
+    "g:mo-also"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくの",
+     "ともだちも",
+     "すきです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u13-16",
+   "jp": "どのおもちゃですか。",
+   "es": "¿Qué juguete?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どの",
+     "v": "v:どの",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "おもちゃ",
+     "v": "v:おもちゃ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono"
+   ]
+  },
+  {
+   "id": "s:u13-17",
+   "jp": "あのおもちゃです。",
+   "es": "Aquel juguete.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの",
+     "g": "g:kosoado-kono"
+    },
+    {
+     "t": "おもちゃ",
+     "v": "v:おもちゃ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kono"
+   ]
+  },
+  {
+   "id": "s:u13-18",
+   "jp": "これはぼくの…",
+   "es": "Esto es mío…",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ",
+     "g": "g:kosoado-kore"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-possessive"
+    },
+    {
+     "t": "…",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-kore",
+    "g:no-possessive"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Diez monedas de diez",
+  "lines": [
+   {
+    "narr": "Ken vacía el bolsillo sobre el mostrador: monedas de diez, todas iguales. Al lado, una bolsa de papel que alguien se olvidó."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u13-01"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u13-02"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u13-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u13-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u13-06"
+   },
+   {
+    "narr": "Le acercás una golosina de yapa, con un juguete chiquito pegado al envase."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u13-12"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u13-13"
+   },
+   {
+    "narr": "Ken junta las monedas, las mira un rato y las vuelve a guardar. Empieza una frase y no la termina."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u13-18"
+   }
+  ],
+  "recap": "Ken partió un pedacito de su bentō y se lo dejó al gato del callejón, del otro lado de la puerta.",
+  "hook": "¿Para qué cosa exactamente está juntando plata Ken, y por qué no se lo dice a nadie?",
+  "questions": [
+   {
+    "q": "¿Cuántas monedas cuenta Ken en total?",
+    "options": [
+     "Cinco",
+     "Diez",
+     "Nueve"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Para quién dice que es la yapa?",
+    "options": [
+     "Que es para los chicos",
+     "Que es de Satō-san",
+     "Que cuesta diez"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo termina Ken su última frase, \"これは ぼくの…\"?",
+    "options": [
+     "Dice qué es",
+     "No la termina",
+     "Pregunta de quién es"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,1726 @@
+{
+ "id": "u49",
+ "n": 49,
+ "level": "N4",
+ "title": "Lo que no le dije",
+ "theme": "Condiciones y arrepentimientos: 〜ば, 〜ばよかった, 〜てほしい",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san vuelve de la estación después de despedir a Mika. Compra un café que no piensa tomar y se queda mirando la vitrina de las hebillas.",
+ "vocab": [
+  {
+   "id": "v:写す",
+   "jp": "写す",
+   "kana": "うつす",
+   "es": [
+    "copiar",
+    "fotografiar"
+   ],
+   "pos": "v5",
+   "note": "copiar a mano o a máquina; con fotos se dice 写真を とる"
+  },
+  {
+   "id": "v:真ん中",
+   "jp": "真ん中",
+   "kana": "まんなか",
+   "es": [
+    "el medio"
+   ],
+   "pos": "n",
+   "note": "の 真ん中 = en el medio de"
+  },
+  {
+   "id": "v:大声",
+   "jp": "大声",
+   "kana": "おおごえ",
+   "es": [
+    "voz alta",
+    "gritos"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:顔色",
+   "jp": "顔色",
+   "kana": "かおいろ",
+   "es": [
+    "color de la cara (semblante)"
+   ],
+   "pos": "n",
+   "note": "顔色が わるい = tener mala cara"
+  },
+  {
+   "id": "v:帰り",
+   "jp": "帰り",
+   "kana": "かえり",
+   "es": [
+    "la vuelta"
+   ],
+   "pos": "n",
+   "note": "帰りに = a la vuelta"
+  },
+  {
+   "id": "v:正しい",
+   "jp": "正しい",
+   "kana": "ただしい",
+   "es": [
+    "correcto"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:この間",
+   "jp": "この間",
+   "kana": "このあいだ",
+   "es": [
+    "el otro día"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しょうじき",
+   "jp": "しょうじき",
+   "kana": "しょうじき",
+   "es": [
+    "sincero",
+    "sinceramente"
+   ],
+   "pos": "adj-na",
+   "note": "しょうじきに = con sinceridad"
+  },
+  {
+   "id": "v:りょうしん",
+   "jp": "りょうしん",
+   "kana": "りょうしん",
+   "es": [
+    "los padres (ambos)"
+   ],
+   "pos": "n",
+   "note": "los padres de uno; para los de otro se dice ごりょうしん"
+  },
+  {
+   "id": "v:りこん",
+   "jp": "りこん",
+   "kana": "りこん",
+   "es": [
+    "divorcio"
+   ],
+   "pos": "vs",
+   "note": "りこんする = divorciarse"
+  },
+  {
+   "id": "v:気がつく",
+   "jp": "気がつく",
+   "kana": "きがつく",
+   "es": [
+    "darse cuenta"
+   ],
+   "pos": "exp",
+   "note": "気がつくと = cuando me di cuenta; に 気がつく = notar algo"
+  },
+  {
+   "id": "v:なつかしい",
+   "jp": "なつかしい",
+   "kana": "なつかしい",
+   "es": [
+    "que trae nostalgia"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:はずかしい",
+   "jp": "はずかしい",
+   "kana": "はずかしい",
+   "es": [
+    "que da vergüenza"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:くやしい",
+   "jp": "くやしい",
+   "kana": "くやしい",
+   "es": [
+    "que da bronca (frustrante)"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:むかし",
+   "jp": "むかし",
+   "kana": "むかし",
+   "es": [
+    "antes (hace mucho)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ころ",
+   "jp": "ころ",
+   "kana": "ころ",
+   "es": [
+    "época (cuando…)"
+   ],
+   "pos": "n",
+   "note": "子どもの ころ"
+  },
+  {
+   "id": "v:ちっとも",
+   "jp": "ちっとも",
+   "kana": "ちっとも",
+   "es": [
+    "(no) en absoluto"
+   ],
+   "pos": "adv",
+   "note": "va siempre con negativo: ちっとも 〜ない"
+  },
+  {
+   "id": "v:そんなに",
+   "jp": "そんなに",
+   "kana": "そんなに",
+   "es": [
+    "tanto (así)"
+   ],
+   "pos": "adv",
+   "note": "tanto (como lo que dijiste o ves cerca de vos)"
+  },
+  {
+   "id": "v:あんなに",
+   "jp": "あんなに",
+   "kana": "あんなに",
+   "es": [
+    "tanto (como aquello)"
+   ],
+   "pos": "adv",
+   "note": "tanto (como aquello que ambos vimos o recordamos)"
+  },
+  {
+   "id": "v:もし",
+   "jp": "もし",
+   "kana": "もし",
+   "es": [
+    "si (supuesto)"
+   ],
+   "pos": "adv",
+   "note": "もし 〜たら／ば"
+  },
+  {
+   "id": "v:つたえる",
+   "jp": "つたえる",
+   "kana": "つたえる",
+   "es": [
+    "transmitir (un mensaje)"
+   ],
+   "pos": "v1",
+   "note": "つたえる = hacer llegar lo que se piensa o se dice"
+  },
+  {
+   "id": "v:へんじ",
+   "jp": "へんじ",
+   "kana": "へんじ",
+   "es": [
+    "respuesta (a un mensaje)"
+   ],
+   "pos": "vs",
+   "note": "へんじを する = responder"
+  },
+  {
+   "id": "v:ゆるす",
+   "jp": "ゆるす",
+   "kana": "ゆるす",
+   "es": [
+    "perdonar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:にあう",
+   "jp": "にあう",
+   "kana": "にあう",
+   "es": [
+    "quedar bien (ropa, peinado)"
+   ],
+   "pos": "v5",
+   "note": "に あう: 〜が 〜に にあう"
+  },
+  {
+   "id": "v:かみがた",
+   "jp": "かみがた",
+   "kana": "かみがた",
+   "es": [
+    "peinado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ピアス",
+   "jp": "ピアス",
+   "kana": "ピアス",
+   "es": [
+    "aro (piercing)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おとなしい",
+   "jp": "おとなしい",
+   "kana": "おとなしい",
+   "es": [
+    "calladito (tranquilo, dócil)"
+   ],
+   "pos": "adj-i",
+   "note": "de chicos y jóvenes: tranquilo, que no da trabajo"
+  },
+  {
+   "id": "v:ひどい",
+   "jp": "ひどい",
+   "kana": "ひどい",
+   "es": [
+    "horrible",
+    "cruel"
+   ],
+   "pos": "adj-i",
+   "note": "de cosas y de personas: horrible, cruel"
+  },
+  {
+   "id": "v:まさか",
+   "jp": "まさか",
+   "kana": "まさか",
+   "es": [
+    "¡no puede ser!"
+   ],
+   "pos": "adv",
+   "note": "para algo que cuesta creer"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:写",
+   "ch": "写",
+   "es": [
+    "copiar",
+    "fotografiar"
+   ],
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "うつ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "冖",
+     "es": "una tapa o cubierta (arriba)"
+    },
+    {
+     "p": "与",
+     "es": "dar (abajo)"
+    }
+   ],
+   "mn": "Una tapa 冖 sobre algo que se \"da\" 与: ponés una hoja encima y le pasás lo que hay debajo a la otra. Copiar. シャ está en しゃしん; うつ en 写す.",
+   "words": [
+    "v:写す"
+   ]
+  },
+  {
+   "id": "j:真",
+   "ch": "真",
+   "es": [
+    "verdad",
+    "justo"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "十",
+     "es": "una cruz (arriba)"
+    },
+    {
+     "p": "目",
+     "es": "un ojo (en el centro)"
+    },
+    {
+     "p": "八",
+     "es": "dos patitas (abajo)"
+    }
+   ],
+   "mn": "Una cruz 十 de mira, un ojo 目 bien abierto y dos patitas 八 que lo sostienen: el ojo apunta justo al centro, a lo verdadero. Por eso 真ん中 es el medio exacto.",
+   "words": [
+    "v:真ん中"
+   ],
+   "confuse": [
+    "j:直",
+    "j:具"
+   ]
+  },
+  {
+   "id": "j:声",
+   "ch": "声",
+   "es": [
+    "voz"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "こえ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "声",
+     "es": "alguien de pie sobre una tarima, hablando fuerte"
+    }
+   ],
+   "mn": "Imaginá a alguien subido a una tarima, con la boca abierta, que se hace oír: la voz. En 大声 el こえ se vuelve ごえ.",
+   "words": [
+    "v:大声"
+   ]
+  },
+  {
+   "id": "j:顔",
+   "ch": "顔",
+   "es": [
+    "cara"
+   ],
+   "on": [
+    "ガン"
+   ],
+   "kun": [
+    "かお"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彦",
+     "es": "un joven apuesto (izquierda)"
+    },
+    {
+     "p": "頁",
+     "es": "la cabeza, con su ojo (derecha)"
+    }
+   ],
+   "mn": "A la izquierda 彦, un joven apuesto; a la derecha 頁, la cabeza con su ojo. Lo que se ve de la cabeza de ese joven es la cara, かお. En 顔色 se lee かおいろ.",
+   "words": [
+    "v:顔色"
+   ],
+   "confuse": [
+    "j:頭",
+    "j:題"
+   ]
+  },
+  {
+   "id": "j:帰",
+   "ch": "帰",
+   "es": [
+    "volver a casa"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "かえ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "帰",
+     "es": "al volver a casa, la escoba (巾 abajo) apoyada en la puerta"
+    }
+   ],
+   "mn": "Al volver a casa apoyás la escoba, que se ve abajo como un 巾, junto a la puerta: ya estás de vuelta. かえ en 帰り.",
+   "words": [
+    "v:帰り"
+   ]
+  },
+  {
+   "id": "j:正",
+   "ch": "正",
+   "es": [
+    "correcto"
+   ],
+   "on": [
+    "セイ",
+    "ショウ"
+   ],
+   "kun": [
+    "ただ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una línea (arriba)"
+    },
+    {
+     "p": "止",
+     "es": "detenerse (abajo)"
+    }
+   ],
+   "mn": "Un pie que se detiene 止 justo sobre la línea 一: pisar donde corresponde. Correcto, ただしい.",
+   "words": [
+    "v:正しい"
+   ],
+   "confuse": [
+    "j:止"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:conditional-ba",
+   "title": "〜ば — si… (condición)",
+   "pattern": "[godan え]ば／[ichidan]れば／[adj]ければ／なければ",
+   "explain": "ば pone la condición en primer plano: 聞けば 分かります, si preguntás, lo vas a saber. En los verbos con う la última sílaba pasa a la fila え (言う→言えば, 話す→話せば), en los verbos con る se cambia る por れば (見れば, 出れば), a los adjetivos い les toca ければ (はやければ, よければ) y a ない le toca なければ. El error típico es usarlo para algo que ya pasó o para decidir algo vos mismo (行けば 買います suena raro): lo que viene después suele ser algo que pasa solo, como poder, saber o sentir.",
+   "contrast": "たら también dice \"si\", y en el habla es el comodín que sirve para casi todo. ば se usa cuando lo importante es la condición misma: lo que pasa si se cumple (話せば 分かる). Con sustantivos (\"si es lunes\") se usa なら, que viene más adelante."
+  },
+  {
+   "id": "g:ba-yokatta",
+   "title": "〜ばよかった — hubiera sido mejor… (arrepentimiento)",
+   "pattern": "[verbo ば] よかった",
+   "explain": "Verbo en ば + よかった dice \"tendría que haber…\" o \"ojalá hubiera…\": 言えば よかった, tendría que haberlo dicho. Es lo que no hiciste y hoy lamentás. Con ない funciona al revés: 言わなければ よかった es \"tendría que no haberlo dicho\". El error típico es leer よかった como \"fue bueno\": acá hablás de algo que ya pasó y no se puede cambiar.",
+   "contrast": "〜たほうが いい es un consejo para lo que viene (話したほうが いいです); 〜ば よかった es el lamento por lo que ya pasó."
+  },
+  {
+   "id": "g:te-hoshii",
+   "title": "〜てほしい — querer que otro haga algo",
+   "pattern": "[persona] に [verbo て] ほしいです",
+   "explain": "Con て + ほしい decís que querés que otra persona haga algo: ミカに 来て ほしいです, quiero que Mika venga. La persona que lo hace va con に, no con が. Para \"no hagas\" se usa ないで ほしい. El error típico es usar たい para el otro (ミカが 来たいです quiere decir que Mika quiere venir) o dejar a quien hace la acción sin に. Con alguien por encima de vos, ほしい suena a exigencia: buscá otra forma, más cortés.",
+   "contrast": "ほしい solo es \"quiero una cosa\" (くつが ほしい); て ほしい es \"quiero que alguien haga algo\". たい es lo que querés hacer vos."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u49-01",
+   "jp": "たなかさん、顔色がわるいですね。",
+   "es": "Tanaka-san, tiene mala cara, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "顔色",
+     "r": "かおいろ",
+     "v": "v:顔色"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u49-02",
+   "jp": "気がつくと、ミカの帰りの電車はもう出ていました。",
+   "es": "Cuando me di cuenta, el tren en el que Mika volvía ya había salido.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "気がつく",
+     "r": "きがつく",
+     "v": "v:気がつく"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "帰り",
+     "r": "かえり",
+     "v": "v:帰り"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u49-03",
+   "jp": "ミカは水族館で、ノートに魚の名前を写していました。",
+   "es": "Mika, en el acuario, copiaba en su cuaderno los nombres de los peces.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "水族館",
+     "r": "すいぞくかん",
+     "v": "v:水族館"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "v": "v:魚"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "写して",
+     "r": "うつして",
+     "v": "v:写す"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "水族館で",
+     "ノートに",
+     "魚の名前を",
+     "写していました"
+    ],
+    "alts": [
+     [
+      "ミカは",
+      "水族館で",
+      "魚の名前を",
+      "ノートに",
+      "写していました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u49-04",
+   "jp": "むかしのミカは、ちっともおとなしくなかったです。",
+   "es": "La Mika de antes no era nada calladita.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちっとも",
+     "v": "v:ちっとも"
+    },
+    {
+     "t": "おとなしく",
+     "v": "v:おとなしい"
+    },
+    {
+     "t": "なかった"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u49-05",
+   "jp": "まさか、何も言わなかったんですか。",
+   "es": "¡No puede ser! ¿No le dijo nada?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まさか",
+     "v": "v:まさか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言わ",
+     "r": "いわ",
+     "v": "v:言う"
+    },
+    {
+     "t": "なかった"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u49-06",
+   "jp": "はずかしくて何も言えなかったのが、くやしいです。",
+   "es": "Me da bronca no haber podido decirle nada por la vergüenza.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "はずかしくて",
+     "v": "v:はずかしい"
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言え",
+     "r": "いえ",
+     "v": "v:言う"
+    },
+    {
+     "t": "なかった"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くやしい",
+     "v": "v:くやしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u49-07",
+   "jp": "かみがたもピアスもにあうと言えばよかったです。",
+   "es": "Tendría que haberle dicho que le quedaban bien el peinado y el piercing.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かみがた",
+     "v": "v:かみがた"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ピアス",
+     "v": "v:ピアス"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "にあう",
+     "v": "v:にあう"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言え",
+     "r": "いえ",
+     "v": "v:言う"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:ba-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-yokatta",
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "かみがたも",
+     "ピアスも",
+     "にあうと",
+     "言えば",
+     "よかったです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-08",
+   "jp": "りこんしてから、ミカにもっと電話すればよかったです。",
+   "es": "Desde el divorcio, tendría que haber llamado más a Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "りこん",
+     "v": "v:りこん"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "すれ",
+     "v": "v:する"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:ba-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-yokatta",
+    "g:conditional-ba"
+   ]
+  },
+  {
+   "id": "s:u49-09",
+   "jp": "ミカがこどものころ、もっといっしょにいればよかったです。",
+   "es": "Cuando Mika era chica, tendría que haber estado más con ella.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "いれ",
+     "v": "v:いる"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:ba-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-yokatta",
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "ミカが",
+     "こどものころ",
+     "もっと",
+     "いっしょに",
+     "いれば",
+     "よかったです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-10",
+   "jp": "ミカにしょうじきに話してほしいと言えばよかったです。",
+   "es": "Tendría que haberle dicho a Mika que quería que me hablara con sinceridad.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しょうじきに",
+     "v": "v:しょうじき"
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい",
+     "g": "g:te-hoshii"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言え",
+     "r": "いえ",
+     "v": "v:言う"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:ba-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-yokatta",
+    "g:conditional-ba",
+    "g:te-hoshii"
+   ]
+  },
+  {
+   "id": "s:u49-11",
+   "jp": "ミカは大声で、わたしにお母さんと話してほしいと言いました。",
+   "es": "Mika me dijo en voz alta que quería que hablara con su mamá.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大声",
+     "r": "おおごえ",
+     "v": "v:大声"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい",
+     "g": "g:te-hoshii"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言いました",
+     "r": "いいました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hoshii"
+   ],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "大声で",
+     "わたしに",
+     "お母さんと",
+     "話してほしいと",
+     "言いました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-12",
+   "jp": "ミカさんは、たなかさんに何をしてほしいんですか。",
+   "es": "¿Qué quiere Mika que haga usted?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい",
+     "g": "g:te-hoshii"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hoshii"
+   ]
+  },
+  {
+   "id": "s:u49-13",
+   "jp": "ミカに、わたしをゆるしてほしいです。",
+   "es": "Quiero que Mika me perdone.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ゆるして",
+     "v": "v:ゆるす"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい",
+     "g": "g:te-hoshii"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hoshii"
+   ]
+  },
+  {
+   "id": "s:u49-14",
+   "jp": "ミカさんのきもちは、聞けば分かりますよ。",
+   "es": "Lo que siente Mika, lo va a saber si le pregunta.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "聞け",
+     "r": "きけ",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "分かります",
+     "r": "わかります",
+     "v": "v:分かる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "ミカさんの",
+     "きもちは",
+     "聞けば",
+     "分かりますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-15",
+   "jp": "もしミカが東京の大学に入れば、毎週会えますね。",
+   "es": "Si Mika entra a una universidad de Tokio, podemos vernos todas las semanas, ¿no?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "もし",
+     "v": "v:もし"
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入る"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎週",
+     "r": "まいしゅう",
+     "v": "v:毎週"
+    },
+    {
+     "t": "会えます",
+     "r": "あえます",
+     "v": "v:会う"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "もしミカが",
+     "東京の大学に",
+     "入れば",
+     "毎週",
+     "会えますね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-16",
+   "jp": "言わなければ、きもちはつたえられませんね。",
+   "es": "Si uno no lo dice, lo que siente no se puede transmitir, ¿no?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "言わ",
+     "r": "いわ",
+     "v": "v:言う"
+    },
+    {
+     "t": "なけれ"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つたえられません",
+     "v": "v:つたえる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "言わなければ",
+     "きもちは",
+     "つたえられませんね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-17",
+   "jp": "ミカさんが正しければ、お母さんも分かってくれますよ。",
+   "es": "Si Mika tiene razón, su mamá también lo va a entender.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "正しけれ",
+     "r": "ただしけれ",
+     "v": "v:正しい"
+    },
+    {
+     "t": "ば",
+     "p": true,
+     "g": "g:conditional-ba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "分かって",
+     "r": "わかって",
+     "v": "v:分かる"
+    },
+    {
+     "t": "くれます",
+     "v": "v:くれる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-ba"
+   ],
+   "build": {
+    "chunks": [
+     "ミカさんが",
+     "正しければ",
+     "お母さんも",
+     "分かってくれますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u49-18",
+   "jp": "この間、ミカのむかしのしゃしんを見て、なつかしくなりました。",
+   "es": "El otro día vi una foto vieja de Mika y me dio nostalgia.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この間",
+     "r": "このあいだ",
+     "v": "v:この間"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なつかしく",
+     "v": "v:なつかしい"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Lo que no le dije",
+  "lines": [
+   {
+    "narr": "Al final le escribió a Mika, y ella eligió el acuario. Ahora Tanaka vuelve de despedirla en la estación: compra un café que no piensa tomar y se queda parado frente a la vitrina de las hebillas, con el vaso entre las manos."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u49-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-03"
+   },
+   {
+    "narr": "Cuenta que Mika casi no habló en todo el día. Y que se había hecho un piercing en la oreja."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u49-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-07"
+   },
+   {
+    "narr": "Tanaka aprieta el vaso. Te cuenta lo que Mika le dijo en el andén: que quiere estudiar en Tokio, y que además le pidió algo."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u49-12"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-11"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u49-14"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u49-16"
+   },
+   {
+    "narr": "Saca el celular y busca un nombre que hace años no marca. Lo mira un rato largo. Después lo guarda otra vez en el bolsillo."
+   }
+  ],
+  "recap": "Mika iba a venir a Tokio a ver universidades y Tanaka no sabía qué hacer con una chica de diecisiete años. Vos le sugeriste el acuario y que le preguntara a ella qué quería; él sacó el celular y lo volvió a guardar.",
+  "hook": "Tanaka buscó el número de la mamá de Mika, lo miró un rato largo y volvió a guardar el celular. Mika se lo pidió en el andén: ¿se va a animar a llamarla después de tantos años?",
+  "questions": [
+   {
+    "q": "¿Qué hacía Mika en el acuario, según Tanaka?",
+    "options": [
+     "Copiaba en su cuaderno los nombres de los peces",
+     "Sacaba fotos de los peces grandes",
+     "Buscaba un regalo para su papá"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué lamenta Tanaka no haberle dicho a Mika?",
+    "options": [
+     "Que el acuario era muy caro",
+     "Que el peinado y el piercing le quedaban bien",
+     "Que quería que viviera con él"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pidió Mika a Tanaka?",
+    "options": [
+     "Que hable con su mamá",
+     "Que le compre un celular nuevo",
+     "Que la lleve a Kioto"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

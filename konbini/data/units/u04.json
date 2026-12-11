@@ -1,0 +1,383 @@
+{
+ "id": "u04",
+ "n": 4,
+ "level": "kana",
+ "title": "El gato del callejón",
+ "theme": "Hiragana ぬ ね の は ひ ふ へ ほ",
+ "character": "c:ken",
+ "intro": "Ken, un nene de diez años con la mochila del colegio, pega la cara al vidrio. Del otro lado, en el callejón, maúlla un gato flaco.",
+ "kana": [
+  "k:ぬ",
+  "k:ね",
+  "k:の",
+  "k:は",
+  "k:ひ",
+  "k:ふ",
+  "k:へ",
+  "k:ほ"
+ ],
+ "vocab": [
+  {
+   "id": "v:はい",
+   "jp": "はい",
+   "kana": "はい",
+   "es": [
+    "sí"
+   ],
+   "pos": "int"
+  },
+  {
+   "id": "v:ねこ",
+   "jp": "ねこ",
+   "kana": "ねこ",
+   "es": [
+    "gato"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いぬ",
+   "jp": "いぬ",
+   "kana": "いぬ",
+   "es": [
+    "perro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さいふ",
+   "jp": "さいふ",
+   "kana": "さいふ",
+   "es": [
+    "billetera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はこ",
+   "jp": "はこ",
+   "kana": "はこ",
+   "es": [
+    "caja"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふね",
+   "jp": "ふね",
+   "kana": "ふね",
+   "es": [
+    "barco"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ほし",
+   "jp": "ほし",
+   "kana": "ほし",
+   "es": [
+    "estrella"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:この",
+   "jp": "この",
+   "kana": "この",
+   "es": [
+    "este",
+    "esta (+ sustantivo)"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:その",
+   "jp": "その",
+   "kana": "その",
+   "es": [
+    "ese",
+    "esa (+ sustantivo)"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:あの",
+   "jp": "あの",
+   "kana": "あの",
+   "es": [
+    "aquel",
+    "aquella (+ sustantivo)"
+   ],
+   "pos": "pn",
+   "note": "あのう (pausa) es otra palabra"
+  },
+  {
+   "id": "v:おはし",
+   "jp": "おはし",
+   "kana": "おはし",
+   "es": [
+    "palitos (para comer)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふく",
+   "jp": "ふく",
+   "kana": "ふく",
+   "es": [
+    "ropa"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u04-01",
+   "jp": "ねこ！",
+   "es": "¡Un gato!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-02",
+   "jp": "いぬ？",
+   "es": "¿Un perro?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いぬ",
+     "v": "v:いぬ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-03",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-04",
+   "jp": "あのねこ。",
+   "es": "Ese gato de allá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-05",
+   "jp": "このはこ。",
+   "es": "Esta caja.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-06",
+   "jp": "はい。",
+   "es": "Sí.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-07",
+   "jp": "おかし？",
+   "es": "¿Una golosina?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-08",
+   "jp": "いい。",
+   "es": "No, gracias. (Estoy bien así.)",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-09",
+   "jp": "ほし！",
+   "es": "¡Una estrella!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ほし",
+     "v": "v:ほし"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u04-10",
+   "jp": "いいさいふ。",
+   "es": "Linda billetera.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "さいふ",
+     "v": "v:さいふ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Del otro lado del vidrio",
+  "lines": [
+   {
+    "who": "c:ken",
+    "s": "s:u04-01"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u04-02"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u04-03"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u04-04"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u04-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u04-06"
+   },
+   {
+    "narr": "Mori sale un momento con una caja de cartón y la apoya en el callejón, junto al gato. Ken se queda adentro, saca del bolsillo una billetera con la cara de un animal, cuenta monedas en la palma, una por una, sin apuro, y mueve los labios sin hacer ruido."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u04-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u04-07"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u04-08"
+   }
+  ],
+  "hook": "¿Por qué Ken junta monedas en vez de gastarlas en golosinas?",
+  "questions": [
+   {
+    "q": "¿Qué animal cree Mori que es, primero, el del callejón?",
+    "options": [
+     "Un gato",
+     "Un perro",
+     "Un pájaro"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le dice Ken a Mori cuando él le pregunta si es un perro?",
+    "options": [
+     "はい。",
+     "いいえ。",
+     "ここ。"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Cuando el jugador le ofrece algo dulce (おかし), ¿qué responde Ken?",
+    "options": [
+     "いい。 (no, gracias)",
+     "はい。 (sí)",
+     "ほし！"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

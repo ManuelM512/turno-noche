@@ -1,0 +1,1725 @@
+{
+ "id": "u40",
+ "n": 40,
+ "level": "N4",
+ "title": "La chica nueva",
+ "theme": "Capacitar: 〜たほうがいい, 〜とき, 〜なくてもいい",
+ "character": "c:tao",
+ "intro": "Primera noche de primavera: desde la barra de la ventana se ven los primeros cerezos abiertos del parque. Mori ya no viene a la noche: ahora la noche está a tu cargo, y hoy empieza una chica nueva.",
+ "vocab": [
+  {
+   "id": "v:春休み",
+   "jp": "春休み",
+   "kana": "はるやすみ",
+   "es": [
+    "vacaciones de primavera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:今夜",
+   "jp": "今夜",
+   "kana": "こんや",
+   "es": [
+    "esta noche (más formal)"
+   ],
+   "pos": "n",
+   "note": "como こんばん; más común en avisos y pronósticos"
+  },
+  {
+   "id": "v:夜中",
+   "jp": "夜中",
+   "kana": "よなか",
+   "es": [
+    "medianoche",
+    "plena noche"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:夜食",
+   "jp": "夜食",
+   "kana": "やしょく",
+   "es": [
+    "comida de medianoche"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:毎朝",
+   "jp": "毎朝",
+   "kana": "まいあさ",
+   "es": [
+    "todas las mañanas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:今朝",
+   "jp": "今朝",
+   "kana": "けさ",
+   "es": [
+    "esta mañana"
+   ],
+   "pos": "n",
+   "note": "lectura irregular"
+  },
+  {
+   "id": "v:早起き",
+   "jp": "早起き",
+   "kana": "はやおき",
+   "es": [
+    "madrugar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:仕方",
+   "jp": "仕方",
+   "kana": "しかた",
+   "es": [
+    "manera (de hacer algo)"
+   ],
+   "pos": "n",
+   "note": "仕方が ない = no hay más remedio"
+  },
+  {
+   "id": "v:新人",
+   "jp": "新人",
+   "kana": "しんじん",
+   "es": [
+    "nuevo (en un trabajo)",
+    "novato"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:バイト",
+   "jp": "バイト",
+   "kana": "バイト",
+   "es": [
+    "trabajo de medio tiempo (coloquial)"
+   ],
+   "pos": "n",
+   "note": "abreviatura de アルバイト"
+  },
+  {
+   "id": "v:りゅうがくせい",
+   "jp": "りゅうがくせい",
+   "kana": "りゅうがくせい",
+   "es": [
+    "estudiante extranjero"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ベトナム",
+   "jp": "ベトナム",
+   "kana": "ベトナム",
+   "es": [
+    "Vietnam"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せいふく",
+   "jp": "せいふく",
+   "kana": "せいふく",
+   "es": [
+    "uniforme"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:とき",
+   "jp": "とき",
+   "kana": "とき",
+   "es": [
+    "momento",
+    "cuando"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ならべる",
+   "jp": "ならべる",
+   "kana": "ならべる",
+   "es": [
+    "acomodar (en fila, en la góndola)"
+   ],
+   "pos": "v1",
+   "note": "transitivo: を ならべる"
+  },
+  {
+   "id": "v:ならぶ",
+   "jp": "ならぶ",
+   "kana": "ならぶ",
+   "es": [
+    "hacer fila",
+    "estar en fila"
+   ],
+   "pos": "v5",
+   "note": "intransitivo: が ならぶ"
+  },
+  {
+   "id": "v:れつ",
+   "jp": "れつ",
+   "kana": "れつ",
+   "es": [
+    "fila"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ねだん",
+   "jp": "ねだん",
+   "kana": "ねだん",
+   "es": [
+    "precio"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しょうみきげん",
+   "jp": "しょうみきげん",
+   "kana": "しょうみきげん",
+   "es": [
+    "fecha de vencimiento (consumo preferente)"
+   ],
+   "pos": "n",
+   "note": "fecha hasta la que está en su mejor sabor; no es la fecha límite de seguridad (la de los bentō frescos es otra)"
+  },
+  {
+   "id": "v:てつだう",
+   "jp": "てつだう",
+   "kana": "てつだう",
+   "es": [
+    "ayudar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:気をつける",
+   "jp": "気をつける",
+   "kana": "きをつける",
+   "es": [
+    "tener cuidado"
+   ],
+   "pos": "exp",
+   "note": "〜に 気をつける"
+  },
+  {
+   "id": "v:まちがえる",
+   "jp": "まちがえる",
+   "kana": "まちがえる",
+   "es": [
+    "equivocarse",
+    "confundir"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:まちがい",
+   "jp": "まちがい",
+   "kana": "まちがい",
+   "es": [
+    "error"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ていねい",
+   "jp": "ていねい",
+   "kana": "ていねい",
+   "es": [
+    "cortés",
+    "prolijo"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:なれる",
+   "jp": "なれる",
+   "kana": "なれる",
+   "es": [
+    "acostumbrarse"
+   ],
+   "pos": "v1",
+   "note": "〜に なれる"
+  },
+  {
+   "id": "v:あわてる",
+   "jp": "あわてる",
+   "kana": "あわてる",
+   "es": [
+    "apurarse con nervios",
+    "atolondrarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:きんちょう",
+   "jp": "きんちょう",
+   "kana": "きんちょう",
+   "es": [
+    "nervios",
+    "ponerse nervioso"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:しっかり",
+   "jp": "しっかり",
+   "kana": "しっかり",
+   "es": [
+    "bien firme",
+    "con cuidado"
+   ],
+   "pos": "adv"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:春",
+   "ch": "春",
+   "es": [
+    "primavera"
+   ],
+   "on": [
+    "シュン"
+   ],
+   "kun": [
+    "はる"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "春",
+     "es": "arriba tres rayas cruzadas por un 人 (brotes y una persona que sale); abajo el sol (日)"
+    }
+   ],
+   "mn": "Arriba tres brotes (三) cruzados por una persona (人) que sale a caminar, y abajo el sol (日) que calienta: así se siente la primavera. En 春休み se lee はる.",
+   "words": [
+    "v:春休み"
+   ]
+  },
+  {
+   "id": "j:夜",
+   "ch": "夜",
+   "es": [
+    "noche"
+   ],
+   "on": [
+    "ヤ"
+   ],
+   "kun": [
+    "よる",
+    "よ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "夜",
+     "es": "un techito (亠), una persona (亻) y la luna de la tarde (夕): ya es de noche"
+    }
+   ],
+   "mn": "Bajo un techito, una persona ve asomar la luna de la tarde (夕): se hizo de noche. Se lee ヤ en 今夜 y 夜食, y よ en 夜中.",
+   "words": [
+    "v:今夜",
+    "v:夜中",
+    "v:夜食"
+   ]
+  },
+  {
+   "id": "j:朝",
+   "ch": "朝",
+   "es": [
+    "mañana (temprano)"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "あさ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "朝",
+     "es": "a la izquierda el sol saliendo entre pastos; a la derecha la luna (月) que se va"
+    }
+   ],
+   "mn": "A la izquierda el sol sale entre los pastos y a la derecha todavía queda la luna (月): es el amanecer. En 毎朝 se lee あさ; 今朝 es lectura especial: けさ.",
+   "words": [
+    "v:毎朝",
+    "v:今朝"
+   ]
+  },
+  {
+   "id": "j:早",
+   "ch": "早",
+   "es": [
+    "temprano"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [
+    "はや"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol"
+    },
+    {
+     "p": "十",
+     "es": "un palo clavado"
+    }
+   ],
+   "mn": "El sol (日) apenas asoma sobre un palo (十): todavía es muy temprano. En 早起き se lee はや.",
+   "words": [
+    "v:早起き"
+   ]
+  },
+  {
+   "id": "j:起",
+   "ch": "起",
+   "es": [
+    "levantarse",
+    "despertarse"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "お"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "走",
+     "es": "correr"
+    },
+    {
+     "p": "己",
+     "es": "uno mismo"
+    }
+   ],
+   "mn": "Para levantarte tenés que ponerte en marcha (走) vos mismo (己): ¡arriba! En 早起き se lee お (se levanta temprano).",
+   "words": [
+    "v:早起き"
+   ]
+  },
+  {
+   "id": "j:仕",
+   "ch": "仕",
+   "es": [
+    "servir",
+    "trabajar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "士",
+     "es": "caballero, funcionario"
+    }
+   ],
+   "mn": "Una persona (亻) al servicio de un caballero (士): servir, hacerse cargo de un trabajo. Se lee シ en 仕方.",
+   "words": [
+    "v:仕方"
+   ],
+   "confuse": [
+    "j:住",
+    "j:任"
+   ]
+  },
+  {
+   "id": "j:方",
+   "ch": "方",
+   "es": [
+    "manera",
+    "dirección",
+    "persona (cortés)"
+   ],
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "かた"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "方",
+     "es": "un poste con una señal que indica hacia dónde ir"
+    }
+   ],
+   "mn": "Un poste con una señal que muestra hacia dónde ir, y de ahí también el modo de hacer algo. En 仕方 se lee かた (しかた), y 方 (かた) solo es la forma cortés de decir \"persona\".",
+   "words": [
+    "v:仕方"
+   ],
+   "confuse": [
+    "j:万"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:hou-ga-ii",
+   "title": "〜たほうがいい／〜ないほうがいい — aconsejar",
+   "pattern": "[verbo た／ない] ほうが いいです",
+   "explain": "Con ほうがいい das un consejo suave: \"te conviene\". Para aconsejar hacer algo, el verbo va en た: さいしょに せいふくを きた ほうが いいですよ. Para aconsejar no hacerlo va en ない: けいたいを 見ない ほうが いいです. El error típico es decir なかった ほうが いい: para \"mejor no\" siempre es ない, aunque en español pienses en pasado.",
+   "contrast": "ほうがいい es \"te conviene\", no \"tenés que\": para una obligación de verdad se usa 〜なければなりません. Y no es una orden como 〜てください: deja que la otra persona decida."
+  },
+  {
+   "id": "g:toki",
+   "title": "〜とき — cuando",
+   "pattern": "[forma simple／adj い／adj な な／sust の] とき",
+   "explain": "とき significa \"cuando\" y se pone después de la forma simple del verbo o del adjetivo い (おつりを わたす とき, れつが 長い とき). Con adjetivo な lleva な (ひまな とき) y con sustantivo lleva の (雨の とき). El tiempo del verbo importa: 行く とき es \"cuando voy, de camino\", y 行った とき es \"cuando llegué, ya allá\". El error típico es poner ます antes: 行きます とき no se dice.",
+   "contrast": "〜とき es \"en el momento en que\"; 〜てから es \"después de terminar una cosa\" y 〜前に es \"antes de hacerla\"."
+  },
+  {
+   "id": "g:nakute-mo-ii",
+   "title": "〜なくてもいい — no hace falta",
+   "pattern": "[verbo ない → なく]ても いいです",
+   "explain": "Cuando algo no es necesario, el verbo en forma ない cambia el い final por く y se agrega ても いいです: 分からなくても いいです, しなくても いいです. Es como decir \"no hace falta que lo hagas; si no lo hacés, no pasa nada\". El error típico es confundirlo con ないでください, que es una prohibición.",
+   "contrast": "なければなりません es \"tenés que\"; なくても いい es todo lo contrario, \"no hace falta\". Y 書かないで ください es \"no escribas\", mientras que 書かなくても いい es \"podés no escribir\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u40-01",
+   "jp": "はじめまして、ベトナムから来たりゅうがくせいのタオです。",
+   "es": "Mucho gusto. Soy Tao, estudiante extranjera: vine de Vietnam.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "はじめまして",
+     "v": "v:はじめまして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ベトナム",
+     "v": "v:ベトナム"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "き",
+     "v": "v:来る"
+    },
+    {
+     "t": "りゅうがくせい",
+     "v": "v:りゅうがくせい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u40-02",
+   "jp": "バイトははじめてなので、今朝からずっときんちょうしています。",
+   "es": "Como es mi primer trabajo de medio tiempo, estoy nerviosa todo el tiempo desde esta mañana.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "バイト",
+     "v": "v:バイト"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今朝",
+     "r": "けさ",
+     "v": "v:今朝"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "きんちょう",
+     "v": "v:きんちょう"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u40-03",
+   "jp": "わたしは新人ですから、まちがいが多いとおもいます。",
+   "es": "Como soy nueva, creo que voy a cometer muchos errores.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "新人",
+     "r": "しんじん",
+     "v": "v:新人"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まちがい",
+     "v": "v:まちがい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "新人ですから",
+     "まちがいが",
+     "多いと",
+     "おもいます"
+    ],
+    "alts": [
+     [
+      "新人ですから",
+      "わたしは",
+      "まちがいが",
+      "多いと",
+      "おもいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u40-04",
+   "jp": "さいしょに、せいふくをきたほうがいいですよ。",
+   "es": "Te conviene ponerte primero el uniforme.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せいふく",
+     "v": "v:せいふく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "きた",
+     "v": "v:きる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう",
+     "g": "g:hou-ga-ii"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hou-ga-ii"
+   ],
+   "build": {
+    "chunks": [
+     "さいしょに",
+     "せいふくを",
+     "きたほうが",
+     "いいですよ"
+    ],
+    "alts": [
+     [
+      "せいふくを",
+      "さいしょに",
+      "きたほうが",
+      "いいですよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u40-05",
+   "jp": "ねだんとしょうみきげんは、しっかり見たほうがいいですよ。",
+   "es": "Te conviene fijarte bien en el precio y en la fecha de consumo preferente.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ねだん",
+     "v": "v:ねだん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "しょうみきげん",
+     "v": "v:しょうみきげん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しっかり",
+     "v": "v:しっかり"
+    },
+    {
+     "t": "見た",
+     "r": "みた",
+     "v": "v:見る"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう",
+     "g": "g:hou-ga-ii"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hou-ga-ii"
+   ]
+  },
+  {
+   "id": "s:u40-06",
+   "jp": "レジの前では、けいたいを見ないほうがいいですよ。",
+   "es": "Frente a la caja, es mejor no mirar el celular.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいたい",
+     "v": "v:けいたい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見ない",
+     "r": "みない",
+     "v": "v:見る"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう",
+     "g": "g:hou-ga-ii"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hou-ga-ii"
+   ],
+   "build": {
+    "chunks": [
+     "レジの前では",
+     "けいたいを",
+     "見ないほうが",
+     "いいですよ"
+    ],
+    "alts": [
+     [
+      "けいたいを",
+      "レジの前では",
+      "見ないほうが",
+      "いいですよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u40-07",
+   "jp": "すぐなれますから、あわてないほうがいいですよ。",
+   "es": "Enseguida te vas a acostumbrar, así que mejor no te atropelles.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "なれます",
+     "v": "v:なれる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あわてない",
+     "v": "v:あわてる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう",
+     "g": "g:hou-ga-ii"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hou-ga-ii"
+   ],
+   "build": {
+    "chunks": [
+     "すぐなれますから",
+     "あわてないほうが",
+     "いいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u40-08",
+   "jp": "夜中におなかがすいたとき、夜食を食べてもいいですか。",
+   "es": "Cuando me da hambre en plena noche, ¿puedo comer una comida de medianoche?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "夜中",
+     "r": "よなか",
+     "v": "v:夜中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おなかがすいた",
+     "v": "v:おなかがすく"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "夜食",
+     "r": "やしょく",
+     "v": "v:夜食"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べても",
+     "r": "たべても",
+     "v": "v:食べる"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ]
+  },
+  {
+   "id": "s:u40-09",
+   "jp": "おつりをわたすとき、気をつけてくださいね。",
+   "es": "Tené cuidado cuando des el vuelto, ¿sí?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わたす",
+     "v": "v:わたす"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気をつけて",
+     "r": "きをつけて",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ],
+   "build": {
+    "chunks": [
+     "おつりを",
+     "わたすとき",
+     "気をつけて",
+     "くださいね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u40-10",
+   "jp": "ひまなとき、おにぎりをていねいにならべてください。",
+   "es": "Cuando estés libre, acomodá los onigiri con prolijidad.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ひま",
+     "v": "v:ひま"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ていねい",
+     "v": "v:ていねい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならべて",
+     "v": "v:ならべる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ],
+   "build": {
+    "chunks": [
+     "ひまなとき",
+     "おにぎりを",
+     "ていねいに",
+     "ならべてください"
+    ],
+    "alts": [
+     [
+      "ひまなとき",
+      "ていねいに",
+      "おにぎりを",
+      "ならべてください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u40-11",
+   "jp": "おきゃくさんがれつにならんだとき、わたしもてつだいましょうか。",
+   "es": "Cuando los clientes hacen fila, ¿te ayudo yo también?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "れつ",
+     "v": "v:れつ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならんだ",
+     "v": "v:ならぶ"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "てつだいましょう",
+     "v": "v:てつだう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ]
+  },
+  {
+   "id": "s:u40-12",
+   "jp": "おきゃくさんがはやく話すとき、どうしますか。",
+   "es": "Cuando un cliente habla rápido, ¿qué hago?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "はやく",
+     "v": "v:はやい"
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ],
+   "build": {
+    "chunks": [
+     "おきゃくさんが",
+     "はやく",
+     "話すとき",
+     "どう",
+     "しますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u40-13",
+   "jp": "ぜんぶ分からなくてもいいですよ。",
+   "es": "No hace falta que entiendas todo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "分から",
+     "r": "わから",
+     "v": "v:分かる"
+    },
+    {
+     "t": "なくても",
+     "g": "g:nakute-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakute-mo-ii"
+   ],
+   "build": {
+    "chunks": [
+     "ぜんぶ",
+     "分からなくても",
+     "いいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u40-14",
+   "jp": "分からないときは、「もういちどおねがいします」と言ってください。",
+   "es": "Cuando no entiendas, decí: «Otra vez, por favor».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "分からない",
+     "r": "わからない",
+     "v": "v:分かる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "もういちど",
+     "v": "v:もういちど"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ]
+  },
+  {
+   "id": "s:u40-15",
+   "jp": "春休みですから、毎朝早起きしなくてもいいです。",
+   "es": "Como son las vacaciones de primavera, no tengo que madrugar todas las mañanas.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "春休み",
+     "r": "はるやすみ",
+     "v": "v:春休み"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎朝",
+     "r": "まいあさ",
+     "v": "v:毎朝"
+    },
+    {
+     "t": "早起き",
+     "r": "はやおき",
+     "v": "v:早起き"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "なくても",
+     "g": "g:nakute-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakute-mo-ii"
+   ],
+   "build": {
+    "chunks": [
+     "春休みですから",
+     "毎朝",
+     "早起きしなくても",
+     "いいです"
+    ],
+    "alts": [
+     [
+      "毎朝",
+      "春休みですから",
+      "早起きしなくても",
+      "いいです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u40-16",
+   "jp": "今夜はまだ、レジの仕方をおぼえなくてもいいですよ。",
+   "es": "Esta noche todavía no hace falta que aprendas cómo se maneja la caja.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "仕方",
+     "r": "しかた",
+     "v": "v:仕方"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おぼえ",
+     "v": "v:おぼえる"
+    },
+    {
+     "t": "なくても",
+     "g": "g:nakute-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakute-mo-ii"
+   ]
+  },
+  {
+   "id": "s:u40-17",
+   "jp": "せいふくは、毎日あらわなくてもいいですよ。",
+   "es": "No hace falta lavar el uniforme todos los días.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "せいふく",
+     "v": "v:せいふく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "あらわ",
+     "v": "v:あらう"
+    },
+    {
+     "t": "なくても",
+     "g": "g:nakute-mo-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakute-mo-ii"
+   ]
+  },
+  {
+   "id": "s:u40-18",
+   "jp": "まちがえたときは、すぐわたしに言ってください。",
+   "es": "Cuando te equivoques, decímelo enseguida.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まちがえた",
+     "v": "v:まちがえる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき",
+     "g": "g:toki"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toki"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La libreta de Tao",
+  "recap": "Mori contó que fue aprendiz en la casa de té de Hana, le devolvió el cuaderno del turno a Lucía —que lo dejó bajo el mostrador— y te puso su llave en la mano. Ya en la puerta te avisó que hoy empezaba alguien nuevo, y que lo entrenabas vos.",
+  "lines": [
+   {
+    "narr": "Primera noche de primavera. Una chica con el uniforme recién planchado y una libreta en la mano se para frente al mostrador, muy derecha."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u40-01"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u40-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u40-07"
+   },
+   {
+    "narr": "Tao abre la libreta y anota cada palabra. Le mostrás la tienda y se detiene frente a la góndola de los bentō."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u40-05"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u40-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u40-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u40-14"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u40-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u40-18"
+   },
+   {
+    "narr": "Tao escribe «Otra vez, por favor» despacio, con su mejor letra. Afuera, los cerezos del parque se ven blancos bajo el farol. Casi todos los estudiantes buscan un trabajo de día; ella pidió justo el turno noche."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Por qué está nerviosa Tao?",
+    "options": [
+     "Es su primer trabajo de medio tiempo",
+     "Llegó tarde al turno",
+     "Olvidó el uniforme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿En qué le aconsejás a Tao que se fije bien?",
+    "options": [
+     "En el precio y en la fecha de consumo preferente",
+     "En la hora del último tren",
+     "En el nombre de cada cliente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué puede decirle Tao a un cliente que habla muy rápido?",
+    "options": [
+     "Que repita: «Otra vez, por favor»",
+     "Que hable en inglés",
+     "Nada: le alcanza con sonreír"
+    ],
+    "answer": 0
+   }
+  ],
+  "hook": "Tao anota cada palabra como si al final de la noche hubiera un examen, y pidió el turno noche cuando casi todos los estudiantes buscan uno de día. ¿Para qué se está preparando, en realidad?"
+ }
+}

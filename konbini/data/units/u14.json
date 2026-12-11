@@ -1,0 +1,565 @@
+{
+ "id": "u14",
+ "n": 14,
+ "level": "kana",
+ "title": "La máquina de entradas",
+ "theme": "Katakana タ〜ノ, ダ〜ド y ッ pequeña",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san se queda diez minutos frente a la terminal de entradas del local. Te pide ayuda con una pantalla llena de katakana.",
+ "kana": [
+  "k:タ",
+  "k:チ",
+  "k:ツ",
+  "k:テ",
+  "k:ト",
+  "k:ナ",
+  "k:ニ",
+  "k:ヌ",
+  "k:ネ",
+  "k:ノ",
+  "k:ダ",
+  "k:ヂ",
+  "k:ヅ",
+  "k:デ",
+  "k:ド",
+  "k:ッ"
+ ],
+ "vocab": [
+  {
+   "id": "v:テスト",
+   "jp": "テスト",
+   "kana": "テスト",
+   "es": [
+    "prueba",
+    "examen"
+   ],
+   "pos": "n",
+   "note": "prueba o examen de la escuela; el examen oral de Yuki también sería un テスト"
+  },
+  {
+   "id": "v:ノート",
+   "jp": "ノート",
+   "kana": "ノート",
+   "es": [
+    "cuaderno"
+   ],
+   "pos": "n",
+   "note": "cuaderno de apuntes; no es \"nota\" ni \"nota de calificación\""
+  },
+  {
+   "id": "v:ネクタイ",
+   "jp": "ネクタイ",
+   "kana": "ネクタイ",
+   "es": [
+    "corbata"
+   ],
+   "pos": "n",
+   "note": "se dice \"necktie\" tal cual: el ネクタイ de oficinista"
+  },
+  {
+   "id": "v:チキン",
+   "jp": "チキン",
+   "kana": "チキン",
+   "es": [
+    "pollo (frito)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:セーター",
+   "jp": "セーター",
+   "kana": "セーター",
+   "es": [
+    "suéter",
+    "pulóver"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:コンセント",
+   "jp": "コンセント",
+   "kana": "コンセント",
+   "es": [
+    "enchufe (de pared)"
+   ],
+   "pos": "n",
+   "note": "falso amigo: no es \"consentimiento\""
+  },
+  {
+   "id": "v:デザート",
+   "jp": "デザート",
+   "kana": "デザート",
+   "es": [
+    "postre"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ドーナツ",
+   "jp": "ドーナツ",
+   "kana": "ドーナツ",
+   "es": [
+    "dona",
+    "rosquilla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:テニス",
+   "jp": "テニス",
+   "kana": "テニス",
+   "es": [
+    "tenis"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ドア",
+   "jp": "ドア",
+   "kana": "ドア",
+   "es": [
+    "puerta"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:カタカナ",
+   "jp": "カタカナ",
+   "kana": "カタカナ",
+   "es": [
+    "katakana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:チケット",
+   "jp": "チケット",
+   "kana": "チケット",
+   "es": [
+    "entrada",
+    "ticket"
+   ],
+   "pos": "n",
+   "note": "la entrada de recitales, cine, tren; en la máquina del local se compran por internet"
+  },
+  {
+   "id": "v:インターネット",
+   "jp": "インターネット",
+   "kana": "インターネット",
+   "es": [
+    "internet"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u14-01",
+   "jp": "あのう、すみません。",
+   "es": "Eh… disculpe.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-02",
+   "jp": "カタカナはちょっと…",
+   "es": "El katakana es un poco…",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "カタカナ",
+     "v": "v:カタカナ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "…",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-03",
+   "jp": "ゆっくりどうぞ。",
+   "es": "Con calma, adelante.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-04",
+   "jp": "これは何ですか。",
+   "es": "¿Qué es esto?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-05",
+   "jp": "それはチケットです。",
+   "es": "Eso es una entrada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "チケット",
+     "v": "v:チケット"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-06",
+   "jp": "チケットはインターネットですか。",
+   "es": "¿Las entradas son por internet?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "チケット",
+     "v": "v:チケット"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "インターネット",
+     "v": "v:インターネット"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-07",
+   "jp": "このノートもください。",
+   "es": "Y deme también este cuaderno.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-08",
+   "jp": "これはこどものチケットです。",
+   "es": "Esta es una entrada de niño.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "チケット",
+     "v": "v:チケット"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "これは",
+     "こどもの",
+     "チケットです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u14-09",
+   "jp": "コンセントはどこですか。",
+   "es": "¿Dónde está el enchufe?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "コンセント",
+     "v": "v:コンセント"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-10",
+   "jp": "あれです。",
+   "es": "Es aquel.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あれ",
+     "v": "v:あれ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-11",
+   "jp": "チキンもください。",
+   "es": "Y deme también pollo frito.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "チキン",
+     "v": "v:チキン"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u14-12",
+   "jp": "ネクタイはそこです。",
+   "es": "Las corbatas están ahí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ネクタイ",
+     "v": "v:ネクタイ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La pantalla llena de katakana",
+  "lines": [
+   {
+    "narr": "Tanaka-san lleva diez minutos plantado frente a la terminal de entradas del local. La pantalla está llena de katakana y, cada tanto, suspira. Al final se acerca al mostrador."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u14-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u14-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u14-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u14-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u14-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u14-06"
+   },
+   {
+    "narr": "Asentís: sí, las entradas se compran por ahí, desde la pantalla."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u14-08"
+   },
+   {
+    "narr": "Le señalás la pantalla: con dieciséis años, Mika ya no entra con entrada de niño. Tanaka-san se pone colorado; en su cabeza, su hija sigue siendo chica."
+   },
+   {
+    "narr": "En la pantalla, el recital que le gusta a su hija cae un martes. Tanaka-san mira la fecha, después el reloj, y se queda callado."
+   }
+  ],
+  "recap": "Tanaka-san te mostró una foto vieja de Mika, su hija, y te preguntó qué les gusta a las chicas de dieciséis años.",
+  "hook": "¿Podrá un hombre que siempre trabaja tomarse un día para ella?",
+  "questions": [
+   {
+    "q": "¿Qué dice Tanaka-san de las letras de la pantalla (カタカナ)?",
+    "options": [
+     "Que son un poco difíciles para él",
+     "Que le encantan",
+     "Que no las vio nunca"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pregunta Tanaka-san sobre las entradas (チケット)?",
+    "options": [
+     "Cuánto cuestan",
+     "Si son por internet",
+     "Dónde está la puerta"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Tanaka-san dice これは こどもの チケットです。 ¿Qué entrada es?",
+    "options": [
+     "La de un niño o una niña",
+     "La de un adulto",
+     "La de un jubilado"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

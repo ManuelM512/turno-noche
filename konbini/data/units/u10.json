@@ -1,0 +1,429 @@
+{
+ "id": "u10",
+ "n": 10,
+ "level": "kana",
+ "title": "¡Irasshaimase!",
+ "theme": "Yōon: ゃ ゅ ょ (きゃ, しゅ, ちょ…)",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san aparece justo cuando aprendés a decir \"irasshaimase\". Pide un gyūdon, un té y, \"ya que estamos\", algo más que no se anima a decir.",
+ "kana": [
+  "k:ゃ",
+  "k:ゅ",
+  "k:ょ",
+  "k:きゃ",
+  "k:きゅ",
+  "k:きょ",
+  "k:しゃ",
+  "k:しゅ",
+  "k:しょ",
+  "k:ちゃ",
+  "k:ちゅ",
+  "k:ちょ",
+  "k:じゃ",
+  "k:じゅ",
+  "k:じょ",
+  "k:りょ",
+  "k:ひゃ",
+  "k:ぎゅ"
+ ],
+ "vocab": [
+  {
+   "id": "v:いらっしゃいませ",
+   "jp": "いらっしゃいませ",
+   "kana": "いらっしゃいませ",
+   "es": [
+    "¡bienvenido! (al cliente)"
+   ],
+   "pos": "exp",
+   "note": "lo dice el personal al entrar el cliente; el cliente no contesta, y no es descortés"
+  },
+  {
+   "id": "v:おちゃ",
+   "jp": "おちゃ",
+   "kana": "おちゃ",
+   "es": [
+    "té verde",
+    "té"
+   ],
+   "pos": "n",
+   "note": "té verde: el té de todos los días en Japón"
+  },
+  {
+   "id": "v:ちょっと",
+   "jp": "ちょっと",
+   "kana": "ちょっと",
+   "es": [
+    "un poco",
+    "un momento"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:ちょうど",
+   "jp": "ちょうど",
+   "kana": "ちょうど",
+   "es": [
+    "justo",
+    "exacto"
+   ],
+   "pos": "adv",
+   "note": "en la caja, \"ちょうど\" = pagó justo, sin vuelto; también \"justo, en este momento\""
+  },
+  {
+   "id": "v:しょうゆ",
+   "jp": "しょうゆ",
+   "kana": "しょうゆ",
+   "es": [
+    "salsa de soja"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぎゅうにゅう",
+   "jp": "ぎゅうにゅう",
+   "kana": "ぎゅうにゅう",
+   "es": [
+    "leche"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぎゅうどん",
+   "jp": "ぎゅうどん",
+   "kana": "ぎゅうどん",
+   "es": [
+    "gyūdon (bol de arroz con carne)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おきゃくさん",
+   "jp": "おきゃくさん",
+   "kana": "おきゃくさん",
+   "es": [
+    "cliente"
+   ],
+   "pos": "n",
+   "note": "se usa para hablarle al cliente: \"señor/señora\" en la tienda"
+  },
+  {
+   "id": "v:しゃしん",
+   "jp": "しゃしん",
+   "kana": "しゃしん",
+   "es": [
+    "foto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じゃあ",
+   "jp": "じゃあ",
+   "kana": "じゃあ",
+   "es": [
+    "bueno, entonces"
+   ],
+   "pos": "conj",
+   "note": "para decidir o cerrar algo: \"bueno, entonces\""
+  },
+  {
+   "id": "v:きゅうり",
+   "jp": "きゅうり",
+   "kana": "きゅうり",
+   "es": [
+    "pepino"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:びよういん",
+   "jp": "びよういん",
+   "kana": "びよういん",
+   "es": [
+    "peluquería"
+   ],
+   "pos": "n",
+   "note": "¡no confundir con びょういん (hospital)!"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u10-01",
+   "jp": "いらっしゃいませ。",
+   "es": "¡Bienvenido a la tienda!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いらっしゃいませ",
+     "v": "v:いらっしゃいませ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-02",
+   "jp": "ぎゅうどん、おちゃ、おねがいします。",
+   "es": "Un gyūdon y un té, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ぎゅうどん",
+     "v": "v:ぎゅうどん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-03",
+   "jp": "しょうゆ？",
+   "es": "¿Salsa de soja?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しょうゆ",
+     "v": "v:しょうゆ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-04",
+   "jp": "じゃあ、おねがいします。",
+   "es": "Bueno, entonces sí, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "じゃあ",
+     "v": "v:じゃあ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-05",
+   "jp": "ちょうど。",
+   "es": "Justo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-06",
+   "jp": "ちょっと…",
+   "es": "Eh... un momento.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "…",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-07",
+   "jp": "しゃしん。",
+   "es": "Una foto.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-08",
+   "jp": "だれ？",
+   "es": "¿Quién es?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-09",
+   "jp": "おきゃくさん、どうぞ。",
+   "es": "Aquí tiene.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u10-10",
+   "jp": "ぎゅうにゅう、どこ？",
+   "es": "¿Dónde está la leche?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ぎゅうにゅう",
+     "v": "v:ぎゅうにゅう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Gyūdon, té y una foto",
+  "lines": [
+   {
+    "narr": "Justo cuando Mori te enseña a decir la bienvenida, la puerta se abre: es Tanaka-san, con el saco arrugado y cara de apuro."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u10-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u10-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u10-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u10-04"
+   },
+   {
+    "narr": "Calentás el gyūdon, servís el té y cobrás. Tanaka-san paga con billetes y monedas."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u10-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u10-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u10-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u10-08"
+   },
+   {
+    "narr": "Tanaka-san da vuelta el celular: una nena de uniforme de primaria. Es Mika, su hija; la foto es de hace años y ahora tiene dieciséis. Con la voz bajita te pregunta qué cosas les gustan a las chicas de esa edad. Ni vos ni él saben cómo seguir."
+   }
+  ],
+  "recap": "Tanaka-san se detuvo un segundo frente a una vitrina con hebillas de colores para el pelo y siguió de largo.",
+  "hook": "¿Por qué la única foto que Tanaka-san tiene de su hija es de cuando iba a la primaria?",
+  "questions": [
+   {
+    "q": "¿Qué pide Tanaka-san?",
+    "options": [
+     "Un gyūdon y un té",
+     "Leche y salsa de soja",
+     "Un onigiri y un té"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "El jugador pregunta しょうゆ？. ¿Qué contesta Tanaka-san?",
+    "options": [
+     "Que no, gracias",
+     "Que sí, por favor",
+     "Que prefiere pagar ya"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Tanaka-san dice しゃしん。 y el jugador pregunta だれ？. ¿Qué muestra Tanaka-san?",
+    "options": [
+     "Una foto",
+     "Un mapa",
+     "Un boleto"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

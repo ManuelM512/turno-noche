@@ -1,0 +1,1657 @@
+{
+ "id": "u41",
+ "n": 41,
+ "level": "N4",
+ "title": "Una valija para seis meses",
+ "theme": "Empacar y elegir: の y こと para nominalizar; 〜にする",
+ "character": "c:yuki",
+ "intro": "Es la última noche de Yuki en Tokio. Llega con una valija abierta y la vacía sobre el mostrador: tiene que elegir qué entra y qué se queda.",
+ "vocab": [
+  {
+   "id": "v:旅",
+   "jp": "旅",
+   "kana": "たび",
+   "es": [
+    "viaje (largo, con algo de aventura)"
+   ],
+   "pos": "n",
+   "note": "más largo y con aire de aventura que りょこう"
+  },
+  {
+   "id": "v:送る",
+   "jp": "送る",
+   "kana": "おくる",
+   "es": [
+    "mandar",
+    "enviar",
+    "acompañar (a alguien)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:自分",
+   "jp": "自分",
+   "kana": "じぶん",
+   "es": [
+    "uno mismo"
+   ],
+   "pos": "n",
+   "note": "自分で = por uno mismo, sin ayuda"
+  },
+  {
+   "id": "v:着く",
+   "jp": "着く",
+   "kana": "つく",
+   "es": [
+    "llegar"
+   ],
+   "pos": "v5",
+   "note": "〜に 着く"
+  },
+  {
+   "id": "v:出発",
+   "jp": "出発",
+   "kana": "しゅっぱつ",
+   "es": [
+    "partida (de un viaje)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:思い出",
+   "jp": "思い出",
+   "kana": "おもいで",
+   "es": [
+    "recuerdo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:思い出す",
+   "jp": "思い出す",
+   "kana": "おもいだす",
+   "es": [
+    "acordarse (de algo)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:安心",
+   "jp": "安心",
+   "kana": "あんしん",
+   "es": [
+    "tranquilidad",
+    "quedarse tranquilo"
+   ],
+   "pos": "vs",
+   "note": "安心する = quedarse tranquilo; 安心だ = da tranquilidad"
+  },
+  {
+   "id": "v:心",
+   "jp": "心",
+   "kana": "こころ",
+   "es": [
+    "corazón (los sentimientos)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:持ち物",
+   "jp": "持ち物",
+   "kana": "もちもの",
+   "es": [
+    "cosas que uno lleva",
+    "pertenencias"
+   ],
+   "pos": "n",
+   "note": "lo que llevás encima o en la valija"
+  },
+  {
+   "id": "v:スーツケース",
+   "jp": "スーツケース",
+   "kana": "スーツケース",
+   "es": [
+    "valija"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:くうこう",
+   "jp": "くうこう",
+   "kana": "くうこう",
+   "es": [
+    "aeropuerto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:よやく",
+   "jp": "よやく",
+   "kana": "よやく",
+   "es": [
+    "reserva"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:じゅんび",
+   "jp": "じゅんび",
+   "kana": "じゅんび",
+   "es": [
+    "preparativos",
+    "prepararse"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:りゅうがく",
+   "jp": "りゅうがく",
+   "kana": "りゅうがく",
+   "es": [
+    "estudiar en el exterior"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:ホームステイ",
+   "jp": "ホームステイ",
+   "kana": "ホームステイ",
+   "es": [
+    "estadía con una familia"
+   ],
+   "pos": "n",
+   "note": "vivir en la casa de una familia del país"
+  },
+  {
+   "id": "v:えらぶ",
+   "jp": "えらぶ",
+   "kana": "えらぶ",
+   "es": [
+    "elegir"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:きめる",
+   "jp": "きめる",
+   "kana": "きめる",
+   "es": [
+    "decidir"
+   ],
+   "pos": "v1",
+   "note": "transitivo: を きめる"
+  },
+  {
+   "id": "v:きまる",
+   "jp": "きまる",
+   "kana": "きまる",
+   "es": [
+    "quedar decidido"
+   ],
+   "pos": "v5",
+   "note": "intransitivo: が きまる"
+  },
+  {
+   "id": "v:しゅみ",
+   "jp": "しゅみ",
+   "kana": "しゅみ",
+   "es": [
+    "pasatiempo",
+    "hobby"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きょうみ",
+   "jp": "きょうみ",
+   "kana": "きょうみ",
+   "es": [
+    "interés"
+   ],
+   "pos": "n",
+   "note": "〜に きょうみが ある"
+  },
+  {
+   "id": "v:とくい",
+   "jp": "とくい",
+   "kana": "とくい",
+   "es": [
+    "ser bueno para algo",
+    "fuerte (en algo)"
+   ],
+   "pos": "adj-na",
+   "note": "se usa también para uno mismo"
+  },
+  {
+   "id": "v:にがて",
+   "jp": "にがて",
+   "kana": "にがて",
+   "es": [
+    "ser malo para algo",
+    "no llevarse bien con"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:わすれもの",
+   "jp": "わすれもの",
+   "kana": "わすれもの",
+   "es": [
+    "objeto olvidado"
+   ],
+   "pos": "n",
+   "note": "わすれものを する = olvidarse algo; también el cartel de \"objetos perdidos\""
+  },
+  {
+   "id": "v:かならず",
+   "jp": "かならず",
+   "kana": "かならず",
+   "es": [
+    "sin excepción",
+    "seguro (que lo hago)"
+   ],
+   "pos": "adv",
+   "note": "una promesa tuya, sin excepciones"
+  },
+  {
+   "id": "v:ちゃんと",
+   "jp": "ちゃんと",
+   "kana": "ちゃんと",
+   "es": [
+    "como corresponde",
+    "bien hecho"
+   ],
+   "pos": "adv",
+   "note": "se usa mucho para pedir o prometer: ちゃんと 食べる"
+  },
+  {
+   "id": "v:れんらく",
+   "jp": "れんらく",
+   "kana": "れんらく",
+   "es": [
+    "contacto",
+    "avisar"
+   ],
+   "pos": "vs",
+   "note": "れんらくする = avisar, ponerse en contacto"
+  },
+  {
+   "id": "v:そろそろ",
+   "jp": "そろそろ",
+   "kana": "そろそろ",
+   "es": [
+    "ya casi (es hora)"
+   ],
+   "pos": "adv",
+   "note": "para avisar que ya es hora de cambiar de actividad o de irse"
+  },
+  {
+   "id": "v:ぜったい",
+   "jp": "ぜったい",
+   "kana": "ぜったい",
+   "es": [
+    "absolutamente",
+    "sí o sí"
+   ],
+   "pos": "adv",
+   "note": "más fuerte que かならず; también con negativo: ぜったい しない"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:旅",
+   "ch": "旅",
+   "es": [
+    "viaje"
+   ],
+   "on": [
+    "リョ"
+   ],
+   "kun": [
+    "たび"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "旅",
+     "es": "una bandera al frente y gente que camina detrás"
+    }
+   ],
+   "mn": "Una bandera al frente y gente que la sigue, paso a paso: un grupo de viajeros en marcha. Y la palabra, たび, suena a un viaje largo, de esos que se cuentan después.",
+   "words": [
+    "v:旅"
+   ],
+   "confuse": [
+    "j:族"
+   ]
+  },
+  {
+   "id": "j:送",
+   "ch": "送",
+   "es": [
+    "enviar",
+    "mandar"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [
+    "おく"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "关",
+     "es": "dos manos que alzan un paquete"
+    }
+   ],
+   "mn": "Un paquete que alguien alza con las dos manos (关) y que echa a andar por el camino (辶): lo mandás a su destino. Es 送る, mandar o acompañar.",
+   "words": [
+    "v:送る"
+   ]
+  },
+  {
+   "id": "j:自",
+   "ch": "自",
+   "es": [
+    "uno mismo"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "自",
+     "es": "una nariz vista de frente"
+    }
+   ],
+   "mn": "Una nariz dibujada de frente. Cuando decís \"yo\" en Japón te señalás la nariz: de ahí, uno mismo, 自分.",
+   "words": [
+    "v:自分"
+   ],
+   "confuse": [
+    "j:白",
+    "j:目"
+   ]
+  },
+  {
+   "id": "j:着",
+   "ch": "着",
+   "es": [
+    "llegar",
+    "ponerse (ropa)"
+   ],
+   "on": [
+    "チャク"
+   ],
+   "kun": [
+    "つ",
+    "き"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "羊",
+     "es": "oveja (lana, abrigo)"
+    },
+    {
+     "p": "目",
+     "es": "ojo"
+    }
+   ],
+   "mn": "Llegás al destino con el abrigo de lana de oveja (羊) bien puesto, y alguien te ve con sus propios ojos (目). 着く es llegar, y 着る, ponerse la ropa.",
+   "words": [
+    "v:着く"
+   ],
+   "confuse": [
+    "j:差"
+   ]
+  },
+  {
+   "id": "j:発",
+   "ch": "発",
+   "es": [
+    "partir",
+    "salir"
+   ],
+   "on": [
+    "ハツ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "発",
+     "es": "arriba dos pies que arrancan"
+    }
+   ],
+   "mn": "Arriba se ven dos pies (癶) que arrancan de golpe; la forma antigua, 發, traía además un arco que dispara. Algo sale disparado: partir, como en 出発.",
+   "words": [
+    "v:出発"
+   ],
+   "confuse": [
+    "j:登"
+   ]
+  },
+  {
+   "id": "j:思",
+   "ch": "思",
+   "es": [
+    "pensar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "おも"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "田",
+     "es": "campo cuadriculado (la cabeza)"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "La cabeza (田) apoyada sobre el corazón (心): pensar es cuando la cabeza y el corazón se ponen a hablar. Por eso 思う es pensar con sentimiento, y 思い出 es lo que vuelve a la cabeza y al corazón.",
+   "words": [
+    "v:思い出",
+    "v:思い出す"
+   ],
+   "confuse": [
+    "j:悪",
+    "j:恩"
+   ]
+  },
+  {
+   "id": "j:心",
+   "ch": "心",
+   "es": [
+    "corazón"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "こころ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "心",
+     "es": "un corazón: una curva abajo y gotitas de sentimiento arriba"
+    }
+   ],
+   "mn": "Un corazón dibujado con una curva como un cuenco y tres puntitos que saltan, como latidos. En 安心 (tranquilidad) el corazón queda en paz.",
+   "words": [
+    "v:心",
+    "v:安心"
+   ],
+   "confuse": [
+    "j:必"
+   ]
+  },
+  {
+   "id": "j:持",
+   "ch": "持",
+   "es": [
+    "tener en la mano",
+    "llevar"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "も"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "寺",
+     "es": "templo"
+    }
+   ],
+   "mn": "La mano (扌) junto al templo (寺): en un templo todo se sostiene con cuidado, con la mano bien firme. Es 持つ, y en 持ち物 son las cosas que llevás con vos.",
+   "words": [
+    "v:持ち物"
+   ],
+   "confuse": [
+    "j:待",
+    "j:特"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:no-nominalizer",
+   "title": "の — convertir una acción en sustantivo (話すのが すき)",
+   "pattern": "[forma simple] の が／を／は",
+   "explain": "En japonés el verbo solo no puede ser sujeto: 読むが すき no existe. Le ponés の detrás y se vuelve una \"cosa\": 本を 読むのが すき, 話すのが にがて, 見るのが たのしい. También sirve con ver, oír y olvidar (話すのを 聞く, わすれるのが こわい) y para decir \"lo que es…\" (こわいのは…). El error típico es copiar el español, \"leer me gusta\", y dejar el verbo pelado.",
+   "contrast": "Con 見る, 聞く y わすれる usá siempre の. Para definir o dar reglas (\"mi hobby es…\", \"lo importante es…\") va こと."
+  },
+  {
+   "id": "g:koto-nominalizer",
+   "title": "こと — \"el hecho de…\", definiciones (しゅみは 〜ことです)",
+   "pattern": "[forma simple] こと",
+   "explain": "こと también convierte un verbo en sustantivo, pero suena más a \"el hecho de…\": una definición, una meta, una regla. しゅみは 本を 読む ことです es \"mi hobby es leer\", y 大切な ことは わすれものを しない ことです es \"lo importante es no olvidarse nada\". Lo que va antes de こと está en forma simple (読む, しない). Es el mismo こと de ことが できます, que ya conocés.",
+   "contrast": "の es más de lo que percibís o sentís (見るのが すき); こと es más de ideas, definiciones y reglas. Con しゅみは…ことです, no se usa の."
+  },
+  {
+   "id": "g:ni-suru",
+   "title": "〜にする — elegir, decidirse por",
+   "pattern": "[cosa] に します",
+   "explain": "Cuando elegís entre opciones marcás lo elegido con に y decís する: コーヒーに します es \"voy a tomar café\", \"me quedo con el café\". Es lo que más vas a escuchar y decir frente a un mostrador: どれに しますか, これに します. El error típico es usar を (コーヒーを します ✗), que no significa elegir.",
+   "contrast": "にする lo decidís vos, a propósito; になる sucede solo (u39): 大人に なる = llegar a ser adulto, 大人に する = hacer a alguien adulto. Y きめる/きまる: きめる lo decidís vos, きまる queda decidido."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u41-01",
+   "jp": "持ち物がスーツケースにぜんぶは入らないよ。",
+   "es": "No entran todas mis cosas en la valija.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "持ち物",
+     "r": "もちもの",
+     "v": "v:持ち物"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "スーツケース",
+     "v": "v:スーツケース"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "入らない",
+     "r": "はいらない",
+     "v": "v:入る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u41-02",
+   "jp": "えらぶのはたいへんだね。",
+   "es": "Elegir es difícil, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "えらぶ",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-nominalizer"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たいへん",
+     "v": "v:たいへん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-nominalizer"
+   ]
+  },
+  {
+   "id": "s:u41-03",
+   "jp": "自分できめるのがにがてだよ。",
+   "es": "Decidir por mi cuenta se me da mal.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "きめる",
+     "v": "v:きめる"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-nominalizer"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "にがて",
+     "v": "v:にがて"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-nominalizer"
+   ],
+   "build": {
+    "chunks": [
+     "自分で",
+     "きめるのが",
+     "にがてだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u41-04",
+   "jp": "セーターはやめて、この古いじしょにする。",
+   "es": "Dejo el suéter y me quedo con este diccionario viejo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "セーター",
+     "v": "v:セーター"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やめて",
+     "v": "v:やめる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "じしょ",
+     "v": "v:じしょ"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "セーターは",
+     "やめて",
+     "この古いじしょに",
+     "する"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u41-05",
+   "jp": "これできまったね。",
+   "es": "Con esto ya quedó decidido, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "きまった",
+     "v": "v:きまる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u41-06",
+   "jp": "りゅうがくでもしゅみは本を読むことだよ。",
+   "es": "Aunque estudie afuera, mi pasatiempo es leer.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "りゅうがく",
+     "v": "v:りゅうがく"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "しゅみ",
+     "v": "v:しゅみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読む",
+     "r": "よむ",
+     "v": "v:読む"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-nominalizer"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-nominalizer"
+   ]
+  },
+  {
+   "id": "s:u41-07",
+   "jp": "旅のじゅんびで大切なことは、わすれものをしないことだよね。",
+   "es": "Lo importante al preparar un viaje es no olvidarse nada, ¿no?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "旅",
+     "r": "たび",
+     "v": "v:旅"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "じゅんび",
+     "v": "v:じゅんび"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わすれもの",
+     "v": "v:わすれもの"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しない",
+     "v": "v:する"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-nominalizer"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-nominalizer"
+   ]
+  },
+  {
+   "id": "s:u41-08",
+   "jp": "くうこうへは電車にする？",
+   "es": "¿Al aeropuerto vas en tren?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "くうこう",
+     "v": "v:くうこう"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-suru"
+   ]
+  },
+  {
+   "id": "s:u41-09",
+   "jp": "にもつがおもいから、タクシーにする。",
+   "es": "Como el equipaje pesa, voy en taxi.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "にもつ",
+     "v": "v:にもつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "にもつが",
+     "おもいから",
+     "タクシーに",
+     "する"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u41-10",
+   "jp": "出発はあしたの午後で、着くのはあさってのあさだよ。",
+   "es": "Salgo mañana a la tarde y llego pasado mañana a la mañana.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "出発",
+     "r": "しゅっぱつ",
+     "v": "v:出発"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "v": "v:午後"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "着く",
+     "r": "つく",
+     "v": "v:着く"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-nominalizer"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あさって",
+     "v": "v:あさって"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-nominalizer"
+   ],
+   "build": {
+    "chunks": [
+     "出発は",
+     "あしたの午後で",
+     "着くのは",
+     "あさってのあさだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u41-11",
+   "jp": "ゆきさんは話すのがとくいになったね。",
+   "es": "Te volviste buena para hablar, ¿eh?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-nominalizer"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "とくい",
+     "v": "v:とくい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-nominalizer"
+   ]
+  },
+  {
+   "id": "s:u41-12",
+   "jp": "いちばんこわいのは、一人になることだよ。",
+   "es": "Lo que más miedo me da es quedarme sola.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "こわい",
+     "v": "v:こわい"
+    },
+    {
+     "t": "の",
+     "p": true,
+     "g": "g:no-nominalizer"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-nominalizer"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:no-nominalizer",
+    "g:koto-nominalizer"
+   ],
+   "build": {
+    "chunks": [
+     "いちばんこわいのは",
+     "一人に",
+     "なることだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u41-13",
+   "jp": "メールでれんらくすることができるから、安心だよ。",
+   "es": "Podemos mantenernos en contacto por mail, así que podés estar tranquila.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "れんらく",
+     "v": "v:れんらく"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-nominalizer"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安心",
+     "r": "あんしん",
+     "v": "v:安心"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-nominalizer"
+   ],
+   "build": {
+    "chunks": [
+     "メールで",
+     "れんらくすることが",
+     "できるから",
+     "安心だよ"
+    ],
+    "alts": [
+     [
+      "れんらくすることが",
+      "メールで",
+      "できるから",
+      "安心だよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u41-14",
+   "jp": "店のしゃしんをぜったい送ってね。",
+   "es": "Mandame fotos del local, sí o sí.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ぜったい",
+     "v": "v:ぜったい"
+    },
+    {
+     "t": "送って",
+     "r": "おくって",
+     "v": "v:送る"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "店の",
+     "しゃしんを",
+     "ぜったい",
+     "送ってね"
+    ],
+    "alts": [
+     [
+      "ぜったい",
+      "店の",
+      "しゃしんを",
+      "送ってね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u41-15",
+   "jp": "うん、かならず送るよ。",
+   "es": "Dale, sin falta te las mando.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "うん",
+     "v": "v:うん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かならず",
+     "v": "v:かならず"
+    },
+    {
+     "t": "送る",
+     "r": "おくる",
+     "v": "v:送る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u41-16",
+   "jp": "そろそろコーヒーにする？",
+   "es": "Ya va siendo hora, ¿tomamos un café?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そろそろ",
+     "v": "v:そろそろ"
+    },
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-suru"
+   ]
+  },
+  {
+   "id": "s:u41-17",
+   "jp": "ここで食べたもちをきっと思い出すよ。",
+   "es": "Seguro me voy a acordar del mochi que comí acá.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "食べた",
+     "r": "たべた",
+     "v": "v:食べる"
+    },
+    {
+     "t": "もち",
+     "v": "v:もち"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "思い出す",
+     "r": "おもいだす",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ここで",
+     "食べたもちを",
+     "きっと",
+     "思い出すよ"
+    ],
+    "alts": [
+     [
+      "きっと",
+      "ここで",
+      "食べたもちを",
+      "思い出すよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u41-18",
+   "jp": "この店の思い出は、ずっと心の中にあるよ。",
+   "es": "Los recuerdos de esta tienda siempre están en mi corazón.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "思い出",
+     "r": "おもいで",
+     "v": "v:思い出"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "La valija de Yuki",
+  "lines": [
+   {
+    "narr": "Es la última noche de Yuki en Tokio. Llega con la valija abierta de par en par y vacía todo sobre el mostrador: un suéter grueso, libros, un diccionario viejo de tapas gastadas. No entra todo."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u41-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u41-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u41-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u41-05"
+   },
+   {
+    "narr": "Yuki cierra la valija, pero se queda con las manos sobre la tapa. Afuera pasa un taxi y ella no lo mira. Después habla más bajo."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u41-11"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u41-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u41-13"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u41-14"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u41-15"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u41-18"
+   }
+  ],
+  "recap": "Yuki abrió el sobre y aprobó el examen oral de español; en abril se va seis meses a estudiar a Buenos Aires, y te pidió que le enseñes a decir \"che\".",
+  "hook": "Yuki dejó el suéter grueso para que entrara el diccionario, y en Buenos Aires el otoño ya va camino al invierno. Cuando por fin te escriba, ¿qué le va a faltar más: el abrigo o el local?",
+  "questions": [
+   {
+    "q": "¿Qué elige llevar Yuki en lugar del suéter?",
+    "options": [
+     "El diccionario viejo",
+     "Un libro de cuentos",
+     "Una bufanda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué es lo que más miedo le da ahora a Yuki?",
+    "options": [
+     "Hablar en español",
+     "Perder el avión",
+     "Quedarse sola"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué le pide Yuki al jugador al final?",
+    "options": [
+     "Que la acompañe al aeropuerto",
+     "Que le guarde el diccionario",
+     "Que le mande fotos del local"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

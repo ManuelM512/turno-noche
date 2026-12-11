@@ -1,0 +1,1635 @@
+{
+ "id": "u43",
+ "n": 43,
+ "level": "N4",
+ "title": "Mika viene a Tokio",
+ "theme": "Planear una visita: 〜たら, 〜てみる, 〜でも (sugerir)",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san entra con una lista escrita en el reverso de un ticket: en agosto Mika viene de Osaka a conocer universidades, y él no tiene idea de adónde llevarla.",
+ "vocab": [
+  {
+   "id": "v:東京",
+   "jp": "東京",
+   "kana": "とうきょう",
+   "es": [
+    "Tokio"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:京都",
+   "jp": "京都",
+   "kana": "きょうと",
+   "es": [
+    "Kioto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:都合",
+   "jp": "都合",
+   "kana": "つごう",
+   "es": [
+    "conveniencia (si a uno le viene bien)"
+   ],
+   "pos": "n",
+   "note": "都合が いい／わるい"
+  },
+  {
+   "id": "v:間に合う",
+   "jp": "間に合う",
+   "kana": "まにあう",
+   "es": [
+    "llegar a tiempo"
+   ],
+   "pos": "v5",
+   "note": "〜に 間に合う: llegar a tiempo a algo (a una reunión, a un tren)"
+  },
+  {
+   "id": "v:水族館",
+   "jp": "水族館",
+   "kana": "すいぞくかん",
+   "es": [
+    "acuario"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:近所",
+   "jp": "近所",
+   "kana": "きんじょ",
+   "es": [
+    "el barrio (los alrededores)",
+    "vecindario"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:見物",
+   "jp": "見物",
+   "kana": "けんぶつ",
+   "es": [
+    "recorrer (como turista)"
+   ],
+   "pos": "vs",
+   "note": "東京見物 = recorrer Tokio como turista; 見物する = hacer turismo"
+  },
+  {
+   "id": "v:人気",
+   "jp": "人気",
+   "kana": "にんき",
+   "es": [
+    "popularidad"
+   ],
+   "pos": "n",
+   "note": "人気が ある = ser popular"
+  },
+  {
+   "id": "v:高校",
+   "jp": "高校",
+   "kana": "こうこう",
+   "es": [
+    "secundaria superior (15–18 años)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:高校生",
+   "jp": "高校生",
+   "kana": "こうこうせい",
+   "es": [
+    "estudiante de secundaria superior"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:むすめ",
+   "jp": "むすめ",
+   "kana": "むすめ",
+   "es": [
+    "hija"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:むすこ",
+   "jp": "むすこ",
+   "kana": "むすこ",
+   "es": [
+    "hijo (varón)"
+   ],
+   "pos": "n",
+   "note": "para el hijo de otro se dice むすこさん"
+  },
+  {
+   "id": "v:じゅけん",
+   "jp": "じゅけん",
+   "kana": "じゅけん",
+   "es": [
+    "rendir examen de ingreso"
+   ],
+   "pos": "vs",
+   "note": "じゅけんする = rendir el examen de ingreso (a un colegio o universidad)"
+  },
+  {
+   "id": "v:オープンキャンパス",
+   "jp": "オープンキャンパス",
+   "kana": "オープンキャンパス",
+   "es": [
+    "jornada de puertas abiertas (universidad)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:とまる",
+   "jp": "とまる",
+   "kana": "とまる",
+   "es": [
+    "alojarse",
+    "hacer noche"
+   ],
+   "pos": "v5",
+   "note": "〜に とまる; ≠ 止まる (u45)"
+  },
+  {
+   "id": "v:ふとん",
+   "jp": "ふとん",
+   "kana": "ふとん",
+   "es": [
+    "futón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:よろこぶ",
+   "jp": "よろこぶ",
+   "kana": "よろこぶ",
+   "es": [
+    "alegrarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:はやる",
+   "jp": "はやる",
+   "kana": "はやる",
+   "es": [
+    "estar de moda"
+   ],
+   "pos": "v5",
+   "note": "casi siempre en はやっている = estar de moda"
+  },
+  {
+   "id": "v:カラオケ",
+   "jp": "カラオケ",
+   "kana": "カラオケ",
+   "es": [
+    "karaoke"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さがす",
+   "jp": "さがす",
+   "kana": "さがす",
+   "es": [
+    "buscar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:しらべる",
+   "jp": "しらべる",
+   "kana": "しらべる",
+   "es": [
+    "averiguar",
+    "buscar (información)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ガイドブック",
+   "jp": "ガイドブック",
+   "kana": "ガイドブック",
+   "es": [
+    "guía turística"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:タワー",
+   "jp": "タワー",
+   "kana": "タワー",
+   "es": [
+    "torre"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おしゃれ",
+   "jp": "おしゃれ",
+   "kana": "おしゃれ",
+   "es": [
+    "con onda",
+    "coqueto"
+   ],
+   "pos": "adj-na",
+   "note": "おしゃれな カフェ = un café con onda"
+  },
+  {
+   "id": "v:むかえる",
+   "jp": "むかえる",
+   "kana": "むかえる",
+   "es": [
+    "ir a buscar",
+    "recibir (a alguien)"
+   ],
+   "pos": "v1",
+   "note": "駅まで むかえに 行く = ir a buscar a alguien a la estación"
+  },
+  {
+   "id": "v:なんでも",
+   "jp": "なんでも",
+   "kana": "なんでも",
+   "es": [
+    "cualquier cosa",
+    "lo que sea"
+   ],
+   "pos": "pn",
+   "note": "なんでも いい = lo que sea está bien"
+  },
+  {
+   "id": "v:えんりょ",
+   "jp": "えんりょ",
+   "kana": "えんりょ",
+   "es": [
+    "reparo (no animarse por cortesía)"
+   ],
+   "pos": "vs",
+   "note": "えんりょしないで"
+  },
+  {
+   "id": "v:せっかく",
+   "jp": "せっかく",
+   "kana": "せっかく",
+   "es": [
+    "ya que (justo que se hizo el esfuerzo)"
+   ],
+   "pos": "adv",
+   "note": "se usa cuando alguien hizo el esfuerzo de venir o de preparar algo: せっかく 来たので… = ya que vine hasta acá…"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:京",
+   "ch": "京",
+   "es": [
+    "capital"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亠",
+     "es": "tapa o techito (arriba)"
+    },
+    {
+     "p": "口",
+     "es": "ventana (en el medio)"
+    },
+    {
+     "p": "小",
+     "es": "pequeño (abajo)"
+    }
+   ],
+   "mn": "Un techito (亠), una ventana (口) y abajo algo pequeño (小): la casa grande del emperador, con su portón. 京 es la capital; en 東京 suena トウキョウ y en 京都, キョウ.",
+   "words": [
+    "v:東京",
+    "v:京都"
+   ],
+   "confuse": [
+    "j:高"
+   ]
+  },
+  {
+   "id": "j:都",
+   "ch": "都",
+   "es": [
+    "ciudad capital",
+    "metrópolis"
+   ],
+   "on": [
+    "ト",
+    "ツ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "者",
+     "es": "mucha gente reunida (izquierda)"
+    },
+    {
+     "p": "阝",
+     "es": "ciudad (derecha)"
+    }
+   ],
+   "mn": "Mucha gente (者) junto al signo de la ciudad (阝): una gran ciudad. Se lee ト en 京都 y ツ en 都合, donde la ciudad se vuelve \"lo que a cada uno le viene bien\".",
+   "words": [
+    "v:京都",
+    "v:都合"
+   ],
+   "confuse": [
+    "j:部"
+   ]
+  },
+  {
+   "id": "j:合",
+   "ch": "合",
+   "es": [
+    "encajar",
+    "juntar"
+   ],
+   "on": [
+    "ゴウ"
+   ],
+   "kun": [
+    "あ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "人",
+     "es": "una tapa en forma de sombrero (arriba)"
+    },
+    {
+     "p": "一",
+     "es": "una raya de unión (en el medio)"
+    },
+    {
+     "p": "口",
+     "es": "una caja (abajo)"
+    }
+   ],
+   "mn": "Una tapa (人) con su borde (一) que se cierra justo sobre la caja (口): encajan. 合う es \"encajar, coincidir\": 間に合う es llegar justo a tiempo, y 都合 es que las cosas encajen con tu agenda.",
+   "words": [
+    "v:都合",
+    "v:間に合う"
+   ],
+   "confuse": [
+    "j:今",
+    "j:会"
+   ]
+  },
+  {
+   "id": "j:族",
+   "ch": "族",
+   "es": [
+    "clan",
+    "grupo"
+   ],
+   "on": [
+    "ゾク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "族",
+     "es": "a la izquierda 方 (una bandera); a la derecha una flecha (矢) bajo el borde del estandarte"
+    }
+   ],
+   "mn": "Bajo una misma bandera (方) y con las flechas (矢) al hombro: el clan que va junto. Es la parte de かぞく y de 水族館, el edificio donde viven los \"clanes\" del agua.",
+   "words": [
+    "v:水族館"
+   ],
+   "confuse": [
+    "j:旅"
+   ]
+  },
+  {
+   "id": "j:館",
+   "ch": "館",
+   "es": [
+    "edificio público",
+    "sala"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "飠",
+     "es": "comida (食 achicado, a la izquierda)"
+    },
+    {
+     "p": "官",
+     "es": "funcionario"
+    }
+   ],
+   "mn": "Comida (飠) y un funcionario (官) que atiende: un edificio grande al que se va a visitar algo. Termina muchos nombres de lugares: 水族館, えいがかん. Se lee カン.",
+   "words": [
+    "v:水族館"
+   ],
+   "confuse": [
+    "j:管"
+   ]
+  },
+  {
+   "id": "j:近",
+   "ch": "近",
+   "es": [
+    "cerca"
+   ],
+   "on": [
+    "キン"
+   ],
+   "kun": [
+    "ちか"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino (abajo y a la izquierda)"
+    },
+    {
+     "p": "斤",
+     "es": "hacha (adentro)"
+    }
+   ],
+   "mn": "Vas caminando (辶) con un hacha (斤) al hombro: no vas lejos, andás por lo cercano. Se lee キン en 近所 y ちか en ちかい.",
+   "words": [
+    "v:近所"
+   ]
+  },
+  {
+   "id": "j:所",
+   "ch": "所",
+   "es": [
+    "lugar"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "ところ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "戸",
+     "es": "puerta (izquierda)"
+    },
+    {
+     "p": "斤",
+     "es": "hacha (derecha)"
+    }
+   ],
+   "mn": "Una puerta (戸) y un hacha (斤) al lado: el lugar de la casa donde guardás tus cosas. Comparte el hacha con 近: en 近所, \"cerca\" más \"lugar\" es el barrio.",
+   "words": [
+    "v:近所"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:conditional-tara",
+   "title": "〜たら — si…, cuando… (y 〜たらどうですか)",
+   "pattern": "[verbo た]ら、…／[verbo た]ら どうですか",
+   "explain": "Poné el verbo en forma た y agregá ら: sirve para \"si…\" y, hablando del futuro, para \"cuando… (ya que haya pasado eso)\". 着いたら、れんらくしてください es \"cuando llegues, avisame\"; y con どうですか das un consejo amable: 聞いてみたら どうですか es \"¿y si probás a preguntar?\". El error típico es traducirlo siempre como \"si\" y olvidarse de que después de たら podés poner un pedido, un plan o una sugerencia.",
+   "contrast": "〜とき nombra el momento mismo (小さい とき、行きました); 〜たら supone que lo primero ya pasó y ahí viene lo otro, por eso admite planes y pedidos."
+  },
+  {
+   "id": "g:te-miru",
+   "title": "〜てみる — probar a hacer",
+   "pattern": "[verbo て] みます",
+   "explain": "Verbo en forma て + みる quiere decir \"hacerlo para ver cómo es\": 食べてみます es \"lo pruebo, a ver qué tal\". No es \"intentar con mucho esfuerzo\", sino probar con curiosidad o sin compromiso. Se conjuga como cualquier verbo (みます, みました, みてください, みませんか). El error típico es traducirlo como \"tratar de\" y usarlo para algo que cuesta mucho: acá es más liviano, un \"a ver qué pasa\".",
+   "contrast": "聞きます es \"pregunto\" y listo; 聞いてみます es \"voy a probar a preguntar\", con un \"a ver…\" de por medio."
+  },
+  {
+   "id": "g:demo-suggestion",
+   "title": "〜でも — algo como… (sugerencia suave)",
+   "pattern": "[sust] でも [verbo]ませんか",
+   "explain": "Un sustantivo + でも presenta algo como un ejemplo entre otras opciones posibles: お茶でも 飲みませんか es \"¿tomamos un té o algo así?\". Suaviza la invitación porque no obliga a elegir justo eso. Va en sugerencias e invitaciones (どうですか, ませんか, 行かない？) y reemplaza a を o が: no se dice お茶をでも.",
+   "contrast": "でも al principio de una oración es \"pero\" (u08); acá va pegado a un sustantivo y significa \"algo como…\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u43-01",
+   "jp": "高校生のむすめが、八月に東京に来ます。",
+   "es": "Mi hija, que está en la secundaria, viene a Tokio en agosto.",
+   "who": "c:tanaka",
+   "g": [],
+   "tokens": [
+    {
+     "t": "高校生",
+     "r": "こうこうせい",
+     "v": "v:高校生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "むすめ",
+     "v": "v:むすめ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八月",
+     "r": "はちがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "高校生の",
+     "むすめが",
+     "八月に",
+     "東京に",
+     "来ます"
+    ],
+    "alts": [
+     [
+      "八月に",
+      "高校生の",
+      "むすめが",
+      "東京に",
+      "来ます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u43-02",
+   "jp": "来年じゅけんするので、大学を見に来るんです。",
+   "es": "El año que viene rinde el examen de ingreso, así que viene a ver universidades.",
+   "who": "c:tanaka",
+   "g": [],
+   "tokens": [
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "v": "v:来年"
+    },
+    {
+     "t": "じゅけん",
+     "v": "v:じゅけん"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "来年",
+     "じゅけんするので",
+     "大学を",
+     "見に",
+     "来るんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-03",
+   "jp": "ミカがあさ九時に着いたら、オープンキャンパスに間に合いますか。",
+   "es": "Si Mika llega a las nueve de la mañana, ¿llegará a tiempo a la jornada de puertas abiertas?",
+   "who": "c:tanaka",
+   "g": [
+    "g:conditional-tara"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "九",
+     "r": "く",
+     "v": "v:九"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "着いたら",
+     "r": "ついたら",
+     "v": "v:着く",
+     "g": "g:conditional-tara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "オープンキャンパス",
+     "v": "v:オープンキャンパス"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "間に合います",
+     "r": "まにあいます",
+     "v": "v:間に合う"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-04",
+   "jp": "ミカが来たら、東京見物はどこがいいでしょうか。",
+   "es": "Cuando venga Mika, ¿qué lugar sería bueno para recorrer Tokio?",
+   "who": "c:tanaka",
+   "g": [
+    "g:conditional-tara"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来たら",
+     "r": "きたら",
+     "v": "v:来る",
+     "g": "g:conditional-tara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "見物",
+     "r": "けんぶつ",
+     "v": "v:見物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-05",
+   "jp": "せっかく東京に来るので、人気の水族館でもどうですか。",
+   "es": "Ya que viene a Tokio, ¿qué tal un acuario popular, o algo así?",
+   "who": "c:you",
+   "g": [
+    "g:demo-suggestion"
+   ],
+   "tokens": [
+    {
+     "t": "せっかく",
+     "v": "v:せっかく"
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人気",
+     "r": "にんき",
+     "v": "v:人気"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "水族館",
+     "r": "すいぞくかん",
+     "v": "v:水族館"
+    },
+    {
+     "t": "でも",
+     "p": true,
+     "g": "g:demo-suggestion"
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "せっかく",
+     "東京に",
+     "来るので",
+     "人気の",
+     "水族館でも",
+     "どうですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-06",
+   "jp": "ミカは高校のともだちと京都の大学を見に行きました。",
+   "es": "Mika fue con amigos del colegio a ver universidades de Kioto.",
+   "who": "c:tanaka",
+   "g": [],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "高校",
+     "r": "こうこう",
+     "v": "v:高校"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "京都",
+     "r": "きょうと",
+     "v": "v:京都"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "高校のともだちと",
+     "京都の大学を",
+     "見に",
+     "行きました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-07",
+   "jp": "ミカはきっとなんでもいいと言うでしょう。",
+   "es": "Seguro que Mika va a decir que cualquier cosa está bien.",
+   "who": "c:tanaka",
+   "g": [],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "なんでも",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-08",
+   "jp": "ミカさんに聞いてみたらどうですか。",
+   "es": "¿Por qué no prueba a preguntarle a Mika?",
+   "who": "c:you",
+   "g": [
+    "g:conditional-tara"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "みたら",
+     "g": "g:conditional-tara"
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-09",
+   "jp": "えんりょしないで、聞いてみてください。",
+   "es": "No se corte, pruebe a preguntarle.",
+   "who": "c:you",
+   "g": [
+    "g:te-miru"
+   ],
+   "tokens": [
+    {
+     "t": "えんりょ",
+     "v": "v:えんりょ"
+    },
+    {
+     "t": "しないで",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "みて",
+     "g": "g:te-miru"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-10",
+   "jp": "ミカに聞いてみます。",
+   "es": "Voy a probar a preguntarle a Mika.",
+   "who": "c:tanaka",
+   "g": [
+    "g:te-miru"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "みます",
+     "g": "g:te-miru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-11",
+   "jp": "ガイドブックでしらべてみましたが、えらべません。",
+   "es": "Probé a buscar en la guía turística, pero no puedo elegir.",
+   "who": "c:tanaka",
+   "g": [
+    "g:te-miru"
+   ],
+   "tokens": [
+    {
+     "t": "ガイドブック",
+     "v": "v:ガイドブック"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "しらべて",
+     "v": "v:しらべる"
+    },
+    {
+     "t": "みました",
+     "g": "g:te-miru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "えらべません",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "ガイドブックで",
+     "しらべてみましたが",
+     "えらべません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-12",
+   "jp": "この近所のはやっているカフェに行ってみませんか。",
+   "es": "¿No quiere ir a probar un café que está de moda en este barrio?",
+   "who": "c:you",
+   "g": [
+    "g:te-miru"
+   ],
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "近所",
+     "r": "きんじょ",
+     "v": "v:近所"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "はやって",
+     "v": "v:はやる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "カフェ",
+     "v": "v:カフェ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "みませんか",
+     "g": "g:te-miru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-13",
+   "jp": "ミカが着いたら、駅までむかえに行きます。",
+   "es": "Cuando llegue Mika, voy a ir a buscarla a la estación.",
+   "who": "c:tanaka",
+   "g": [
+    "g:conditional-tara"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "着いたら",
+     "r": "ついたら",
+     "v": "v:着く",
+     "g": "g:conditional-tara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "むかえ",
+     "v": "v:むかえる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "ミカが",
+     "着いたら",
+     "駅まで",
+     "むかえに",
+     "行きます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-14",
+   "jp": "ミカがうちにとまったら、新しいふとんが要ります。",
+   "es": "Si Mika se queda en casa, voy a necesitar un futón nuevo.",
+   "who": "c:tanaka",
+   "g": [
+    "g:conditional-tara"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "とまったら",
+     "v": "v:とまる",
+     "g": "g:conditional-tara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "ふとん",
+     "v": "v:ふとん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "要ります",
+     "r": "いります",
+     "v": "v:要る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "build": {
+    "chunks": [
+     "ミカが",
+     "うちに",
+     "とまったら",
+     "新しいふとんが",
+     "要ります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u43-15",
+   "jp": "ミカの都合もありますから、まだきめられません。",
+   "es": "Todavía no puedo decidir: también depende de lo que le venga bien a Mika.",
+   "who": "c:tanaka",
+   "g": [],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "都合",
+     "r": "つごう",
+     "v": "v:都合"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "きめられません",
+     "v": "v:きめる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-16",
+   "jp": "ミカ、カラオケでも行かない？",
+   "es": "Mika, ¿vamos al karaoke o algo así?",
+   "who": "c:tanaka",
+   "g": [
+    "g:demo-suggestion"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "カラオケ",
+     "v": "v:カラオケ"
+    },
+    {
+     "t": "でも",
+     "p": true,
+     "g": "g:demo-suggestion"
+    },
+    {
+     "t": "行かない",
+     "r": "いかない",
+     "v": "v:行く"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-17",
+   "jp": "ミカ、東京タワーでも見に行かない？",
+   "es": "Mika, ¿vamos a ver la Torre de Tokio o algo así?",
+   "who": "c:tanaka",
+   "g": [
+    "g:demo-suggestion"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "タワー",
+     "v": "v:タワー"
+    },
+    {
+     "t": "でも",
+     "p": true,
+     "g": "g:demo-suggestion"
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行かない",
+     "r": "いかない",
+     "v": "v:行く"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u43-18",
+   "jp": "ミカ、おしゃれなカフェでケーキでも食べに行かない？",
+   "es": "Mika, ¿vamos a un café con onda a comer una torta o algo así?",
+   "who": "c:tanaka",
+   "g": [
+    "g:demo-suggestion"
+   ],
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おしゃれ",
+     "v": "v:おしゃれ"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "カフェ",
+     "v": "v:カフェ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ケーキ",
+     "v": "v:ケーキ"
+    },
+    {
+     "t": "でも",
+     "p": true,
+     "g": "g:demo-suggestion"
+    },
+    {
+     "t": "食べ",
+     "r": "たべ",
+     "v": "v:食べる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行かない",
+     "r": "いかない",
+     "v": "v:行く"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Una lista en el reverso de un ticket",
+  "lines": [
+   {
+    "narr": "Tanaka deja sobre el mostrador un ticket arrugado: en el reverso, una lista a lápiz con más tachaduras que lugares. Su hija Mika, de diecisiete años, viene de Osaka en agosto a conocer universidades."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u43-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u43-08"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-10"
+   },
+   {
+    "narr": "Tanaka saca el celular y abre el chat con Mika. Mira la pantalla un buen rato, bloquea el teléfono y lo vuelve a guardar en el bolsillo."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u43-09"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u43-17"
+   },
+   {
+    "narr": "Lo dice bajito, a nadie, como si ensayara cómo se lo diría a Mika. Después dobla el ticket por la mitad, lo guarda junto al celular y paga. Antes de salir, se queda un segundo mirando la heladera de los postres."
+   }
+  ],
+  "recap": "Tanaka se tomó el día para llevarle el regalo a Mika en persona: antes se cortó el pelo, por fin escribió la tarjeta y te pidió que la leyeras. Después volvió de Osaka contando que Mika abrió la puerta y se puso la hebilla.",
+  "hook": "Tanaka-san ensayó en voz baja «¿vamos a ver la Torre de Tokio?» y guardó el celular sin escribir nada. ¿Se va a animar a preguntarle a Mika, y qué va a elegir ella: la torre de su papá o el acuario que le sugeriste vos?",
+  "questions": [
+   {
+    "q": "¿Cuándo viene Mika a Tokio?",
+    "options": [
+     "En agosto",
+     "El año que viene",
+     "Esta noche"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué lugar le sugerís a Tanaka-san?",
+    "options": [
+     "Una torre",
+     "Un acuario",
+     "Un karaoke"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué cree Tanaka que va a decir Mika si le pregunta qué quiere hacer?",
+    "options": [
+     "Que quiere ir a un acuario",
+     "Que cualquier cosa está bien",
+     "Que prefiere no venir"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

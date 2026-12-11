@@ -1,0 +1,562 @@
+{
+ "id": "u12",
+ "n": 12,
+ "level": "kana",
+ "title": "Helado a medianoche",
+ "theme": "Katakana ア〜ソ, ン, ー (y sus dakuten ガ〜ゾ)",
+ "character": "c:yuki",
+ "intro": "Yuki vuelve por un helado \"de premio\" después de estudiar. Te muestra que en los envases todo lo extranjero está escrito con otras letras: katakana.",
+ "kana": [
+  "k:ア",
+  "k:イ",
+  "k:ウ",
+  "k:エ",
+  "k:オ",
+  "k:カ",
+  "k:キ",
+  "k:ク",
+  "k:ケ",
+  "k:コ",
+  "k:サ",
+  "k:シ",
+  "k:ス",
+  "k:セ",
+  "k:ソ",
+  "k:ン",
+  "k:ー",
+  "k:ガ",
+  "k:ギ",
+  "k:グ",
+  "k:ゲ",
+  "k:ゴ",
+  "k:ザ",
+  "k:ジ",
+  "k:ズ",
+  "k:ゼ",
+  "k:ゾ"
+ ],
+ "vocab": [
+  {
+   "id": "v:アイス",
+   "jp": "アイス",
+   "kana": "アイス",
+   "es": [
+    "helado"
+   ],
+   "pos": "n",
+   "note": "abreviatura de アイスクリーム"
+  },
+  {
+   "id": "v:ケーキ",
+   "jp": "ケーキ",
+   "kana": "ケーキ",
+   "es": [
+    "torta",
+    "pastel"
+   ],
+   "pos": "n",
+   "note": "pastel individual o torta; la torta de cumpleaños también"
+  },
+  {
+   "id": "v:ココア",
+   "jp": "ココア",
+   "kana": "ココア",
+   "es": [
+    "chocolate caliente",
+    "cacao"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ソース",
+   "jp": "ソース",
+   "kana": "ソース",
+   "es": [
+    "salsa (tipo inglesa)"
+   ],
+   "pos": "n",
+   "note": "salsa oscura y espesa, tipo Worcestershire; la que va sobre el tonkatsu"
+  },
+  {
+   "id": "v:サイズ",
+   "jp": "サイズ",
+   "kana": "サイズ",
+   "es": [
+    "talle",
+    "tamaño"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スイカ",
+   "jp": "スイカ",
+   "kana": "スイカ",
+   "es": [
+    "Suica (tarjeta de transporte)"
+   ],
+   "pos": "n",
+   "note": "tarjeta IC para tren y pagos; ≠ すいか (sandía)"
+  },
+  {
+   "id": "v:ウイスキー",
+   "jp": "ウイスキー",
+   "kana": "ウイスキー",
+   "es": [
+    "whisky"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:エアコン",
+   "jp": "エアコン",
+   "kana": "エアコン",
+   "es": [
+    "aire acondicionado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:コイン",
+   "jp": "コイン",
+   "kana": "コイン",
+   "es": [
+    "moneda"
+   ],
+   "pos": "n",
+   "note": "monedas sueltas: las que se juntan en el mostrador"
+  },
+  {
+   "id": "v:サイン",
+   "jp": "サイン",
+   "kana": "サイン",
+   "es": [
+    "firma"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ガス",
+   "jp": "ガス",
+   "kana": "ガス",
+   "es": [
+    "gas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:スキー",
+   "jp": "スキー",
+   "kana": "スキー",
+   "es": [
+    "esquí"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ジーンズ",
+   "jp": "ジーンズ",
+   "kana": "ジーンズ",
+   "es": [
+    "jean",
+    "vaqueros"
+   ],
+   "pos": "n",
+   "note": "siempre en plural: ジーンズ, nunca ジーン"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u12-01",
+   "jp": "アイスはどこですか。",
+   "es": "¿Dónde están los helados?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-02",
+   "jp": "そこです。",
+   "es": "Ahí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-03",
+   "jp": "これはケーキですか。",
+   "es": "¿Esto es una torta?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ケーキ",
+     "v": "v:ケーキ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-04",
+   "jp": "いいえ、アイスです。",
+   "es": "No, es un helado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-05",
+   "jp": "アイスはすきです。",
+   "es": "Me gustan los helados.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アイス",
+     "v": "v:アイス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-06",
+   "jp": "スイカですか。",
+   "es": "¿Paga con Suica?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "スイカ",
+     "v": "v:スイカ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-07",
+   "jp": "いいえ、コインです。",
+   "es": "No, con monedas.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "コイン",
+     "v": "v:コイン"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-08",
+   "jp": "ほんとうですか。",
+   "es": "¿En serio?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-09",
+   "jp": "これは何ですか。",
+   "es": "¿Qué es esto?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-10",
+   "jp": "ココアです。",
+   "es": "Es chocolate caliente.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ココア",
+     "v": "v:ココア"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-11",
+   "jp": "これはソースですか。",
+   "es": "¿Esto es salsa?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ソース",
+     "v": "v:ソース"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u12-12",
+   "jp": "ウイスキーはそこです。",
+   "es": "El whisky está ahí.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ウイスキー",
+     "v": "v:ウイスキー"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Helado de premio",
+  "lines": [
+   {
+    "narr": "Es pasada la una. Yuki entra con la mochila llena de libros, se frota los ojos y se dirige a la heladera: hoy se merece un helado. En los envases, todo lo que suena extranjero está escrito con otras letras: katakana."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u12-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u12-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u12-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u12-04"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u12-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u12-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u12-07"
+   },
+   {
+    "narr": "Le das el pedido y se te escapa un \"gracias\" en español, así nomás. Yuki abre los ojos enormes: no sabía que hablabas el idioma que ella estudia."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u12-08"
+   }
+  ],
+  "recap": "Entre las páginas de una revista, Yuki escondió una ficha que decía \"examen oral, 3 de marzo\", y la guardó rápido cuando vio que la mirabas.",
+  "hook": "¿Se animará Yuki a pedirte ayuda con su examen?",
+  "questions": [
+   {
+    "q": "Yuki pregunta si lo que tiene en la mano es una torta (ケーキ). ¿Qué le contestás?",
+    "options": [
+     "Que no, que es un helado",
+     "Que sí, que es una torta",
+     "Que es chocolate caliente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cuando le preguntás si paga con スイカ, ¿qué responde Yuki?",
+    "options": [
+     "Que sí, con la tarjeta",
+     "Que no, con monedas (コイン)",
+     "Que no tiene plata"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Yuki de los helados (アイス)?",
+    "options": [
+     "Que no le gustan",
+     "Que le gustan (すきです)",
+     "Que son caros"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

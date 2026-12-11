@@ -1,0 +1,39 @@
+{ "id": "u03", "n": 3, "level": "N5", "title": "Llegó el camión", "theme": "comida", "character": "c:yuki",
+  "intro": "Llega el camión con pan y Yuki ayuda a descargar.",
+  "vocab": [
+    { "id": "v:私", "jp": "私", "kana": "わたし", "es": ["yo"], "pos": "pn" },
+    { "id": "v:パン", "jp": "パン", "kana": "パン", "es": ["pan"], "pos": "n" },
+    { "id": "v:ご飯", "jp": "ご飯", "kana": "ごはん", "es": ["comida", "arroz"], "pos": "n" }
+  ],
+  "kanji": [],
+  "grammar": [
+    { "id": "g:masu", "title": "〜ます — verbo cortés", "pattern": "[verbo]ます", "explain": "La forma ます es el presente educado. Se usa con desconocidos y clientes. El error típico es olvidarla y sonar brusco." },
+    { "id": "g:wo-objeto", "title": "を — objeto directo", "pattern": "[cosa] を [verbo]", "explain": "を marca lo que recibe la acción. Se pronuncia «o». El hispanohablante tiende a omitirla.", "contrast": "No confundir con が, que marca quién hace o qué hay." },
+    { "id": "g:wa-tema", "title": "は — tema", "pattern": "[tema] は …", "explain": "は presenta de qué se habla. Se escribe は pero se pronuncia «wa».", "contrast": "は marca el tema; が señala algo nuevo o quién." }
+  ],
+  "sentences": [
+    { "id": "s:u03-01", "jp": "食べます。", "es": "Como.", "who": "c:yuki",
+      "tokens": [ { "t": "食べます", "r": "たべます", "v": "v:食べる", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:masu"] },
+    { "id": "s:u03-02", "jp": "飲みます。", "es": "Tomo.", "who": "c:tanaka",
+      "tokens": [ { "t": "飲みます", "r": "のみます", "v": "v:飲む", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:masu"] },
+    { "id": "s:u03-03", "jp": "水を飲みます。", "es": "Tomo agua.", "who": "c:tanaka",
+      "tokens": [ { "t": "水", "r": "みず", "v": "v:水" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "飲みます", "r": "のみます", "v": "v:飲む", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:wo-objeto", "g:masu"] },
+    { "id": "s:u03-04", "jp": "パンを食べます。", "es": "Como pan.", "who": "c:yuki",
+      "tokens": [ { "t": "パン", "v": "v:パン" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "食べます", "r": "たべます", "v": "v:食べる", "g": "g:masu" }, { "t": "。", "x": true } ], "g": ["g:wo-objeto", "g:masu"],
+      "build": { "chunks": ["パン", "を", "食べます"], "alts": [] } },
+    { "id": "s:u03-05", "jp": "私はパンを食べます。", "es": "Yo como pan.", "who": "c:yuki",
+      "tokens": [ { "t": "私", "r": "わたし", "v": "v:私" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "パン", "v": "v:パン" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "食べます", "r": "たべます", "v": "v:食べる", "g": "g:masu" }, { "t": "。", "x": true } ],
+      "g": ["g:wa-tema", "g:wo-objeto", "g:masu"], "build": { "chunks": ["私は", "パンを", "食べます"], "alts": [["パンを", "私は", "食べます"]] } },
+    { "id": "s:u03-06", "jp": "私は木を見ます。", "es": "Yo miro el árbol.", "who": "c:yuki",
+      "tokens": [ { "t": "私", "r": "わたし", "v": "v:私" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "木", "r": "き", "v": "v:木" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "見ます", "r": "みます", "v": "v:見る", "g": "g:masu" }, { "t": "。", "x": true } ],
+      "g": ["g:wa-tema", "g:wo-objeto", "g:masu"], "build": { "chunks": ["私は", "木を", "見ます"], "alts": [] } },
+    { "id": "s:u03-07", "jp": "私はご飯を食べます。", "es": "Yo como arroz.", "who": "c:sato",
+      "tokens": [ { "t": "私", "r": "わたし", "v": "v:私" }, { "t": "は", "p": true, "g": "g:wa-tema" }, { "t": "ご飯", "r": "ごはん", "v": "v:ご飯" }, { "t": "を", "p": true, "g": "g:wo-objeto" }, { "t": "食べます", "r": "たべます", "v": "v:食べる", "g": "g:masu" }, { "t": "。", "x": true } ],
+      "g": ["g:wa-tema", "g:wo-objeto", "g:masu"] }
+  ],
+  "dialogue": { "title": "Pan recién llegado",
+    "lines": [ { "who": "c:yuki", "s": "s:u03-05" }, { "who": "c:yuki", "s": "s:u03-06" } ],
+    "questions": [ { "q": "¿Qué come Yuki?", "options": ["arroz", "pan", "nada"], "answer": 1 } ],
+    "recap": "Yuki vino a ayudar con el camión.",
+    "hook": "Yuki escuchó un ruido raro en el depósito." }
+}

@@ -1,0 +1,1227 @@
+{
+ "id": "u11",
+ "n": 11,
+ "level": "N5",
+ "title": "El delantal con nombre",
+ "theme": "Presentarse: は, です, か, じゃありません… y los tratamientos",
+ "character": "c:tencho",
+ "intro": "Mori te presenta a los habituales con tu nombre recién bordado en el delantal. Hoy vas a decir quién sos y qué hacés en ヨルマート.",
+ "vocab": [
+  {
+   "id": "v:日本",
+   "jp": "日本",
+   "kana": "にほん",
+   "es": [
+    "Japón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:日本人",
+   "jp": "日本人",
+   "kana": "にほんじん",
+   "es": [
+    "japonés",
+    "japonesa (persona)"
+   ],
+   "pos": "n",
+   "note": "〜じん = nacionalidad"
+  },
+  {
+   "id": "v:人",
+   "jp": "人",
+   "kana": "ひと",
+   "es": [
+    "persona",
+    "gente"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:本",
+   "jp": "本",
+   "kana": "ほん",
+   "es": [
+    "libro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:何",
+   "jp": "何",
+   "kana": "なに",
+   "es": [
+    "qué"
+   ],
+   "pos": "pn",
+   "note": "se lee なん antes de です, の y contadores"
+  },
+  {
+   "id": "v:店",
+   "jp": "店",
+   "kana": "みせ",
+   "es": [
+    "tienda",
+    "local"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しごと",
+   "jp": "しごと",
+   "kana": "しごと",
+   "es": [
+    "trabajo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:てんいん",
+   "jp": "てんいん",
+   "kana": "てんいん",
+   "es": [
+    "empleado de tienda",
+    "empleada de tienda"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かいしゃいん",
+   "jp": "かいしゃいん",
+   "kana": "かいしゃいん",
+   "es": [
+    "empleado de empresa",
+    "oficinista"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こちら",
+   "jp": "こちら",
+   "kana": "こちら",
+   "es": [
+    "esta persona (cortés)",
+    "por aquí"
+   ],
+   "pos": "pn",
+   "note": "para presentar personas con cortesía; también \"por aquí\""
+  },
+  {
+   "id": "v:こちらこそ",
+   "jp": "こちらこそ",
+   "kana": "こちらこそ",
+   "es": [
+    "el gusto es mío",
+    "igualmente"
+   ],
+   "pos": "exp",
+   "note": "respuesta a よろしくおねがいします o a un agradecimiento"
+  },
+  {
+   "id": "v:どなた",
+   "jp": "どなた",
+   "kana": "どなた",
+   "es": [
+    "¿quién? (cortés)"
+   ],
+   "pos": "pn",
+   "note": "versión cortés de だれ; se usa con gente a la que le debés respeto"
+  },
+  {
+   "id": "v:そう",
+   "jp": "そう",
+   "kana": "そう",
+   "es": [
+    "así"
+   ],
+   "pos": "adv",
+   "note": "そうです = así es"
+  },
+  {
+   "id": "v:そうですか",
+   "jp": "そうですか",
+   "kana": "そうですか",
+   "es": [
+    "ah, ¿sí?",
+    "ya veo"
+   ],
+   "pos": "exp",
+   "note": "dicho con entonación que baja = \"ya veo\"; subiendo, \"¿ah, sí?\""
+  },
+  {
+   "id": "v:ええ",
+   "jp": "ええ",
+   "kana": "ええ",
+   "es": [
+    "sí (más suave que はい)"
+   ],
+   "pos": "int",
+   "note": "respuesta suave y amable; en el mostrador se oye más que はい"
+  },
+  {
+   "id": "v:あのう",
+   "jp": "あのう",
+   "kana": "あのう",
+   "es": [
+    "eh… (para llamar la atención con cortesía)"
+   ],
+   "pos": "int",
+   "note": "se alarga: así suena más educado al acercarte a alguien"
+  },
+  {
+   "id": "v:ほんとう",
+   "jp": "ほんとう",
+   "kana": "ほんとう",
+   "es": [
+    "verdad"
+   ],
+   "pos": "n",
+   "note": "ほんとうですか = ¿en serio?"
+  },
+  {
+   "id": "v:おつかれさまです",
+   "jp": "おつかれさまです",
+   "kana": "おつかれさまです",
+   "es": [
+    "buen trabajo",
+    "(saludo entre compañeros)"
+   ],
+   "pos": "exp",
+   "note": "se dice entre compañeros al cruzarse, al llegar o al irse del turno"
+  },
+  {
+   "id": "v:しつれいします",
+   "jp": "しつれいします",
+   "kana": "しつれいします",
+   "es": [
+    "con permiso"
+   ],
+   "pos": "exp",
+   "note": "al entrar o salir de un lugar donde hay alguien con más jerarquía"
+  },
+  {
+   "id": "v:みなさん",
+   "jp": "みなさん",
+   "kana": "みなさん",
+   "es": [
+    "todos (ustedes)"
+   ],
+   "pos": "n",
+   "note": "se dirige a un grupo; el さん ya viene incluido"
+  },
+  {
+   "id": "v:せんぱい",
+   "jp": "せんぱい",
+   "kana": "せんぱい",
+   "es": [
+    "compañero con más antigüedad",
+    "superior"
+   ],
+   "pos": "n",
+   "note": "el que lleva más tiempo que vos en el lugar; también se usa para llamarlo"
+  },
+  {
+   "id": "v:よる",
+   "jp": "よる",
+   "kana": "よる",
+   "es": [
+    "noche"
+   ],
+   "pos": "n",
+   "note": "la noche entera, no solo el atardecer"
+  },
+  {
+   "id": "v:こんばん",
+   "jp": "こんばん",
+   "kana": "こんばん",
+   "es": [
+    "esta noche"
+   ],
+   "pos": "n",
+   "note": "sin は; con は es el saludo こんばんは"
+  },
+  {
+   "id": "v:ようこそ",
+   "jp": "ようこそ",
+   "kana": "ようこそ",
+   "es": [
+    "bienvenido"
+   ],
+   "pos": "exp"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:日",
+   "ch": "日",
+   "es": [
+    "sol",
+    "día"
+   ],
+   "on": [
+    "ニチ"
+   ],
+   "kun": [
+    "ひ",
+    "か"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol: un cuadro con una raya de luz adentro"
+    }
+   ],
+   "mn": "Un cuadrado con una raya de luz adentro: el sol que asoma por la ventana, y cada vez que asoma empieza un día.",
+   "words": [
+    "v:日本",
+    "v:日本人"
+   ],
+   "confuse": [
+    "j:目",
+    "j:白"
+   ]
+  },
+  {
+   "id": "j:本",
+   "ch": "本",
+   "es": [
+    "libro",
+    "origen"
+   ],
+   "on": [
+    "ホン"
+   ],
+   "kun": [
+    "もと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "本",
+     "es": "un árbol (木) con una rayita cruzada en la base del tronco"
+    }
+   ],
+   "mn": "Un árbol (木) con una rayita marcada justo en la base del tronco: la raíz, el origen de todo. Y como el papel sale de los árboles, acordate de 本 también como \"libro\" (ほん).",
+   "words": [
+    "v:日本",
+    "v:日本人",
+    "v:本"
+   ],
+   "confuse": [
+    "j:木",
+    "j:休"
+   ]
+  },
+  {
+   "id": "j:人",
+   "ch": "人",
+   "es": [
+    "persona"
+   ],
+   "on": [
+    "ジン",
+    "ニン"
+   ],
+   "kun": [
+    "ひと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "人",
+     "es": "una persona vista de costado, caminando con dos piernas"
+    }
+   ],
+   "mn": "Una persona de perfil que camina con dos piernas. En 日本人 se lee じん (\"gente de Japón\").",
+   "words": [
+    "v:人",
+    "v:日本人"
+   ],
+   "confuse": [
+    "j:入",
+    "j:八"
+   ]
+  },
+  {
+   "id": "j:何",
+   "ch": "何",
+   "es": [
+    "qué"
+   ],
+   "on": [],
+   "kun": [
+    "なに",
+    "なん"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "可",
+     "es": "poder, permitido"
+    }
+   ],
+   "mn": "Una persona (亻) frente a algo que no conoce y pregunta \"¿se puede (可) …?\": ¿qué es esto? Por eso 何 es \"qué\".",
+   "words": [
+    "v:何"
+   ]
+  },
+  {
+   "id": "j:店",
+   "ch": "店",
+   "es": [
+    "tienda",
+    "local"
+   ],
+   "on": [
+    "テン"
+   ],
+   "kun": [
+    "みせ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "广",
+     "es": "techo"
+    },
+    {
+     "p": "占",
+     "es": "ocupar un lugar"
+    }
+   ],
+   "mn": "Bajo un techo (广) alguien ocupa (占) su lugar detrás del mostrador: eso es una tienda. Mirá el techo de ヨルマート desde la vereda.",
+   "words": [
+    "v:店"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:wa-topic",
+   "title": "は — tema de la oración",
+   "pattern": "[tema] は …",
+   "explain": "は te dice de qué estamos hablando: \"en cuanto a esto…\". Se escribe は pero acá se lee わ, nunca \"ha\". Va pegada al tema y lo demás de la oración comenta ese tema. El error típico es traducirla como \"es\"; el \"es\" lo pone です.",
+   "contrast": "は no es el verbo ser: わたしは てんいん = \"en cuanto a mí… empleado\"; el cierre です es lo que lo vuelve una frase cortés completa."
+  },
+  {
+   "id": "g:desu",
+   "title": "です — \"es / soy\" (cópula cortés)",
+   "pattern": "[A] は [B] です",
+   "explain": "です va al final y une dos cosas: A es B. Sirve igual para soy, sos, es y son: no cambia con la persona. No lleva \"un/una\": わたしは てんいんです es \"trabajo en la tienda\". Los hispanohablantes a veces buscan un \"soy\" suelto al medio; en japonés va siempre al final.",
+   "contrast": "です (cortés, el que usás en el mostrador) frente a だ (seco, de confianza): con clientes y compañeros nuevos, siempre です."
+  },
+  {
+   "id": "g:ka-question",
+   "title": "か — pregunta",
+   "pattern": "[oración] か。",
+   "explain": "Para preguntar, tomás una oración con です y le pegás か al final: no hace falta cambiar el orden ni agregar signo de pregunta. Se lee con la voz subiendo un poquito. Ojo con dos cosas: no la olvides, y no la pongas en el medio de la oración.",
+   "contrast": "そうです es \"así es\"; そうですか con la voz bajando es \"ah, ya veo\", no una pregunta real."
+  },
+  {
+   "id": "g:name-suffixes",
+   "title": "〜さん・〜くん・〜ちゃん — tratamientos",
+   "pattern": "[nombre]さん",
+   "explain": "En Japón al nombre de otro se le pega さん: es el trato normal y respetuoso, también con clientes. くん se usa para chicos y varones más jóvenes que vos; ちゃん, con cariño, para nenes y amigos cercanos. Errores típicos: decirle あなた a un cliente (usá su nombre + さん) y ponerte さん a vos mismo: nunca se usa para uno.",
+   "contrast": "さん sirve para todos; くん y ちゃん marcan cariño y cercanía, así que con un cliente nuevo no los uses."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u11-01",
+   "jp": "みなさん、こんばんは。",
+   "es": "Buenas noches a todos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "みなさん",
+     "v": "v:みなさん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こんばんは",
+     "v": "v:こんばんは"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u11-02",
+   "jp": "あのう、もりさん、こちらはどなたですか。",
+   "es": "Eh… Mori, ¿quién es esta persona?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もり"
+    },
+    {
+     "t": "さん",
+     "g": "g:name-suffixes"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "どなた",
+     "v": "v:どなた"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question",
+    "g:name-suffixes"
+   ],
+   "build": {
+    "chunks": [
+     "あのう",
+     "もりさん",
+     "こちらは",
+     "どなたですか"
+    ],
+    "alts": [
+     [
+      "もりさん",
+      "あのう",
+      "こちらは",
+      "どなたですか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u11-03",
+   "jp": "こちらはてんいんです。",
+   "es": "Esta persona trabaja en la tienda.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "てんいん",
+     "v": "v:てんいん"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-04",
+   "jp": "わたしはてんいんです。よろしくおねがいします。",
+   "es": "Trabajo en la tienda. Mucho gusto.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "てんいん",
+     "v": "v:てんいん"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "よろしくおねがいします",
+     "v": "v:よろしくおねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "てんいんです",
+     "よろしくおねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u11-05",
+   "jp": "こちらこそ。",
+   "es": "El gusto es mío.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "こちらこそ",
+     "v": "v:こちらこそ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u11-06",
+   "jp": "あの店はびよういんです。",
+   "es": "Esa tienda de allá es una peluquería.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "びよういん",
+     "v": "v:びよういん"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-07",
+   "jp": "わたしはかいしゃいんです。",
+   "es": "Soy oficinista.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "かいしゃいん",
+     "v": "v:かいしゃいん"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-08",
+   "jp": "ゆきです。よろしくおねがいします。",
+   "es": "Soy Yuki. Mucho gusto.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "よろしくおねがいします",
+     "v": "v:よろしくおねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-09",
+   "jp": "わたしは日本人です。",
+   "es": "Soy japonesa.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "日本人",
+     "r": "にほんじん",
+     "v": "v:日本人"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-10",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u11-11",
+   "jp": "あのう、てんいんですか。",
+   "es": "Eh… ¿trabajás en la tienda?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てんいん",
+     "v": "v:てんいん"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu",
+    "g:ka-question"
+   ]
+  },
+  {
+   "id": "s:u11-12",
+   "jp": "ええ、そうです。",
+   "es": "Sí, así es.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ええ",
+     "v": "v:ええ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そう",
+     "v": "v:そう"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-13",
+   "jp": "そうですか。",
+   "es": "Ah, ya veo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "そうですか",
+     "v": "v:そうですか"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u11-14",
+   "jp": "ようこそ。",
+   "es": "Te doy la bienvenida.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ようこそ",
+     "v": "v:ようこそ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u11-15",
+   "jp": "しごとはよるです。",
+   "es": "El trabajo es de noche.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu"
+   ]
+  },
+  {
+   "id": "s:u11-16",
+   "jp": "あのう、しごとはよるですか。",
+   "es": "Eh… ¿el trabajo es de noche?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question"
+   ],
+   "build": {
+    "chunks": [
+     "あのう",
+     "しごとは",
+     "よるですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u11-17",
+   "jp": "ほんとうですか。",
+   "es": "¿En serio?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:desu",
+    "g:ka-question"
+   ]
+  },
+  {
+   "id": "s:u11-18",
+   "jp": "もりさん、おつかれさまです。しつれいします。",
+   "es": "Mori, buen trabajo. Con permiso.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もり"
+    },
+    {
+     "t": "さん",
+     "g": "g:name-suffixes"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おつかれさまです",
+     "v": "v:おつかれさまです"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "しつれいします",
+     "v": "v:しつれいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:name-suffixes"
+   ],
+   "build": {
+    "chunks": [
+     "もりさん",
+     "おつかれさまです",
+     "しつれいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u11-19",
+   "jp": "あの人はたなかさんです。",
+   "es": "Esa persona es Tanaka-san.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん",
+     "g": "g:name-suffixes"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:name-suffixes"
+   ]
+  },
+  {
+   "id": "s:u11-20",
+   "jp": "もりさん、これは何ですか。",
+   "es": "Mori, ¿qué es esto?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もり"
+    },
+    {
+     "t": "さん",
+     "g": "g:name-suffixes"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:wa-topic"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:ka-question"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-topic",
+    "g:desu",
+    "g:ka-question",
+    "g:name-suffixes"
+   ],
+   "build": {
+    "chunks": [
+     "もりさん",
+     "これは",
+     "何ですか"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Presentaciones bajo el cartel",
+  "lines": [
+   {
+    "narr": "Una noche tranquila. Mori te acomoda el delantal nuevo, con tu nombre bordado, y se acerca al mostrador donde esperan Tanaka-san y Yuki."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u11-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u11-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u11-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u11-04"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u11-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u11-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u11-08"
+   },
+   {
+    "narr": "Yuki le pregunta a Mori si el local es suyo. Mori sonríe, mira hacia la puerta de la trastienda y solo dice:"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u11-10"
+   }
+  ],
+  "recap": "Al contar la caja, Mori se quedó mirando una foto vieja de una casa de té, pegada detrás de la puerta de la trastienda.",
+  "hook": "Si ヨルマート no es de Mori, ¿de quién es, y de quién fue antes?",
+  "questions": [
+   {
+    "q": "¿Qué dice Mori que hacés vos en el local?",
+    "options": [
+     "Que trabajás en la tienda",
+     "Que sos oficinista",
+     "Que sos cliente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿A qué se dedica Tanaka-san?",
+    "options": [
+     "Trabaja en la tienda",
+     "Es oficinista",
+     "Es el encargado"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Yuki le pregunta a Mori si el local es suyo. ¿Qué contesta él?",
+    "options": [
+     "Que sí",
+     "Que no",
+     "Que no sabe"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

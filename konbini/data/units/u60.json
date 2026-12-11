@@ -1,0 +1,1665 @@
+{
+ "id": "u60",
+ "n": 60,
+ "level": "N4",
+ "title": "Nieve el día del examen",
+ "theme": "Expectativas: 〜はずだ, 〜ても, しか〜ない (y número + も)",
+ "character": "c:tanaka",
+ "intro": "Febrero. Nieva desde la medianoche y los trenes van lentos. A las seis, Tanaka-san entra con un termo de sopa y mira el celular cada diez segundos.",
+ "vocab": [
+  {
+   "id": "v:強火",
+   "jp": "強火",
+   "kana": "つよび",
+   "es": [
+    "fuego fuerte"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:弱火",
+   "jp": "弱火",
+   "kana": "よわび",
+   "es": [
+    "fuego bajo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:入試",
+   "jp": "入試",
+   "kana": "にゅうし",
+   "es": [
+    "examen de ingreso"
+   ],
+   "pos": "n",
+   "note": "abreviatura de 入学試験 (examen de ingreso)"
+  },
+  {
+   "id": "v:寒気",
+   "jp": "寒気",
+   "kana": "さむけ",
+   "es": [
+    "escalofríos"
+   ],
+   "pos": "n",
+   "note": "寒気が する = tener escalofríos"
+  },
+  {
+   "id": "v:問題",
+   "jp": "問題",
+   "kana": "もんだい",
+   "es": [
+    "problema",
+    "pregunta (de examen)"
+   ],
+   "pos": "n",
+   "note": "en un examen, cada pregunta es una 問題"
+  },
+  {
+   "id": "v:話題",
+   "jp": "話題",
+   "kana": "わだい",
+   "es": [
+    "tema (de conversación)"
+   ],
+   "pos": "n",
+   "note": "話題に なる = convertirse en tema de conversación"
+  },
+  {
+   "id": "v:味見",
+   "jp": "味見",
+   "kana": "あじみ",
+   "es": [
+    "probar (la comida al cocinar)"
+   ],
+   "pos": "vs",
+   "note": "あじみを する = probar un poco para ver cómo quedó"
+  },
+  {
+   "id": "v:注文",
+   "jp": "注文",
+   "kana": "ちゅうもん",
+   "es": [
+    "pedido",
+    "pedir (en un local)"
+   ],
+   "pos": "vs",
+   "note": "en un local: ご注文は？ = ¿qué va a pedir?"
+  },
+  {
+   "id": "v:ごうかく",
+   "jp": "ごうかく",
+   "kana": "ごうかく",
+   "es": [
+    "aprobar (un examen de ingreso)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:うける",
+   "jp": "うける",
+   "kana": "うける",
+   "es": [
+    "rendir (un examen)",
+    "tomar (una clase)"
+   ],
+   "pos": "v1",
+   "note": "しけんを うける = rendir un examen"
+  },
+  {
+   "id": "v:なべ",
+   "jp": "なべ",
+   "kana": "なべ",
+   "es": [
+    "olla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いためる",
+   "jp": "いためる",
+   "kana": "いためる",
+   "es": [
+    "saltear"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:こげる",
+   "jp": "こげる",
+   "kana": "こげる",
+   "es": [
+    "quemarse (la comida)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:とどく",
+   "jp": "とどく",
+   "kana": "とどく",
+   "es": [
+    "llegar (un envío)"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:とどける",
+   "jp": "とどける",
+   "kana": "とどける",
+   "es": [
+    "llevar (entregar)"
+   ],
+   "pos": "v1",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:よそう",
+   "jp": "よそう",
+   "kana": "よそう",
+   "es": [
+    "prever",
+    "pronóstico"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:おまもり",
+   "jp": "おまもり",
+   "kana": "おまもり",
+   "es": [
+    "amuleto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いのる",
+   "jp": "いのる",
+   "kana": "いのる",
+   "es": [
+    "rezar",
+    "desear"
+   ],
+   "pos": "v5",
+   "note": "godan: いのります"
+  },
+  {
+   "id": "v:もうしわけない",
+   "jp": "もうしわけない",
+   "kana": "もうしわけない",
+   "es": [
+    "no tengo perdón (lo siento muchísimo)"
+   ],
+   "pos": "adj-i",
+   "note": "se usa casi siempre como もうしわけ ありません (muy cortés)"
+  },
+  {
+   "id": "v:ぐあい",
+   "jp": "ぐあい",
+   "kana": "ぐあい",
+   "es": [
+    "estado (de salud, de algo)"
+   ],
+   "pos": "n",
+   "note": "ぐあいが わるい"
+  },
+  {
+   "id": "v:たった",
+   "jp": "たった",
+   "kana": "たった",
+   "es": [
+    "apenas (nada más)"
+   ],
+   "pos": "adv",
+   "note": "va delante de un número y suele ir con しか"
+  },
+  {
+   "id": "v:とちゅう",
+   "jp": "とちゅう",
+   "kana": "とちゅう",
+   "es": [
+    "a mitad de camino"
+   ],
+   "pos": "n",
+   "note": "とちゅうで = en el camino, a mitad de camino"
+  },
+  {
+   "id": "v:どきどき",
+   "jp": "どきどき",
+   "kana": "どきどき",
+   "es": [
+    "latir fuerte (nervios)"
+   ],
+   "pos": "vs",
+   "note": "どきどきする = tener el corazón a mil"
+  },
+  {
+   "id": "v:いらいら",
+   "jp": "いらいら",
+   "kana": "いらいら",
+   "es": [
+    "impacientarse"
+   ],
+   "pos": "vs",
+   "note": "いらいらする = impacientarse, sentirse irritado"
+  },
+  {
+   "id": "v:じゅうたい",
+   "jp": "じゅうたい",
+   "kana": "じゅうたい",
+   "es": [
+    "embotellamiento"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゆれる",
+   "jp": "ゆれる",
+   "kana": "ゆれる",
+   "es": [
+    "sacudirse",
+    "moverse (vaivén)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:すべる",
+   "jp": "すべる",
+   "kana": "すべる",
+   "es": [
+    "resbalar"
+   ],
+   "pos": "v5",
+   "note": "godan: すべります"
+  },
+  {
+   "id": "v:ころぶ",
+   "jp": "ころぶ",
+   "kana": "ころぶ",
+   "es": [
+    "caerse (al tropezar)"
+   ],
+   "pos": "v5"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:強",
+   "ch": "強",
+   "es": [
+    "fuerte"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "つよ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "強",
+     "es": "a la izquierda un arco (弓); a la derecha 厶 sobre un bicho (虫)"
+    }
+   ],
+   "mn": "Un arco (弓) bien tenso y, al lado, un bicho (虫) que no se deja aplastar: fuerte. En 強火 se lee つよ (つよび).",
+   "words": [
+    "v:強火"
+   ]
+  },
+  {
+   "id": "j:弱",
+   "ch": "弱",
+   "es": [
+    "débil"
+   ],
+   "on": [
+    "ジャク"
+   ],
+   "kun": [
+    "よわ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "弱",
+     "es": "dos arcos (弓) uno al lado del otro, cada uno con dos plumitas colgando: flojos, sin tensión"
+    }
+   ],
+   "mn": "Dos arcos (弓) con plumitas colgadas: no tienen tensión, son flojos y débiles. En 弱火 se lee よわ (よわび).",
+   "words": [
+    "v:弱火"
+   ],
+   "confuse": [
+    "j:羽"
+   ]
+  },
+  {
+   "id": "j:試",
+   "ch": "試",
+   "es": [
+    "probar",
+    "examinar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "ため"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabras"
+    },
+    {
+     "p": "式",
+     "es": "una fórmula, un modo fijo de hacer algo"
+    }
+   ],
+   "mn": "Palabras (言) que siguen una fórmula fija (式): preguntas y respuestas con reglas, es decir, una prueba. En 入試 se lee シ.",
+   "words": [
+    "v:入試"
+   ]
+  },
+  {
+   "id": "j:寒",
+   "ch": "寒",
+   "es": [
+    "frío"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "さむ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "寒",
+     "es": "un techo (宀) que cubre paja apilada para abrigarse, y abajo hielo (冫)"
+    }
+   ],
+   "mn": "Bajo un techo (宀) alguien amontona paja para abrigarse, y abajo se ve hielo (冫): hace frío. En 寒気 se lee さむ (さむけ).",
+   "words": [
+    "v:寒気"
+   ],
+   "confuse": [
+    "j:実"
+   ]
+  },
+  {
+   "id": "j:問",
+   "ch": "問",
+   "es": [
+    "preguntar"
+   ],
+   "on": [
+    "モン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "un portón"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Una boca (口) pegada al portón (門): alguien llama y pregunta si puede pasar. Se lee モン en 問題.",
+   "words": [
+    "v:問題"
+   ],
+   "confuse": [
+    "j:間",
+    "j:聞",
+    "j:門"
+   ]
+  },
+  {
+   "id": "j:題",
+   "ch": "題",
+   "es": [
+    "tema",
+    "título"
+   ],
+   "on": [
+    "ダイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "是",
+     "es": "lo correcto"
+    },
+    {
+     "p": "頁",
+     "es": "cabeza, página"
+    }
+   ],
+   "mn": "Lo correcto (是) frente a una cabeza (頁) que piensa: eso es un tema o un problema por resolver. Se lee ダイ en 問題 y 話題.",
+   "words": [
+    "v:問題",
+    "v:話題"
+   ],
+   "confuse": [
+    "j:顔",
+    "j:頭"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:hazu",
+   "title": "〜はずだ — debería (según lo esperable)",
+   "pattern": "[forma simple; sust の; adj な な] はずです／はずが ない",
+   "explain": "はず es lo que esperás que pase porque tenés una razón para esperarlo: あじみを したから、おいしい はずです, \"debería estar rico, lo probé\". Va después de la forma simple del verbo y del adjetivo, con な para adjetivos な y con の para sustantivos. Para decir \"no hay manera de que…\" se usa はずが ありません. El error típico es usarlo para un plan propio: \"yo voy\" no es 行く はずです, eso es 行く つもりです.",
+   "contrast": "でしょう es \"probablemente\" sin razón concreta; はず supone que sabés algo que lo respalda. Y つもり es lo que vos pensás hacer, nunca una expectativa."
+  },
+  {
+   "id": "g:te-mo",
+   "title": "〜ても — aunque…, incluso si",
+   "pattern": "[verbo て／adj くて／sust で] も",
+   "explain": "〜ても quiere decir \"aunque…\" o \"incluso si…\": 雪が ふっても 行きます. El verbo va en forma て, el adjetivo い cambia い por くて (高くても) y el sustantivo o adjetivo な lleva で (雨でも). Con una palabra interrogativa, como いくら o どんな, significa \"no importa cuánto o cuál\": いくら まっても 来ません. El error típico es confundirlo con 〜ても いいです: acá no hay permiso, solo algo que pasa igual.",
+   "contrast": "ても habla de algo hipotético o general; のに se usa para un hecho real que sorprende o molesta (さむいのに, \"hace frío y sin embargo…\")."
+  },
+  {
+   "id": "g:shika-nai",
+   "title": "しか〜ない — nada más que (y número + も: ¡tanto!)",
+   "pattern": "[cosa] しか [negativo]／[número] も",
+   "explain": "しか va siempre con un verbo negativo y significa \"nada más que\": 四十分しか ありません, \"solo hay cuarenta minutos\", y se siente que es poco. Reemplaza a が y a を (ココアしか ありません), pero se queda junto a las otras partículas (弱火でしか). Con un número, も hace lo contrario: 二時間も, \"¡nada menos que dos horas!\", y se siente que es mucho. El error típico es usar しか con un verbo afirmativo.",
+   "contrast": "だけ también es \"solo\", pero neutro y con verbo afirmativo: ココアだけ あります. しか deja un gusto a poco, como si faltara algo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u60-01",
+   "jp": "よそうよりかぜがつよくて、まどがゆれていますね。",
+   "es": "El viento es más fuerte de lo previsto y la ventana se sacude, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "よそう",
+     "v": "v:よそう"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つよくて",
+     "v": "v:つよい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ゆれて",
+     "v": "v:ゆれる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u60-02",
+   "jp": "ゆきで、注文した品物がまだとどきませんね。",
+   "es": "Con la nieve, todavía no llegó la mercadería que pedimos, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "注文",
+     "r": "ちゅうもん",
+     "v": "v:注文"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "品物",
+     "r": "しなもの",
+     "v": "v:品物"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "とどきません",
+     "v": "v:とどく"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u60-03",
+   "jp": "ミカの電車はとちゅうで、二時間も止まったままです。",
+   "es": "¡El tren de Mika lleva dos horas parado a mitad de camino!",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "とちゅう",
+     "v": "v:とちゅう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "も",
+     "p": true,
+     "g": "g:shika-nai"
+    },
+    {
+     "t": "止まった",
+     "r": "とまった",
+     "v": "v:止まる"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai"
+   ]
+  },
+  {
+   "id": "s:u60-04",
+   "jp": "いくらまっても電車が来ないので、いらいらします。",
+   "es": "Por más que espero, el tren no viene, así que me impaciento.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "まっ",
+     "v": "v:まつ"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:te-mo"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来ない",
+     "r": "こない",
+     "v": "v:来る"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いらいら",
+     "v": "v:いらいら"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo"
+   ],
+   "build": {
+    "chunks": [
+     "いくらまっても",
+     "電車が",
+     "来ないので",
+     "いらいらします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-05",
+   "jp": "一時間しかねていないので、寒気がします。",
+   "es": "Como dormí solo una hora, tengo escalofríos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai"
+    },
+    {
+     "t": "ねて",
+     "v": "v:ねる"
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "寒気",
+     "r": "さむけ",
+     "v": "v:寒気"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai"
+   ]
+  },
+  {
+   "id": "s:u60-06",
+   "jp": "ぐあいがわるいときは、ここで休んでください。",
+   "es": "Cuando no se sienta bien, descanse acá, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぐあい",
+     "v": "v:ぐあい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "休んで",
+     "r": "やすんで",
+     "v": "v:休む"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u60-07",
+   "jp": "電車がおくれても、大学はまってくれるはずです。",
+   "es": "Aunque el tren llegue tarde, la universidad debería esperarla.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おくれ",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:te-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まって",
+     "v": "v:まつ"
+    },
+    {
+     "t": "くれる",
+     "v": "v:くれる"
+    },
+    {
+     "t": "はず",
+     "g": "g:hazu"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo",
+    "g:hazu"
+   ],
+   "build": {
+    "chunks": [
+     "電車がおくれても",
+     "大学は",
+     "まってくれる",
+     "はずです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-08",
+   "jp": "入試まで、たった四十分しかありません。",
+   "es": "Para el examen de ingreso quedan apenas cuarenta minutos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "入試",
+     "r": "にゅうし",
+     "v": "v:入試"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たった",
+     "v": "v:たった"
+    },
+    {
+     "t": "四",
+     "r": "よん",
+     "v": "v:四"
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai"
+   ],
+   "build": {
+    "chunks": [
+     "入試まで",
+     "たった",
+     "四十分しか",
+     "ありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-09",
+   "jp": "なべのりょうりは、味見をしましたから、おいしいはずです。",
+   "es": "Probé la comida de la olla, así que debería estar rica.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "なべ",
+     "v": "v:なべ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "りょうり",
+     "v": "v:りょうり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "味見",
+     "r": "あじみ",
+     "v": "v:味見"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "はず",
+     "g": "g:hazu"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hazu"
+   ],
+   "build": {
+    "chunks": [
+     "なべのりょうりは",
+     "味見を",
+     "しましたから",
+     "おいしいはずです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-10",
+   "jp": "強火でいためるとこげるので、弱火でしかいためませんでした。",
+   "es": "Si se saltea a fuego fuerte se quema, así que solo lo salteé a fuego bajo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "強火",
+     "r": "つよび",
+     "v": "v:強火"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いためる",
+     "v": "v:いためる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "こげる",
+     "v": "v:こげる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "弱火",
+     "r": "よわび",
+     "v": "v:弱火"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai"
+    },
+    {
+     "t": "いためませんでした",
+     "v": "v:いためる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai"
+   ]
+  },
+  {
+   "id": "s:u60-11",
+   "jp": "タクシーにのっても、じゅうたいで動かないはずです。",
+   "es": "Aunque me suba a un taxi, con el embotellamiento no debe de avanzar.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "タクシー",
+     "v": "v:タクシー"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のっ",
+     "v": "v:のる"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:te-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じゅうたい",
+     "v": "v:じゅうたい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "動かない",
+     "r": "うごかない",
+     "v": "v:動く"
+    },
+    {
+     "t": "はず",
+     "g": "g:hazu"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo",
+    "g:hazu"
+   ],
+   "build": {
+    "chunks": [
+     "タクシーにのっても",
+     "じゅうたいで",
+     "動かないはずです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-12",
+   "jp": "どんな問題が出ても、ミカはあわてないとおもいます。",
+   "es": "Cualquier pregunta que salga, creo que Mika no se va a poner nerviosa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "問題",
+     "r": "もんだい",
+     "v": "v:問題"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出",
+     "r": "で",
+     "v": "v:出る"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:te-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あわてない",
+     "v": "v:あわてる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-mo"
+   ],
+   "build": {
+    "chunks": [
+     "どんな問題が出ても",
+     "ミカは",
+     "あわてないと",
+     "おもいます"
+    ],
+    "alts": [
+     [
+      "ミカは",
+      "どんな問題が出ても",
+      "あわてないと",
+      "おもいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u60-13",
+   "jp": "ニュースは、どこもゆきの話題ばかりですね。",
+   "es": "Todas las noticias tratan solo de la nieve, ¿no?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ニュース",
+     "v": "v:ニュース"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話題",
+     "r": "わだい",
+     "v": "v:話題"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u60-14",
+   "jp": "それなら、ごうかくしないはずがありませんよ。",
+   "es": "Entonces no hay manera de que no apruebe.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ごうかく",
+     "v": "v:ごうかく"
+    },
+    {
+     "t": "しない",
+     "v": "v:する"
+    },
+    {
+     "t": "はず",
+     "g": "g:hazu"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hazu"
+   ]
+  },
+  {
+   "id": "s:u60-15",
+   "jp": "うけるのはミカなのに、わたしがどきどきしています。",
+   "es": "La que rinde es Mika, y sin embargo yo tengo el corazón a mil.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "うける",
+     "v": "v:うける"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "どきどき",
+     "v": "v:どきどき"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u60-16",
+   "jp": "ミカにおまもりをとどけたら、いのることしかできません。",
+   "es": "Cuando le lleve el amuleto a Mika, no podré hacer más que rezar.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おまもり",
+     "v": "v:おまもり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とどけたら",
+     "v": "v:とどける"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いのる",
+     "v": "v:いのる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai"
+    },
+    {
+     "t": "できません",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai"
+   ],
+   "build": {
+    "chunks": [
+     "ミカに",
+     "おまもりを",
+     "とどけたら",
+     "いのることしか",
+     "できません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-17",
+   "jp": "ゆきで道がすべりますから、ころばないでくださいね。",
+   "es": "Con la nieve el camino resbala, así que no se vaya a caer, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すべります",
+     "v": "v:すべる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ころばないで",
+     "v": "v:ころぶ"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ゆきで",
+     "道が",
+     "すべりますから",
+     "ころばないでくださいね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u60-18",
+   "jp": "ありがとうございます。もうしわけありません。",
+   "es": "Muchas gracias. Lo siento muchísimo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "もうしわけ",
+     "v": "v:もうしわけない"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Un termo en la nieve",
+  "lines": [
+   {
+    "narr": "Febrero, las ocho y veinte de la mañana. Tu turno terminó a las cinco, pero por la nieve no llegó el relevo de la mañana y seguís en la caja. Tanaka-san lleva desde las seis en la barra de la ventana, con un termo de sopa sobre las rodillas, esperando que vuelvan los trenes. Hoy su hija Mika rinde el examen de ingreso a la universidad, y viene en tren."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u60-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u60-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-18"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-09"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-08"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u60-15"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u60-17"
+   },
+   {
+    "narr": "Tanaka-san se levanta de golpe, aprieta el termo contra el pecho y sale corriendo hacia la estación. Desde la puerta lo ves doblar la esquina entre los copos."
+   }
+  ],
+  "recap": "La última vez, Tanaka-san contó que le dijo al jefe que los viernes no hace más horas extra y que, por fin, llamó a su ex esposa: hablaron una hora y Mika va a venir a Tokio en febrero a rendir el examen.",
+  "questions": [
+   {
+    "q": "¿Qué le pasa al tren de Mika?",
+    "options": [
+     "Está parado a mitad de camino desde hace dos horas",
+     "Ya llegó a la estación de la universidad",
+     "Lo perdió y toma el próximo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuánto falta para el examen?",
+    "options": [
+     "Cuarenta minutos",
+     "Cuatro horas",
+     "Cuatro minutos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué Tanaka-san cree que la comida está rica?",
+    "options": [
+     "La probó mientras la cocinaba",
+     "Se la preparó un amigo",
+     "La compró hecha en la tienda"
+    ],
+    "answer": 0
+   }
+  ],
+  "hook": "Tanaka-san desaparece entre la nieve con el termo apretado contra el pecho; el tren de Mika sigue parado y el examen empieza en cuarenta minutos. ¿La universidad la va a esperar, como él jura que debería?"
+ }
+}

@@ -1,0 +1,1737 @@
+{
+ "id": "u58",
+ "n": 58,
+ "level": "N4",
+ "title": "Cinco en la arboleda",
+ "theme": "Deducir por lo que se ve: 〜ようだ, 〜がる／〜たがる, 〜くする",
+ "character": "c:ken",
+ "intro": "Ken entra sin aire, con las rodillas sucias de tierra. \"¡Vení, vení!\", y señala la arboleda detrás del santuario.",
+ "vocab": [
+  {
+   "id": "v:森",
+   "jp": "森",
+   "kana": "もり",
+   "es": [
+    "bosque"
+   ],
+   "pos": "n",
+   "note": "también el apellido de 店長; más grande y más espeso que 林"
+  },
+  {
+   "id": "v:林",
+   "jp": "林",
+   "kana": "はやし",
+   "es": [
+    "arboleda"
+   ],
+   "pos": "n",
+   "note": "pocos árboles juntos, más chico que 森"
+  },
+  {
+   "id": "v:上野",
+   "jp": "上野",
+   "kana": "うえの",
+   "es": [
+    "Ueno (barrio de Tokio)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:遠足",
+   "jp": "遠足",
+   "kana": "えんそく",
+   "es": [
+    "excursión (escolar)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:図書室",
+   "jp": "図書室",
+   "kana": "としょしつ",
+   "es": [
+    "biblioteca (de la escuela)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:教室",
+   "jp": "教室",
+   "kana": "きょうしつ",
+   "es": [
+    "aula"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:地理",
+   "jp": "地理",
+   "kana": "ちり",
+   "es": [
+    "geografía"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:すうがく",
+   "jp": "すうがく",
+   "kana": "すうがく",
+   "es": [
+    "matemática"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こねこ",
+   "jp": "こねこ",
+   "kana": "こねこ",
+   "es": [
+    "gatito"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:小さな",
+   "jp": "小さな",
+   "kana": "ちいさな",
+   "es": [
+    "pequeño (ante sustantivo)"
+   ],
+   "pos": "pn",
+   "note": "solo ante sustantivo (小さな こねこ); no se conjuga"
+  },
+  {
+   "id": "v:大きな",
+   "jp": "大きな",
+   "kana": "おおきな",
+   "es": [
+    "grande (ante sustantivo)"
+   ],
+   "pos": "pn",
+   "note": "solo ante sustantivo (大きな 森); no se conjuga"
+  },
+  {
+   "id": "v:〜ひき",
+   "jp": "〜ひき",
+   "kana": "ひき",
+   "es": [
+    "(contador de animales chicos)"
+   ],
+   "pos": "ctr",
+   "note": "いっぴき, さんびき, ろっぴき"
+  },
+  {
+   "id": "v:かず",
+   "jp": "かず",
+   "kana": "かず",
+   "es": [
+    "cantidad (número de)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いのち",
+   "jp": "いのち",
+   "kana": "いのち",
+   "es": [
+    "vida"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:生きる",
+   "jp": "生きる",
+   "kana": "いきる",
+   "es": [
+    "vivir (estar vivo)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かう",
+   "jp": "かう",
+   "kana": "かう",
+   "es": [
+    "tener (una mascota)"
+   ],
+   "pos": "v5",
+   "note": "≠ 買う (comprar)"
+  },
+  {
+   "id": "v:かいぬし",
+   "jp": "かいぬし",
+   "kana": "かいぬし",
+   "es": [
+    "dueño (de una mascota)"
+   ],
+   "pos": "n",
+   "note": "el que cuida a una mascota como suya"
+  },
+  {
+   "id": "v:じゅうい",
+   "jp": "じゅうい",
+   "kana": "じゅうい",
+   "es": [
+    "veterinario"
+   ],
+   "pos": "n",
+   "note": "médico de animales"
+  },
+  {
+   "id": "v:さわる",
+   "jp": "さわる",
+   "kana": "さわる",
+   "es": [
+    "tocar"
+   ],
+   "pos": "v5",
+   "note": "〜に さわる"
+  },
+  {
+   "id": "v:ぬるい",
+   "jp": "ぬるい",
+   "kana": "ぬるい",
+   "es": [
+    "tibio"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:ひえる",
+   "jp": "ひえる",
+   "kana": "ひえる",
+   "es": [
+    "enfriarse"
+   ],
+   "pos": "v1",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:ひやす",
+   "jp": "ひやす",
+   "kana": "ひやす",
+   "es": [
+    "enfriar"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:そだつ",
+   "jp": "そだつ",
+   "kana": "そだつ",
+   "es": [
+    "crecer (criarse)"
+   ],
+   "pos": "v5",
+   "note": "intransitivo de そだてる"
+  },
+  {
+   "id": "v:あばれる",
+   "jp": "あばれる",
+   "kana": "あばれる",
+   "es": [
+    "revolverse",
+    "ponerse bravo"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:もよう",
+   "jp": "もよう",
+   "kana": "もよう",
+   "es": [
+    "dibujo (de la piel, de una tela)"
+   ],
+   "pos": "n",
+   "note": "dibujo del pelaje, de una tela, de un plato"
+  },
+  {
+   "id": "v:真っ白",
+   "jp": "真っ白",
+   "kana": "まっしろ",
+   "es": [
+    "blanquísimo"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:そっと",
+   "jp": "そっと",
+   "kana": "そっと",
+   "es": [
+    "despacito",
+    "con cuidado"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:じっと",
+   "jp": "じっと",
+   "kana": "じっと",
+   "es": [
+    "quieto (sin moverse)"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:ほっと",
+   "jp": "ほっと",
+   "kana": "ほっと",
+   "es": [
+    "aliviado"
+   ],
+   "pos": "adv",
+   "note": "ほっと する = sentir alivio"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:森",
+   "ch": "森",
+   "es": [
+    "bosque"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "もり"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "森",
+     "es": "tres árboles (木): uno arriba y dos abajo, lado a lado"
+    }
+   ],
+   "mn": "Tres árboles (木), uno arriba y dos abajo: ya no es una arboleda, es un bosque entero. 森 solo se lee もり; es también el apellido de 店長.",
+   "words": [
+    "v:森"
+   ],
+   "confuse": [
+    "j:木",
+    "j:林"
+   ]
+  },
+  {
+   "id": "j:林",
+   "ch": "林",
+   "es": [
+    "arboleda"
+   ],
+   "on": [
+    "リン"
+   ],
+   "kun": [
+    "はやし"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "木",
+     "es": "otro árbol al lado"
+    }
+   ],
+   "mn": "Dos árboles (木) uno al lado del otro: una arboleda, un grupito de árboles. Con tres, en cambio, es 森. En 林 se lee はやし.",
+   "words": [
+    "v:林"
+   ],
+   "confuse": [
+    "j:木",
+    "j:森"
+   ]
+  },
+  {
+   "id": "j:野",
+   "ch": "野",
+   "es": [
+    "campo",
+    "llanura"
+   ],
+   "on": [
+    "ヤ"
+   ],
+   "kun": [
+    "の"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "里",
+     "es": "aldea, campo con casas"
+    },
+    {
+     "p": "予",
+     "es": "de antemano"
+    }
+   ],
+   "mn": "Una aldea (里) y, apenas la dejás, el campo abierto que ya veías de antemano (予). En 上野 se lee の.",
+   "words": [
+    "v:上野"
+   ],
+   "confuse": [
+    "j:理"
+   ]
+  },
+  {
+   "id": "j:遠",
+   "ch": "遠",
+   "es": [
+    "lejos"
+   ],
+   "on": [
+    "エン"
+   ],
+   "kun": [
+    "とお"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "袁",
+     "es": "una túnica larga que arrastra"
+    }
+   ],
+   "mn": "Caminás por el camino (辶) arrastrando una túnica larguísima (袁): el recorrido se hace larguísimo, queda lejos. En 遠足 se lee エン.",
+   "words": [
+    "v:遠足"
+   ],
+   "confuse": [
+    "j:園"
+   ]
+  },
+  {
+   "id": "j:図",
+   "ch": "図",
+   "es": [
+    "dibujo",
+    "plano"
+   ],
+   "on": [
+    "ズ",
+    "ト"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "図",
+     "es": "un marco que encierra un dibujo hecho de trazos"
+    }
+   ],
+   "mn": "Un marco cerrado y, adentro, líneas de un plano o un dibujo. En 図書室 se lee ト (と).",
+   "words": [
+    "v:図書室"
+   ]
+  },
+  {
+   "id": "j:室",
+   "ch": "室",
+   "es": [
+    "cuarto",
+    "sala"
+   ],
+   "on": [
+    "シツ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "un techo"
+    },
+    {
+     "p": "至",
+     "es": "llegar"
+    }
+   ],
+   "mn": "Bajo un techo (宀) adonde uno llega (至): un cuarto, una sala. Se lee シツ en 図書室 y en 教室.",
+   "words": [
+    "v:図書室",
+    "v:教室"
+   ],
+   "confuse": [
+    "j:屋"
+   ]
+  },
+  {
+   "id": "j:理",
+   "ch": "理",
+   "es": [
+    "razón",
+    "orden"
+   ],
+   "on": [
+    "リ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "王",
+     "es": "jade"
+    },
+    {
+     "p": "里",
+     "es": "aldea"
+    }
+   ],
+   "mn": "Las vetas de un jade (王) bien ordenadas, como las casas de una aldea (里): lo que tiene su razón y su orden. Comparte 里 con 野. En 地理 se lee リ.",
+   "words": [
+    "v:地理"
+   ],
+   "confuse": [
+    "j:野"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:you-da",
+   "title": "〜ようだ／〜のような — parece (por indicios); como",
+   "pattern": "[forma simple; sust の; adj な な] ようです",
+   "explain": "Con ようです decís lo que te parece por lo que ves, oís o notás: あの ねこは つかれている ようです, \"parece que esa gata está cansada\". Va después de la forma simple del verbo o del adjetivo い; con adjetivo な lleva な (げんきな ようです) y con sustantivo lleva の (ゆきの ようです). Delante de un sustantivo se dice のような: もちの ような こねこ, \"un gatito como un mochi\". El error típico es poner ます antes: ✗ つかれています ようです; va つかれている ようです.",
+   "contrast": "ようだ es más formal y más de texto escrito que みたい (u54); そう (u42) mira cómo luce algo ahora mismo; らしい (u54) viene de lo que oíste decir. ようだ junta varios indicios y saca una conclusión."
+  },
+  {
+   "id": "g:tagaru-garu",
+   "title": "〜がる／〜たがる — (otro) muestra que siente o quiere",
+   "pattern": "[adj sin い] がる／[raíz] たがる",
+   "explain": "En japonés no se afirma directo lo que quiere o siente otra persona o un animal. Lo que se ve de afuera se dice con がる: al adjetivo い le sacás el い (こわい → こわがる, ほしい → ほしがる), al adjetivo な le agregás がる tal cual (いや → いやがる) y al verbo en raíz le agregás たがる (飲みたがる). Se usa para terceros, por su conducta. El error típico es usar たい para otra persona: ✗ ねこは ミルクを 飲みたいです.",
+   "contrast": "たい y ほしい hablan de lo que siento yo; たがる y ほしがる, de lo que veo en otro. Y no se usan para describir el sentimiento propio."
+  },
+  {
+   "id": "g:ku-suru",
+   "title": "〜くする／〜にする — hacer que algo sea…",
+   "pattern": "[adj]く する／[adj な・sust] に する",
+   "explain": "Con くする cambiás algo a propósito: al adjetivo い le cambiás el い por く (あたたかく する, 小さく する) y al adjetivo な o al sustantivo le ponés に (しずかに する). El que cambia la cosa es una persona, por eso lleva を: へやを あたたかく します. El error típico es usar なる: へやが あたたかく なる pasa solo, へやを あたたかく する lo hacés vos.",
+   "contrast": "〜くなる (u39) es \"se vuelve\" y pasa solo; 〜くする es \"lo hago así\". Ojo con にする (u41): ミルクに します es \"elijo la leche\", y しずかに します es \"lo dejo en silencio\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u58-01",
+   "jp": "この林は大きな森じゃないけど、中はくらいんだ。",
+   "es": "Esta arboleda no es un bosque grande, pero adentro está oscuro.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "林",
+     "r": "はやし",
+     "v": "v:林"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大きな",
+     "r": "おおきな",
+     "v": "v:大きな"
+    },
+    {
+     "t": "森",
+     "r": "もり",
+     "v": "v:森"
+    },
+    {
+     "t": "じゃない"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "くらい",
+     "v": "v:くらい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u58-02",
+   "jp": "林の中に、うちの真っ白なねこと小さなこねこが五ひきいたんだ！",
+   "es": "¡En la arboleda estaba mi gata blanquísima, con cinco gatitos chiquitos!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "林",
+     "r": "はやし",
+     "v": "v:林"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "真っ白",
+     "r": "まっしろ",
+     "v": "v:真っ白"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さな"
+    },
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "ひき",
+     "v": "v:〜ひき"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "林の中に",
+     "うちの真っ白なねこと",
+     "小さなこねこが",
+     "五ひき",
+     "いたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-03",
+   "jp": "もちのような白いこねこと、くろいもようのこねこがいるよ。",
+   "es": "Hay uno blanco como un mochi, y otro con dibujos negros.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "もち",
+     "v": "v:もち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ような",
+     "g": "g:you-da"
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "v": "v:白い"
+    },
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くろい",
+     "v": "v:くろい"
+    },
+    {
+     "t": "もよう",
+     "v": "v:もよう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-da"
+   ]
+  },
+  {
+   "id": "s:u58-04",
+   "jp": "あのねこはつかれているようですね。",
+   "es": "Esa gata parece cansada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つかれて",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よう",
+     "g": "g:you-da"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-da"
+   ],
+   "build": {
+    "chunks": [
+     "あのねこは",
+     "つかれている",
+     "ようですね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-05",
+   "jp": "ここにねる場所をつくっているようですね。",
+   "es": "Parece que está preparando acá un lugar para dormir.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ねる",
+     "v": "v:ねる"
+    },
+    {
+     "t": "場所",
+     "r": "ばしょ",
+     "v": "v:場所"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つくって",
+     "v": "v:つくる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よう",
+     "g": "g:you-da"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-da"
+   ],
+   "build": {
+    "chunks": [
+     "ここに",
+     "ねる場所を",
+     "つくっている",
+     "ようですね"
+    ],
+    "alts": [
+     [
+      "ねる場所を",
+      "ここに",
+      "つくっている",
+      "ようですね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u58-07",
+   "jp": "そっとさわったら、ねこがいやがってあばれたんだ。",
+   "es": "Cuando la toqué despacito, la gata mostró que no quería y se revolvió.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そっと",
+     "v": "v:そっと"
+    },
+    {
+     "t": "さわったら",
+     "v": "v:さわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いやがって",
+     "v": "v:いや",
+     "g": "g:tagaru-garu"
+    },
+    {
+     "t": "あばれた",
+     "v": "v:あばれる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tagaru-garu"
+   ],
+   "build": {
+    "chunks": [
+     "そっと",
+     "さわったら",
+     "ねこが",
+     "いやがって",
+     "あばれたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-08",
+   "jp": "こねこたちはミルクを飲みたがっているよ。",
+   "es": "Los gatitos quieren tomar leche.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "たち",
+     "v": "v:〜たち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ミルク",
+     "v": "v:ミルク"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "たがって",
+     "g": "g:tagaru-garu"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tagaru-garu"
+   ],
+   "build": {
+    "chunks": [
+     "こねこたちは",
+     "ミルクを",
+     "飲みたがっているよ"
+    ],
+    "alts": [
+     [
+      "ミルクを",
+      "こねこたちは",
+      "飲みたがっているよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u58-09",
+   "jp": "あのねこ、ぼくをこわがっているのかな。",
+   "es": "¿Será que me tiene miedo esa gata?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "こわがって",
+     "v": "v:こわい",
+     "g": "g:tagaru-garu"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のかな",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tagaru-garu"
+   ]
+  },
+  {
+   "id": "s:u58-10",
+   "jp": "教室でともだちに話したら、みんなほしがったんだ。",
+   "es": "Cuando les conté a mis amigos en el aula, todos quisieron uno.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "教室",
+     "r": "きょうしつ",
+     "v": "v:教室"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話したら",
+     "r": "はなしたら",
+     "v": "v:話す"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "ほしがった",
+     "v": "v:ほしい",
+     "g": "g:tagaru-garu"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tagaru-garu"
+   ]
+  },
+  {
+   "id": "s:u58-11",
+   "jp": "ミルクがひえたら、あたたかくしてあげよう。",
+   "es": "Si la leche se enfría, se la voy a calentar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ミルク",
+     "v": "v:ミルク"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひえたら",
+     "v": "v:ひえる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたたかく",
+     "v": "v:あたたかい",
+     "g": "g:ku-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "あげよう",
+     "v": "v:あげる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ku-suru"
+   ]
+  },
+  {
+   "id": "s:u58-12",
+   "jp": "あついミルクは、ひやしてぬるくしてあげましょう。",
+   "es": "Si la leche está muy caliente, enfriémosla hasta dejarla tibia.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あつい",
+     "v": "v:あつい"
+    },
+    {
+     "t": "ミルク",
+     "v": "v:ミルク"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひやして",
+     "v": "v:ひやす"
+    },
+    {
+     "t": "ぬるく",
+     "v": "v:ぬるい",
+     "g": "g:ku-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "あげましょう",
+     "v": "v:あげる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ku-suru"
+   ],
+   "build": {
+    "chunks": [
+     "あついミルクは",
+     "ひやして",
+     "ぬるくして",
+     "あげましょう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-13",
+   "jp": "こえを小さくして、じっと見ていよう。",
+   "es": "Bajemos la voz y quedémonos mirando sin movernos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "小さく",
+     "r": "ちいさく",
+     "v": "v:小さい",
+     "g": "g:ku-suru"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じっと",
+     "v": "v:じっと"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "いよう",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ku-suru"
+   ]
+  },
+  {
+   "id": "s:u58-14",
+   "jp": "ゆっくりねむれるように、ここをしずかにしましょう。",
+   "es": "Hagamos silencio acá para que pueda dormir.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "ねむれる",
+     "v": "v:ねむる"
+    },
+    {
+     "t": "ように",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しずかに",
+     "v": "v:しずか",
+     "g": "g:ku-suru"
+    },
+    {
+     "t": "しましょう",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ku-suru"
+   ]
+  },
+  {
+   "id": "s:u58-15",
+   "jp": "小さないのちがみんな生きていて、ほっとしたよ。",
+   "es": "Esas vidas chiquitas estaban todas vivas, y me quedé aliviado.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さな"
+    },
+    {
+     "t": "いのち",
+     "v": "v:いのち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "生きて",
+     "r": "いきて",
+     "v": "v:生きる"
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほっと",
+     "v": "v:ほっと"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u58-16",
+   "jp": "図書室の本に、こねこはミルクでそだつって書いてあったよ。",
+   "es": "En un libro de la biblioteca de la escuela decía que los gatitos crecen con leche.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "図書室",
+     "r": "としょしつ",
+     "v": "v:図書室"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ミルク",
+     "v": "v:ミルク"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "そだつ",
+     "v": "v:そだつ"
+    },
+    {
+     "t": "って",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "あった",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u58-17",
+   "jp": "うちでかえるねこのかずは、一ぴきだけなんだ。",
+   "es": "En casa solo se puede tener un gato.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かう"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かず",
+     "v": "v:かず"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いっ",
+     "v": "v:一"
+    },
+    {
+     "t": "ぴき",
+     "v": "v:〜ひき"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "うちで",
+     "かえるねこの",
+     "かずは",
+     "一ぴきだけなんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-18",
+   "jp": "来週の遠足は上野だけど、その前にこねこの家をさがしたいんだ。",
+   "es": "La excursión de la semana que viene es a Ueno, pero antes quiero buscarles un hogar a los gatitos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "遠足",
+     "r": "えんそく",
+     "v": "v:遠足"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "上野",
+     "r": "うえの",
+     "v": "v:上野"
+    },
+    {
+     "t": "だけど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "さがしたい",
+     "v": "v:さがす"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "来週の遠足は",
+     "上野だけど",
+     "その前に",
+     "こねこの家を",
+     "さがしたいんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u58-19",
+   "jp": "かいぬしのケンくんは、じゅういに見てもらったほうがいいですよ。",
+   "es": "Como sos el dueño, te conviene que un veterinario los vea.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "かいぬし",
+     "v": "v:かいぬし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ケンくん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じゅうい",
+     "v": "v:じゅうい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Cinco en la arboleda",
+  "lines": [
+   {
+    "narr": "Ken te agarra de la manga, casi sin aire. Hace casi un mes que Mochi no aparece. Esta tarde, volviendo de la biblioteca de la escuela, oyó unos maullidos del lado del santuario y no pudo quedarse tranquilo. Le pedís a Tao que cuide la caja, y salen corriendo con la linterna."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-01"
+   },
+   {
+    "narr": "Entre las raíces, sobre un colchón de hojas secas, está Mochi, la gata blanca de Ken. Y pegadas a ella, unas bolitas de pelo."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u58-04"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u58-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-08"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-17"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u58-18"
+   },
+   {
+    "narr": "La gata no se había perdido: estaba armando un nido. Ken la mira un rato largo, con la cabeza llena de cuentas que no le cierran."
+   }
+  ],
+  "recap": "La noche de la tormenta de octubre, Mochi se escapó y no volvió. La buscaron con la linterna, Mori pegó un póster y preguntó si el gato era hembra, y Ken estaba seguro de que no se había ido asustada.",
+  "hook": "Son cinco gatitos, y en la casa de Ken no entra ni uno más. ¿A qué puertas del barrio va a ir a golpear, y quién se va a animar a decir que sí?",
+  "questions": [
+   {
+    "q": "¿Qué encontró Ken en la arboleda?",
+    "options": [
+     "Su gata con cinco gatitos",
+     "Un gatito perdido, solo",
+     "Un nido de pájaros"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hizo la gata cuando Ken la tocó?",
+    "options": [
+     "Se dejó acariciar",
+     "Se revolvió porque no quería",
+     "Se escapó corriendo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuántos gatos puede tener Ken en su casa?",
+    "options": [
+     "Cinco",
+     "Dos",
+     "Uno solo"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

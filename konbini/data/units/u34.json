@@ -1,0 +1,1330 @@
+{
+  "id": "u34",
+  "n": 34,
+  "level": "N5",
+  "title": "Lo que Ken quería",
+  "theme": "Deseos: 〜たい, ほしい; citar con 〜と言う",
+  "character": "c:ken",
+  "intro": "Ken llega con la alcancía en las dos manos y la apoya en el mostrador. Hoy sí va a decir qué quiere.",
+  "vocab": [
+    {
+      "id": "v:話す",
+      "jp": "話す",
+      "kana": "はなす",
+      "es": [
+        "hablar"
+      ],
+      "pos": "v5",
+      "note": "〜と 話す = hablar con alguien; 〜で 話す = hablar en un idioma"
+    },
+    {
+      "id": "v:話",
+      "jp": "話",
+      "kana": "はなし",
+      "es": [
+        "charla",
+        "historia"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:電話",
+      "jp": "電話",
+      "kana": "でんわ",
+      "es": [
+        "teléfono",
+        "llamada"
+      ],
+      "pos": "n",
+      "note": "でんわを かける = llamar; 電話が ある = hay una llamada"
+    },
+    {
+      "id": "v:言う",
+      "jp": "言う",
+      "kana": "いう",
+      "es": [
+        "decir"
+      ],
+      "pos": "v5",
+      "note": "se pronuncia ゆう; て: いって"
+    },
+    {
+      "id": "v:友人",
+      "jp": "友人",
+      "kana": "ゆうじん",
+      "es": [
+        "amigo (formal)"
+      ],
+      "pos": "n",
+      "note": "en el habla común: ともだち"
+    },
+    {
+      "id": "v:ほしい",
+      "jp": "ほしい",
+      "kana": "ほしい",
+      "es": [
+        "querer (una cosa)"
+      ],
+      "pos": "adj-i",
+      "note": "[cosa] が ほしい"
+    },
+    {
+      "id": "v:たんじょうび",
+      "jp": "たんじょうび",
+      "kana": "たんじょうび",
+      "es": [
+        "cumpleaños"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:プレゼント",
+      "jp": "プレゼント",
+      "kana": "プレゼント",
+      "es": [
+        "regalo"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:なつやすみ",
+      "jp": "なつやすみ",
+      "kana": "なつやすみ",
+      "es": [
+        "vacaciones de verano"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:どうぶつえん",
+      "jp": "どうぶつえん",
+      "kana": "どうぶつえん",
+      "es": [
+        "zoológico"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:ゆうえんち",
+      "jp": "ゆうえんち",
+      "kana": "ゆうえんち",
+      "es": [
+        "parque de diversiones"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:うみ",
+      "jp": "うみ",
+      "kana": "うみ",
+      "es": [
+        "mar"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:プール",
+      "jp": "プール",
+      "kana": "プール",
+      "es": [
+        "pileta"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:うそ",
+      "jp": "うそ",
+      "kana": "うそ",
+      "es": [
+        "mentira"
+      ],
+      "pos": "n",
+      "note": "うそ！ = ¡no te creo!"
+    },
+    {
+      "id": "v:すごい",
+      "jp": "すごい",
+      "kana": "すごい",
+      "es": [
+        "increíble",
+        "tremendo"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:かっこいい",
+      "jp": "かっこいい",
+      "kana": "かっこいい",
+      "es": [
+        "genial",
+        "con estilo"
+      ],
+      "pos": "adj-i",
+      "note": "irregular como いい: かっこよくない"
+    },
+    {
+      "id": "v:こわい",
+      "jp": "こわい",
+      "kana": "こわい",
+      "es": [
+        "que da miedo",
+        "tener miedo"
+      ],
+      "pos": "adj-i",
+      "note": "también \"tener miedo\": うみが こわい"
+    },
+    {
+      "id": "v:うれしい",
+      "jp": "うれしい",
+      "kana": "うれしい",
+      "es": [
+        "contento",
+        "feliz"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:ロボット",
+      "jp": "ロボット",
+      "kana": "ロボット",
+      "es": [
+        "robot"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:えいがかん",
+      "jp": "えいがかん",
+      "kana": "えいがかん",
+      "es": [
+        "cine (la sala)"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:大人",
+      "jp": "大人",
+      "kana": "おとな",
+      "es": [
+        "adulto"
+      ],
+      "pos": "n",
+      "note": "lectura especial"
+    },
+    {
+      "id": "v:〜たち",
+      "jp": "〜たち",
+      "kana": "たち",
+      "es": [
+        "(plural de personas)"
+      ],
+      "pos": "ctr",
+      "note": "ぼくたち, こどもたち"
+    },
+    {
+      "id": "v:みんな",
+      "jp": "みんな",
+      "kana": "みんな",
+      "es": [
+        "todos"
+      ],
+      "pos": "n",
+      "note": "en cortés se dice みなさん"
+    }
+  ],
+  "kanji": [
+    {
+      "id": "j:話",
+      "ch": "話",
+      "es": [
+        "hablar",
+        "charla"
+      ],
+      "on": [
+        "ワ"
+      ],
+      "kun": [
+        "はな",
+        "はなし"
+      ],
+      "layout": "lr",
+      "parts": [
+        {
+          "p": "言",
+          "es": "palabra, decir"
+        },
+        {
+          "p": "舌",
+          "es": "lengua"
+        }
+      ],
+      "mn": "Palabras (言) que se mueven con la lengua (舌): eso es hablar. Fijate que lleva 言 a la izquierda, igual que 語.",
+      "words": [
+        "v:話す",
+        "v:話",
+        "v:電話"
+      ],
+      "confuse": [
+        "j:語",
+        "j:読"
+      ]
+    },
+    {
+      "id": "j:言",
+      "ch": "言",
+      "es": [
+        "decir",
+        "palabra"
+      ],
+      "on": [
+        "ゲン"
+      ],
+      "kun": [
+        "い"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "亠",
+          "es": "techito (punto y raya)"
+        },
+        {
+          "p": "二",
+          "es": "dos rayas"
+        },
+        {
+          "p": "口",
+          "es": "boca"
+        }
+      ],
+      "mn": "Una fila de rayas, las palabras que van saliendo, sobre una boca (口): decir. Con 言う, la boca dice \"ゆう\".",
+      "words": [
+        "v:言う"
+      ],
+      "confuse": []
+    },
+    {
+      "id": "j:友",
+      "ch": "友",
+      "es": [
+        "amigo"
+      ],
+      "on": [
+        "ユウ"
+      ],
+      "kun": [
+        "とも"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "𠂇",
+          "es": "una mano"
+        },
+        {
+          "p": "又",
+          "es": "otra mano"
+        }
+      ],
+      "mn": "Dos manos que se agarran una a la otra: eso es un amigo. En 友人 suena ゆう (casi \"you\" en inglés) y 人 es \"persona\".",
+      "words": [
+        "v:友人"
+      ],
+      "confuse": [
+        "j:右",
+        "j:左"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g:tai",
+      "title": "〜たい — querer hacer algo",
+      "pattern": "[raíz del verbo]たい です",
+      "explain": "Sacás la raíz del verbo (la parte de ます: 買います → 買い) y le pegás たい: 買いたい es \"quiero comprar\". Cerrás con です y quedás cortés. Lo que querés hacer va con を o con が: ごはんを買いたいです. Ojo: たい se conjuga como un adjetivo い (買いたくない, 買いたかった) y, por ahora, se usa para tus propios deseos o para preguntarle al otro, no para contar lo que quiere un tercero.",
+      "contrast": "たい es para acciones (quiero comprar); ほしい es para cosas (quiero un gato). Un hispanohablante dice \"quiero\" para las dos y se confunde: si tenés un verbo, たい; si tenés un sustantivo, ほしい."
+    },
+    {
+      "id": "g:hoshii",
+      "title": "ほしい — querer una cosa",
+      "pattern": "[cosa] が ほしい です",
+      "explain": "ほしい es un adjetivo い que quiere decir \"se me antoja tener\": la cosa que querés va marcada con が, no con を. Se dice ねこが ほしいです, y en negativo ほしくないです. El error típico es poner を porque en español \"quiero\" lleva objeto directo; acá la cosa es lo que \"se desea\", por eso が. Tampoco lo uses con verbos: para eso está たい.",
+      "contrast": "ほしい (cosa + が) frente a 〜たい (verbo): ねこが ほしい = quiero un gato; ねこを 見たい = quiero ver un gato."
+    },
+    {
+      "id": "g:to-iu",
+      "title": "〜と言う — citar lo que alguien dice",
+      "pattern": "[cita] と 言いました",
+      "explain": "Para contar lo que alguien dijo, ponés lo dicho, la partícula と y el verbo 言います. Podés repetir las palabras exactas entre 「」 o decir lo que dijo sin comillas, con la forma simple: 行きたいと 言いました. El verbo se escribe 言う pero suena ゆう. Los hispanohablantes buscan un \"que\" y se olvidan del と; sin él la frase queda rota.",
+      "contrast": "Este と (cita) va pegado a lo dicho y delante de 言う; no es el と de \"con\" (友人と 話す) ni el de \"y\" (ごはんと おさら). Fijate qué viene después: si es 言う, es una cita."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:u34-01",
+      "jp": "ケンくん、何がほしいですか。",
+      "es": "Ken, ¿qué es lo que querés?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "ケンくん"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "何",
+          "r": "なに",
+          "v": "v:何"
+        },
+        {
+          "t": "が",
+          "p": true,
+          "g": "g:hoshii"
+        },
+        {
+          "t": "ほしい",
+          "v": "v:ほしい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:hoshii"
+      ],
+      "build": {
+        "chunks": [
+          "ケンくん",
+          "何が",
+          "ほしいですか"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u34-02",
+      "jp": "ねこがほしい。",
+      "es": "Quiero un gato.",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "ねこ",
+          "v": "v:ねこ"
+        },
+        {
+          "t": "が",
+          "p": true,
+          "g": "g:hoshii"
+        },
+        {
+          "t": "ほしい",
+          "v": "v:ほしい"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:hoshii"
+      ]
+    },
+    {
+      "id": "s:u34-03",
+      "jp": "お母さんは何と言いましたか。",
+      "es": "¿Y qué dijo tu mamá?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "お母さん",
+          "r": "おかあさん",
+          "v": "v:お母さん"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "何",
+          "r": "なん",
+          "v": "v:何"
+        },
+        {
+          "t": "と",
+          "p": true,
+          "g": "g:to-iu"
+        },
+        {
+          "t": "言いました",
+          "r": "いいました",
+          "v": "v:言う"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:to-iu"
+      ],
+      "build": {
+        "chunks": [
+          "お母さんは",
+          "何と",
+          "言いましたか"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u34-04",
+      "jp": "お母さんは電話で「いいよ」と言った。",
+      "es": "Mamá dijo por teléfono: «Dale».",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "お母さん",
+          "r": "おかあさん",
+          "v": "v:お母さん"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "電話",
+          "r": "でんわ",
+          "v": "v:電話"
+        },
+        {
+          "t": "で",
+          "p": true
+        },
+        {
+          "t": "「",
+          "x": true
+        },
+        {
+          "t": "いい",
+          "v": "v:いい"
+        },
+        {
+          "t": "よ",
+          "p": true
+        },
+        {
+          "t": "」",
+          "x": true
+        },
+        {
+          "t": "と",
+          "p": true,
+          "g": "g:to-iu"
+        },
+        {
+          "t": "言った",
+          "r": "いった",
+          "v": "v:言う"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:to-iu"
+      ]
+    },
+    {
+      "id": "s:u34-05",
+      "jp": "ほんとうですか。",
+      "es": "¿En serio?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "ほんとう",
+          "v": "v:ほんとう"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u34-06",
+      "jp": "うそじゃないよ。",
+      "es": "¡No es mentira!",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "うそ",
+          "v": "v:うそ"
+        },
+        {
+          "t": "じゃ"
+        },
+        {
+          "t": "ない"
+        },
+        {
+          "t": "よ",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u34-07",
+      "jp": "このお金でごはんとおさらを買いたい。",
+      "es": "Con esta plata quiero comprar comida y un plato.",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "お金",
+          "r": "おかね",
+          "v": "v:お金"
+        },
+        {
+          "t": "で",
+          "p": true
+        },
+        {
+          "t": "ごはん",
+          "v": "v:ごはん"
+        },
+        {
+          "t": "と",
+          "p": true
+        },
+        {
+          "t": "おさら",
+          "v": "v:おさら"
+        },
+        {
+          "t": "を",
+          "p": true
+        },
+        {
+          "t": "買い",
+          "r": "かい",
+          "v": "v:買う"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai"
+      ],
+      "build": {
+        "chunks": [
+          "このお金で",
+          "ごはんとおさらを",
+          "買いたい"
+        ],
+        "alts": [
+          [
+            "ごはんとおさらを",
+            "このお金で",
+            "買いたい"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u34-08",
+      "jp": "うん、とてもうれしい。",
+      "es": "Sí, estoy muy contento.",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "うん",
+          "v": "v:うん"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "とても",
+          "v": "v:とても"
+        },
+        {
+          "t": "うれしい",
+          "v": "v:うれしい"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u34-09",
+      "jp": "友人のたんじょうびのプレゼントを買いたいです。",
+      "es": "Quiero comprar un regalo para el cumpleaños de un amigo.",
+      "who": "c:tanaka",
+      "tokens": [
+        {
+          "t": "友人",
+          "r": "ゆうじん",
+          "v": "v:友人"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "たんじょうび",
+          "v": "v:たんじょうび"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "プレゼント",
+          "v": "v:プレゼント"
+        },
+        {
+          "t": "を",
+          "p": true
+        },
+        {
+          "t": "買い",
+          "r": "かい",
+          "v": "v:買う"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai"
+      ],
+      "build": {
+        "chunks": [
+          "友人の",
+          "たんじょうびの",
+          "プレゼントを",
+          "買いたいです"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u34-10",
+      "jp": "たんじょうびに新しいじしょがほしいです。",
+      "es": "Para mi cumpleaños quiero un diccionario nuevo.",
+      "who": "c:yuki",
+      "tokens": [
+        {
+          "t": "たんじょうび",
+          "v": "v:たんじょうび"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "新しい",
+          "r": "あたらしい",
+          "v": "v:新しい"
+        },
+        {
+          "t": "じしょ",
+          "v": "v:じしょ"
+        },
+        {
+          "t": "が",
+          "p": true,
+          "g": "g:hoshii"
+        },
+        {
+          "t": "ほしい",
+          "v": "v:ほしい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:hoshii"
+      ],
+      "build": {
+        "chunks": [
+          "たんじょうびに",
+          "新しいじしょが",
+          "ほしいです"
+        ],
+        "alts": [
+          [
+            "新しいじしょが",
+            "たんじょうびに",
+            "ほしいです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u34-11",
+      "jp": "日本語でもっと話したいです。",
+      "es": "Quiero hablar más en japonés.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "日本語",
+          "r": "にほんご",
+          "v": "v:日本語"
+        },
+        {
+          "t": "で",
+          "p": true
+        },
+        {
+          "t": "もっと",
+          "v": "v:もっと"
+        },
+        {
+          "t": "話し",
+          "r": "はなし",
+          "v": "v:話す"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai"
+      ],
+      "build": {
+        "chunks": [
+          "日本語で",
+          "もっと",
+          "話したいです"
+        ],
+        "alts": [
+          [
+            "もっと",
+            "日本語で",
+            "話したいです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u34-12",
+      "jp": "ともだちはなつやすみにうみに行きたいと言いました。",
+      "es": "Mis amigos dijeron que en las vacaciones de verano quieren ir al mar.",
+      "who": "c:yuki",
+      "tokens": [
+        {
+          "t": "ともだち",
+          "v": "v:ともだち"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "なつやすみ",
+          "v": "v:なつやすみ"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "うみ",
+          "v": "v:うみ"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "行き",
+          "r": "いき",
+          "v": "v:行く"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "と",
+          "p": true,
+          "g": "g:to-iu"
+        },
+        {
+          "t": "言いました",
+          "r": "いいました",
+          "v": "v:言う"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai",
+        "g:to-iu"
+      ]
+    },
+    {
+      "id": "s:u34-13",
+      "jp": "かっこいいロボットは、ほしくない。",
+      "es": "Un robot genial, eso no lo quiero.",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "かっこいい",
+          "v": "v:かっこいい"
+        },
+        {
+          "t": "ロボット",
+          "v": "v:ロボット"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "ほしく",
+          "v": "v:ほしい",
+          "g": "g:hoshii"
+        },
+        {
+          "t": "ない"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:hoshii"
+      ]
+    },
+    {
+      "id": "s:u34-14",
+      "jp": "ケンくんの話は、すごいですね。",
+      "es": "La historia de Ken es increíble, ¿no?",
+      "who": "c:sato",
+      "tokens": [
+        {
+          "t": "ケンくん"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "話",
+          "r": "はなし",
+          "v": "v:話"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "すごい",
+          "v": "v:すごい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "ね",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u34-15",
+      "jp": "ケンくんたちは、なつやすみにどこへ行きたいですか。",
+      "es": "¿Adónde quieren ir Ken y sus amigos en las vacaciones de verano?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "ケンくん"
+        },
+        {
+          "t": "たち",
+          "v": "v:〜たち"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "なつやすみ",
+          "v": "v:なつやすみ"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "どこ",
+          "v": "v:どこ"
+        },
+        {
+          "t": "へ",
+          "p": true
+        },
+        {
+          "t": "行き",
+          "r": "いき",
+          "v": "v:行く"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai"
+      ],
+      "build": {
+        "chunks": [
+          "ケンくんたちは",
+          "なつやすみに",
+          "どこへ",
+          "行きたいですか"
+        ],
+        "alts": [
+          [
+            "なつやすみに",
+            "ケンくんたちは",
+            "どこへ",
+            "行きたいですか"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u34-16",
+      "jp": "みんなはゆうえんちとプールに行きたいと言った。",
+      "es": "Todos dijeron que quieren ir al parque de diversiones y a la pileta.",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "みんな",
+          "v": "v:みんな"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "ゆうえんち",
+          "v": "v:ゆうえんち"
+        },
+        {
+          "t": "と",
+          "p": true
+        },
+        {
+          "t": "プール",
+          "v": "v:プール"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "行き",
+          "r": "いき",
+          "v": "v:行く"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "と",
+          "p": true,
+          "g": "g:to-iu"
+        },
+        {
+          "t": "言った",
+          "r": "いった",
+          "v": "v:言う"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai",
+        "g:to-iu"
+      ]
+    },
+    {
+      "id": "s:u34-17",
+      "jp": "こわいえいがは、えいがかんで見たいです。",
+      "es": "Las películas de miedo quiero verlas en el cine.",
+      "who": "c:tanaka",
+      "tokens": [
+        {
+          "t": "こわい",
+          "v": "v:こわい"
+        },
+        {
+          "t": "えいが",
+          "v": "v:えいが"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "えいがかん",
+          "v": "v:えいがかん"
+        },
+        {
+          "t": "で",
+          "p": true
+        },
+        {
+          "t": "見",
+          "r": "み",
+          "v": "v:見る"
+        },
+        {
+          "t": "たい",
+          "g": "g:tai"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:tai"
+      ]
+    },
+    {
+      "id": "s:u34-18",
+      "jp": "どうぶつえんは、大人もこどももたのしいですね。",
+      "es": "El zoológico es divertido tanto para grandes como para chicos.",
+      "who": "c:sato",
+      "tokens": [
+        {
+          "t": "どうぶつえん",
+          "v": "v:どうぶつえん"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "大人",
+          "r": "おとな",
+          "v": "v:大人"
+        },
+        {
+          "t": "も",
+          "p": true
+        },
+        {
+          "t": "こども",
+          "v": "v:こども"
+        },
+        {
+          "t": "も",
+          "p": true
+        },
+        {
+          "t": "たのしい",
+          "v": "v:たのしい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "ね",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    }
+  ],
+  "dialogue": {
+    "title": "Lo que Ken quería",
+    "lines": [
+      {
+        "narr": "Esta noche Ken no mira el estante de las golosinas. Deja la alcancía sobre el mostrador con las dos manos, respira hondo y te mira a los ojos."
+      },
+      {
+        "who": "c:you",
+        "s": "s:u34-01"
+      },
+      {
+        "who": "c:ken",
+        "s": "s:u34-02"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u34-03"
+      },
+      {
+        "who": "c:ken",
+        "s": "s:u34-04"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u34-05"
+      },
+      {
+        "who": "c:ken",
+        "s": "s:u34-06"
+      },
+      {
+        "narr": "Ken vuelca las monedas sobre el mostrador y las cuenta en voz baja. Con la primera helada el gato blanco se enfermó; su mamá lo acompañó al veterinario y esa noche, por teléfono, le dijo que sí, con una condición: que Ken lo cuide todos los días. La plata alcanza justo para la comida y un plato, ni una moneda de más."
+      },
+      {
+        "who": "c:ken",
+        "s": "s:u34-07"
+      },
+      {
+        "who": "c:ken",
+        "s": "s:u34-08"
+      }
+    ],
+    "recap": "La vez anterior, Ken confesó en casual que en su casa no se puede tener gatos; el gato blanco del callejón duerme en una caja que él mismo le armó.",
+    "hook": "El gato blanco va a dormir bajo techo por primera vez. ¿Qué nombre le va a poner Ken?",
+    "questions": [
+      {
+        "q": "¿Qué es lo que quiere Ken?",
+        "options": [
+          "Un robot",
+          "Un gato",
+          "Un videojuego"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Qué dijo la mamá de Ken por teléfono?",
+        "options": [
+          "Que no",
+          "Que lo iba a pensar",
+          "Que sí (「いいよ」)"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "¿Qué quiere comprar Ken con su plata?",
+        "options": [
+          "Un juguete",
+          "Comida y un plato",
+          "Un regalo para su mamá"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "u08",
+ "n": 8,
+ "level": "kana",
+ "title": "¡Itadakimasu!",
+ "theme": "Dakuten y handakuten: だ ぢ づ で ど ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ",
+ "character": "c:ken",
+ "intro": "Ken come su bentō en la barra de la ventana: su mamá trabaja hasta tarde y en su casa no hay nadie. Antes de comer junta las manos.",
+ "kana": [
+  "k:だ",
+  "k:ぢ",
+  "k:づ",
+  "k:で",
+  "k:ど",
+  "k:ば",
+  "k:び",
+  "k:ぶ",
+  "k:べ",
+  "k:ぼ",
+  "k:ぱ",
+  "k:ぴ",
+  "k:ぷ",
+  "k:ぺ",
+  "k:ぽ"
+ ],
+ "vocab": [
+  {
+   "id": "v:どこ",
+   "jp": "どこ",
+   "kana": "どこ",
+   "es": [
+    "¿dónde?"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:どれ",
+   "jp": "どれ",
+   "kana": "どれ",
+   "es": [
+    "¿cuál? (entre varios)"
+   ],
+   "pos": "pn",
+   "note": "cuando elegís entre varias cosas (どこ es lugar, だれ es persona)"
+  },
+  {
+   "id": "v:だれ",
+   "jp": "だれ",
+   "kana": "だれ",
+   "es": [
+    "¿quién?"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:どうぞ",
+   "jp": "どうぞ",
+   "kana": "どうぞ",
+   "es": [
+    "adelante",
+    "sírvase",
+    "por favor (al ofrecer)"
+   ],
+   "pos": "exp",
+   "note": "al ofrecer algo: \"tomá\", \"pasá\", \"adelante\""
+  },
+  {
+   "id": "v:どうも",
+   "jp": "どうも",
+   "kana": "どうも",
+   "es": [
+    "gracias",
+    "hola (informal)"
+   ],
+   "pos": "exp",
+   "note": "gracias breve o saludo informal, según el contexto"
+  },
+  {
+   "id": "v:こんばんは",
+   "jp": "こんばんは",
+   "kana": "こんばんは",
+   "es": [
+    "buenas noches (saludo al llegar)"
+   ],
+   "pos": "exp",
+   "note": "la は se lee \"wa\""
+  },
+  {
+   "id": "v:いただきます",
+   "jp": "いただきます",
+   "kana": "いただきます",
+   "es": [
+    "(fórmula antes de comer)"
+   ],
+   "pos": "exp",
+   "note": "se dice juntando las manos antes de comer; no se responde"
+  },
+  {
+   "id": "v:ごちそうさまでした",
+   "jp": "ごちそうさまでした",
+   "kana": "ごちそうさまでした",
+   "es": [
+    "(fórmula al terminar de comer)",
+    "gracias por la comida"
+   ],
+   "pos": "exp",
+   "note": "se dice al terminar de comer"
+  },
+  {
+   "id": "v:ください",
+   "jp": "ください",
+   "kana": "ください",
+   "es": [
+    "deme",
+    "por favor"
+   ],
+   "pos": "exp",
+   "note": "\"[cosa] をください\" se formaliza en N5"
+  },
+  {
+   "id": "v:おべんとう",
+   "jp": "おべんとう",
+   "kana": "おべんとう",
+   "es": [
+    "bentō",
+    "vianda"
+   ],
+   "pos": "n",
+   "note": "vianda preparada, también la que se compra en el konbini"
+  },
+  {
+   "id": "v:たばこ",
+   "jp": "たばこ",
+   "kana": "たばこ",
+   "es": [
+    "cigarrillos",
+    "tabaco"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぶどう",
+   "jp": "ぶどう",
+   "kana": "ぶどう",
+   "es": [
+    "uva"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:えんぴつ",
+   "jp": "えんぴつ",
+   "kana": "えんぴつ",
+   "es": [
+    "lápiz"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:てんぷら",
+   "jp": "てんぷら",
+   "kana": "てんぷら",
+   "es": [
+    "tempura"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:でも",
+   "jp": "でも",
+   "kana": "でも",
+   "es": [
+    "pero"
+   ],
+   "pos": "conj",
+   "note": "va al principio de la frase"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u08-01",
+   "jp": "こんばんは。",
+   "es": "Buenas noches.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "こんばんは",
+     "v": "v:こんばんは"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-02",
+   "jp": "いただきます。",
+   "es": "¡A comer! (Itadakimasu)",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "いただきます",
+     "v": "v:いただきます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-03",
+   "jp": "あつい？",
+   "es": "¿Está caliente?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あつい",
+     "v": "v:あつい"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-04",
+   "jp": "でも、おいしい。",
+   "es": "Pero está rico.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-05",
+   "jp": "だれ？",
+   "es": "¿Quién es?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-06",
+   "jp": "どうぞ。",
+   "es": "Tomá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-07",
+   "jp": "ごちそうさまでした。",
+   "es": "Gracias por la comida.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ごちそうさまでした",
+     "v": "v:ごちそうさまでした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-08",
+   "jp": "どうも。",
+   "es": "Buenas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どうも",
+     "v": "v:どうも"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-09",
+   "jp": "おべんとう？",
+   "es": "¿Tu bentō?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おべんとう",
+     "v": "v:おべんとう"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u08-10",
+   "jp": "てんぷら、ぶどう。",
+   "es": "Tempura y uvas.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "てんぷら",
+     "v": "v:てんぷら"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぶどう",
+     "v": "v:ぶどう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Itadakimasu",
+  "lines": [
+   {
+    "narr": "Ken está sentado en la barra de la ventana con su bentō abierto: tempura y unas uvas. Su mamá trabaja hasta tarde y en su casa no hay nadie. Cuando pasás cerca, te mira."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-01"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u08-03"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-04"
+   },
+   {
+    "narr": "Un rasguño suave se oye del otro lado de la puerta."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-05"
+   },
+   {
+    "narr": "Ken se asoma. Es el gato del callejón. Ken parte un pedacito de tempura y lo deja en el umbral."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-06"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u08-07"
+   }
+  ],
+  "recap": "Ken miró al gato del callejón, abrió su billetera, contó algo y la volvió a guardar sin comprar nada.",
+  "hook": "Ken le dio al gato un pedazo de su cena. ¿Sabe su mamá a quién le da de comer Ken todas las noches, y con qué plata?",
+  "questions": [
+   {
+    "q": "¿Qué dice Ken antes de empezar a comer?",
+    "options": [
+     "いただきます。",
+     "ごちそうさまでした。",
+     "こんばんは。"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "El jugador pregunta あつい？. ¿Qué contesta Ken?",
+    "options": [
+     "Que está caliente, pero rico",
+     "Que no tiene hambre",
+     "Que prefiere comer solo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cuando se oye un ruido en la puerta, ¿qué pregunta Ken?",
+    "options": [
+     "¿Dónde está?",
+     "¿Quién es?",
+     "¿Cuál es?"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

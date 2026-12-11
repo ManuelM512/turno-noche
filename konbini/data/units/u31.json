@@ -1,0 +1,1493 @@
+{
+ "id": "u31",
+ "n": 31,
+ "level": "N5",
+ "title": "La abuela tiene fiebre",
+ "theme": "Cuerpo y salud; forma ない; 〜ないでください; 〜なければなりません",
+ "character": "c:sato",
+ "intro": "Satō-san entra tosiendo a comprar remedios. Vos la retás con cariño: tiene que descansar, no tiene que salir con este frío.",
+ "vocab": [
+  {
+   "id": "v:手",
+   "jp": "手",
+   "kana": "て",
+   "es": [
+    "mano"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:足",
+   "jp": "足",
+   "kana": "あし",
+   "es": [
+    "pie",
+    "pierna"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:目",
+   "jp": "目",
+   "kana": "め",
+   "es": [
+    "ojo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:耳",
+   "jp": "耳",
+   "kana": "みみ",
+   "es": [
+    "oreja",
+    "oído"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:口",
+   "jp": "口",
+   "kana": "くち",
+   "es": [
+    "boca"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:上手",
+   "jp": "上手",
+   "kana": "じょうず",
+   "es": [
+    "hábil",
+    "bueno (para algo)"
+   ],
+   "pos": "adj-na",
+   "note": "no se usa para uno mismo"
+  },
+  {
+   "id": "v:下手",
+   "jp": "下手",
+   "kana": "へた",
+   "es": [
+    "malo (para algo)",
+    "torpe"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:出口",
+   "jp": "出口",
+   "kana": "でぐち",
+   "es": [
+    "salida"
+   ],
+   "pos": "n",
+   "note": "el ぐち de でぐち es el 口 de くち con sonido sonoro"
+  },
+  {
+   "id": "v:入口",
+   "jp": "入口",
+   "kana": "いりぐち",
+   "es": [
+    "entrada (por donde se pasa)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あたま",
+   "jp": "あたま",
+   "kana": "あたま",
+   "es": [
+    "cabeza"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はな",
+   "jp": "はな",
+   "kana": "はな",
+   "es": [
+    "nariz"
+   ],
+   "pos": "n",
+   "note": "≠ 花 (flor, u36)"
+  },
+  {
+   "id": "v:からだ",
+   "jp": "からだ",
+   "kana": "からだ",
+   "es": [
+    "cuerpo"
+   ],
+   "pos": "n",
+   "note": "からだは だいじょうぶですか = ¿está bien de salud?"
+  },
+  {
+   "id": "v:いたい",
+   "jp": "いたい",
+   "kana": "いたい",
+   "es": [
+    "doloroso",
+    "me duele"
+   ],
+   "pos": "adj-i",
+   "note": "あたまが いたい = me duele la cabeza"
+  },
+  {
+   "id": "v:びょうき",
+   "jp": "びょうき",
+   "kana": "びょうき",
+   "es": [
+    "enfermedad",
+    "enfermo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:びょういん",
+   "jp": "びょういん",
+   "kana": "びょういん",
+   "es": [
+    "hospital"
+   ],
+   "pos": "n",
+   "note": "≠ びよういん (peluquería, u10)"
+  },
+  {
+   "id": "v:くすり",
+   "jp": "くすり",
+   "kana": "くすり",
+   "es": [
+    "remedio",
+    "medicamento"
+   ],
+   "pos": "n",
+   "note": "くすりを のむ = tomar un remedio"
+  },
+  {
+   "id": "v:ねつ",
+   "jp": "ねつ",
+   "kana": "ねつ",
+   "es": [
+    "fiebre"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かぜをひく",
+   "jp": "かぜをひく",
+   "kana": "かぜをひく",
+   "es": [
+    "resfriarse"
+   ],
+   "pos": "exp",
+   "note": "かぜ solo es \"viento\" (u7); con ひく es \"resfriarse\""
+  },
+  {
+   "id": "v:あらう",
+   "jp": "あらう",
+   "kana": "あらう",
+   "es": [
+    "lavar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:みがく",
+   "jp": "みがく",
+   "kana": "みがく",
+   "es": [
+    "cepillar",
+    "pulir"
+   ],
+   "pos": "v5",
+   "note": "はを みがく = cepillarse los dientes; くつを みがく = lustrar los zapatos"
+  },
+  {
+   "id": "v:すう",
+   "jp": "すう",
+   "kana": "すう",
+   "es": [
+    "fumar",
+    "aspirar"
+   ],
+   "pos": "v5",
+   "note": "たばこを すう"
+  },
+  {
+   "id": "v:シャワー",
+   "jp": "シャワー",
+   "kana": "シャワー",
+   "es": [
+    "ducha"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あびる",
+   "jp": "あびる",
+   "kana": "あびる",
+   "es": [
+    "ducharse (シャワーを〜)"
+   ],
+   "pos": "v1",
+   "note": "シャワーを あびる = ducharse; ojo: es v1 (あびない)"
+  },
+  {
+   "id": "v:おふろ",
+   "jp": "おふろ",
+   "kana": "おふろ",
+   "es": [
+    "baño (bañera)"
+   ],
+   "pos": "n",
+   "note": "おふろに はいる"
+  },
+  {
+   "id": "v:おだいじに",
+   "jp": "おだいじに",
+   "kana": "おだいじに",
+   "es": [
+    "que se mejore"
+   ],
+   "pos": "exp",
+   "note": "se le dice a quien está enfermo o con molestias"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:手",
+   "ch": "手",
+   "es": [
+    "mano"
+   ],
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "て"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "手",
+     "es": "una mano con los dedos abiertos y la muñeca que sube"
+    }
+   ],
+   "mn": "Una mano abierta: las rayas de arriba son los dedos y la larga que baja es el brazo. En 上手 la mano \"va arriba\" (hábil) y en 下手 \"va abajo\" (torpe).",
+   "words": [
+    "v:手",
+    "v:上手",
+    "v:下手"
+   ]
+  },
+  {
+   "id": "j:足",
+   "ch": "足",
+   "es": [
+    "pie",
+    "pierna"
+   ],
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "あし"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "口",
+     "es": "boca (acá, la rodilla)"
+    },
+    {
+     "p": "止",
+     "es": "detenerse (el pie)"
+    }
+   ],
+   "mn": "Arriba la rodilla (口), abajo el pie que pisa y se frena (止): toda la pierna hasta el suelo. Si te duele, decís あしが いたい.",
+   "words": [
+    "v:足"
+   ]
+  },
+  {
+   "id": "j:目",
+   "ch": "目",
+   "es": [
+    "ojo"
+   ],
+   "on": [
+    "モク"
+   ],
+   "kun": [
+    "め"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "目",
+     "es": "un ojo girado de costado: el marco y la pupila con su brillo"
+    }
+   ],
+   "mn": "Un ojo girado de costado: el marco y, adentro, la pupila con su brillo. Imaginalo parado y ves que es 目 (め).",
+   "words": [
+    "v:目"
+   ],
+   "confuse": [
+    "j:日",
+    "j:白",
+    "j:自"
+   ]
+  },
+  {
+   "id": "j:耳",
+   "ch": "耳",
+   "es": [
+    "oreja",
+    "oído"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "みみ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "耳",
+     "es": "una oreja dibujada: el borde, el hueco y el lóbulo que cuelga"
+    }
+   ],
+   "mn": "Una oreja dibujada: el borde grande, los pliegues de adentro y el lóbulo que cuelga abajo. Oreja: みみ.",
+   "words": [
+    "v:耳"
+   ]
+  },
+  {
+   "id": "j:口",
+   "ch": "口",
+   "es": [
+    "boca",
+    "abertura"
+   ],
+   "on": [
+    "コウ",
+    "ク"
+   ],
+   "kun": [
+    "くち"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "口",
+     "es": "una boca abierta, cuadrada"
+    }
+   ],
+   "mn": "Un cuadrado: una boca bien abierta. Por eso 出口 (la boca por donde se sale) y 入口 (la boca por donde se entra) llevan 口 y se leen ぐち.",
+   "words": [
+    "v:口",
+    "v:出口",
+    "v:入口"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:nai-form",
+   "title": "Forma ない (negativo simple)",
+   "pattern": "[verbo]ない",
+   "explain": "Es el \"no\" de confianza: lo oís entre amigos y dentro de frases (…ないから, …けど). En los verbos con う la última vocal pasa a あ (のむ→のまない, いく→いかない; ojo con かう→かわない, no \"かあない\"). Los verbos con る sueltan る (あびる→あびない) y hay tres especiales: する→しない, 来る→こない, ある→ない. Con un cliente o alguien mayor cerrás la oración con ません; ない solo, con ellos, suena seco.",
+   "contrast": "のまない y のみません dicen lo mismo; cambia el trato. Y ojo: くすりは のむ (se \"toma\"), no たべる."
+  },
+  {
+   "id": "g:naide-kudasai",
+   "title": "〜ないでください — pedir que no se haga algo",
+   "pattern": "[verbo]ないで ください",
+   "explain": "Sacás ない de la forma que ya conocés y le pegás で + ください: たばこを すわないで ください, \"por favor, no fume\". Es un pedido amable, de los que hacés detrás del mostrador. El error típico es usar ません (すいませんで ください), que no existe; siempre partís de ない.",
+   "contrast": "〜てはいけません (u26) prohíbe con firmeza, como un cartel; 〜ないでください pide, como alguien que se preocupa por vos."
+  },
+  {
+   "id": "g:nakereba-naranai",
+   "title": "〜なければなりません — obligación",
+   "pattern": "[verbo]なければ なりません",
+   "explain": "Es \"hay que / tengo que\". Tomás la forma ない, le cambiás la い final por ければ y cerrás con なりません: いかない→いかなければ なりません. Aunque lleve ない adentro, no es negativo: dice que no hacerlo \"no está bien\", o sea que hay que hacerlo. Los hispanohablantes lo leen como \"no puedo\" y lo entienden al revés.",
+   "contrast": "〜てはいけません = \"no se puede hacer\"; 〜なければなりません = \"hay que hacer\". Los dos suenan a prohibición, pero uno prohíbe y el otro obliga."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u31-01",
+   "jp": "あのう、かぜをひきましたから、くすりをおねがいします。",
+   "es": "Disculpe, me resfrié. Un remedio, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あのう",
+     "v": "v:あのう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かぜをひきました",
+     "v": "v:かぜをひく"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くすり",
+     "v": "v:くすり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u31-02",
+   "jp": "からだはだいじょうぶですか。",
+   "es": "¿Está bien de salud?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "からだ",
+     "v": "v:からだ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u31-03",
+   "jp": "目と耳とはなと口はだいじょうぶですが、あたまと足がいたいです。",
+   "es": "Los ojos, las orejas, la nariz y la boca están bien, pero me duelen la cabeza y los pies.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "目",
+     "r": "め",
+     "v": "v:目"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "耳",
+     "r": "みみ",
+     "v": "v:耳"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "はな",
+     "v": "v:はな"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "口",
+     "r": "くち",
+     "v": "v:口"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたま",
+     "v": "v:あたま"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いたい",
+     "v": "v:いたい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u31-04",
+   "jp": "びょうきですから、くすりを飲んで、ねなければなりません。",
+   "es": "Como está enferma, tiene que tomar el remedio y acostarse.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "びょうき",
+     "v": "v:びょうき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くすり",
+     "v": "v:くすり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲んで",
+     "r": "のんで",
+     "v": "v:飲む"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ね",
+     "v": "v:ねる"
+    },
+    {
+     "t": "なければなりません",
+     "g": "g:nakereba-naranai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakereba-naranai"
+   ]
+  },
+  {
+   "id": "s:u31-05",
+   "jp": "でも、てがみが来ますから、ドアの前にいなければなりません。",
+   "es": "Pero va a llegar una carta, así que tengo que estar en la puerta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "い",
+     "v": "v:いる"
+    },
+    {
+     "t": "なければなりません",
+     "g": "g:nakereba-naranai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakereba-naranai"
+   ],
+   "build": {
+    "chunks": [
+     "でも",
+     "てがみが",
+     "来ますから",
+     "ドアの前に",
+     "いなければなりません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u31-06",
+   "jp": "さむいですから、ドアの前にいないでください。",
+   "es": "Hace frío: por favor, no se quede en la puerta.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さむい",
+     "v": "v:さむい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "い",
+     "v": "v:いる"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "さむいですから",
+     "ドアの前に",
+     "いないで",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u31-07",
+   "jp": "おだいじに。",
+   "es": "Que se mejore.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おだいじに",
+     "v": "v:おだいじに"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u31-08",
+   "jp": "はい、先生。ありがとうございます。",
+   "es": "Sí, sensei. Muchas gracias.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u31-09",
+   "jp": "くすりをわすれないでください。",
+   "es": "No se olvide del remedio, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "くすり",
+     "v": "v:くすり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わすれ",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-kudasai"
+   ]
+  },
+  {
+   "id": "s:u31-10",
+   "jp": "入口や出口でたばこをすわないでください。",
+   "es": "Por favor, no fumen en la entrada ni en la salida.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "入口",
+     "r": "いりぐち",
+     "v": "v:入口"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "出口",
+     "r": "でぐち",
+     "v": "v:出口"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "たばこ",
+     "v": "v:たばこ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "すわ",
+     "v": "v:すう"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "入口や出口で",
+     "たばこを",
+     "すわないで",
+     "ください"
+    ],
+    "alts": [
+     [
+      "たばこを",
+      "入口や出口で",
+      "すわないで",
+      "ください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u31-11",
+   "jp": "ねつがありますから、おふろに入らないでください。",
+   "es": "Tiene fiebre, así que por favor no se dé un baño.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ねつ",
+     "v": "v:ねつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おふろ",
+     "v": "v:おふろ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入ら",
+     "r": "はいら",
+     "v": "v:入る"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-kudasai"
+   ],
+   "build": {
+    "chunks": [
+     "ねつがありますから",
+     "おふろに",
+     "入らないで",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u31-12",
+   "jp": "あたまがいたいけど、びょういんには行かない。",
+   "es": "Me duele la cabeza, pero al hospital no voy.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あたま",
+     "v": "v:あたま"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いたい",
+     "v": "v:いたい"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "行か",
+     "r": "いか",
+     "v": "v:行く"
+    },
+    {
+     "t": "ない",
+     "g": "g:nai-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-form"
+   ],
+   "build": {
+    "chunks": [
+     "あたまがいたいけど",
+     "びょういんには",
+     "行かない"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u31-13",
+   "jp": "さむいから、今日はシャワーをあびない。",
+   "es": "Hace frío, así que hoy no me ducho.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "さむい",
+     "v": "v:さむい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "シャワー",
+     "v": "v:シャワー"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あび",
+     "v": "v:あびる"
+    },
+    {
+     "t": "ない",
+     "g": "g:nai-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-form"
+   ],
+   "build": {
+    "chunks": [
+     "さむいから",
+     "今日は",
+     "シャワーを",
+     "あびない"
+    ],
+    "alts": [
+     [
+      "今日は",
+      "さむいから",
+      "シャワーを",
+      "あびない"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u31-14",
+   "jp": "まだてがみが来ない。",
+   "es": "Todavía no llega la carta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来",
+     "r": "こ",
+     "v": "v:来る"
+    },
+    {
+     "t": "ない",
+     "g": "g:nai-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-form"
+   ]
+  },
+  {
+   "id": "s:u31-15",
+   "jp": "くつをみがいてから、会社に行きます。",
+   "es": "Me lustro los zapatos y después me voy a la oficina.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "くつ",
+     "v": "v:くつ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "みがいて",
+     "v": "v:みがく"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:te-kara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara"
+   ]
+  },
+  {
+   "id": "s:u31-16",
+   "jp": "ゆきさんはうたが上手だけど、ぼくは下手だから、うたわない。",
+   "es": "Yuki canta bien, pero yo canto mal, así que no canto.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "うた",
+     "v": "v:うた"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "下手",
+     "r": "へた",
+     "v": "v:下手"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うたわ",
+     "v": "v:うたう"
+    },
+    {
+     "t": "ない",
+     "g": "g:nai-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-form"
+   ]
+  },
+  {
+   "id": "s:u31-17",
+   "jp": "あした、会社に行かなければなりません。",
+   "es": "Mañana tengo que ir a la oficina.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行か",
+     "r": "いか",
+     "v": "v:行く"
+    },
+    {
+     "t": "なければなりません",
+     "g": "g:nakereba-naranai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakereba-naranai"
+   ],
+   "build": {
+    "chunks": [
+     "あした",
+     "会社に",
+     "行かなければなりません"
+    ],
+    "alts": [
+     [
+      "会社に",
+      "あした",
+      "行かなければなりません"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u31-18",
+   "jp": "うちにかえってから、手をあらわなければなりません。",
+   "es": "Al llegar a casa hay que lavarse las manos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あらわ",
+     "v": "v:あらう"
+    },
+    {
+     "t": "なければなりません",
+     "g": "g:nakereba-naranai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nakereba-naranai"
+   ],
+   "build": {
+    "chunks": [
+     "うちにかえってから",
+     "手を",
+     "あらわなければなりません"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "No me quedo en cama",
+  "lines": [
+   {
+    "narr": "Pasada la medianoche, Satō-san entra tosiendo, con la bufanda hasta la nariz. Se apoya un momento en el mostrador antes de hablar."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u31-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u31-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u31-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u31-04"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u31-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u31-06"
+   },
+   {
+    "narr": "Le prometés que, si llega algo al local para ella, le avisás enseguida. Satō-san suspira, vencida, y agarra la bolsa con los remedios."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u31-07"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u31-08"
+   }
+  ],
+  "recap": "Satō-san te mostró la foto de su nieto Haruto, cocinero en México: por él compra siempre el onigiri de salmón.",
+  "hook": "¿Llegará la carta de Haruto mientras Satō-san está con fiebre, y quién la va a recibir?",
+  "questions": [
+   {
+    "q": "¿Qué le duele a Satō-san?",
+    "options": [
+     "La cabeza y los pies",
+     "Los ojos y las orejas",
+     "La boca y la nariz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué dice Satō-san que tiene que estar en la puerta?",
+    "options": [
+     "Porque tiene calor",
+     "Porque espera que llegue una carta",
+     "Porque quiere irse a dormir"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué le pedís que no se quede en la puerta?",
+    "options": [
+     "Porque hace frío",
+     "Porque el local cierra",
+     "Porque hay mucha gente"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

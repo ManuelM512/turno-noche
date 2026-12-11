@@ -1,0 +1,1392 @@
+{
+ "id": "u51",
+ "n": 51,
+ "level": "N4",
+ "title": "Keigo de hotel",
+ "theme": "Keigo: 尊敬語 y 謙譲語 (formas fijas, お〜になる); 〜ていただけませんか",
+ "character": "c:tao",
+ "intro": "Tao llega media hora antes del turno con un libro de keigo lleno de post-its. Hoy te pide un favor raro: que hagas de cliente difícil.",
+ "vocab": [
+  {
+   "id": "v:私",
+   "jp": "私",
+   "kana": "わたくし",
+   "es": [
+    "yo (muy formal)"
+   ],
+   "pos": "pn",
+   "note": "mismo kanji que わたし"
+  },
+  {
+   "id": "v:ご主人",
+   "jp": "ご主人",
+   "kana": "ごしゅじん",
+   "es": [
+    "esposo (de otra persona)",
+    "dueño"
+   ],
+   "pos": "n",
+   "note": "esposo de otra persona; del propio se dice おっと o 主人. También el dueño de una tienda o posada"
+  },
+  {
+   "id": "v:明日",
+   "jp": "明日",
+   "kana": "あす",
+   "es": [
+    "mañana (formal)"
+   ],
+   "pos": "n",
+   "note": "en el habla común: あした"
+  },
+  {
+   "id": "v:方",
+   "jp": "方",
+   "kana": "かた",
+   "es": [
+    "persona (cortés)"
+   ],
+   "pos": "n",
+   "note": "この 方 = esta persona"
+  },
+  {
+   "id": "v:お知らせ",
+   "jp": "お知らせ",
+   "kana": "おしらせ",
+   "es": [
+    "aviso"
+   ],
+   "pos": "n",
+   "note": "お + 知らせ: el お es de cortesía"
+  },
+  {
+   "id": "v:知らせる",
+   "jp": "知らせる",
+   "kana": "しらせる",
+   "es": [
+    "avisar",
+    "informar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:会員",
+   "jp": "会員",
+   "kana": "かいいん",
+   "es": [
+    "socio (de un club, una tienda)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:説明",
+   "jp": "説明",
+   "kana": "せつめい",
+   "es": [
+    "explicación",
+    "explicar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:注意",
+   "jp": "注意",
+   "kana": "ちゅうい",
+   "es": [
+    "atención",
+    "advertir"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:旅館",
+   "jp": "旅館",
+   "kana": "りょかん",
+   "es": [
+    "posada japonesa"
+   ],
+   "pos": "n",
+   "note": "ryokan: posada tradicional con tatami y futón"
+  },
+  {
+   "id": "v:フロント",
+   "jp": "フロント",
+   "kana": "フロント",
+   "es": [
+    "recepción (de hotel)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:めんせつ",
+   "jp": "めんせつ",
+   "kana": "めんせつ",
+   "es": [
+    "entrevista"
+   ],
+   "pos": "n",
+   "note": "se escribe 面接, kanji que todavía no viste"
+  },
+  {
+   "id": "v:いらっしゃる",
+   "jp": "いらっしゃる",
+   "kana": "いらっしゃる",
+   "es": [
+    "estar, ir, venir (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "es \"ir\", \"venir\" y \"estar\" a la vez, para el otro; ます: いらっしゃいます"
+  },
+  {
+   "id": "v:おっしゃる",
+   "jp": "おっしゃる",
+   "kana": "おっしゃる",
+   "es": [
+    "decir (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "ます: おっしゃいます"
+  },
+  {
+   "id": "v:めしあがる",
+   "jp": "めしあがる",
+   "kana": "めしあがる",
+   "es": [
+    "comer, beber (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "para el otro; el propio \"yo como\" es いただく"
+  },
+  {
+   "id": "v:ごらんになる",
+   "jp": "ごらんになる",
+   "kana": "ごらんになる",
+   "es": [
+    "ver (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "ごらん + に なる; ます: ごらんに なります"
+  },
+  {
+   "id": "v:なさる",
+   "jp": "なさる",
+   "kana": "なさる",
+   "es": [
+    "hacer (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "ます: なさいます"
+  },
+  {
+   "id": "v:くださる",
+   "jp": "くださる",
+   "kana": "くださる",
+   "es": [
+    "dar a mí (respetuoso)"
+   ],
+   "pos": "v5",
+   "note": "el otro me da a mí; ます: くださいます"
+  },
+  {
+   "id": "v:まいる",
+   "jp": "まいる",
+   "kana": "まいる",
+   "es": [
+    "ir, venir (humilde)"
+   ],
+   "pos": "v5",
+   "note": "solo para uno mismo (まいります); al cliente nunca"
+  },
+  {
+   "id": "v:もうす",
+   "jp": "もうす",
+   "kana": "もうす",
+   "es": [
+    "decir, llamarse (humilde)"
+   ],
+   "pos": "v5",
+   "note": "solo para uno mismo (もうします); al cliente se le dice おっしゃる"
+  },
+  {
+   "id": "v:いたす",
+   "jp": "いたす",
+   "kana": "いたす",
+   "es": [
+    "hacer (humilde)"
+   ],
+   "pos": "v5",
+   "note": "する humilde: ご説明いたします"
+  },
+  {
+   "id": "v:うかがう",
+   "jp": "うかがう",
+   "kana": "うかがう",
+   "es": [
+    "preguntar, visitar (humilde)"
+   ],
+   "pos": "v5",
+   "note": "preguntar o visitar, humilde: うかがっても よろしいですか"
+  },
+  {
+   "id": "v:はいけん",
+   "jp": "はいけん",
+   "kana": "はいけん",
+   "es": [
+    "ver (humilde)"
+   ],
+   "pos": "vs",
+   "note": "ver, humilde: 拝見します"
+  },
+  {
+   "id": "v:いただく",
+   "jp": "いただく",
+   "kana": "いただく",
+   "es": [
+    "recibir (humilde)",
+    "comer, beber (humilde)"
+   ],
+   "pos": "v5",
+   "note": "recibir/comer/beber desde abajo: 私は いただきます. Con て: pedir un favor con mucha cortesía"
+  },
+  {
+   "id": "v:さしあげる",
+   "jp": "さしあげる",
+   "kana": "さしあげる",
+   "es": [
+    "dar (humilde)"
+   ],
+   "pos": "v1",
+   "note": "yo le doy al otro, con humildad"
+  },
+  {
+   "id": "v:おる",
+   "jp": "おる",
+   "kana": "おる",
+   "es": [
+    "estar (humilde)"
+   ],
+   "pos": "v5",
+   "note": "el 居る de いる, pero humilde: para uno mismo o los de tu lado (店長は おりません)"
+  },
+  {
+   "id": "v:ございます",
+   "jp": "ございます",
+   "kana": "ございます",
+   "es": [
+    "hay (muy cortés)",
+    "es (muy cortés)"
+   ],
+   "pos": "exp",
+   "note": "ある/です muy cortés: トイレは あちらに ございます"
+  },
+  {
+   "id": "v:よろしい",
+   "jp": "よろしい",
+   "kana": "よろしい",
+   "es": [
+    "bien (cortés de いい)"
+   ],
+   "pos": "adj-i",
+   "note": "いい muy cortés: よろしいですか"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:私",
+   "ch": "私",
+   "es": [
+    "yo",
+    "privado"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "わたし",
+    "わたくし"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "厶",
+     "es": "un rulito, como un brazo que abraza"
+    }
+   ],
+   "mn": "Una espiga (禾) que abrazás contra vos (厶): lo que es mío, lo privado. Por eso 私 es \"yo\" y, leído わたくし, el yo más formal.",
+   "words": [
+    "v:私"
+   ]
+  },
+  {
+   "id": "j:主",
+   "ch": "主",
+   "es": [
+    "dueño",
+    "principal"
+   ],
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "おも"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "丶",
+     "es": "la llama (un punto arriba)"
+    },
+    {
+     "p": "王",
+     "es": "el soporte de la lámpara, que parece un rey"
+    }
+   ],
+   "mn": "Una llama (丶) sobre un soporte (王): la luz de la casa la enciende el dueño, la persona principal. En ご主人 es el señor de la casa.",
+   "words": [
+    "v:ご主人"
+   ],
+   "confuse": [
+    "j:王",
+    "j:玉"
+   ]
+  },
+  {
+   "id": "j:明",
+   "ch": "明",
+   "es": [
+    "claro",
+    "mañana (día siguiente)"
+   ],
+   "on": [
+    "メイ",
+    "ミョウ"
+   ],
+   "kun": [
+    "あか",
+    "あ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol"
+    },
+    {
+     "p": "月",
+     "es": "la luna"
+    }
+   ],
+   "mn": "El sol (日) y la luna (月) juntos: todo está claro y brillante. Y lo que viene con la próxima luz del día es el mañana: 明日.",
+   "words": [
+    "v:明日",
+    "v:説明"
+   ]
+  },
+  {
+   "id": "j:知",
+   "ch": "知",
+   "es": [
+    "saber",
+    "conocer"
+   ],
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "し"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "矢",
+     "es": "una flecha"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Una flecha (矢) que da justo en la boca (口): lo sabés tan bien que lo decís al instante. Y de ahí 知らせる, \"hacer saber\".",
+   "words": [
+    "v:知らせる",
+    "v:お知らせ"
+   ],
+   "confuse": [
+    "j:短",
+    "j:和"
+   ]
+  },
+  {
+   "id": "j:員",
+   "ch": "員",
+   "es": [
+    "miembro",
+    "integrante"
+   ],
+   "on": [
+    "イン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "口",
+     "es": "una boca"
+    },
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    }
+   ],
+   "mn": "Una boca (口) sobre una concha-dinero (貝): el integrante que paga su cuota y tiene voz en el grupo, como un 会員.",
+   "words": [
+    "v:会員"
+   ],
+   "confuse": [
+    "j:買",
+    "j:貝"
+   ]
+  },
+  {
+   "id": "j:説",
+   "ch": "説",
+   "es": [
+    "explicar",
+    "opinión"
+   ],
+   "on": [
+    "セツ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabras"
+    },
+    {
+     "p": "兌",
+     "es": "un hermano mayor (兄) con dos cuernitos arriba"
+    }
+   ],
+   "mn": "Palabras (言) de un hermano mayor (兄 con sus cuernitos) que te va aclarando las cosas: explicar. Lo ves en 説明.",
+   "words": [
+    "v:説明"
+   ]
+  },
+  {
+   "id": "j:注",
+   "ch": "注",
+   "es": [
+    "atención",
+    "verter"
+   ],
+   "on": [
+    "チュウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "主",
+     "es": "el dueño"
+    }
+   ],
+   "mn": "Agua (氵) que vierte el dueño (主) con muchísimo cuidado, sin derramar ni una gota: eso es poner atención, 注意.",
+   "words": [
+    "v:注意"
+   ],
+   "confuse": [
+    "j:住"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:sonkeigo",
+   "title": "尊敬語 — elevar al otro (いらっしゃる…, お〜になる)",
+   "pattern": "[verbo respetuoso]／お[raíz]に なります",
+   "explain": "Cuando hablás de lo que hace el cliente, el otro, subís su acción con un verbo especial: いらっしゃる (ir, venir, estar), おっしゃる (decir), めしあがる (comer, beber), ごらんに なる (ver), なさる (hacer), くださる (dar a mí). いらっしゃる, おっしゃる, なさる y くださる hacen いらっしゃいます, おっしゃいます, なさいます, くださいます. Para los demás verbos se arma お＋raíz＋に なります: お帰りに なります, お読みに なります. Regla de oro: nunca lo uses para vos mismo.",
+   "contrast": "En español usted y vos cambian el pronombre; acá cambia el verbo entero: 食べますか es neutro, めしあがりますか sube al otro."
+  },
+  {
+   "id": "g:kenjougo",
+   "title": "謙譲語 — bajarse uno mismo (まいる, もうす…)",
+   "pattern": "[verbo humilde]",
+   "explain": "Cuando hablás de vos mismo o de los tuyos delante del cliente, te bajás con otro juego de verbos: まいる (ir, venir), おる (estar), もうす (decir, llamarse), いたす (hacer), うかがう (preguntar, visitar), はいけん (ver), いただく (recibir, comer, beber), さしあげる (dar). Cada uno es el espejo de uno respetuoso: めしあがる sube al cliente, いただく te baja a vos. Regla de oro: nunca para el cliente. Decirle まいります al cliente es el error clásico.",
+   "contrast": "ございます no es humilde ni respetuoso: es el です／あります muy cortés que usa el que atiende (トイレは あちらに ございます)."
+  },
+  {
+   "id": "g:itadakemasenka",
+   "title": "〜ていただけませんか／〜てくださいませんか — pedido muy cortés",
+   "pattern": "[verbo て] いただけませんか",
+   "explain": "Es la forma más cortés de pedir un favor: verbo en て ＋ いただけませんか, literalmente \"¿no puedo recibir de usted que…?\". Se usa con clientes, jefes y gente a la que le debés respeto. Con くださいませんか dicen casi lo mismo, un poquito más cálido. El error típico es quedarse en てください, que ante un cliente suena a orden.",
+   "contrast": "てください es un pedido cortés común (u24); てもらう／てくれる cuentan lo que hicieron por vos (u48); ていただけませんか lo convierte en pedido, y es el más suave de todos."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u51-01",
+   "jp": "すみません、れんしゅうをてつだっていただけませんか。",
+   "es": "Perdón, ¿serías tan amable de ayudarme con una práctica?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "てつだって",
+     "v": "v:てつだう"
+    },
+    {
+     "t": "いただけませんか",
+     "v": "v:いただく",
+     "g": "g:itadakemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:itadakemasenka"
+   ]
+  },
+  {
+   "id": "s:u51-02",
+   "jp": "どんなれんしゅうですか？",
+   "es": "¿Qué tipo de práctica?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u51-03",
+   "jp": "ホテルのフロントではたらきたいんです。",
+   "es": "Quiero trabajar en la recepción de un hotel.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "フロント",
+     "v": "v:フロント"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらきたい",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ホテルの",
+     "フロントで",
+     "はたらきたいんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-04",
+   "jp": "三月にめんせつがあるんです。",
+   "es": "En marzo tengo una entrevista.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "三月",
+     "r": "さんがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "めんせつ",
+     "v": "v:めんせつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "三月に",
+     "めんせつが",
+     "あるんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-05",
+   "jp": "めんせつのお知らせをはいけんしました。",
+   "es": "Vi el aviso de la entrevista.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "めんせつ",
+     "v": "v:めんせつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お知らせ",
+     "r": "おしらせ",
+     "v": "v:お知らせ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はいけん",
+     "v": "v:はいけん",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kenjougo"
+   ],
+   "build": {
+    "chunks": [
+     "めんせつの",
+     "お知らせを",
+     "はいけんしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-06",
+   "jp": "私はタオともうします。よろしくおねがいいたします。",
+   "es": "Me llamo Tao. Mucho gusto.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "私",
+     "r": "わたくし",
+     "v": "v:私"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "もうします",
+     "v": "v:もうす",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "よろしくおねがい",
+     "v": "v:よろしくおねがいします"
+    },
+    {
+     "t": "いたします",
+     "v": "v:いたす",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kenjougo"
+   ]
+  },
+  {
+   "id": "s:u51-07",
+   "jp": "明日は何をなさいますか？",
+   "es": "¿Qué va a hacer mañana?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "明日",
+     "r": "あす",
+     "v": "v:明日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "なさいます",
+     "v": "v:なさる",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo"
+   ]
+  },
+  {
+   "id": "s:u51-08",
+   "jp": "ほかのおへやをごらんになりますか？",
+   "es": "¿Va a ver otra habitación?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おへや",
+     "v": "v:へや"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ごらんになります",
+     "v": "v:ごらんになる",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo"
+   ],
+   "build": {
+    "chunks": [
+     "ほかの",
+     "おへやを",
+     "ごらんになりますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-09",
+   "jp": "今、店長はおりません。",
+   "es": "En este momento el encargado no está.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おりません",
+     "v": "v:おる",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kenjougo"
+   ]
+  },
+  {
+   "id": "s:u51-10",
+   "jp": "何時ごろいらっしゃいますか？",
+   "es": "¿A qué hora va a venir?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "v": "v:何時"
+    },
+    {
+     "t": "ごろ",
+     "p": true
+    },
+    {
+     "t": "いらっしゃいます",
+     "v": "v:いらっしゃる",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo"
+   ]
+  },
+  {
+   "id": "s:u51-11",
+   "jp": "すぐまいりますので、ここでおまちください。",
+   "es": "Voy enseguida, así que espere acá, por favor.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "まいります",
+     "v": "v:まいる",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おまち",
+     "v": "v:まつ"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kenjougo"
+   ],
+   "build": {
+    "chunks": [
+     "すぐまいりますので",
+     "ここで",
+     "おまちください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-12",
+   "jp": "おへやはにかいにございます。",
+   "es": "La habitación está en el segundo piso.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おへや",
+     "v": "v:へや"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "にかい",
+     "v": "v:〜かい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ございます",
+     "v": "v:ございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u51-13",
+   "jp": "一つうかがってもよろしいですか？",
+   "es": "¿Puedo preguntarle una cosa?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "うかがって",
+     "v": "v:うかがう",
+     "g": "g:kenjougo"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "よろしい",
+     "v": "v:よろしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kenjougo"
+   ]
+  },
+  {
+   "id": "s:u51-14",
+   "jp": "もういちど、おっしゃっていただけませんか。",
+   "es": "¿Sería tan amable de decirlo una vez más?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "もういちど",
+     "v": "v:もういちど"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おっしゃって",
+     "v": "v:おっしゃる",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "いただけませんか",
+     "v": "v:いただく",
+     "g": "g:itadakemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo",
+    "g:itadakemasenka"
+   ]
+  },
+  {
+   "id": "s:u51-15",
+   "jp": "新聞をお読みになりますか？",
+   "es": "¿Lee el diario?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "新聞",
+     "r": "しんぶん",
+     "v": "v:新聞"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "お読みになります",
+     "r": "およみになります",
+     "v": "v:読む",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo"
+   ]
+  },
+  {
+   "id": "s:u51-16",
+   "jp": "ご主人は明日のあさごはんをめしあがりますか？",
+   "es": "¿Su esposo va a tomar el desayuno mañana?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ご主人",
+     "r": "ごしゅじん",
+     "v": "v:ご主人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "明日",
+     "r": "あす",
+     "v": "v:明日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさごはん",
+     "v": "v:あさごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "めしあがります",
+     "v": "v:めしあがる",
+     "g": "g:sonkeigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkeigo"
+   ],
+   "build": {
+    "chunks": [
+     "ご主人は",
+     "明日の",
+     "あさごはんを",
+     "めしあがりますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u51-17",
+   "jp": "このことばを説明してくださいませんか。",
+   "es": "¿Podrías explicarme esta palabra?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "くださいませんか",
+     "v": "v:くださる",
+     "g": "g:itadakemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:itadakemasenka"
+   ]
+  },
+  {
+   "id": "s:u51-18",
+   "jp": "会員の方はこちらにならんでいただけませんか。",
+   "es": "Los socios, ¿serían tan amables de hacer fila por acá?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "会員",
+     "r": "かいいん",
+     "v": "v:会員"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "v": "v:方"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならんで",
+     "v": "v:ならぶ"
+    },
+    {
+     "t": "いただけませんか",
+     "v": "v:いただく",
+     "g": "g:itadakemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:itadakemasenka"
+   ],
+   "build": {
+    "chunks": [
+     "会員の方は",
+     "こちらに",
+     "ならんで",
+     "いただけませんか"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "El huésped difícil",
+  "lines": [
+   {
+    "narr": "Tao llegó media hora antes del turno, con su libro de keigo lleno de post-its de colores y su libreta bajo el brazo. Se para frente al mostrador y respira hondo."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u51-02"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-03"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-04"
+   },
+   {
+    "narr": "Te muestra un papel de la escuela de hotelería: el aviso de la entrevista de ingreso. La frase que tapaba en la libreta salía de ahí: keigo de recepción. Quiere que hagas de huésped difícil, y ella de recepcionista."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-05"
+   },
+   {
+    "narr": "Empieza el ensayo. Entrás como huésped: decís que el cuarto no te gusta y pedís hablar con el encargado."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-09"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-08"
+   },
+   {
+    "narr": "Aceptás y agregás que mañana llega también un amigo. Tao, muy seria, te pregunta «何時ごろまいりますか»: usó el verbo humilde para el amigo del huésped. Los dos se ríen. Le explicás que まいる es solo para ella misma; para el huésped y los suyos se dice いらっしゃる. Lo intenta de nuevo."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-10"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u51-07"
+   }
+  ],
+  "recap": "La última vez, cuando la máquina de café se trabó, Tao se asustó y la apagó del todo; le mostraste el botón que la detiene sola. En una página de atrás de su libreta tapó con la mano una frase que ningún konbini usa.",
+  "hook": "Tao tiene fecha de entrevista y una escuela que no es barata. ¿Qué tiene que ver eso con que haya pedido justo el turno noche, cuando casi todos los estudiantes buscan uno de día?",
+  "questions": [
+   {
+    "q": "¿Dónde quiere trabajar Tao?",
+    "options": [
+     "En la recepción de un hotel",
+     "En una escuela de idiomas",
+     "En otro konbini"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuándo es la entrevista?",
+    "options": [
+     "Mañana",
+     "En marzo",
+     "El año que viene"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pregunta Tao al huésped en su segundo intento?",
+    "options": [
+     "A qué hora va a venir su amigo",
+     "Si quiere ver otro cuarto",
+     "Qué va a hacer mañana"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

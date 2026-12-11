@@ -1,0 +1,416 @@
+{
+ "id": "u07",
+ "n": 7,
+ "level": "kana",
+ "title": "Gracias, abuela",
+ "theme": "Dakuten: が ぎ ぐ げ ご ざ じ ず ぜ ぞ",
+ "character": "c:sato",
+ "intro": "Satō-san vuelve con un paraguas mojado y te regala una mandarina por haberle guardado el paraguas la otra vez. Te enseña a agradecer como corresponde.",
+ "kana": [
+  "k:が",
+  "k:ぎ",
+  "k:ぐ",
+  "k:げ",
+  "k:ご",
+  "k:ざ",
+  "k:じ",
+  "k:ず",
+  "k:ぜ",
+  "k:ぞ"
+ ],
+ "vocab": [
+  {
+   "id": "v:ありがとう",
+   "jp": "ありがとう",
+   "kana": "ありがとう",
+   "es": [
+    "gracias (informal)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:ありがとうございます",
+   "jp": "ありがとうございます",
+   "kana": "ありがとうございます",
+   "es": [
+    "muchas gracias (cortés)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:おはようございます",
+   "jp": "おはようございます",
+   "kana": "おはようございます",
+   "es": [
+    "buen día (cortés)",
+    "hola (al empezar el turno)"
+   ],
+   "pos": "exp",
+   "note": "se usa al empezar cualquier turno, aunque sea de noche"
+  },
+  {
+   "id": "v:おねがいします",
+   "jp": "おねがいします",
+   "kana": "おねがいします",
+   "es": [
+    "por favor (al pedir algo)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:よろしくおねがいします",
+   "jp": "よろしくおねがいします",
+   "kana": "よろしくおねがいします",
+   "es": [
+    "cuento con usted",
+    "que nos llevemos bien"
+   ],
+   "pos": "exp",
+   "note": "no tiene traducción directa: es \"cuento con vos / ojalá nos llevemos bien\", se dice al presentarse y al pedir un favor"
+  },
+  {
+   "id": "v:はじめまして",
+   "jp": "はじめまして",
+   "kana": "はじめまして",
+   "es": [
+    "mucho gusto (al conocerse)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:りんご",
+   "jp": "りんご",
+   "kana": "りんご",
+   "es": [
+    "manzana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おにぎり",
+   "jp": "おにぎり",
+   "kana": "おにぎり",
+   "es": [
+    "onigiri (bola de arroz)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かぎ",
+   "jp": "かぎ",
+   "kana": "かぎ",
+   "es": [
+    "llave"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かぜ",
+   "jp": "かぜ",
+   "kana": "かぜ",
+   "es": [
+    "viento"
+   ],
+   "pos": "n",
+   "note": "\"resfrío\" (風邪) se lee igual: かぜをひく llega en N5"
+  },
+  {
+   "id": "v:ちず",
+   "jp": "ちず",
+   "kana": "ちず",
+   "es": [
+    "mapa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かぞく",
+   "jp": "かぞく",
+   "kana": "かぞく",
+   "es": [
+    "familia"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ごはん",
+   "jp": "ごはん",
+   "kana": "ごはん",
+   "es": [
+    "comida (plato del día)",
+    "arroz cocido"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:すずしい",
+   "jp": "すずしい",
+   "kana": "すずしい",
+   "es": [
+    "fresco (agradable)"
+   ],
+   "pos": "adj-i"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u07-01",
+   "jp": "おはようございます。",
+   "es": "Buen día.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おはようございます",
+     "v": "v:おはようございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-02",
+   "jp": "ありがとう。",
+   "es": "Gracias.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ありがとう",
+     "v": "v:ありがとう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-03",
+   "jp": "ありがとうございます。",
+   "es": "Muchas gracias.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-04",
+   "jp": "おにぎり、りんご、おねがいします。",
+   "es": "Un onigiri y una manzana, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "りんご",
+     "v": "v:りんご"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-05",
+   "jp": "かぞく？",
+   "es": "¿Su familia?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "かぞく",
+     "v": "v:かぞく"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-06",
+   "jp": "ちず、あれ？",
+   "es": "¿El mapa? ¿Ese de allá?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ちず",
+     "v": "v:ちず"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あれ",
+     "v": "v:あれ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-07",
+   "jp": "はい。",
+   "es": "Sí.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-08",
+   "jp": "かぜ、すずしい。",
+   "es": "Qué fresquito el viento.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すずしい",
+     "v": "v:すずしい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u07-09",
+   "jp": "はじめまして。よろしくおねがいします。",
+   "es": "Mucho gusto. Que nos llevemos bien.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はじめまして",
+     "v": "v:はじめまして"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "よろしくおねがいします",
+     "v": "v:よろしくおねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Gracias, abuela",
+  "lines": [
+   {
+    "narr": "Empezás tu turno. Satō-san ya está en la puerta, sacudiendo un paraguas mojado. Le decís lo que se dice al entrar a trabajar, sea la hora que sea."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u07-01"
+   },
+   {
+    "narr": "Satō-san te pone en la mano una mandarina por el paraguas azul que le guardaste la última vez."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u07-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u07-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u07-04"
+   },
+   {
+    "narr": "Mientras junta las monedas chiquitas, cuenta que su familia vive muy lejos y pregunta, como al pasar, si el correo deja cartas en el local. Vos seguís el hilo con lo poco que sabés: le preguntás por su familia y señalás el mapa pegado junto a la puerta."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u07-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u07-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u07-07"
+   }
+  ],
+  "recap": "Satō-san compraba un onigiri de salmón, aunque decía que a ella no le gusta tanto.",
+  "hook": "¿Qué carta espera Satō-san con tanta paciencia, y por qué quiere saber si el correo puede dejarla en el local?",
+  "questions": [
+   {
+    "q": "¿Qué le dice el jugador a Satō-san al recibir la mandarina?",
+    "options": [
+     "はい。",
+     "ありがとうございます。",
+     "かぞく？"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué pide Satō-san para comprar?",
+    "options": [
+     "onigiri y manzana",
+     "mapa y llave",
+     "arroz y mandarina"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Sobre qué pregunta el jugador cuando ella habla de lejos?",
+    "options": [
+     "la familia",
+     "el viento",
+     "el precio"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

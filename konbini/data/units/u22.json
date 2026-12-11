@@ -1,0 +1,1399 @@
+{
+ "id": "u22",
+ "n": 22,
+ "level": "N5",
+ "title": "¿Dónde está la comida de gato?",
+ "theme": "あります／います; に (ubicación); posiciones; ここ・そこ・あそこ・どこ",
+ "character": "c:ken",
+ "intro": "Ken te tira de la manga y pregunta en voz baja dónde están las cosas para mascotas. Recorren la góndola.",
+ "vocab": [
+  {
+   "id": "v:ある",
+   "jp": "ある",
+   "kana": "ある",
+   "es": [
+    "haber (cosas)",
+    "estar (cosas)"
+   ],
+   "pos": "v5",
+   "note": "negativo irregular: ない"
+  },
+  {
+   "id": "v:いる",
+   "jp": "いる",
+   "kana": "いる",
+   "es": [
+    "haber (seres vivos)",
+    "estar (personas y animales)"
+   ],
+   "pos": "v1",
+   "note": "ichidan: います; ≠ 要る (necesitar), que es godan"
+  },
+  {
+   "id": "v:要る",
+   "jp": "要る",
+   "kana": "いる",
+   "es": [
+    "necesitar"
+   ],
+   "pos": "v5",
+   "note": "godan: いります; ≠ いる (estar), que es ichidan"
+  },
+  {
+   "id": "v:上",
+   "jp": "上",
+   "kana": "うえ",
+   "es": [
+    "arriba",
+    "encima"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:下",
+   "jp": "下",
+   "kana": "した",
+   "es": [
+    "abajo",
+    "debajo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:中",
+   "jp": "中",
+   "kana": "なか",
+   "es": [
+    "adentro",
+    "dentro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:前",
+   "jp": "前",
+   "kana": "まえ",
+   "es": [
+    "delante",
+    "antes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:後ろ",
+   "jp": "後ろ",
+   "kana": "うしろ",
+   "es": [
+    "detrás"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あそこ",
+   "jp": "あそこ",
+   "kana": "あそこ",
+   "es": [
+    "allá"
+   ],
+   "pos": "pn",
+   "note": "lejos de los dos: ここ (cerca mío), そこ (cerca tuyo), あそこ (lejos de ambos)"
+  },
+  {
+   "id": "v:となり",
+   "jp": "となり",
+   "kana": "となり",
+   "es": [
+    "al lado (contiguo)"
+   ],
+   "pos": "n",
+   "note": "lo que está pegado, contiguo; para \"al costado\" en general, よこ"
+  },
+  {
+   "id": "v:よこ",
+   "jp": "よこ",
+   "kana": "よこ",
+   "es": [
+    "al costado"
+   ],
+   "pos": "n",
+   "note": "al costado en general, sin que haga falta que esté pegado"
+  },
+  {
+   "id": "v:ちかく",
+   "jp": "ちかく",
+   "kana": "ちかく",
+   "es": [
+    "las cercanías",
+    "cerca (lugar)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たな",
+   "jp": "たな",
+   "kana": "たな",
+   "es": [
+    "estante",
+    "góndola"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:れいぞうこ",
+   "jp": "れいぞうこ",
+   "kana": "れいぞうこ",
+   "es": [
+    "heladera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゴミばこ",
+   "jp": "ゴミばこ",
+   "kana": "ごみばこ",
+   "es": [
+    "tacho de basura"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ガム",
+   "jp": "ガム",
+   "kana": "ガム",
+   "es": [
+    "chicle"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あめ",
+   "jp": "あめ",
+   "kana": "あめ",
+   "es": [
+    "caramelo"
+   ],
+   "pos": "n",
+   "note": "≠ 雨 (lluvia, u25), mismo sonido"
+  },
+  {
+   "id": "v:とり",
+   "jp": "とり",
+   "kana": "とり",
+   "es": [
+    "pájaro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:へや",
+   "jp": "へや",
+   "kana": "へや",
+   "es": [
+    "habitación",
+    "cuarto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ベッド",
+   "jp": "ベッド",
+   "kana": "ベッド",
+   "es": [
+    "cama"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:テーブル",
+   "jp": "テーブル",
+   "kana": "テーブル",
+   "es": [
+    "mesa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まど",
+   "jp": "まど",
+   "kana": "まど",
+   "es": [
+    "ventana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ペット",
+   "jp": "ペット",
+   "kana": "ペット",
+   "es": [
+    "mascota"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:どうぶつ",
+   "jp": "どうぶつ",
+   "kana": "どうぶつ",
+   "es": [
+    "animal"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:上",
+   "ch": "上",
+   "es": [
+    "arriba",
+    "encima"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "うえ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "上",
+     "es": "una raya de suelo con una marca puesta encima de ella"
+    }
+   ],
+   "mn": "Una raya que es el suelo y, arriba de ella, una marquita que se apoya: lo que está encima. Mirá cómo la marca se sube por sobre la línea.",
+   "words": [
+    "v:上"
+   ],
+   "confuse": [
+    "j:土",
+    "j:止"
+   ]
+  },
+  {
+   "id": "j:下",
+   "ch": "下",
+   "es": [
+    "abajo",
+    "debajo"
+   ],
+   "on": [
+    "カ",
+    "ゲ"
+   ],
+   "kun": [
+    "した"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "下",
+     "es": "una raya de suelo con una marca colgando por debajo"
+    }
+   ],
+   "mn": "El mismo suelo que en 上, pero ahora la marquita cuelga por debajo de la raya: lo que está abajo.",
+   "words": [
+    "v:下"
+   ]
+  },
+  {
+   "id": "j:中",
+   "ch": "中",
+   "es": [
+    "adentro",
+    "medio"
+   ],
+   "on": [
+    "チュウ"
+   ],
+   "kun": [
+    "なか"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "中",
+     "es": "una caja (口) atravesada de arriba abajo por una raya"
+    }
+   ],
+   "mn": "Una línea (丨) que atraviesa justo el centro de una caja (口): está adentro, en el medio. Pensá en la ranura de una alcancía.",
+   "words": [
+    "v:中"
+   ]
+  },
+  {
+   "id": "j:前",
+   "ch": "前",
+   "es": [
+    "delante",
+    "antes"
+   ],
+   "on": [
+    "ゼン"
+   ],
+   "kun": [
+    "まえ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "前",
+     "es": "arriba unos cuernitos (䒑); abajo una luna (月) y un cuchillo (刂)"
+    }
+   ],
+   "mn": "Arriba unos cuernitos, abajo una luna (月) y un cuchillo (刂) que va abriendo camino: el que va primero, adelante. Lo que está delante se lee まえ.",
+   "words": [
+    "v:前"
+   ]
+  },
+  {
+   "id": "j:後",
+   "ch": "後",
+   "es": [
+    "detrás",
+    "después"
+   ],
+   "on": [
+    "ゴ",
+    "コウ"
+   ],
+   "kun": [
+    "うし",
+    "あと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "後",
+     "es": "a la izquierda un pasito (彳); a la derecha un hilo (幺) sobre un pie que se arrastra (夂)"
+    }
+   ],
+   "mn": "Un pasito (彳) y, atado a un hilo (幺), un pie que se arrastra (夂): el que viene rezagado, atrás. Lo que queda detrás, うしろ.",
+   "words": [
+    "v:後ろ"
+   ]
+  },
+  {
+   "id": "j:要",
+   "ch": "要",
+   "es": [
+    "necesitar",
+    "esencial"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [
+    "い"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "覀",
+     "es": "tapa (como una canasta)"
+    },
+    {
+     "p": "女",
+     "es": "mujer"
+    }
+   ],
+   "mn": "Una mujer (女) con una canasta (覀) sobre la cabeza: lo que necesita lo lleva encima. Es 要る, necesitar; no lo confundas con いる (estar), que se escribe en kana.",
+   "words": [
+    "v:要る"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:aru-iru",
+   "title": "あります／います — hay, estar (cosas vs. seres vivos)",
+   "pattern": "[cosa] が あります／[ser vivo] が います",
+   "explain": "Para decir que algo existe o que hay algo en un lugar usás あります si es una cosa (o una planta) y います si es una persona o un animal. La cosa nueva que aparece lleva が: ガムが あります, \"hay chicles\". El error típico es usar あります con el gato: el gato respira, así que es ねこが います.",
+   "contrast": "No lo confundas con 要ります (necesitar): se parece a います pero se dice いります, con r, y significa \"necesito\". Cuando preguntás ありますか podés contestar あります o ありません (\"no hay\")."
+  },
+  {
+   "id": "g:ni-location",
+   "title": "に — lugar donde algo está",
+   "pattern": "[lugar] に [cosa] が あります",
+   "explain": "に marca el lugar donde algo está o existe: たなに ガムが あります, \"en el estante hay chicles\". Va pegada al lugar y antes de あります／います. Los hispanohablantes la confunden con で: con あります／います siempre に; で es para el lugar donde hacés una acción.",
+   "contrast": "Dos órdenes posibles. [lugar]に[cosa]が あります responde \"¿qué hay ahí?\"; [cosa]は [lugar]に あります responde \"¿dónde está eso que ya conocemos?\". La primera presenta algo nuevo con が, la segunda habla de algo ya sabido con は."
+  },
+  {
+   "id": "g:position-words",
+   "title": "の上・の下・の中・の前・の後ろ・のとなり — posiciones",
+   "pattern": "[cosa] の 上 に あります",
+   "explain": "Estas palabras funcionan como sustantivos: se pegan a lo que está de referencia con の y después lleva に. たなの上に = \"arriba del estante\". Acá la referencia va primero (al revés que en español: \"de la góndola, arriba\"). Ojo con となり, que es lo pegado, contiguo, y よこ, que es \"al costado\" en general.",
+   "contrast": "となり es lo que toca; よこ puede estar un poco más lejos. 前 es \"delante\" pero también \"antes\"; 中 es adentro de algo que tiene paredes."
+  },
+  {
+   "id": "g:kosoado-koko",
+   "title": "ここ・そこ・あそこ・どこ — lugares",
+   "pattern": "[cosa] は どこ ですか",
+   "explain": "ここ es cerca de quien habla, そこ cerca de la otra persona, あそこ lejos de los dos y どこ pregunta \"¿dónde?\". Se arman igual que これ・それ・あれ pero para lugares. Para preguntar por algo: ガムは どこですか; para contestar: あそこです o あそこに あります. No hace falta \"está\": です o あります lo llevan.",
+   "contrast": "これ・それ・あれ señalan cosas; ここ・そこ・あそこ señalan lugares. こちら es más cortés y también sirve para \"por acá\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u22-01",
+   "jp": "ねこのごはんはどこ？",
+   "es": "¿Dónde está la comida de gato?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ",
+     "g": "g:kosoado-koko"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-koko"
+   ]
+  },
+  {
+   "id": "s:u22-02",
+   "jp": "ペットのたなはあそこです。",
+   "es": "El estante de las mascotas está allá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ペット",
+     "v": "v:ペット"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あそこ",
+     "v": "v:あそこ",
+     "g": "g:kosoado-koko"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-koko"
+   ]
+  },
+  {
+   "id": "s:u22-03",
+   "jp": "ここにねこのごはんがあります。",
+   "es": "Acá hay comida de gato.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ",
+     "g": "g:kosoado-koko"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-koko",
+    "g:ni-location",
+    "g:aru-iru"
+   ],
+   "build": {
+    "chunks": [
+     "ここに",
+     "ねこのごはんが",
+     "あります"
+    ],
+    "alts": [
+     [
+      "ねこのごはんが",
+      "ここに",
+      "あります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u22-04",
+   "jp": "これはいくら？",
+   "es": "¿Cuánto cuesta esto?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u22-05",
+   "jp": "二百八十円です。",
+   "es": "280 yenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "百",
+     "r": "ひゃく",
+     "v": "v:百"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "v": "v:八"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u22-06",
+   "jp": "ぼくのお金は二百七十円です。",
+   "es": "Mi plata es 270 yenes.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "百",
+     "r": "ひゃく",
+     "v": "v:百"
+    },
+    {
+     "t": "七",
+     "r": "なな",
+     "v": "v:七"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u22-07",
+   "jp": "十円のこぜにがたくさんあります。",
+   "es": "Tengo un montón de monedas sueltas de diez yenes.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こぜに",
+     "v": "v:こぜに"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru"
+   ]
+  },
+  {
+   "id": "s:u22-08",
+   "jp": "ガムはあめのとなりにあります。",
+   "es": "Los chicles están al lado de los caramelos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ガム",
+     "v": "v:ガム"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あめ",
+     "v": "v:あめ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "となり",
+     "v": "v:となり",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ],
+   "build": {
+    "chunks": [
+     "ガムは",
+     "あめの",
+     "となりに",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u22-09",
+   "jp": "たなの下にあめがありますか。",
+   "es": "¿Hay caramelos debajo del estante?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "v": "v:下",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "あめ",
+     "v": "v:あめ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ]
+  },
+  {
+   "id": "s:u22-10",
+   "jp": "いいえ、あめはたなの上にあります。",
+   "es": "No, los caramelos están arriba del estante.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あめ",
+     "v": "v:あめ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "v": "v:上",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ]
+  },
+  {
+   "id": "s:u22-11",
+   "jp": "すみません、ちかくにゴミばこがありますか。",
+   "es": "Disculpe, ¿hay un tacho de basura por acá cerca?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "ゴミばこ",
+     "v": "v:ゴミばこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location"
+   ]
+  },
+  {
+   "id": "s:u22-12",
+   "jp": "ゴミばこはれいぞうこのよこにあります。",
+   "es": "El tacho de basura está al costado de la heladera.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゴミばこ",
+     "v": "v:ゴミばこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "れいぞうこ",
+     "v": "v:れいぞうこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よこ",
+     "v": "v:よこ",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ],
+   "build": {
+    "chunks": [
+     "ゴミばこは",
+     "れいぞうこの",
+     "よこに",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u22-13",
+   "jp": "れいぞうこの中にプリンがありますか。",
+   "es": "¿Hay flanes dentro de la heladera?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "れいぞうこ",
+     "v": "v:れいぞうこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "プリン",
+     "v": "v:プリン"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ],
+   "build": {
+    "chunks": [
+     "れいぞうこの",
+     "中に",
+     "プリンが",
+     "ありますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u22-14",
+   "jp": "まどのよこにテーブルがあります。",
+   "es": "Hay una mesa al lado de la ventana.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よこ",
+     "v": "v:よこ",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "テーブル",
+     "v": "v:テーブル"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ],
+   "build": {
+    "chunks": [
+     "まどの",
+     "よこに",
+     "テーブルが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u22-15",
+   "jp": "ケンくんの後ろにおきゃくさんがいます。",
+   "es": "Detrás de Ken hay un cliente.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "くん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "後ろ",
+     "r": "うしろ",
+     "v": "v:後ろ",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ],
+   "build": {
+    "chunks": [
+     "ケンくんの",
+     "後ろに",
+     "おきゃくさんが",
+     "います"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u22-16",
+   "jp": "ドアの前にねこがいます。",
+   "es": "Hay un gato frente a la puerta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前",
+     "g": "g:position-words"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "います",
+     "v": "v:いる",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aru-iru",
+    "g:ni-location",
+    "g:position-words"
+   ]
+  },
+  {
+   "id": "s:u22-17",
+   "jp": "どうぶつのごはんはそこにあります。",
+   "es": "La comida para animales está ahí.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "どうぶつ",
+     "v": "v:どうぶつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ",
+     "g": "g:kosoado-koko"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-location"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:aru-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kosoado-koko",
+    "g:ni-location",
+    "g:aru-iru"
+   ]
+  },
+  {
+   "id": "s:u22-18",
+   "jp": "ふくろは要りますか。",
+   "es": "¿Necesita bolsa?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "要ります",
+     "r": "いります",
+     "v": "v:要る"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Las monedas de diez",
+  "lines": [
+   {
+    "narr": "Ken se acerca con pasitos cortos y te tira de la manga. Habla bajito, como si fuera un secreto."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u22-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u22-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u22-03"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u22-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u22-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u22-06"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u22-07"
+   },
+   {
+    "narr": "Ken suma las monedas en la palma. Faltan diez yenes, nada más que diez. Las guarda una por una y deja la lata en su lugar. Entonces mira hacia la puerta de vidrio y susurra:"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u22-16"
+   }
+  ],
+  "recap": "Ken se llevó solo un pan y, desde la ventana, lo viste partirlo en pedacitos en el callejón.",
+  "hook": "A Ken le faltaron diez yenes, y el gato lo espera en la puerta. ¿Por qué no se lo lleva a su casa, si lo quiere tanto?",
+  "questions": [
+   {
+    "q": "¿Dónde le dicen a Ken que está la comida de gato?",
+    "options": [
+     "Acá, en el estante de las mascotas",
+     "En la heladera",
+     "Detrás de la puerta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuánto cuesta la comida de gato y cuánto tiene Ken?",
+    "options": [
+     "Cuesta 270 yenes y Ken tiene 280",
+     "Cuesta 280 yenes y Ken tiene 270",
+     "Cuesta 280 yenes y Ken tiene 100"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Ken al final?",
+    "options": [
+     "Que no necesita bolsa",
+     "Que hay un cliente atrás",
+     "Que hay un gato frente a la puerta"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

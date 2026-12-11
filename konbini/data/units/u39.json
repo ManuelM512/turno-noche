@@ -1,0 +1,1376 @@
+{
+ "id": "u39",
+ "n": 39,
+ "level": "N5",
+ "title": "Encargado de turno",
+ "theme": "Cambios: 〜になる／〜くなる; 〜すぎる; adjetivos como adverbios",
+ "character": "c:tencho",
+ "intro": "Es la última noche del invierno. Mori junta a los habituales en el local: tiene algo que anunciar y algo que devolver.",
+ "vocab": [
+  {
+   "id": "v:多い",
+   "jp": "多い",
+   "kana": "おおい",
+   "es": [
+    "numeroso (hay mucho)",
+    "muchos"
+   ],
+   "pos": "adj-i",
+   "note": "no va directamente ante sustantivo: 人が 多い"
+  },
+  {
+   "id": "v:なる",
+   "jp": "なる",
+   "kana": "なる",
+   "es": [
+    "volverse",
+    "llegar a ser"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:さびしい",
+   "jp": "さびしい",
+   "kana": "さびしい",
+   "es": [
+    "solo",
+    "triste (por soledad)"
+   ],
+   "pos": "adj-i",
+   "note": "a menudo por sentirse solo, no por pena en general"
+  },
+  {
+   "id": "v:かなしい",
+   "jp": "かなしい",
+   "kana": "かなしい",
+   "es": [
+    "triste"
+   ],
+   "pos": "adj-i",
+   "note": "tristeza por algo que pasó (no por soledad)"
+  },
+  {
+   "id": "v:こまる",
+   "jp": "こまる",
+   "kana": "こまる",
+   "es": [
+    "estar en apuros",
+    "complicarse"
+   ],
+   "pos": "v5",
+   "note": "こまっています"
+  },
+  {
+   "id": "v:がんばる",
+   "jp": "がんばる",
+   "kana": "がんばる",
+   "es": [
+    "esforzarse",
+    "¡fuerza!"
+   ],
+   "pos": "v5",
+   "note": "がんばって！"
+  },
+  {
+   "id": "v:しんぱい",
+   "jp": "しんぱい",
+   "kana": "しんぱい",
+   "es": [
+    "preocupación",
+    "preocuparse"
+   ],
+   "pos": "vs",
+   "note": "しんぱいです／しんぱいしないで: me preocupa／no te preocupes"
+  },
+  {
+   "id": "v:ねむい",
+   "jp": "ねむい",
+   "kana": "ねむい",
+   "es": [
+    "con sueño"
+   ],
+   "pos": "adj-i",
+   "note": "ねむく なる = darte sueño"
+  },
+  {
+   "id": "v:おなかいっぱい",
+   "jp": "おなかいっぱい",
+   "kana": "おなかいっぱい",
+   "es": [
+    "lleno (de comer)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:のどがかわく",
+   "jp": "のどがかわく",
+   "kana": "のどがかわく",
+   "es": [
+    "tener sed"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:いや",
+   "jp": "いや",
+   "kana": "いや",
+   "es": [
+    "desagradable",
+    "no querer"
+   ],
+   "pos": "adj-na",
+   "note": "いやです = no quiero／me desagrada; directo, usalo con confianza"
+  },
+  {
+   "id": "v:そつぎょう",
+   "jp": "そつぎょう",
+   "kana": "そつぎょう",
+   "es": [
+    "graduarse",
+    "graduación"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:しょうらい",
+   "jp": "しょうらい",
+   "kana": "しょうらい",
+   "es": [
+    "futuro"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いしゃ",
+   "jp": "いしゃ",
+   "kana": "いしゃ",
+   "es": [
+    "médico"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:つぎ",
+   "jp": "つぎ",
+   "kana": "つぎ",
+   "es": [
+    "siguiente",
+    "próximo"
+   ],
+   "pos": "n",
+   "note": "つぎの ページ = la página que sigue"
+  },
+  {
+   "id": "v:さいご",
+   "jp": "さいご",
+   "kana": "さいご",
+   "es": [
+    "último",
+    "al final"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さいしょ",
+   "jp": "さいしょ",
+   "kana": "さいしょ",
+   "es": [
+    "primero",
+    "al principio"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じょうぶ",
+   "jp": "じょうぶ",
+   "kana": "じょうぶ",
+   "es": [
+    "resistente",
+    "sano"
+   ],
+   "pos": "adj-na",
+   "note": "de cosas y personas: aguanta, no se rompe"
+  },
+  {
+   "id": "v:よかった",
+   "jp": "よかった",
+   "kana": "よかった",
+   "es": [
+    "¡qué bueno!",
+    "menos mal"
+   ],
+   "pos": "exp",
+   "note": "cuando algo salió bien o no pasó lo malo"
+  },
+  {
+   "id": "v:ざんねん",
+   "jp": "ざんねん",
+   "kana": "ざんねん",
+   "es": [
+    "¡qué lástima!"
+   ],
+   "pos": "adj-na",
+   "note": "cuando algo no salió como esperabas"
+  },
+  {
+   "id": "v:ひさしぶり",
+   "jp": "ひさしぶり",
+   "kana": "ひさしぶり",
+   "es": [
+    "¡tanto tiempo!"
+   ],
+   "pos": "exp",
+   "note": "a quien no ves hace tiempo; ひさしぶりです(ね)"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:多",
+   "ch": "多",
+   "es": [
+    "mucho",
+    "muchos"
+   ],
+   "on": [
+    "タ"
+   ],
+   "kun": [
+    "おお"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "夕",
+     "es": "la luna de la tarde (arriba)"
+    },
+    {
+     "p": "夕",
+     "es": "otra luna de la tarde (abajo)"
+    }
+   ],
+   "mn": "Dos lunas de la tarde apiladas, una sobre otra: noche tras noche, muchas y muchas. Y el \"おお\" sale solo, como un \"¡ooh!\" ante tantas.",
+   "words": [
+    "v:多い"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ni-naru",
+   "title": "〜になる／〜くなる — volverse, llegar a ser",
+   "pattern": "[sust／adj な] に なる／[adj]く なる",
+   "explain": "になる te cuenta en qué te convertís o cómo cambió algo: 店長に なります (voy a pasar a ser 店長), あたたかく なりました (se puso templado). Con sustantivo y con adjetivo な va に; con adjetivo い se cambia el い final por く. El error típico es dejar el adjetivo tal cual (さむい なる) o poner に después de un adjetivo い (さむいに なる).",
+   "contrast": "なる es \"cambiar solo, con el tiempo\"; する es \"hacer algo a propósito\": きれいに なる = quedar limpio, きれいに する = limpiarlo vos."
+  },
+  {
+   "id": "g:sugiru",
+   "title": "〜すぎる — demasiado",
+   "pattern": "[raíz del verbo／adj sin い] すぎます",
+   "explain": "すぎる se pega a la raíz del verbo (食べます → 食べすぎます) o al adjetivo sin su い final (長い → 長すぎます; しずか → しずかすぎます) y significa \"demasiado, de más\". Casi siempre es algo que no conviene. Se conjuga como cualquier verbo: すぎました, すぎて. Ojo con いい: pasa a よすぎる, y no se dice とても すぎる.",
+   "contrast": "とても es \"muy\" (sin queja): とても 長い. すぎる es \"pasarse\": 長すぎる = tan largo que ya es un problema."
+  },
+  {
+   "id": "g:adverb-ku-ni",
+   "title": "〜く／〜に — adjetivos usados como adverbios",
+   "pattern": "[adj]く／[adj な]に + verbo",
+   "explain": "Para decir cómo se hace algo, el adjetivo い cambia el い por く (はやく 見て, おそく なって) y el adjetivo な lleva に (きれいに します, 上手に 話します). Es lo mismo que en español pasar de \"rápido\" a \"rápidamente\", pero acá sale con una sola sílaba. El error típico es dejar el adjetivo sin cambiar (はやい 見て) o poner く a un adjetivo な (きれいく). いい se vuelve よく.",
+   "contrast": "Regla corta: adjetivo い → く, adjetivo な → に. Con なる el molde es el mismo, pero ahí cambia el sentido: はやく なる = volverse rápido."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u39-01",
+   "jp": "こんばんは、人が多いですね。",
+   "es": "Buenas noches. Hay mucha gente, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こんばんは",
+     "v": "v:こんばんは"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u39-02",
+   "jp": "おそくなって、すみません。",
+   "es": "Perdón por llegar tarde.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "おそく",
+     "v": "v:おそい"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる",
+     "g": "g:ni-naru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-naru"
+   ]
+  },
+  {
+   "id": "s:u39-03",
+   "jp": "たなかさん、ひさしぶりですね。",
+   "es": "Tanaka-san, cuánto tiempo, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひさしぶり",
+     "v": "v:ひさしぶり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u39-04",
+   "jp": "しゅっちょうで食べすぎて、おなかいっぱいです。",
+   "es": "Comí demasiado en el viaje de trabajo y ahora estoy lleno.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゅっちょう",
+     "v": "v:しゅっちょう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "食べ",
+     "r": "たべ",
+     "v": "v:食べる"
+    },
+    {
+     "t": "すぎて",
+     "g": "g:sugiru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなかいっぱい",
+     "v": "v:おなかいっぱい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sugiru"
+   ],
+   "build": {
+    "chunks": [
+     "しゅっちょうで",
+     "食べすぎて",
+     "おなかいっぱいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u39-05",
+   "jp": "わたしはハナさんの店ではたらいたことがあります。",
+   "es": "Yo trabajé una época en la casa de té de Hana.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ハナ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらいた",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "ハナさんの店で",
+     "はたらいた",
+     "ことが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u39-06",
+   "jp": "ルシアさん、このノートをかえします。",
+   "es": "Lucía, le devuelvo este cuaderno.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ルシア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かえします",
+     "v": "v:かえす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ルシアさん",
+     "このノートを",
+     "かえします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u39-07",
+   "jp": "大切にします。ありがとうございます。",
+   "es": "Lo voy a cuidar mucho. Muchas gracias.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:adverb-ku-ni"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-ku-ni"
+   ]
+  },
+  {
+   "id": "s:u39-08",
+   "jp": "さいしょのページはハナさんが書きました。さいごのページは、まだ白いです。",
+   "es": "La primera página la escribió Hana. La última todavía está en blanco.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ハナ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "さいご",
+     "v": "v:さいご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "v": "v:白い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u39-09",
+   "jp": "つぎのページはあなたが書いてください。",
+   "es": "La página que sigue, escribila vos.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "つぎ",
+     "v": "v:つぎ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あなた",
+     "v": "v:あなた"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "つぎのページは",
+     "あなたが",
+     "書いてください"
+    ],
+    "alts": [
+     [
+      "あなたが",
+      "つぎのページは",
+      "書いてください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u39-10",
+   "jp": "あしたから、よるはあなたが店長になります。",
+   "es": "Desde mañana, la noche queda a tu cargo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あなた",
+     "v": "v:あなた"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-naru"
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "あしたから",
+     "よるは",
+     "あなたが",
+     "店長に",
+     "なります"
+    ],
+    "alts": [
+     [
+      "よるは",
+      "あしたから",
+      "あなたが",
+      "店長に",
+      "なります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u39-11",
+   "jp": "はい、がんばります。",
+   "es": "Sí. Voy a esforzarme.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "がんばります",
+     "v": "v:がんばる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u39-12",
+   "jp": "ゆきさんがスペイン語を上手に話すので、さびしくないです。",
+   "es": "Como Yuki habla muy bien español, no me siento sola.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:adverb-ku-ni"
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さびしくない",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-ku-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさんが",
+     "スペイン語を",
+     "上手に",
+     "話すので",
+     "さびしくないです"
+    ],
+    "alts": [
+     [
+      "ゆきさんが",
+      "上手に",
+      "スペイン語を",
+      "話すので",
+      "さびしくないです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u39-13",
+   "jp": "そつぎょうがしんぱいで、コーヒーを飲みすぎて、ねむくなりません。",
+   "es": "Me preocupa la graduación, tomé demasiado café y no me da sueño.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "そつぎょう",
+     "v": "v:そつぎょう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "すぎて",
+     "g": "g:sugiru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねむく",
+     "v": "v:ねむい"
+    },
+    {
+     "t": "なりません",
+     "v": "v:なる",
+     "g": "g:ni-naru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sugiru",
+    "g:ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "そつぎょうが",
+     "しんぱいで",
+     "コーヒーを",
+     "飲みすぎて",
+     "ねむくなりません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u39-14",
+   "jp": "まごのてがみはいつも長すぎますが、うれしいです。",
+   "es": "Las cartas de mi nieto siempre son demasiado largas, pero me alegran.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "長",
+     "r": "なが",
+     "v": "v:長い"
+    },
+    {
+     "t": "すぎます",
+     "g": "g:sugiru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うれしい",
+     "v": "v:うれしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sugiru"
+   ],
+   "build": {
+    "chunks": [
+     "まごの",
+     "てがみは",
+     "いつも",
+     "長すぎますが",
+     "うれしいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u39-15",
+   "jp": "おかしを食べすぎて、のどがかわいた。",
+   "es": "Comí demasiadas golosinas y me dio sed.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べ",
+     "r": "たべ",
+     "v": "v:食べる"
+    },
+    {
+     "t": "すぎて",
+     "g": "g:sugiru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のどがかわいた",
+     "v": "v:のどがかわく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sugiru"
+   ]
+  },
+  {
+   "id": "s:u39-16",
+   "jp": "ねこがびょうきでかなしかったから、しょうらい、ぼくはいしゃになりたい。",
+   "es": "Como el gato estuvo enfermo y me dio mucha pena, de grande quiero ser médico.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "びょうき",
+     "v": "v:びょうき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "かなしかった",
+     "v": "v:かなしい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうらい",
+     "v": "v:しょうらい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いしゃ",
+     "v": "v:いしゃ"
+    },
+    {
+     "t": "に",
+     "p": true,
+     "g": "g:ni-naru"
+    },
+    {
+     "t": "なりたい",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-naru"
+   ]
+  },
+  {
+   "id": "s:u39-17",
+   "jp": "はやく見て！",
+   "es": "¡Mirá rápido!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "はやく",
+     "v": "v:はやい",
+     "g": "g:adverb-ku-ni"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-ku-ni"
+   ]
+  },
+  {
+   "id": "s:u39-18",
+   "jp": "ねこははやく大きくなりますよ。",
+   "es": "Los gatos se ponen grandes rápido, ¿sabés?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "はやく",
+     "v": "v:はやい",
+     "g": "g:adverb-ku-ni"
+    },
+    {
+     "t": "大きく",
+     "r": "おおきく",
+     "v": "v:大きい"
+    },
+    {
+     "t": "なります",
+     "v": "v:なる",
+     "g": "g:ni-naru"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adverb-ku-ni",
+    "g:ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "ねこは",
+     "はやく",
+     "大きく",
+     "なりますよ"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Encargado de turno",
+  "lines": [
+   {
+    "narr": "Última noche del invierno. El local está lleno: Yuki, que viaja en abril; Satō-san, con la carta de su nieto; Ken, con la caja amarilla, que se mueve. Detrás del mostrador, Mori guarda silencio un momento y mira la sala. Falta uno."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u39-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-03"
+   },
+   {
+    "narr": "Tanaka-san vuelve de Osaka. En el celular trae una foto nueva: Mika en la puerta de su casa, con la hebilla roja en el pelo, y él al lado, sin saber dónde poner las manos."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u39-13"
+   },
+   {
+    "narr": "Lucía, sentada junto a Yuki, le sonríe."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u39-12"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u39-14"
+   },
+   {
+    "narr": "Mori da un golpecito en el mostrador y todos se callan. Saca de abajo del mostrador el cuaderno del turno y lo apoya frente a Lucía."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-05"
+   },
+   {
+    "narr": "A los diecisiete, cuenta, fue aprendiz de Hana. Cuando ella cerró la casa de té y se fue a la Argentina con su hija, el cuaderno quedó en un estante. Él lo guardó para devolverlo, y la dirección se perdió. Cuando levantaron ヨルマート en el mismo lugar, pidió trabajar acá."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-06"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u39-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-08"
+   },
+   {
+    "narr": "Lucía acaricia la tapa, lo hojea y lo vuelve a dejar sobre el mostrador: el cuaderno es de este lugar, dice, y se queda acá. Después te mira y te alcanza la lapicera."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u39-09"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u39-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u39-11"
+   },
+   {
+    "narr": "Mori te pone su llave en la mano. En ese momento, Ken levanta la tapa de la caja amarilla: asoma la cabeza un gato blanco, todavía flaco. Se llama Mochi, anuncia Ken."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u39-17"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u39-18"
+   },
+   {
+    "narr": "Ken cuenta que con la helada Mochi estuvo enfermo, y que el veterinario lo curó. Dice いしゃ, médico; \"de gatos\", aclara después."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u39-16"
+   },
+   {
+    "narr": "Afuera empieza a aclarar. El cuaderno del turno espera abierto sobre el mostrador, en la página en blanco que sigue a la última de Mori. Ya en la puerta, Mori te avisa que mañana empieza una chica nueva en el turno noche, y que la entrenás vos."
+   }
+  ],
+  "recap": "Mori te hizo leer la receta firmada por Hana; la última vez, frente a la foto de Lucía, admitió que ヨルマート fue la casa de té de Hana y prometió contar la historia larga \"mañana\".",
+  "hook": "Mañana la noche es tuya, y entra alguien que sabe menos que vos: ¿quién es la chica nueva, y por qué eligió justo el turno noche?",
+  "questions": [
+   {
+    "q": "¿Qué cuenta Mori sobre Hana?",
+    "options": [
+     "Que trabajó una época en su tienda",
+     "Que fue su cliente",
+     "Que la conoció en un viaje"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué te pide Lucía?",
+    "options": [
+     "Que le devuelvas el cuaderno",
+     "Que escribas la página que sigue",
+     "Que cierres la tienda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué te dice Mori al final?",
+    "options": [
+     "Que te vas de la tienda",
+     "Que ahora estás a cargo de la noche",
+     "Que tenés que comer más"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

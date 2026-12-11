@@ -1,0 +1,310 @@
+{
+ "id": "u01",
+ "n": 1,
+ "level": "kana",
+ "title": "La primera noche",
+ "theme": "Hiragana あいうえお + か・こ",
+ "character": "c:tencho",
+ "intro": "Son las diez de la noche y el encargado Mori te da el delantal de ヨルマート. Antes de tocar la caja, te muestra las primeras letras de los carteles.",
+ "kana": [
+  "k:あ",
+  "k:い",
+  "k:う",
+  "k:え",
+  "k:お",
+  "k:か",
+  "k:こ"
+ ],
+ "vocab": [
+  {
+   "id": "v:かお",
+   "jp": "かお",
+   "kana": "かお",
+   "es": [
+    "cara"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あかい",
+   "jp": "あかい",
+   "kana": "あかい",
+   "es": [
+    "rojo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:あおい",
+   "jp": "あおい",
+   "kana": "あおい",
+   "es": [
+    "azul"
+   ],
+   "pos": "adj-i",
+   "note": "también \"verde\" en semáforos y hojas"
+  },
+  {
+   "id": "v:いい",
+   "jp": "いい",
+   "kana": "いい",
+   "es": [
+    "bueno",
+    "bien"
+   ],
+   "pos": "adj-i",
+   "note": "irregular: いくない no existe → よくない"
+  },
+  {
+   "id": "v:いいえ",
+   "jp": "いいえ",
+   "kana": "いいえ",
+   "es": [
+    "no"
+   ],
+   "pos": "int"
+  },
+  {
+   "id": "v:ここ",
+   "jp": "ここ",
+   "kana": "ここ",
+   "es": [
+    "acá",
+    "aquí"
+   ],
+   "pos": "pn",
+   "note": "sirve para señalar lo que tenés cerca: \"acá, en este lugar\""
+  },
+  {
+   "id": "v:いか",
+   "jp": "いか",
+   "kana": "いか",
+   "es": [
+    "calamar"
+   ],
+   "pos": "n",
+   "note": "snack seco muy vendido en konbini"
+  },
+  {
+   "id": "v:こえ",
+   "jp": "こえ",
+   "kana": "こえ",
+   "es": [
+    "voz"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u01-01",
+   "jp": "ここ。",
+   "es": "Acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-02",
+   "jp": "あかい！",
+   "es": "¡Rojo!",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あかい",
+     "v": "v:あかい"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-03",
+   "jp": "あおい。",
+   "es": "Azul.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あおい",
+     "v": "v:あおい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-04",
+   "jp": "いか？",
+   "es": "¿Calamar?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いか",
+     "v": "v:いか"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-05",
+   "jp": "いい。",
+   "es": "Bien.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-06",
+   "jp": "あおいかお。",
+   "es": "Qué cara de pálido tenés (literalmente: cara azul).",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あおい",
+     "v": "v:あおい"
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-07",
+   "jp": "いいえ。",
+   "es": "No.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u01-08",
+   "jp": "いいこえ。",
+   "es": "Linda voz.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Los carteles de la heladera",
+  "lines": [
+   {
+    "narr": "Son las diez. Mori te ata el delantal verde de ヨルマート, te lleva hasta la heladera y marca con el dedo un punto en el piso, junto a tus zapatos. Después señala un cartel de ofertas en el vidrio."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u01-01"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u01-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u01-03"
+   },
+   {
+    "narr": "En la góndola de snacks, Mori te alcanza una bolsita. Leés las letras del envase, despacio, y te animás a decirlo en voz alta."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u01-04"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u01-05"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u01-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u01-07"
+   },
+   {
+    "narr": "Mori se ríe bajito. Antes de volver a la caja saca de abajo del mostrador un cuaderno viejo y gastado: el cuaderno del turno, donde se anota todo lo de la noche. Te lo da y lo abre en la primera página: una letra prolija que no es la de Mori, y que todavía no sabés leer."
+   }
+  ],
+  "hook": "¿De quién es esa letra prolija en la primera página del cuaderno del turno, si no es la de Mori?",
+  "questions": [
+   {
+    "q": "¿Qué palabra lee el jugador en la bolsita de snack?",
+    "options": [
+     "calamar (いか)",
+     "voz (こえ)",
+     "cara (かお)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿De qué color son los carteles que Mori señala?",
+    "options": [
+     "verde y negro",
+     "rojo y azul",
+     "blanco y amarillo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Cuando Mori dice あおいかお。, ¿qué le contesta el jugador?",
+    "options": [
+     "いい。",
+     "ここ。",
+     "いいえ。"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

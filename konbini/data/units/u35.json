@@ -1,0 +1,1437 @@
+{
+  "id": "u35",
+  "n": 35,
+  "level": "N5",
+  "title": "El río de la foto",
+  "theme": "Comparar: より, のほうが, いちばん; だけ",
+  "character": "c:lucia",
+  "intro": "Lucía vuelve con un café y la foto. Compara el paisaje de la foto con el barrio: el río, el árbol grande, la colina.",
+  "vocab": [
+    {
+      "id": "v:山",
+      "jp": "山",
+      "kana": "やま",
+      "es": [
+        "montaña"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:川",
+      "jp": "川",
+      "kana": "かわ",
+      "es": [
+        "río"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:魚",
+      "jp": "魚",
+      "kana": "さかな",
+      "es": [
+        "pescado",
+        "pez"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:空",
+      "jp": "空",
+      "kana": "そら",
+      "es": [
+        "cielo"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:木",
+      "jp": "木",
+      "kana": "き",
+      "es": [
+        "árbol"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:どっち",
+      "jp": "どっち",
+      "kana": "どっち",
+      "es": [
+        "¿cuál? (de dos, coloquial)"
+      ],
+      "pos": "pn",
+      "note": "versión casual de どちら; entre amigos y con chicos"
+    },
+    {
+      "id": "v:ほう",
+      "jp": "ほう",
+      "kana": "ほう",
+      "es": [
+        "(el) lado",
+        "(la) opción"
+      ],
+      "pos": "n",
+      "note": "〜の ほうが = es más…"
+    },
+    {
+      "id": "v:いちばん",
+      "jp": "いちばん",
+      "kana": "いちばん",
+      "es": [
+        "el más",
+        "número uno"
+      ],
+      "pos": "adv",
+      "note": "va antes del adjetivo: いちばん高い = el más caro"
+    },
+    {
+      "id": "v:ぎゅうにく",
+      "jp": "ぎゅうにく",
+      "kana": "ぎゅうにく",
+      "es": [
+        "carne de vaca"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:ぶたにく",
+      "jp": "ぶたにく",
+      "kana": "ぶたにく",
+      "es": [
+        "carne de cerdo"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:とりにく",
+      "jp": "とりにく",
+      "kana": "とりにく",
+      "es": [
+        "carne de pollo"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:おさけ",
+      "jp": "おさけ",
+      "kana": "おさけ",
+      "es": [
+        "sake",
+        "bebida alcohólica"
+      ],
+      "pos": "n",
+      "note": "el お- lo hace más cortés; también sake de arroz (日本酒)"
+    },
+    {
+      "id": "v:いなか",
+      "jp": "いなか",
+      "kana": "いなか",
+      "es": [
+        "campo",
+        "pueblo"
+      ],
+      "pos": "n",
+      "note": "campo, pueblo chico; también \"tierra natal\""
+    },
+    {
+      "id": "v:まち",
+      "jp": "まち",
+      "kana": "まち",
+      "es": [
+        "ciudad",
+        "barrio"
+      ],
+      "pos": "n",
+      "note": "ciudad o barrio, según el contexto"
+    },
+    {
+      "id": "v:あかるい",
+      "jp": "あかるい",
+      "kana": "あかるい",
+      "es": [
+        "luminoso",
+        "alegre"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:くらい",
+      "jp": "くらい",
+      "kana": "くらい",
+      "es": [
+        "oscuro"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:ひくい",
+      "jp": "ひくい",
+      "kana": "ひくい",
+      "es": [
+        "bajo"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:つよい",
+      "jp": "つよい",
+      "kana": "つよい",
+      "es": [
+        "fuerte"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:よわい",
+      "jp": "よわい",
+      "kana": "よわい",
+      "es": [
+        "débil"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:きたない",
+      "jp": "きたない",
+      "kana": "きたない",
+      "es": [
+        "sucio"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:わかい",
+      "jp": "わかい",
+      "kana": "わかい",
+      "es": [
+        "joven"
+      ],
+      "pos": "adj-i"
+    },
+    {
+      "id": "v:おなじ",
+      "jp": "おなじ",
+      "kana": "おなじ",
+      "es": [
+        "igual",
+        "el mismo"
+      ],
+      "pos": "adj-na",
+      "note": "delante de sustantivo sin な: おなじ人"
+    },
+    {
+      "id": "v:ちがう",
+      "jp": "ちがう",
+      "kana": "ちがう",
+      "es": [
+        "ser distinto",
+        "estar equivocado"
+      ],
+      "pos": "v5",
+      "note": "también \"no, no es así\": ちがいます"
+    }
+  ],
+  "kanji": [
+    {
+      "id": "j:山",
+      "ch": "山",
+      "es": [
+        "montaña",
+        "colina"
+      ],
+      "on": [
+        "サン"
+      ],
+      "kun": [
+        "やま"
+      ],
+      "layout": "single",
+      "parts": [
+        {
+          "p": "山",
+          "es": "tres picos, el del medio más alto"
+        }
+      ],
+      "mn": "Dibujá tres picos, el del centro más alto: una montaña. Cuidado, 出 es una montaña sobre otra (salir), pero 山 tiene la base plana.",
+      "words": [
+        "v:山"
+      ],
+      "confuse": [
+        "j:出"
+      ]
+    },
+    {
+      "id": "j:川",
+      "ch": "川",
+      "es": [
+        "río"
+      ],
+      "on": [
+        "セン"
+      ],
+      "kun": [
+        "かわ"
+      ],
+      "layout": "single",
+      "parts": [
+        {
+          "p": "川",
+          "es": "tres líneas de agua que corren hacia abajo"
+        }
+      ],
+      "mn": "Tres líneas que corren juntas hacia abajo: el agua de un río con su corriente. Es la かわ de la foto.",
+      "words": [
+        "v:川"
+      ]
+    },
+    {
+      "id": "j:魚",
+      "ch": "魚",
+      "es": [
+        "pescado",
+        "pez"
+      ],
+      "on": [
+        "ギョ"
+      ],
+      "kun": [
+        "さかな"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "⺈",
+          "es": "la cabeza del pez"
+        },
+        {
+          "p": "田",
+          "es": "el cuerpo con escamas"
+        },
+        {
+          "p": "灬",
+          "es": "la cola, cuatro gotas"
+        }
+      ],
+      "mn": "Arriba la cabeza, en el medio el cuerpo con escamas cuadriculadas y abajo la cola con cuatro gotitas: un pez entero.",
+      "words": [
+        "v:魚"
+      ]
+    },
+    {
+      "id": "j:空",
+      "ch": "空",
+      "es": [
+        "cielo",
+        "vacío"
+      ],
+      "on": [
+        "クウ"
+      ],
+      "kun": [
+        "そら"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "穴",
+          "es": "agujero, cueva"
+        },
+        {
+          "p": "工",
+          "es": "obra, construcción"
+        }
+      ],
+      "mn": "Un agujero (穴) grande sobre una obra (工): arriba no hay nada que construir, solo vacío. El cielo vacío, そら.",
+      "words": [
+        "v:空"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g:comparison-yori",
+      "title": "より／のほうが — comparar dos cosas",
+      "pattern": "[A] は [B] より [adj]／[B] より [A] の ほうが [adj]",
+      "explain": "Para decir \"A es más… que B\" ponés より después de B, el punto de comparación: 日本の にくより アルゼンチンの にくの ほうが 大きいです. La versión corta es A は B より 大きいです. Para preguntar cuál de dos usás どちら, la misma palabra que antes era \"¿dónde?\" cortés: acá significa \"¿cuál de los dos?\" y el contexto lo aclara (いなかと まちと どちらが すきですか); entre amigos, どっち. El error típico es buscar un \"más\" (もっと) o poner \"que\" al principio: el adjetivo no cambia de forma.",
+      "contrast": "より marca la cosa con la que se compara (el \"que\"); ほうが marca la que gana. Si el que es más alto es Japón, decís 日本の ほうが…, y アルゼンチン va con より."
+    },
+    {
+      "id": "g:ichiban",
+      "title": "〜で…がいちばん — el más…",
+      "pattern": "[grupo] で [A] が いちばん [adj]",
+      "explain": "いちばん va justo antes del adjetivo y significa \"el más…\". Primero decís el grupo con で (\"entre las carnes\", \"en el barrio\"), después lo elegido con が: にくで ぎゅうにくが いちばん 高いです. El error típico es poner を o は en lugar de が, o traducir el \"de\" de \"el más grande de\" con の.",
+      "contrast": "Con dos cosas usás より／のほうが; con tres o más (o con \"todos\"), いちばん. Se pregunta: どれが いちばん…ですか."
+    },
+    {
+      "id": "g:dake",
+      "title": "だけ — solo",
+      "pattern": "[cosa] だけ",
+      "explain": "だけ se pega al sustantivo y significa \"solo\": コーヒーだけ のみました. Con los sujetos y objetos reemplaza a が y を (ガムだけ ください), pero con に, で, と y otras partículas se suma después (ここにだけ). El error típico es dejar だけ suelto como \"solamente\" al principio de la frase; en japonés va pegado a lo que limita.",
+      "contrast": "だけ = solo (nada más). も = también. Con だけ no se dice が／を al lado: ガムを だけ está mal."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:u35-01",
+      "jp": "しゃしんの川とこの川はおなじです。",
+      "es": "El río de la foto y este río son el mismo.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "しゃしん",
+          "v": "v:しゃしん"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "川",
+          "r": "かわ",
+          "v": "v:川"
+        },
+        {
+          "t": "と",
+          "p": true,
+          "g": "g:to-with"
+        },
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "川",
+          "r": "かわ",
+          "v": "v:川"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "おなじ",
+          "v": "v:おなじ"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:to-with"
+      ],
+      "build": {
+        "chunks": [
+          "しゃしんの川と",
+          "この川は",
+          "おなじです"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u35-02",
+      "jp": "でも、この店だけちがいます。",
+      "es": "Pero solo esta tienda es distinta.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "でも",
+          "v": "v:でも"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "店",
+          "r": "みせ",
+          "v": "v:店"
+        },
+        {
+          "t": "だけ",
+          "p": true,
+          "g": "g:dake"
+        },
+        {
+          "t": "ちがい",
+          "v": "v:ちがう"
+        },
+        {
+          "t": "ます"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:dake"
+      ]
+    },
+    {
+      "id": "s:u35-03",
+      "jp": "しゃしんの木よりこの木のほうが大きいです。",
+      "es": "El árbol de hoy es más grande que el de la foto.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "しゃしん",
+          "v": "v:しゃしん"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "木",
+          "r": "き",
+          "v": "v:木"
+        },
+        {
+          "t": "より",
+          "p": true,
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "木",
+          "r": "き",
+          "v": "v:木"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ほう",
+          "v": "v:ほう"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "大きい",
+          "r": "おおきい",
+          "v": "v:大きい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori"
+      ],
+      "build": {
+        "chunks": [
+          "しゃしんの木より",
+          "この木のほうが",
+          "大きいです"
+        ],
+        "alts": [
+          [
+            "この木のほうが",
+            "しゃしんの木より",
+            "大きいです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u35-04",
+      "jp": "ルシアさんは、いなかとまちと、どちらがすきですか。",
+      "es": "Lucía, ¿qué preferís, el campo o la ciudad?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "ルシアさん"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "いなか",
+          "v": "v:いなか"
+        },
+        {
+          "t": "と",
+          "p": true
+        },
+        {
+          "t": "まち",
+          "v": "v:まち"
+        },
+        {
+          "t": "と",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "どちら",
+          "v": "v:どちら",
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "すき",
+          "v": "v:すき"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true,
+          "g": "g:ka-question"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori",
+        "g:ka-question"
+      ]
+    },
+    {
+      "id": "s:u35-05",
+      "jp": "いなかのほうがすきです。",
+      "es": "Prefiero el campo.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "いなか",
+          "v": "v:いなか"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ほう",
+          "v": "v:ほう",
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "すき",
+          "v": "v:すき"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori"
+      ]
+    },
+    {
+      "id": "s:u35-06",
+      "jp": "アルゼンチンのぎゅうにくは日本のぎゅうにくより大きいです。",
+      "es": "El bife argentino es más grande que el japonés.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "アルゼンチン",
+          "v": "v:アルゼンチン"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ぎゅうにく",
+          "v": "v:ぎゅうにく"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "日本",
+          "r": "にほん",
+          "v": "v:日本"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ぎゅうにく",
+          "v": "v:ぎゅうにく"
+        },
+        {
+          "t": "より",
+          "p": true,
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "大きい",
+          "r": "おおきい",
+          "v": "v:大きい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori"
+      ],
+      "build": {
+        "chunks": [
+          "アルゼンチンの",
+          "ぎゅうにくは",
+          "日本の",
+          "ぎゅうにくより",
+          "大きいです"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u35-07",
+      "jp": "でも、日本のぎゅうにくのほうが高いですよ。",
+      "es": "Pero la carne de vaca japonesa es más cara.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "でも",
+          "v": "v:でも"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "日本",
+          "r": "にほん",
+          "v": "v:日本"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ぎゅうにく",
+          "v": "v:ぎゅうにく"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "ほう",
+          "v": "v:ほう",
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "高い",
+          "r": "たかい",
+          "v": "v:高い"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "よ",
+          "p": true,
+          "g": "g:ne-yo"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori",
+        "g:ne-yo"
+      ]
+    },
+    {
+      "id": "s:u35-08",
+      "jp": "あの木は、このまちでいちばん大きいですか。",
+      "es": "Ese árbol, ¿es el más grande del barrio?",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "あの",
+          "v": "v:あの"
+        },
+        {
+          "t": "木",
+          "r": "き",
+          "v": "v:木"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "まち",
+          "v": "v:まち"
+        },
+        {
+          "t": "で",
+          "p": true,
+          "g": "g:ichiban"
+        },
+        {
+          "t": "いちばん",
+          "v": "v:いちばん",
+          "g": "g:ichiban"
+        },
+        {
+          "t": "大きい",
+          "r": "おおきい",
+          "v": "v:大きい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ichiban"
+      ],
+      "build": {
+        "chunks": [
+          "あの木は",
+          "このまちで",
+          "いちばん",
+          "大きいですか"
+        ],
+        "alts": [
+          [
+            "このまちで",
+            "あの木は",
+            "いちばん",
+            "大きいですか"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u35-09",
+      "jp": "ええ、このまちでいちばん大きい木ですよ。",
+      "es": "Sí, es el árbol más grande del barrio.",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "ええ",
+          "v": "v:ええ"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "まち",
+          "v": "v:まち"
+        },
+        {
+          "t": "で",
+          "p": true,
+          "g": "g:ichiban"
+        },
+        {
+          "t": "いちばん",
+          "v": "v:いちばん",
+          "g": "g:ichiban"
+        },
+        {
+          "t": "大きい",
+          "r": "おおきい",
+          "v": "v:大きい"
+        },
+        {
+          "t": "木",
+          "r": "き",
+          "v": "v:木"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "よ",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ichiban",
+        "g:ne-yo"
+      ]
+    },
+    {
+      "id": "s:u35-10",
+      "jp": "よるのまちでヨルマートがいちばんあかるいです。",
+      "es": "De noche, en el barrio, ヨルマート es lo más luminoso.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "よる",
+          "v": "v:よる"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "まち",
+          "v": "v:まち"
+        },
+        {
+          "t": "で",
+          "p": true,
+          "g": "g:ichiban"
+        },
+        {
+          "t": "ヨルマート"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "いちばん",
+          "v": "v:いちばん",
+          "g": "g:ichiban"
+        },
+        {
+          "t": "あかるい",
+          "v": "v:あかるい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ichiban"
+      ],
+      "build": {
+        "chunks": [
+          "よるのまちで",
+          "ヨルマートが",
+          "いちばん",
+          "あかるいです"
+        ],
+        "alts": [
+          [
+            "ヨルマートが",
+            "よるのまちで",
+            "いちばん",
+            "あかるいです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u35-11",
+      "jp": "魚で、さけがいちばんすき。",
+      "es": "De los pescados, el que más me gusta es el salmón.",
+      "who": "c:yuki",
+      "tokens": [
+        {
+          "t": "魚",
+          "r": "さかな",
+          "v": "v:魚"
+        },
+        {
+          "t": "で",
+          "p": true,
+          "g": "g:ichiban"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "さけ",
+          "v": "v:さけ"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "いちばん",
+          "v": "v:いちばん",
+          "g": "g:ichiban"
+        },
+        {
+          "t": "すき",
+          "v": "v:すき"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ichiban"
+      ]
+    },
+    {
+      "id": "s:u35-12",
+      "jp": "ぶたにくととりにく、どっちがすき？",
+      "es": "¿Cuál te gusta más, la carne de cerdo o la de pollo?",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "ぶたにく",
+          "v": "v:ぶたにく"
+        },
+        {
+          "t": "と",
+          "p": true
+        },
+        {
+          "t": "とりにく",
+          "v": "v:とりにく"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "どっち",
+          "v": "v:どっち",
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "すき",
+          "v": "v:すき"
+        },
+        {
+          "t": "？",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori"
+      ]
+    },
+    {
+      "id": "s:u35-13",
+      "jp": "このおさけはつよいですが、わたしはおさけがよわいです。",
+      "es": "Este sake es fuerte, pero yo aguanto poco el alcohol.",
+      "who": "c:sato",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "おさけ",
+          "v": "v:おさけ"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "つよい",
+          "v": "v:つよい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "が",
+          "p": true,
+          "g": "g:ga-but"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "わたし",
+          "v": "v:わたし"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "おさけ",
+          "v": "v:おさけ"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "よわい",
+          "v": "v:よわい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ga-but"
+      ]
+    },
+    {
+      "id": "s:u35-14",
+      "jp": "おさけだけください。",
+      "es": "Solo sake, por favor.",
+      "who": "c:tanaka",
+      "tokens": [
+        {
+          "t": "おさけ",
+          "v": "v:おさけ"
+        },
+        {
+          "t": "だけ",
+          "p": true,
+          "g": "g:dake"
+        },
+        {
+          "t": "ください",
+          "v": "v:ください"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:dake"
+      ]
+    },
+    {
+      "id": "s:u35-15",
+      "jp": "あさはコーヒーだけ飲みました。",
+      "es": "Esta mañana tomé solo café.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "あさ",
+          "v": "v:あさ"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "コーヒー",
+          "v": "v:コーヒー"
+        },
+        {
+          "t": "だけ",
+          "p": true,
+          "g": "g:dake"
+        },
+        {
+          "t": "飲み",
+          "r": "のみ",
+          "v": "v:飲む"
+        },
+        {
+          "t": "ました"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:dake",
+        "g:mashita"
+      ],
+      "build": {
+        "chunks": [
+          "あさは",
+          "コーヒーだけ",
+          "飲みました"
+        ],
+        "alts": [
+          [
+            "コーヒーだけ",
+            "あさは",
+            "飲みました"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u35-16",
+      "jp": "百円だけあるよ！",
+      "es": "¡Tengo solo cien yenes!",
+      "who": "c:ken",
+      "tokens": [
+        {
+          "t": "百",
+          "r": "ひゃく",
+          "v": "v:百"
+        },
+        {
+          "t": "円",
+          "r": "えん",
+          "v": "v:〜円"
+        },
+        {
+          "t": "だけ",
+          "p": true,
+          "g": "g:dake"
+        },
+        {
+          "t": "ある",
+          "v": "v:ある"
+        },
+        {
+          "t": "よ",
+          "p": true,
+          "g": "g:ne-yo"
+        },
+        {
+          "t": "！",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:dake",
+        "g:ne-yo"
+      ]
+    },
+    {
+      "id": "s:u35-17",
+      "jp": "あの山はひくいですね。",
+      "es": "Esa colina es baja, ¿no?",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "あの",
+          "v": "v:あの"
+        },
+        {
+          "t": "山",
+          "r": "やま",
+          "v": "v:山"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "ひくい",
+          "v": "v:ひくい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "ね",
+          "p": true,
+          "g": "g:ne-yo"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:ne-yo"
+      ]
+    },
+    {
+      "id": "s:u35-18",
+      "jp": "いなかの空はまちよりくらいです。",
+      "es": "El cielo del campo es más oscuro que el de la ciudad.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "いなか",
+          "v": "v:いなか"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "空",
+          "r": "そら",
+          "v": "v:空"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "まち",
+          "v": "v:まち"
+        },
+        {
+          "t": "より",
+          "p": true,
+          "g": "g:comparison-yori"
+        },
+        {
+          "t": "くらい",
+          "v": "v:くらい"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:comparison-yori"
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "La foto y la calle",
+    "lines": [
+      {
+        "narr": "Lucía vuelve con un café en la mano. Apoya la foto contra el vidrio y mira la calle, una vez a la foto, una vez a la calle."
+      },
+      {
+        "who": "c:lucia",
+        "s": "s:u35-01"
+      },
+      {
+        "who": "c:lucia",
+        "s": "s:u35-08"
+      },
+      {
+        "who": "c:tencho",
+        "s": "s:u35-09"
+      },
+      {
+        "narr": "Un bife envasado en la heladera la hace sonreír. Está acostumbrada a otro tamaño."
+      },
+      {
+        "who": "c:lucia",
+        "s": "s:u35-06"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u35-07"
+      },
+      {
+        "narr": "Vuelve a la foto y otra vez a la calle: todo coincide, menos un lugar. Donde estaba la casa de té con su cartel de madera, ahora está ヨルマート, con su cartel luminoso."
+      },
+      {
+        "who": "c:lucia",
+        "s": "s:u35-02"
+      },
+      {
+        "narr": "Nadie dice nada un momento. Lucía mira el piso del local, justo bajo sus pies."
+      }
+    ],
+    "recap": "Lucía buscaba la dirección escrita detrás de la foto de su bisabuela, pero el policía no la encontró en el mapa: la calle ya no figura.",
+    "hook": "¿Puede ser que la casa de té de su bisabuela estuviera justo acá, donde hoy está ヨルマート?",
+    "questions": [
+      {
+        "q": "¿Qué dice Lucía del río de la foto?",
+        "options": [
+          "Que es el mismo río",
+          "Que ahora es más grande",
+          "Que ya no existe"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué le contesta Mori sobre el árbol grande?",
+        "options": [
+          "Que es el más grande del barrio",
+          "Que lo cortaron",
+          "Que es más chico que en la foto"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué dice Lucía que es distinto?",
+        "options": [
+          "El río",
+          "La tienda",
+          "El árbol"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

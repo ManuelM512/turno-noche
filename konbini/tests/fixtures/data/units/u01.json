@@ -1,0 +1,4 @@
+{ "id": "u01", "n": 1, "level": "kana", "title": "Primeras etiquetas", "theme": "kana", "character": "c:tencho",
+  "intro": "店長 te muestra las etiquetas del mostrador.",
+  "kana": ["k:あ", "k:い", "k:う", "k:え", "お", "k:か", "k:き", "k:く", "k:け", "k:こ", "k:さ", "k:し"],
+  "vocab": [], "kanji": [], "grammar": [], "sentences": [] }

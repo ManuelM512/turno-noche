@@ -1,0 +1,1825 @@
+{
+ "id": "u59",
+ "n": 59,
+ "level": "N4",
+ "title": "Volvió otra",
+ "theme": "Decidir y que te decidan: 〜ことにする, 〜ことになる, 〜のに",
+ "character": "c:yuki",
+ "intro": "Noviembre. Se abre la puerta con el \"pin-pon\" de siempre y entra Yuki, bronceada, con una caja de alfajores aplastada bajo el brazo.",
+ "vocab": [
+  {
+   "id": "v:帰国",
+   "jp": "帰国",
+   "kana": "きこく",
+   "es": [
+    "volver al propio país"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:青空",
+   "jp": "青空",
+   "kana": "あおぞら",
+   "es": [
+    "cielo azul"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:以外",
+   "jp": "以外",
+   "kana": "いがい",
+   "es": [
+    "aparte de",
+    "excepto"
+   ],
+   "pos": "n",
+   "note": "〜以外: aparte de 〜 (no incluye lo que nombrás)"
+  },
+  {
+   "id": "v:以前",
+   "jp": "以前",
+   "kana": "いぜん",
+   "es": [
+    "antes (anteriormente)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:時代",
+   "jp": "時代",
+   "kana": "じだい",
+   "es": [
+    "etapa (período de la vida)"
+   ],
+   "pos": "n",
+   "note": "高校時代, 学生時代"
+  },
+  {
+   "id": "v:〜代",
+   "jp": "〜代",
+   "kana": "だい",
+   "es": [
+    "gasto de…",
+    "costo de…"
+   ],
+   "pos": "ctr",
+   "note": "電気代, スマホ代"
+  },
+  {
+   "id": "v:進む",
+   "jp": "進む",
+   "kana": "すすむ",
+   "es": [
+    "avanzar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:好物",
+   "jp": "好物",
+   "kana": "こうぶつ",
+   "es": [
+    "comida favorita"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:歌手",
+   "jp": "歌手",
+   "kana": "かしゅ",
+   "es": [
+    "cantante"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:病人",
+   "jp": "病人",
+   "kana": "びょうにん",
+   "es": [
+    "enfermo (persona)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:入院",
+   "jp": "入院",
+   "kana": "にゅういん",
+   "es": [
+    "internarse (en un hospital)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:主人公",
+   "jp": "主人公",
+   "kana": "しゅじんこう",
+   "es": [
+    "protagonista"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:いりょう",
+   "jp": "いりょう",
+   "kana": "いりょう",
+   "es": [
+    "atención médica"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かんごし",
+   "jp": "かんごし",
+   "kana": "かんごし",
+   "es": [
+    "enfermero",
+    "enfermera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しょうがくきん",
+   "jp": "しょうがくきん",
+   "kana": "しょうがくきん",
+   "es": [
+    "beca"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しゅうしょく",
+   "jp": "しゅうしょく",
+   "kana": "しゅうしょく",
+   "es": [
+    "conseguir trabajo (al terminar los estudios)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:せいちょう",
+   "jp": "せいちょう",
+   "kana": "せいちょう",
+   "es": [
+    "crecimiento (madurar)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:じゆう",
+   "jp": "じゆう",
+   "kana": "じゆう",
+   "es": [
+    "libertad",
+    "libre (sin restricciones)"
+   ],
+   "pos": "adj-na",
+   "note": "じゆうに: con libertad"
+  },
+  {
+   "id": "v:アルファホール",
+   "jp": "アルファホール",
+   "kana": "アルファホール",
+   "es": [
+    "alfajor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:つぶれる",
+   "jp": "つぶれる",
+   "kana": "つぶれる",
+   "es": [
+    "aplastarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:わざわざ",
+   "jp": "わざわざ",
+   "kana": "わざわざ",
+   "es": [
+    "tomarse la molestia"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:たつ",
+   "jp": "たつ",
+   "kana": "たつ",
+   "es": [
+    "pasar (el tiempo)"
+   ],
+   "pos": "v5",
+   "note": "≠ 立つ (pararse)"
+  },
+  {
+   "id": "v:しばらく",
+   "jp": "しばらく",
+   "kana": "しばらく",
+   "es": [
+    "un tiempo",
+    "un rato"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:あいかわらず",
+   "jp": "あいかわらず",
+   "kana": "あいかわらず",
+   "es": [
+    "como siempre"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:おしゃべり",
+   "jp": "おしゃべり",
+   "kana": "おしゃべり",
+   "es": [
+    "conversar (charlar)",
+    "charlatán"
+   ],
+   "pos": "vs",
+   "note": "おしゃべりする: charlar"
+  },
+  {
+   "id": "v:だまる",
+   "jp": "だまる",
+   "kana": "だまる",
+   "es": [
+    "callarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:ふんいき",
+   "jp": "ふんいき",
+   "kana": "ふんいき",
+   "es": [
+    "ambiente"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:えがお",
+   "jp": "えがお",
+   "kana": "えがお",
+   "es": [
+    "sonrisa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かんじる",
+   "jp": "かんじる",
+   "kana": "かんじる",
+   "es": [
+    "sentir"
+   ],
+   "pos": "v1"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:青",
+   "ch": "青",
+   "es": [
+    "azul"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "あお"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "青",
+     "es": "arriba un brote (como 主 sin el punto); abajo la luna (月)"
+    }
+   ],
+   "mn": "Un brote (arriba) que asoma bajo la luna (月): el azul fresco del cielo antes de que amanezca. En 青空 se lee あお.",
+   "words": [
+    "v:青空"
+   ],
+   "confuse": [
+    "j:晴"
+   ]
+  },
+  {
+   "id": "j:以",
+   "ch": "以",
+   "es": [
+    "a partir de (un límite)"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "以",
+     "es": "a la derecha una persona (人); a la izquierda un trazo con un punto, como un gancho que arranca desde un lugar"
+    }
+   ],
+   "mn": "Una persona (人) que parte desde un punto marcado: «a partir de acá». De ahí viene el límite: 以前 es lo que queda antes y 以外 lo que queda afuera. Se lee イ.",
+   "words": [
+    "v:以外",
+    "v:以前"
+   ],
+   "confuse": [
+    "j:似"
+   ]
+  },
+  {
+   "id": "j:代",
+   "ch": "代",
+   "es": [
+    "época",
+    "reemplazar",
+    "precio"
+   ],
+   "on": [
+    "ダイ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "弋",
+     "es": "una estaca"
+    }
+   ],
+   "mn": "Una persona (亻) clava una estaca (弋) en el lugar de otra: reemplazar. Cada época reemplaza a la anterior, y lo que se paga ocupa el lugar de lo que se recibe. En 時代 y 〜代 se lee ダイ.",
+   "words": [
+    "v:時代",
+    "v:〜代"
+   ]
+  },
+  {
+   "id": "j:進",
+   "ch": "進",
+   "es": [
+    "avanzar"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "すす"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "el camino que se recorre"
+    },
+    {
+     "p": "隹",
+     "es": "un pájaro de cola corta"
+    }
+   ],
+   "mn": "Un pájaro (隹) que avanza por el camino (辶): siempre hacia adelante. En 進む se lee すす.",
+   "words": [
+    "v:進む"
+   ]
+  },
+  {
+   "id": "j:好",
+   "ch": "好",
+   "es": [
+    "gustar",
+    "querer"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "す",
+    "この"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "mujer"
+    },
+    {
+     "p": "子",
+     "es": "niño"
+    }
+   ],
+   "mn": "Una mujer (女) con su hijo (子): lo que más se quiere, lo que gusta. En 好物 se lee コウ.",
+   "words": [
+    "v:好物"
+   ]
+  },
+  {
+   "id": "j:歌",
+   "ch": "歌",
+   "es": [
+    "canción",
+    "cantar"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "うた"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "哥",
+     "es": "dos bocas que cantan a coro (dos 可)"
+    },
+    {
+     "p": "欠",
+     "es": "una persona con la boca bien abierta"
+    }
+   ],
+   "mn": "Dos bocas que cantan a coro (哥) junto a alguien con la boca abierta de par en par (欠): ¡a cantar! En 歌手 se lee カ.",
+   "words": [
+    "v:歌手"
+   ]
+  },
+  {
+   "id": "j:病",
+   "ch": "病",
+   "es": [
+    "enfermedad",
+    "enfermo"
+   ],
+   "on": [
+    "ビョウ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "疒",
+     "es": "una persona acostada en la cama"
+    },
+    {
+     "p": "丙",
+     "es": "el cuerpo tapado con la manta"
+    }
+   ],
+   "mn": "Una persona acostada en la cama (疒), con el cuerpo tapado hasta arriba (丙): está enferma. En 病人 se lee ビョウ.",
+   "words": [
+    "v:病人"
+   ],
+   "confuse": [
+    "j:痛"
+   ]
+  },
+  {
+   "id": "j:公",
+   "ch": "公",
+   "es": [
+    "público",
+    "oficial"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "八",
+     "es": "abrir en dos"
+    },
+    {
+     "p": "厶",
+     "es": "lo privado, lo propio"
+    }
+   ],
+   "mn": "Se abre (八) lo que era privado (厶) para que sea de todos: público. En 主人公 se lee コウ: el «dueño» (主) de las «personas» (人) de la historia es el protagonista.",
+   "words": [
+    "v:主人公"
+   ],
+   "confuse": [
+    "j:分"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:koto-ni-suru",
+   "title": "〜ことにする — decidir (uno mismo)",
+   "pattern": "[verbo dic.／ない] ことに しました",
+   "explain": "Con ことにする contás que decidiste vos algo, y casi siempre se dice en pasado porque la decisión ya está tomada: 日本語を べんきょうする ことに しました, \"decidí estudiar japonés\". El verbo va en forma de diccionario, o en forma ない para decidir no hacer algo: 行かない ことに しました, \"decidí no ir\". El error típico es poner ます antes (行きます ことに しました no se dice) o confundirlo con つもり, que es solo una intención: ことに した ya es una decisión cerrada.",
+   "contrast": "ことにする es una decisión tuya; ことになる es algo que quedó decidido sin vos. Y no es 〜にする (u41), que elige una cosa (コーヒーにします): ことにする elige una acción."
+  },
+  {
+   "id": "g:koto-ni-naru",
+   "title": "〜ことになる — quedó decidido (no por mí)",
+   "pattern": "[verbo dic.／ない] ことに なりました",
+   "explain": "Con ことになる decís que algo quedó decidido, pero no lo decidiste vos solo: lo decidió la empresa, la escuela o las circunstancias. En pasado, ことに なりました, es la forma más usada para dar una noticia con modestia: 来月から おおさかで はたらく ことに なりました, \"me toca trabajar en Osaka desde el mes que viene\". Va con el verbo en forma de diccionario o en ない. El error típico es usar ことにする cuando la decisión no fue tuya, o al revés.",
+   "contrast": "Mismo molde, cambia quién decide: 行く ことに した (decidí ir) frente a 行く ことに なった (quedó decidido que voy). Tampoco es きまる (u41): きまる tiene por sujeto la cosa (日が きまりました), y ことになる va después de una acción."
+  },
+  {
+   "id": "g:noni",
+   "title": "〜のに — aunque… (y no es justo, sorprende)",
+   "pattern": "[forma simple; sust／adj な な] のに",
+   "explain": "のに une dos ideas cuando el resultado es lo contrario de lo que esperabas, y se nota la queja, la pena o la sorpresa: せっかく 買った のに、つぶれちゃった. Va después de la forma simple (食べる, 食べた, いない); con adjetivo な y con sustantivo lleva な: 夜 なのに. El error típico es decir 夜だのに, o usar のに para un simple \"pero\". Y después de のに no podés dar una orden ni un pedido.",
+   "contrast": "が y けど (u23, u30) dicen \"pero\" sin emoción: 小さいけど、いいです. のに es \"aunque, y no debería\": trae un sentimiento, y lo que viene después es el resultado inesperado."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u59-01",
+   "jp": "おととい帰国して、いちばんにここに来ることにしたんだ。",
+   "es": "Volví a Japón anteayer y decidí venir acá primero.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "おととい",
+     "v": "v:おととい"
+    },
+    {
+     "t": "帰国",
+     "r": "きこく",
+     "v": "v:帰国"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-suru"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "おととい",
+     "帰国して",
+     "いちばんに",
+     "ここに",
+     "来ることにしたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u59-02",
+   "jp": "六か月たったのに、かみのけ以外はぜんぜんかわらないね。",
+   "es": "Aunque pasaron seis meses, aparte del pelo no cambiaste nada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "六か月",
+     "r": "ろっかげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "たった",
+     "v": "v:たつ"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かみのけ",
+     "v": "v:かみのけ"
+    },
+    {
+     "t": "以外",
+     "r": "いがい",
+     "v": "v:以外"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぜんぜん",
+     "v": "v:ぜんぜん"
+    },
+    {
+     "t": "かわらない",
+     "v": "v:かわる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni"
+   ]
+  },
+  {
+   "id": "s:u59-03",
+   "jp": "せっかく好物のアルファホールを買ったのに、つぶれちゃった。",
+   "es": "Compré con tanta ilusión mis alfajores favoritos, ¡y se aplastaron!",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "せっかく",
+     "v": "v:せっかく"
+    },
+    {
+     "t": "好物",
+     "r": "こうぶつ",
+     "v": "v:好物"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "アルファホール",
+     "v": "v:アルファホール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買った",
+     "r": "かった",
+     "v": "v:買う"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つぶれちゃった",
+     "v": "v:つぶれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni"
+   ]
+  },
+  {
+   "id": "s:u59-04",
+   "jp": "わざわざ、もって来てくれてありがとう。",
+   "es": "Gracias por tomarte la molestia de traerlos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わざわざ",
+     "v": "v:わざわざ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる"
+    },
+    {
+     "t": "ありがとう",
+     "v": "v:ありがとう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u59-05",
+   "jp": "つぶれているけど、ゆっくり食べることにするよ。",
+   "es": "Están aplastados, pero igual me los voy a comer despacito.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "つぶれて",
+     "v": "v:つぶれる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-suru"
+   ]
+  },
+  {
+   "id": "s:u59-06",
+   "jp": "大学では、いりょうつうやくのクラスに進むことにしました。",
+   "es": "En la universidad decidí pasar a la clase de interpretación médica.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いりょう",
+     "v": "v:いりょう"
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "クラス",
+     "v": "v:クラス"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "進む",
+     "r": "すすむ",
+     "v": "v:進む"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-suru"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "大学では",
+     "いりょうつうやくの",
+     "クラスに",
+     "進むことにしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u59-07",
+   "jp": "しばらく、近所のびょういんでれんしゅうすることになりました。",
+   "es": "Por un tiempo me toca hacer prácticas en el hospital del barrio.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "しばらく",
+     "v": "v:しばらく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "近所",
+     "r": "きんじょ",
+     "v": "v:近所"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "しばらく",
+     "近所のびょういんで",
+     "れんしゅうすることになりました"
+    ],
+    "alts": [
+     [
+      "近所のびょういんで",
+      "しばらく",
+      "れんしゅうすることになりました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u59-08",
+   "jp": "入院しているのに、かんごしさんの話が分からない病人もいます。",
+   "es": "Hay enfermos que, aunque están internados, no entienden lo que dice la enfermera.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "入院",
+     "r": "にゅういん",
+     "v": "v:入院"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんごし",
+     "v": "v:かんごし"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "分からない",
+     "r": "わからない",
+     "v": "v:分かる"
+    },
+    {
+     "t": "病人",
+     "r": "びょうにん",
+     "v": "v:病人"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni"
+   ]
+  },
+  {
+   "id": "s:u59-09",
+   "jp": "先生が、しゅうしょくもてつだってくれることになりました。",
+   "es": "Quedó acordado que mi profesor también me va a ayudar a conseguir trabajo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゅうしょく",
+     "v": "v:しゅうしょく"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "てつだって",
+     "v": "v:てつだう"
+    },
+    {
+     "t": "くれる",
+     "v": "v:くれる"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-naru"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "先生が",
+     "しゅうしょくも",
+     "てつだってくれることになりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u59-10",
+   "jp": "これからは、自分の話の主人公になることにしたよ。",
+   "es": "De ahora en más decidí ser la protagonista de mi propia historia.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "主人公",
+     "r": "しゅじんこう",
+     "v": "v:主人公"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-suru"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-suru"
+   ],
+   "build": {
+    "chunks": [
+     "これからは",
+     "自分の話の",
+     "主人公に",
+     "なることにしたよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u59-11",
+   "jp": "以前はだまってばかりいたのに、ずいぶんせいちょうしたね。",
+   "es": "Antes no hacías más que callarte, y mirá cuánto maduraste.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "以前",
+     "r": "いぜん",
+     "v": "v:以前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だまって",
+     "v": "v:だまる"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "せいちょう",
+     "v": "v:せいちょう"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni"
+   ]
+  },
+  {
+   "id": "s:u59-12",
+   "jp": "しょうがくきんがもらえることになって、ホームステイ代がたりたよ。",
+   "es": "Como me dieron la beca, me alcanzó para pagar la estadía con la familia.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "しょうがくきん",
+     "v": "v:しょうがくきん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もらえる",
+     "v": "v:もらう"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-naru"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ホームステイ",
+     "v": "v:ホームステイ"
+    },
+    {
+     "t": "代",
+     "r": "だい",
+     "v": "v:〜代"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "たりた",
+     "v": "v:たりる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "しょうがくきんが",
+     "もらえることになって",
+     "ホームステイ代が",
+     "たりたよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u59-13",
+   "jp": "来月から、タオさんが一人でレジをすることになったよ。",
+   "es": "Desde el mes que viene quedó decidido que Tao atiende sola la caja.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "来月",
+     "r": "らいげつ",
+     "v": "v:来月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ことに",
+     "g": "g:koto-ni-naru"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "来月から",
+     "タオさんが",
+     "一人で",
+     "レジを",
+     "することになったよ"
+    ],
+    "alts": [
+     [
+      "タオさんが",
+      "来月から",
+      "一人で",
+      "レジを",
+      "することになったよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u59-14",
+   "jp": "アルゼンチンでは、青空の下でタンゴの歌手がうたっていたよ。",
+   "es": "En Argentina, bajo el cielo azul, un cantante de tango cantaba.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "青空",
+     "r": "あおぞら",
+     "v": "v:青空"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "v": "v:下"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "タンゴ",
+     "v": "v:タンゴ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "歌手",
+     "r": "かしゅ",
+     "v": "v:歌手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "うたって",
+     "v": "v:うたう"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "アルゼンチンでは",
+     "青空の下で",
+     "タンゴの歌手が",
+     "うたっていたよ"
+    ],
+    "alts": [
+     [
+      "青空の下で",
+      "アルゼンチンでは",
+      "タンゴの歌手が",
+      "うたっていたよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u59-15",
+   "jp": "店はあいかわらずだけど、あなたはどこかちがうよ。",
+   "es": "El local sigue como siempre, pero en vos hay algo distinto.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あいかわらず",
+     "v": "v:あいかわらず"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あなた",
+     "v": "v:あなた"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u59-16",
+   "jp": "あなたのえがおを見たとき、ふんいきがちがうとかんじたの。",
+   "es": "Cuando vi tu sonrisa, sentí que tenías otro aire.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あなた",
+     "v": "v:あなた"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "えがお",
+     "v": "v:えがお"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見た",
+     "r": "みた",
+     "v": "v:見る"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふんいき",
+     "v": "v:ふんいき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "かんじた",
+     "v": "v:かんじる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u59-17",
+   "jp": "みんなじゆうにおしゃべりするから、だまらなくなったよ。",
+   "es": "Como todos charlan con libertad, dejé de quedarme callada.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "じゆう",
+     "v": "v:じゆう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おしゃべり",
+     "v": "v:おしゃべり"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だまらなく",
+     "v": "v:だまる"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u59-18",
+   "jp": "高校時代は、人の前で話すのがにがてだったよ。",
+   "es": "En la secundaria me costaba hablar delante de la gente.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "高校",
+     "r": "こうこう",
+     "v": "v:高校"
+    },
+    {
+     "t": "時代",
+     "r": "じだい",
+     "v": "v:時代"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "にがて",
+     "v": "v:にがて"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Alfajores aplastados",
+  "lines": [
+   {
+    "narr": "Se abre la puerta con el «pin-pon» de siempre. Yuki entra con el pelo corto, la piel dorada de sol y una caja de alfajores aplastada bajo el brazo. La deja sobre el mostrador como si fuera un trofeo."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u59-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u59-04"
+   },
+   {
+    "narr": "Yuki se sienta en la barra de la ventana. Al hablar de la facultad cambia al japonés cortés, como quien lee una carta oficial. Dice que eligió especializarse en interpretación médica, y que ahora la universidad la manda de practicante al hospital del barrio."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u59-11"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-15"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u59-16"
+   },
+   {
+    "narr": "Yuki se ríe y mira hacia la puerta, como si ya hubiera dicho demasiado. Vos te quedás un momento mirando tu reflejo en el vidrio."
+   }
+  ],
+  "recap": "Por videollamada desde Buenos Aires, Yuki te presentó a Keiko, una intérprete nikkei de un hospital, que le contó que en Tokio faltan intérpretes de español en los hospitales. Yuki hablaba con las manos y se reía de la vieja Yuki que tenía miedo.",
+  "questions": [
+   {
+    "q": "¿Qué les pasó a los alfajores de Yuki?",
+    "options": [
+     "Se los comió ella en el avión",
+     "Se aplastaron",
+     "Los dejó en Buenos Aires"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué decidió Yuki en la universidad?",
+    "options": [
+     "Dejar el español",
+     "Estudiar para ser enfermera",
+     "Pasar a la clase de interpretación médica"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué dice Yuki al ver el local y a vos?",
+    "options": [
+     "El local sigue igual, pero en vos hay algo distinto",
+     "El local cambió mucho, pero vos seguís igual",
+     "Todo está igual que siempre"
+    ],
+    "answer": 0
+   }
+  ],
+  "hook": "Yuki vio algo en tu sonrisa y se calló antes de decir qué. En el vidrio de la puerta no lo encontrás: ¿qué es lo que cambió en vos?"
+ }
+}

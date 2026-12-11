@@ -1,0 +1,1718 @@
+{
+ "id": "u42",
+ "n": 42,
+ "level": "N4",
+ "title": "Gato a dieta",
+ "theme": "Lo que se puede: forma potencial; 〜そう (aspecto); 〜し",
+ "character": "c:ken",
+ "intro": "Ken, que en abril empezó sexto grado, entra media cabeza más alto y con Mochi en brazos. El gato, en cambio, creció para los costados.",
+ "vocab": [
+  {
+   "id": "v:太る",
+   "jp": "太る",
+   "kana": "ふとる",
+   "es": [
+    "engordar"
+   ],
+   "pos": "v5",
+   "note": "太って いる = está gordo"
+  },
+  {
+   "id": "v:やせる",
+   "jp": "やせる",
+   "kana": "やせる",
+   "es": [
+    "adelgazar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:体重",
+   "jp": "体重",
+   "kana": "たいじゅう",
+   "es": [
+    "peso (del cuerpo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:力",
+   "jp": "力",
+   "kana": "ちから",
+   "es": [
+    "fuerza"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:作文",
+   "jp": "作文",
+   "kana": "さくぶん",
+   "es": [
+    "redacción (escolar)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:文",
+   "jp": "文",
+   "kana": "ぶん",
+   "es": [
+    "oración (frase escrita)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜点",
+   "jp": "〜点",
+   "kana": "てん",
+   "es": [
+    "punto (de un examen)"
+   ],
+   "pos": "ctr",
+   "note": "百点 = cien puntos"
+  },
+  {
+   "id": "v:世話",
+   "jp": "世話",
+   "kana": "せわ",
+   "es": [
+    "cuidado (de alguien o algo)"
+   ],
+   "pos": "vs",
+   "note": "〜の 世話を する"
+  },
+  {
+   "id": "v:えさ",
+   "jp": "えさ",
+   "kana": "えさ",
+   "es": [
+    "comida (para animales)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:やる",
+   "jp": "やる",
+   "kana": "やる",
+   "es": [
+    "dar (a animales y plantas)",
+    "hacer (coloquial)"
+   ],
+   "pos": "v5",
+   "note": "a animales y plantas; en casual también \"hacer\" (なにを やる？)"
+  },
+  {
+   "id": "v:とぶ",
+   "jp": "とぶ",
+   "kana": "とぶ",
+   "es": [
+    "saltar",
+    "volar"
+   ],
+   "pos": "v5",
+   "note": "saltar o volar, según el contexto"
+  },
+  {
+   "id": "v:ジャンプ",
+   "jp": "ジャンプ",
+   "kana": "ジャンプ",
+   "es": [
+    "salto"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:ねずみ",
+   "jp": "ねずみ",
+   "kana": "ねずみ",
+   "es": [
+    "ratón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おいかける",
+   "jp": "おいかける",
+   "kana": "おいかける",
+   "es": [
+    "perseguir"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:しっぽ",
+   "jp": "しっぽ",
+   "kana": "しっぽ",
+   "es": [
+    "cola (de animal)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひげ",
+   "jp": "ひげ",
+   "kana": "ひげ",
+   "es": [
+    "bigote",
+    "barba"
+   ],
+   "pos": "n",
+   "note": "también los bigotes del gato"
+  },
+  {
+   "id": "v:かむ",
+   "jp": "かむ",
+   "kana": "かむ",
+   "es": [
+    "morder",
+    "masticar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:まるい",
+   "jp": "まるい",
+   "kana": "まるい",
+   "es": [
+    "redondo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:やわらかい",
+   "jp": "やわらかい",
+   "kana": "やわらかい",
+   "es": [
+    "blando",
+    "suave"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:かたい",
+   "jp": "かたい",
+   "kana": "かたい",
+   "es": [
+    "duro"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:ねぼう",
+   "jp": "ねぼう",
+   "kana": "ねぼう",
+   "es": [
+    "quedarse dormido"
+   ],
+   "pos": "vs",
+   "note": "ねぼうする = dormirse de más y llegar tarde"
+  },
+  {
+   "id": "v:ふしぎ",
+   "jp": "ふしぎ",
+   "kana": "ふしぎ",
+   "es": [
+    "misterioso",
+    "raro"
+   ],
+   "pos": "adj-na",
+   "note": "también ふしぎな ことだ = es un misterio"
+  },
+  {
+   "id": "v:かしこい",
+   "jp": "かしこい",
+   "kana": "かしこい",
+   "es": [
+    "inteligente",
+    "despierto"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:ほめる",
+   "jp": "ほめる",
+   "kana": "ほめる",
+   "es": [
+    "elogiar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:しかる",
+   "jp": "しかる",
+   "kana": "しかる",
+   "es": [
+    "retar",
+    "regañar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:だんだん",
+   "jp": "だんだん",
+   "kana": "だんだん",
+   "es": [
+    "poco a poco"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:ずいぶん",
+   "jp": "ずいぶん",
+   "kana": "ずいぶん",
+   "es": [
+    "muy (más de lo esperado)"
+   ],
+   "pos": "adv",
+   "note": "suena a sorpresa: \"mucho más de lo que pensaba\""
+  },
+  {
+   "id": "v:なかなか",
+   "jp": "なかなか",
+   "kana": "なかなか",
+   "es": [
+    "bastante (mejor de lo esperado)",
+    "(con negativo) no… fácilmente"
+   ],
+   "pos": "adv",
+   "note": "con afirmativo: \"bastante bien\"; con negativo: \"no… fácilmente\""
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:太",
+   "ch": "太",
+   "es": [
+    "grueso",
+    "gordo"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "ふと"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "大",
+     "es": "grande (una persona con los brazos abiertos)"
+    },
+    {
+     "p": "丶",
+     "es": "un puntito de más"
+    }
+   ],
+   "mn": "Un 大 (grande) con un puntito de más, abajo: ya era grande y le sumaron un poquito. Así se pone el gato de Ken: ふとる, engorda.",
+   "words": [
+    "v:太る"
+   ],
+   "confuse": [
+    "j:大",
+    "j:犬"
+   ]
+  },
+  {
+   "id": "j:体",
+   "ch": "体",
+   "es": [
+    "cuerpo"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "からだ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "本",
+     "es": "base, raíz"
+    }
+   ],
+   "mn": "Una persona (亻) y su 本, su base: el cuerpo es lo que sostiene a cada persona. De ahí 体重, el peso del cuerpo.",
+   "words": [
+    "v:体重"
+   ],
+   "confuse": [
+    "j:休"
+   ]
+  },
+  {
+   "id": "j:重",
+   "ch": "重",
+   "es": [
+    "pesado",
+    "peso"
+   ],
+   "on": [
+    "ジュウ"
+   ],
+   "kun": [
+    "おも"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "重",
+     "es": "una carga apilada sobre la tierra: muchas capas, mucho peso"
+    }
+   ],
+   "mn": "Mirá las capas apiladas una sobre otra hasta el suelo: carga sobre carga, algo que pesa. Por eso 体重 es el peso del cuerpo.",
+   "words": [
+    "v:体重"
+   ]
+  },
+  {
+   "id": "j:力",
+   "ch": "力",
+   "es": [
+    "fuerza"
+   ],
+   "on": [
+    "リョク"
+   ],
+   "kun": [
+    "ちから"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "力",
+     "es": "un brazo doblado que muestra el músculo"
+    }
+   ],
+   "mn": "Un brazo doblado marcando el bíceps: eso es la fuerza, ちから. Ken lo flexiona delante del gato para convencerlo.",
+   "words": [
+    "v:力"
+   ],
+   "confuse": [
+    "j:刀",
+    "j:万"
+   ]
+  },
+  {
+   "id": "j:作",
+   "ch": "作",
+   "es": [
+    "hacer",
+    "crear"
+   ],
+   "on": [
+    "サク",
+    "サ"
+   ],
+   "kun": [
+    "つく"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "乍",
+     "es": "trazos de alguien manos a la obra"
+    }
+   ],
+   "mn": "A la izquierda una persona (亻), a la derecha sus trazos de trabajo: alguien que hace y crea algo. Como Ken con su 作文.",
+   "words": [
+    "v:作文"
+   ]
+  },
+  {
+   "id": "j:文",
+   "ch": "文",
+   "es": [
+    "oración",
+    "texto"
+   ],
+   "on": [
+    "ブン",
+    "モン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亠",
+     "es": "una tapa arriba"
+    },
+    {
+     "p": "乂",
+     "es": "trazos que se cruzan"
+    }
+   ],
+   "mn": "Una tapa (亠) y debajo trazos cruzados: letras entrelazadas bajo un mismo techo, o sea una oración escrita. Una 文 tras otra arman la 作文.",
+   "words": [
+    "v:作文",
+    "v:文"
+   ]
+  },
+  {
+   "id": "j:点",
+   "ch": "点",
+   "es": [
+    "punto"
+   ],
+   "on": [
+    "テン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "占",
+     "es": "adivinar, marcar"
+    },
+    {
+     "p": "灬",
+     "es": "cuatro puntitos (fuego)"
+    }
+   ],
+   "mn": "Arriba 占, que marca y adivina; abajo cuatro puntitos como brasas (灬). Los puntos que te marca la maestra en el examen: cien 点 para Ken.",
+   "words": [
+    "v:〜点"
+   ],
+   "confuse": [
+    "j:店"
+   ]
+  },
+  {
+   "id": "j:世",
+   "ch": "世",
+   "es": [
+    "mundo",
+    "generación"
+   ],
+   "on": [
+    "セ",
+    "セイ"
+   ],
+   "kun": [
+    "よ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "世",
+     "es": "tres 十 pegados: treinta años, una generación"
+    }
+   ],
+   "mn": "Tres 十 unidos suman treinta años, lo que dura una generación, y de ahí el mundo en que vivimos. En 世話, cuidar a alguien es ocuparte de su mundo.",
+   "words": [
+    "v:世話"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:potential",
+   "title": "Forma potencial: 〜える／〜られる — poder",
+   "pattern": "[godan う→える]／[ichidan る→られる]／する→できる／来る→こられる",
+   "explain": "Para decir que alguien puede hacer algo, el verbo cambia de forma. Los verbos que terminan en sílaba u pasan a la fila e (読む → 読める, とぶ → とべる, 行く → 行ける); los que pierden る como 食べる hacen 食べられる; する es できる y 来る es 来られる. Lo que se puede hacer suele ir con が: ジャンプが できる, 魚が 食べられる. El error típico es seguir usando を, o pensar que 食べれる (muy común al hablar) es lo correcto en un escrito: por ahora reconocelo, pero escribí 食べられる.",
+   "contrast": "〜ことが できます (u30) significa lo mismo, pero es más formal y largo; la forma potencial es la que se oye en el día a día. 分かる ya significa \"entender\", así que no tiene forma potencial."
+  },
+  {
+   "id": "g:sou-appearance",
+   "title": "〜そう — parece (por lo que se ve)",
+   "pattern": "[raíz del verbo／adj sin い] そうです",
+   "explain": "Usás そう cuando mirás algo y, por su aspecto, adivinás cómo es o qué va a pasar: おいしそう (se ve rico), 雨が ふりそう (parece que llueve). Al adjetivo le sacás el い final (おもい → おもそう); al verbo le dejás la raíz de ます (太る → 太りそう). Dos casos especiales: いい pasa a よさそう y ない a なさそう. El error típico es usarlo para algo que ya viste claro o que es un hecho: no se dice きれいそう de algo que claramente es lindo.",
+   "contrast": "Sin そう, おいしいです afirma que ya lo probaste; おいしそうです dice que solo lo ves y te parece."
+  },
+  {
+   "id": "g:shi",
+   "title": "〜し — y además (sumar razones)",
+   "pattern": "[forma simple] し、[forma simple] し…",
+   "explain": "し sirve para sumar razones, una tras otra, como cuando decís \"es inteligente, es fuerte y además lo quiero\". Va después de la forma simple (かしこいし, 力も あるし, すきだし) y cada razón lleva su し; la última frase puede cerrar con です／ます. Se usa mucho al hablar, y deja la sensación de que hay incluso más razones. El error típico es traducir cada \"y\" de la lista como て.",
+   "contrast": "から da una razón; し suma varias razones (o ejemplos) y no dice cuál pesa más. Con て encadenás acciones en orden; con し no hay orden."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u42-01",
+   "jp": "ぼくのねこ、ずいぶん太ったんだ。",
+   "es": "¡Mi gato engordó un montón!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "太った",
+     "r": "ふとった",
+     "v": "v:太る"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u42-02",
+   "jp": "まるくて、やわらかそうですね。",
+   "es": "Es redondo y parece blando, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まるくて",
+     "v": "v:まるい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やわらかそう",
+     "v": "v:やわらかい",
+     "g": "g:sou-appearance"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-appearance"
+   ]
+  },
+  {
+   "id": "s:u42-03",
+   "jp": "前は、はこの上にとべたけど、今はとべないんだ。",
+   "es": "Antes podía saltar arriba de la caja, pero ahora no puede.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "v": "v:上"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "とべた",
+     "v": "v:とぶ",
+     "g": "g:potential"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "とべない",
+     "v": "v:とぶ",
+     "g": "g:potential"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:potential"
+   ],
+   "build": {
+    "chunks": [
+     "前は",
+     "はこの上に",
+     "とべたけど",
+     "今は",
+     "とべないんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-04",
+   "jp": "ジャンプができないし、ねずみもおいかけられないんだ。",
+   "es": "No puede saltar y tampoco puede perseguir ratones.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ジャンプ",
+     "v": "v:ジャンプ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できない",
+     "v": "v:できる",
+     "g": "g:potential"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねずみ",
+     "v": "v:ねずみ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "おいかけられない",
+     "v": "v:おいかける",
+     "g": "g:potential"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:potential",
+    "g:shi"
+   ]
+  },
+  {
+   "id": "s:u42-05",
+   "jp": "ねこの体重が、だんだんおもくなったんだ。",
+   "es": "El peso del gato fue aumentando poco a poco.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "体重",
+     "r": "たいじゅう",
+     "v": "v:体重"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だんだん",
+     "v": "v:だんだん"
+    },
+    {
+     "t": "おもく",
+     "v": "v:おもい"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u42-06",
+   "jp": "おもそうですね。",
+   "es": "Parece pesado, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おもそう",
+     "v": "v:おもい",
+     "g": "g:sou-appearance"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-appearance"
+   ]
+  },
+  {
+   "id": "s:u42-07",
+   "jp": "ぼくは力があるから、ここまでもって来られたんだ。",
+   "es": "Como tengo fuerza, pude traerlo hasta acá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "力",
+     "r": "ちから",
+     "v": "v:力"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "来られた",
+     "r": "こられた",
+     "v": "v:来る",
+     "g": "g:potential"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:potential"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくは",
+     "力があるから",
+     "ここまで",
+     "もって来られたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-08",
+   "jp": "作文は百点だったよ！",
+   "es": "¡La redacción fue de cien puntos!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "作文",
+     "r": "さくぶん",
+     "v": "v:作文"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "百",
+     "r": "ひゃく",
+     "v": "v:百"
+    },
+    {
+     "t": "点",
+     "r": "てん",
+     "v": "v:〜点"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u42-09",
+   "jp": "ねこがだいすきだから、ねこの世話のことを書いたんだ。",
+   "es": "Como me encantan los gatos, escribí sobre cuidar al gato.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だいすき",
+     "v": "v:だいすき"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "世話",
+     "r": "せわ",
+     "v": "v:世話"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u42-10",
+   "jp": "いちばん長い文は、しっぽのことだよ。",
+   "es": "La oración más larga es sobre la cola.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "文",
+     "r": "ぶん",
+     "v": "v:文"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しっぽ",
+     "v": "v:しっぽ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u42-11",
+   "jp": "先生は作文をほめて、ねこがうれしそうだと言ったんだ。",
+   "es": "La maestra elogió la redacción y dijo que el gato parece contento.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "作文",
+     "r": "さくぶん",
+     "v": "v:作文"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ほめて",
+     "v": "v:ほめる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "うれしそう",
+     "v": "v:うれしい",
+     "g": "g:sou-appearance"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-appearance"
+   ],
+   "build": {
+    "chunks": [
+     "先生は",
+     "作文を",
+     "ほめて",
+     "ねこが",
+     "うれしそうだと",
+     "言ったんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-12",
+   "jp": "しっぽが長いし、ひげも白いし、かわいいねこですね。",
+   "es": "Tiene la cola larga, los bigotes blancos y es un gato lindo, ¿no?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "しっぽ",
+     "v": "v:しっぽ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひげ",
+     "v": "v:ひげ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "v": "v:白い"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かわいい",
+     "v": "v:かわいい"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shi"
+   ]
+  },
+  {
+   "id": "s:u42-13",
+   "jp": "このねこ、なかなかかしこそうですね。",
+   "es": "Este gato parece bastante despierto, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なかなか",
+     "v": "v:なかなか"
+    },
+    {
+     "t": "かしこそう",
+     "v": "v:かしこい",
+     "g": "g:sou-appearance"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-appearance"
+   ]
+  },
+  {
+   "id": "s:u42-14",
+   "jp": "かしこいし、力もあるし、ぜったいやせられるよ！",
+   "es": "¡Es inteligente, tiene fuerza y, sin duda, va a poder adelgazar!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "かしこい",
+     "v": "v:かしこい"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "力",
+     "r": "ちから",
+     "v": "v:力"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜったい",
+     "v": "v:ぜったい"
+    },
+    {
+     "t": "やせられる",
+     "v": "v:やせる",
+     "g": "g:potential"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shi",
+    "g:potential"
+   ],
+   "build": {
+    "chunks": [
+     "かしこいし",
+     "力もあるし",
+     "ぜったい",
+     "やせられるよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-15",
+   "jp": "えさは少しだけやるけど、ねこが太ったのはふしぎだよ。",
+   "es": "Le doy solo un poco de comida, pero es raro que el gato haya engordado.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "えさ",
+     "v": "v:えさ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "やる",
+     "v": "v:やる"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "太った",
+     "r": "ふとった",
+     "v": "v:太る"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ふしぎ",
+     "v": "v:ふしぎ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "えさは",
+     "少しだけやるけど",
+     "ねこが",
+     "太ったのは",
+     "ふしぎだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-16",
+   "jp": "かたいえさはかめないから、やわらかいえさをやるんだ。",
+   "es": "Como no puede masticar la comida dura, le doy comida blanda.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "かたい",
+     "v": "v:かたい"
+    },
+    {
+     "t": "えさ",
+     "v": "v:えさ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "かめない",
+     "v": "v:かむ",
+     "g": "g:potential"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やわらかい",
+     "v": "v:やわらかい"
+    },
+    {
+     "t": "えさ",
+     "v": "v:えさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "やる",
+     "v": "v:やる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:potential"
+   ],
+   "build": {
+    "chunks": [
+     "かたいえさは",
+     "かめないから",
+     "やわらかいえさを",
+     "やるんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-17",
+   "jp": "ねこは、しかるよりほめたほうがいいですよ。",
+   "es": "Con los gatos, es mejor elogiar que retar.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しかる",
+     "v": "v:しかる"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "ほめた",
+     "v": "v:ほめる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ねこは",
+     "しかるより",
+     "ほめたほうが",
+     "いいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u42-18",
+   "jp": "ねこはぼくの上でねるし、今朝はねぼうしたし、たいへんなんだ。",
+   "es": "El gato duerme encima de mí, hoy me quedé dormido y no es nada fácil.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "v": "v:上"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ねる",
+     "v": "v:ねる"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今朝",
+     "r": "けさ",
+     "v": "v:今朝"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ねぼうした",
+     "v": "v:ねぼう"
+    },
+    {
+     "t": "し",
+     "g": "g:shi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たいへん",
+     "v": "v:たいへん"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shi"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Gato a dieta",
+  "lines": [
+   {
+    "narr": "Ken entra más alto que la última vez, con la mochila al hombro y con Mochi en brazos, el gato blanco que antes vivía en el callejón. El gato, en cambio, creció para los costados."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u42-06"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-03"
+   },
+   {
+    "narr": "Ken apoya al gato sobre el mostrador y saca de la mochila un cuaderno arrugado, abierto en una redacción con un 100 escrito en rojo, bien grande. Tao, que estaba acomodando la góndola, se acerca a mirar."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-08"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-11"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u42-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u42-13"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-14"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u42-15"
+   },
+   {
+    "narr": "Ken dice, muy serio, que si el gato se acerca al plato fuera de hora, lo va a retar."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u42-17"
+   },
+   {
+    "narr": "El gato bosteza, se estira y no hace ningún intento de saltar a ningún lado. Ken lo mira muy serio: la dieta empieza mañana. El gato parece no estar enterado."
+   }
+  ],
+  "recap": "La última vez, la mamá de Ken aceptó el gato si él lo cuidaba, la alcancía alcanzó justo para la comida y un plato, y el gato blanco terminó con nombre: Mochi.",
+  "hook": "Ken jura que le da poquito de comer, y aun así el gato no para de engordar. La dieta empieza mañana: si en su casa come tan poco, ¿quién más lo está alimentando?",
+  "questions": [
+   {
+    "q": "¿Qué ya no puede hacer el gato de Ken?",
+    "options": [
+     "Saltar arriba de su caja",
+     "Comer comida blanda",
+     "Abrir la puerta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuántos puntos sacó la redacción de Ken?",
+    "options": [
+     "Cincuenta",
+     "Cien",
+     "Diez"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dijo la maestra del gato?",
+    "options": [
+     "Que parece contento",
+     "Que está enfermo",
+     "Que es muy chico"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

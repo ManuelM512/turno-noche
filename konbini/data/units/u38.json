@@ -1,0 +1,1395 @@
+{
+ "id": "u38",
+ "n": 38,
+ "level": "N5",
+ "title": "El tren de la mañana",
+ "theme": "Planes: 〜つもり; 〜前に／〜後で; oraciones que modifican sustantivos",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san llega de traje pero sin apuro: compra estampillas y un café. El domingo es la fiesta de cumpleaños de Mika, y mañana temprano toma el tren a Osaka.",
+ "vocab": [
+  {
+   "id": "v:切る",
+   "jp": "切る",
+   "kana": "きる",
+   "es": [
+    "cortar"
+   ],
+   "pos": "v5",
+   "note": "godan: きります; ≠ きる (ponerse ropa, v1)"
+  },
+  {
+   "id": "v:切手",
+   "jp": "切手",
+   "kana": "きって",
+   "es": [
+    "estampilla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はがき",
+   "jp": "はがき",
+   "kana": "はがき",
+   "es": [
+    "postal"
+   ],
+   "pos": "n",
+   "note": "postal; la tarjeta que escribe Tanaka"
+  },
+  {
+   "id": "v:かみのけ",
+   "jp": "かみのけ",
+   "kana": "かみのけ",
+   "es": [
+    "pelo (de la cabeza)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:よてい",
+   "jp": "よてい",
+   "kana": "よてい",
+   "es": [
+    "plan",
+    "agenda"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ひっこす",
+   "jp": "ひっこす",
+   "kana": "ひっこす",
+   "es": [
+    "mudarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:アパート",
+   "jp": "アパート",
+   "kana": "アパート",
+   "es": [
+    "departamento (edificio bajo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:やめる",
+   "jp": "やめる",
+   "kana": "やめる",
+   "es": [
+    "dejar (de hacer)",
+    "renunciar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:はじめる",
+   "jp": "はじめる",
+   "kana": "はじめる",
+   "es": [
+    "empezar (algo)"
+   ],
+   "pos": "v1",
+   "note": "transitivo; はじまる es intransitivo"
+  },
+  {
+   "id": "v:ゆうびんきょく",
+   "jp": "ゆうびんきょく",
+   "kana": "ゆうびんきょく",
+   "es": [
+    "correo (oficina)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぎんこう",
+   "jp": "ぎんこう",
+   "kana": "ぎんこう",
+   "es": [
+    "banco"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たてもの",
+   "jp": "たてもの",
+   "kana": "たてもの",
+   "es": [
+    "edificio (construcción)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ビル",
+   "jp": "ビル",
+   "kana": "ビル",
+   "es": [
+    "edificio (moderno)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:エレベーター",
+   "jp": "エレベーター",
+   "kana": "エレベーター",
+   "es": [
+    "ascensor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かいだん",
+   "jp": "かいだん",
+   "kana": "かいだん",
+   "es": [
+    "escalera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜かい",
+   "jp": "〜かい",
+   "kana": "かい",
+   "es": [
+    "piso (de un edificio)"
+   ],
+   "pos": "ctr",
+   "note": "いっかい, さんがい, ろっかい"
+  },
+  {
+   "id": "v:大切",
+   "jp": "大切",
+   "kana": "たいせつ",
+   "es": [
+    "importante",
+    "valioso"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:こんど",
+   "jp": "こんど",
+   "kana": "こんど",
+   "es": [
+    "la próxima vez",
+    "esta vez"
+   ],
+   "pos": "n",
+   "note": "\"esta vez\" o \"la próxima vez\", según el contexto"
+  },
+  {
+   "id": "v:そうじ",
+   "jp": "そうじ",
+   "kana": "そうじ",
+   "es": [
+    "limpieza",
+    "limpiar"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:せんたく",
+   "jp": "せんたく",
+   "kana": "せんたく",
+   "es": [
+    "lavado de ropa",
+    "lavar la ropa"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:りょうり",
+   "jp": "りょうり",
+   "kana": "りょうり",
+   "es": [
+    "cocina",
+    "cocinar",
+    "plato"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:おわり",
+   "jp": "おわり",
+   "kana": "おわり",
+   "es": [
+    "fin",
+    "final"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:切",
+   "ch": "切",
+   "es": [
+    "cortar"
+   ],
+   "on": [
+    "セツ"
+   ],
+   "kun": [
+    "き"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "七",
+     "es": "siete (un palo cruzado por una raya)"
+    },
+    {
+     "p": "刀",
+     "es": "cuchillo, espada"
+    }
+   ],
+   "mn": "A la izquierda un 七 (siete) y a la derecha el 刀, el cuchillo: de un tajo el siete queda partido en dos. Cortar: き en 切る y 切手, セツ en 大切.",
+   "words": [
+    "v:切る",
+    "v:切手",
+    "v:大切"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:tsumori",
+   "title": "〜つもり — tener la intención de",
+   "pattern": "[verbo dic.] つもりです",
+   "explain": "Con つもり contás lo que pensás hacer, lo que ya decidiste: 行く つもりです, \"pienso ir\". Se pega a la forma de diccionario, y si es \"pienso no hacer\", a la forma ない: 行かない つもりです. El error típico es usar la forma ます (行きます つもり); acá siempre va la forma simple.",
+   "contrast": "つもり es una decisión firme; たい es un deseo (\"quiero ir\"); ましょう le propone algo a otro."
+  },
+  {
+   "id": "g:mae-ni",
+   "title": "〜前に — antes de",
+   "pattern": "[verbo dic.／sust の] 前に",
+   "explain": "前に es \"antes de\". Con verbo, el verbo va en forma de diccionario, aunque la acción ya haya pasado: 来る前に、切りました, \"antes de venir, me corté el pelo\". Con un sustantivo se pone の: しごとの前に. El error típico es poner el verbo en pasado, como haríamos en español.",
+   "contrast": "前に mira hacia atrás en el tiempo y su compañero 後で mira hacia adelante: con 前に el verbo no lleva た, con 後で sí."
+  },
+  {
+   "id": "g:ato-de",
+   "title": "〜後で — después de",
+   "pattern": "[verbo た／sust の] 後で",
+   "explain": "後で es \"después de\". Con verbo va la forma た: 切った後で, \"después de cortar\"; con un sustantivo, の: しごとの後で. Es el espejo de 前に y el error típico es invertirlos: た va con 後で, forma de diccionario con 前に.",
+   "contrast": "〜てから también es \"después de\", pero marca \"primero esto y enseguida lo otro\"; 後で es más suelto, \"en algún momento después\"."
+  },
+  {
+   "id": "g:noun-modify-clause",
+   "title": "Oraciones que modifican sustantivos (\"el regalo que compré\")",
+   "pattern": "[oración simple] [sustantivo]",
+   "explain": "En japonés no hay \"que\": la descripción se pone entera delante del sustantivo, en forma simple. 先週買ったプレゼント es \"el regalo que compré la semana pasada\". Dentro de la descripción el sujeto lleva が, no は. El error típico es buscar el \"que\" o poner la descripción después del sustantivo.",
+   "contrast": "Funciona como un adjetivo largo: おいしいりんご, \"una manzana rica\"; 買ったりんご, \"la manzana que compré\". La oración entera hace de adjetivo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u38-01",
+   "jp": "びよういんでかみのけを切った後で、はがきを書きました。",
+   "es": "Después de cortarme el pelo en la peluquería, escribí la tarjeta.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "びよういん",
+     "v": "v:びよういん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "かみのけ",
+     "v": "v:かみのけ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "切った",
+     "r": "きった",
+     "v": "v:切る"
+    },
+    {
+     "t": "後で",
+     "r": "あとで",
+     "g": "g:ato-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書きました",
+     "r": "かきました",
+     "v": "v:書く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ato-de"
+   ]
+  },
+  {
+   "id": "s:u38-02",
+   "jp": "ここへ来る前に、かみのけを切りました。",
+   "es": "Antes de venir acá, me corté el pelo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "前に",
+     "r": "まえに",
+     "v": "v:前",
+     "g": "g:mae-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かみのけ",
+     "v": "v:かみのけ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "切りました",
+     "r": "きりました",
+     "v": "v:切る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mae-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ここへ",
+     "来る前に",
+     "かみのけを",
+     "切りました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u38-03",
+   "jp": "大切な日ですから、今日は会社を休みました。",
+   "es": "Como se viene un día importante, hoy me tomé el día en la empresa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "大切な",
+     "r": "たいせつな",
+     "v": "v:大切"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "休みました",
+     "r": "やすみました",
+     "v": "v:休む"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u38-04",
+   "jp": "あしたのあさ、電車でおおさかへ行くつもりです。",
+   "es": "Mañana a la mañana pienso ir a Osaka en tren.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おおさか"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori"
+   ],
+   "build": {
+    "chunks": [
+     "あしたの",
+     "あさ",
+     "電車で",
+     "おおさかへ",
+     "行くつもりです"
+    ],
+    "alts": [
+     [
+      "あしたの",
+      "あさ",
+      "おおさかへ",
+      "電車で",
+      "行くつもりです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u38-05",
+   "jp": "かばんの中に、先週買ったプレゼントがあります。",
+   "es": "En el bolso tengo el regalo que compré la semana pasada.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かばん",
+     "v": "v:かばん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "v": "v:先週"
+    },
+    {
+     "t": "買った",
+     "r": "かった",
+     "v": "v:買う",
+     "g": "g:noun-modify-clause"
+    },
+    {
+     "t": "プレゼント",
+     "v": "v:プレゼント"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noun-modify-clause"
+   ],
+   "build": {
+    "chunks": [
+     "かばんの中に",
+     "先週買った",
+     "プレゼントが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u38-06",
+   "jp": "切手を二まいと、ホットコーヒーを一つください。",
+   "es": "Deme dos estampillas y un café caliente, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "まい",
+     "v": "v:〜まい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ホット",
+     "v": "v:ホット"
+    },
+    {
+     "t": "コーヒー",
+     "v": "v:コーヒー"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u38-07",
+   "jp": "わたす前に、このはがきを読んでください。",
+   "es": "Antes de entregarla, leé esta tarjeta, por favor.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "わたす",
+     "v": "v:わたす"
+    },
+    {
+     "t": "前に",
+     "r": "まえに",
+     "v": "v:前",
+     "g": "g:mae-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読んで",
+     "r": "よんで",
+     "v": "v:読む"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mae-ni"
+   ],
+   "build": {
+    "chunks": [
+     "わたす前に",
+     "このはがきを",
+     "読んでください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u38-08",
+   "jp": "お父さんが買ったプレゼントです。",
+   "es": "Es el regalo que compró papá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お父さん",
+     "r": "おとうさん",
+     "v": "v:お父さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "買った",
+     "r": "かった",
+     "v": "v:買う",
+     "g": "g:noun-modify-clause"
+    },
+    {
+     "t": "プレゼント",
+     "v": "v:プレゼント"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noun-modify-clause"
+   ]
+  },
+  {
+   "id": "s:u38-09",
+   "jp": "ミカに会いたいです。",
+   "es": "Quiero verte, Mika.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会い",
+     "r": "あい",
+     "v": "v:会う"
+    },
+    {
+     "t": "たい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u38-10",
+   "jp": "たなかさんが書いたはがきですから、きっとだいじょうぶですよ。",
+   "es": "Como la escribió Tanaka-san, seguro está bien.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たなか"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く",
+     "g": "g:noun-modify-clause"
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noun-modify-clause"
+   ]
+  },
+  {
+   "id": "s:u38-11",
+   "jp": "これでおわりです。",
+   "es": "Eso es todo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おわり",
+     "v": "v:おわり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u38-12",
+   "jp": "こんどは電車におくれないつもりです。",
+   "es": "Esta vez no pienso llegar tarde al tren.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "こんど",
+     "v": "v:こんど"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おくれない",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori"
+   ]
+  },
+  {
+   "id": "s:u38-13",
+   "jp": "これからはざんぎょうをやめるつもりです。",
+   "es": "De ahora en más pienso dejar las horas extra.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ざんぎょう",
+     "v": "v:ざんぎょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "やめる",
+     "v": "v:やめる"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori"
+   ]
+  },
+  {
+   "id": "s:u38-14",
+   "jp": "新しいアパートにひっこした後で、りょうりをはじめるつもりです。",
+   "es": "Después de mudarme al departamento nuevo, pienso empezar a cocinar.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "アパート",
+     "v": "v:アパート"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ひっこした",
+     "v": "v:ひっこす"
+    },
+    {
+     "t": "後で",
+     "r": "あとで",
+     "g": "g:ato-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "りょうり",
+     "v": "v:りょうり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はじめる",
+     "v": "v:はじめる"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ato-de",
+    "g:tsumori"
+   ],
+   "build": {
+    "chunks": [
+     "新しいアパートに",
+     "ひっこした後で",
+     "りょうりを",
+     "はじめるつもりです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u38-15",
+   "jp": "しごとの後で、うちでせんたくをします。",
+   "es": "Después del trabajo, lavo la ropa en casa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "後で",
+     "r": "あとで",
+     "g": "g:ato-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "せんたく",
+     "v": "v:せんたく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ato-de"
+   ],
+   "build": {
+    "chunks": [
+     "しごとの後で",
+     "うちで",
+     "せんたくを",
+     "します"
+    ],
+    "alts": [
+     [
+      "うちで",
+      "しごとの後で",
+      "せんたくを",
+      "します"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u38-16",
+   "jp": "ビルの二かいにあるぎんこうに行った後で、ここに来ました。",
+   "es": "Después de ir al banco que está en el segundo piso del edificio, vine acá.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ビル",
+     "v": "v:ビル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "かい",
+     "v": "v:〜かい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある",
+     "g": "g:noun-modify-clause"
+    },
+    {
+     "t": "ぎんこう",
+     "v": "v:ぎんこう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "後で",
+     "r": "あとで",
+     "g": "g:ato-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ato-de",
+    "g:noun-modify-clause"
+   ]
+  },
+  {
+   "id": "s:u38-17",
+   "jp": "しごとの前に、かいだんのそうじをしましょう。",
+   "es": "Antes del trabajo, limpiemos la escalera.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前に",
+     "r": "まえに",
+     "v": "v:前",
+     "g": "g:mae-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かいだん",
+     "v": "v:かいだん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "そうじ",
+     "v": "v:そうじ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しましょう",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mae-ni"
+   ],
+   "build": {
+    "chunks": [
+     "しごとの前に",
+     "かいだんの",
+     "そうじを",
+     "しましょう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u38-18",
+   "jp": "ねる前に、あしたのよていをもういちど見るつもりです。",
+   "es": "Antes de dormir pienso repasar otra vez el plan de mañana.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ねる",
+     "v": "v:ねる"
+    },
+    {
+     "t": "前に",
+     "r": "まえに",
+     "v": "v:前",
+     "g": "g:mae-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もういちど",
+     "v": "v:もういちど"
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mae-ni",
+    "g:tsumori"
+   ],
+   "build": {
+    "chunks": [
+     "ねる前に",
+     "あしたの",
+     "よていを",
+     "もういちど",
+     "見るつもりです"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "El tren de la mañana",
+  "lines": [
+   {
+    "narr": "Tanaka-san entra de traje, pero sin apuro. Algo cambió: el pelo recién cortado, prolijo, y por primera vez no mira el reloj."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u38-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u38-06"
+   },
+   {
+    "narr": "Saca del bolsillo la tarjeta que llevaba en blanco desde hace meses. Ahora está escrita de punta a punta, y la sostiene con las dos manos."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u38-07"
+   },
+   {
+    "narr": "Leés la tarjeta en voz alta, despacio. Esto es lo que escribió Tanaka-san para su hija:"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u38-08"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u38-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u38-10"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u38-04"
+   },
+   {
+    "narr": "En el bolso lleva la cajita chica; adentro, la hebilla roja de la vitrina. Las dos estampillas, confiesa, son por si mañana no se anima a tocar el timbre y termina mandando la tarjeta por correo."
+   }
+  ],
+  "recap": "Tanaka-san ya tenía el regalo para Mika, pero todavía no había pedido el día, y el jefe le acababa de poner un viaje de trabajo justo el fin de semana del cumpleaños.",
+  "hook": "¿Tocará Tanaka-san el timbre, o la tarjeta va a terminar en un buzón de Osaka? Y si Mika abre la puerta, ¿qué le va a decir?",
+  "questions": [
+   {
+    "q": "¿Por qué Tanaka-san se tomó el día en la empresa?",
+    "options": [
+     "Porque está cansado",
+     "Porque es un día importante",
+     "Porque perdió el tren"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pide Tanaka-san a quien atiende el mostrador, además de las estampillas y el café?",
+    "options": [
+     "Que le corte el pelo",
+     "Que le explique el camino a Osaka",
+     "Que lea la tarjeta antes de que la entregue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué piensa hacer Tanaka-san mañana a la mañana?",
+    "options": [
+     "Ir en tren a Osaka",
+     "Hacer horas extra",
+     "Mudarse a un departamento"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

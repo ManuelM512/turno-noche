@@ -1,0 +1,1337 @@
+{
+ "id": "u37",
+ "n": 37,
+ "level": "N5",
+ "title": "La casa de té",
+ "theme": "Viajes y opiniones: 〜と思う; ので; puntos cardinales",
+ "character": "c:lucia",
+ "intro": "Lucía vuelve con un plano antiguo del barrio que consiguió en la biblioteca. Mori está en el mostrador.",
+ "vocab": [
+  {
+   "id": "v:東",
+   "jp": "東",
+   "kana": "ひがし",
+   "es": [
+    "este (punto cardinal)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:西",
+   "jp": "西",
+   "kana": "にし",
+   "es": [
+    "oeste"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:南",
+   "jp": "南",
+   "kana": "みなみ",
+   "es": [
+    "sur"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:北",
+   "jp": "北",
+   "kana": "きた",
+   "es": [
+    "norte"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:東口",
+   "jp": "東口",
+   "kana": "ひがしぐち",
+   "es": [
+    "salida este (de la estación)"
+   ],
+   "pos": "n",
+   "note": "se usa para indicar por qué lado de la estación salir o encontrarse"
+  },
+  {
+   "id": "v:西口",
+   "jp": "西口",
+   "kana": "にしぐち",
+   "es": [
+    "salida oeste"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:りょこう",
+   "jp": "りょこう",
+   "kana": "りょこう",
+   "es": [
+    "viaje"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:おもう",
+   "jp": "おもう",
+   "kana": "おもう",
+   "es": [
+    "pensar",
+    "creer"
+   ],
+   "pos": "v5",
+   "note": "con と: 〜と おもいます = \"creo que…\". Los kanji de 思う llegan más adelante"
+  },
+  {
+   "id": "v:おてら",
+   "jp": "おてら",
+   "kana": "おてら",
+   "es": [
+    "templo (budista)"
+   ],
+   "pos": "n",
+   "note": "el お es parte de la palabra; lleva お siempre"
+  },
+  {
+   "id": "v:じんじゃ",
+   "jp": "じんじゃ",
+   "kana": "じんじゃ",
+   "es": [
+    "santuario (sintoísta)"
+   ],
+   "pos": "n",
+   "note": "la entrada se reconoce por el torii; no confundir con おてら (templo budista)"
+  },
+  {
+   "id": "v:すてき",
+   "jp": "すてき",
+   "kana": "すてき",
+   "es": [
+    "precioso",
+    "encantador"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:どうして",
+   "jp": "どうして",
+   "kana": "どうして",
+   "es": [
+    "¿por qué?"
+   ],
+   "pos": "adv",
+   "note": "la forma de todos los días; sirve para preguntar el motivo"
+  },
+  {
+   "id": "v:なぜ",
+   "jp": "なぜ",
+   "kana": "なぜ",
+   "es": [
+    "¿por qué? (formal)"
+   ],
+   "pos": "adv",
+   "note": "más formal y de tono más serio que どうして; en el mostrador se oye どうして"
+  },
+  {
+   "id": "v:きっと",
+   "jp": "きっと",
+   "kana": "きっと",
+   "es": [
+    "seguro",
+    "sin duda"
+   ],
+   "pos": "adv",
+   "note": "más seguro que たぶん: \"seguro que…\""
+  },
+  {
+   "id": "v:あんない",
+   "jp": "あんない",
+   "kana": "あんない",
+   "es": [
+    "guiar",
+    "mostrar (un lugar)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:にもつ",
+   "jp": "にもつ",
+   "kana": "にもつ",
+   "es": [
+    "equipaje",
+    "paquete"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:つうやく",
+   "jp": "つうやく",
+   "kana": "つうやく",
+   "es": [
+    "interpretación",
+    "interpretar"
+   ],
+   "pos": "vs",
+   "note": "también se dice de la persona que interpreta; つうやくを する = hacer de intérprete"
+  },
+  {
+   "id": "v:はじめて",
+   "jp": "はじめて",
+   "kana": "はじめて",
+   "es": [
+    "por primera vez"
+   ],
+   "pos": "adv",
+   "note": "はじめてです = \"es la primera vez\""
+  },
+  {
+   "id": "v:また",
+   "jp": "また",
+   "kana": "また",
+   "es": [
+    "de nuevo",
+    "otra vez"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:ぜひ",
+   "jp": "ぜひ",
+   "kana": "ぜひ",
+   "es": [
+    "sin falta",
+    "de todas maneras"
+   ],
+   "pos": "adv",
+   "note": "se dice con おねがいします o con 〜たい: \"sí, por favor / me encantaría\""
+  },
+  {
+   "id": "v:ほか",
+   "jp": "ほか",
+   "kana": "ほか",
+   "es": [
+    "otro",
+    "lo demás"
+   ],
+   "pos": "n",
+   "note": "ほかの + sustantivo = \"otro/a …\""
+  },
+  {
+   "id": "v:たいしかん",
+   "jp": "たいしかん",
+   "kana": "たいしかん",
+   "es": [
+    "embajada"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:東",
+   "ch": "東",
+   "es": [
+    "este"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "ひがし"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "東",
+     "es": "un sol (日) metido en medio de un árbol (木)"
+    }
+   ],
+   "mn": "El sol (日) asoma enredado entre las ramas de un árbol (木): así se ve el amanecer, por el este. En 東口 se lee ひがし.",
+   "words": [
+    "v:東",
+    "v:東口"
+   ],
+   "confuse": [
+    "j:車"
+   ]
+  },
+  {
+   "id": "j:西",
+   "ch": "西",
+   "es": [
+    "oeste"
+   ],
+   "on": [
+    "セイ",
+    "サイ"
+   ],
+   "kun": [
+    "にし"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "西",
+     "es": "un pájaro que vuelve a su nido (la cesta) cuando cae el sol"
+    }
+   ],
+   "mn": "Al caer el sol, el pájaro vuelve a su cesta-nido: la tarde se va por el oeste. Es el opuesto de 東, donde el sol sale.",
+   "words": [
+    "v:西",
+    "v:西口"
+   ],
+   "confuse": [
+    "j:四"
+   ]
+  },
+  {
+   "id": "j:南",
+   "ch": "南",
+   "es": [
+    "sur"
+   ],
+   "on": [
+    "ナン"
+   ],
+   "kun": [
+    "みなみ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "南",
+     "es": "una casita con la puerta abierta al lado del sol, con una cruz (十) en el techo"
+    }
+   ],
+   "mn": "Una casita con una cruz (十) arriba y la puerta abierta hacia donde pega más el sol: en Japón, el lado cálido, el sur (みなみ).",
+   "words": [
+    "v:南"
+   ]
+  },
+  {
+   "id": "j:北",
+   "ch": "北",
+   "es": [
+    "norte"
+   ],
+   "on": [
+    "ホク"
+   ],
+   "kun": [
+    "きた"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "丬",
+     "es": "persona de espaldas (izquierda)"
+    },
+    {
+     "p": "匕",
+     "es": "persona de espaldas (derecha)"
+    }
+   ],
+   "mn": "Dos personas sentadas espalda con espalda, dándole la espalda al viento frío que en Japón baja del norte: きた.",
+   "words": [
+    "v:北"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:to-omou",
+   "title": "〜と思う — opinar, creer",
+   "pattern": "[forma simple] と おもいます",
+   "explain": "Con 〜と おもいます decís lo que pensás o creés, en tono suave y educado: \"creo que…\". Lo que va antes de と está en forma simple: ここだ, ある, 来ない, 古い, 行きたい. Un error típico es negar el verbo de pensar: para \"no creo que llueva\" no se dice おもいません, sino 雨は ふらないと おもいます, o sea que lo que se niega es lo pensado.",
+   "contrast": "Con だ y adjetivos な se pone だ antes de と (ここだと おもいます); con adjetivos い no se agrega だ (古いと おもいます)."
+  },
+  {
+   "id": "g:node",
+   "title": "ので — porque (más suave y cortés que から)",
+   "pattern": "[razón] ので、[resultado]",
+   "explain": "ので da el motivo con delicadeza: suena más amable que から, por eso conviene con clientes y gente mayor. Antes de ので va la forma simple, pero con sustantivos y adjetivos な se usa な: 川の 北なので, はじめてなので. El error típico es poner だ (北だので no existe): ese lugar lo ocupa な.",
+   "contrast": "から también da la razón pero suena más directo, y es el que se usa para pedidos o decisiones fuertes. ので explica una situación y deja que el otro saque la conclusión."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u37-01",
+   "jp": "またぜひ来たいとおもいます。",
+   "es": "Creo que quiero volver otra vez, sin falta.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "ぜひ",
+     "v": "v:ぜひ"
+    },
+    {
+     "t": "来たい",
+     "r": "きたい",
+     "v": "v:来る"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-omou"
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-omou"
+   ]
+  },
+  {
+   "id": "s:u37-02",
+   "jp": "古いちずがあるので、見てください。",
+   "es": "Tengo un mapa viejo, así que mírelo, por favor.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "ちず",
+     "v": "v:ちず"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "ので",
+     "p": true,
+     "g": "g:node"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:node"
+   ],
+   "build": {
+    "chunks": [
+     "古いちずが",
+     "あるので",
+     "見てください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u37-03",
+   "jp": "にもつがおもいので、ここにおいてください。",
+   "es": "Como el equipaje pesa, déjelo acá, por favor.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "にもつ",
+     "v": "v:にもつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "ので",
+     "p": true,
+     "g": "g:node"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おいて",
+     "v": "v:おく"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:node"
+   ]
+  },
+  {
+   "id": "s:u37-04",
+   "jp": "川の北におちゃの店がありました。",
+   "es": "Al norte del río había una casa de té.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "北",
+     "r": "きた",
+     "v": "v:北"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありました",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "川の北に",
+     "おちゃの店が",
+     "ありました"
+    ],
+    "alts": [
+     [
+      "おちゃの店が",
+      "川の北に",
+      "ありました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u37-05",
+   "jp": "ちょうどここだとおもいます。",
+   "es": "Creo que es justo acá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-omou"
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-omou"
+   ]
+  },
+  {
+   "id": "s:u37-06",
+   "jp": "なぜここだとおもいますか。",
+   "es": "¿Por qué creés que es acá?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "なぜ",
+     "v": "v:なぜ"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-omou"
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-omou"
+   ]
+  },
+  {
+   "id": "s:u37-07",
+   "jp": "川の北なので、きっとここです。",
+   "es": "Como está al norte del río, seguro que es acá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "北",
+     "r": "きた",
+     "v": "v:北"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true,
+     "g": "g:node"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:node"
+   ],
+   "build": {
+    "chunks": [
+     "川の北なので",
+     "きっと",
+     "ここです"
+    ],
+    "alts": [
+     [
+      "きっと",
+      "川の北なので",
+      "ここです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u37-08",
+   "jp": "えっ、おなじしゃしんですね。",
+   "es": "¡Eh, es la misma foto!",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "えっ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-09",
+   "jp": "この店はハナさんのおちゃの店でした。",
+   "es": "Esta tienda era la casa de té de Hana.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-10",
+   "jp": "どうしておなじしゃしんがあるんですか。",
+   "es": "¿Por qué tiene la misma foto?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "どうして",
+     "v": "v:どうして"
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-11",
+   "jp": "長い話なので、あした話しましょう。",
+   "es": "Es una historia larga, así que hablemos mañana.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true,
+     "g": "g:node"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "話しましょう",
+     "r": "はなしましょう",
+     "v": "v:話す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:node"
+   ]
+  },
+  {
+   "id": "s:u37-12",
+   "jp": "日本のりょこうははじめてなので、どこもすてきです。",
+   "es": "Es mi primer viaje a Japón, así que todo me parece precioso.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "りょこう",
+     "v": "v:りょこう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true,
+     "g": "g:node"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "すてき",
+     "v": "v:すてき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:node"
+   ],
+   "build": {
+    "chunks": [
+     "日本の",
+     "りょこうは",
+     "はじめてなので",
+     "どこも",
+     "すてきです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u37-13",
+   "jp": "ほかのしゃしんもありますよ。",
+   "es": "También tengo otras fotos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-14",
+   "jp": "つうやく、ありがとうございます。",
+   "es": "Gracias por interpretar.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-15",
+   "jp": "あした、東口で会って、おてらとじんじゃをあんないしましょうか。",
+   "es": "Mañana nos vemos en la salida este y le muestro el templo y el santuario, ¿le parece?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "東口",
+     "r": "ひがしぐち",
+     "v": "v:東口"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "会って",
+     "r": "あって",
+     "v": "v:会う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おてら",
+     "v": "v:おてら"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "じんじゃ",
+     "v": "v:じんじゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あんない",
+     "v": "v:あんない"
+    },
+    {
+     "t": "しましょう",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あした",
+     "東口で会って",
+     "おてらと",
+     "じんじゃを",
+     "あんないしましょうか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u37-16",
+   "jp": "ぜひおねがいします。",
+   "es": "Sí, por favor, sin falta.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ぜひ",
+     "v": "v:ぜひ"
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u37-17",
+   "jp": "じんじゃは駅の東に、たいしかんは西にあるとおもいます。",
+   "es": "Creo que el santuario está al este de la estación y la embajada, al oeste.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "じんじゃ",
+     "v": "v:じんじゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "東",
+     "r": "ひがし",
+     "v": "v:東"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たいしかん",
+     "v": "v:たいしかん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "西",
+     "r": "にし",
+     "v": "v:西"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:to-omou"
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-omou"
+   ],
+   "build": {
+    "chunks": [
+     "じんじゃは",
+     "駅の東に",
+     "たいしかんは",
+     "西に",
+     "あると",
+     "おもいます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u37-18",
+   "jp": "西口を出て、南へ行ってください。",
+   "es": "Salga por la salida oeste y siga hacia el sur.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "西口",
+     "r": "にしぐち",
+     "v": "v:西口"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "南",
+     "r": "みなみ",
+     "v": "v:南"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "西口を出て",
+     "南へ",
+     "行ってください"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La casa de té",
+  "lines": [
+   {
+    "narr": "Lucía vuelve con un plano antiguo del barrio, sacado de la biblioteca. En el plano, a la orilla norte del río, hay dibujada una casa de té. Vos hacés de intérprete entre ella y Mori."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u37-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u37-05"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u37-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u37-07"
+   },
+   {
+    "narr": "Mori se queda callado, mira la foto de Lucía y va hasta la puerta de la trastienda. Vuelve con la foto que estaba pegada ahí, la que viste la noche de tu primer cierre de caja: la misma casa de té, la misma mujer joven en la puerta."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u37-08"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u37-09"
+   },
+   {
+    "narr": "Lucía se tapa la boca. Su bisabuela se llamaba Hana."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u37-10"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u37-11"
+   }
+  ],
+  "recap": "Lucía comparó la foto con la calle: el río y el árbol grande siguen igual; lo único que cambió es la casa de té, que hoy es un konbini.",
+  "hook": "¿Qué relación tenía Mori con Hana, y por qué guardó su cuaderno todos estos años?",
+  "questions": [
+   {
+    "q": "¿Por qué dice el jugador que la casa de té estaba justo en ヨルマート?",
+    "options": [
+     "Porque ahí queda al norte del río",
+     "Porque Mori se lo dijo antes",
+     "Porque el cartel todavía existe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿De quién era la casa de té de la foto?",
+    "options": [
+     "De Mori",
+     "De Hana",
+     "De Lucía"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuándo va a contar Mori la historia larga?",
+    "options": [
+     "Ahora mismo",
+     "Mañana",
+     "Nunca"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,1627 @@
+{
+ "id": "u57",
+ "n": 57,
+ "level": "N4",
+ "title": "La valija hecha",
+ "theme": "Cómo quedan las cosas: pares transitivo/intransitivo, 〜てある, 〜まま",
+ "character": "c:sato",
+ "intro": "Mediados de noviembre: faltan tres días para el vuelo. Satō-san llega con una lista escrita en letra grande y la tacha línea por línea delante tuyo.",
+ "vocab": [
+  {
+   "id": "v:集める",
+   "jp": "集める",
+   "kana": "あつめる",
+   "es": [
+    "juntar (reunir)"
+   ],
+   "pos": "v1",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:集まる",
+   "jp": "集まる",
+   "kana": "あつまる",
+   "es": [
+    "juntarse (reunirse)"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:出す",
+   "jp": "出す",
+   "kana": "だす",
+   "es": [
+    "sacar",
+    "mandar (una carta)"
+   ],
+   "pos": "v5",
+   "note": "transitivo de 出る"
+  },
+  {
+   "id": "v:お手洗い",
+   "jp": "お手洗い",
+   "kana": "おてあらい",
+   "es": [
+    "baño (cortés)"
+   ],
+   "pos": "n",
+   "note": "más cortés que トイレ"
+  },
+  {
+   "id": "v:洋服",
+   "jp": "洋服",
+   "kana": "ようふく",
+   "es": [
+    "ropa (occidental)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:下着",
+   "jp": "下着",
+   "kana": "したぎ",
+   "es": [
+    "ropa interior"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:着物",
+   "jp": "着物",
+   "kana": "きもの",
+   "es": [
+    "kimono"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:手ぶくろ",
+   "jp": "手ぶくろ",
+   "kana": "てぶくろ",
+   "es": [
+    "guantes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:くつ下",
+   "jp": "くつ下",
+   "kana": "くつした",
+   "es": [
+    "medias"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:首",
+   "jp": "首",
+   "kana": "くび",
+   "es": [
+    "cuello"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:目薬",
+   "jp": "目薬",
+   "kana": "めぐすり",
+   "es": [
+    "gotas para los ojos"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:薬屋",
+   "jp": "薬屋",
+   "kana": "くすりや",
+   "es": [
+    "farmacia"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しまう",
+   "jp": "しまう",
+   "kana": "しまう",
+   "es": [
+    "guardar"
+   ],
+   "pos": "v5",
+   "note": "guardar en su lugar; no es el しまう de 〜てしまう"
+  },
+  {
+   "id": "v:つつむ",
+   "jp": "つつむ",
+   "kana": "つつむ",
+   "es": [
+    "envolver"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:つめる",
+   "jp": "つめる",
+   "kana": "つめる",
+   "es": [
+    "meter apretado (empacar)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かたづける",
+   "jp": "かたづける",
+   "kana": "かたづける",
+   "es": [
+    "ordenar (guardar en su lugar)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:おちる",
+   "jp": "おちる",
+   "kana": "おちる",
+   "es": [
+    "caerse (desde arriba)"
+   ],
+   "pos": "v1",
+   "note": "intransitivo; también \"reprobar\""
+  },
+  {
+   "id": "v:おとす",
+   "jp": "おとす",
+   "kana": "おとす",
+   "es": [
+    "dejar caer",
+    "perder (algo)"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:つく",
+   "jp": "つく",
+   "kana": "つく",
+   "es": [
+    "prenderse",
+    "pegarse"
+   ],
+   "pos": "v5",
+   "note": "intransitivo de つける"
+  },
+  {
+   "id": "v:きえる",
+   "jp": "きえる",
+   "kana": "きえる",
+   "es": [
+    "apagarse",
+    "borrarse"
+   ],
+   "pos": "v1",
+   "note": "intransitivo de けす"
+  },
+  {
+   "id": "v:しまる",
+   "jp": "しまる",
+   "kana": "しまる",
+   "es": [
+    "cerrarse"
+   ],
+   "pos": "v5",
+   "note": "intransitivo de しめる"
+  },
+  {
+   "id": "v:かわく",
+   "jp": "かわく",
+   "kana": "かわく",
+   "es": [
+    "secarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:われる",
+   "jp": "われる",
+   "kana": "われる",
+   "es": [
+    "romperse (vidrio, platos)"
+   ],
+   "pos": "v1",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:わる",
+   "jp": "わる",
+   "kana": "わる",
+   "es": [
+    "romper (vidrio)",
+    "partir"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:よごれる",
+   "jp": "よごれる",
+   "kana": "よごれる",
+   "es": [
+    "ensuciarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:うえる",
+   "jp": "うえる",
+   "kana": "うえる",
+   "es": [
+    "plantar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かぶる",
+   "jp": "かぶる",
+   "kana": "かぶる",
+   "es": [
+    "ponerse (sombrero, gorro)"
+   ],
+   "pos": "v5",
+   "note": "sombrero, gorro, gorra"
+  },
+  {
+   "id": "v:かがみ",
+   "jp": "かがみ",
+   "kana": "かがみ",
+   "es": [
+    "espejo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:タオル",
+   "jp": "タオル",
+   "kana": "タオル",
+   "es": [
+    "toalla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:かくにん",
+   "jp": "かくにん",
+   "kana": "かくにん",
+   "es": [
+    "verificar (chequear)"
+   ],
+   "pos": "vs",
+   "note": "かくにんする"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:集",
+   "ch": "集",
+   "es": [
+    "juntar",
+    "reunirse"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [
+    "あつ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "隹",
+     "es": "un pajarito"
+    },
+    {
+     "p": "木",
+     "es": "un árbol"
+    }
+   ],
+   "mn": "Muchos pajaritos (隹) se juntan sobre un árbol (木): juntarse, reunir. En 集める y 集まる se lee あつ.",
+   "words": [
+    "v:集める",
+    "v:集まる"
+   ]
+  },
+  {
+   "id": "j:洗",
+   "ch": "洗",
+   "es": [
+    "lavar"
+   ],
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "あら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "先",
+     "es": "primero, lo de antes"
+    }
+   ],
+   "mn": "Agua (氵) y lo primero (先) que hacés antes de tocar nada: lavarte. En お手洗い (el lugar donde te lavás las manos) se lee あら.",
+   "words": [
+    "v:お手洗い"
+   ]
+  },
+  {
+   "id": "j:服",
+   "ch": "服",
+   "es": [
+    "ropa"
+   ],
+   "on": [
+    "フク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "服",
+     "es": "a la izquierda la luna (月) como una tela; a la derecha una mano que acomoda la prenda"
+    }
+   ],
+   "mn": "A la izquierda una tela (月) y a la derecha una mano que la acomoda sobre el cuerpo: la ropa que te ponés. En 洋服 se lee フク.",
+   "words": [
+    "v:洋服"
+   ]
+  },
+  {
+   "id": "j:洋",
+   "ch": "洋",
+   "es": [
+    "océano",
+    "occidental"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "羊",
+     "es": "oveja"
+    }
+   ],
+   "mn": "Agua (氵) con olas como la lana de las ovejas (羊): el mar abierto, el océano. Lo que viene de más allá del mar es occidental: por eso 洋服 es la ropa de estilo occidental. Se lee ヨウ.",
+   "words": [
+    "v:洋服"
+   ]
+  },
+  {
+   "id": "j:薬",
+   "ch": "薬",
+   "es": [
+    "remedio"
+   ],
+   "on": [
+    "ヤク"
+   ],
+   "kun": [
+    "くすり"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "pasto, hierbas"
+    },
+    {
+     "p": "楽",
+     "es": "alivio, comodidad"
+    }
+   ],
+   "mn": "Hierbas (艹) que te devuelven la comodidad (楽): el remedio. En 薬屋 se lee くすり y en 目薬 ぐすり (con sonido sonoro).",
+   "words": [
+    "v:目薬",
+    "v:薬屋"
+   ],
+   "confuse": [
+    "j:楽"
+   ]
+  },
+  {
+   "id": "j:首",
+   "ch": "首",
+   "es": [
+    "cuello"
+   ],
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "くび"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "䒑",
+     "es": "mechones de pelo"
+    },
+    {
+     "p": "自",
+     "es": "la cara, con su nariz"
+    }
+   ],
+   "mn": "Arriba los pelos (䒑), abajo la cara con su nariz (自): lo que sostiene la cabeza es el cuello. Se lee くび.",
+   "words": [
+    "v:首"
+   ],
+   "confuse": [
+    "j:自"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:transitive-intransitive",
+   "title": "Pares de verbos: quién lo hace (を) y qué pasa (が)",
+   "pattern": "[persona] が [cosa] を [transitivo]／[cosa] が [intransitivo]",
+   "explain": "Muchos verbos vienen de a pares: uno dice que alguien hace algo (lleva を) y el otro dice que algo pasa o queda así (lleva が). でんきを つける es \"prender la luz\" (alguien la prende) y でんきが つく es \"la luz se prende\", lo que ves. Preguntate si hay alguien detrás de la acción: si lo hay, transitivo con を; si solo contás lo que pasó, intransitivo con が. El error típico es usar を con el verbo equivocado (目薬を おちる), porque en español \"cerrar\" y \"cerrarse\" se parecen mucho y no avisan cuál es cuál.",
+   "contrast": "Con el intransitivo, 〜ています solo describe cómo está algo ahora: まどが しまって います. En cambio 〜て あります (el punto de abajo) agrega que alguien lo dejó así a propósito."
+  },
+  {
+   "id": "g:te-aru",
+   "title": "〜てある — está hecho (alguien lo dejó así a propósito)",
+   "pattern": "[cosa] が [transitivo て] あります",
+   "explain": "〜て あります dice que algo está en cierto estado porque alguien lo hizo a propósito, casi siempre para prepararse: ようふくが つめて あります, \"la ropa está empacada\". Se arma con un verbo transitivo en forma て más あります, y la cosa va con が (o con は si es el tema): ガスは 止めて あります. Lo que importa es el resultado que ves; quién lo hizo se sobreentiende. El error típico es usarlo con un verbo intransitivo: con まどが しまる se dice しまって います, nunca しまって あります.",
+   "contrast": "〜ておく (u45) es la acción de dejar algo preparado: かぎを 出して おきます. 〜て あります es lo que ves después: かぎが 出して あります."
+  },
+  {
+   "id": "g:mama",
+   "title": "〜まま — tal como está, sin cambiar",
+   "pattern": "[verbo た／ない／sust の／adj] まま",
+   "explain": "〜まま dice que algo sigue igual que antes mientras pasa otra cosa: でんきを つけた まま ねました, \"me dormí con la luz prendida\". Se une a un verbo en た o en ない, a un sustantivo con の (くつの まま) o a un adjetivo (古い まま). Casi siempre deja entrever que así no era lo ideal, o que se dejó \"tal cual\". El error típico es meter el verbo en 〜ている: lo natural es la forma た (ついた まま).",
+   "contrast": "でんきを つけて ねました cuenta dos hechos en orden; でんきを つけた まま ねました pone el foco en que la luz siguió prendida toda la noche."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u57-01",
+   "jp": "電気がきえているかどうか、かくにんしました。",
+   "es": "Verifiqué si la luz está apagada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "きえて",
+     "v": "v:きえる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かくにん",
+     "v": "v:かくにん"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-02",
+   "jp": "洋服はもうスーツケースにつめてあります。",
+   "es": "La ropa ya está empacada en la valija.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "洋服",
+     "r": "ようふく",
+     "v": "v:洋服"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "スーツケース",
+     "v": "v:スーツケース"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "つめて",
+     "v": "v:つめる"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:te-aru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-aru"
+   ],
+   "build": {
+    "chunks": [
+     "洋服は",
+     "もう",
+     "スーツケースに",
+     "つめてあります"
+    ],
+    "alts": [
+     [
+      "もう",
+      "洋服は",
+      "スーツケースに",
+      "つめてあります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u57-03",
+   "jp": "下着もくつ下も手ぶくろも、かわいたのでかたづけました。",
+   "es": "Como la ropa interior, las medias y los guantes ya se secaron, los guardé.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "下着",
+     "r": "したぎ",
+     "v": "v:下着"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "くつ下",
+     "r": "くつした",
+     "v": "v:くつ下"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "手ぶくろ",
+     "r": "てぶくろ",
+     "v": "v:手ぶくろ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かわいた",
+     "v": "v:かわく",
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "かたづけました",
+     "v": "v:かたづける"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-04",
+   "jp": "着物がよごれないように、ふくろに入れてあります。",
+   "es": "Dejé el kimono en una bolsa para que no se ensucie.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "着物",
+     "r": "きもの",
+     "v": "v:着物"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "よごれない",
+     "v": "v:よごれる"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入れて",
+     "r": "いれて",
+     "v": "v:入れる"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:te-aru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-aru"
+   ]
+  },
+  {
+   "id": "s:u57-05",
+   "jp": "かがみはわれやすいですから、タオルでつつんであります。",
+   "es": "El espejo se rompe con facilidad, así que lo dejé envuelto en una toalla.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "かがみ",
+     "v": "v:かがみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "われ",
+     "v": "v:われる"
+    },
+    {
+     "t": "やすい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオル",
+     "v": "v:タオル"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つつんで",
+     "v": "v:つつむ"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:te-aru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-aru"
+   ],
+   "build": {
+    "chunks": [
+     "かがみは",
+     "われやすいですから",
+     "タオルで",
+     "つつんであります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u57-06",
+   "jp": "パスポートはかばんにしまってあります。",
+   "es": "El pasaporte está guardado en el bolso.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "パスポート",
+     "v": "v:パスポート"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "かばん",
+     "v": "v:かばん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しまって",
+     "v": "v:しまう"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:te-aru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-aru"
+   ],
+   "build": {
+    "chunks": [
+     "パスポートは",
+     "かばんに",
+     "しまってあります"
+    ],
+    "alts": [
+     [
+      "かばんに",
+      "パスポートは",
+      "しまってあります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u57-07",
+   "jp": "ガスは止めてありますし、まどもしまっています。",
+   "es": "El gas lo dejé cerrado, y la ventana también está cerrada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ガス",
+     "v": "v:ガス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "止めて",
+     "r": "とめて",
+     "v": "v:止める"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある",
+     "g": "g:te-aru"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "しまって",
+     "v": "v:しまる",
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-aru",
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-08",
+   "jp": "目薬がおちましたよ。",
+   "es": "Se le cayeron las gotas para los ojos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "目薬",
+     "r": "めぐすり",
+     "v": "v:目薬"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "おちました",
+     "v": "v:おちる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-09",
+   "jp": "薬屋で買った目薬をおとしてしまいました。",
+   "es": "Se me cayeron las gotas para los ojos que compré en la farmacia.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "薬屋",
+     "r": "くすりや",
+     "v": "v:薬屋"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "買った",
+     "r": "かった",
+     "v": "v:買う"
+    },
+    {
+     "t": "目薬",
+     "r": "めぐすり",
+     "v": "v:目薬"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "おとして",
+     "v": "v:おとす"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-10",
+   "jp": "きのうは電気がついたまま、まども開いたまま、ねてしまいました。",
+   "es": "Ayer me dormí con la luz prendida y la ventana abierta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "ついた",
+     "v": "v:つく"
+    },
+    {
+     "t": "まま",
+     "g": "g:mama"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "開いた",
+     "r": "あいた",
+     "v": "v:開く",
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "まま",
+     "g": "g:mama"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねて",
+     "v": "v:ねる"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive",
+    "g:mama"
+   ]
+  },
+  {
+   "id": "s:u57-11",
+   "jp": "あしたのよる、ともだちがうちに集まります。",
+   "es": "Mañana a la noche se juntan mis amigos en casa.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "集まります",
+     "r": "あつまります",
+     "v": "v:集まる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ]
+  },
+  {
+   "id": "s:u57-12",
+   "jp": "ひこうきはさむいですから、ぼうしをかぶったまま、ねます。",
+   "es": "Como en el avión hace frío, voy a dormir con el sombrero puesto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "さむい",
+     "v": "v:さむい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼうし",
+     "v": "v:ぼうし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かぶった",
+     "v": "v:かぶる"
+    },
+    {
+     "t": "まま",
+     "g": "g:mama"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねます",
+     "v": "v:ねる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mama"
+   ],
+   "build": {
+    "chunks": [
+     "ひこうきはさむいですから",
+     "ぼうしを",
+     "かぶったまま",
+     "ねます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u57-13",
+   "jp": "お手洗いの電気がついたままでしたよ。",
+   "es": "Se quedó prendida la luz del baño.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お手洗い",
+     "r": "おてあらい",
+     "v": "v:お手洗い"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "ついた",
+     "v": "v:つく"
+    },
+    {
+     "t": "まま",
+     "g": "g:mama"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive",
+    "g:mama"
+   ]
+  },
+  {
+   "id": "s:u57-14",
+   "jp": "はるにうえた花に、ケンくんが水をやってくれます。",
+   "es": "Las flores que planté en primavera, Ken me las va a regar.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "はる",
+     "v": "v:はる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "うえた",
+     "v": "v:うえる"
+    },
+    {
+     "t": "花",
+     "r": "はな",
+     "v": "v:花"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケンくん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "やって",
+     "v": "v:やる"
+    },
+    {
+     "t": "くれます",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "はるにうえた花に",
+     "ケンくんが",
+     "水を",
+     "やってくれます"
+    ],
+    "alts": [
+     [
+      "ケンくんが",
+      "はるにうえた花に",
+      "水を",
+      "やってくれます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u57-15",
+   "jp": "うちのかぎを出しますから、ケンくんにわたしてください。",
+   "es": "Voy a sacar la llave de casa; dásela a Ken, por favor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かぎ",
+     "v": "v:かぎ"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "出します",
+     "r": "だします",
+     "v": "v:出す"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケンくん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "わたして",
+     "v": "v:わたす"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ],
+   "build": {
+    "chunks": [
+     "うちのかぎを",
+     "出しますから",
+     "ケンくんに",
+     "わたしてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u57-16",
+   "jp": "ハルトのしゃしんをぜんぶ集めました。",
+   "es": "Reuní todas las fotos de Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true,
+     "g": "g:transitive-intransitive"
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "集めました",
+     "r": "あつめました",
+     "v": "v:集める"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:transitive-intransitive"
+   ],
+   "build": {
+    "chunks": [
+     "ハルトのしゃしんを",
+     "ぜんぶ",
+     "集めました"
+    ],
+    "alts": [
+     [
+      "ぜんぶ",
+      "ハルトのしゃしんを",
+      "集めました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u57-17",
+   "jp": "それはまたこんど話しますね。",
+   "es": "Eso te lo cuento la próxima vez, ¿sí?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "こんど",
+     "v": "v:こんど"
+    },
+    {
+     "t": "話します",
+     "r": "はなします",
+     "v": "v:話す"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u57-18",
+   "jp": "首がいたくならないように、タオルをもって行ったほうがいいですよ。",
+   "es": "Para que no le duela el cuello, le conviene llevarse una toalla.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "首",
+     "r": "くび",
+     "v": "v:首"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いたく",
+     "v": "v:いたい"
+    },
+    {
+     "t": "ならない",
+     "v": "v:なる"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオル",
+     "v": "v:タオル"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "La valija hecha",
+  "lines": [
+   {
+    "narr": "Faltan tres días para el vuelo. Satō-san llega arrastrando la valija y con una lista en letra grande; la va tachando renglón por renglón, y deja la valija abierta junto al mostrador."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-10"
+   },
+   {
+    "narr": "Se le notan las ojeras de quien pasó la noche pensando en el avión. Busca algo en el bolso y, de golpe, se le cae algo al piso."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u57-08"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-09"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-14"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-15"
+   },
+   {
+    "narr": "Entre la ropa doblada asoma el cuaderno chiquito de español, con la línea larga todavía tachada. Más abajo, en el fondo de la valija, hay algo envuelto en un paño. Ella lo tapa con la mano y te mira, sonriendo. Le preguntás qué es."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u57-17"
+   }
+  ],
+  "recap": "Satō-san aprendía una frase en español por noche para hablar con Sofía y caminaba hasta el río cada mañana para aguantar el viaje; anotaba y tachaba una frase que no se animaba a pedirte.",
+  "hook": "Satō-san tapó con la mano algo envuelto en un paño y prometió contártelo «la próxima vez», que va a ser a la vuelta de México. ¿Qué lleva escondido en el fondo de la valija?",
+  "questions": [
+   {
+    "q": "¿Por qué Satō-san envolvió el espejo en una toalla?",
+    "options": [
+     "Porque se rompe con facilidad",
+     "Porque es un regalo para Haruto",
+     "Porque estaba sucio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pasó ayer a Satō-san?",
+    "options": [
+     "Se quedó sin luz",
+     "Se durmió con la luz prendida y la ventana abierta",
+     "No pudo volver a su casa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué te pide Satō-san?",
+    "options": [
+     "Que le des su llave a Ken",
+     "Que riegues vos las flores",
+     "Que guardes su valija en la tienda"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

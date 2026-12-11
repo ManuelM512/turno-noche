@@ -1,0 +1,1332 @@
+{
+  "id": "u33",
+  "n": 33,
+  "level": "N5",
+  "title": "Una turista con una foto vieja",
+  "theme": "Direcciones; países; 〜んです; なにか／なにも",
+  "character": "c:lucia",
+  "intro": "A las dos de la mañana entra una mujer con mochila, mapa en el celular sin batería y una foto en blanco y negro. Pregunta en un japonés de manual: \"すみません、えきは どこですか\". Es argentina.",
+  "vocab": [
+    {
+      "id": "v:右",
+      "jp": "右",
+      "kana": "みぎ",
+      "es": [
+        "derecha"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:左",
+      "jp": "左",
+      "kana": "ひだり",
+      "es": [
+        "izquierda"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:国",
+      "jp": "国",
+      "kana": "くに",
+      "es": [
+        "país"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:外国",
+      "jp": "外国",
+      "kana": "がいこく",
+      "es": [
+        "el exterior",
+        "país extranjero"
+      ],
+      "pos": "n",
+      "note": "país extranjero visto desde Japón; 外国人 es la persona"
+    },
+    {
+      "id": "v:外国人",
+      "jp": "外国人",
+      "kana": "がいこくじん",
+      "es": [
+        "extranjero",
+        "extranjera"
+      ],
+      "pos": "n",
+      "note": "es la palabra neutra para \"extranjero\"; hablando con la persona, suele decirse 〜から来た人 o su nacionalidad"
+    },
+    {
+      "id": "v:まっすぐ",
+      "jp": "まっすぐ",
+      "kana": "まっすぐ",
+      "es": [
+        "derecho",
+        "recto"
+      ],
+      "pos": "adv"
+    },
+    {
+      "id": "v:まがる",
+      "jp": "まがる",
+      "kana": "まがる",
+      "es": [
+        "doblar (una esquina)"
+      ],
+      "pos": "v5",
+      "note": "かどを まがる"
+    },
+    {
+      "id": "v:わたる",
+      "jp": "わたる",
+      "kana": "わたる",
+      "es": [
+        "cruzar"
+      ],
+      "pos": "v5",
+      "note": "みちを わたる"
+    },
+    {
+      "id": "v:かど",
+      "jp": "かど",
+      "kana": "かど",
+      "es": [
+        "esquina"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:しんごう",
+      "jp": "しんごう",
+      "kana": "しんごう",
+      "es": [
+        "semáforo"
+      ],
+      "pos": "n",
+      "note": "semáforo"
+    },
+    {
+      "id": "v:こうばん",
+      "jp": "こうばん",
+      "kana": "こうばん",
+      "es": [
+        "puesto de policía"
+      ],
+      "pos": "n",
+      "note": "puesto de policía de barrio; la gente va a preguntar direcciones"
+    },
+    {
+      "id": "v:まよう",
+      "jp": "まよう",
+      "kana": "まよう",
+      "es": [
+        "perderse"
+      ],
+      "pos": "v5",
+      "note": "みちに まよう"
+    },
+    {
+      "id": "v:〜目",
+      "jp": "〜目",
+      "kana": "め",
+      "es": [
+        "(ordinal) …º"
+      ],
+      "pos": "ctr",
+      "note": "二つ目の かど = la segunda esquina"
+    },
+    {
+      "id": "v:スペイン",
+      "jp": "スペイン",
+      "kana": "スペイン",
+      "es": [
+        "España"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:アメリカ",
+      "jp": "アメリカ",
+      "kana": "アメリカ",
+      "es": [
+        "Estados Unidos"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:パスポート",
+      "jp": "パスポート",
+      "kana": "パスポート",
+      "es": [
+        "pasaporte"
+      ],
+      "pos": "n",
+      "note": "se dice パスポート, con ス y ー largo"
+    },
+    {
+      "id": "v:ホテル",
+      "jp": "ホテル",
+      "kana": "ホテル",
+      "es": [
+        "hotel"
+      ],
+      "pos": "n"
+    },
+    {
+      "id": "v:むこう",
+      "jp": "むこう",
+      "kana": "むこう",
+      "es": [
+        "del otro lado",
+        "allá enfrente"
+      ],
+      "pos": "n",
+      "note": "el otro lado de la calle, o más allá"
+    },
+    {
+      "id": "v:そちら",
+      "jp": "そちら",
+      "kana": "そちら",
+      "es": [
+        "ese lado",
+        "ahí (cortés)"
+      ],
+      "pos": "pn",
+      "note": "lado de quien escucha; también cortés para \"ahí\""
+    },
+    {
+      "id": "v:あちら",
+      "jp": "あちら",
+      "kana": "あちら",
+      "es": [
+        "aquel lado",
+        "allá (cortés)"
+      ],
+      "pos": "pn",
+      "note": "versión cortés de あそこ"
+    },
+    {
+      "id": "v:どちら",
+      "jp": "どちら",
+      "kana": "どちら",
+      "es": [
+        "¿dónde? (cortés)",
+        "¿cuál de los dos?"
+      ],
+      "pos": "pn",
+      "note": "versión cortés de どこ; también \"¿cuál de los dos?\""
+    }
+  ],
+  "kanji": [
+    {
+      "id": "j:右",
+      "ch": "右",
+      "es": [
+        "derecha"
+      ],
+      "on": [
+        "ウ",
+        "ユウ"
+      ],
+      "kun": [
+        "みぎ"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "𠂇",
+          "es": "una mano"
+        },
+        {
+          "p": "口",
+          "es": "boca"
+        }
+      ],
+      "mn": "Una mano (𠂇) arriba y una boca (口) abajo: la mano con la que comés es la derecha, y 右 es \"derecha\" (みぎ).",
+      "words": [
+        "v:右"
+      ],
+      "confuse": [
+        "j:石",
+        "j:左"
+      ]
+    },
+    {
+      "id": "j:左",
+      "ch": "左",
+      "es": [
+        "izquierda"
+      ],
+      "on": [
+        "サ"
+      ],
+      "kun": [
+        "ひだり"
+      ],
+      "layout": "tb",
+      "parts": [
+        {
+          "p": "𠂇",
+          "es": "una mano"
+        },
+        {
+          "p": "工",
+          "es": "herramienta, trabajo"
+        }
+      ],
+      "mn": "Una mano (𠂇) que sostiene una herramienta (工): la izquierda ayuda al trabajo. Mirá que no lleva boca como 右: la de la boca es la derecha, la que come.",
+      "words": [
+        "v:左"
+      ],
+      "confuse": [
+        "j:右",
+        "j:石"
+      ]
+    },
+    {
+      "id": "j:国",
+      "ch": "国",
+      "es": [
+        "país"
+      ],
+      "on": [
+        "コク"
+      ],
+      "kun": [
+        "くに"
+      ],
+      "layout": "enc",
+      "parts": [
+        {
+          "p": "囗",
+          "es": "frontera, un recinto"
+        },
+        {
+          "p": "玉",
+          "es": "joya, tesoro"
+        }
+      ],
+      "mn": "Una joya (玉) guardada dentro de una frontera (囗): un país es el territorio que cuida lo suyo. Se lee こく, como en 外国 (がい・こく).",
+      "words": [
+        "v:国",
+        "v:外国",
+        "v:外国人"
+      ]
+    },
+    {
+      "id": "j:外",
+      "ch": "外",
+      "es": [
+        "afuera",
+        "exterior"
+      ],
+      "on": [
+        "ガイ"
+      ],
+      "kun": [
+        "そと"
+      ],
+      "layout": "lr",
+      "parts": [
+        {
+          "p": "夕",
+          "es": "atardecer, la noche"
+        },
+        {
+          "p": "卜",
+          "es": "adivinar, una señal"
+        }
+      ],
+      "mn": "Es de noche (夕) y alguien sale a mirar la señal (卜) en el cielo: está afuera. Y de afuera de tu país viene 外国 (ガイ・コク).",
+      "words": [
+        "v:外国",
+        "v:外国人"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g:n-desu",
+      "title": "〜んです — explicar, dar contexto",
+      "pattern": "[forma simple] んです",
+      "explain": "Cuando no solo informás sino que explicás una situación o das el motivo, agregás んです después de la forma simple: みちにまよったんです es \"es que me perdí\". Con sustantivos y adjetivos な se dice なんです (外国人なんです). Es el \"es que…\" o \"lo que pasa es que…\" del español: lo usás para contar por qué estás así. El error típico es dejar el ます a secas, que suena a dato frío, o ponerlo en todas las frases: usalo para explicar, no para informar.",
+      "contrast": "みちにまよいました es \"me perdí\" (un hecho); みちにまよったんです es \"es que me perdí\" (te explico por qué estoy así). Al preguntar, どうしたんですか es \"¿qué pasó?\", con interés por la razón."
+    },
+    {
+      "id": "g:interrogative-ka-mo",
+      "title": "なにか・だれか・どこか / なにも・だれも・どこも〜ない",
+      "pattern": "[interrogativo] か／[interrogativo] も ＋ negativo",
+      "explain": "Pegándole か a なに, だれ o どこ obtenés \"algo\", \"alguien\", \"algún lugar\": 何か食べますか es \"¿comés algo?\". Con も el sentido es \"nada, nadie, ningún lugar\" y el verbo va siempre en negativo: 何も食べていません. El error típico es copiar el español y agregar otra palabra negativa o dejar el verbo afirmativo: en japonés el negativo va una sola vez, al final del verbo. Si hay partícula (に, で), va antes de も: どこにもありません.",
+      "contrast": "何ですか es \"¿qué es?\" (pregunta); 何かありますか es \"¿hay algo?\" (sí o no). 何も ありません es \"no hay nada\"; 何か ありません no se dice."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s:u33-01",
+      "jp": "すみません、駅はどこですか。",
+      "es": "Disculpe, ¿dónde está la estación?",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "すみません",
+          "v": "v:すみません"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "駅",
+          "r": "えき",
+          "v": "v:駅"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "どこ",
+          "v": "v:どこ"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u33-02",
+      "jp": "スペインの人ですか、アメリカの人ですか。",
+      "es": "¿Es de España o de Estados Unidos?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "スペイン",
+          "v": "v:スペイン"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "アメリカ",
+          "v": "v:アメリカ"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u33-03",
+      "jp": "いいえ、アルゼンチンからです。",
+      "es": "No, soy de Argentina.",
+      "who": "c:lucia",
+      "tokens": [
+        {
+          "t": "いいえ",
+          "v": "v:いいえ"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "アルゼンチン",
+          "v": "v:アルゼンチン"
+        },
+        {
+          "t": "から",
+          "p": true
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u33-04",
+      "jp": "アルゼンチンはとおい国ですね。",
+      "es": "Argentina es un país lejano, ¿no?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "アルゼンチン",
+          "v": "v:アルゼンチン"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "とおい",
+          "v": "v:とおい"
+        },
+        {
+          "t": "国",
+          "r": "くに",
+          "v": "v:国"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "ね",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u33-05",
+      "jp": "どうしたんですか。",
+      "es": "¿Qué pasó?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "どう",
+          "v": "v:どう"
+        },
+        {
+          "t": "した",
+          "v": "v:する"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ]
+    },
+    {
+      "id": "s:u33-06",
+      "jp": "この人は道にまよったんです。",
+      "es": "Esta persona se perdió.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "道",
+          "r": "みち",
+          "v": "v:道"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "まよった",
+          "v": "v:まよう"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ],
+      "build": {
+        "chunks": [
+          "この人は",
+          "道に",
+          "まよったんです"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u33-07",
+      "jp": "この人は外国人なんです。",
+      "es": "Es extranjera.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "外国人",
+          "r": "がいこくじん",
+          "v": "v:外国人"
+        },
+        {
+          "t": "なんです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ]
+    },
+    {
+      "id": "s:u33-08",
+      "jp": "ホテルはどちらですか。",
+      "es": "¿Dónde está su hotel?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "ホテル",
+          "v": "v:ホテル"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "どちら",
+          "v": "v:どちら"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": []
+    },
+    {
+      "id": "s:u33-09",
+      "jp": "この人はホテルがわからないんです。",
+      "es": "No sabe dónde queda su hotel.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "ホテル",
+          "v": "v:ホテル"
+        },
+        {
+          "t": "が",
+          "p": true
+        },
+        {
+          "t": "わから",
+          "v": "v:分かる"
+        },
+        {
+          "t": "ない"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ],
+      "build": {
+        "chunks": [
+          "この人は",
+          "ホテルが",
+          "わからないんです"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u33-10",
+      "jp": "この人はきのうから何も食べていないんです。",
+      "es": "Desde ayer no comió nada.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "きのう",
+          "v": "v:きのう"
+        },
+        {
+          "t": "から",
+          "p": true
+        },
+        {
+          "t": "何",
+          "r": "なに",
+          "v": "v:何"
+        },
+        {
+          "t": "も",
+          "p": true,
+          "g": "g:interrogative-ka-mo"
+        },
+        {
+          "t": "食べて",
+          "r": "たべて",
+          "v": "v:食べる"
+        },
+        {
+          "t": "いない",
+          "v": "v:いる"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu",
+        "g:interrogative-ka-mo"
+      ],
+      "build": {
+        "chunks": [
+          "この人は",
+          "きのうから",
+          "何も",
+          "食べていないんです"
+        ],
+        "alts": [
+          [
+            "きのうから",
+            "この人は",
+            "何も",
+            "食べていないんです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u33-11",
+      "jp": "何かあたためましょうか。",
+      "es": "¿Le caliento algo?",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "何",
+          "r": "なに",
+          "v": "v:何"
+        },
+        {
+          "t": "か",
+          "p": true,
+          "g": "g:interrogative-ka-mo"
+        },
+        {
+          "t": "あたためましょう",
+          "v": "v:あたためる"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:interrogative-ka-mo"
+      ]
+    },
+    {
+      "id": "s:u33-12",
+      "jp": "パスポートはホテルにあるんです。",
+      "es": "El pasaporte está en el hotel.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "パスポート",
+          "v": "v:パスポート"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "ホテル",
+          "v": "v:ホテル"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "ある",
+          "v": "v:ある"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ]
+    },
+    {
+      "id": "s:u33-13",
+      "jp": "もりさん、こうばんにだれかいますか。",
+      "es": "Mori, ¿hay alguien en el puesto de policía?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "もり"
+        },
+        {
+          "t": "さん"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "こうばん",
+          "v": "v:こうばん"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "だれ",
+          "v": "v:だれ"
+        },
+        {
+          "t": "か",
+          "p": true,
+          "g": "g:interrogative-ka-mo"
+        },
+        {
+          "t": "います",
+          "v": "v:いる"
+        },
+        {
+          "t": "か",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:interrogative-ka-mo"
+      ],
+      "build": {
+        "chunks": [
+          "もりさん",
+          "こうばんに",
+          "だれか",
+          "いますか"
+        ],
+        "alts": [
+          [
+            "もりさん",
+            "だれか",
+            "こうばんに",
+            "いますか"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u33-14",
+      "jp": "ええ、いつもだれかいますよ。",
+      "es": "Sí, siempre hay alguien.",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "ええ",
+          "v": "v:ええ"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "いつも",
+          "v": "v:いつも"
+        },
+        {
+          "t": "だれ",
+          "v": "v:だれ"
+        },
+        {
+          "t": "か",
+          "p": true,
+          "g": "g:interrogative-ka-mo"
+        },
+        {
+          "t": "います",
+          "v": "v:いる"
+        },
+        {
+          "t": "よ",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:interrogative-ka-mo"
+      ]
+    },
+    {
+      "id": "s:u33-15",
+      "jp": "こうばんはむこうのしんごうをわたって、左ですよ。",
+      "es": "El puesto de policía está al otro lado: cruzando el semáforo, a la izquierda.",
+      "who": "c:tencho",
+      "tokens": [
+        {
+          "t": "こうばん",
+          "v": "v:こうばん"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "むこう",
+          "v": "v:むこう"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "しんごう",
+          "v": "v:しんごう"
+        },
+        {
+          "t": "を",
+          "p": true
+        },
+        {
+          "t": "わたって",
+          "v": "v:わたる"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "左",
+          "r": "ひだり",
+          "v": "v:左"
+        },
+        {
+          "t": "です"
+        },
+        {
+          "t": "よ",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [],
+      "build": {
+        "chunks": [
+          "こうばんは",
+          "むこうの",
+          "しんごうを",
+          "わたって",
+          "左ですよ"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u33-16",
+      "jp": "この人は外国から来たんです。",
+      "es": "Viene de otro país.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "人",
+          "r": "ひと",
+          "v": "v:人"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "外国",
+          "r": "がいこく",
+          "v": "v:外国"
+        },
+        {
+          "t": "から",
+          "p": true
+        },
+        {
+          "t": "来た",
+          "r": "きた",
+          "v": "v:来る"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ],
+      "build": {
+        "chunks": [
+          "この人は",
+          "外国から",
+          "来たんです"
+        ],
+        "alts": [
+          [
+            "外国から",
+            "この人は",
+            "来たんです"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s:u33-17",
+      "jp": "まっすぐ行って、二つ目のかどを右にまがるんですね。",
+      "es": "O sea, sigo derecho y en la segunda esquina doblo a la derecha, ¿no?",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "まっすぐ",
+          "v": "v:まっすぐ"
+        },
+        {
+          "t": "行って",
+          "r": "いって",
+          "v": "v:行く"
+        },
+        {
+          "t": "、",
+          "x": true
+        },
+        {
+          "t": "二つ",
+          "r": "ふたつ",
+          "v": "v:二つ"
+        },
+        {
+          "t": "目",
+          "r": "め",
+          "v": "v:〜目"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "かど",
+          "v": "v:かど"
+        },
+        {
+          "t": "を",
+          "p": true
+        },
+        {
+          "t": "右",
+          "r": "みぎ",
+          "v": "v:右"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "まがる",
+          "v": "v:まがる"
+        },
+        {
+          "t": "んです",
+          "g": "g:n-desu"
+        },
+        {
+          "t": "ね",
+          "p": true
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:n-desu"
+      ],
+      "build": {
+        "chunks": [
+          "まっすぐ行って",
+          "二つ目の",
+          "かどを",
+          "右に",
+          "まがるんですね"
+        ],
+        "alts": []
+      }
+    },
+    {
+      "id": "s:u33-18",
+      "jp": "この道はちずのどこにもありません。",
+      "es": "Esta calle no figura en ningún lado del mapa.",
+      "who": "c:you",
+      "tokens": [
+        {
+          "t": "この",
+          "v": "v:この"
+        },
+        {
+          "t": "道",
+          "r": "みち",
+          "v": "v:道"
+        },
+        {
+          "t": "は",
+          "p": true
+        },
+        {
+          "t": "ちず",
+          "v": "v:ちず"
+        },
+        {
+          "t": "の",
+          "p": true
+        },
+        {
+          "t": "どこ",
+          "v": "v:どこ"
+        },
+        {
+          "t": "に",
+          "p": true
+        },
+        {
+          "t": "も",
+          "p": true,
+          "g": "g:interrogative-ka-mo"
+        },
+        {
+          "t": "ありません",
+          "v": "v:ある"
+        },
+        {
+          "t": "。",
+          "x": true
+        }
+      ],
+      "g": [
+        "g:interrogative-ka-mo"
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "El mapa sin batería",
+    "lines": [
+      {
+        "narr": "Son las dos de la mañana. Entra una mujer con mochila, el celular sin batería y una foto en blanco y negro: su bisabuela, joven, frente a una casa de té. Es argentina, se llama Lucía. Hablás español; ella necesita que alguien le haga de intérprete."
+      },
+      {
+        "who": "c:lucia",
+        "s": "s:u33-01"
+      },
+      {
+        "who": "c:tencho",
+        "s": "s:u33-05"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u33-06"
+      },
+      {
+        "who": "c:tencho",
+        "s": "s:u33-08"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u33-09"
+      },
+      {
+        "who": "c:tencho",
+        "s": "s:u33-15"
+      },
+      {
+        "narr": "En el puesto de policía, el oficial le explica a Lucía el camino a la estación y vos repetís lo que entendiste. Después ella le muestra la foto: atrás hay una dirección escrita a mano, con letra prolija, inclinada. Esa letra la viste en algún lado."
+      },
+      {
+        "who": "c:you",
+        "s": "s:u33-17"
+      },
+      {
+        "who": "c:you",
+        "s": "s:u33-18"
+      }
+    ],
+    "hook": "La calle de la foto ya no existe. ¿Dónde estaba esa casa de té, y dónde viste antes esa letra prolija?",
+    "questions": [
+      {
+        "q": "¿Qué le pregunta Lucía a Mori al entrar?",
+        "options": [
+          "Dónde está la estación",
+          "Dónde puede comprar una foto",
+          "Si hay una casa de té cerca"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué le explicás a Mori sobre Lucía?",
+        "options": [
+          "Que se perdió en el camino",
+          "Que trabaja en una empresa",
+          "Que ya conoce el barrio"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Según el camino que repetís, ¿dónde hay que doblar?",
+        "options": [
+          "En la primera esquina, a la izquierda",
+          "En la segunda esquina, a la derecha",
+          "Después del semáforo, a la izquierda"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

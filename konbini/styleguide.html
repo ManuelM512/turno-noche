@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turno Noche · guía de estilo</title>
+<meta name="theme-color" content="#0a1430">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<style>
+  /* Estilos solo de documentación (no forman parte del kit) */
+  .sg-sec { display: flex; flex-direction: column; gap: var(--sp-4); scroll-margin-top: 12px; }
+  .sg-sec > h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-2); padding-bottom: var(--sp-2); border-bottom: 2px solid var(--fluo-300); }
+  .sg-sec > h2 small { font: 700 var(--fs-xs)/1 var(--font-mono); color: var(--ink-mute); letter-spacing: .08em; }
+  .sg-sub { font: 700 var(--fs-xs)/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-mute); margin-top: var(--sp-2); }
+  .sg-lead { font-size: var(--fs-sm); color: var(--ink-soft); }
+  .sg-cls { margin: 0; font-size: var(--fs-xs); line-height: 1.5; color: var(--ink-soft); overflow-wrap: anywhere; }
+  .sg-cls code, code.sg-c { font: 600 var(--fs-xs)/1.4 var(--font-mono); padding: 1px 5px; border-radius: 4px; background: var(--fluo-200); color: var(--indigo-900); }
+  .sg-demo { position: relative; padding: var(--sp-4); background: rgb(255 255 255 / .55); border: 1px dashed var(--fluo-400); border-radius: var(--r-lg); display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
+  .sg-demo--flush { padding: 0; overflow: hidden; background: var(--fluo-200); justify-content: flex-end; min-height: 120px; }
+  .sg-demo--dark { background: var(--night-900); border-color: var(--night-600); color: var(--moon-text); }
+  .sg-demo--dark .sg-cls { color: var(--moon-soft); }
+  .sg-demo--dark .sg-cls code { background: var(--night-700); color: var(--neon-moon); }
+  .sg-states { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4) var(--sp-3); }
+  .sg-fig { display: flex; flex-direction: column; gap: var(--sp-2); margin: 0; min-width: 0; }
+  .sg-fig figcaption { font: 600 var(--fs-xs)/1.3 var(--font-mono); color: var(--ink-mute); overflow-wrap: anywhere; }
+  .sg-hover { transform: translateY(-2px); border-color: var(--indigo) !important; }
+  .sg-sky { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+  .sg-sky > div { height: 64px; border-radius: 8px; display: flex; align-items: flex-end; justify-content: center; padding: 4px 0; font: 700 var(--fs-xs)/1 var(--font-mono); color: #fff; background: linear-gradient(180deg, var(--sky-top), var(--sky-mid) 55%, var(--sky-bot)); }
+  .sg-season { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+  .sg-season .storefront { min-height: 84px; padding: var(--sp-2); margin: 0; border-radius: 8px; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; font: 700 var(--fs-xs)/1 var(--font-mono); }
+  .sg-season .storefront::after { inset: 0; }
+  .sg-hint { font-size: var(--fs-sm); color: var(--ink-soft); background: var(--season-soft); padding: var(--sp-2) var(--sp-3); border-radius: var(--r-md); }
+  .sg-toc { display: flex; gap: var(--sp-2); padding: var(--sp-2) var(--sp-4); position: sticky; top: 0; z-index: 12; background: rgb(234 245 239 / .94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--fluo-300); }
+  .sg-toc .chip { flex: none; }
+  .sg-pad { padding-bottom: 76px; }
+  .sg-stage { position: relative; min-height: 260px; overflow: hidden; border-radius: var(--r-lg); background: var(--night-900); display: grid; place-items: center; text-align: center; color: var(--moon-text); }
+  .sg-counter { border-radius: var(--r-xl); }
+  .sg-gap-gloss { padding-bottom: 76px; }
+</style>
+</head>
+<body>
+<div class="stage" id="stage" data-hour="23" data-season="haru">
+<div class="app">
+
+  <!-- ===== 1. Marco: fachada con cartel de neón, reloj y barra del turno ===== -->
+  <header class="storefront">
+    <div class="storefront__top">
+      <div class="sign" aria-label="ヨルマート">
+        <span class="sign__moon moon-mark" aria-hidden="true"></span>
+        <span class="sign__name" lang="ja">ヨルマート</span>
+        <span class="sign__sub" aria-hidden="true">24H</span>
+      </div>
+      <div class="clock" role="timer" aria-label="Hora del turno">
+        <span class="clock__label">Turno noche</span>
+        <span class="clock__time" id="clock"><span>23</span><span class="clock__colon">:</span><span>40</span></span>
+      </div>
+    </div>
+    <div class="storefront__foot">
+      <div class="segbar" role="progressbar" aria-label="Avance del turno" aria-valuemin="0" aria-valuemax="14" aria-valuenow="6" id="shiftbar">
+        <i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-now"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="shiftline" aria-hidden="true"><span>23:00</span><span>05:00</span></div>
+    </div>
+    <div class="awning" aria-hidden="true"></div>
+  </header>
+
+  <nav class="sg-toc scroll-x" aria-label="Secciones">
+    <a class="chip" href="#marco">Marco</a><a class="chip" href="#estado">Estado</a><a class="chip" href="#botones">Botones</a>
+    <a class="chip" href="#dialogo">Diálogo</a><a class="chip" href="#mostrador">Mostrador</a><a class="chip" href="#feedback">Feedback</a>
+    <a class="chip" href="#ticket">Ticket</a><a class="chip" href="#misc">Varios</a><a class="chip" href="#cuaderno">Cuaderno</a><a class="chip" href="#fiesta">Fiesta</a>
+  </nav>
+
+  <main class="screen sg-pad" style="gap: var(--sp-6)">
+
+    <div class="stack stack--3">
+      <p class="eyebrow">Turno Noche · kit de interfaz</p>
+      <h1>Guía de estilo de <span lang="ja">ヨルマート</span></h1>
+      <p class="sg-lead">Todo lo que ves está hecho con CSS, SVG inline, emoji y fuentes del sistema. Tocá los controles para cambiar la hora de la noche y la estación: solo cambian variables (<code class="sg-c">data-hour</code>, <code class="sg-c">data-season</code> sobre <code class="sg-c">.stage</code>).</p>
+      <p class="sg-sub">Hora del turno</p>
+      <div class="scroll-x"><div class="seg" role="group" aria-label="Hora del turno" id="seg-hour">
+        <button class="seg__btn is-on" aria-pressed="true" data-hour="23" data-clock="23:40">23</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="0" data-clock="00:25">0</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="1" data-clock="01:10">1</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="2" data-clock="02:30">2</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="3" data-clock="03:15">3</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="4" data-clock="04:20">4</button>
+        <button class="seg__btn" aria-pressed="false" data-hour="5" data-clock="05:00">5</button>
+      </div></div>
+      <p class="sg-sub">Estación</p>
+      <div class="scroll-x"><div class="seg" role="group" aria-label="Estación" id="seg-season">
+        <button class="seg__btn is-on" aria-pressed="true" data-season="haru"><span lang="ja">春</span> haru</button>
+        <button class="seg__btn" aria-pressed="false" data-season="tsuyu"><span lang="ja">梅雨</span></button>
+        <button class="seg__btn" aria-pressed="false" data-season="natsu"><span lang="ja">夏</span></button>
+        <button class="seg__btn" aria-pressed="false" data-season="aki"><span lang="ja">秋</span></button>
+        <button class="seg__btn" aria-pressed="false" data-season="fuyu"><span lang="ja">冬</span></button>
+      </div></div>
+    </div>
+
+    <section class="sg-sec" id="marco">
+      <h2>1 · Marco <small>.stage .app .storefront</small></h2>
+      <p class="sg-cls"><code>.stage[data-hour][data-season]</code> &gt; <code>.app</code> &gt; <code>header.storefront</code> (<code>.sign</code> <code>.clock</code> <code>.segbar</code> <code>.shiftline</code> <code>.awning</code>) + <code>main.screen</code></p>
+      <p class="sg-sub">data-hour: del neón al amanecer</p>
+      <div class="sg-sky" aria-hidden="true">
+        <div data-hour="23">23</div><div data-hour="0">0</div><div data-hour="1">1</div><div data-hour="2">2</div><div data-hour="3">3</div><div data-hour="4">4</div><div data-hour="5">5</div>
+      </div>
+      <p class="sg-sub">data-season: acentos + un detalle (pétalos, lluvia, luciérnagas, hojas, nieve)</p>
+      <div class="sg-season" aria-hidden="true">
+        <div data-season="haru"><div class="storefront">haru</div></div>
+        <div data-season="tsuyu"><div class="storefront">tsuyu</div></div>
+        <div data-season="natsu"><div class="storefront">natsu</div></div>
+        <div data-season="aki"><div class="storefront">aki</div></div>
+        <div data-season="fuyu"><div class="storefront">fuyu</div></div>
+      </div>
+      <p class="sg-sub">Barra del turno (.segbar) y marca</p>
+      <div class="sg-demo sg-demo--dark on-dark" style="--seg-track: rgb(255 255 255 / .18); --seg-fill: var(--season-glow)">
+        <div class="segbar"><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-now"></i><i></i><i></i><i></i></div>
+        <div class="cluster cluster--3"><span class="moon-mark" style="font-size:2rem" aria-hidden="true"></span><span class="moon-mark" style="font-size:1.2rem;color:var(--neon-mint)" aria-hidden="true"></span><span class="moon-mark" style="font-size:3rem;color:var(--neon-moon);filter:drop-shadow(0 0 8px rgb(255 224 138 / .7))" aria-hidden="true"></span></div>
+        <p class="sg-cls"><code>.moon-mark</code> (tamaño = font-size, color = currentColor) · <code>.segbar &gt; i.is-done / .is-now</code> · <code>.segbar--slim</code></p>
+      </div>
+    </section>
+
+    <section class="sg-sec" id="estado">
+      <h2>2 · Estado <small>.chip .goal .status-row</small></h2>
+      <div class="sg-demo">
+        <div class="status-row">
+          <span class="chip chip--streak"><span class="chip__icon" aria-hidden="true">🔥</span>12 <span class="chip__label">días</span></span>
+          <span class="chip chip--yen"><span class="chip__icon" aria-hidden="true">¥</span>1.480</span>
+          <span class="chip chip--franco"><span class="chip__icon" aria-hidden="true">🛋️</span>1 <span class="chip__label">franco</span></span>
+        </div>
+        <p class="sg-cls"><code>.chip</code> + <code>.chip--streak</code> <code>.chip--yen</code> <code>.chip--franco</code> · hijos <code>.chip__icon</code> <code>.chip__label</code></p>
+        <div class="status-row">
+          <span class="chip chip--streak is-idle"><span class="chip__icon" aria-hidden="true">🔥</span>12 <span class="chip__label">hoy no jugaste</span></span>
+          <span class="chip chip--franco is-empty"><span class="chip__icon" aria-hidden="true">🛋️</span>0</span>
+          <button class="chip chip--yen" type="button"><span class="chip__icon" aria-hidden="true">¥</span>Tienda</button>
+        </div>
+        <p class="sg-cls"><code>.is-idle</code> (racha sin jugar hoy) · <code>.is-empty</code> · <code>button.chip</code> / <code>a.chip</code> = táctil, 44 px</p>
+      </div>
+      <div class="sg-demo">
+        <div class="goal"><span class="goal__label">Meta de hoy</span><span class="goal__pips" aria-hidden="true"><i class="is-done"></i><i></i></span><span class="goal__val">1 / 2 turnos</span></div>
+        <div class="goal is-done"><span class="goal__label">Meta de hoy</span><span class="goal__pips" aria-hidden="true"><i class="is-done"></i><i class="is-done"></i></span><span class="goal__val">2 / 2 turnos</span></div>
+        <p class="sg-cls"><code>.goal</code> (<code>.goal__label</code> <code>.goal__pips &gt; i.is-done</code> <code>.goal__val</code>) · <code>.goal.is-done</code></p>
+      </div>
+    </section>
+
+    <section class="sg-sec" id="botones">
+      <h2>3 · Botones <small>.btn .action-bar</small></h2>
+      <div class="sg-demo">
+        <div class="cluster cluster--3">
+          <button class="btn btn--primary" type="button">Empezar turno</button>
+          <button class="btn btn--secondary" type="button">Ya sé algo</button>
+          <button class="btn btn--ghost" type="button">Más tarde</button>
+          <button class="btn btn--icon" type="button" aria-label="Escuchar">🔊</button>
+          <button class="btn btn--icon btn--primary" type="button" aria-label="Siguiente">→</button>
+        </div>
+        <p class="sg-cls"><code>.btn--primary</code> <code>.btn--secondary</code> <code>.btn--ghost</code> <code>.btn--icon</code> · <code>.btn--moon</code> (sobre fondo oscuro)</p>
+        <div class="cluster cluster--3">
+          <button class="btn btn--primary btn--sm" type="button">Chico</button>
+          <button class="btn btn--secondary" type="button">Normal</button>
+          <button class="btn btn--primary btn--lg" type="button">Grande</button>
+          <button class="btn btn--icon btn--sm" type="button" aria-label="Pista">💡</button>
+        </div>
+        <p class="sg-cls"><code>.btn--sm</code> (36 px visible, 44 px de toque) · <code>.btn--lg</code> · <code>.btn--block</code></p>
+        <div class="cluster cluster--3">
+          <button class="btn btn--primary" type="button" disabled>Comprobar</button>
+          <button class="btn btn--secondary" type="button" disabled>Pista</button>
+          <button class="btn btn--ghost" type="button" disabled>Saltar</button>
+        </div>
+        <p class="sg-cls"><code>:disabled</code> o <code>.is-disabled</code></p>
+        <button class="btn btn--primary btn--block" type="button">Ancho completo</button>
+        <div class="sg-demo sg-demo--dark on-dark"><div class="cluster cluster--3"><button class="btn btn--moon" type="button">Ver el episodio</button><button class="btn btn--ghost" type="button">Después</button></div><p class="sg-cls"><code>.on-dark</code> + <code>.btn--moon</code> + <code>.btn--ghost</code></p></div>
+      </div>
+      <p class="sg-sub">Barra de acción pegada abajo (aquí en flujo, dentro de un marco)</p>
+      <div class="sg-demo sg-demo--flush">
+        <div class="action-bar">
+          <button class="btn btn--icon btn--secondary" type="button" aria-label="Pista">💡</button>
+          <button class="btn btn--primary" type="button">Comprobar</button>
+        </div>
+      </div>
+      <p class="sg-cls"><code>.action-bar</code> = <code>position: sticky; bottom: 0</code>, respeta el área segura del celular. Hijos <code>.btn</code> (flex:1) y <code>.btn--icon</code>.</p>
+    </section>
+
+    <section class="sg-sec" id="dialogo">
+      <h2>4 · Línea de personaje <small>.say .avatar .bubble .w .gloss</small></h2>
+      <div class="sg-demo" id="demo-gloss">
+        <div class="say" style="margin-bottom:64px">
+          <span class="avatar" style="--c:#e9b44c" aria-hidden="true">👔</span>
+          <div class="say__body">
+            <span class="say__name" lang="ja">田中さん <span class="say__role">habitual</span></span>
+            <div class="bubble">
+              <p class="jp"><button class="w is-open" type="button"><ruby>水<rt>みず</rt></ruby></button>を<button class="w" type="button"><ruby>二<rt>ふた</rt></ruby>つ</button>ください。</p>
+              <span class="bubble__es">Dos aguas, por favor.</span>
+              <span class="gloss" id="gloss-live" style="--gloss-x:18px"><span class="gloss__jp" lang="ja">水</span><span class="gloss__rd" lang="ja">みず</span><span class="gloss__es">agua</span></span>
+            </div>
+          </div>
+        </div>
+        <p class="sg-cls"><code>.say</code> &gt; <code>.avatar</code> + <code>.say__body</code> (<code>.say__name</code> <code>.say__role</code> <code>.bubble</code>) · <code>.bubble &gt; .jp</code> con <code>&lt;ruby&gt;</code> · <code>.bubble__es</code> · <code>button.w</code> palabra tocable · <code>.gloss</code> (<code>.gloss__jp .gloss__rd .gloss__es</code>) anclado bajo la burbuja. Tocá 水.</p>
+      </div>
+      <div class="sg-demo">
+        <div class="say">
+          <span class="avatar avatar--sm" style="--c:#f0a6c0" aria-hidden="true">👩‍🎓</span>
+          <div class="say__body">
+            <span class="say__name" lang="ja">ゆきさん</span>
+            <div class="bubble"><p class="jp furi-off" id="furi-live"><button class="w" type="button"><ruby>弁当<rt>べんとう</rt></ruby></button>を<button class="w" type="button"><ruby>温<rt>あたた</rt></ruby>め</button>ますか。</p></div>
+          </div>
+        </div>
+        <p class="sg-cls"><code>.furi-off</code> oculta las <code>rt</code> sin mover nada · tocar una palabra agrega <code>.is-peek</code> a la palabra (espiar). Probá tocar.</p>
+        <div class="say say--you">
+          <span class="avatar avatar--sm" style="--c:#9ad0f5" aria-hidden="true">🧑</span>
+          <div class="say__body"><div class="bubble bubble--you"><p class="jp">はい、<ruby>お願<rt>おね</rt></ruby>いします。</p></div></div>
+        </div>
+        <p class="sg-cls"><code>.say--you</code> + <code>.bubble--you</code> (tu respuesta) · <code>.avatar--sm</code> <code>.avatar--lg</code> <code>.avatar--ring</code></p>
+        <div class="say">
+          <span class="avatar avatar--lg" style="--c:#8fb8e8" aria-hidden="true">🧔</span>
+          <div class="say__body"><span class="say__name" lang="ja">店長 <span class="say__role">el encargado</span></span><div class="bubble bubble--narr">Hoy el camión llegó tarde. Hay mucho para reponer.</div></div>
+        </div>
+        <div class="say"><span class="avatar" style="--c:#e9b44c" aria-hidden="true">👔</span><div class="say__body"><div class="bubble"><span class="bubble__typing" aria-label="Escribiendo"><i></i><i></i><i></i></span></div></div></div>
+        <p class="sg-cls"><code>.bubble--narr</code> (narración) · <code>.bubble__typing &gt; i</code></p>
+      </div>
+    </section>
+
+    <!-- ===== 5. EL MOSTRADOR ===== -->
+    <section class="sg-sec" id="mostrador">
+      <h2>5 · El mostrador <small>.counter + objetos</small></h2>
+      <p class="sg-lead">Cada ejercicio vive en un objeto sobre <code class="sg-c">.counter</code>. Estados comunes a todos: <code class="sg-c">.is-selected</code> <code class="sg-c">.is-correct</code> <code class="sg-c">.is-wrong</code> <code class="sg-c">.is-dimmed</code> (y <code class="sg-c">.is-matched</code> en la góndola).</p>
+
+      <!-- 5a -->
+      <p class="sg-sub">5a · Productos / tarjetas de respuesta</p>
+      <div class="counter sg-counter stack stack--3">
+        <div class="say"><span class="avatar" style="--c:#e9b44c" aria-hidden="true">👔</span><div class="say__body"><div class="bubble"><p class="jp"><ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>をください。</p></div></div></div>
+        <div class="choices" data-demo="choices">
+          <button class="choice" type="button"><span class="choice__emoji" aria-hidden="true">💧</span><span class="choice__es">agua</span></button>
+          <button class="choice" type="button"><span class="choice__emoji" aria-hidden="true">🍵</span><span class="choice__es">té</span></button>
+          <button class="choice" type="button"><span class="choice__emoji" aria-hidden="true">🥛</span><span class="choice__es">leche</span><span class="half-sticker half-sticker--corner" aria-label="Repaso"><span lang="ja">半額</span></span></button>
+          <button class="choice" type="button"><span class="choice__emoji" aria-hidden="true">☕</span><span class="choice__es">café</span></button>
+        </div>
+        <p class="sg-cls"><code>.choices</code> (grilla 2×2) &gt; <code>button.choice</code> (<code>.choice__emoji</code> <code>.choice__jp</code> <code>.choice__es</code> <code>.choice__sub</code>) · <code>.choices--list</code> · tocá para elegir. <code>.half-sticker--corner</code> marca un repaso.</p>
+      </div>
+      <div class="sg-states">
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice" type="button"><span class="choice__es">leche</span><span class="choice__sub">idle</span></button></div><figcaption>.choice</figcaption></figure>
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice sg-hover" type="button"><span class="choice__es">leche</span><span class="choice__sub">hover</span></button></div><figcaption>:hover (puntero)</figcaption></figure>
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice is-selected" type="button" aria-pressed="true"><span class="choice__es">leche</span><span class="choice__sub">elegida</span></button></div><figcaption>.is-selected</figcaption></figure>
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice is-correct" type="button"><span class="choice__es">leche</span><span class="choice__sub">¡esa!</span></button></div><figcaption>.is-correct</figcaption></figure>
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice is-wrong" type="button"><span class="choice__es">té</span><span class="choice__sub">vuelve más tarde</span></button></div><figcaption>.is-wrong (ámbar)</figcaption></figure>
+        <figure class="sg-fig"><div class="choices" style="grid-template-columns:1fr"><button class="choice is-dimmed" type="button"><span class="choice__es">café</span><span class="choice__sub">descartada</span></button></div><figcaption>.is-dimmed</figcaption></figure>
+      </div>
+      <div class="counter sg-counter">
+        <div class="choices choices--list">
+          <button class="choice" type="button"><span class="choice__jp" lang="ja">袋はいりません。</span><span class="choice__sub">Sin bolsa, gracias.</span></button>
+          <button class="choice is-correct" type="button"><span class="choice__jp" lang="ja">温めてください。</span><span class="choice__sub">Caliéntelo, por favor.</span></button>
+        </div>
+        <p class="sg-cls mt-3"><code>.choices--list</code> (una columna, para respuestas largas)</p>
+      </div>
+
+      <!-- 5b -->
+      <p class="sg-sub">5b · LCD de la caja registradora</p>
+      <div class="stack stack--4">
+        <div class="register">
+          <div class="register__brand">YORU-REG 24</div>
+          <div class="register__lcd">
+            <p class="register__prompt">Cobrar · escribí cómo se lee</p>
+            <p class="register__ask" lang="ja">水</p>
+            <p class="register__echo" lang="ja">み<span class="register__pending">z</span><span class="register__cursor" aria-hidden="true"></span></p>
+          </div>
+          <label class="visually-hidden" for="reg1">Lectura</label>
+          <input class="register__input" id="reg1" type="text" value="miz" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="mizu">
+          <div class="register__keys" aria-hidden="true"></div>
+        </div>
+        <p class="sg-cls"><code>.register</code> (<code>.register__brand</code> <code>.register__lcd</code> <code>.register__prompt</code> <code>.register__ask</code> <code>.register__echo</code> <code>.register__pending</code> <code>.register__cursor</code> <code>.register__status</code> <code>input.register__input</code> <code>.register__keys</code>)</p>
+        <div class="register is-correct">
+          <div class="register__lcd"><span class="register__status">COBRADO</span><p class="register__prompt">Cobrar</p><p class="register__ask" lang="ja">水</p><p class="register__echo" lang="ja">みず</p></div>
+          <input class="register__input" type="text" value="mizu" aria-label="Lectura" readonly>
+        </div>
+        <div class="register is-wrong">
+          <div class="register__lcd"><span class="register__status">REVISÁ</span><p class="register__prompt">Cobrar</p><p class="register__ask" lang="ja">水</p><p class="register__echo" lang="ja">みづ<span class="register__cursor" aria-hidden="true"></span></p></div>
+          <input class="register__input" type="text" value="mizu" aria-label="Lectura" readonly>
+        </div>
+        <p class="sg-cls"><code>.register.is-correct</code> · <code>.register.is-wrong</code> (LCD ámbar)</p>
+      </div>
+
+      <!-- 5c -->
+      <p class="sg-sub">5c · Góndola (pares)</p>
+      <div class="shelf">
+        <div class="shelf__head"><span>Cajas</span><span>Etiquetas</span></div>
+        <div class="shelf__cols">
+          <div class="shelf__col">
+            <button class="box is-matched" type="button" lang="ja">みず</button>
+            <button class="box is-selected" type="button" lang="ja">ごはん</button>
+            <button class="box" type="button" lang="ja">たまご</button>
+            <button class="box is-wrong" type="button" lang="ja">パン</button>
+            <button class="box" type="button" lang="ja">さかな</button>
+          </div>
+          <div class="shelf__col">
+            <button class="tag is-matched" type="button">agua</button>
+            <button class="tag" type="button">pescado</button>
+            <button class="tag" type="button">huevo</button>
+            <button class="tag is-dimmed" type="button">arroz</button>
+            <button class="tag" type="button">pan</button>
+          </div>
+        </div>
+      </div>
+      <p class="sg-cls"><code>.shelf</code> (<code>.shelf__head</code> <code>.shelf__cols</code> <code>.shelf__col</code>) &gt; <code>button.box</code> (caja) + <code>button.tag</code> (etiqueta de precio) · <code>.is-selected</code> <code>.is-matched</code> <code>.is-wrong</code> <code>.is-dimmed</code>. Cada columna: 5 hijos (las tablas se alinean solas).</p>
+
+      <!-- 5d -->
+      <p class="sg-sub">5d · Nota manchada de café (cloze)</p>
+      <div class="counter sg-counter">
+        <div class="note">
+          <p class="note__who">Nota de 田中さん</p>
+          <p class="note__text jp" lang="ja"><ruby>水<rt>みず</rt></ruby><span class="blank is-active" aria-label="hueco">&nbsp;</span>ください。</p>
+          <p class="note__hint">¿Qué marca lo que querés recibir?</p>
+        </div>
+        <div class="opts opts--center" data-demo="opts">
+          <button class="opt" type="button" lang="ja">を</button>
+          <button class="opt" type="button" lang="ja">が</button>
+          <button class="opt" type="button" lang="ja">に</button>
+          <button class="opt" type="button" lang="ja">は</button>
+        </div>
+        <p class="sg-cls mt-3"><code>.note</code> (<code>.note__who</code> <code>.note__text</code> <code>.note__hint</code>) · <code>span.blank</code> (<code>.is-active</code> <code>.is-correct</code> <code>.is-wrong</code>) · <code>.opts</code> &gt; <code>button.opt</code></p>
+      </div>
+      <div class="sg-demo">
+        <p class="jp" style="font-size:var(--fs-xl)">水<span class="blank">を</span>ください。 · 水<span class="blank is-correct">を</span> · 水<span class="blank is-wrong">が</span></p>
+        <div class="opts">
+          <button class="opt" type="button" lang="ja">を</button><button class="opt is-selected" type="button" lang="ja">が</button>
+          <button class="opt is-correct" type="button" lang="ja">を</button><button class="opt is-wrong" type="button" lang="ja">は</button><button class="opt is-dimmed" type="button" lang="ja">に</button>
+        </div>
+        <p class="sg-cls">.blank / .blank.is-correct / .blank.is-wrong · .opt / .is-selected / .is-correct / .is-wrong / .is-dimmed</p>
+      </div>
+
+      <!-- 5e -->
+      <p class="sg-sub">5e · Bandeja de fichas (armar oración)</p>
+      <div class="counter sg-counter">
+        <div class="tray">
+          <p class="tray__prompt">Decile al cliente: <q>Un café, por favor.</q></p>
+          <div class="tray__line" data-empty="Tocá las fichas en orden…"><button class="tile is-placed" type="button" lang="ja">コーヒーを</button><button class="tile is-placed" type="button" lang="ja">ひとつ</button></div>
+          <div class="tray__pool">
+            <button class="tile is-ghost" type="button" tabindex="-1" aria-hidden="true" lang="ja">コーヒーを</button>
+            <button class="tile" type="button" lang="ja">ください</button>
+            <button class="tile is-ghost" type="button" tabindex="-1" aria-hidden="true" lang="ja">ひとつ</button>
+            <button class="tile" type="button" lang="ja">おねがい</button>
+          </div>
+        </div>
+        <p class="sg-cls mt-3"><code>.tray</code> (<code>.tray__prompt</code> <code>.tray__line[data-empty]</code> <code>.tray__pool</code>) &gt; <code>button.tile</code> · <code>.is-placed</code> (en la línea) · <code>.is-ghost</code> (hueco que dejó en la bandeja)</p>
+        <div class="tray mt-3">
+          <div class="tray__line is-correct"><span class="tile is-correct" lang="ja">コーヒーを</span><span class="tile is-correct" lang="ja">ください</span></div>
+          <div class="tray__line is-wrong"><span class="tile is-wrong" lang="ja">ください</span><span class="tile is-placed" lang="ja">コーヒーを</span></div>
+          <p class="sg-cls"><code>.tray__line.is-correct</code> · <code>.tray__line.is-wrong</code> · <code>.tile.is-correct/.is-wrong</code></p>
+        </div>
+      </div>
+
+      <!-- 5f -->
+      <p class="sg-sub">5f · Etiquetadora (conjugación)</p>
+      <div class="stack stack--4">
+        <div class="printer">
+          <div class="printer__head"><span>ETIQUETADORA</span><i class="printer__led" aria-hidden="true"></i></div>
+          <div class="printer__io">
+            <div class="printer__in"><span class="printer__cap">Entra</span><span class="printer__verb" lang="ja">食べる</span><span class="printer__gloss">comer</span></div>
+            <span class="printer__arrow" aria-hidden="true">→</span>
+            <div class="printer__form"><span class="printer__cap">Sale en</span><span class="form-badge" lang="ja">て形</span></div>
+          </div>
+          <div class="printer__slot" aria-hidden="true"></div>
+          <div class="printer__out"><label class="visually-hidden" for="pr1">Forma pedida</label><input class="printer__input" id="pr1" lang="ja" type="text" placeholder="たべ…" autocomplete="off"></div>
+        </div>
+        <p class="sg-cls"><code>.printer</code> (<code>.printer__head</code> <code>.printer__led</code> <code>.printer__io</code> <code>.printer__in</code> <code>.printer__verb</code> <code>.printer__gloss</code> <code>.printer__cap</code> <code>.printer__arrow</code> <code>.printer__form</code> + <code>.form-badge</code> <code>.printer__slot</code> <code>.printer__out</code> <code>input.printer__input</code> / <code>.printer__text</code>)</p>
+        <div class="printer is-correct">
+          <div class="printer__io"><div class="printer__in"><span class="printer__cap">Entra</span><span class="printer__verb" lang="ja">飲む</span><span class="printer__gloss">beber</span></div><span class="printer__arrow" aria-hidden="true">→</span><div class="printer__form"><span class="printer__cap">Sale en</span><span class="form-badge" lang="ja">ない形</span></div></div>
+          <div class="printer__slot" aria-hidden="true"></div>
+          <div class="printer__out"><span class="printer__text" lang="ja">飲まない</span></div>
+        </div>
+        <div class="printer is-wrong">
+          <div class="printer__io"><div class="printer__in"><span class="printer__cap">Entra</span><span class="printer__verb" lang="ja">書く</span><span class="printer__gloss">escribir</span></div><span class="printer__arrow" aria-hidden="true">→</span><div class="printer__form"><span class="printer__cap">Sale en</span><span class="form-badge" lang="ja">て形</span></div></div>
+          <div class="printer__slot" aria-hidden="true"></div>
+          <div class="printer__out"><span class="printer__text" lang="ja">書きて</span></div>
+        </div>
+        <p class="sg-cls"><code>.printer.is-correct</code> · <code>.printer.is-wrong</code></p>
+      </div>
+
+      <!-- 5g -->
+      <p class="sg-sub">5g · Pizarra de imanes (partes del kanji)</p>
+      <div class="counter sg-counter">
+        <div class="magnet-board magnet-board--lr">
+          <button class="zone zone--a is-filled" type="button" aria-label="Izquierda: persona"><span class="magnet magnet--1" lang="ja">亻</span></button>
+          <button class="zone zone--b" type="button" data-hint="derecha"></button>
+        </div>
+        <div class="magnet-tray"><button class="magnet magnet--2" type="button" lang="ja">木</button><button class="magnet magnet--3" type="button" lang="ja">日</button><button class="magnet magnet--4 is-selected" type="button" lang="ja">口</button><span class="magnet is-ghost" aria-hidden="true">亻</span></div>
+        <p class="sg-cls mt-3"><code>.magnet-board--lr</code> (izquierda/derecha) · <code>.zone.zone--a/--b</code> (<code>.is-filled</code> <code>.is-over</code> <code>.is-correct</code> <code>.is-wrong</code>, <code>data-hint</code> para la pista) · <code>.magnet.magnet--1…4</code> (<code>.is-selected</code> <code>.is-ghost</code>) · <code>.magnet-tray</code></p>
+      </div>
+      <div class="counter sg-counter">
+        <div class="cluster cluster--3" style="align-items:flex-start;justify-content:center">
+          <div class="magnet-board magnet-board--tb" style="width:calc(50% - 8px)"><button class="zone zone--a is-correct" type="button"><span class="magnet magnet--2" lang="ja" style="font-size:var(--fs-xl)">艹</span></button><button class="zone zone--b is-wrong" type="button"><span class="magnet magnet--3" lang="ja" style="font-size:var(--fs-xl)">化</span></button></div>
+          <div class="magnet-board magnet-board--enc" style="width:calc(50% - 8px)"><button class="zone zone--a" type="button" data-hint="por fuera"></button><button class="zone zone--b is-correct" type="button"><span class="magnet magnet--1" lang="ja" style="font-size:var(--fs-xl)">玉</span></button></div>
+        </div>
+        <p class="sg-cls mt-3"><code>.magnet-board--tb</code> (arriba/abajo, mostrando correcto y ámbar) · <code>.magnet-board--enc</code> (envolvente: <code>zone--a</code> = afuera, <code>zone--b</code> = adentro) · <code>.magnet-board--single</code></p>
+      </div>
+
+      <!-- 5h -->
+      <p class="sg-sub">5h · Sticker en la heladera (ítem nuevo)</p>
+      <div class="fridge">
+        <article class="sticker">
+          <span class="sticker__badge">Nuevo</span>
+          <div class="sticker__glyph" lang="ja">水</div>
+          <div class="sticker__reading"><span class="jp" lang="ja">みず</span><span class="sticker__romaji">mizu</span></div>
+          <div class="sticker__meaning">agua</div>
+          <div class="sticker__mn"><strong>Truco</strong>Tres corrientes que bajan por el medio de un río: ¡se ve el agua corriendo!</div>
+          <div class="sticker__ex"><p class="jp" lang="ja"><ruby>水<rt>みず</rt></ruby>をください。</p><p class="sticker__ex-es">Agua, por favor.</p></div>
+        </article>
+      </div>
+      <div class="fridge">
+        <article class="sticker">
+          <div class="sticker__glyph sticker__glyph--word" lang="ja">ありがとう</div>
+          <div class="sticker__meaning">gracias</div>
+        </article>
+      </div>
+      <p class="sg-cls"><code>.fridge</code> &gt; <code>.sticker</code> (<code>.sticker__badge</code> <code>.sticker__glyph</code> + <code>--word</code> para palabras largas, <code>.sticker__reading</code> <code>.sticker__romaji</code> <code>.sticker__meaning</code> <code>.sticker__mn</code> <code>.sticker__ex</code> <code>.sticker__ex-es</code>)</p>
+
+      <!-- 5i -->
+      <p class="sg-sub">5i · Etiqueta trucha</p>
+      <div class="counter sg-counter">
+        <p class="small mb-0" style="margin-bottom:var(--sp-3)">Una de estas etiquetas salió mal impresa. ¿Cuál dice <b lang="ja">ラーメン</b>?</p>
+        <div class="plabels" data-demo="plabels">
+          <button class="plabel" type="button"><span class="plabel__key">A</span><span class="plabel__glyph plabel__glyph--word" lang="ja">ラーメソ</span></button>
+          <button class="plabel" type="button"><span class="plabel__key">B</span><span class="plabel__glyph plabel__glyph--word" lang="ja">ラーメン</span></button>
+          <button class="plabel" type="button"><span class="plabel__key">C</span><span class="plabel__glyph plabel__glyph--word" lang="ja">ラ一メン</span></button>
+          <button class="plabel" type="button"><span class="plabel__key">D</span><span class="plabel__glyph plabel__glyph--word" lang="ja">ラーメシ</span></button>
+        </div>
+        <p class="sg-cls mt-3"><code>.plabels</code> &gt; <code>button.plabel</code> (<code>.plabel__key</code> <code>.plabel__glyph</code> + <code>--word</code> <code>.plabel__sub</code>)</p>
+      </div>
+      <div class="sg-states">
+        <figure class="sg-fig"><div class="plabels" style="grid-template-columns:1fr"><button class="plabel is-selected" type="button"><span class="plabel__glyph" lang="ja">シ</span></button></div><figcaption>.is-selected</figcaption></figure>
+        <figure class="sg-fig"><div class="plabels" style="grid-template-columns:1fr"><button class="plabel is-correct" type="button"><span class="plabel__glyph" lang="ja">ツ</span></button></div><figcaption>.is-correct</figcaption></figure>
+        <figure class="sg-fig"><div class="plabels" style="grid-template-columns:1fr"><button class="plabel is-wrong" type="button"><span class="plabel__glyph" lang="ja">シ</span></button></div><figcaption>.is-wrong</figcaption></figure>
+        <figure class="sg-fig"><div class="plabels" style="grid-template-columns:1fr"><button class="plabel is-dimmed" type="button"><span class="plabel__glyph" lang="ja">ソ</span></button></div><figcaption>.is-dimmed</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== 6. Feedback ===== -->
+    <section class="sg-sec" id="feedback">
+      <h2>6 · Panel de feedback <small>.feedback</small></h2>
+      <p class="sg-lead">Sube desde abajo (<code class="sg-c">position: sticky</code> al fondo de <code class="sg-c">.app</code>). Ámbar, no rojo. <button class="btn btn--secondary btn--sm" type="button" id="replay-fb">Repetir animación</button></p>
+      <div class="sg-demo sg-demo--flush" id="fb-demo">
+        <section class="feedback" aria-live="polite">
+          <div class="feedback__head"><span class="feedback__icon" aria-hidden="true">✓</span><h3 class="feedback__title">¡Eso es!</h3></div>
+          <div class="feedback__answer"><span class="feedback__answer-label">Respuesta</span><span class="jp" lang="ja"><ruby>水<rt>みず</rt></ruby>をください。</span><span class="feedback__answer-es">Agua, por favor.</span></div>
+          <p class="feedback__why"><span lang="ja">を</span> marca lo que pedís: la cosa que querés recibir.</p>
+          <div class="feedback__actions"><button class="btn btn--primary" type="button">Seguir</button></div>
+        </section>
+      </div>
+      <div class="sg-demo sg-demo--flush">
+        <section class="feedback feedback--almost">
+          <div class="feedback__head"><span class="feedback__icon" aria-hidden="true">≈</span><h3 class="feedback__title">Casi: ¡muy cerca!</h3></div>
+          <div class="feedback__answer"><span class="feedback__answer-label">Se escribe</span><span class="jp" lang="ja">コーヒー</span></div>
+          <p class="feedback__why">Te faltó la raya larga <span lang="ja">ー</span>: alarga la vocal.</p>
+          <div class="feedback__actions"><button class="btn btn--primary" type="button">Seguir</button></div>
+        </section>
+      </div>
+      <div class="sg-demo sg-demo--flush">
+        <section class="feedback feedback--wrong">
+          <div class="feedback__head"><span class="feedback__icon" aria-hidden="true">↻</span><h3 class="feedback__title">Esta vuelve en un rato</h3></div>
+          <div class="feedback__answer"><span class="feedback__answer-label">Respuesta</span><span class="jp" lang="ja"><ruby>牛乳<rt>ぎゅうにゅう</rt></ruby></span><span class="feedback__answer-es">leche</span></div>
+          <p class="feedback__why">Pensalo así: vaca (<span lang="ja">牛</span>) + leche que fluye. ¡Ya la ves de nuevo!</p>
+          <div class="feedback__actions"><button class="btn btn--primary" type="button">Entendido</button></div>
+        </section>
+      </div>
+      <p class="sg-cls"><code>.feedback</code> + <code>.feedback--almost</code> / <code>.feedback--wrong</code> (por defecto = acierto) · <code>.feedback__head</code> <code>.feedback__icon</code> <code>.feedback__title</code> <code>.feedback__answer</code> (<code>.feedback__answer-label</code> <code>.feedback__answer-es</code>) <code>.feedback__why</code> <code>.feedback__actions</code></p>
+    </section>
+
+    <!-- ===== 7. Ticket ===== -->
+    <section class="sg-sec" id="ticket">
+      <h2>7 · Tickets <small>.receipt .rare-ticket .change-note</small></h2>
+      <div class="sg-demo" style="padding-block: var(--sp-6)">
+        <article class="receipt" aria-label="Ticket del turno">
+          <header class="receipt__head">
+            <span class="moon-mark" aria-hidden="true"></span>
+            <h3 class="receipt__brand" lang="ja">ヨルマート</h3>
+            <p class="receipt__meta">YoruMart · Tienda 0427</p>
+            <p class="receipt__meta">Turno noche · 23:00 – 05:00</p>
+          </header>
+          <hr class="receipt__rule">
+          <dl class="receipt__lines">
+            <div class="receipt__row"><dt>Clientes atendidos</dt><span class="receipt__dots"></span><dd>14</dd></div>
+            <div class="receipt__row"><dt>Aciertos</dt><span class="receipt__dots"></span><dd>12</dd></div>
+            <div class="receipt__row"><dt>Productos <span lang="ja">半額</span></dt><span class="receipt__dots"></span><dd>5</dd></div>
+            <div class="receipt__row"><dt>Palabras nuevas</dt><span class="receipt__dots"></span><dd>4</dd></div>
+          </dl>
+          <hr class="receipt__rule">
+          <p class="receipt__item" lang="ja">水・みず・agua</p>
+          <p class="receipt__item" lang="ja">牛乳・ぎゅうにゅう・leche</p>
+          <hr class="receipt__rule">
+          <div class="receipt__row receipt__row--total"><span>Yenes ganados</span><span class="receipt__dots"></span><span class="receipt__v">¥ 380</span></div>
+          <p class="receipt__note">Gracias por el turno.<br>¡Hasta mañana!</p>
+          <div class="receipt__foot">
+            <div class="receipt__barcode" role="img" aria-label="Código de barras decorativo"></div>
+            <p class="receipt__code">0427 2312 0958</p>
+            <div class="stamp" id="stamp-receipt"><span><span class="stamp__big" lang="ja">済</span>turno<br>cerrado</span></div>
+          </div>
+        </article>
+        <p class="sg-cls center"><code>.receipt</code> (<code>.receipt__head</code> <code>.receipt__brand</code> <code>.receipt__meta</code> <code>.receipt__rule</code> <code>.receipt__lines</code> <code>.receipt__row</code> con <code>.receipt__dots</code> + <code>dt/dd</code> · <code>.receipt__row--total</code> <code>.receipt__item</code> <code>.receipt__note</code> <code>.receipt__foot</code> <code>.receipt__barcode</code> <code>.receipt__code</code> + <code>.stamp</code>)</p>
+      </div>
+      <div class="stack stack--4">
+        <div class="rare-ticket">
+          <span class="rare-ticket__icon" aria-hidden="true">🌧️</span>
+          <div><p class="rare-ticket__eyebrow">Ticket raro</p><p class="rare-ticket__title">Noche de lluvia</p><p class="rare-ticket__desc">Cerraste un turno con 12 aciertos o más mientras llovía.</p><p class="rare-ticket__no">N.º 007 / 040</p></div>
+        </div>
+        <div class="rare-ticket is-locked">
+          <span class="rare-ticket__icon" aria-hidden="true">🎫</span>
+          <div><p class="rare-ticket__eyebrow">Ticket raro</p><p class="rare-ticket__title">???</p><p class="rare-ticket__desc">Todavía no lo conseguiste.</p><p class="rare-ticket__no">N.º 008 / 040</p></div>
+        </div>
+        <p class="sg-cls"><code>.rare-ticket</code> (<code>.rare-ticket__icon</code> <code>__eyebrow</code> <code>__title</code> <code>__desc</code> <code>__no</code>) · <code>.rare-ticket.is-locked</code></p>
+        <div class="change-note">
+          <p class="change-note__from">Nota en el vuelto · <span lang="ja">田中さん</span></p>
+          <p class="change-note__es">Gracias por quedarte hasta tarde.</p>
+          <p class="change-note__jp" lang="ja"><ruby>今日<rt>きょう</rt></ruby>もありがとう。</p>
+          <p class="change-note__sign" lang="ja">― 田中</p>
+          <span class="coin" aria-hidden="true">¥</span>
+        </div>
+        <p class="sg-cls" style="margin-top:var(--sp-3)"><code>.change-note</code> (<code>__from</code> <code>__es</code> <code>__jp</code> <code>__sign</code>) + <code>.coin</code></p>
+      </div>
+      <div class="sg-demo">
+        <div class="cluster cluster--3"><div class="stamp" id="stamp-demo"><span><span class="stamp__big" lang="ja">合格</span>¡bien!</span></div><button class="btn btn--secondary btn--sm" type="button" id="replay-stamp">Sellar de nuevo</button></div>
+        <p class="sg-cls"><code>.stamp</code> · <code>.stamp.is-stamping</code> (animación) · <code>.stamp.is-pending</code> (oculto hasta sellar) · <code>.stamp__big</code></p>
+      </div>
+    </section>
+
+    <!-- ===== 8. Varios ===== -->
+    <section class="sg-sec" id="misc">
+      <h2>8 · Piezas sueltas <small>半額 · post-it · toast · sheet · …</small></h2>
+
+      <p class="sg-sub">Pegatina 半額 y post-it de 店長</p>
+      <div class="sg-demo">
+        <div class="cluster cluster--3">
+          <span class="half-sticker"><span lang="ja">半額</span></span>
+          <span class="half-sticker half-sticker--lg"><span lang="ja">半額</span><small>repaso</small></span>
+        </div>
+        <p class="sg-cls"><code>.half-sticker</code> · <code>.half-sticker--lg</code> · <code>.half-sticker--corner</code> (absoluta, sobre una tarjeta)</p>
+        <div class="postit">
+          <p class="postit__from" lang="ja">店長より</p>
+          <p class="postit__jp" lang="ja"><ruby>忘<rt>わす</rt></ruby>れないで！</p>
+          <p class="postit__body">Esta palabra te cuesta: <b lang="ja">右</b> (derecha) lleva una boca <span lang="ja">口</span> abajo; <b lang="ja">石</b> (piedra) no.</p>
+        </div>
+        <p class="sg-cls"><code>.postit</code> (<code>.postit__from</code> <code>.postit__jp</code> <code>.postit__body</code>)</p>
+      </div>
+
+      <p class="sg-sub">Toasts</p>
+      <div class="sg-demo stack stack--3">
+        <div class="toast"><span class="toast__icon" aria-hidden="true">🔔</span><span class="toast__text">Entró un cliente.</span></div>
+        <div class="toast toast--celebrate"><span class="toast__icon" aria-hidden="true">✨</span><span class="toast__text">¡Leíste <b lang="ja">水</b> sin ayuda!</span></div>
+        <div class="toast toast--soft"><span class="toast__icon" aria-hidden="true">🛋️</span><span class="toast__text">Usaste un franco: tu racha sigue.</span></div>
+        <p class="sg-cls"><code>.toast</code> · <code>.toast--celebrate</code> · <code>.toast--soft</code> · contenedor flotante <code>.toast-region</code> (fixed, arriba) · hijos <code>.toast__icon</code> <code>.toast__text</code></p>
+      </div>
+
+      <p class="sg-sub">Hoja modal</p>
+      <div class="sg-demo sg-demo--flush" style="height: 340px; background: var(--fluo-300)">
+        <div class="sheet-backdrop is-contained is-open" id="sheet-demo">
+          <div class="sheet" role="dialog" aria-modal="false" aria-labelledby="sheet-t">
+            <div class="sheet__grip" aria-hidden="true"></div>
+            <h3 class="sheet__title" id="sheet-t">Comprar un franco</h3>
+            <p class="small soft">Un franco cubre un día sin turno y mantiene tu racha. Cuesta <b>¥ 300</b>.</p>
+            <div class="cluster cluster--3 mt-4"><button class="btn btn--primary grow" type="button">Comprar</button><button class="btn btn--ghost" type="button" data-close-sheet>Cerrar</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="cluster"><button class="btn btn--secondary btn--sm" type="button" id="toggle-sheet">Abrir / cerrar la hoja</button></div>
+      <p class="sg-cls"><code>.sheet-backdrop.is-open</code> &gt; <code>.sheet</code> (<code>.sheet__grip</code> <code>.sheet__title</code>) · <code>.is-contained</code> solo para esta demo</p>
+
+      <p class="sg-sub">Pestañas</p>
+      <div class="sg-demo">
+        <div class="tabs" role="tablist" aria-label="Libreta">
+          <button class="tab" role="tab" aria-selected="true" type="button">Palabras</button>
+          <button class="tab" role="tab" aria-selected="false" type="button">Kanji</button>
+          <button class="tab" role="tab" aria-selected="false" type="button">Gramática</button>
+        </div>
+        <p class="sg-cls"><code>.tabs</code> &gt; <code>button.tab[role=tab][aria-selected]</code></p>
+      </div>
+
+      <p class="sg-sub">Filas de lista</p>
+      <div class="list" role="list">
+        <a class="row row--link" href="#misc" role="listitem"><span class="row__icon" aria-hidden="true">📓</span><span class="row__main"><span class="row__title">Libreta de palabras</span><span class="row__sub">132 anotadas</span></span><span class="row__end">132</span></a>
+        <a class="row row--link" href="#misc" role="listitem"><span class="row__icon" aria-hidden="true">🛒</span><span class="row__main"><span class="row__title">Tienda del local</span><span class="row__sub">Francos y decoración</span></span><span class="row__end"><span class="half-sticker" style="width:36px;height:36px;font-size:.8rem;outline-offset:-4px"><span lang="ja">半額</span></span></span></a>
+        <div class="row is-locked" role="listitem"><span class="row__icon" aria-hidden="true">🔒</span><span class="row__main"><span class="row__title">Sala de descanso</span><span class="row__sub">Se abre en el rango cajero</span></span></div>
+      </div>
+      <p class="sg-cls"><code>.list</code> &gt; <code>.row</code> (<code>a</code>, <code>button</code> o <code>div</code>) · <code>.row--link</code> (chevrón) · <code>.row.is-locked</code> · hijos <code>.row__icon</code> <code>.row__main</code> <code>.row__title</code> <code>.row__sub</code> <code>.row__end</code></p>
+
+      <p class="sg-sub">Interruptor y control segmentado</p>
+      <div class="sg-demo">
+        <label class="toggle"><input class="toggle__input" type="checkbox" checked><span class="toggle__track"></span><span class="toggle__text">Mostrar furigana<span class="toggle__hint">Se ocultan solas cuando las dominás</span></span></label>
+        <label class="toggle"><input class="toggle__input" type="checkbox"><span class="toggle__track"></span><span class="toggle__text">Sonido</span></label>
+        <label class="toggle"><input class="toggle__input" type="checkbox" disabled><span class="toggle__track"></span><span class="toggle__text">Voz japonesa (no hay en esta PC)</span></label>
+        <p class="sg-cls"><code>label.toggle</code> &gt; <code>input.toggle__input[type=checkbox]</code> + <code>.toggle__track</code> + <code>.toggle__text</code> (<code>.toggle__hint</code>)</p>
+        <div class="seg seg--block" role="group" aria-label="Largo del turno" data-demo="seg">
+          <button class="seg__btn" type="button" aria-pressed="false">8</button><button class="seg__btn is-on" type="button" aria-pressed="true">14</button><button class="seg__btn" type="button" aria-pressed="false">20</button>
+        </div>
+        <p class="sg-cls"><code>.seg</code> (<code>.seg--block</code>) &gt; <code>button.seg__btn[aria-pressed]</code> o <code>.is-on</code></p>
+      </div>
+
+      <p class="sg-sub">Anillo de progreso</p>
+      <div class="sg-demo">
+        <div class="cluster cluster--3" style="align-items:center">
+          <div class="ring ring--sm" style="--p:25" role="img" aria-label="25 %"><span class="ring__val">25</span></div>
+          <div class="ring" style="--p:60" role="img" aria-label="60 %"><span class="ring__val">3/5</span></div>
+          <div class="ring ring--lg" style="--p:100" role="img" aria-label="Completo"><span class="ring__val">12<small>encargos</small></span></div>
+        </div>
+        <p class="sg-cls"><code>.ring</code> + <code>style="--p:0..100"</code> · <code>.ring--sm</code> <code>.ring--lg</code> · <code>.ring__val</code></p>
+      </div>
+
+      <p class="sg-sub">Racha de 7 días y mapa de calor</p>
+      <div class="streak-strip" role="list" aria-label="Últimos 7 días">
+        <div class="day is-done" role="listitem"><span class="day__dot" aria-hidden="true">✓</span>L</div>
+        <div class="day is-done" role="listitem"><span class="day__dot" aria-hidden="true">✓</span>M</div>
+        <div class="day is-franco" role="listitem"><span class="day__dot" aria-hidden="true">F</span>M</div>
+        <div class="day is-done" role="listitem"><span class="day__dot" aria-hidden="true">✓</span>J</div>
+        <div class="day is-today" role="listitem"><span class="day__dot" aria-hidden="true">·</span>V</div>
+        <div class="day is-future" role="listitem"><span class="day__dot" aria-hidden="true"></span>S</div>
+        <div class="day is-future" role="listitem"><span class="day__dot" aria-hidden="true"></span>D</div>
+      </div>
+      <p class="sg-cls"><code>.streak-strip</code> &gt; <code>.day</code> + <code>.is-done</code> <code>.is-franco</code> <code>.is-today</code> <code>.is-future</code> · <code>.day__dot</code></p>
+      <div class="sg-demo">
+        <div class="heat-head" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+        <div class="heat-grid" aria-label="Turnos del mes">
+          <span class="heat is-empty"></span><span class="heat is-empty"></span>
+          <span class="heat" data-level="0">1</span><span class="heat" data-level="1">2</span><span class="heat" data-level="2">3</span><span class="heat" data-level="3">4</span><span class="heat" data-level="4">5</span>
+          <span class="heat" data-level="2">6</span><span class="heat" data-level="1">7</span><span class="heat" data-level="3">8</span><span class="heat" data-level="3">9</span><span class="heat" data-level="4">10</span><span class="heat" data-level="0">11</span><span class="heat" data-level="2">12</span>
+          <span class="heat" data-level="1">13</span><span class="heat" data-level="4">14</span><span class="heat" data-level="4">15</span><span class="heat" data-level="3">16</span><span class="heat" data-level="2">17</span><span class="heat is-today" data-level="1">18</span><span class="heat" data-level="0">19</span>
+        </div>
+        <p class="sg-cls"><code>.heat-grid</code> &gt; <code>.heat[data-level=0..4]</code> · <code>.is-today</code> <code>.is-empty</code> · <code>.heat-head</code></p>
+      </div>
+
+      <p class="sg-sub">Barra de navegación inferior</p>
+      <p class="sg-cls">Es la <code>.navbar</code> pegada al fondo de esta página (5 destinos, <code>aria-current="page"</code> en el activo, <code>.navbar__badge</code> opcional).</p>
+    </section>
+
+    <!-- ===== 9. Cuaderno ===== -->
+    <section class="sg-sec" id="cuaderno">
+      <h2>9 · Cuaderno de turnos <small>.notebook .night .episode</small></h2>
+      <article class="episode">
+        <div class="episode__top">
+          <span class="avatar avatar--lg" style="--c:#f0a6c0" aria-hidden="true">👩‍🎓</span>
+          <div><p class="episode__eyebrow">Episodio de hoy</p><h3 class="episode__title">El paraguas de Yuki</h3><p class="episode__who"><span lang="ja">ゆきさん</span> · 6 min</p></div>
+        </div>
+        <p class="episode__hook">“Mañana te cuento cómo me fue en la entrevista…”<span class="jp" lang="ja"><ruby>明日<rt>あした</rt></ruby>、はなします。</span></p>
+        <div class="episode__perf" aria-hidden="true"></div>
+        <button class="btn btn--moon btn--block" type="button">Ver el episodio</button>
+      </article>
+      <p class="sg-cls"><code>.episode</code> (<code>__top</code> <code>__eyebrow</code> <code>__title</code> <code>__who</code> <code>__hook</code> <code>__perf</code>) · <code>.episode.is-seen</code></p>
+
+      <div class="notebook">
+        <a class="night night--done" href="#cuaderno">
+          <span class="night__num">01</span><span class="avatar avatar--sm" style="--c:#e9b44c" aria-hidden="true">👔</span>
+          <span class="night__main"><span class="night__title">Primer turno</span><span class="night__sub"><span lang="ja">田中さん</span> · hiragana</span></span>
+          <span class="night__state"><span class="night__done" role="img" aria-label="Hecha">✓</span></span>
+        </a>
+        <a class="night night--progress" href="#cuaderno">
+          <span class="night__num">02</span><span class="avatar avatar--sm" style="--c:#f0a6c0" aria-hidden="true">👩‍🎓</span>
+          <span class="night__main"><span class="night__title">Noche de lluvia</span><span class="night__sub"><span lang="ja">ゆきさん</span> · paraguas y bolsas</span>
+            <span class="segbar segbar--slim" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="5"><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i class="is-done"></i><i></i><i></i><i></i></span></span>
+          <span class="night__state"><span>5 / 8</span></span>
+        </a>
+        <a class="night night--available" href="#cuaderno">
+          <span class="night__num">03</span><span class="avatar avatar--sm" style="--c:#8fb8e8" aria-hidden="true">🧔</span>
+          <span class="night__main"><span class="night__title">Llegó el camión</span><span class="night__sub"><span lang="ja">店長</span> · reponer la góndola</span></span>
+          <span class="night__state"><span class="night__go">Entrar</span></span>
+        </a>
+        <div class="night night--locked">
+          <span class="night__num">04</span><span class="avatar avatar--sm" style="--c:#c7b8f0" aria-hidden="true">🧑‍💻</span>
+          <span class="night__main"><span class="night__title">Pedido a medianoche</span><span class="night__sub"><span lang="ja">さとうさん</span> · números</span></span>
+          <span class="night__state"><span aria-hidden="true">🔒</span><span>Cerrada</span></span>
+        </div>
+      </div>
+      <p class="sg-cls"><code>.notebook</code> &gt; <code>a.night</code> + <code>.night--done</code> <code>.night--progress</code> <code>.night--available</code> <code>.night--locked</code> · hijos <code>.night__num</code> <code>.avatar</code> <code>.night__main</code> (<code>__title</code> <code>__sub</code> + <code>.segbar--slim</code>) <code>.night__state</code> (<code>.night__go</code> <code>.night__done</code>)</p>
+    </section>
+
+    <!-- ===== 10. Fiesta ===== -->
+    <section class="sg-sec" id="fiesta">
+      <h2>10 · Celebración <small>.confetti .sparkle .stamp</small></h2>
+      <div class="sg-stage on-dark" id="celebrate-stage">
+        <div>
+          <p class="eyebrow eyebrow--light">Turno cerrado</p>
+          <h3 class="h1 sparkle" style="margin-block:var(--sp-2)">¡Buen turno!</h3>
+          <p class="small" style="color:var(--moon-soft)">Con <b>reduce motion</b> activado no se ve nada animado.</p>
+          <button class="btn btn--moon btn--sm" type="button" id="fire" style="margin-top:var(--sp-4)">Lanzar confeti</button>
+        </div>
+      </div>
+      <p class="sg-cls"><code>.confetti &gt; i</code> ×12 (se anima al insertarlo; el contenedor padre debe ser <code>position: relative</code>) · <code>.sparkle</code> (destellos en las esquinas del texto) · <code>.stamp.is-stamping</code></p>
+    </section>
+
+  </main>
+
+  <nav class="navbar" aria-label="Principal" id="nav-demo">
+    <a class="navbar__item" href="#marco" aria-current="page"><span class="navbar__icon" aria-hidden="true">🏪</span>Turno</a>
+    <a class="navbar__item" href="#cuaderno"><span class="navbar__icon" aria-hidden="true">📓</span>Cuaderno</a>
+    <a class="navbar__item" href="#misc"><span class="navbar__icon" aria-hidden="true">🔖</span>Libreta<span class="navbar__badge">3</span></a>
+    <a class="navbar__item" href="#ticket"><span class="navbar__icon" aria-hidden="true">🛒</span>Tienda</a>
+    <a class="navbar__item" href="#botones"><span class="navbar__icon" aria-hidden="true">⚙️</span>Ajustes</a>
+  </nav>
+
+</div>
+</div>
+
+<script>
+/* Solo para demostrar estados; el kit no necesita JS. */
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var stage = $('#stage');
+
+  function pressGroup(group, btn) {
+    $$('.seg__btn', group).forEach(function (b) { var on = b === btn; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on); });
+  }
+  $$('#seg-hour .seg__btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      stage.dataset.hour = b.dataset.hour; pressGroup(b.parentNode, b);
+      var t = b.dataset.clock.split(':');
+      $('#clock').innerHTML = '<span>' + t[0] + '</span><span class="clock__colon">:</span><span>' + t[1] + '</span>';
+    });
+  });
+  $$('#seg-season .seg__btn').forEach(function (b) {
+    b.addEventListener('click', function () { stage.dataset.season = b.dataset.season; pressGroup(b.parentNode, b); });
+  });
+  $$('[data-demo="seg"] .seg__btn').forEach(function (b) { b.addEventListener('click', function () { pressGroup(b.parentNode, b); }); });
+
+  function single(sel, child) {
+    $$(sel).forEach(function (wrap) {
+      $$(child, wrap).forEach(function (el) {
+        el.addEventListener('click', function () {
+          $$(child, wrap).forEach(function (o) { o.classList.remove('is-selected'); o.removeAttribute('aria-pressed'); });
+          el.classList.add('is-selected'); el.setAttribute('aria-pressed', 'true');
+        });
+      });
+    });
+  }
+  single('[data-demo="choices"]', '.choice'); single('[data-demo="opts"]', '.opt'); single('[data-demo="plabels"]', '.plabel');
+
+  /* glosa y furigana al tocar */
+  var gloss = $('#gloss-live');
+  $$('#demo-gloss .w').forEach(function (w) {
+    w.addEventListener('click', function () {
+      var open = !w.classList.contains('is-open');
+      $$('#demo-gloss .w').forEach(function (o) { o.classList.remove('is-open'); });
+      w.classList.toggle('is-open', open); gloss.hidden = !open;
+    });
+  });
+  $$('#furi-live .w').forEach(function (w) { w.addEventListener('click', function () { w.classList.toggle('is-peek'); }); });
+
+  function restart(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+  $('#replay-fb').addEventListener('click', function () {
+    $$('.feedback').forEach(function (f) { f.style.animation = 'none'; void f.offsetWidth; f.style.animation = ''; });
+  });
+  $('#replay-stamp').addEventListener('click', function () { restart($('#stamp-demo'), 'is-stamping'); });
+  $('#stamp-demo').classList.add('is-stamping');
+  setTimeout(function () { $('#stamp-receipt').classList.add('is-stamping'); }, 300);
+
+  var sheet = $('#sheet-demo');
+  $('#toggle-sheet').addEventListener('click', function () { sheet.classList.toggle('is-open'); });
+  $('[data-close-sheet]').addEventListener('click', function () { sheet.classList.remove('is-open'); });
+
+  $('#fire').addEventListener('click', function () {
+    var st = $('#celebrate-stage'); var old = $('.confetti', st); if (old) old.remove();
+    var c = document.createElement('div'); c.className = 'confetti'; c.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 12; i++) c.appendChild(document.createElement('i'));
+    st.appendChild(c);
+  });
+
+  $$('#nav-demo .navbar__item').forEach(function (a) {
+    a.addEventListener('click', function () {
+      $$('#nav-demo .navbar__item').forEach(function (o) { o.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current', 'page');
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1445 @@
+{
+ "id": "u32",
+ "n": 32,
+ "level": "N5",
+ "title": "El resultado",
+ "theme": "Calendario (semanas, meses, años); forma た; 〜たことがある; 〜たり〜たり",
+ "character": "c:yuki",
+ "intro": "Yuki llega corriendo, con el sobre del resultado sin abrir. Quiere abrirlo en el local, con alguien al lado.",
+ "vocab": [
+  {
+   "id": "v:今週",
+   "jp": "今週",
+   "kana": "こんしゅう",
+   "es": [
+    "esta semana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:先週",
+   "jp": "先週",
+   "kana": "せんしゅう",
+   "es": [
+    "la semana pasada"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:来週",
+   "jp": "来週",
+   "kana": "らいしゅう",
+   "es": [
+    "la semana que viene"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:毎週",
+   "jp": "毎週",
+   "kana": "まいしゅう",
+   "es": [
+    "todas las semanas"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しゅうまつ",
+   "jp": "しゅうまつ",
+   "kana": "しゅうまつ",
+   "es": [
+    "fin de semana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:午前",
+   "jp": "午前",
+   "kana": "ごぜん",
+   "es": [
+    "de la mañana (a. m.)"
+   ],
+   "pos": "n",
+   "note": "va antes de la hora: 午前九時"
+  },
+  {
+   "id": "v:午後",
+   "jp": "午後",
+   "kana": "ごご",
+   "es": [
+    "de la tarde (p. m.)"
+   ],
+   "pos": "n",
+   "note": "va antes de la hora: 午後三時"
+  },
+  {
+   "id": "v:今年",
+   "jp": "今年",
+   "kana": "ことし",
+   "es": [
+    "este año"
+   ],
+   "pos": "n",
+   "note": "lectura especial"
+  },
+  {
+   "id": "v:来年",
+   "jp": "来年",
+   "kana": "らいねん",
+   "es": [
+    "el año que viene"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:毎年",
+   "jp": "毎年",
+   "kana": "まいとし",
+   "es": [
+    "todos los años"
+   ],
+   "pos": "n",
+   "note": "también まいねん"
+  },
+  {
+   "id": "v:きょねん",
+   "jp": "きょねん",
+   "kana": "きょねん",
+   "es": [
+    "el año pasado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜年",
+   "jp": "〜年",
+   "kana": "ねん",
+   "es": [
+    "año (número de)"
+   ],
+   "pos": "ctr",
+   "note": "四年 se lee よねん"
+  },
+  {
+   "id": "v:〜週間",
+   "jp": "〜週間",
+   "kana": "しゅうかん",
+   "es": [
+    "semana(s) (duración)"
+   ],
+   "pos": "ctr"
+  },
+  {
+   "id": "v:先月",
+   "jp": "先月",
+   "kana": "せんげつ",
+   "es": [
+    "el mes pasado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:来月",
+   "jp": "来月",
+   "kana": "らいげつ",
+   "es": [
+    "el mes que viene"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:今月",
+   "jp": "今月",
+   "kana": "こんげつ",
+   "es": [
+    "este mes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:毎月",
+   "jp": "毎月",
+   "kana": "まいつき",
+   "es": [
+    "todos los meses"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:〜月",
+   "jp": "〜月",
+   "kana": "がつ",
+   "es": [
+    "(nombre del mes)"
+   ],
+   "pos": "ctr",
+   "note": "しがつ, しちがつ, くがつ"
+  },
+  {
+   "id": "v:〜か月",
+   "jp": "〜か月",
+   "kana": "かげつ",
+   "es": [
+    "mes(es) (duración)"
+   ],
+   "pos": "ctr",
+   "note": "いっかげつ, ろっかげつ"
+  },
+  {
+   "id": "v:〜日",
+   "jp": "〜日",
+   "kana": "にち",
+   "es": [
+    "día (del mes)",
+    "días"
+   ],
+   "pos": "ctr",
+   "note": "1–10 irregulares: ついたち, ふつか, みっか…"
+  },
+  {
+   "id": "v:のぼる",
+   "jp": "のぼる",
+   "kana": "のぼる",
+   "es": [
+    "subir (montaña, escalera)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:とる",
+   "jp": "とる",
+   "kana": "とる",
+   "es": [
+    "agarrar",
+    "sacar (una foto)"
+   ],
+   "pos": "v5",
+   "note": "しゃしんを とる"
+  },
+  {
+   "id": "v:たのしい",
+   "jp": "たのしい",
+   "kana": "たのしい",
+   "es": [
+    "divertido (se pasa bien)",
+    "agradable"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:つまらない",
+   "jp": "つまらない",
+   "kana": "つまらない",
+   "es": [
+    "aburrido"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:アルゼンチン",
+   "jp": "アルゼンチン",
+   "kana": "アルゼンチン",
+   "es": [
+    "Argentina"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:週",
+   "ch": "週",
+   "es": [
+    "semana"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, andar"
+    },
+    {
+     "p": "周",
+     "es": "dar la vuelta, ciclo"
+    }
+   ],
+   "mn": "Andar (辶) dando una vuelta completa (周) por los siete días del calendario: una semana. Se lee シュウ, como en しゅうまつ.",
+   "words": [
+    "v:今週",
+    "v:先週",
+    "v:来週",
+    "v:毎週",
+    "v:〜週間"
+   ]
+  },
+  {
+   "id": "j:午",
+   "ch": "午",
+   "es": [
+    "mediodía"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "午",
+     "es": "un palo clavado en el medio: el sol justo arriba, a mediodía"
+    }
+   ],
+   "mn": "Un palo plantado en el centro, como el reloj de sol a las doce: mediodía. Lo de antes es 午前 y lo de después 午後, los dos con ゴ.",
+   "words": [
+    "v:午前",
+    "v:午後"
+   ],
+   "confuse": [
+    "j:牛",
+    "j:千"
+   ]
+  },
+  {
+   "id": "j:年",
+   "ch": "年",
+   "es": [
+    "año"
+   ],
+   "on": [
+    "ネン"
+   ],
+   "kun": [
+    "とし"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "年",
+     "es": "una persona cargando una espiga de arroz"
+    }
+   ],
+   "mn": "Una persona cargando la espiga que cosechó: una cosecha por año. De ahí ことし, らいねん y 二年 (にねん).",
+   "words": [
+    "v:今年",
+    "v:来年",
+    "v:毎年",
+    "v:〜年"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ta-form",
+   "title": "Forma た (pasado simple) y 〜なかった",
+   "pattern": "[verbo]た／[verbo]なかった",
+   "explain": "La forma た es el pasado simple, sin ます: 食べた, 見た, 来た, した. Se arma igual que la forma て: cambiás て por た y で por だ (書いて → 書いた, 飲んで → 飲んだ, 行って → 行った). Para negar en pasado, tomás la forma ない y cambiás い por かった: 食べなかった, 休まなかった. El error típico es usarla con alguien a quien le hablás con respeto: ahí va ました.",
+   "contrast": "食べた y 食べました dicen lo mismo; la diferencia es solo de trato. Con clientes y conmigo, ました; con amigos y en casa, た."
+  },
+  {
+   "id": "g:ta-koto-ga-aru",
+   "title": "〜たことがある — experiencia",
+   "pattern": "[verbo]た ことが あります",
+   "explain": "Con たことがあります contás una experiencia: algo que hiciste al menos una vez en la vida. Ponés el verbo en forma た y después ことがあります; para decir que nunca lo hiciste, ことがありません. El error típico es usarlo para algo de ayer o de esta semana: eso es simplemente pasado (食べました).",
+   "contrast": "行きました cuenta un hecho puntual (fui, ayer); 行ったことがあります habla de la experiencia (alguna vez fui), sin decir cuándo."
+  },
+  {
+   "id": "g:tari",
+   "title": "〜たり〜たりする — enumerar actividades",
+   "pattern": "[verbo]たり、[verbo]たり します",
+   "explain": "Con たり enumerás algunas actividades entre varias, como ejemplos: \"mirar series, dormir, y cosas así\". Cada verbo va en forma た más り, y al final siempre cierra します (o した si es pasado). Error típico: usar solo un たり o cerrar con otro verbo en vez de する.",
+   "contrast": "て、て、ます encadena pasos en orden y de manera completa; たり solo da ejemplos y el orden no importa."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u32-01",
+   "jp": "いっしょにあけてください。",
+   "es": "Abrilo conmigo, por favor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "あけて",
+     "v": "v:あける",
+     "g": "g:te-kudasai"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kudasai"
+   ]
+  },
+  {
+   "id": "s:u32-02",
+   "jp": "できた！",
+   "es": "¡Lo logré!",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "できた",
+     "v": "v:できる",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form"
+   ]
+  },
+  {
+   "id": "s:u32-03",
+   "jp": "よかったですね！",
+   "es": "¡Qué bueno!",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u32-04",
+   "jp": "来月から六か月、アルゼンチンにいます。",
+   "es": "Desde el mes que viene voy a estar seis meses en Argentina.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "来月",
+     "r": "らいげつ",
+     "v": "v:来月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "六か月",
+     "r": "ろっかげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "来月から",
+     "六か月",
+     "アルゼンチンに",
+     "います"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u32-05",
+   "jp": "きょねんは毎週、スペイン語のうたを聞いたり、うたったりした。",
+   "es": "El año pasado, todas las semanas escuché y canté canciones en español.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "きょねん",
+     "v": "v:きょねん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "毎週",
+     "r": "まいしゅう",
+     "v": "v:毎週"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "語",
+     "r": "ご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うた",
+     "v": "v:うた"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞いたり",
+     "r": "きいたり",
+     "v": "v:聞く",
+     "g": "g:tari"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うたったり",
+     "v": "v:うたう",
+     "g": "g:tari"
+    },
+    {
+     "t": "した",
+     "v": "v:する",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tari",
+    "g:ta-form"
+   ]
+  },
+  {
+   "id": "s:u32-06",
+   "jp": "ゆきさんは、アルゼンチンへ行ったことがありますか。",
+   "es": "Yuki, ¿alguna vez fuiste a Argentina?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:ta-koto-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:ta-koto-ga-aru"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさんは",
+     "アルゼンチンへ",
+     "行ったことが",
+     "ありますか"
+    ],
+    "alts": [
+     [
+      "アルゼンチンへ",
+      "ゆきさんは",
+      "行ったことが",
+      "ありますか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u32-07",
+   "jp": "ううん、行ったことがない。",
+   "es": "No, nunca fui.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ううん",
+     "v": "v:ううん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:ta-koto-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:ta-koto-ga-aru"
+   ]
+  },
+  {
+   "id": "s:u32-08",
+   "jp": "しけんは今年の三月三日でした。",
+   "es": "El examen fue el 3 de marzo de este año.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "今年",
+     "r": "ことし",
+     "v": "v:今年"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "三月",
+     "r": "さんがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "三日",
+     "r": "みっか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "でした",
+     "g": "g:deshita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshita"
+   ]
+  },
+  {
+   "id": "s:u32-09",
+   "jp": "二週間ぐらい、ぜんぜん休まなかった。",
+   "es": "Durante unas dos semanas no descansé para nada.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "二週間",
+     "r": "にしゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "ぐらい",
+     "p": true,
+     "g": "g:goro-gurai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぜん",
+     "v": "v:ぜんぜん"
+    },
+    {
+     "t": "休まなかった",
+     "r": "やすまなかった",
+     "v": "v:休む",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:goro-gurai"
+   ]
+  },
+  {
+   "id": "s:u32-10",
+   "jp": "午前は学校で、午後はとしょかんでべんきょうした。",
+   "es": "A la mañana estudié en la facultad y a la tarde en la biblioteca.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "午前",
+     "r": "ごぜん",
+     "v": "v:午前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "v": "v:午後"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "した",
+     "v": "v:する",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form"
+   ],
+   "build": {
+    "chunks": [
+     "午前は",
+     "学校で",
+     "午後は",
+     "としょかんで",
+     "べんきょうした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u32-11",
+   "jp": "先週と今週は、スペイン語を書いたり、読んだりした。",
+   "es": "La semana pasada y esta semana escribí y leí en español.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "v": "v:先週"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "今週",
+     "r": "こんしゅう",
+     "v": "v:今週"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "語",
+     "r": "ご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いたり",
+     "r": "かいたり",
+     "v": "v:書く",
+     "g": "g:tari"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "読んだり",
+     "r": "よんだり",
+     "v": "v:読む",
+     "g": "g:tari"
+    },
+    {
+     "t": "した",
+     "v": "v:する",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tari",
+    "g:ta-form"
+   ]
+  },
+  {
+   "id": "s:u32-12",
+   "jp": "わたしは、アルゼンチンのにくを食べたことがあります。",
+   "es": "Alguna vez comí carne argentina.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "にく",
+     "v": "v:にく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べた",
+     "r": "たべた",
+     "v": "v:食べる",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:ta-koto-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:ta-koto-ga-aru"
+   ],
+   "build": {
+    "chunks": [
+     "わたしは",
+     "アルゼンチンの",
+     "にくを",
+     "食べたことが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u32-13",
+   "jp": "しゅうまつはいつも、ドラマを見たり、ねたりします。",
+   "es": "Los fines de semana siempre miro series o duermo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "しゅうまつ",
+     "v": "v:しゅうまつ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ドラマ",
+     "v": "v:ドラマ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見たり",
+     "r": "みたり",
+     "v": "v:見る",
+     "g": "g:tari"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねたり",
+     "v": "v:ねる",
+     "g": "g:tari"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tari"
+   ]
+  },
+  {
+   "id": "s:u32-14",
+   "jp": "ゆきさんは、長い時間ひこうきにのったことがありますか。",
+   "es": "Yuki, ¿alguna vez viajaste muchas horas en avión?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のった",
+     "v": "v:のる",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "こと",
+     "g": "g:ta-koto-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:ta-koto-ga-aru"
+   ],
+   "build": {
+    "chunks": [
+     "ゆきさんは",
+     "長い時間",
+     "ひこうきに",
+     "のったことが",
+     "ありますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u32-15",
+   "jp": "アルゼンチンでは、しゃしんをとったり、ともだちとあそんだりします。",
+   "es": "Allá voy a sacar fotos, pasar el rato con amigos y cosas así.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とったり",
+     "v": "v:とる",
+     "g": "g:tari"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "あそんだり",
+     "v": "v:あそぶ",
+     "g": "g:tari"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tari"
+   ],
+   "build": {
+    "chunks": [
+     "アルゼンチンでは",
+     "しゃしんをとったり",
+     "ともだちとあそんだり",
+     "します"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u32-16",
+   "jp": "べんきょうはつまらないけど、スペイン語のうたはたのしいです。",
+   "es": "Estudiar es aburrido, pero las canciones en español son divertidas.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つまらない",
+     "v": "v:つまらない"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "語",
+     "r": "ご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うた",
+     "v": "v:うた"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たのしい",
+     "v": "v:たのしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kedo"
+   ]
+  },
+  {
+   "id": "s:u32-17",
+   "jp": "スペイン語を二年べんきょうしたけど、まだむずかしいです。",
+   "es": "Estudié español dos años, pero todavía me cuesta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "スペイン",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "語",
+     "r": "ご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "二年",
+     "r": "にねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "した",
+     "v": "v:する",
+     "g": "g:ta-form"
+    },
+    {
+     "t": "けど",
+     "p": true,
+     "g": "g:kedo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-form",
+    "g:kedo"
+   ]
+  },
+  {
+   "id": "s:u32-18",
+   "jp": "先月も今月も、毎週ここに来ましたね。",
+   "es": "El mes pasado y este mes viniste todas las semanas, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "先月",
+     "r": "せんげつ",
+     "v": "v:先月"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "今月",
+     "r": "こんげつ",
+     "v": "v:今月"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎週",
+     "r": "まいしゅう",
+     "v": "v:毎週"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る",
+     "g": "g:mashita"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mashita"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Un sobre sin abrir",
+  "lines": [
+   {
+    "narr": "Yuki entra casi corriendo, con el sobre del resultado sin abrir. Lo apoya sobre el mostrador y lo mira sin tocarlo: quiere abrirlo acá, con alguien al lado."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u32-01"
+   },
+   {
+    "narr": "Rompe el borde del sobre con cuidado, lee una línea y se queda callada tres segundos. Después levanta la vista, con los ojos brillantes: aprobó."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u32-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u32-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u32-04"
+   },
+   {
+    "narr": "En abril se va seis meses a estudiar a Buenos Aires. Te pide que le enseñes cómo se dice \"che\"; le explicás que no se traduce y se ríe. Mientras guarda el sobre, te cuenta cómo estudió."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u32-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u32-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u32-07"
+   }
+  ],
+  "recap": "Antes del examen, Yuki te pidió tu número para practicar por teléfono y habló cinco minutos sin parar.",
+  "hook": "Yuki se va en abril y promete pasar antes por el local. ¿Qué va a meter en una valija para seis meses del otro lado del mundo?",
+  "questions": [
+   {
+    "q": "¿Cuánto tiempo va a estar Yuki en Argentina?",
+    "options": [
+     "Seis meses",
+     "Dos semanas",
+     "Un año"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hizo Yuki todas las semanas el año pasado?",
+    "options": [
+     "Viajó a Buenos Aires",
+     "Escuchó y cantó canciones en español",
+     "Miró series en español"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Yuki ya había estado en Argentina?",
+    "options": [
+     "No, nunca fue",
+     "Sí, una vez",
+     "Sí, vivió allá"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,1663 @@
+{
+ "id": "u53",
+ "n": 53,
+ "level": "N4",
+ "title": "Papeles",
+ "theme": "Trámites y dudas: preguntas dentro de la oración, 〜かどうか, 〜なら",
+ "character": "c:lucia",
+ "intro": "Lucía llega con una carpeta de formularios de la municipalidad y una birome mordida. Quiere un puesto en la fiesta del hanami, y la inscripción cierra en otoño.",
+ "vocab": [
+  {
+   "id": "v:区",
+   "jp": "区",
+   "kana": "く",
+   "es": [
+    "distrito (de Tokio)"
+   ],
+   "pos": "n",
+   "note": "una de las 23 divisiones de Tokio; el kanji se escribe igual que la palabra"
+  },
+  {
+   "id": "v:市",
+   "jp": "市",
+   "kana": "し",
+   "es": [
+    "ciudad (municipio)"
+   ],
+   "pos": "n",
+   "note": "ciudad con administración propia; en Tokio, los 23 distritos son 区 y las ciudades de las afueras son 市"
+  },
+  {
+   "id": "v:場所",
+   "jp": "場所",
+   "kana": "ばしょ",
+   "es": [
+    "lugar"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:会場",
+   "jp": "会場",
+   "kana": "かいじょう",
+   "es": [
+    "lugar (de un evento)"
+   ],
+   "pos": "n",
+   "note": "el lugar donde se hace un evento (fiesta, concierto, feria)"
+  },
+  {
+   "id": "v:売り場",
+   "jp": "売り場",
+   "kana": "うりば",
+   "es": [
+    "sección (de una tienda)"
+   ],
+   "pos": "n",
+   "note": "la zona de una tienda donde se vende cierto tipo de producto"
+  },
+  {
+   "id": "v:有料",
+   "jp": "有料",
+   "kana": "ゆうりょう",
+   "es": [
+    "pago (no gratuito)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:料金",
+   "jp": "料金",
+   "kana": "りょうきん",
+   "es": [
+    "tarifa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:紙コップ",
+   "jp": "紙コップ",
+   "kana": "かみこっぷ",
+   "es": [
+    "vaso de papel"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:合計",
+   "jp": "合計",
+   "kana": "ごうけい",
+   "es": [
+    "total"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:むりょう",
+   "jp": "むりょう",
+   "kana": "むりょう",
+   "es": [
+    "gratis"
+   ],
+   "pos": "n",
+   "note": "se escribe 無料 en kanji, que todavía no conocés; lo contrario es 有料"
+  },
+  {
+   "id": "v:やくしょ",
+   "jp": "やくしょ",
+   "kana": "やくしょ",
+   "es": [
+    "municipalidad (oficina pública)"
+   ],
+   "pos": "n",
+   "note": "se escribe 役所; la oficina del distrito o la ciudad"
+  },
+  {
+   "id": "v:てつづき",
+   "jp": "てつづき",
+   "kana": "てつづき",
+   "es": [
+    "trámite"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:しょるい",
+   "jp": "しょるい",
+   "kana": "しょるい",
+   "es": [
+    "papeles (documentos)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ざいりゅうカード",
+   "jp": "ざいりゅうカード",
+   "kana": "ざいりゅうカード",
+   "es": [
+    "tarjeta de residencia"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ほけん",
+   "jp": "ほけん",
+   "kana": "ほけん",
+   "es": [
+    "seguro (médico, de vida)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:もうしこむ",
+   "jp": "もうしこむ",
+   "kana": "もうしこむ",
+   "es": [
+    "solicitar",
+    "inscribirse"
+   ],
+   "pos": "v5",
+   "note": "inscribirse o hacer una solicitud; “pedir” un permiso, un seguro, un curso"
+  },
+  {
+   "id": "v:うけつけ",
+   "jp": "うけつけ",
+   "kana": "うけつけ",
+   "es": [
+    "mesa de entradas"
+   ],
+   "pos": "n",
+   "note": "el mostrador donde se reciben los papeles o a las visitas"
+  },
+  {
+   "id": "v:きょか",
+   "jp": "きょか",
+   "kana": "きょか",
+   "es": [
+    "permiso (autorización)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きそく",
+   "jp": "きそく",
+   "kana": "きそく",
+   "es": [
+    "reglamento"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ルール",
+   "jp": "ルール",
+   "kana": "ルール",
+   "es": [
+    "regla"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:たしかめる",
+   "jp": "たしかめる",
+   "kana": "たしかめる",
+   "es": [
+    "verificar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:しめきり",
+   "jp": "しめきり",
+   "kana": "しめきり",
+   "es": [
+    "fecha límite"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ハンコ",
+   "jp": "ハンコ",
+   "kana": "ハンコ",
+   "es": [
+    "sello (con el nombre)"
+   ],
+   "pos": "n",
+   "note": "sello personal con el apellido; en muchos trámites se usa en lugar de la firma"
+  },
+  {
+   "id": "v:しょうてんがい",
+   "jp": "しょうてんがい",
+   "kana": "しょうてんがい",
+   "es": [
+    "calle comercial (del barrio)"
+   ],
+   "pos": "n",
+   "note": "calle peatonal o cuadra de pequeños negocios del barrio"
+  },
+  {
+   "id": "v:やたい",
+   "jp": "やたい",
+   "kana": "やたい",
+   "es": [
+    "puesto (de feria)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ぜんいん",
+   "jp": "ぜんいん",
+   "kana": "ぜんいん",
+   "es": [
+    "todos (sin excepción)"
+   ],
+   "pos": "n",
+   "note": "todos los miembros de un grupo, sin dejar a nadie afuera (みんな es más charla de todos los días)"
+  },
+  {
+   "id": "v:けっか",
+   "jp": "けっか",
+   "kana": "けっか",
+   "es": [
+    "resultado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふくざつ",
+   "jp": "ふくざつ",
+   "kana": "ふくざつ",
+   "es": [
+    "complicado"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:こまかい",
+   "jp": "こまかい",
+   "kana": "こまかい",
+   "es": [
+    "chiquito (letra)",
+    "detallado"
+   ],
+   "pos": "adj-i",
+   "note": "detallado o chiquito, como la letra de un contrato"
+  },
+  {
+   "id": "v:たとえば",
+   "jp": "たとえば",
+   "kana": "たとえば",
+   "es": [
+    "por ejemplo"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:だめ",
+   "jp": "だめ",
+   "kana": "だめ",
+   "es": [
+    "no se puede",
+    "no sirve"
+   ],
+   "pos": "adj-na",
+   "note": "muy coloquial: “no se puede”, “no vale”; típico en 〜ないと だめ"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:区",
+   "ch": "区",
+   "es": [
+    "distrito",
+    "zona"
+   ],
+   "on": [
+    "ク"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "匚",
+     "es": "un recinto abierto de un lado"
+    },
+    {
+     "p": "乂",
+     "es": "una cruz que divide"
+    }
+   ],
+   "mn": "Un recinto (匚) con una cruz (乂) adentro: un terreno dividido en zonas, un distrito. Se lee ク, como en 区 (く) de Tokio.",
+   "words": [
+    "v:区"
+   ],
+   "confuse": [
+    "j:医"
+   ]
+  },
+  {
+   "id": "j:市",
+   "ch": "市",
+   "es": [
+    "ciudad",
+    "mercado"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亠",
+     "es": "techito, tapa"
+    },
+    {
+     "p": "巾",
+     "es": "tela, paño"
+    }
+   ],
+   "mn": "Bajo un techito (亠) cuelgan telas (巾): el puesto de un mercado, y de ahí la ciudad que crece alrededor. Se lee シ, como en 市 (し).",
+   "words": [
+    "v:市"
+   ]
+  },
+  {
+   "id": "j:場",
+   "ch": "場",
+   "es": [
+    "lugar"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "ば"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "土",
+     "es": "tierra"
+    },
+    {
+     "p": "昜",
+     "es": "sol que sube sobre el suelo"
+    }
+   ],
+   "mn": "Tierra (土) abierta al sol (昜): un terreno despejado donde pasan cosas, un lugar. Se lee ば en 場所 y ジョウ en 会場 (かいじょう).",
+   "words": [
+    "v:場所",
+    "v:会場",
+    "v:売り場"
+   ],
+   "confuse": [
+    "j:湯"
+   ]
+  },
+  {
+   "id": "j:有",
+   "ch": "有",
+   "es": [
+    "tener",
+    "haber"
+   ],
+   "on": [
+    "ユウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "ナ",
+     "es": "una mano"
+    },
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    }
+   ],
+   "mn": "Una mano (ナ) que agarra un trozo de carne (月): tiene algo en la mano. Se lee ユウ, como en 有料 (ゆうりょう): hay un costo.",
+   "words": [
+    "v:有料"
+   ],
+   "confuse": [
+    "j:右"
+   ]
+  },
+  {
+   "id": "j:料",
+   "ch": "料",
+   "es": [
+    "tarifa",
+    "materia"
+   ],
+   "on": [
+    "リョウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "米",
+     "es": "arroz"
+    },
+    {
+     "p": "斗",
+     "es": "medida, cucharón"
+    }
+   ],
+   "mn": "Arroz (米) medido con un cucharón (斗): lo que se mide es lo que se cobra. Se lee リョウ en 有料 y 料金.",
+   "words": [
+    "v:有料",
+    "v:料金"
+   ],
+   "confuse": [
+    "j:科"
+   ]
+  },
+  {
+   "id": "j:紙",
+   "ch": "紙",
+   "es": [
+    "papel"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "かみ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "氏",
+     "es": "apellido (し)"
+    }
+   ],
+   "mn": "Fibras (糸) prensadas hacen el papel; a la derecha va 氏 (し), que te sopla la lectura シ. Como kun se lee かみ, en 紙コップ.",
+   "words": [
+    "v:紙コップ"
+   ]
+  },
+  {
+   "id": "j:計",
+   "ch": "計",
+   "es": [
+    "medir",
+    "sumar"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabras, decir"
+    },
+    {
+     "p": "十",
+     "es": "diez"
+    }
+   ],
+   "mn": "Decir (言) los números hasta diez (十) en voz alta: contar y sumar. Se lee ケイ, como en 合計 (ごうけい), el total.",
+   "words": [
+    "v:合計"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:embedded-question",
+   "title": "Preguntas dentro de la oración: 何／どこ／いつ…か",
+   "pattern": "[interrogativo + forma simple] か 分かりません",
+   "explain": "Cuando una pregunta queda adentro de otra oración, se corta el ですか y se usa la forma simple más か: 何が ひつようか 分かりません (no sé qué hace falta). Con sustantivos y adjetivos な no va だ: ひつようか 分かりません, だれの しょるいか 分かりません. Sirve para decir qué no sabés, o para pedir: どこで もうしこむか おしえて ください. El error típico es dejar です／ます adentro, como en ×ひつようですか 分かりません.",
+   "contrast": "どこですか es una pregunta sola; どこで もうしこむか おしえて ください es una pregunta metida dentro de otra frase, sin です. No lo confundas con どこか (“algún lugar”), donde か se pega al interrogativo y no hay forma simple."
+  },
+  {
+   "id": "g:ka-dou-ka",
+   "title": "〜かどうか — si… o no",
+   "pattern": "[forma simple] か どうか",
+   "explain": "Cuando la pregunta es de sí o no, no hay interrogativo: se pone la forma simple, か どうか, y después el verbo, por ejemplo もらえるか どうか 分かりません (no sé si me lo van a dar). Con sustantivos y adjetivos な tampoco va だ: 有料か どうか. El error típico es dejar afuera どうか, o usar もし, que es el “si” de condición y no el de duda.",
+   "contrast": "たら es “si pasa tal cosa” (condición); かどうか es “si es verdad o no” (duda). Si podés agregar “o no” en español, es かどうか."
+  },
+  {
+   "id": "g:conditional-nara",
+   "title": "〜なら — si es así; si se trata de…",
+   "pattern": "[sust／forma simple] なら、…",
+   "explain": "なら retoma lo que acaba de decir el otro y dice algo a partir de eso: おちゃを 売るなら、やたいが いいですよ (si vas a vender té, un puesto es buena opción). Con sustantivo se pega directo (やたいなら), sin だ. Con verbos, lo que viene después puede pasar antes de la acción: うけつけに 行くなら、ハンコを もって 行った ほうが いい. El error típico es usar たら, que pide que primero ocurra la primera parte.",
+   "contrast": "たら supone que ya pasó la primera parte (行ったら, llamame); なら parte de lo que el otro dijo o de un plan, y lo que sigue puede ir antes. 紙コップなら es “si hablamos de vasos de papel…”."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u53-01",
+   "jp": "おちゃを売りたいんですが、何がひつようか分かりません。",
+   "es": "Quiero vender té, pero no sé qué hace falta.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "売りたい",
+     "r": "うりたい",
+     "v": "v:売る"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:embedded-question"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:embedded-question"
+   ]
+  },
+  {
+   "id": "s:u53-02",
+   "jp": "おちゃを売るなら、やたいがいいですよ。",
+   "es": "Si vas a vender té, un puesto es una buena opción.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "売る",
+     "r": "うる",
+     "v": "v:売る"
+    },
+    {
+     "t": "なら",
+     "p": true,
+     "g": "g:conditional-nara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やたい",
+     "v": "v:やたい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-nara"
+   ],
+   "build": {
+    "chunks": [
+     "おちゃを",
+     "売るなら",
+     "やたいが",
+     "いいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u53-03",
+   "jp": "やくしょのしょるいは字がこまかくて、どう読むか分かりません。",
+   "es": "Los papeles de la municipalidad tienen la letra chiquita y no sé cómo se leen.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "やくしょ",
+     "v": "v:やくしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "字",
+     "r": "じ",
+     "v": "v:字"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こまかくて",
+     "v": "v:こまかい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "読む",
+     "r": "よむ",
+     "v": "v:読む"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:embedded-question"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:embedded-question"
+   ]
+  },
+  {
+   "id": "s:u53-04",
+   "jp": "わたしは外国人なので、きょかがもらえるかどうか分かりません。",
+   "es": "Como soy extranjera, no sé si voy a poder conseguir el permiso.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "外国人",
+     "r": "がいこくじん",
+     "v": "v:外国人"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きょか",
+     "v": "v:きょか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もらえる",
+     "v": "v:もらう"
+    },
+    {
+     "t": "かどうか",
+     "g": "g:ka-dou-ka"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-dou-ka"
+   ]
+  },
+  {
+   "id": "s:u53-05",
+   "jp": "きょかなら、ざいりゅうカードがあればだいじょうぶですよ。",
+   "es": "Si es por el permiso: si tenés la tarjeta de residencia, no hay problema.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きょか",
+     "v": "v:きょか"
+    },
+    {
+     "t": "なら",
+     "p": true,
+     "g": "g:conditional-nara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ざいりゅうカード",
+     "v": "v:ざいりゅうカード"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある"
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-nara"
+   ]
+  },
+  {
+   "id": "s:u53-06",
+   "jp": "どこでもうしこむか、おしえてください。",
+   "es": "Decime dónde hay que solicitarlo, por favor.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "もうしこむ",
+     "v": "v:もうしこむ"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:embedded-question"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:embedded-question"
+   ],
+   "build": {
+    "chunks": [
+     "どこで",
+     "もうしこむか",
+     "おしえてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u53-07",
+   "jp": "やたいなら、てつづきはしょうてんがいのうけつけです。",
+   "es": "Si es un puesto, el trámite es en la mesa de entradas de la calle comercial.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "やたい",
+     "v": "v:やたい"
+    },
+    {
+     "t": "なら",
+     "p": true,
+     "g": "g:conditional-nara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てつづき",
+     "v": "v:てつづき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しょうてんがい",
+     "v": "v:しょうてんがい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うけつけ",
+     "v": "v:うけつけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-nara"
+   ],
+   "build": {
+    "chunks": [
+     "やたいなら",
+     "てつづきは",
+     "しょうてんがいの",
+     "うけつけです"
+    ],
+    "alts": [
+     [
+      "てつづきは",
+      "やたいなら",
+      "しょうてんがいの",
+      "うけつけです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u53-08",
+   "jp": "ここに、すんでいる区や市の名前を書いてください。",
+   "es": "Escribí acá el nombre del distrito o de la ciudad donde vivís.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すんでいる",
+     "v": "v:すむ"
+    },
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "市",
+     "r": "し",
+     "v": "v:市"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u53-09",
+   "jp": "しめきりまで二週間です。",
+   "es": "Hasta la fecha límite hay dos semanas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しめきり",
+     "v": "v:しめきり"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "週間",
+     "r": "しゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u53-10",
+   "jp": "きそくがふくざつで、間に合うかどうかしんぱいです。",
+   "es": "El reglamento es complicado y me preocupa si llego a tiempo.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "きそく",
+     "v": "v:きそく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふくざつ",
+     "v": "v:ふくざつ"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "間に合う",
+     "r": "まにあう",
+     "v": "v:間に合う"
+    },
+    {
+     "t": "かどうか",
+     "g": "g:ka-dou-ka"
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-dou-ka"
+   ],
+   "build": {
+    "chunks": [
+     "きそくが",
+     "ふくざつで",
+     "間に合うかどうか",
+     "しんぱいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u53-11",
+   "jp": "会場は有料かどうか分かりません。",
+   "es": "No sé si el lugar del evento es pago.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "会場",
+     "r": "かいじょう",
+     "v": "v:会場"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "有料",
+     "r": "ゆうりょう",
+     "v": "v:有料"
+    },
+    {
+     "t": "かどうか",
+     "g": "g:ka-dou-ka"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-dou-ka"
+   ]
+  },
+  {
+   "id": "s:u53-12",
+   "jp": "てつづきはむりょうですが、場所の料金は合計で五千円です。",
+   "es": "El trámite es gratis, pero la tarifa del lugar es de cinco mil yenes en total.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "てつづき",
+     "v": "v:てつづき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むりょう",
+     "v": "v:むりょう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "場所",
+     "r": "ばしょ",
+     "v": "v:場所"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "料金",
+     "r": "りょうきん",
+     "v": "v:料金"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "合計",
+     "r": "ごうけい",
+     "v": "v:合計"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "千",
+     "r": "せん",
+     "v": "v:千"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "てつづきは",
+     "むりょうですが",
+     "場所の料金は",
+     "合計で",
+     "五千円です"
+    ],
+    "alts": [
+     [
+      "てつづきは",
+      "むりょうですが",
+      "合計で",
+      "場所の料金は",
+      "五千円です"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u53-13",
+   "jp": "紙コップはどこにありますか。",
+   "es": "¿Dónde hay vasos de papel?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "紙コップ",
+     "r": "かみこっぷ",
+     "v": "v:紙コップ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u53-14",
+   "jp": "紙コップなら、あそこの売り場にありますよ。",
+   "es": "Si buscás vasos de papel, están en aquella sección.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "紙コップ",
+     "r": "かみこっぷ",
+     "v": "v:紙コップ"
+    },
+    {
+     "t": "なら",
+     "p": true,
+     "g": "g:conditional-nara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あそこ",
+     "v": "v:あそこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "売り場",
+     "r": "うりば",
+     "v": "v:売り場"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-nara"
+   ],
+   "build": {
+    "chunks": [
+     "紙コップなら",
+     "あそこの",
+     "売り場に",
+     "ありますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u53-15",
+   "jp": "ルールでは、ハンコがないとだめですよ。",
+   "es": "Según las reglas, sin el sello no se puede.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ルール",
+     "v": "v:ルール"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハンコ",
+     "v": "v:ハンコ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "だめ",
+     "v": "v:だめ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u53-16",
+   "jp": "たとえば、ほけんに入るかどうかもたしかめましょう。",
+   "es": "Por ejemplo, verifiquemos también si se contrata un seguro.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たとえば",
+     "v": "v:たとえば"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほけん",
+     "v": "v:ほけん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入る",
+     "r": "はいる",
+     "v": "v:入る"
+    },
+    {
+     "t": "かどうか",
+     "g": "g:ka-dou-ka"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "たしかめましょう",
+     "v": "v:たしかめる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-dou-ka"
+   ]
+  },
+  {
+   "id": "s:u53-17",
+   "jp": "ぜんいんにあいさつするなら、わたしもいっしょに行きますよ。",
+   "es": "Si va a saludar a todos, yo también voy con usted.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ぜんいん",
+     "v": "v:ぜんいん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "なら",
+     "p": true,
+     "g": "g:conditional-nara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:conditional-nara"
+   ],
+   "build": {
+    "chunks": [
+     "ぜんいんに",
+     "あいさつするなら",
+     "わたしも",
+     "いっしょに",
+     "行きますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u53-18",
+   "jp": "けっかがいつ分かるか、聞いてみます。",
+   "es": "Voy a preguntar cuándo se sabe el resultado.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いつ",
+     "v": "v:いつ"
+    },
+    {
+     "t": "分かる",
+     "r": "わかる",
+     "v": "v:分かる"
+    },
+    {
+     "t": "か",
+     "p": true,
+     "g": "g:embedded-question"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "みます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:embedded-question"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Papeles",
+  "lines": [
+   {
+    "narr": "Lucía deja sobre el mostrador la carpeta y la birome mordida. Mori le sigue leyendo la primera página del cuaderno kanji por kanji, y el té todavía le sale claro, pero ella ya decidió: quiere servirlo en un puesto en la fiesta del hanami del barrio. La inscripción cierra mucho antes de la primavera, y te pide que le leas en voz alta lo que no entiende."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u53-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u53-02"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u53-04"
+   },
+   {
+    "narr": "Leés el formulario en voz alta, línea por línea, y vas traduciendo. Lucía anota todo con la birome."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u53-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u53-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u53-09"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u53-10"
+   },
+   {
+    "narr": "Mori, que vino a la noche para la clase de té, se acerca y mira el formulario por encima de tu hombro."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u53-17"
+   },
+   {
+    "narr": "Lucía cierra la carpeta y mira a Mori un segundo de más. Faltan dos semanas, y todavía no conoce a nadie de la calle."
+   }
+  ],
+  "recap": "Lucía se queda un año en Japón con la visa de working holiday: trabaja de día en un café y de noche aprende con Mori a preparar el té del cuaderno, aunque la primera taza le salió amarguísima y el de Hana, dice Mori, era más oscuro.",
+  "hook": "Mori se ofreció a acompañarla a saludar negocio por negocio, y quedan dos semanas para la fecha límite. ¿Le va a sellar el permiso la calle comercial a una argentina que sirve té japonés?",
+  "questions": [
+   {
+    "q": "¿Qué quiere hacer Lucía con el té?",
+    "options": [
+     "Venderlo en un puesto",
+     "Regalárselo a Mori",
+     "Enseñar a prepararlo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Dónde se hace el trámite para el puesto?",
+    "options": [
+     "En la mesa de entradas de la calle comercial",
+     "En la municipalidad",
+     "En ヨルマート"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le ofrece Mori a Lucía?",
+    "options": [
+     "Pagarle la tarifa",
+     "Ir con ella a saludar a todos",
+     "Prestarle su sello"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

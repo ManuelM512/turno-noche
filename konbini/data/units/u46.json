@@ -1,0 +1,1603 @@
+{
+ "id": "u46",
+ "n": 46,
+ "level": "N4",
+ "title": "Me quedo un año",
+ "theme": "Decisiones: 〜てしまう／〜ちゃう, 〜ながら, 〜方, 〜やすい／〜にくい",
+ "character": "c:lucia",
+ "intro": "Llueve como llueve en junio. Lucía entra con el pelo mojado y un pasaje impreso en la mano, y se ríe antes de saludar.",
+ "vocab": [
+  {
+   "id": "v:茶道",
+   "jp": "茶道",
+   "kana": "さどう",
+   "es": [
+    "ceremonia del té"
+   ],
+   "pos": "n",
+   "note": "la ceremonia formal, con sus reglas; el té de todos los días es おちゃ"
+  },
+  {
+   "id": "v:茶色",
+   "jp": "茶色",
+   "kana": "ちゃいろ",
+   "es": [
+    "marrón"
+   ],
+   "pos": "n",
+   "note": "literalmente \"color té\""
+  },
+  {
+   "id": "v:使い方",
+   "jp": "使い方",
+   "kana": "つかいかた",
+   "es": [
+    "manera de usar"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:住所",
+   "jp": "住所",
+   "kana": "じゅうしょ",
+   "es": [
+    "dirección (domicilio)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:働き者",
+   "jp": "働き者",
+   "kana": "はたらきもの",
+   "es": [
+    "persona muy trabajadora"
+   ],
+   "pos": "n",
+   "note": "es un elogio"
+  },
+  {
+   "id": "v:味",
+   "jp": "味",
+   "kana": "あじ",
+   "es": [
+    "sabor",
+    "gusto"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:家",
+   "jp": "家",
+   "kana": "いえ",
+   "es": [
+    "casa (el edificio)"
+   ],
+   "pos": "n",
+   "note": "うち (u17) es más cálido: \"mi casa\""
+  },
+  {
+   "id": "v:本物",
+   "jp": "本物",
+   "kana": "ほんもの",
+   "es": [
+    "auténtico",
+    "lo de verdad"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ビザ",
+   "jp": "ビザ",
+   "kana": "ビザ",
+   "es": [
+    "visa"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ワーキングホリデー",
+   "jp": "ワーキングホリデー",
+   "kana": "ワーキングホリデー",
+   "es": [
+    "working holiday (visa de trabajo y vacaciones)"
+   ],
+   "pos": "n",
+   "note": "en la charla se acorta a ワーホリ"
+  },
+  {
+   "id": "v:のこる",
+   "jp": "のこる",
+   "kana": "のこる",
+   "es": [
+    "quedarse",
+    "sobrar"
+   ],
+   "pos": "v5",
+   "note": "intransitivo"
+  },
+  {
+   "id": "v:のこす",
+   "jp": "のこす",
+   "kana": "のこす",
+   "es": [
+    "dejar (sin terminar, de herencia)"
+   ],
+   "pos": "v5",
+   "note": "transitivo"
+  },
+  {
+   "id": "v:ちゃわん",
+   "jp": "ちゃわん",
+   "kana": "ちゃわん",
+   "es": [
+    "cuenco (para té o arroz)"
+   ],
+   "pos": "n",
+   "note": "sirve para arroz y para té"
+  },
+  {
+   "id": "v:おゆ",
+   "jp": "おゆ",
+   "kana": "おゆ",
+   "es": [
+    "agua caliente"
+   ],
+   "pos": "n",
+   "note": "お湯: agua caliente, no el té"
+  },
+  {
+   "id": "v:わかす",
+   "jp": "わかす",
+   "kana": "わかす",
+   "es": [
+    "hervir (agua)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:にがい",
+   "jp": "にがい",
+   "kana": "にがい",
+   "es": [
+    "amargo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:うすい",
+   "jp": "うすい",
+   "kana": "うすい",
+   "es": [
+    "suave (sabor)",
+    "fino"
+   ],
+   "pos": "adj-i",
+   "note": "también \"fino\" (papel, tela)"
+  },
+  {
+   "id": "v:こい",
+   "jp": "こい",
+   "kana": "こい",
+   "es": [
+    "fuerte (sabor)",
+    "espeso"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:まぜる",
+   "jp": "まぜる",
+   "kana": "まぜる",
+   "es": [
+    "mezclar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:ゆび",
+   "jp": "ゆび",
+   "kana": "ゆび",
+   "es": [
+    "dedo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:けいけん",
+   "jp": "けいけん",
+   "kana": "けいけん",
+   "es": [
+    "experiencia (acumulada)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:しっぱい",
+   "jp": "しっぱい",
+   "kana": "しっぱい",
+   "es": [
+    "fracaso",
+    "salir mal"
+   ],
+   "pos": "vs",
+   "note": "しっぱいする = fallar, salir mal"
+  },
+  {
+   "id": "v:やっと",
+   "jp": "やっと",
+   "kana": "やっと",
+   "es": [
+    "por fin"
+   ],
+   "pos": "adv",
+   "note": "tras mucha espera, con alivio"
+  },
+  {
+   "id": "v:ひとりぐらし",
+   "jp": "ひとりぐらし",
+   "kana": "ひとりぐらし",
+   "es": [
+    "vivir solo"
+   ],
+   "pos": "n",
+   "note": "ひとりぐらしをする = vivir solo"
+  },
+  {
+   "id": "v:かぐ",
+   "jp": "かぐ",
+   "kana": "かぐ",
+   "es": [
+    "muebles"
+   ],
+   "pos": "n",
+   "note": "se usa en conjunto: los muebles de una casa"
+  },
+  {
+   "id": "v:ねむる",
+   "jp": "ねむる",
+   "kana": "ねむる",
+   "es": [
+    "dormir (estar dormido)"
+   ],
+   "pos": "v5",
+   "note": "más literario que ねる; ねむれない = no poder dormir"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:茶",
+   "ch": "茶",
+   "es": [
+    "té"
+   ],
+   "on": [
+    "チャ",
+    "サ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierba, hojas"
+    },
+    {
+     "p": "人",
+     "es": "persona"
+    },
+    {
+     "p": "木",
+     "es": "árbol"
+    }
+   ],
+   "mn": "Hojas (艹) arriba, y abajo una persona (人) junto a un árbol (木): alguien que junta hojas de un arbusto para hacerse un té. Se lee チャ, como en 茶色 (ちゃいろ).",
+   "words": [
+    "v:茶道",
+    "v:茶色"
+   ],
+   "confuse": [
+    "j:菜"
+   ]
+  },
+  {
+   "id": "j:色",
+   "ch": "色",
+   "es": [
+    "color"
+   ],
+   "on": [
+    "ショク",
+    "シキ"
+   ],
+   "kun": [
+    "いろ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "色",
+     "es": "una figura que se agacha sobre otra: la cara que cambia de color"
+    }
+   ],
+   "mn": "Una persona se inclina sobre otra y a la otra se le sube el color a la cara. 色 solo se lee いろ, y también en 茶色 (ちゃいろ).",
+   "words": [
+    "v:茶色"
+   ]
+  },
+  {
+   "id": "j:使",
+   "ch": "使",
+   "es": [
+    "usar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "つか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "吏",
+     "es": "funcionario que da órdenes"
+    }
+   ],
+   "mn": "Una persona (亻) con un funcionario (吏) que le da órdenes: alguien a quien hacen usar o que usa algo según instrucciones. Es el つか de 使い方.",
+   "words": [
+    "v:使い方"
+   ],
+   "confuse": [
+    "j:便"
+   ]
+  },
+  {
+   "id": "j:住",
+   "ch": "住",
+   "es": [
+    "vivir (en un lugar)"
+   ],
+   "on": [
+    "ジュウ"
+   ],
+   "kun": [
+    "す"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "主",
+     "es": "dueño, el que se queda"
+    }
+   ],
+   "mn": "La persona (亻) que es dueña (主) del lugar es la que vive ahí. En 住所 se lee ジュウ.",
+   "words": [
+    "v:住所"
+   ],
+   "confuse": [
+    "j:往",
+    "j:仕"
+   ]
+  },
+  {
+   "id": "j:働",
+   "ch": "働",
+   "es": [
+    "trabajar"
+   ],
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "はたら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "動",
+     "es": "moverse (重 y 力: peso y fuerza)"
+    }
+   ],
+   "mn": "Una persona (亻) que se mueve (動) con fuerza (力): eso es trabajar. Se lee はたら, como en はたらきもの.",
+   "words": [
+    "v:働き者"
+   ],
+   "confuse": [
+    "j:動"
+   ]
+  },
+  {
+   "id": "j:者",
+   "ch": "者",
+   "es": [
+    "persona (que hace algo)"
+   ],
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "もの"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "耂",
+     "es": "anciano con bastón"
+    },
+    {
+     "p": "日",
+     "es": "sol"
+    }
+   ],
+   "mn": "Un anciano (耂) bajo el sol (日): una persona de las que hacen algo todos los días. Al final de una palabra marca a la persona: 働き者. Ojo con 考, que arriba tiene lo mismo.",
+   "confuse": [
+    "j:考"
+   ],
+   "words": [
+    "v:働き者"
+   ]
+  },
+  {
+   "id": "j:味",
+   "ch": "味",
+   "es": [
+    "sabor",
+    "gusto"
+   ],
+   "on": [
+    "ミ"
+   ],
+   "kun": [
+    "あじ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "口",
+     "es": "boca"
+    },
+    {
+     "p": "未",
+     "es": "aún no (algo que todavía no conocías)"
+    }
+   ],
+   "mn": "La boca (口) prueba algo que todavía no (未) conocía: eso es el sabor. Se lee あじ.",
+   "words": [
+    "v:味"
+   ],
+   "confuse": [
+    "j:妹",
+    "j:未"
+   ]
+  },
+  {
+   "id": "j:家",
+   "ch": "家",
+   "es": [
+    "casa"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "いえ",
+    "うち"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "豕",
+     "es": "cerdo"
+    }
+   ],
+   "mn": "Imaginá un cerdo (豕) bajo el techo (宀): la casa de campo, con todos adentro. 家 solo se lee いえ.",
+   "words": [
+    "v:家"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-shimau",
+   "title": "〜てしまう／〜ちゃう — del todo; sin querer (y da pena)",
+   "pattern": "[verbo て] しまいました／[verbo]ちゃった",
+   "explain": "てしまう tiene dos caras. Una es \"hacerlo del todo, hasta el final\" (ぜんぶ 飲んで しまいました: me lo tomé todo); la otra es \"hacerlo sin querer, y da pena\" (かさを わすれて しまいました: ¡me olvidé el paraguas!). Se forma con la forma て más しまいました, y al hablar se acorta: 飲んで しまう → 飲んじゃう, 食べて しまう → 食べちゃう. El error típico es traducirlo como un simple pasado y perder ese tono de \"se me fue de las manos\".",
+   "contrast": "飲みました dice solo el hecho; 飲んで しまいました agrega \"del todo\" o \"y qué le vamos a hacer\". ちゃった es de charla entre confianza; con un cliente o un superior, mejor しまいました."
+  },
+  {
+   "id": "g:nagara",
+   "title": "〜ながら — mientras (el mismo sujeto)",
+   "pattern": "[raíz] ながら [verbo]",
+   "explain": "ながら junta dos acciones que hace la misma persona al mismo tiempo. Se pega a la raíz del verbo ます (聞きます → 聞きながら) y la acción principal, la que importa, va al final: おんがくを 聞きながら はたらきます. El error típico es usarlo cuando hacen cada cosa personas distintas, o poner la acción principal primero.",
+   "contrast": "〜て, 〜て ordena acciones una tras otra (primero una, después la otra); ながら las pone a la vez."
+  },
+  {
+   "id": "g:kata",
+   "title": "〜方 — la manera de…",
+   "pattern": "[raíz] 方",
+   "explain": "方 (かた) se pega a la raíz del verbo y significa \"la manera de…\": 読み方 (cómo se lee), 入れ方 (cómo se prepara), 使い方 (cómo se usa). Lo que en español sería el objeto pasa a の: おちゃを 入れる → おちゃの 入れ方. El error típico es dejar を delante (おちゃを 入れ方 no se dice).",
+   "contrast": "方 acá se lee かた. No lo confundas con ほう de 〜ほうが いい (u35), que compara."
+  },
+  {
+   "id": "g:yasui-nikui",
+   "title": "〜やすい／〜にくい — fácil / difícil de…",
+   "pattern": "[raíz] やすい／にくい",
+   "explain": "やすい y にくい se pegan a la raíz del verbo y dicen que algo es fácil o difícil de hacer: 読みやすい (fácil de leer), 飲みにくい (cuesta tomarlo). Después se conjugan como cualquier adjetivo い: 読みにくかった, 使いやすくない. Ojo: este やすい es \"fácil de\", no 安い (barato), y se escribe en hiragana.",
+   "contrast": "Es una característica de la cosa: この ペンは 書きやすい (esta lapicera escribe bien). No se usa para decir \"me resulta fácil\" en general."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u46-01",
+   "jp": "かさをわすれてしまいました。",
+   "es": "Me olvidé el paraguas.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わすれて",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "しまいました",
+     "g": "g:te-shimau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shimau"
+   ],
+   "build": {
+    "chunks": [
+     "かさを",
+     "わすれて",
+     "しまいました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u46-02",
+   "jp": "ワーキングホリデーのビザがやっと出ました。",
+   "es": "Por fin salió la visa de working holiday.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ワーキングホリデー",
+     "v": "v:ワーキングホリデー"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "やっと",
+     "v": "v:やっと"
+    },
+    {
+     "t": "出ました",
+     "r": "でました",
+     "v": "v:出る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ワーキングホリデーの",
+     "ビザが",
+     "やっと",
+     "出ました"
+    ],
+    "alts": [
+     [
+      "やっと",
+      "ワーキングホリデーの",
+      "ビザが",
+      "出ました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u46-03",
+   "jp": "日本に一年のこります。",
+   "es": "Me quedo un año en Japón.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "一年",
+     "r": "いちねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "のこります",
+     "v": "v:のこる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "日本に",
+     "一年",
+     "のこります"
+    ],
+    "alts": [
+     [
+      "一年",
+      "日本に",
+      "のこります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u46-04",
+   "jp": "カフェではたらきながら、日本語をべんきょうしています。",
+   "es": "Estudio japonés mientras trabajo en un café.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "カフェ",
+     "v": "v:カフェ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらき",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "ながら",
+     "g": "g:nagara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "v": "v:日本語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara"
+   ],
+   "build": {
+    "chunks": [
+     "カフェで",
+     "はたらきながら",
+     "日本語を",
+     "べんきょうしています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u46-05",
+   "jp": "ルシアさんは本物の働き者ですね。",
+   "es": "Usted sí que es una trabajadora de ley, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ルシア"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "本物",
+     "r": "ほんもの",
+     "v": "v:本物"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "働き者",
+     "r": "はたらきもの",
+     "v": "v:働き者"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u46-06",
+   "jp": "茶道じゃありませんが、家で入れやすいおちゃですよ。",
+   "es": "No es ceremonia del té, pero es un té fácil de preparar en casa.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "茶道",
+     "r": "さどう",
+     "v": "v:茶道"
+    },
+    {
+     "t": "じゃありません"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "やすい",
+     "g": "g:yasui-nikui"
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yasui-nikui"
+   ]
+  },
+  {
+   "id": "s:u46-07",
+   "jp": "ノートを見ながら、おちゃの入れ方をならっています。",
+   "es": "Estoy aprendiendo la manera de preparar el té mirando el cuaderno.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "ながら",
+     "g": "g:nagara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ならって",
+     "v": "v:ならう"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara",
+    "g:kata"
+   ]
+  },
+  {
+   "id": "s:u46-08",
+   "jp": "おゆをわかしすぎてしまいました。",
+   "es": "Se me pasó el agua: la hice hervir de más.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "おゆ",
+     "v": "v:おゆ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わかし",
+     "v": "v:わかす"
+    },
+    {
+     "t": "すぎて"
+    },
+    {
+     "t": "しまいました",
+     "g": "g:te-shimau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shimau"
+   ],
+   "build": {
+    "chunks": [
+     "おゆを",
+     "わかしすぎて",
+     "しまいました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u46-09",
+   "jp": "にがくて飲みにくかったですが、ぜんぶ飲んじゃいました。",
+   "es": "Estaba amargo y costaba tomarlo, pero me lo tomé todo.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "にがくて",
+     "v": "v:にがい"
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "にくかった",
+     "g": "g:yasui-nikui"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "飲ん",
+     "r": "のん",
+     "v": "v:飲む"
+    },
+    {
+     "t": "じゃいました",
+     "g": "g:te-shimau"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yasui-nikui",
+    "g:te-shimau"
+   ]
+  },
+  {
+   "id": "s:u46-10",
+   "jp": "のこしてもよかったですよ。",
+   "es": "Hubiera podido dejarlo, ¿sabe?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "のこして",
+     "v": "v:のこす"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u46-11",
+   "jp": "しっぱいしてしまいましたが、いいけいけんです。",
+   "es": "Me salió mal, pero es una buena experiencia.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しっぱい",
+     "v": "v:しっぱい"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "しまいました",
+     "g": "g:te-shimau"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "けいけん",
+     "v": "v:けいけん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shimau"
+   ]
+  },
+  {
+   "id": "s:u46-12",
+   "jp": "このちゃわんの使い方をおしえてください。",
+   "es": "Enséñeme cómo se usa este cuenco, por favor.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ちゃわん",
+     "v": "v:ちゃわん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "使い方",
+     "r": "つかいかた",
+     "v": "v:使い方",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kata"
+   ],
+   "build": {
+    "chunks": [
+     "このちゃわんの",
+     "使い方を",
+     "おしえて",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u46-13",
+   "jp": "このちゃわんは小さいので、もちやすいですよ。",
+   "es": "Este cuenco es chico, así que es fácil de sostener.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ちゃわん",
+     "v": "v:ちゃわん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もち",
+     "v": "v:もつ"
+    },
+    {
+     "t": "やすい",
+     "g": "g:yasui-nikui"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yasui-nikui"
+   ]
+  },
+  {
+   "id": "s:u46-14",
+   "jp": "味はうすいですが、ハナさんのはもっとこい茶色でしたよ。",
+   "es": "El sabor es suave, pero el de Hana era de un marrón más oscuro.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "味",
+     "r": "あじ",
+     "v": "v:味"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "うすい",
+     "v": "v:うすい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "こい",
+     "v": "v:こい"
+    },
+    {
+     "t": "茶色",
+     "r": "ちゃいろ",
+     "v": "v:茶色"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u46-15",
+   "jp": "この住所は、かんじが古くて読みにくいです。",
+   "es": "Esta dirección tiene los kanji tan viejos que cuesta leerla.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "v": "v:住所"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんじ",
+     "v": "v:かんじ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "古くて",
+     "r": "ふるくて",
+     "v": "v:古い"
+    },
+    {
+     "t": "読み",
+     "r": "よみ",
+     "v": "v:読む"
+    },
+    {
+     "t": "にくい",
+     "g": "g:yasui-nikui"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:yasui-nikui"
+   ]
+  },
+  {
+   "id": "s:u46-16",
+   "jp": "このかんじの読み方をおしえてください。",
+   "es": "Enséñeme cómo se lee este kanji, por favor.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "かんじ",
+     "v": "v:かんじ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "読み",
+     "r": "よみ",
+     "v": "v:読む"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kata"
+   ],
+   "build": {
+    "chunks": [
+     "このかんじの",
+     "読み方を",
+     "おしえて",
+     "ください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u46-17",
+   "jp": "それは、おちゃを飲みながら、いっしょに読みましょう。",
+   "es": "Eso lo leemos juntos, tomando té.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "ながら",
+     "g": "g:nagara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "読みましょう",
+     "r": "よみましょう",
+     "v": "v:読む"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara"
+   ]
+  },
+  {
+   "id": "s:u46-18",
+   "jp": "うちで、おんがくを聞きながら、入れ方をれんしゅうしています。",
+   "es": "En casa practico la manera de prepararlo mientras escucho música.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おんがく",
+     "v": "v:おんがく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞き",
+     "r": "きき",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ながら",
+     "g": "g:nagara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara",
+    "g:kata"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Se me pasó el agua",
+  "lines": [
+   {
+    "narr": "Llueve como llueve en junio. Lucía entra con el pelo mojado y el pasaje nuevo, impreso, en la mano: ya cambió el de vuelta. Se ríe antes de saludar."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-01"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-02"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-03"
+   },
+   {
+    "narr": "Trabaja de día en un café. Esta noche Mori se pasó por el local para enseñarle la receta del cuaderno: pone en el mostrador una tetera, un cuenco y el cuaderno, abierto en la receta del té, y Lucía sirve la primera taza."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-08"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-09"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-11"
+   },
+   {
+    "narr": "Lo intenta otra vez, con más cuidado. Mori prueba la segunda taza despacio. Lucía mira la dirección que está al pie de la primera página, escrita con una letra muy vieja."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u46-14"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-15"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u46-16"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u46-17"
+   }
+  ],
+  "recap": "Frente a la foto de Lucía, Mori admitió que ヨルマート se levantó donde estuvo la casa de té de Hana, la bisabuela de Lucía. Después le devolvió el cuaderno del turno, y ella decidió que se quedara en el local, bajo el mostrador.",
+  "hook": "El té de Hana era más oscuro que el que sale con la receta, y en la primera página hay kanji viejos que Lucía todavía no sabe leer. ¿Qué escribió Hana ahí que la receta no dice?",
+  "questions": [
+   {
+    "q": "¿Cuánto tiempo se queda Lucía en Japón?",
+    "options": [
+     "Un año",
+     "Un mes",
+     "Hasta la primavera"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué pasó con la primera taza?",
+    "options": [
+     "Salió amarga porque el agua se pasó de hervor",
+     "Se cayó el cuenco",
+     "Quedó sin sabor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pide Lucía a Mori al final?",
+    "options": [
+     "Que le enseñe a leer un kanji del cuaderno",
+     "Que le preste un paraguas",
+     "Que pruebe otra taza"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

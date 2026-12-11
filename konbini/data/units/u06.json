@@ -1,0 +1,416 @@
+{
+ "id": "u06",
+ "n": 6,
+ "level": "kana",
+ "title": "Cierre de caja",
+ "theme": "Hiragana ら り る れ ろ わ を ん",
+ "character": "c:tencho",
+ "intro": "A las cuatro de la madrugada Mori cuenta la caja en voz baja. Te enseña a despedir a los clientes y a señalar las cosas del local.",
+ "kana": [
+  "k:ら",
+  "k:り",
+  "k:る",
+  "k:れ",
+  "k:ろ",
+  "k:わ",
+  "k:を",
+  "k:ん"
+ ],
+ "vocab": [
+  {
+   "id": "v:これ",
+   "jp": "これ",
+   "kana": "これ",
+   "es": [
+    "esto"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:それ",
+   "jp": "それ",
+   "kana": "それ",
+   "es": [
+    "eso"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:あれ",
+   "jp": "あれ",
+   "kana": "あれ",
+   "es": [
+    "aquello"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:わたし",
+   "jp": "わたし",
+   "kana": "わたし",
+   "es": [
+    "yo"
+   ],
+   "pos": "pn"
+  },
+  {
+   "id": "v:きれい",
+   "jp": "きれい",
+   "kana": "きれい",
+   "es": [
+    "lindo",
+    "limpio"
+   ],
+   "pos": "adj-na",
+   "note": "termina en い pero es adjetivo な"
+  },
+  {
+   "id": "v:おもしろい",
+   "jp": "おもしろい",
+   "kana": "おもしろい",
+   "es": [
+    "interesante",
+    "divertido (gracioso)"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:わるい",
+   "jp": "わるい",
+   "kana": "わるい",
+   "es": [
+    "malo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:みかん",
+   "jp": "みかん",
+   "kana": "みかん",
+   "es": [
+    "mandarina"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:すみません",
+   "jp": "すみません",
+   "kana": "すみません",
+   "es": [
+    "disculpe",
+    "perdón",
+    "gracias (por la molestia)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:こんにちは",
+   "jp": "こんにちは",
+   "kana": "こんにちは",
+   "es": [
+    "hola",
+    "buenas tardes"
+   ],
+   "pos": "exp",
+   "note": "la は se lee \"wa\""
+  },
+  {
+   "id": "v:おやすみなさい",
+   "jp": "おやすみなさい",
+   "kana": "おやすみなさい",
+   "es": [
+    "buenas noches (al irse a dormir)"
+   ],
+   "pos": "exp"
+  },
+  {
+   "id": "v:さようなら",
+   "jp": "さようなら",
+   "kana": "さようなら",
+   "es": [
+    "adiós"
+   ],
+   "pos": "exp",
+   "note": "tiene tono de despedida larga; en el local casi no se usa"
+  },
+  {
+   "id": "v:いくら",
+   "jp": "いくら",
+   "kana": "いくら",
+   "es": [
+    "¿cuánto (cuesta)?"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [],
+ "grammar": [],
+ "sentences": [
+  {
+   "id": "s:u06-01",
+   "jp": "これ、わるい。",
+   "es": "Esta está mala.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-02",
+   "jp": "それ、いい。",
+   "es": "Esa está buena.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-03",
+   "jp": "みかん、いくら？",
+   "es": "La mandarina, ¿cuánto sale?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "みかん",
+     "v": "v:みかん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-04",
+   "jp": "あれ。",
+   "es": "Aquello.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あれ",
+     "v": "v:あれ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-05",
+   "jp": "きれい。",
+   "es": "Qué lindo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きれい",
+     "v": "v:きれい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-06",
+   "jp": "さようなら。",
+   "es": "Adiós.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さようなら",
+     "v": "v:さようなら"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-07",
+   "jp": "いいえ。おやすみなさい。",
+   "es": "No. Buenas noches.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "おやすみなさい",
+     "v": "v:おやすみなさい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-08",
+   "jp": "すみません。",
+   "es": "Perdón.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-09",
+   "jp": "おもしろい！",
+   "es": "¡Qué divertido!",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おもしろい",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ]
+  },
+  {
+   "id": "s:u06-10",
+   "jp": "わたし？",
+   "es": "¿Yo?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Cierre de caja",
+  "lines": [
+   {
+    "narr": "Son las cuatro de la madrugada. Mori cuenta las monedas de la caja en voz baja y, de paso, te enseña a señalar. Levanta una mandarina del cesto y la aprieta con el pulgar."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u06-01"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u06-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u06-03"
+   },
+   {
+    "narr": "Mori te muestra tres dedos para el precio y se acerca a la puerta de la trastienda. Detrás de la puerta hay pegada una foto vieja: una mujer joven frente a una casa de té con un cartel de madera. Mori la señala sin mirarte. Falta poco para el fin del turno, y enseguida vas a ensayar la despedida."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u06-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u06-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u06-06"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u06-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u06-08"
+   }
+  ],
+  "recap": "Mori te dio el cuaderno del turno; en la primera página hay una letra prolija que no es la suya.",
+  "hook": "¿Qué tiene que ver esa casa de té con ヨルマート, y quién es la mujer joven de la puerta?",
+  "questions": [
+   {
+    "q": "¿Qué quiere saber el jugador sobre la mandarina?",
+    "options": [
+     "de dónde viene",
+     "cuánto cuesta",
+     "si está madura"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué comenta el jugador al ver la foto detrás de la puerta?",
+    "options": [
+     "que es linda",
+     "que está mal",
+     "que es divertida"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Cuando el jugador dice さようなら, ¿qué le responde Mori?",
+    "options": [
+     "こんにちは",
+     "いいえ。おやすみなさい。",
+     "あれ。"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,1333 @@
+{
+ "id": "u28",
+ "n": 28,
+ "level": "N5",
+ "title": "Horas extra",
+ "theme": "Oficina; encadenar con 〜て; 〜てから; もう／まだ",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san compra tres bebidas energizantes. Hace horas extra todas las noches, y el jefe acaba de ponerle un viaje de trabajo justo el fin de semana del cumpleaños de Mika.",
+ "vocab": [
+  {
+   "id": "v:会社",
+   "jp": "会社",
+   "kana": "かいしゃ",
+   "es": [
+    "empresa",
+    "oficina"
+   ],
+   "pos": "n",
+   "note": "会社 = la empresa como organización; también el lugar donde se trabaja."
+  },
+  {
+   "id": "v:会う",
+   "jp": "会う",
+   "kana": "あう",
+   "es": [
+    "encontrarse (con alguien)",
+    "ver a alguien"
+   ],
+   "pos": "v5",
+   "note": "Lleva に con la persona: 友だち に 会います (no を)."
+  },
+  {
+   "id": "v:出る",
+   "jp": "出る",
+   "kana": "でる",
+   "es": [
+    "salir"
+   ],
+   "pos": "v1",
+   "note": "Lleva を con el lugar que se deja: うち を 出ます. Forma て: 出て."
+  },
+  {
+   "id": "v:入る",
+   "jp": "入る",
+   "kana": "はいる",
+   "es": [
+    "entrar"
+   ],
+   "pos": "v5",
+   "note": "Godan aunque termine en -iru: はいります, はいって (no はいて)."
+  },
+  {
+   "id": "v:休む",
+   "jp": "休む",
+   "kana": "やすむ",
+   "es": [
+    "descansar",
+    "faltar (al trabajo)"
+   ],
+   "pos": "v5",
+   "note": "Forma て: 休んで. También sirve para faltar al trabajo o a clase."
+  },
+  {
+   "id": "v:休み",
+   "jp": "休み",
+   "kana": "やすみ",
+   "es": [
+    "descanso",
+    "día libre",
+    "vacaciones"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:出かける",
+   "jp": "出かける",
+   "kana": "でかける",
+   "es": [
+    "salir (a pasear, de casa)"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:おわる",
+   "jp": "おわる",
+   "kana": "おわる",
+   "es": [
+    "terminar(se)"
+   ],
+   "pos": "v5",
+   "note": "Algo que termina solo: かいぎ が おわる."
+  },
+  {
+   "id": "v:はじまる",
+   "jp": "はじまる",
+   "kana": "はじまる",
+   "es": [
+    "empezar"
+   ],
+   "pos": "v5",
+   "note": "Algo que empieza solo: かいぎ が はじまる."
+  },
+  {
+   "id": "v:つとめる",
+   "jp": "つとめる",
+   "kana": "つとめる",
+   "es": [
+    "trabajar (para una empresa)"
+   ],
+   "pos": "v1",
+   "note": "〜に つとめています"
+  },
+  {
+   "id": "v:かいぎ",
+   "jp": "かいぎ",
+   "kana": "かいぎ",
+   "es": [
+    "reunión"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ざんぎょう",
+   "jp": "ざんぎょう",
+   "kana": "ざんぎょう",
+   "es": [
+    "horas extra"
+   ],
+   "pos": "vs",
+   "note": "Se usa con する: ざんぎょうを します."
+  },
+  {
+   "id": "v:つかれる",
+   "jp": "つかれる",
+   "kana": "つかれる",
+   "es": [
+    "cansarse"
+   ],
+   "pos": "v1",
+   "note": "つかれました = estoy cansado"
+  },
+  {
+   "id": "v:いそがしい",
+   "jp": "いそがしい",
+   "kana": "いそがしい",
+   "es": [
+    "ocupado"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:もう",
+   "jp": "もう",
+   "kana": "もう",
+   "es": [
+    "ya"
+   ],
+   "pos": "adv",
+   "note": "Con ました = \"ya\"; con ません = \"ya no\" (todavía no lo vemos)."
+  },
+  {
+   "id": "v:まだ",
+   "jp": "まだ",
+   "kana": "まだ",
+   "es": [
+    "todavía"
+   ],
+   "pos": "adv",
+   "note": "まだ 〜ていません = \"todavía no\". No se dice まだ 〜ませんでした."
+  },
+  {
+   "id": "v:メール",
+   "jp": "メール",
+   "kana": "メール",
+   "es": [
+    "correo electrónico",
+    "mensaje"
+   ],
+   "pos": "n",
+   "note": "Sirve para e-mail y para mensajes de texto."
+  },
+  {
+   "id": "v:しゅっちょう",
+   "jp": "しゅっちょう",
+   "kana": "しゅっちょう",
+   "es": [
+    "viaje de trabajo"
+   ],
+   "pos": "vs",
+   "note": "Se usa con する: しゅっちょうします."
+  },
+  {
+   "id": "v:はやい",
+   "jp": "はやい",
+   "kana": "はやい",
+   "es": [
+    "temprano",
+    "rápido"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:おそい",
+   "jp": "おそい",
+   "kana": "おそい",
+   "es": [
+    "tarde",
+    "lento"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:もうすぐ",
+   "jp": "もうすぐ",
+   "kana": "もうすぐ",
+   "es": [
+    "dentro de poco"
+   ],
+   "pos": "adv",
+   "note": "Falta poco: もうすぐ 〜です."
+  },
+  {
+   "id": "v:すぐ",
+   "jp": "すぐ",
+   "kana": "すぐ",
+   "es": [
+    "enseguida"
+   ],
+   "pos": "adv",
+   "note": "Enseguida, sin demora: すぐ 行きます."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:会",
+   "ch": "会",
+   "es": [
+    "encontrarse",
+    "reunión"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "あ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "人",
+     "es": "techito"
+    },
+    {
+     "p": "云",
+     "es": "decir"
+    }
+   ],
+   "mn": "Bajo un mismo techo hay gente que charla (\"decir\"): se encontraron. Así nace la reunión (かい) y el verbo あう.",
+   "words": [
+    "v:会社",
+    "v:会う"
+   ]
+  },
+  {
+   "id": "j:社",
+   "ch": "社",
+   "es": [
+    "santuario",
+    "empresa"
+   ],
+   "on": [
+    "シャ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "礻",
+     "es": "altar"
+    },
+    {
+     "p": "土",
+     "es": "tierra"
+    }
+   ],
+   "mn": "Un altar sobre la tierra: un santuario donde se junta la comunidad. Con 会 forma 会社: el lugar donde el grupo se reúne a trabajar.",
+   "words": [
+    "v:会社"
+   ]
+  },
+  {
+   "id": "j:出",
+   "ch": "出",
+   "es": [
+    "salir"
+   ],
+   "on": [
+    "シュツ"
+   ],
+   "kun": [
+    "で",
+    "だ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "出",
+     "es": "un brote que asoma de una maceta, de adentro hacia afuera"
+    }
+   ],
+   "mn": "Un brote que sube y se asoma por el borde de la maceta: sale. Como 入, pero al revés: acá todo va hacia afuera.",
+   "words": [
+    "v:出る",
+    "v:出かける"
+   ],
+   "confuse": [
+    "j:山"
+   ]
+  },
+  {
+   "id": "j:入",
+   "ch": "入",
+   "es": [
+    "entrar"
+   ],
+   "on": [
+    "ニュウ"
+   ],
+   "kun": [
+    "はい",
+    "い"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "入",
+     "es": "una flecha que se mete por una abertura"
+    }
+   ],
+   "mn": "Una cuña que se mete en la abertura: entra. Cuidado, no es 人: en 入 el trazo largo va por la derecha y se mete; en 人 es la persona de pie.",
+   "words": [
+    "v:入る"
+   ],
+   "confuse": [
+    "j:人",
+    "j:八"
+   ]
+  },
+  {
+   "id": "j:休",
+   "ch": "休",
+   "es": [
+    "descansar"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "やす"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "木",
+     "es": "árbol"
+    }
+   ],
+   "mn": "Una persona apoyada contra un árbol: descansa a la sombra. Es el descanso de 休み y de 休む.",
+   "words": [
+    "v:休む",
+    "v:休み"
+   ],
+   "confuse": [
+    "j:体",
+    "j:本"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-sequence",
+   "title": "〜て、〜て… — encadenar acciones en orden",
+   "pattern": "[verbo]て、[verbo]ます",
+   "explain": "Cuando contás varias cosas que hiciste una tras otra, no ponés ます en todas: ponés la forma て en todas menos la última, y solo la última dice el tiempo (ます, ました). Funciona como las comas y la \"y\" del castellano: \"abrí la puerta, entré y compré\". Error típico: poner ます en cada verbo o meter と entre acciones; el orden de los て es el orden en que pasaron las cosas.",
+   "contrast": "と une cosas (sustantivos), no acciones: パンとミルク, pero 買って、飲みます. Para empezar una frase nueva con \"y después\" se usa それから."
+  },
+  {
+   "id": "g:te-kara",
+   "title": "〜てから — después de hacer…",
+   "pattern": "[verbo]てから、[verbo]",
+   "explain": "Con 〜てから decís \"después de hacer tal cosa\": la forma て más から, y recién ahí la segunda acción. Deja bien claro que la primera termina antes de que arranque la otra. Error típico: decir 食べますから, que significa \"porque como\", no \"después de comer\".",
+   "contrast": "〜てから marca el orden (\"después de\"); 〜ますから da una razón (\"porque\"). Y un 〜て、〜 a secas solo encadena, sin subrayar que lo primero ya terminó."
+  },
+  {
+   "id": "g:mou-mada",
+   "title": "もう〜ました／まだ〜ていません",
+   "pattern": "もう [verbo]ました／まだ [verbo]ていません",
+   "explain": "もう〜ました quiere decir \"ya lo hice\" y まだ〜ていません \"todavía no lo hice\". Para \"todavía no\" se usa ています en negativo, no el pasado: la acción sigue sin hacerse. Error típico: decir まだ食べませんでした, que suena a \"no comí (y listo)\", sin la idea de que aún falta.",
+   "contrast": "もう〜ません no es \"todavía no\" sino \"ya no\" (もう 行きません = no voy más). Al preguntar, もう〜ましたか se contesta はい、もう〜ました o いいえ、まだです."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u28-01",
+   "jp": "会社を出て、ここへ来ました。",
+   "es": "Salí de la empresa y vine para acá.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る",
+     "g": "g:te-sequence"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-sequence"
+   ],
+   "build": {
+    "chunks": [
+     "会社を",
+     "出て",
+     "ここへ",
+     "来ました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-02",
+   "jp": "今日は、かいぎをして、メールを書いて、ざんぎょうをしました。",
+   "es": "Hoy tuve una reunión, escribí mails e hice horas extra.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かいぎ",
+     "v": "v:かいぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する",
+     "g": "g:te-sequence"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く",
+     "g": "g:te-sequence"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ざんぎょう",
+     "v": "v:ざんぎょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-sequence"
+   ],
+   "build": {
+    "chunks": [
+     "今日は",
+     "かいぎをして",
+     "メールを書いて",
+     "ざんぎょうをしました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-03",
+   "jp": "ドアをあけて、店に入りました。",
+   "es": "Abrí la puerta y entré a la tienda.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あけて",
+     "v": "v:あける",
+     "g": "g:te-sequence"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入りました",
+     "r": "はいりました",
+     "v": "v:入る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-sequence"
+   ],
+   "build": {
+    "chunks": [
+     "ドアを",
+     "あけて",
+     "店に",
+     "入りました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-04",
+   "jp": "しゅっちょうからかえって、すぐ会社に行きました。",
+   "es": "Volví del viaje de trabajo y enseguida fui a la oficina.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しゅっちょう",
+     "v": "v:しゅっちょう"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる",
+     "g": "g:te-sequence"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-sequence"
+   ],
+   "build": {
+    "chunks": [
+     "しゅっちょうから",
+     "かえって",
+     "すぐ",
+     "会社に",
+     "行きました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-05",
+   "jp": "かいぎがおわってから、ざんぎょうをします。",
+   "es": "Después de la reunión, hago horas extra.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かいぎ",
+     "v": "v:かいぎ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おわって",
+     "v": "v:おわる"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:te-kara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ざんぎょう",
+     "v": "v:ざんぎょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara"
+   ],
+   "build": {
+    "chunks": [
+     "かいぎが",
+     "おわってから",
+     "ざんぎょうを",
+     "します"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-06",
+   "jp": "メールを書いてから、出かけます。",
+   "es": "Escribo el mail y después salgo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:te-kara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出かけます",
+     "r": "でかけます",
+     "v": "v:出かける"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara"
+   ],
+   "build": {
+    "chunks": [
+     "メールを",
+     "書いてから",
+     "出かけます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-07",
+   "jp": "しごとがおわってから、ごはんを食べませんか。",
+   "es": "Cuando termine el trabajo, ¿por qué no come algo?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おわって",
+     "v": "v:おわる"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:te-kara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "v": "v:食べる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara"
+   ],
+   "build": {
+    "chunks": [
+     "しごとが",
+     "おわってから",
+     "ごはんを",
+     "食べませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-08",
+   "jp": "少し休んでから、レジをおねがいします。",
+   "es": "Descansá un ratito y después encargate de la caja.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "休んで",
+     "r": "やすんで",
+     "v": "v:休む"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:te-kara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おねがいします",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara"
+   ],
+   "build": {
+    "chunks": [
+     "少し",
+     "休んでから",
+     "レジを",
+     "おねがいします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-09",
+   "jp": "もうお子さんに会いましたか。",
+   "es": "¿Ya vio a su hija?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もう",
+     "v": "v:もう",
+     "g": "g:mou-mada"
+    },
+    {
+     "t": "お子さん",
+     "r": "おこさん",
+     "v": "v:お子さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会いました",
+     "r": "あいました",
+     "v": "v:会う"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mou-mada"
+   ],
+   "build": {
+    "chunks": [
+     "もう",
+     "お子さんに",
+     "会いましたか"
+    ],
+    "alts": [
+     [
+      "お子さんに",
+      "もう",
+      "会いましたか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u28-10",
+   "jp": "いいえ、まだ会っていません。",
+   "es": "No, todavía no nos vimos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ",
+     "g": "g:mou-mada"
+    },
+    {
+     "t": "会っていません",
+     "r": "あっていません",
+     "v": "v:会う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mou-mada"
+   ]
+  },
+  {
+   "id": "s:u28-11",
+   "jp": "ごはんは、まだ食べていません。",
+   "es": "Todavía no comí.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ",
+     "g": "g:mou-mada"
+    },
+    {
+     "t": "食べていません",
+     "r": "たべていません",
+     "v": "v:食べる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mou-mada"
+   ]
+  },
+  {
+   "id": "s:u28-12",
+   "jp": "かいぎは、まだはじまっていません。",
+   "es": "La reunión todavía no empezó.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かいぎ",
+     "v": "v:かいぎ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ",
+     "g": "g:mou-mada"
+    },
+    {
+     "t": "はじまっていません",
+     "v": "v:はじまる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mou-mada"
+   ]
+  },
+  {
+   "id": "s:u28-13",
+   "jp": "いそがしくて、つかれました。",
+   "es": "Estuve ocupado y me cansé.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "いそがしくて",
+     "v": "v:いそがしい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つかれました",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u28-14",
+   "jp": "しごとは、あさがはやくて、よるがおそいです。",
+   "es": "En el trabajo, a la mañana se empieza temprano y a la noche se termina tarde.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "はやくて",
+     "v": "v:はやい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おそい",
+     "v": "v:おそい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "しごとは",
+     "あさが",
+     "はやくて",
+     "よるが",
+     "おそいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u28-15",
+   "jp": "もうすぐ、しゅうでんですよ。",
+   "es": "Falta poco para el último tren.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "もうすぐ",
+     "v": "v:もうすぐ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゅうでん",
+     "v": "v:しゅうでん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u28-16",
+   "jp": "ずっと、この会社につとめています。",
+   "es": "Hace mucho que trabajo en esta empresa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "つとめています",
+     "v": "v:つとめる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u28-17",
+   "jp": "もう休みをおねがいしましたか。",
+   "es": "¿Ya pidió el día libre?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "休み",
+     "r": "やすみ",
+     "v": "v:休み"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おねがいしました",
+     "v": "v:おねがいします"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u28-18",
+   "jp": "まだです。",
+   "es": "Todavía no.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Tres latas y un cumpleaños",
+  "lines": [
+   {
+    "narr": "Tanaka-san deja tres bebidas energizantes sobre el mostrador. Tiene la corbata floja y los ojos cansados."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u28-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u28-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u28-11"
+   },
+   {
+    "narr": "El celular de Tanaka-san vibra: es un mail del jefe. Un viaje de trabajo, justo el fin de semana del cumpleaños de Mika, en marzo. Tanaka-san guarda el celular sin decir nada."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u28-09"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u28-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u28-17"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u28-18"
+   },
+   {
+    "narr": "Tanaka-san mira las tres latas, paga y se queda un momento parado en la puerta antes de salir."
+   }
+  ],
+  "recap": "Tanaka-san eligió la cajita chica y barata para su hija porque a ella le gustan las cosas pequeñas, y se sorprendió de saberlo.",
+  "hook": "¿Elegirá Tanaka-san el trabajo, como siempre, o a su hija?",
+  "questions": [
+   {
+    "q": "¿Qué hizo Tanaka-san hoy en la empresa?",
+    "options": [
+     "Tuvo una reunión, escribió mails e hizo horas extra",
+     "Viajó por trabajo y volvió enseguida",
+     "Se tomó el día libre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le contesta Tanaka-san a Mori cuando le propone comer algo?",
+    "options": [
+     "Que ya comió",
+     "Que todavía no comió",
+     "Que no tiene hambre"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Cuando le preguntás si ya vio a su hija, ¿qué responde?",
+    "options": [
+     "Que ya la vio",
+     "Que todavía no se vieron",
+     "Que la ve todos los días"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

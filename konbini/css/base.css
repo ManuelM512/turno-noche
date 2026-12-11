@@ -1,0 +1,332 @@
+/* ==========================================================================
+   Turno Noche / ヨルマート — base.css
+   Tokens, reset, typography, page frame (night street), utilities.
+   No external resources. Art = CSS gradients, inline SVG, emoji, system fonts.
+   ========================================================================== */
+
+/* ---- Registered properties so the sky can glide from night to dawn ------- */
+@property --sky-top  { syntax: "<color>";  inherits: true; initial-value: #060c20; }
+@property --sky-mid  { syntax: "<color>";  inherits: true; initial-value: #0c1b42; }
+@property --sky-bot  { syntax: "<color>";  inherits: true; initial-value: #19306a; }
+@property --sky-glow { syntax: "<color>";  inherits: true; initial-value: rgb(84 104 212 / .22); }
+@property --bldg     { syntax: "<color>";  inherits: true; initial-value: #070d20; }
+@property --star     { syntax: "<number>"; inherits: true; initial-value: .85; }
+@property --win      { syntax: "<number>"; inherits: true; initial-value: .75; }
+
+:root {
+  /* Art direction (docs/ART-DIRECTION.md): night indigo, warm ivory paper with dark warm ink,
+     wood for counter and shelf, vermilion for the main action and the hanko, amber clock digits. */
+
+  /* ---- Colour: the night outside ---------------------------------------- */
+  --night-950: #0a1024;
+  --night-900: #0f1730;   /* background */
+  --night-800: #16213f;   /* bars */
+  --night-700: #22305a;   /* borders */
+  --night-600: #34467a;
+  --neon-pink: #ff6f7d;   /* neon accent */
+
+  /* ---- Colour: paper (warm ivory; the old "fluo" names are kept for the kit) */
+  --fluo-50:  #fbf6e9;
+  --fluo-100: #f4ead4;    /* paper card */
+  --fluo-200: #e9dcbf;    /* old paper / memo */
+  --fluo-300: #d8c6a2;    /* paper edge */
+  --fluo-400: #b49d77;    /* paper shadow edge */
+  --paper-ivory: #f4ead4;
+  --paper-old:   #e9dcbf;
+
+  /* ---- Colour: wood (counter, shelf) ------------------------------------ */
+  --wood-1: #8a5a35;
+  --wood-2: #5b3a21;
+  --wood-3: #3f2716;
+  --wood-grain:
+    repeating-linear-gradient(178deg, rgb(255 230 190 / .05) 0 2px, transparent 2px 9px, rgb(40 20 5 / .07) 9px 10px, transparent 10px 23px),
+    repeating-linear-gradient(181deg, transparent 0 37px, rgb(40 20 5 / .10) 37px 39px, transparent 39px 71px),
+    radial-gradient(ellipse 30% 6% at 22% 40%, rgb(40 20 5 / .14), transparent 70%),
+    radial-gradient(ellipse 24% 5% at 76% 72%, rgb(40 20 5 / .12), transparent 70%);
+  --wood: var(--wood-grain), linear-gradient(180deg, var(--wood-1), var(--wood-2));
+  --paper-grain:
+    radial-gradient(circle at 20% 30%, rgb(120 90 40 / .05) 0 1px, transparent 1.5px) 0 0 / 7px 7px,
+    radial-gradient(circle at 70% 80%, rgb(120 90 40 / .04) 0 1px, transparent 1.5px) 0 0 / 11px 11px;
+
+  /* ---- Colour: text ----------------------------------------------------- */
+  --ink:       #2a2118;   /* on paper, AAA */
+  --ink-soft:  #574837;   /* secondary, AA on every paper tone */
+  --ink-mute:  #6b5d4c;   /* tertiary, AA on paper-ivory (5.3:1) and paper-old (4.7:1) */
+  --moon-text: #f6eedc;   /* on night surfaces */
+  --moon-soft: #c9bda3;   /* secondary on night, AA on night-800 */
+
+  /* ---- Colour: identity ------------------------------------------------- */
+  --vermilion:     #e2552d;   /* main action, hanko */
+  --vermilion-700: #c8411f;
+  --vermilion-900: #8f2a12;   /* vermilion text on paper (7:1) */
+  --vermilion-100: #fbe1d5;
+  --glow-warm:     #ffb347;   /* warm glow + amber clock digits */
+  --clock-amber:   #ffb347;
+  --moon:       #f4c95d;  /* moon yellow (yen coin, moon mark) */
+  --mint:       #36bfa0;
+  --indigo:     #4457c8;  /* calm accent (links on night, "casi") — no longer the main action */
+  --indigo-700: #3344a8;
+  --indigo-900: #1e2a78;
+  --indigo-100: #e6eaff;
+  --neon-moon:  #ffd08a;  /* glow on dark (focus, active nav) */
+  --neon-mint:  #7ff0d2;
+
+  /* ---- Colour: feedback (never alarm red) ------------------------------- */
+  --ok:        #3f8f5a;  --ok-bg:     #e3efd6;  --ok-ink:     #1d4a2a;   /* tea green */
+  --almost:    #4a5ca8;  --almost-bg: #e6e8f6;  --almost-ink: #1f2a66;
+  --amber:     #e39a26;  --amber-bg:  #fbe8c6;  --amber-ink:  #643f00;   /* wrong = amber */
+
+  /* ---- Colour: objects on the counter ----------------------------------- */
+  --counter-1: #8a5a35;  --counter-2: #5b3a21;
+  --paper:     #f4ead4;  /* coffee-stained note */
+  --thermal:   #fbf8f0;  /* receipts, labels */
+  --kraft:     #e3c690;  --kraft-dark: #b08d4f;
+  --postit:    #ffe27a;
+  --lcd-bg:    #0c2418;  --lcd-fg: #8affb8;  --lcd-dim: #58a87d;
+  --lcd-warn-bg: #2a1c05; --lcd-warn-fg: #ffcf70;
+
+  /* ---- Season accents (overridden by [data-season]) --------------------- */
+  --season-accent: #178a73;  /* on light surfaces, >= 3:1 */
+  --season-glow:   #7ff0d2;  /* on dark surfaces */
+  --season-soft:   #d7f2ea;  /* tint backgrounds */
+
+  /* ---- Sky (overridden by [data-hour]) — default = 23h ------------------ */
+  --sky-top: #060c20; --sky-mid: #0c1b42; --sky-bot: #19306a;
+  --sky-glow: rgb(84 104 212 / .22); --bldg: #070d20; --star: .85; --win: .75;
+
+  /* ---- Typography ------------------------------------------------------- */
+  --font-ui:   "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Roboto, "Noto Sans", Arial, sans-serif;
+  --font-jp:   "Yu Gothic UI", "Yu Gothic", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+  --font-hand: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Marker Felt", "Comic Sans MS", cursive;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Yu Mincho", "Hiragino Mincho ProN", serif;
+
+  --fs-xs:    .75rem;    /* 12 */
+  --fs-sm:    .875rem;   /* 14 */
+  --fs-md:    1rem;      /* 16 */
+  --fs-lg:    1.125rem;  /* 18 */
+  --fs-xl:    1.375rem;  /* 22 */
+  --fs-2xl:   1.75rem;   /* 28 */
+  --fs-3xl:   2.25rem;   /* 36 */
+  --fs-4xl:   3.25rem;   /* 52 */
+  --fs-glyph: 5.5rem;    /* 88 — one big kana/kanji */
+  --lh-tight: 1.2;  --lh-body: 1.5;  --lh-jp: 1.9;  --lh-ruby: 2.2;
+
+  /* ---- Spacing (4 px rhythm) -------------------------------------------- */
+  --sp-1: .25rem;  --sp-2: .5rem;  --sp-3: .75rem;  --sp-4: 1rem;
+  --sp-5: 1.5rem;  --sp-6: 2rem;   --sp-7: 3rem;    --sp-8: 4rem;
+
+  /* ---- Radii ------------------------------------------------------------ */
+  --r-sm: 6px;  --r-md: 12px;  --r-lg: 18px;  --r-xl: 26px;  --r-pill: 999px;
+
+  /* ---- Shadows (cool, low, never black-heavy) --------------------------- */
+  --sh-1: 0 1px 2px rgb(40 25 10 / .14), 0 2px 6px rgb(40 25 10 / .08);
+  --sh-2: 0 2px 4px rgb(40 25 10 / .16), 0 8px 18px rgb(20 12 5 / .18);
+  --sh-3: 0 4px 8px rgb(5 8 20 / .30), 0 16px 36px rgb(5 8 20 / .40);
+  --sh-up: 0 -8px 24px rgb(5 8 20 / .30);
+  --sh-inset: inset 0 2px 4px rgb(40 25 10 / .22);
+  --glow-moon: 0 0 6px rgb(255 208 138 / .8), 0 0 18px rgb(255 208 138 / .5);
+  --glow-amber: 0 0 4px rgb(255 179 71 / .85), 0 0 14px rgb(255 150 40 / .55);
+  --glow-btn: 0 0 0 2px rgb(255 179 71 / .55), 0 0 22px rgb(255 140 50 / .45);
+  --glow-mint: 0 0 6px rgb(127 240 210 / .8), 0 0 18px rgb(127 240 210 / .45);
+
+  /* ---- Motion ----------------------------------------------------------- */
+  --dur-fast: 120ms;  --dur: 220ms;  --dur-slow: 420ms;  --dur-sky: 1400ms;
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  /* ---- Layout ----------------------------------------------------------- */
+  --tap: 44px;          /* minimum touch target */
+  --col: 520px;         /* max width of the game column */
+  --z-sticky: 10;  --z-sheet: 40;  --z-toast: 50;
+
+  /* ---- Focus ------------------------------------------------------------ */
+  --focus: #1f3fae;     /* on paper; .on-dark swaps to neon moon */
+
+  color-scheme: light;
+}
+
+/* ---- Hour of the shift: night -> dawn (put on .stage, or any element) ---- */
+[data-hour="23"] { --sky-top:#060c20; --sky-mid:#0c1b42; --sky-bot:#19306a; --sky-glow:rgb(84 104 212 / .22);  --bldg:#070d20; --star:.85; --win:.75; }
+[data-hour="0"]  { --sky-top:#050a1b; --sky-mid:#0a1738; --sky-bot:#14285a; --sky-glow:rgb(84 104 212 / .18);  --bldg:#060b1c; --star:.95; --win:.70; }
+[data-hour="1"]  { --sky-top:#04081a; --sky-mid:#08142f; --sky-bot:#101f4d; --sky-glow:rgb(84 104 212 / .14);  --bldg:#050a19; --star:1;   --win:.60; }
+[data-hour="2"]  { --sky-top:#06061a; --sky-mid:#0e1030; --sky-bot:#1c1a4c; --sky-glow:rgb(120 90 200 / .16);  --bldg:#07071b; --star:1;   --win:.50; }
+[data-hour="3"]  { --sky-top:#080a22; --sky-mid:#141a42; --sky-bot:#2a3068; --sky-glow:rgb(140 110 210 / .22); --bldg:#0a0c26; --star:.8;  --win:.45; }
+[data-hour="4"]  { --sky-top:#131d4a; --sky-mid:#304580; --sky-bot:#7a6fa6; --sky-glow:rgb(255 150 130 / .32); --bldg:#131a3c; --star:.35; --win:.30; }
+[data-hour="5"]  { --sky-top:#3a5a98; --sky-mid:#8d94c4; --sky-bot:#f2b08e; --sky-glow:rgb(255 196 130 / .55); --bldg:#28305a; --star:0;   --win:.15; }
+
+/* ---- Season: only a few accent variables (+ one decorative detail) ------- */
+[data-season="haru"]  { --season-accent:#c0467a; --season-glow:#ffb8d0; --season-soft:#fde4ee; }
+[data-season="tsuyu"] { --season-accent:#2f78b8; --season-glow:#9fd0f7; --season-soft:#dcecf9; }
+[data-season="natsu"] { --season-accent:#b86e00; --season-glow:#ffd166; --season-soft:#fff0c9; }
+[data-season="aki"]   { --season-accent:#bd4f1a; --season-glow:#ffa05e; --season-soft:#fde5d4; }
+[data-season="fuyu"]  { --season-accent:#4a72b8; --season-glow:#d3e6ff; --season-soft:#e3edfb; }
+
+[data-hour] {
+  transition: --sky-top var(--dur-sky) ease, --sky-mid var(--dur-sky) ease, --sky-bot var(--dur-sky) ease,
+              --sky-glow var(--dur-sky) ease, --bldg var(--dur-sky) ease, --star var(--dur-sky) ease, --win var(--dur-sky) ease;
+}
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+body {
+  min-height: 100vh; min-height: 100dvh;
+  font: 400 var(--fs-md)/var(--lh-body) var(--font-ui);
+  color: var(--ink);
+  background: var(--night-950);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img, svg, canvas { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; margin: 0; }
+button { background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; text-align: inherit; }
+button:disabled { cursor: not-allowed; }
+a { color: var(--vermilion-900); }
+hr { border: 0; }
+[hidden] { display: none !important; }
+table { border-collapse: collapse; }
+
+/* Visible focus everywhere. Two-tone so it survives any background. */
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.on-dark { --focus: var(--neon-moon); color: var(--moon-text); }
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+[lang="ja"], .jp { font-family: var(--font-jp); }
+.jp { line-height: var(--lh-jp); overflow-wrap: anywhere; line-break: strict; }
+.jp--lg { font-size: var(--fs-xl); }
+.jp--xl { font-size: var(--fs-2xl); }
+.jp--bold { font-weight: 700; }
+.mono { font-family: var(--font-mono); }
+.hand { font-family: var(--font-hand); }
+
+h1, h2, h3, h4, .h1, .h2, .h3, .h4 { font-family: var(--font-ui); line-height: var(--lh-tight); color: inherit; text-wrap: balance; }
+h1, .h1 { font-size: var(--fs-2xl); font-weight: 800; letter-spacing: -.01em; }
+h2, .h2 { font-size: var(--fs-xl);  font-weight: 700; letter-spacing: -.005em; }
+h3, .h3 { font-size: var(--fs-lg);  font-weight: 700; }
+h4, .h4 { font-size: var(--fs-md);  font-weight: 700; }
+p { text-wrap: pretty; }
+
+.eyebrow { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); }
+.on-dark .eyebrow, .eyebrow--light { color: var(--moon-soft); }
+.small  { font-size: var(--fs-sm); }
+.tiny   { font-size: var(--fs-xs); }
+.muted  { color: var(--ink-mute); }
+.soft   { color: var(--ink-soft); }
+.num    { font-variant-numeric: tabular-nums; }
+.center { text-align: center; }
+.nowrap { white-space: nowrap; }
+.strong { font-weight: 700; }
+
+/* Furigana. rt keeps its space when hidden, so layout never jumps. */
+ruby { ruby-position: over; ruby-align: center; }
+rt { font-family: var(--font-jp); font-size: .48em; font-weight: 500; line-height: 1; color: var(--ink-mute); letter-spacing: .02em; }
+.on-dark rt { color: var(--moon-soft); }
+.furi-off:not(.is-peek) rt { visibility: hidden; }
+.furi-off .is-peek rt, .furi-off.is-peek rt { visibility: visible; }
+
+/* ==========================================================================
+   Page frame: the night fills the viewport, the shop is a centred column.
+   Behind the column (desktop): the current storefront illustration, blurred and darkened
+   (--facade is set on .stage by app.js from js/ui/art.js; plain night colour if it fails).
+   Put data-hour / data-season on .stage.
+   ========================================================================== */
+.stage {
+  position: relative; isolation: isolate;
+  display: flex; justify-content: center;
+  min-height: 100vh; min-height: 100dvh;
+  background: var(--night-950);
+}
+.stage::before {
+  content: ""; position: fixed; inset: 0; z-index: -2;
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 100%, var(--sky-glow), transparent 70%),
+    linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 52%, var(--sky-bot) 100%);
+}
+.stage::after {
+  content: ""; position: fixed; inset: -48px; z-index: -1; pointer-events: none;
+  background: var(--facade, none) center 55% / cover no-repeat;
+  filter: blur(18px) brightness(.42) saturate(.9);
+  transition: background-image var(--dur-sky) ease;
+}
+
+/* The shop column: night indigo; paper surfaces sit on it. */
+.app {
+  position: relative; z-index: 1;
+  width: 100%; max-width: var(--col);
+  min-height: 100vh; min-height: 100dvh;
+  display: flex; flex-direction: column;
+  background:
+    radial-gradient(120% 24% at 50% 0, rgb(80 100 170 / .16), transparent 70%),
+    linear-gradient(180deg, var(--night-900), #111a35 60%, var(--night-950));
+  color: var(--moon-text);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / .05), 0 0 90px rgb(255 160 80 / .06), 0 0 160px rgb(0 0 0 / .55);
+}
+@media (min-width: 520px) {
+  .stage { padding-inline: var(--sp-5); }
+}
+
+/* Screen body inside .app: by default a sheet of warm paper on the night
+   (the three illustrated screens — local, turno, ticket — opt out in screens.css). */
+.screen {
+  flex: 1; display: flex; flex-direction: column; gap: var(--sp-5); padding: var(--sp-5) var(--sp-4) var(--sp-6); min-width: 0;
+  color: var(--ink);
+  background: var(--paper-grain), linear-gradient(180deg, var(--fluo-50), var(--fluo-100) 30%, #efe3c8);
+  margin: 0 6px; border-radius: 14px 14px 0 0;
+  box-shadow: 0 -2px 0 rgb(255 255 255 / .35) inset, 0 10px 30px rgb(0 0 0 / .35);
+}
+.screen--tight { gap: var(--sp-3); }
+
+/* ==========================================================================
+   Utilities
+   ========================================================================== */
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.stack { display: flex; flex-direction: column; gap: var(--gap, var(--sp-4)); min-width: 0; }
+.stack--1 { --gap: var(--sp-1); } .stack--2 { --gap: var(--sp-2); } .stack--3 { --gap: var(--sp-3); }
+.stack--5 { --gap: var(--sp-5); } .stack--6 { --gap: var(--sp-6); }
+.cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gap, var(--sp-2)); }
+.cluster--3 { --gap: var(--sp-3); } .cluster--between { justify-content: space-between; } .cluster--center { justify-content: center; }
+.grow { flex: 1 1 0; min-width: 0; }
+.mt-auto { margin-top: auto; }
+.mt-3 { margin-top: var(--sp-3); } .mt-4 { margin-top: var(--sp-4); } .mt-5 { margin-top: var(--sp-5); }
+.scroll-x { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.scroll-x::-webkit-scrollbar { display: none; }
+.is-hidden { display: none !important; }
+.no-select { user-select: none; -webkit-user-select: none; }
+
+/* ==========================================================================
+   Keyframes (shared by components)
+   ========================================================================== */
+@keyframes blink    { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes pulse    { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+@keyframes slide-up { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes pop      { from { opacity: 0; transform: translateY(6px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes settle   { 0% { transform: scale(.97); } 60% { transform: scale(1.015); } 100% { transform: none; } }
+@keyframes neon     { 0%, 90%, 100% { opacity: 1; } 92% { opacity: .72; } 94% { opacity: 1; } 96% { opacity: .82; } }
+
+/* ==========================================================================
+   Reduced motion: everything calm, decoration off
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .confetti, .sparkle::before, .sparkle::after, .storefront::after { animation: none !important; }
+  .confetti { display: none !important; }
+  .sparkle::before, .sparkle::after { display: none; }
+}

@@ -1,0 +1,1793 @@
+{
+ "id": "u54",
+ "n": 54,
+ "level": "N4",
+ "title": "Dicen que…",
+ "theme": "Lo que se cuenta: 〜そうだ (lo oí), らしい, みたい",
+ "character": "c:yuki",
+ "intro": "A las tres de la mañana suena una videollamada: en Buenos Aires son las tres de la tarde y es primavera. Yuki aparece con el pelo corto y habla con las manos.",
+ "vocab": [
+  {
+   "id": "v:研究",
+   "jp": "研究",
+   "kana": "けんきゅう",
+   "es": [
+    "investigar",
+    "investigación"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:医学",
+   "jp": "医学",
+   "kana": "いがく",
+   "es": [
+    "medicina (la ciencia)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:大学院",
+   "jp": "大学院",
+   "kana": "だいがくいん",
+   "es": [
+    "posgrado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:春夏秋冬",
+   "jp": "春夏秋冬",
+   "kana": "しゅんかしゅうとう",
+   "es": [
+    "las cuatro estaciones"
+   ],
+   "pos": "n",
+   "note": "se lee しゅんかしゅうとう; las estaciones sueltas son はる・なつ・あき・ふゆ"
+  },
+  {
+   "id": "v:多く",
+   "jp": "多く",
+   "kana": "おおく",
+   "es": [
+    "gran parte",
+    "mucho (ante の)"
+   ],
+   "pos": "n",
+   "note": "多くの 人 (no 多い 人)"
+  },
+  {
+   "id": "v:うわさ",
+   "jp": "うわさ",
+   "kana": "うわさ",
+   "es": [
+    "rumor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ニュース",
+   "jp": "ニュース",
+   "kana": "ニュース",
+   "es": [
+    "noticias"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:天気よほう",
+   "jp": "天気よほう",
+   "kana": "てんきよほう",
+   "es": [
+    "pronóstico del tiempo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じしん",
+   "jp": "じしん",
+   "kana": "じしん",
+   "es": [
+    "terremoto"
+   ],
+   "pos": "n",
+   "note": "terremoto o temblor; en Japón son parte de la vida diaria"
+  },
+  {
+   "id": "v:けいさつ",
+   "jp": "けいさつ",
+   "kana": "けいさつ",
+   "es": [
+    "policía"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ほんやく",
+   "jp": "ほんやく",
+   "kana": "ほんやく",
+   "es": [
+    "traducción (escrita)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:しょうかい",
+   "jp": "しょうかい",
+   "kana": "しょうかい",
+   "es": [
+    "presentar (a alguien)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:かんどう",
+   "jp": "かんどう",
+   "kana": "かんどう",
+   "es": [
+    "emocionarse"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:くらべる",
+   "jp": "くらべる",
+   "kana": "くらべる",
+   "es": [
+    "comparar"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:かのじょ",
+   "jp": "かのじょ",
+   "kana": "かのじょ",
+   "es": [
+    "novia",
+    "ella"
+   ],
+   "pos": "pn",
+   "note": "según el contexto es \"novia\" o \"ella\"; en la charla de hoy suele ser \"novia\". Su par かれ también puede ser \"novio\" o \"él\""
+  },
+  {
+   "id": "v:かれ",
+   "jp": "かれ",
+   "kana": "かれ",
+   "es": [
+    "él"
+   ],
+   "pos": "pn",
+   "note": "también \"novio\" en la charla casual; para \"novio\" sin duda se usa かれし"
+  },
+  {
+   "id": "v:かれし",
+   "jp": "かれし",
+   "kana": "かれし",
+   "es": [
+    "novio"
+   ],
+   "pos": "n",
+   "note": "siempre \"novio\"; かれ solo puede ser \"él\" o \"novio\""
+  },
+  {
+   "id": "v:こいびと",
+   "jp": "こいびと",
+   "kana": "こいびと",
+   "es": [
+    "pareja (novio o novia)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:せいかく",
+   "jp": "せいかく",
+   "kana": "せいかく",
+   "es": [
+    "carácter (forma de ser)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まじめ",
+   "jp": "まじめ",
+   "kana": "まじめ",
+   "es": [
+    "serio (responsable)"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:へん",
+   "jp": "へん",
+   "kana": "へん",
+   "es": [
+    "raro (extraño, que no está bien)"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:そっくり",
+   "jp": "そっくり",
+   "kana": "そっくり",
+   "es": [
+    "igualito"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:にる",
+   "jp": "にる",
+   "kana": "にる",
+   "es": [
+    "parecerse"
+   ],
+   "pos": "v1",
+   "note": "casi siempre にて いる"
+  },
+  {
+   "id": "v:ようす",
+   "jp": "ようす",
+   "kana": "ようす",
+   "es": [
+    "aspecto (cómo está algo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:けんか",
+   "jp": "けんか",
+   "kana": "けんか",
+   "es": [
+    "pelea",
+    "pelearse"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:親切",
+   "jp": "親切",
+   "kana": "しんせつ",
+   "es": [
+    "amable (servicial)"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:さいきん",
+   "jp": "さいきん",
+   "kana": "さいきん",
+   "es": [
+    "últimamente"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じつは",
+   "jp": "じつは",
+   "kana": "じつは",
+   "es": [
+    "la verdad es que…"
+   ],
+   "pos": "adv"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:研",
+   "ch": "研",
+   "es": [
+    "investigar",
+    "pulir"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "石",
+     "es": "una piedra"
+    },
+    {
+     "p": "开",
+     "es": "dos tablitas parejas, lisas"
+    }
+   ],
+   "mn": "Una piedra (石) que se frota hasta dejarla pareja y lisa (开): así se pule, y así se investiga, puliendo una idea. En 研究 se lee ケン.",
+   "words": [
+    "v:研究"
+   ]
+  },
+  {
+   "id": "j:究",
+   "ch": "究",
+   "es": [
+    "llegar al fondo",
+    "investigar"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "穴",
+     "es": "una cueva"
+    },
+    {
+     "p": "九",
+     "es": "nueve"
+    }
+   ],
+   "mn": "Una cueva (穴) y el nueve (九) que se mete hasta el fondo: quien investiga entra hasta el último rincón. En 研究 se lee キュウ.",
+   "words": [
+    "v:研究"
+   ],
+   "confuse": [
+    "j:空"
+   ]
+  },
+  {
+   "id": "j:医",
+   "ch": "医",
+   "es": [
+    "medicina",
+    "médico"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "匚",
+     "es": "un estuche abierto"
+    },
+    {
+     "p": "矢",
+     "es": "una flecha"
+    }
+   ],
+   "mn": "Imaginá una flecha (矢) guardada en el botiquín (匚): el médico te la saca y te cura. En 医学 se lee イ.",
+   "words": [
+    "v:医学"
+   ],
+   "confuse": [
+    "j:区"
+   ]
+  },
+  {
+   "id": "j:院",
+   "ch": "院",
+   "es": [
+    "institución",
+    "edificio grande"
+   ],
+   "on": [
+    "イン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "完",
+     "es": "completo"
+    }
+   ],
+   "mn": "Un edificio con muros (阝) donde todo está completo (完): un lugar grande de estudio o de cuidado, como un posgrado. En 大学院 se lee イン.",
+   "words": [
+    "v:大学院"
+   ]
+  },
+  {
+   "id": "j:夏",
+   "ch": "夏",
+   "es": [
+    "verano"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "なつ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "un sombrero"
+    },
+    {
+     "p": "自",
+     "es": "la cara"
+    },
+    {
+     "p": "夂",
+     "es": "unos pies que caminan despacio"
+    }
+   ],
+   "mn": "Alguien con sombrero (一), la cara (自) acalorada y los pies (夂) arrastrándose: así se anda en pleno verano. En 春夏秋冬 se lee カ.",
+   "words": [
+    "v:春夏秋冬"
+   ]
+  },
+  {
+   "id": "j:秋",
+   "ch": "秋",
+   "es": [
+    "otoño"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [
+    "あき"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de arroz"
+    },
+    {
+     "p": "火",
+     "es": "fuego"
+    }
+   ],
+   "mn": "Una espiga (禾) junto al fuego (火): en otoño el arrozal se pone dorado, como si ardiera. En 春夏秋冬 se lee シュウ.",
+   "words": [
+    "v:春夏秋冬"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:sou-hearsay",
+   "title": "〜そうだ — dicen que… (y 〜によると)",
+   "pattern": "[forma simple] そうです／[fuente] に よると",
+   "explain": "Cuando contás algo que oíste o leíste, ponés la forma simple completa y cerrás con そうだ (en cortés, そうです): あしたは 雨が ふるそうです. Con sustantivo y adjetivo な lleva だ: あしたは 雨だそうです, 親切だそうです. Con によると decís de dónde viene la noticia: 天気よほうによると…. El error típico es conjugar そうだ o ponerlo en pasado: el pasado va adentro (ふったそうです), nunca en そう.",
+   "contrast": "No lo confundas con el そう de \"parece\" (u42), que se pega a la raíz: 高そう es \"se ve caro\", pero 高いそう es \"dicen que es caro\". Y らしい también habla de oídas, pero deja la información más lejos de vos."
+  },
+  {
+   "id": "g:rashii",
+   "title": "〜らしい — parece (por lo que se oye); típico de",
+   "pattern": "[forma simple; sust sin だ] らしい",
+   "explain": "Con らしい decís \"parece que…\" apoyándote en algo que te contaron o en indicios, sin garantizar que sea cierto: 近所のびょういんが つうやくを さがして いる らしいです. Va con la forma simple; con sustantivo y adjetivo な se pone sin だ (親切らしい), y si es pasado, 先生だったらしい. Pegado a un nombre también significa \"muy propio de\": ゆきさんらしい es \"es muy de Yuki\".",
+   "contrast": "Con そうだ citás directamente lo que dijeron; con らしい vos sacás la conclusión. Y a diferencia de みたい, que es una impresión tuya, らしい se apoya en información que viene de afuera."
+  },
+  {
+   "id": "g:mitai",
+   "title": "〜みたい — parece; como (casual)",
+   "pattern": "[forma simple; sust／adj な sin だ] みたい",
+   "explain": "みたい es \"parece\" o \"como\", y es más casual que らしい. Expresa tu propia impresión: わらうと こどもみたいだよ. Con sustantivo y adjetivo な va directo, sin だ ni な: こどもみたい, no こどもだみたい. Con verbos y adjetivos va la forma simple: けんかを して いる みたい.",
+   "contrast": "らしい viene de lo que te contaron; みたい, de lo que vos ves u oís. La versión más formal, ようだ, llega más adelante."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u54-01",
+   "jp": "かみのけも、ようすも、ちがう人みたいですね。",
+   "es": "Tanto tu pelo como tu aspecto: parecés otra persona.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "かみのけ",
+     "v": "v:かみのけ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ようす",
+     "v": "v:ようす"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "みたい",
+     "g": "g:mitai"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mitai"
+   ]
+  },
+  {
+   "id": "s:u54-02",
+   "jp": "ここにも春夏秋冬があるけど、日本とくらべると、きせつがちがうんだ。",
+   "es": "Acá también hay cuatro estaciones, pero comparadas con las de Japón, son distintas.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "春夏秋冬",
+     "r": "しゅんかしゅうとう",
+     "v": "v:春夏秋冬"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "くらべる",
+     "v": "v:くらべる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きせつ",
+     "v": "v:きせつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u54-03",
+   "jp": "天気よほうによると、あしたは雨だそうですよ。",
+   "es": "Según el pronóstico del tiempo, mañana llueve.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "天気よほう",
+     "r": "てんきよほう",
+     "v": "v:天気よほう"
+    },
+    {
+     "t": "によると"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "そう",
+     "g": "g:sou-hearsay"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-hearsay"
+   ],
+   "build": {
+    "chunks": [
+     "天気よほうによると",
+     "あしたは",
+     "雨だそうですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u54-04",
+   "jp": "ニュースによると、さっき東京でじしんがあったそうだけど、だいじょうぶ？",
+   "es": "Según las noticias, hace un rato hubo un terremoto en Tokio. ¿Estás bien?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ニュース",
+     "v": "v:ニュース"
+    },
+    {
+     "t": "によると"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "じしん",
+     "v": "v:じしん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あった",
+     "v": "v:ある"
+    },
+    {
+     "t": "そう",
+     "g": "g:sou-hearsay"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-hearsay"
+   ]
+  },
+  {
+   "id": "s:u54-05",
+   "jp": "けいさつによると、けがをした人はいないそうです。",
+   "es": "Según la policía, no hay heridos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "けいさつ",
+     "v": "v:けいさつ"
+    },
+    {
+     "t": "によると",
+     "g": "g:sou-hearsay"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けが",
+     "v": "v:けが"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-hearsay"
+   ]
+  },
+  {
+   "id": "s:u54-06",
+   "jp": "うちの母にそっくりなケイコさんを、しょうかいするね。",
+   "es": "Te presento a Keiko, que es igualita a mi mamá.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "そっくり",
+     "v": "v:そっくり"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ケイコ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうかい",
+     "v": "v:しょうかい"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "うちの母に",
+     "そっくりな",
+     "ケイコさんを",
+     "しょうかいするね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u54-07",
+   "jp": "もしかして、こいびとですか？",
+   "es": "¿Será tu pareja?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もしかして",
+     "v": "v:もしかして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こいびと",
+     "v": "v:こいびと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u54-08",
+   "jp": "かのじょじゃないよ、ともだちだよ。",
+   "es": "No es mi novia, es una amiga.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かのじょ",
+     "v": "v:かのじょ"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u54-09",
+   "jp": "ケイコさんによると、東京のびょういんは、つうやくが少ないそうだ。",
+   "es": "Según Keiko, en los hospitales de Tokio hay pocos intérpretes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "によると",
+     "g": "g:sou-hearsay"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "v": "v:東京"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "少ない",
+     "r": "すくない",
+     "v": "v:少ない"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-hearsay"
+   ],
+   "build": {
+    "chunks": [
+     "ケイコさんによると",
+     "東京のびょういんは",
+     "つうやくが",
+     "少ないそうだ"
+    ],
+    "alts": [
+     [
+      "東京のびょういんは",
+      "ケイコさんによると",
+      "つうやくが",
+      "少ないそうだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u54-10",
+   "jp": "うわさでは、近所のびょういんが、さいきんつうやくをさがしているらしいですよ。",
+   "es": "Según los rumores, el hospital del barrio está buscando intérpretes últimamente.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "うわさ",
+     "v": "v:うわさ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "近所",
+     "r": "きんじょ",
+     "v": "v:近所"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいきん",
+     "v": "v:さいきん"
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "さがして",
+     "v": "v:さがす"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "らしい",
+     "g": "g:rashii"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:rashii"
+   ],
+   "build": {
+    "chunks": [
+     "うわさでは",
+     "近所のびょういんが",
+     "さいきん",
+     "つうやくを",
+     "さがしているらしいですよ"
+    ],
+    "alts": [
+     [
+      "近所のびょういんが",
+      "うわさでは",
+      "さいきん",
+      "つうやくを",
+      "さがしているらしいですよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u54-11",
+   "jp": "ケイコさんは、せいかくも母ににていて、まじめで親切なんだ。",
+   "es": "Keiko se parece a mi mamá también en el carácter: es seria y amable.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せいかく",
+     "v": "v:せいかく"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "にて",
+     "v": "v:にる"
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まじめ",
+     "v": "v:まじめ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "親切",
+     "r": "しんせつ",
+     "v": "v:親切"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u54-12",
+   "jp": "ここは、多くの人が大声で話すから、けんかをしているみたいだよ。",
+   "es": "Acá, como mucha gente habla a los gritos, parece que se estuvieran peleando.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "多く",
+     "r": "おおく",
+     "v": "v:多く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大声",
+     "r": "おおごえ",
+     "v": "v:大声"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けんか",
+     "v": "v:けんか"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "みたい",
+     "g": "g:mitai"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mitai"
+   ],
+   "build": {
+    "chunks": [
+     "ここは",
+     "多くの人が",
+     "大声で話すから",
+     "けんかをしているみたいだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u54-13",
+   "jp": "みんな、手でも話しているみたいだよ。",
+   "es": "Parece que todos hablan también con las manos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "みたい",
+     "g": "g:mitai"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mitai"
+   ]
+  },
+  {
+   "id": "s:u54-14",
+   "jp": "むかしのわたしは、しんぱいしすぎて、へんな人みたいだったよね。",
+   "es": "Antes yo me preocupaba demasiado y parecía una persona rara, ¿no?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "すぎて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "へん",
+     "v": "v:へん"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "みたい",
+     "g": "g:mitai"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mitai"
+   ]
+  },
+  {
+   "id": "s:u54-15",
+   "jp": "でも、ちゃんとれんしゅうするのは、ゆきさんらしいですよ。",
+   "es": "Pero practicar como se debe es muy de vos, Yuki.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆき"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "らしい",
+     "g": "g:rashii"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:rashii"
+   ],
+   "build": {
+    "chunks": [
+     "でも",
+     "ちゃんとれんしゅうするのは",
+     "ゆきさんらしいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u54-16",
+   "jp": "ホストファミリーのお母さんは、むかし先生だったらしいよ。",
+   "es": "Parece que la mamá de la familia anfitriona fue profesora hace mucho.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ホストファミリー",
+     "v": "v:ホストファミリー"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "らしい",
+     "g": "g:rashii"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:rashii"
+   ]
+  },
+  {
+   "id": "s:u54-17",
+   "jp": "ケイコさんは、ほんやくのしごともしているらしいよ。",
+   "es": "Parece que Keiko también hace trabajos de traducción.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほんやく",
+     "v": "v:ほんやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "らしい",
+     "g": "g:rashii"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:rashii"
+   ]
+  },
+  {
+   "id": "s:u54-18",
+   "jp": "じつは、大学院で医学のつうやくを研究したいんだ。",
+   "es": "La verdad es que quiero investigar la interpretación médica en un posgrado.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "じつは",
+     "v": "v:じつは"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大学院",
+     "r": "だいがくいん",
+     "v": "v:大学院"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "医学",
+     "r": "いがく",
+     "v": "v:医学"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "研究",
+     "r": "けんきゅう",
+     "v": "v:研究"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "たい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "じつは",
+     "大学院で",
+     "医学のつうやくを",
+     "研究したいんだ"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Lo que dicen de Tokio",
+  "lines": [
+   {
+    "narr": "Las tres de la mañana. El celular vibra con una videollamada: en Buenos Aires son las tres de la tarde, y Yuki aparece con el pelo corto, hablando con las manos."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u54-01"
+   },
+   {
+    "narr": "Yuki se ríe y mira hacia un costado: una mujer se sienta a su lado frente a la cámara. Es Keiko, intérprete de español en un hospital de Buenos Aires, de familia japonesa: la persona de la que Yuki hablaba en su mail."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u54-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u54-08"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u54-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u54-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u54-10"
+   },
+   {
+    "narr": "Yuki se acuerda de la chica que llegó a tu local con un diccionario y mucho miedo, y se ríe fuerte, con todo el cuerpo."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u54-14"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u54-15"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u54-18"
+   }
+  ],
+  "recap": "En su mail de junio desde Buenos Aires, Yuki te contó que allá junio es invierno, que la familia anfitriona casi no come otra cosa que carne, que el mate se toma entre todos del mismo vaso y que todos se ríen cuando dice «che». Al final escribió que extrañaba el local y que había conocido a una persona encantadora.",
+  "hook": "Yuki quiere estudiar interpretación médica, y en el hospital de tu barrio buscan intérpretes. En noviembre se terminan los seis meses: ¿vuelve a Tokio con un plan, o Buenos Aires se la queda?",
+  "questions": [
+   {
+    "q": "¿Qué dice Yuki de Keiko?",
+    "options": [
+     "Que es su profesora",
+     "Que es una amiga, no su pareja",
+     "Que es su hermana"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Según Keiko, ¿qué pasa en los hospitales de Tokio?",
+    "options": [
+     "Hay pocos intérpretes",
+     "Cierran de noche",
+     "Hay demasiados médicos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué quiere hacer Yuki en un posgrado?",
+    "options": [
+     "Abrir un local",
+     "Estudiar cocina",
+     "Investigar la interpretación médica"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,1197 @@
+{
+ "id": "u25",
+ "n": 25,
+ "level": "N5",
+ "title": "Noche de tifón",
+ "theme": "Clima y estaciones; pasado de adjetivos; でした; でしょう; から (razón)",
+ "character": "c:sato",
+ "intro": "Afuera llueve de costado y Satō-san entra empapada a comprar velas y pilas. Se queda un rato, mirando la lluvia y hablando del verano de antes.",
+ "vocab": [
+  {
+   "id": "v:天気",
+   "jp": "天気",
+   "kana": "てんき",
+   "es": [
+    "tiempo (clima)"
+   ],
+   "pos": "n",
+   "note": "いい天気 = buen tiempo"
+  },
+  {
+   "id": "v:雨",
+   "jp": "雨",
+   "kana": "あめ",
+   "es": [
+    "lluvia"
+   ],
+   "pos": "n",
+   "note": "≠ あめ (caramelo, u22)"
+  },
+  {
+   "id": "v:気分",
+   "jp": "気分",
+   "kana": "きぶん",
+   "es": [
+    "ánimo",
+    "cómo se siente uno"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:はれ",
+   "jp": "はれ",
+   "kana": "はれ",
+   "es": [
+    "cielo despejado",
+    "buen tiempo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:くもり",
+   "jp": "くもり",
+   "kana": "くもり",
+   "es": [
+    "nublado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゆき",
+   "jp": "ゆき",
+   "kana": "ゆき",
+   "es": [
+    "nieve"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふる",
+   "jp": "ふる",
+   "kana": "ふる",
+   "es": [
+    "caer (lluvia, nieve)"
+   ],
+   "pos": "v5",
+   "note": "雨が ふります = llueve"
+  },
+  {
+   "id": "v:はる",
+   "jp": "はる",
+   "kana": "はる",
+   "es": [
+    "primavera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:なつ",
+   "jp": "なつ",
+   "kana": "なつ",
+   "es": [
+    "verano"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あき",
+   "jp": "あき",
+   "kana": "あき",
+   "es": [
+    "otoño"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふゆ",
+   "jp": "ふゆ",
+   "kana": "ふゆ",
+   "es": [
+    "invierno"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きせつ",
+   "jp": "きせつ",
+   "kana": "きせつ",
+   "es": [
+    "estación (del año)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あたたかい",
+   "jp": "あたたかい",
+   "kana": "あたたかい",
+   "es": [
+    "templado",
+    "cálido"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:つめたい",
+   "jp": "つめたい",
+   "kana": "つめたい",
+   "es": [
+    "frío (al tacto)"
+   ],
+   "pos": "adj-i",
+   "note": "さむい es para el clima"
+  },
+  {
+   "id": "v:たぶん",
+   "jp": "たぶん",
+   "kana": "たぶん",
+   "es": [
+    "probablemente",
+    "quizás"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:〜ど",
+   "jp": "〜ど",
+   "kana": "ど",
+   "es": [
+    "grado (temperatura)"
+   ],
+   "pos": "ctr"
+  },
+  {
+   "id": "v:むしあつい",
+   "jp": "むしあつい",
+   "kana": "むしあつい",
+   "es": [
+    "húmedo y caluroso",
+    "bochornoso"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:たいふう",
+   "jp": "たいふう",
+   "kana": "たいふう",
+   "es": [
+    "tifón"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おまつり",
+   "jp": "おまつり",
+   "kana": "おまつり",
+   "es": [
+    "festival",
+    "fiesta popular"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ゆうがた",
+   "jp": "ゆうがた",
+   "kana": "ゆうがた",
+   "es": [
+    "atardecer"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:あさって",
+   "jp": "あさって",
+   "kana": "あさって",
+   "es": [
+    "pasado mañana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おととい",
+   "jp": "おととい",
+   "kana": "おととい",
+   "es": [
+    "anteayer"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:だから",
+   "jp": "だから",
+   "kana": "だから",
+   "es": [
+    "por eso"
+   ],
+   "pos": "conj"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:天",
+   "ch": "天",
+   "es": [
+    "cielo"
+   ],
+   "on": [
+    "テン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una raya: el techo del mundo"
+    },
+    {
+     "p": "大",
+     "es": "persona grande con los brazos abiertos"
+    }
+   ],
+   "mn": "Una persona grande (大) con los brazos abiertos y una raya (一) sobre la cabeza: lo que tenés encima, el cielo. Por eso 天気 es el \"tiempo\", el humor del cielo (テン).",
+   "words": [
+    "v:天気"
+   ],
+   "confuse": [
+    "j:夫",
+    "j:大"
+   ]
+  },
+  {
+   "id": "j:気",
+   "ch": "気",
+   "es": [
+    "ánimo",
+    "energía",
+    "aire"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "气",
+     "es": "vapor que sube"
+    },
+    {
+     "p": "乂",
+     "es": "cruz que reemplazó al arroz de la forma antigua"
+    }
+   ],
+   "mn": "Vapor (气) subiendo de una olla de arroz recién hecha (en la forma antigua había un 米 adentro): esa energía tibia es el ánimo. Por eso 気分 es \"cómo te sentís\" y 天気, el \"ánimo\" del cielo.",
+   "words": [
+    "v:天気",
+    "v:気分"
+   ]
+  },
+  {
+   "id": "j:雨",
+   "ch": "雨",
+   "es": [
+    "lluvia"
+   ],
+   "on": [
+    "ウ"
+   ],
+   "kun": [
+    "あめ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "雨",
+     "es": "una raya de cielo, una ventana (冂) y cuatro gotas adentro"
+    }
+   ],
+   "mn": "Una raya de cielo arriba, una ventana (冂) y cuatro gotas pegadas del otro lado del vidrio: llueve. Leelo あめ, como la lluvia que ves por la ventana de ヨルマート.",
+   "words": [
+    "v:雨"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:adj-past",
+   "title": "Adjetivos en pasado: 〜かったです／〜でした",
+   "pattern": "[adj]かったです／[adj な]でした",
+   "explain": "Para decir cómo estuvo algo, al adjetivo い le sacás el い y le pegás かったです: むしあつい pasa a むしあつかったです, \"estuvo bochornoso\". Los adjetivos な usan でした: しずかでした. El error típico es decir さむいでした, copiando el \"estaba\" del español; con adjetivos い no se usa でした. Ojo con いい: pasa a よかったです, nunca いかったです.",
+   "contrast": "さむいです es \"hace frío\" ahora; さむかったです es \"hizo frío\", ya pasó. De los sustantivos se ocupa でした, no かったです."
+  },
+  {
+   "id": "g:deshita",
+   "title": "でした／じゃありませんでした — sustantivos en pasado",
+   "pattern": "[sust] でした",
+   "explain": "Cuando lo que contás es un sustantivo y ya pasó, cambiás です por でした: きょうは はれです se vuelve きのうは はれでした. No cambia con la persona ni con el número. El error típico es usar でした con adjetivos い (おいしいでした); a esos les toca かったです.",
+   "contrast": "Para negar en pasado, じゃありませんでした: はれじゃありませんでした es \"no estuvo despejado\". Igual que です, el sustantivo va antes y でした cierra la oración."
+  },
+  {
+   "id": "g:deshou",
+   "title": "でしょう — probablemente",
+   "pattern": "[oración] でしょう",
+   "explain": "でしょう es \"seguramente\", \"probablemente\": lo usás cuando suponés o pronosticás, como el que lee el tiempo en la tele. Va al final, detrás del sustantivo o del adjetivo (くもりでしょう, さむいでしょう) y con たぶん queda más natural. No lo uses para algo que ya sabés con certeza: ahí va です.",
+   "contrast": "あしたははれです afirma que será despejado; あしたははれでしょう deja la puerta abierta: \"y... seguramente despejado\". Es lo que aprendés a decir antes de salir sin paraguas."
+  },
+  {
+   "id": "g:kara-reason",
+   "title": "から — porque (razón)",
+   "pattern": "[razón] から、[resultado]",
+   "explain": "から va justo después de la razón y la une con lo que pasa por eso: 雨ですから、かさを買います, \"como llueve, compro un paraguas\". La razón se dice primero y recién después el resultado. El error típico es copiar el orden español (\"compro un paraguas porque llueve\") y ponerlo al revés; también, no lo confundas con el から de \"desde\".",
+   "contrast": "から de \"desde\" (九時から) marca un punto de partida; から de razón viene tras una oración completa (ですから, ますから). だから, al principio de la oración, es \"por eso\": retoma lo que se acaba de decir."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u25-01",
+   "jp": "今日はたいふうですね。",
+   "es": "Qué tifón hoy, ¿no?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たいふう",
+     "v": "v:たいふう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u25-02",
+   "jp": "だから、おきゃくさんは少ないです。",
+   "es": "Por eso hay pocos clientes.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "だから",
+     "v": "v:だから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少ない",
+     "r": "すくない",
+     "v": "v:少ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u25-03",
+   "jp": "おとといははれでした。",
+   "es": "Anteayer estuvo despejado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おととい",
+     "v": "v:おととい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "はれ",
+     "v": "v:はれ"
+    },
+    {
+     "t": "でした",
+     "g": "g:deshita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshita"
+   ]
+  },
+  {
+   "id": "s:u25-04",
+   "jp": "きのうはくもりでした。",
+   "es": "Ayer estuvo nublado.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "くもり",
+     "v": "v:くもり"
+    },
+    {
+     "t": "でした",
+     "g": "g:deshita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshita"
+   ]
+  },
+  {
+   "id": "s:u25-05",
+   "jp": "きのうはむしあつかったです。",
+   "es": "Ayer estuvo bochornoso.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むしあつ",
+     "v": "v:むしあつい"
+    },
+    {
+     "t": "かったです",
+     "g": "g:adj-past"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-past"
+   ]
+  },
+  {
+   "id": "s:u25-06",
+   "jp": "なつのおまつりはおもしろかったです。",
+   "es": "El festival de verano estuvo divertido.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "なつ",
+     "v": "v:なつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おまつり",
+     "v": "v:おまつり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おもしろ",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "かったです",
+     "g": "g:adj-past"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-past"
+   ],
+   "build": {
+    "chunks": [
+     "なつの",
+     "おまつりは",
+     "おもしろかったです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-07",
+   "jp": "おまつりはゆうがたでした。",
+   "es": "El festival fue al atardecer.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おまつり",
+     "v": "v:おまつり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ゆうがた",
+     "v": "v:ゆうがた"
+    },
+    {
+     "t": "でした",
+     "g": "g:deshita"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshita"
+   ]
+  },
+  {
+   "id": "s:u25-08",
+   "jp": "ゆうがたはすずしかったです。",
+   "es": "Al atardecer estaba fresco.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ゆうがた",
+     "v": "v:ゆうがた"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "すずし",
+     "v": "v:すずしい"
+    },
+    {
+     "t": "かったです",
+     "g": "g:adj-past"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-past"
+   ]
+  },
+  {
+   "id": "s:u25-09",
+   "jp": "ココアはあたたかかったです。ありがとうございます。",
+   "es": "El chocolate estaba calentito. Muchas gracias.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ココア",
+     "v": "v:ココア"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あたたか",
+     "v": "v:あたたかい"
+    },
+    {
+     "t": "かったです",
+     "g": "g:adj-past"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-past"
+   ]
+  },
+  {
+   "id": "s:u25-10",
+   "jp": "雨がふりますから、少し気分がわるいです。",
+   "es": "Como llueve, no me siento muy bien.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふります",
+     "v": "v:ふる"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "気分",
+     "r": "きぶん",
+     "v": "v:気分"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-reason"
+   ],
+   "build": {
+    "chunks": [
+     "雨がふりますから",
+     "少し",
+     "気分が",
+     "わるいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-11",
+   "jp": "つめたいですから、あたためましょうか。",
+   "es": "Está frío, así que se lo caliento, ¿le parece?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "つめたい",
+     "v": "v:つめたい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたためましょう",
+     "v": "v:あたためる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kara-reason"
+   ]
+  },
+  {
+   "id": "s:u25-12",
+   "jp": "あしたの天気はくもりでしょう。",
+   "es": "El tiempo de mañana será nublado, seguramente.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "v": "v:天気"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "くもり",
+     "v": "v:くもり"
+    },
+    {
+     "t": "でしょう",
+     "g": "g:deshou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshou"
+   ],
+   "build": {
+    "chunks": [
+     "あしたの",
+     "天気は",
+     "くもりでしょう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-13",
+   "jp": "あさってはたぶんはれでしょう。",
+   "es": "Pasado mañana probablemente esté despejado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あさって",
+     "v": "v:あさって"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "たぶん",
+     "v": "v:たぶん"
+    },
+    {
+     "t": "はれ",
+     "v": "v:はれ"
+    },
+    {
+     "t": "でしょう",
+     "g": "g:deshou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshou"
+   ],
+   "build": {
+    "chunks": [
+     "あさっては",
+     "たぶん",
+     "はれでしょう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-14",
+   "jp": "たいふうでしたから、てがみは来ませんでした。",
+   "es": "Como hubo tifón, la carta no llegó.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "たいふう",
+     "v": "v:たいふう"
+    },
+    {
+     "t": "でした",
+     "g": "g:deshita"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来ませんでした",
+     "r": "きませんでした",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshita",
+    "g:kara-reason"
+   ],
+   "build": {
+    "chunks": [
+     "たいふうでしたから",
+     "てがみは",
+     "来ませんでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-15",
+   "jp": "はれでしょうから、てがみは来ますよ。",
+   "es": "Seguramente estará despejado, así que la carta va a llegar.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "はれ",
+     "v": "v:はれ"
+    },
+    {
+     "t": "でしょう",
+     "g": "g:deshou"
+    },
+    {
+     "t": "から",
+     "p": true,
+     "g": "g:kara-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshou",
+    "g:kara-reason"
+   ],
+   "build": {
+    "chunks": [
+     "はれでしょうから",
+     "てがみは",
+     "来ますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-16",
+   "jp": "どのきせつがすきですか。",
+   "es": "¿Qué estación le gusta?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "きせつ",
+     "v": "v:きせつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u25-17",
+   "jp": "ふゆはゆきがふりますが、はるとあきがすきです。",
+   "es": "En invierno cae nieve, pero me gustan la primavera y el otoño.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ふゆ",
+     "v": "v:ふゆ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふります",
+     "v": "v:ふる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はる",
+     "v": "v:はる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "あき",
+     "v": "v:あき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ふゆは",
+     "ゆきがふりますが",
+     "はるとあきが",
+     "すきです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u25-18",
+   "jp": "あしたは二十五どでしょう。",
+   "es": "Mañana seguramente haya veinticinco grados.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "ど",
+     "v": "v:〜ど"
+    },
+    {
+     "t": "でしょう",
+     "g": "g:deshou"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:deshou"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Velas, pilas y una carta",
+  "lines": [
+   {
+    "narr": "Afuera el tifón empuja la lluvia de costado. Satō-san entra empapada a comprar velas y pilas y, como siempre, un onigiri de salmón."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u25-01"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u25-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u25-10"
+   },
+   {
+    "narr": "Mori le alcanza un chocolate caliente. Satō-san lo toma con las dos manos y apoya el onigiri, helado de lluvia, sobre el mostrador."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u25-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u25-11"
+   },
+   {
+    "narr": "Se queda mirando la lluvia en la vidriera. Cuenta que cada verano le llegaba una carta; este año, ninguna, y hoy el correo no pasó por el tifón."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u25-14"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u25-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u25-15"
+   }
+  ],
+  "recap": "Satō-san compró un ramen instantáneo \"de los que le gustaban a él\" y suspiró frente al buzón vacío.",
+  "hook": "¿Quién le escribía cada verano, y por qué dejó de hacerlo?",
+  "questions": [
+   {
+    "q": "¿Por qué hay pocos clientes esta noche?",
+    "options": [
+     "Porque es muy tarde",
+     "Por el tifón",
+     "Porque hay un festival"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué no llegó la carta de Satō-san?",
+    "options": [
+     "Porque había tifón",
+     "Porque se perdió en el correo",
+     "Porque ella no la esperaba"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo dicen que estará el tiempo pasado mañana?",
+    "options": [
+     "Con lluvia",
+     "Nublado",
+     "Despejado, probablemente"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

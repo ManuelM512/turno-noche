@@ -1,0 +1,1427 @@
+{
+ "id": "u23",
+ "n": 23,
+ "level": "N5",
+ "title": "¿Grande o chico?",
+ "theme": "Adjetivos い y な (presente y negativo); ね／よ; が (pero)",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san pone sobre el mostrador dos cajitas de regalo, una grande y otra chica, y te pide opinión sincera.",
+ "vocab": [
+  {
+   "id": "v:大きい",
+   "jp": "大きい",
+   "kana": "おおきい",
+   "es": [
+    "grande"
+   ],
+   "pos": "adj-i",
+   "note": "ojo: 大きい termina en きい pero se escribe おおきい (la o larga)"
+  },
+  {
+   "id": "v:小さい",
+   "jp": "小さい",
+   "kana": "ちいさい",
+   "es": [
+    "chico (tamaño)",
+    "pequeño"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:高い",
+   "jp": "高い",
+   "kana": "たかい",
+   "es": [
+    "caro",
+    "alto"
+   ],
+   "pos": "adj-i",
+   "note": "caro (precio) o alto (altura): lo decide el contexto"
+  },
+  {
+   "id": "v:安い",
+   "jp": "安い",
+   "kana": "やすい",
+   "es": [
+    "barato"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:少し",
+   "jp": "少し",
+   "kana": "すこし",
+   "es": [
+    "un poquito"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:少ない",
+   "jp": "少ない",
+   "kana": "すくない",
+   "es": [
+    "poco",
+    "pocos"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:だいすき",
+   "jp": "だいすき",
+   "kana": "だいすき",
+   "es": [
+    "me encanta"
+   ],
+   "pos": "adj-na",
+   "note": "más fuerte que すき"
+  },
+  {
+   "id": "v:きらい",
+   "jp": "きらい",
+   "kana": "きらい",
+   "es": [
+    "no me gusta",
+    "detestar"
+   ],
+   "pos": "adj-na",
+   "note": "termina en い pero es adjetivo な"
+  },
+  {
+   "id": "v:ひろい",
+   "jp": "ひろい",
+   "kana": "ひろい",
+   "es": [
+    "amplio",
+    "espacioso"
+   ],
+   "pos": "adj-i",
+   "note": "se dice de lugares; para cosas grandes se usa 大きい"
+  },
+  {
+   "id": "v:せまい",
+   "jp": "せまい",
+   "kana": "せまい",
+   "es": [
+    "estrecho",
+    "chico (lugar)"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:おもい",
+   "jp": "おもい",
+   "kana": "おもい",
+   "es": [
+    "pesado"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:かるい",
+   "jp": "かるい",
+   "kana": "かるい",
+   "es": [
+    "liviano"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:からい",
+   "jp": "からい",
+   "kana": "からい",
+   "es": [
+    "picante"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:むずかしい",
+   "jp": "むずかしい",
+   "kana": "むずかしい",
+   "es": [
+    "difícil"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:かんたん",
+   "jp": "かんたん",
+   "kana": "かんたん",
+   "es": [
+    "fácil",
+    "sencillo"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:べんり",
+   "jp": "べんり",
+   "kana": "べんり",
+   "es": [
+    "práctico",
+    "cómodo"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:しずか",
+   "jp": "しずか",
+   "kana": "しずか",
+   "es": [
+    "tranquilo",
+    "silencioso"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:にぎやか",
+   "jp": "にぎやか",
+   "kana": "にぎやか",
+   "es": [
+    "animado",
+    "concurrido"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:げんき",
+   "jp": "げんき",
+   "kana": "げんき",
+   "es": [
+    "bien de salud",
+    "con energía"
+   ],
+   "pos": "adj-na",
+   "note": "おげんきですか = ¿cómo está?"
+  },
+  {
+   "id": "v:ひま",
+   "jp": "ひま",
+   "kana": "ひま",
+   "es": [
+    "libre",
+    "desocupado"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:ゆうめい",
+   "jp": "ゆうめい",
+   "kana": "ゆうめい",
+   "es": [
+    "famoso"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:やさしい",
+   "jp": "やさしい",
+   "kana": "やさしい",
+   "es": [
+    "amable",
+    "fácil (de hacer)"
+   ],
+   "pos": "adj-i",
+   "note": "dos palabras con el mismo sonido: 優しい (amable) y 易しい (fácil); para \"fácil\" también existe かんたん"
+  },
+  {
+   "id": "v:とても",
+   "jp": "とても",
+   "kana": "とても",
+   "es": [
+    "muy"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:どう",
+   "jp": "どう",
+   "kana": "どう",
+   "es": [
+    "¿cómo?",
+    "¿qué tal?"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:どんな",
+   "jp": "どんな",
+   "kana": "どんな",
+   "es": [
+    "¿qué clase de…?"
+   ],
+   "pos": "pn"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:大",
+   "ch": "大",
+   "es": [
+    "grande"
+   ],
+   "on": [
+    "ダイ",
+    "タイ"
+   ],
+   "kun": [
+    "おお"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "大",
+     "es": "una persona con los brazos y las piernas bien abiertos"
+    }
+   ],
+   "mn": "Una persona que abre los brazos y las piernas todo lo que puede para mostrar lo grande que es el pez que pescó.",
+   "words": [
+    "v:大きい"
+   ],
+   "confuse": [
+    "j:犬",
+    "j:太",
+    "j:天"
+   ]
+  },
+  {
+   "id": "j:小",
+   "ch": "小",
+   "es": [
+    "chico",
+    "pequeño"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "ちい",
+    "こ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "小",
+     "es": "una raya al medio y dos gotitas a los costados, todo bien chiquito"
+    }
+   ],
+   "mn": "Una rayita con una gotita a cada lado: tan poquita cosa que apenas ocupa lugar. Es lo contrario de 大, que abre los brazos.",
+   "words": [
+    "v:小さい"
+   ],
+   "confuse": [
+    "j:少"
+   ]
+  },
+  {
+   "id": "j:高",
+   "ch": "高",
+   "es": [
+    "alto",
+    "caro"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "たか"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "高",
+     "es": "una torre: techito, ventanita, paredes y puerta"
+    }
+   ],
+   "mn": "Una torre con techo, paredes y ventanitas: un edificio altísimo. Y lo que queda en las alturas también cuesta caro.",
+   "words": [
+    "v:高い"
+   ]
+  },
+  {
+   "id": "j:安",
+   "ch": "安",
+   "es": [
+    "barato",
+    "tranquilo"
+   ],
+   "on": [
+    "アン"
+   ],
+   "kun": [
+    "やす"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "el techo de una casa"
+    },
+    {
+     "p": "女",
+     "es": "una mujer"
+    }
+   ],
+   "mn": "Una mujer bajo su propio techo, sin apuros ni sobresaltos: tranquilidad. Y cuando el precio también te deja tranquilo, es barato.",
+   "words": [
+    "v:安い"
+   ]
+  },
+  {
+   "id": "j:少",
+   "ch": "少",
+   "es": [
+    "poco"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "すこ",
+    "すく"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "小",
+     "es": "algo chico"
+    },
+    {
+     "p": "丿",
+     "es": "un tajo que le saca un pedazo"
+    }
+   ],
+   "mn": "Ya era chico (小) y encima le pegan un tajo que le saca un pedazo: queda muy poco. Se parece a 小, pero con ese trazo de más.",
+   "words": [
+    "v:少し",
+    "v:少ない"
+   ],
+   "confuse": [
+    "j:小"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:adj-i",
+   "title": "Adjetivos い: presente y negativo (〜くない)",
+   "pattern": "[adj]い です／[adj]くないです",
+   "explain": "Los adjetivos que terminan en い ya dicen todo solos: 高い es \"caro\", y 高いです es la versión cortés. Para negar, la い se cambia por くない y se agrega です: 高くないです, \"no es caro\". El error típico es negarlos como un sustantivo, 高いじゃありません: eso no existe con estos adjetivos. Ojo con いい, que en negativo se vuelve よくないです.",
+   "contrast": "じゃありません niega sustantivos y adjetivos な (しずかじゃありません); los adjetivos い usan くないです."
+  },
+  {
+   "id": "g:adj-na",
+   "title": "Adjetivos な: presente, negativo y delante del sustantivo",
+   "pattern": "[adj] です／[adj] な [sustantivo]",
+   "explain": "Los adjetivos な se usan con です para decir cómo es algo (しずかです) y con じゃありません para negar (しずかじゃありません). Si van delante de un sustantivo, se les pega な: しずかな店. El error típico es poner な al final de la frase, o negarlos con くない como a los adjetivos い. Cuidado con きれい, きらい y ゆうめい: terminan en い pero son adjetivos な.",
+   "contrast": "おおきい店 (adjetivo い, directo al sustantivo) frente a しずかな店 (adjetivo な, con な en el medio)."
+  },
+  {
+   "id": "g:ne-yo",
+   "title": "ね・よ — buscar acuerdo / dar información nueva",
+   "pattern": "[oración] ね／よ",
+   "explain": "Al final de la frase, ね dice \"¿no? ¿verdad?\": buscás que la otra persona esté de acuerdo, o compartís algo que los dos ven. よ, en cambio, avisa algo que la otra persona quizás no sabe: \"mirá que…\". El error típico es llenarlo todo de ね, como un \"¿viste?\" a cada rato; usalo cuando de verdad esperás un \"sí, ya sé\".",
+   "contrast": "かるいですね = \"qué liviana, ¿no?\" (los dos la tenemos adelante); かるいですよ = \"es liviana, te aviso\" (vos no lo sabías)."
+  },
+  {
+   "id": "g:ga-but",
+   "title": "が — \"pero\" (cortés)",
+   "pattern": "[oración 1] が、[oración 2]",
+   "explain": "Después de una frase cortés, が une con otra y significa \"pero\": 小さいですが、安いです. Va justo después de です o ます, y se suele escribir con una coma. El error típico es confundirla con la が de あります, que marca de qué se habla: acá es un conector entre dos frases completas.",
+   "contrast": "でも empieza una frase nueva (\"Pero…\"); が une dos frases en una sola, y es más suave y cortés."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u23-01",
+   "jp": "このはこは大きいですが、高いです。",
+   "es": "Esta caja es grande, pero cara.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "高い",
+     "r": "たかい",
+     "v": "v:高い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but"
+   ],
+   "build": {
+    "chunks": [
+     "このはこは",
+     "大きいですが",
+     "高いです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-02",
+   "jp": "そのはこは小さいですが、安いです。",
+   "es": "Esa caja es chica, pero barata.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安い",
+     "r": "やすい",
+     "v": "v:安い",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but"
+   ],
+   "build": {
+    "chunks": [
+     "そのはこは",
+     "小さいですが",
+     "安いです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-03",
+   "jp": "この二つ、どうですか。",
+   "es": "Estas dos, ¿qué te parecen?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "二つ",
+     "r": "ふたつ",
+     "v": "v:二つ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u23-04",
+   "jp": "小さいですが、とてもきれいですね。",
+   "es": "Es chica, pero muy linda.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とても",
+     "v": "v:とても"
+    },
+    {
+     "t": "きれい",
+     "v": "v:きれい"
+    },
+    {
+     "t": "です",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "ね",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ga-but",
+    "g:adj-na",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-05",
+   "jp": "大きいはこは少しおもいですが、小さいはこはおもくないですよ。",
+   "es": "La caja grande pesa un poco, pero la chica no pesa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おもくない",
+     "v": "v:おもい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but",
+    "g:ne-yo"
+   ],
+   "build": {
+    "chunks": [
+     "大きいはこは",
+     "少しおもいですが",
+     "小さいはこは",
+     "おもくないですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-06",
+   "jp": "かるいですね。",
+   "es": "Qué liviana, ¿no?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かるい",
+     "v": "v:かるい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-07",
+   "jp": "ミカは小さいはこがだいすきですよ。",
+   "es": "A Mika le encantan las cajitas chicas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だいすき",
+     "v": "v:だいすき"
+    },
+    {
+     "t": "です",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-na",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-08",
+   "jp": "この店は大きくないですが、べんりですね。",
+   "es": "Esta tienda no es grande, pero es práctica.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大きくない",
+     "r": "おおきくない",
+     "v": "v:大きい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "べんり",
+     "v": "v:べんり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but",
+    "g:ne-yo"
+   ],
+   "build": {
+    "chunks": [
+     "この店は",
+     "大きくないですが",
+     "べんりですね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-09",
+   "jp": "うちはせまいですが、としょかんはひろいですよ。",
+   "es": "Mi casa es chica, pero la biblioteca es amplia.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "せまい",
+     "v": "v:せまい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "としょかん",
+     "v": "v:としょかん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ひろい",
+     "v": "v:ひろい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but",
+    "g:ne-yo"
+   ],
+   "build": {
+    "chunks": [
+     "うちはせまいですが",
+     "としょかんは",
+     "ひろいですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-10",
+   "jp": "よるはしずかですが、ひるはにぎやかですよ。",
+   "es": "De noche está tranquilo, pero de día hay mucho movimiento.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しずか",
+     "v": "v:しずか"
+    },
+    {
+     "t": "です",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひる",
+     "v": "v:ひる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "にぎやか",
+     "v": "v:にぎやか"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-na",
+    "g:ga-but",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-11",
+   "jp": "ゆうめいな店じゃありませんが、いい店ですよ。",
+   "es": "No es un local famoso, pero es un buen local.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ゆうめい",
+     "v": "v:ゆうめい"
+    },
+    {
+     "t": "な",
+     "p": true,
+     "g": "g:adj-na"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "じゃありません"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-na",
+    "g:ga-but",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-12",
+   "jp": "からいおかしはきらい！",
+   "es": "¡Las golosinas picantes no me gustan!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "からい",
+     "v": "v:からい"
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "きらい",
+     "v": "v:きらい",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-na"
+   ]
+  },
+  {
+   "id": "s:u23-13",
+   "jp": "どんなおかしがありますか。",
+   "es": "¿Qué clase de golosinas hay?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "どんな",
+     "おかしが",
+     "ありますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u23-14",
+   "jp": "からいおかしは、少ないですよ。",
+   "es": "De las picantes hay pocas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "からい",
+     "v": "v:からい"
+    },
+    {
+     "t": "おかし",
+     "v": "v:おかし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少ない",
+     "r": "すくない",
+     "v": "v:少ない",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-15",
+   "jp": "このテストはかんたんじゃありません。",
+   "es": "Esta prueba no es fácil.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "テスト",
+     "v": "v:テスト"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "かんたん",
+     "v": "v:かんたん"
+    },
+    {
+     "t": "じゃありません",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-na"
+   ]
+  },
+  {
+   "id": "s:u23-16",
+   "jp": "もりさんはやさしいですね。",
+   "es": "Mori es amable, ¿no?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "もり"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やさしい",
+     "v": "v:やさしい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true,
+     "g": "g:ne-yo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ne-yo"
+   ]
+  },
+  {
+   "id": "s:u23-17",
+   "jp": "げんきですが、ひまじゃありません。",
+   "es": "Estoy bien, pero no tengo tiempo libre.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "げんき",
+     "v": "v:げんき"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひま",
+     "v": "v:ひま"
+    },
+    {
+     "t": "じゃありません",
+     "g": "g:adj-na"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ga-but",
+    "g:adj-na"
+   ]
+  },
+  {
+   "id": "s:u23-18",
+   "jp": "べんきょうはむずかしいですが、おもしろいです。",
+   "es": "Estudiar es difícil, pero entretenido.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい",
+     "g": "g:adj-i"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true,
+     "g": "g:ga-but"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもしろい",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:adj-i",
+    "g:ga-but"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "¿La grande o la chica?",
+  "lines": [
+   {
+    "narr": "Tanaka-san llega cansado, con una bolsa de papel. Saca dos cajitas de regalo vacías, una grande y otra chica, y las deja sobre el mostrador: tiene que elegir una para el regalo de Mika."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u23-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u23-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u23-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u23-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u23-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u23-06"
+   },
+   {
+    "narr": "Tanaka-san sopesa la chica en una mano, la mira un buen rato y, sin levantar la vista, murmura:"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u23-07"
+   },
+   {
+    "narr": "Se queda callado. Eligió la chica sin pensarlo, y no sabe de dónde le salió saber eso de su hija."
+   }
+  ],
+  "recap": "Tanaka-san escribió \"Mika\" en una tarjeta, la tachó, la volvió a escribir y al final se fue con la tarjeta en blanco en el bolsillo.",
+  "hook": "Tanaka-san sabía, sin saber cómo, que a Mika le gustan las cajitas chicas. ¿Qué más recuerda de su hija sin darse cuenta, y qué va a poner adentro?",
+  "questions": [
+   {
+    "q": "¿Cómo describe Tanaka-san la caja grande?",
+    "options": [
+     "Grande y cara",
+     "Grande y barata",
+     "Chica y cara"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le decís vos de la caja grande?",
+    "options": [
+     "Que pesa un poco",
+     "Que es muy linda",
+     "Que es barata"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dice Tanaka-san al final?",
+    "options": [
+     "Que a Mika le encantan las cajitas chicas",
+     "Que a Mika no le gustan las cajas",
+     "Que las cajitas chicas son caras"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

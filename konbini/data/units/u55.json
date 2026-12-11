@@ -1,0 +1,1617 @@
+{
+ "id": "u55",
+ "n": 55,
+ "level": "N4",
+ "title": "Me retó el jefe",
+ "theme": "Lo que nos pasa: voz pasiva (también \"me pasó\"); 〜て de causa; 〜ほど〜ない",
+ "character": "c:tanaka",
+ "intro": "Tanaka-san entra a las once, temprano para él, mojado y con un zapato embarrado. Está de mal humor, pero sonríe.",
+ "vocab": [
+  {
+   "id": "v:運転",
+   "jp": "運転",
+   "kana": "うんてん",
+   "es": [
+    "manejar (un vehículo)"
+   ],
+   "pos": "vs",
+   "note": "運転する = manejar; 運転手 = el conductor"
+  },
+  {
+   "id": "v:運動",
+   "jp": "運動",
+   "kana": "うんどう",
+   "es": [
+    "ejercicio (físico)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:動く",
+   "jp": "動く",
+   "kana": "うごく",
+   "es": [
+    "moverse",
+    "funcionar"
+   ],
+   "pos": "v5",
+   "note": "una persona se mueve; una máquina funciona. El contrario es 動かない = no anda"
+  },
+  {
+   "id": "v:工事",
+   "jp": "工事",
+   "kana": "こうじ",
+   "es": [
+    "obra (en construcción)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:作業",
+   "jp": "作業",
+   "kana": "さぎょう",
+   "es": [
+    "tarea (trabajo práctico)"
+   ],
+   "pos": "vs",
+   "note": "una tarea concreta de manos (obra, fábrica, oficina)"
+  },
+  {
+   "id": "v:悪口",
+   "jp": "悪口",
+   "kana": "わるぐち",
+   "es": [
+    "hablar mal (de alguien)"
+   ],
+   "pos": "n",
+   "note": "悪口を 言う = hablar mal de alguien; 悪口を 言われる = que hablen mal de uno"
+  },
+  {
+   "id": "v:同時に",
+   "jp": "同時に",
+   "kana": "どうじに",
+   "es": [
+    "al mismo tiempo"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:食堂",
+   "jp": "食堂",
+   "kana": "しょくどう",
+   "es": [
+    "comedor"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:起こす",
+   "jp": "起こす",
+   "kana": "おこす",
+   "es": [
+    "despertar (a alguien)",
+    "provocar"
+   ],
+   "pos": "v5",
+   "note": "transitivo de おきる"
+  },
+  {
+   "id": "v:ぶちょう",
+   "jp": "ぶちょう",
+   "kana": "ぶちょう",
+   "es": [
+    "jefe de departamento"
+   ],
+   "pos": "n",
+   "note": "jefe de departamento, por encima del かちょう"
+  },
+  {
+   "id": "v:かちょう",
+   "jp": "かちょう",
+   "kana": "かちょう",
+   "es": [
+    "jefe de sección"
+   ],
+   "pos": "n",
+   "note": "jefe de sección, por debajo del ぶちょう"
+  },
+  {
+   "id": "v:どうりょう",
+   "jp": "どうりょう",
+   "kana": "どうりょう",
+   "es": [
+    "compañero de trabajo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ふむ",
+   "jp": "ふむ",
+   "kana": "ふむ",
+   "es": [
+    "pisar"
+   ],
+   "pos": "v5",
+   "note": "足を ふまれる = que te pisen el pie"
+  },
+  {
+   "id": "v:ぬすむ",
+   "jp": "ぬすむ",
+   "kana": "ぬすむ",
+   "es": [
+    "robar"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:たのむ",
+   "jp": "たのむ",
+   "kana": "たのむ",
+   "es": [
+    "pedir (un favor)",
+    "encargar"
+   ],
+   "pos": "v5",
+   "note": "ひとに〜を たのむ: encargarle o pedirle algo a alguien"
+  },
+  {
+   "id": "v:ちこく",
+   "jp": "ちこく",
+   "kana": "ちこく",
+   "es": [
+    "llegar tarde (a un horario fijo)"
+   ],
+   "pos": "vs",
+   "note": "ちこくする = llegar tarde a una hora fija (a la oficina, a clase)"
+  },
+  {
+   "id": "v:ぬれる",
+   "jp": "ぬれる",
+   "kana": "ぬれる",
+   "es": [
+    "mojarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:じこ",
+   "jp": "じこ",
+   "kana": "じこ",
+   "es": [
+    "accidente"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:てんきん",
+   "jp": "てんきん",
+   "kana": "てんきん",
+   "es": [
+    "traslado (de trabajo)"
+   ],
+   "pos": "vs",
+   "note": "cuando la empresa te manda a otra ciudad o sucursal"
+  },
+  {
+   "id": "v:きゅうりょう",
+   "jp": "きゅうりょう",
+   "kana": "きゅうりょう",
+   "es": [
+    "sueldo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ボーナス",
+   "jp": "ボーナス",
+   "kana": "ボーナス",
+   "es": [
+    "bono (aguinaldo)"
+   ],
+   "pos": "n",
+   "note": "se paga dos veces al año; no es exactamente un \"aguinaldo\" único"
+  },
+  {
+   "id": "v:きびしい",
+   "jp": "きびしい",
+   "kana": "きびしい",
+   "es": [
+    "estricto",
+    "severo"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:つらい",
+   "jp": "つらい",
+   "kana": "つらい",
+   "es": [
+    "duro (penoso)"
+   ],
+   "pos": "adj-i"
+  },
+  {
+   "id": "v:ストレス",
+   "jp": "ストレス",
+   "kana": "ストレス",
+   "es": [
+    "estrés"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:じゃま",
+   "jp": "じゃま",
+   "kana": "じゃま",
+   "es": [
+    "estorbo",
+    "molestar"
+   ],
+   "pos": "adj-na",
+   "note": "じゃまな ひと／じゃまに なる = estorbar"
+  },
+  {
+   "id": "v:きけん",
+   "jp": "きけん",
+   "kana": "きけん",
+   "es": [
+    "peligroso"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:あんぜん",
+   "jp": "あんぜん",
+   "kana": "あんぜん",
+   "es": [
+    "seguro (sin peligro)"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:ガソリンスタンド",
+   "jp": "ガソリンスタンド",
+   "kana": "ガソリンスタンド",
+   "es": [
+    "estación de servicio"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:けっきょく",
+   "jp": "けっきょく",
+   "kana": "けっきょく",
+   "es": [
+    "en definitiva"
+   ],
+   "pos": "adv",
+   "note": "se usa al final de un camino con vueltas: \"al final, después de todo\""
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:運",
+   "ch": "運",
+   "es": [
+    "transportar",
+    "suerte"
+   ],
+   "on": [
+    "ウン"
+   ],
+   "kun": [
+    "はこ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "el camino y el movimiento"
+    },
+    {
+     "p": "軍",
+     "es": "un ejército (un techo sobre un carro)"
+    }
+   ],
+   "mn": "Un ejército (軍) que avanza por el camino (辶): hay que llevar todo de un lado a otro. Se lee ウン en 運転 y 運動.",
+   "words": [
+    "v:運転",
+    "v:運動"
+   ],
+   "confuse": [
+    "j:連"
+   ]
+  },
+  {
+   "id": "j:動",
+   "ch": "動",
+   "es": [
+    "moverse",
+    "mover"
+   ],
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "うご"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "重",
+     "es": "pesado"
+    },
+    {
+     "p": "力",
+     "es": "fuerza"
+    }
+   ],
+   "mn": "Algo pesado (重) solo se mueve si le ponés fuerza (力). Se lee うご en 動く y ドウ en 運動.",
+   "words": [
+    "v:動く",
+    "v:運動"
+   ],
+   "confuse": [
+    "j:働"
+   ]
+  },
+  {
+   "id": "j:転",
+   "ch": "転",
+   "es": [
+    "rodar",
+    "girar"
+   ],
+   "on": [
+    "テン"
+   ],
+   "kun": [
+    "ころ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "車",
+     "es": "un vehículo, una rueda"
+    },
+    {
+     "p": "云",
+     "es": "una vuelta que se enrolla"
+    }
+   ],
+   "mn": "Un vehículo (車) con una vuelta que se enrolla (云): la rueda gira y gira. En 運転 se lee テン.",
+   "words": [
+    "v:運転"
+   ],
+   "confuse": [
+    "j:軽"
+   ]
+  },
+  {
+   "id": "j:工",
+   "ch": "工",
+   "es": [
+    "construcción",
+    "oficio"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "工",
+     "es": "una escuadra de carpintero: dos vigas unidas por un pilar"
+    }
+   ],
+   "mn": "Dos vigas unidas por un pilar: la herramienta del que construye. En 工事 se lee コウ.",
+   "words": [
+    "v:工事"
+   ],
+   "confuse": [
+    "j:土"
+   ]
+  },
+  {
+   "id": "j:業",
+   "ch": "業",
+   "es": [
+    "trabajo",
+    "oficio"
+   ],
+   "on": [
+    "ギョウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "業",
+     "es": "un árbol (木) con muchas ramas y hojas arriba, todo el mundo ocupado"
+    }
+   ],
+   "mn": "Un árbol (木) lleno de ramas y hojas que hay que atender: siempre hay trabajo por hacer. En 作業 se lee ギョウ.",
+   "words": [
+    "v:作業"
+   ]
+  },
+  {
+   "id": "j:悪",
+   "ch": "悪",
+   "es": [
+    "malo"
+   ],
+   "on": [
+    "アク"
+   ],
+   "kun": [
+    "わる"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亜",
+     "es": "algo torcido, apretado"
+    },
+    {
+     "p": "心",
+     "es": "el corazón"
+    }
+   ],
+   "mn": "Algo torcido (亜) encima del corazón (心): un mal sentimiento. En 悪口 se lee わる.",
+   "words": [
+    "v:悪口"
+   ],
+   "confuse": [
+    "j:思"
+   ]
+  },
+  {
+   "id": "j:同",
+   "ch": "同",
+   "es": [
+    "igual",
+    "mismo"
+   ],
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "おな"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "冂",
+     "es": "un marco"
+    },
+    {
+     "p": "一",
+     "es": "una línea"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Todas las bocas (口) dentro de un mismo marco (冂) dicen lo mismo. En 同時に se lee ドウ.",
+   "words": [
+    "v:同時に"
+   ],
+   "confuse": [
+    "j:向"
+   ]
+  },
+  {
+   "id": "j:堂",
+   "ch": "堂",
+   "es": [
+    "salón",
+    "sala grande"
+   ],
+   "on": [
+    "ドウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "尚",
+     "es": "un techo grande con ornamentos"
+    },
+    {
+     "p": "土",
+     "es": "la tierra, el suelo"
+    }
+   ],
+   "mn": "Un techo grande (尚) levantado sobre la tierra (土): una sala amplia para que coma o se reúna la gente. En 食堂 se lee ドウ.",
+   "words": [
+    "v:食堂"
+   ],
+   "confuse": [
+    "j:常",
+    "j:党"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:passive",
+   "title": "Voz pasiva: 〜れる／〜られる (también \"me pasó\")",
+   "pattern": "[godan あ]れる／[ichidan]られる／される／こられる",
+   "explain": "Con 〜れる／〜られる decís lo que otro te hace a vos: ぶちょうに しかられました (me retó el jefe), y quien lo hace va con に. Se forma así: godan, あ + れる (言う → 言われる, ふむ → ふまれる); ichidan, る → られる; する → される; 来る → こられる. También sirve para lo que te cae encima sin querer, casi siempre algo molesto: 雨に ふられました (me agarró la lluvia), 足を ふまれました (me pisaron el pie).",
+   "contrast": "En los verbos ichidan la forma られる es igual a la del potencial: 見られる es \"lo ven\" o \"puedo verlo\". Lo decide el contexto: si hay alguien con に que lo hace, es pasiva."
+  },
+  {
+   "id": "g:te-reason",
+   "title": "〜て／〜くて／〜で — causa (sentimientos y disculpas)",
+   "pattern": "[verbo て／adj くて／sust で]、[sentimiento]",
+   "explain": "Con la forma て (くて después de un adjetivo い, で después de un sustantivo) explicás por qué sentís algo: 聞いて うれしかったです (me alegré al oír), はずかしくて くやしかったです. También sirve para disculparte: ぬれてしまって すみません. Lo que viene después tiene que ser un sentimiento, un estado o una disculpa: nunca un pedido ni una intención. El error típico es usar から para pedir perdón, que suena a excusa; con て suena a pena sincera.",
+   "contrast": "No lo confundas con el て que encadena acciones (うちに 帰って、ねました): ahí el segundo verbo es otra acción, no un sentimiento. Y から da una razón que elegís vos; て muestra la causa que simplemente te pasó."
+  },
+  {
+   "id": "g:hodo-nai",
+   "title": "〜ほど〜ない — no tan… como",
+   "pattern": "[A] は [B] ほど [adj negativo]",
+   "explain": "Con ほど decís \"no es tan… como…\": かちょうは ぶちょうほど きびしくないです. Va siempre con una forma negativa, y lo que se compara se pone justo antes de ほど: きょねんほど, はれの ときほど. Es lo que dirías en español con \"no tan… como…\", pero acá no podés usarlo en afirmativo. El error típico es decir ほど きびしいです: para \"es más… que\" se usa より.",
+   "contrast": "Aは Bより〜 dice que A es más que B; Aは Bほど〜ない dice que A no llega al nivel de B. Los dos comparan, pero ほど siempre pide el final negativo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u55-01",
+   "jp": "ぬれてしまって、すみません。",
+   "es": "Perdón por haberme mojado.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ぬれて",
+     "v": "v:ぬれる",
+     "g": "g:te-reason"
+    },
+    {
+     "t": "しまって"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-reason"
+   ]
+  },
+  {
+   "id": "s:u55-02",
+   "jp": "帰りに雨にふられました。",
+   "es": "A la vuelta me agarró la lluvia.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "帰り",
+     "r": "かえり",
+     "v": "v:帰り"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ふられました",
+     "v": "v:ふる",
+     "g": "g:passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ],
+   "build": {
+    "chunks": [
+     "帰りに",
+     "雨に",
+     "ふられました"
+    ],
+    "alts": [
+     [
+      "雨に",
+      "帰りに",
+      "ふられました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u55-03",
+   "jp": "電車で足をふまれました。",
+   "es": "En el tren me pisaron el pie.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ふまれました",
+     "v": "v:ふむ",
+     "g": "g:passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ],
+   "build": {
+    "chunks": [
+     "電車で",
+     "足を",
+     "ふまれました"
+    ],
+    "alts": [
+     [
+      "足を",
+      "電車で",
+      "ふまれました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u55-04",
+   "jp": "じこで電車が動かなくて、こまりました。",
+   "es": "Con el accidente, el tren no andaba y me vi en apuros.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "じこ",
+     "v": "v:じこ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "動かなくて",
+     "r": "うごかなくて",
+     "v": "v:動く",
+     "g": "g:te-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こまりました",
+     "v": "v:こまる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-reason"
+   ]
+  },
+  {
+   "id": "s:u55-06",
+   "jp": "食堂で、みんなの前でぶちょうにしかられました。",
+   "es": "En el comedor me retó el jefe de departamento, delante de todos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "食堂",
+     "r": "しょくどう",
+     "v": "v:食堂"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ぶちょう",
+     "v": "v:ぶちょう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しかられました",
+     "v": "v:しかる",
+     "g": "g:passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ]
+  },
+  {
+   "id": "s:u55-07",
+   "jp": "みんなの前でしかられるのは、つらいですね。",
+   "es": "Es duro que lo reten delante de todos, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "しかられる",
+     "v": "v:しかる",
+     "g": "g:passive"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つらい",
+     "v": "v:つらい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ]
+  },
+  {
+   "id": "s:u55-08",
+   "jp": "はずかしくて、くやしかったです。",
+   "es": "Me dio vergüenza y bronca.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "はずかしくて",
+     "v": "v:はずかしい",
+     "g": "g:te-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くやしかった",
+     "v": "v:くやしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-reason"
+   ]
+  },
+  {
+   "id": "s:u55-09",
+   "jp": "けっきょく、ミカのお母さんと一時間話しました。",
+   "es": "Al final, hablé una hora con la mamá de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "けっきょく",
+     "v": "v:けっきょく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "話しました",
+     "r": "はなしました",
+     "v": "v:話す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "けっきょく",
+     "ミカのお母さんと",
+     "一時間",
+     "話しました"
+    ],
+    "alts": [
+     [
+      "けっきょく",
+      "一時間",
+      "ミカのお母さんと",
+      "話しました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u55-10",
+   "jp": "ミカが二月に来ると聞いて、うれしかったです。",
+   "es": "Me puse contento al oír que Mika viene en febrero.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く",
+     "g": "g:te-reason"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うれしかった",
+     "v": "v:うれしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-reason"
+   ]
+  },
+  {
+   "id": "s:u55-11",
+   "jp": "うれしいのと同時に、ちょっとしんぱいです。",
+   "es": "Estoy contento y, al mismo tiempo, un poco preocupado.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "うれしい",
+     "v": "v:うれしい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "同時に",
+     "r": "どうじに",
+     "v": "v:同時に"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u55-12",
+   "jp": "わたしのアパートはミカのうちほどひろくないです。",
+   "es": "Mi departamento no es tan amplio como la casa de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "アパート",
+     "v": "v:アパート"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "ほど",
+     "g": "g:hodo-nai"
+    },
+    {
+     "t": "ひろくない",
+     "v": "v:ひろい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-nai"
+   ],
+   "build": {
+    "chunks": [
+     "わたしの",
+     "アパートは",
+     "ミカのうちほど",
+     "ひろくないです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u55-13",
+   "jp": "かちょうはぶちょうほどちこくにきびしくないです。",
+   "es": "El jefe de sección no es tan estricto con las llegadas tarde como el jefe de departamento.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "かちょう",
+     "v": "v:かちょう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぶちょう",
+     "v": "v:ぶちょう"
+    },
+    {
+     "t": "ほど",
+     "g": "g:hodo-nai"
+    },
+    {
+     "t": "ちこく",
+     "v": "v:ちこく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "きびしくない",
+     "v": "v:きびしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-nai"
+   ],
+   "build": {
+    "chunks": [
+     "かちょうは",
+     "ぶちょうほど",
+     "ちこくに",
+     "きびしくないです"
+    ],
+    "alts": [
+     [
+      "かちょうは",
+      "ちこくに",
+      "ぶちょうほど",
+      "きびしくないです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u55-14",
+   "jp": "きゅうりょうはおなじですが、ボーナスはきょねんほど多くないです。",
+   "es": "El sueldo es igual, pero el bono no es tan grande como el del año pasado.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "きゅうりょう",
+     "v": "v:きゅうりょう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ボーナス",
+     "v": "v:ボーナス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "きょねん",
+     "v": "v:きょねん"
+    },
+    {
+     "t": "ほど",
+     "g": "g:hodo-nai"
+    },
+    {
+     "t": "多くない",
+     "r": "おおくない",
+     "v": "v:多い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-nai"
+   ]
+  },
+  {
+   "id": "s:u55-15",
+   "jp": "雨のときの運転は、はれのときほどあんぜんじゃありません。",
+   "es": "Manejar cuando llueve no es tan seguro como cuando está despejado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "運転",
+     "r": "うんてん",
+     "v": "v:運転"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はれ",
+     "v": "v:はれ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "ほど",
+     "g": "g:hodo-nai"
+    },
+    {
+     "t": "あんぜん",
+     "v": "v:あんぜん"
+    },
+    {
+     "t": "じゃありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-nai"
+   ]
+  },
+  {
+   "id": "s:u55-16",
+   "jp": "夜中にガソリンスタンドの工事の音に起こされました。",
+   "es": "A medianoche me despertó el ruido de las obras de la estación de servicio.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "夜中",
+     "r": "よなか",
+     "v": "v:夜中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ガソリンスタンド",
+     "v": "v:ガソリンスタンド"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "工事",
+     "r": "こうじ",
+     "v": "v:工事"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "音",
+     "r": "おと",
+     "v": "v:音"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "起こされました",
+     "r": "おこされました",
+     "v": "v:起こす",
+     "g": "g:passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ]
+  },
+  {
+   "id": "s:u55-17",
+   "jp": "どうりょうに作業をたのまれました。",
+   "es": "Un compañero de trabajo me encargó una tarea.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "どうりょう",
+     "v": "v:どうりょう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "作業",
+     "r": "さぎょう",
+     "v": "v:作業"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "たのまれました",
+     "v": "v:たのむ",
+     "g": "g:passive"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ]
+  },
+  {
+   "id": "s:u55-18",
+   "jp": "今ごろどうりょうに悪口を言われているかもしれません。",
+   "es": "A esta hora, a lo mejor los compañeros están hablando mal de mí.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "ごろ"
+    },
+    {
+     "t": "どうりょう",
+     "v": "v:どうりょう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "悪口",
+     "r": "わるぐち",
+     "v": "v:悪口"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言われている",
+     "r": "いわれている",
+     "v": "v:言う",
+     "g": "g:passive"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:passive"
+   ]
+  },
+  {
+   "id": "s:u55-19",
+   "jp": "ストレスがあるときは、運動をしたほうがいいですよ。",
+   "es": "Cuando tiene estrés, le conviene hacer ejercicio.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ストレス",
+     "v": "v:ストレス"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "運動",
+     "r": "うんどう",
+     "v": "v:運動"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Un zapato embarrado",
+  "recap": "La última vez, Tanaka y Mika pasaron el día en el acuario; en el andén, ella le dijo que quiere estudiar en Tokio y le pidió que la ayude a decírselo a su mamá.",
+  "lines": [
+   {
+    "narr": "Son las once: temprano para Tanaka. Entra con el saco empapado y un zapato lleno de barro, de mal humor, pero con una sonrisa que no puede esconder."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-03"
+   },
+   {
+    "narr": "Hoy le dijo al jefe que los viernes ya no hace horas extra, y el jefe no se lo tomó bien."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u55-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-08"
+   },
+   {
+    "narr": "Se saca el barro del zapato con una servilleta y confiesa que, al salir, llamó a su ex esposa."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-09"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-10"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u55-12"
+   },
+   {
+    "narr": "Antes de irse te pregunta, muy serio, si una sopa de miso aguanta caliente en un termo. En febrero, dice, Mika no va a rendir con el estómago vacío."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Dónde le pisaron el pie a Tanaka?",
+    "options": [
+     "En el tren",
+     "En el comedor de la empresa",
+     "En la tienda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo se sintió Tanaka cuando lo retaron delante de todos?",
+    "options": [
+     "Con vergüenza y bronca",
+     "Muy contento",
+     "Con sueño"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué se enteró Tanaka que pasa en febrero?",
+    "options": [
+     "Mika va a venir",
+     "Su jefe lo va a trasladar",
+     "La tienda va a cerrar"
+    ],
+    "answer": 0
+   }
+  ],
+  "hook": "En febrero Mika rinde en Tokio, y Tanaka-san, que nunca cocina, promete llevarle sopa caliente en un termo la mañana del examen. ¿Van a llegar a tiempo los tres: Mika, la sopa y él?"
+ }
+}

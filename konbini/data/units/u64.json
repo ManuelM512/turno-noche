@@ -1,0 +1,1664 @@
+{
+ "id": "u64",
+ "n": 64,
+ "level": "N4",
+ "title": "Un año de turnos",
+ "theme": "Agradecer y desear: 〜てくれてありがとう, 〜てよかった, 〜ますように",
+ "character": "c:tencho",
+ "intro": "Fin de marzo, un año después de que Mori te dio la llave. Frente a ヨルマート hay un puesto nuevo con una cortina de tela y olor a té, y la puerta no para de sonar.",
+ "vocab": [
+  {
+   "id": "v:特別",
+   "jp": "特別",
+   "kana": "とくべつ",
+   "es": [
+    "especial"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:別れる",
+   "jp": "別れる",
+   "kana": "わかれる",
+   "es": [
+    "despedirse",
+    "separarse"
+   ],
+   "pos": "v1"
+  },
+  {
+   "id": "v:毎晩",
+   "jp": "毎晩",
+   "kana": "まいばん",
+   "es": [
+    "todas las noches"
+   ],
+   "pos": "n",
+   "note": "晩 es la noche temprana; también se ve en 今晩"
+  },
+  {
+   "id": "v:春風",
+   "jp": "春風",
+   "kana": "はるかぜ",
+   "es": [
+    "brisa de primavera"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:貸し借り",
+   "jp": "貸し借り",
+   "kana": "かしかり",
+   "es": [
+    "prestar y pedir prestado (deudas)"
+   ],
+   "pos": "n",
+   "note": "貸し借りなし = estamos a mano"
+  },
+  {
+   "id": "v:お世話になりました",
+   "jp": "お世話になりました",
+   "kana": "おせわになりました",
+   "es": [
+    "gracias por todo (lo que hizo por mí)"
+   ],
+   "pos": "exp",
+   "note": "se dice al cerrar una etapa; mientras la relación sigue se dice お世話になっています"
+  },
+  {
+   "id": "v:ごくろうさま",
+   "jp": "ごくろうさま",
+   "kana": "ごくろうさま",
+   "es": [
+    "gracias por el esfuerzo (a quien trabajó)"
+   ],
+   "pos": "exp",
+   "note": "a superiores: おつかれさまです"
+  },
+  {
+   "id": "v:中学生",
+   "jp": "中学生",
+   "kana": "ちゅうがくせい",
+   "es": [
+    "estudiante de secundaria básica (12–15 años)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:一生",
+   "jp": "一生",
+   "kana": "いっしょう",
+   "es": [
+    "toda la vida"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:さくら",
+   "jp": "さくら",
+   "kana": "さくら",
+   "es": [
+    "cerezo (flor de cerezo)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まんかい",
+   "jp": "まんかい",
+   "kana": "まんかい",
+   "es": [
+    "plena floración"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ちる",
+   "jp": "ちる",
+   "kana": "ちる",
+   "es": [
+    "caer (pétalos)",
+    "dispersarse"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:かんぱい",
+   "jp": "かんぱい",
+   "kana": "かんぱい",
+   "es": [
+    "¡salud! (brindis)"
+   ],
+   "pos": "int"
+  },
+  {
+   "id": "v:しんがっき",
+   "jp": "しんがっき",
+   "kana": "しんがっき",
+   "es": [
+    "comienzo de clases (nuevo período)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:これから",
+   "jp": "これから",
+   "kana": "これから",
+   "es": [
+    "de ahora en adelante"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:いつまでも",
+   "jp": "いつまでも",
+   "kana": "いつまでも",
+   "es": [
+    "para siempre"
+   ],
+   "pos": "adv"
+  },
+  {
+   "id": "v:引きつぐ",
+   "jp": "引きつぐ",
+   "kana": "ひきつぐ",
+   "es": [
+    "tomar el relevo (de una tarea)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:はじまり",
+   "jp": "はじまり",
+   "kana": "はじまり",
+   "es": [
+    "comienzo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:きねん",
+   "jp": "きねん",
+   "kana": "きねん",
+   "es": [
+    "recuerdo (conmemoración)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:まねく",
+   "jp": "まねく",
+   "kana": "まねく",
+   "es": [
+    "convocar (invitar)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:ありがたい",
+   "jp": "ありがたい",
+   "kana": "ありがたい",
+   "es": [
+    "de agradecer"
+   ],
+   "pos": "adj-i",
+   "note": "ありがたいことです = es algo de agradecer"
+  },
+  {
+   "id": "v:ふりかえる",
+   "jp": "ふりかえる",
+   "kana": "ふりかえる",
+   "es": [
+    "mirar atrás"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:かんしゃ",
+   "jp": "かんしゃ",
+   "kana": "かんしゃ",
+   "es": [
+    "gratitud",
+    "agradecer"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:きぼう",
+   "jp": "きぼう",
+   "kana": "きぼう",
+   "es": [
+    "esperanza"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:みらい",
+   "jp": "みらい",
+   "kana": "みらい",
+   "es": [
+    "el porvenir"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:おかげ",
+   "jp": "おかげ",
+   "kana": "おかげ",
+   "es": [
+    "gracias a"
+   ],
+   "pos": "n",
+   "note": "〜の おかげで"
+  },
+  {
+   "id": "v:ねがいごと",
+   "jp": "ねがいごと",
+   "kana": "ねがいごと",
+   "es": [
+    "deseo (pedido)"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:特",
+   "ch": "特",
+   "es": [
+    "especial"
+   ],
+   "on": [
+    "トク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "牜",
+     "es": "una vaca (牛 achicado, a la izquierda)"
+    },
+    {
+     "p": "寺",
+     "es": "un templo"
+    }
+   ],
+   "mn": "Una vaca (牜) llevada al templo (寺): no es una vaca cualquiera, es algo especial. Se lee トク en 特別.",
+   "words": [
+    "v:特別"
+   ],
+   "confuse": [
+    "j:持",
+    "j:待"
+   ]
+  },
+  {
+   "id": "j:別",
+   "ch": "別",
+   "es": [
+    "separar",
+    "otro"
+   ],
+   "on": [
+    "ベツ"
+   ],
+   "kun": [
+    "わか"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "別",
+     "es": "a la izquierda una boca (口) sobre algo como 力; a la derecha un cuchillo (刂)"
+    }
+   ],
+   "mn": "Un cuchillo (刂) corta entre dos cosas, una boca y una fuerza: lo que estaba junto se separa. Se lee ベツ en 特別 y わか en 別れる.",
+   "words": [
+    "v:特別",
+    "v:別れる"
+   ]
+  },
+  {
+   "id": "j:晩",
+   "ch": "晩",
+   "es": [
+    "noche (temprana)"
+   ],
+   "on": [
+    "バン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "el sol"
+    },
+    {
+     "p": "免",
+     "es": "librarse"
+    }
+   ],
+   "mn": "El sol (日) se libra (免) de su trabajo del día: ya llegó la noche. Se lee バン en 毎晩.",
+   "words": [
+    "v:毎晩"
+   ],
+   "confuse": [
+    "j:勉"
+   ]
+  },
+  {
+   "id": "j:風",
+   "ch": "風",
+   "es": [
+    "viento"
+   ],
+   "on": [
+    "フウ",
+    "フ"
+   ],
+   "kun": [
+    "かぜ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "几",
+     "es": "una vela hinchada por el aire"
+    },
+    {
+     "p": "虫",
+     "es": "un bichito"
+    }
+   ],
+   "mn": "Un bichito (虫) dentro de una vela hinchada (几): se lo lleva el viento. En 春風 se lee かぜ, con ぜ.",
+   "words": [
+    "v:春風"
+   ]
+  },
+  {
+   "id": "j:貸",
+   "ch": "貸",
+   "es": [
+    "prestar"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "代",
+     "es": "ocupar el lugar de otro"
+    },
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    }
+   ],
+   "mn": "Con tu dinero (貝) alguien ocupa tu lugar (代): se lo prestás vos. Se lee か en 貸し借り.",
+   "words": [
+    "v:貸し借り"
+   ],
+   "confuse": [
+    "j:貨",
+    "j:買"
+   ]
+  },
+  {
+   "id": "j:借",
+   "ch": "借",
+   "es": [
+    "pedir prestado"
+   ],
+   "on": [
+    "シャク"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "una persona"
+    },
+    {
+     "p": "昔",
+     "es": "los viejos tiempos"
+    }
+   ],
+   "mn": "Una persona (亻) que viene a buscar lo que quedó de antes (昔): pide prestado. También se lee か en 貸し借り: 貸 lleva dinero (貝), 借 lleva persona (亻).",
+   "words": [
+    "v:貸し借り"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-kurete-arigatou",
+   "title": "〜てくれてありがとう／〜てくださってありがとうございます — gracias por…",
+   "pattern": "[verbo て] くれて ありがとう",
+   "explain": "Para agradecer lo que alguien hizo por vos, ponés el verbo en て y agregás くれて ありがとう: 来てくれて、ありがとう. Entre iguales alcanza con ありがとう; a un cliente o a alguien de más arriba se le dice くださって ありがとうございます. El error típico de quien habla español es traducir \"gracias por venir\" con el verbo en diccionario: acá siempre va la forma て, y quien hizo el favor no hace falta nombrarlo.",
+   "contrast": "〜てもらって ありがとう agradece lo mismo, pero mirando desde vos (\"gracias por haberme hecho…\"); la diferencia es el punto de vista, no el sentido."
+  },
+  {
+   "id": "g:te-yokatta",
+   "title": "〜てよかった — qué bueno que…",
+   "pattern": "[verbo て] よかった",
+   "explain": "Para decir \"qué bueno que…\" o \"me alegra haber…\" ponés el verbo en て y agregás よかった(です): 会えて よかった. Se usa para algo que ya pasó y que te alegra, y se dice mucho al despedirse o al agradecer. El error típico es pensar que よかった solo dice \"estuvo bien\" de una cosa: acá habla de lo que sentís vos por lo que pasó.",
+   "contrast": "No lo confundas con 〜ばよかった (noche 49), que es un lamento: 言えてよかった = qué bueno que pude decirlo; 言えばよかった = ojalá lo hubiera dicho. La cola es casi igual y el sentido es opuesto: con て te alegrás, con ば te arrepentís."
+  },
+  {
+   "id": "g:masu-you-ni",
+   "title": "〜ますように — ojalá (un deseo)",
+   "pattern": "[verbo ます／ません] ように",
+   "explain": "Para un deseo que no depende solo de vos, sino de la suerte o del destino, ponés el verbo en ます (o ません) y agregás ように: ごうかくできますように. Se dice al rezar, al escribir un deseo o al despedir a alguien, y suele ir al final de la oración. El error típico es usarlo como un pedido a una persona: no lo es; para pedirle algo a alguien en la cara va 〜てください.",
+   "contrast": "El ように de la noche 50 es \"para que…\" y va en medio de la oración (話せるように、練習します); este ように queda solo, al final, y es un deseo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u64-01",
+   "jp": "春風がすずしくて、さくらもまんかいですね。",
+   "es": "La brisa de primavera es fresca y los cerezos están en plena floración, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "春風",
+     "r": "はるかぜ",
+     "v": "v:春風"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すずしくて",
+     "v": "v:すずしい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さくら",
+     "v": "v:さくら"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "まんかい",
+     "v": "v:まんかい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-02",
+   "jp": "今夜は特別なので、みなさんをおちゃにまねきました。",
+   "es": "Esta noche es especial, así que los invité a todos a tomar té.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "特別",
+     "r": "とくべつ",
+     "v": "v:特別"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みなさん",
+     "v": "v:みなさん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "まねきました",
+     "v": "v:まねく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-03",
+   "jp": "ミカがごうかくして、ほんとうによかったです。",
+   "es": "Qué bueno que Mika haya aprobado, de verdad.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ごうかく",
+     "v": "v:ごうかく"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:te-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-yokatta"
+   ]
+  },
+  {
+   "id": "s:u64-05",
+   "jp": "あのとき、話を聞いてくださって、ありがとうございます。",
+   "es": "Gracias por escucharme aquella vez.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "くださって",
+     "v": "v:くださる",
+     "g": "g:te-kurete-arigatou"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kurete-arigatou"
+   ],
+   "build": {
+    "chunks": [
+     "あのとき",
+     "話を",
+     "聞いてくださって",
+     "ありがとうございます"
+    ],
+    "alts": [
+     [
+      "話を",
+      "あのとき",
+      "聞いてくださって",
+      "ありがとうございます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u64-06",
+   "jp": "アルゼンチンにいたとき、店のしゃしんを送ってくれて、ありがとう。",
+   "es": "Gracias por mandarme las fotos del local cuando estaba en Argentina.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "送って",
+     "r": "おくって",
+     "v": "v:送る"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる",
+     "g": "g:te-kurete-arigatou"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとう",
+     "v": "v:ありがとう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kurete-arigatou"
+   ],
+   "build": {
+    "chunks": [
+     "アルゼンチンにいたとき",
+     "店の",
+     "しゃしんを",
+     "送ってくれて",
+     "ありがとう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u64-07",
+   "jp": "しんがっきから、ぼくは中学生だよ。",
+   "es": "¡Desde el comienzo de las clases nuevas, soy de secundaria!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "しんがっき",
+     "v": "v:しんがっき"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "中学生",
+     "r": "ちゅうがくせい",
+     "v": "v:中学生"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-09",
+   "jp": "こねこのこと、いっしょに考えてくれて、ありがとう。",
+   "es": "Gracias por pensar conmigo lo de los gatitos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "考えて",
+     "r": "かんがえて",
+     "v": "v:考える"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる",
+     "g": "g:te-kurete-arigatou"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとう",
+     "v": "v:ありがとう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kurete-arigatou"
+   ],
+   "build": {
+    "chunks": [
+     "こねこのこと",
+     "いっしょに",
+     "考えてくれて",
+     "ありがとう"
+    ],
+    "alts": [
+     [
+      "いっしょに",
+      "こねこのこと",
+      "考えてくれて",
+      "ありがとう"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u64-11",
+   "jp": "こねこが来て、うちがにぎやかになって、よかったです。",
+   "es": "Qué bueno que llegó el gatito y la casa se puso más animada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "こねこ",
+     "v": "v:こねこ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "にぎやか",
+     "v": "v:にぎやか"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:te-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-yokatta"
+   ]
+  },
+  {
+   "id": "s:u64-12",
+   "jp": "この一年、お世話になりました。",
+   "es": "Gracias por todo lo que hiciste por mí este año.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一年",
+     "r": "いちねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お世話になりました",
+     "r": "おせわになりました",
+     "v": "v:お世話になりました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-13",
+   "jp": "ここではたらけて、よかったです。これからも、よろしくおねがいします。",
+   "es": "Qué bueno poder trabajar acá. Cuento con vos de ahora en adelante también.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらけて",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:te-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "これから",
+     "v": "v:これから"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よろしくおねがいします",
+     "v": "v:よろしくおねがいします"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-yokatta"
+   ]
+  },
+  {
+   "id": "s:u64-14",
+   "jp": "この一年をふりかえると、ありがたいことばかりでした。",
+   "es": "Mirando este año hacia atrás, solo hubo cosas para agradecer.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一年",
+     "r": "いちねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ふりかえる",
+     "v": "v:ふりかえる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがたい",
+     "v": "v:ありがたい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-15",
+   "jp": "毎晩、この店をまもってくれて、ありがとうございます。ごくろうさまでした。",
+   "es": "Gracias por cuidar el local todas las noches. Gracias por el esfuerzo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "毎晩",
+     "r": "まいばん",
+     "v": "v:毎晩"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "まもって",
+     "v": "v:まもる"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる",
+     "g": "g:te-kurete-arigatou"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "ごくろうさま",
+     "v": "v:ごくろうさま"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kurete-arigatou"
+   ]
+  },
+  {
+   "id": "s:u64-16",
+   "jp": "店長から、よるのしごとを引きついでよかったです。",
+   "es": "Qué bueno haber recibido de vos el relevo del trabajo de la noche.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "引きついで",
+     "r": "ひきついで",
+     "v": "v:引きつぐ"
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった",
+     "g": "g:te-yokatta"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-yokatta"
+   ]
+  },
+  {
+   "id": "s:u64-18",
+   "jp": "これで、貸し借りはありませんね。",
+   "es": "Con esto estamos a mano, ¿no?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "貸し借り",
+     "r": "かしかり",
+     "v": "v:貸し借り"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-19",
+   "jp": "いいえ、一生かんしゃします。",
+   "es": "No. Te lo voy a agradecer toda la vida.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いいえ",
+     "v": "v:いいえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一生",
+     "r": "いっしょう",
+     "v": "v:一生"
+    },
+    {
+     "t": "かんしゃ",
+     "v": "v:かんしゃ"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-20",
+   "jp": "かんぱいの前に、ねがいごとをしましょう。",
+   "es": "Antes de brindar, pidamos un deseo.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "かんぱい",
+     "v": "v:かんぱい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねがいごと",
+     "v": "v:ねがいごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しましょう",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u64-21",
+   "jp": "さくらがまだちりませんように！",
+   "es": "¡Ojalá las flores de cerezo no se caigan todavía!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "さくら",
+     "v": "v:さくら"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "ちりません",
+     "v": "v:ちる"
+    },
+    {
+     "t": "ように",
+     "g": "g:masu-you-ni"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-you-ni"
+   ]
+  },
+  {
+   "id": "s:u64-22",
+   "jp": "来年も、みんなでさくらが見られますように。",
+   "es": "Ojalá el año que viene también podamos ver los cerezos todos juntos.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "v": "v:来年"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "さくら",
+     "v": "v:さくら"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "見られます",
+     "r": "みられます",
+     "v": "v:見る"
+    },
+    {
+     "t": "ように",
+     "g": "g:masu-you-ni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-you-ni"
+   ],
+   "build": {
+    "chunks": [
+     "来年も",
+     "みんなで",
+     "さくらが",
+     "見られますように"
+    ],
+    "alts": [
+     [
+      "みんなで",
+      "来年も",
+      "さくらが",
+      "見られますように"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u64-23",
+   "jp": "みんなのみらいに、きぼうがありますように。",
+   "es": "Ojalá haya esperanza en el futuro de todos.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "みらい",
+     "v": "v:みらい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きぼう",
+     "v": "v:きぼう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "ように",
+     "g": "g:masu-you-ni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-you-ni"
+   ],
+   "build": {
+    "chunks": [
+     "みんなの",
+     "みらいに",
+     "きぼうが",
+     "ありますように"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u64-25",
+   "jp": "みんなが、いつまでもげんきでいられますように。",
+   "es": "Ojalá todos puedan estar bien para siempre.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつまでも",
+     "v": "v:いつまでも"
+    },
+    {
+     "t": "げんき",
+     "v": "v:げんき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いられます",
+     "v": "v:いる"
+    },
+    {
+     "t": "ように",
+     "g": "g:masu-you-ni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:masu-you-ni"
+   ],
+   "build": {
+    "chunks": [
+     "みんなが",
+     "いつまでも",
+     "げんきで",
+     "いられますように"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Un año de turnos",
+  "lines": [
+   {
+    "narr": "Fin de marzo: hace un año, Mori te ponía su llave en la mano. Frente a ヨルマート, bajo el árbol más grande del barrio, Lucía abrió su puesto: una cortina de tela con «はな» escrito por ella —el nombre de su bisabuela, y también «flor»— y olor a té hasta la vereda. Los cerezos del barrio están en flor. Lucía sirve la primera taza y se la alcanza a Mori, que la sostiene con las dos manos, sin tomar todavía."
+   },
+   {
+    "narr": "Llega Tanaka-san, y esta vez no mira la hora. Con él viene Mika, con la hebilla roja en el pelo. La mañana de la nieve, la universidad corrió una hora el examen por los trenes, y ella entró a rendir con la sopa de su papá todavía tibia. Aprobó: en abril se muda a Tokio, al departamento nuevo de Tanaka, el que tiene un cuarto más. En las manos trae una canasta con un gatito."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u64-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u64-05"
+   },
+   {
+    "narr": "Yuki cruza la puerta con la credencial del hospital colgada del cuello: está de guardia y se escapó diez minutos. Te mira detrás del mostrador y termina, en español, lo que en noviembre no se animó a decir: «Ahora sonreís como Mori». Detrás entra Ken, recién egresado de la primaria, con el uniforme de la secundaria que estrena en abril: las mangas le tapan las manos."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u64-06"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u64-09"
+   },
+   {
+    "narr": "Los cinco gatitos de Mochi ya tienen casa: uno se va con Mika, otro con la nena de al lado, otro con el compañero de banco de Ken, y el de manchas negras con Mori, que dijo que no y después dijo que sí. El último, blanco como un mochi, llega a paso lento en la canasta de mimbre de Satō-san."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u64-11"
+   },
+   {
+    "narr": "Detrás, Tao, con un sobre apretado contra el pecho: entró en la escuela de hotelería. En la entrevista le preguntaron lo único que no estaba en la libreta —qué le había enseñado un cliente—, y ella habló de un señor que siempre perdía el último tren. Una noche por semana sigue siendo suya."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u64-13"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u64-15"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u64-16"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u64-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u64-19"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u64-20"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u64-21"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u64-22"
+   },
+   {
+    "narr": "Todos cierran los ojos un segundo. Después levantan las tazas —«かんぱい»— y Mori, por fin, toma. Antes de irse te avisa que mañana entra un chico nuevo en el turno noche: lo va a entrenar Tao, pero quien lo recibe sos vos. Cuando se va el último, abrís el cuaderno del turno. Después de un año de noches, solo queda la última página, la que Mori dijo que seguía en blanco. Escribís una línea y la leés en voz baja."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u64-25"
+   }
+  ],
+  "recap": "Hace un año, en la última noche del invierno, Mori le devolvió el cuaderno del turno a Lucía y te puso su llave en la mano: desde ahí, la noche quedó a tu cargo.",
+  "hook": "Mañana a las diez entra un chico nuevo que no sabe nada, y detrás del mostrador lo vas a estar esperando vos. La primera noche, Mori sacó algo de abajo del mostrador y te lo dio: ¿qué vas a sacar vos para él?",
+  "questions": [
+   {
+    "q": "¿Qué le agradece Yuki?",
+    "options": [
+     "Que le mandó fotos del local cuando estaba en Argentina",
+     "Que le enseñó español",
+     "Que le guardó un lugar en la barra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué desea Ken mirando los cerezos?",
+    "options": [
+     "Que las flores no se caigan todavía",
+     "Que el gatito crezca rápido",
+     "Que no empiecen las clases"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué está contento Satō-san?",
+    "options": [
+     "Porque con el gatito la casa se puso más animada",
+     "Porque Haruto vuelve a Tokio",
+     "Porque ganó un premio"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}
