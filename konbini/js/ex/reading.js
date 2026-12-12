@@ -55,7 +55,7 @@ export function render(el, task, api) {
         const es = h('p.rd-para__es', { hidden: true }, p.map((s) => s.es).filter(Boolean).join(' '));
         paraEs.push(es);
         return h('div.rd-para', { dataset: { glossHost: '' } },
-          h('p.jp.rd-para__jp', { lang: 'ja', 'aria-label': `Párrafo ${i + 1}` }, p.map((s) => jpLine(s, { cls: 'rd-sent' }))), es);
+          h('p.jp.rd-para__jp', { lang: 'ja', 'aria-label': `Párrafo ${i + 1}` }, p.map((s) => (s.br ? [jpLine(s, { cls: 'rd-sent' }), h('br')] : jpLine(s, { cls: 'rd-sent' })))), es);
       }),
       d.notes && d.notes.length ? h('aside.rd-notes', { 'aria-label': 'Notas' },
         d.notes.map((n) => h('p.rd-note', h('span.rd-note__tag', { lang: 'ja' }, '（注）'),

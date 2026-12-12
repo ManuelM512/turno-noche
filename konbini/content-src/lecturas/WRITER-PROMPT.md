@@ -36,3 +36,14 @@ You write only the `reading` of your own nights (through `build.mjs`) and scratc
 
 ## Report (under 150 words per reading)
 Title; character count and question count; validator result; the note tokens you used and why; where each extra word appears (N3); anything in the plan you changed or could not follow, and why; the two sentences you are least sure are natural.
+
+## Lessons from the pilot (u11, u40, u65) — read them before you start
+- **Models.** `node content-src/lecturas/dump.mjs u11` (N5), `u40` (N4), `u65` (N3) show three finished readings; add `--draft` to see how they were written in the draft format.
+- **The plan may assume more than your night has**, above all in u11–u19 (a few particles and です; no negation before u15, no の／も before u13). The taught-only rule always wins: write the closest honest text with what the night has, and say in your report what you changed.
+- **Question stems that the course can actually say.** もの (thing) and 合う are never taught, 正しい arrives in u49, 内容 in u80, 考える in u44: check each stem with `find.mjs`. What works — early N5: 「〜はだれ／どこ／何／何時ですか。」「「…」これはだれですか。」; before u49: 「どれがほんとうですか。」 (only once ほんとう is taught); from u49: 「正しいのはどれですか。」 (の, not もの); N3: 「これを書いた人がいちばん言いたいことは何ですか。」「〜と考えられますか。」「「それ」はどんなことですか。」「〜のはどうしてですか。」
+- **コンビニ is never taught**: the shop is 店 or ヨルマート (once its katakana is taught). Check even "obvious" words.
+- **Proper names** that are not vocabulary entries (ハノイ, a person's name) are plain tokens: `{ハノイ}`; write them as earlier nights and the bible do, and only with kana already taught.
+- **A token's surface must be a form of the entry it points to**: 聞きとれません is not a form of 聞く (聞きとる is another, untaught verb). Compound verbs, nominalised forms and derived adjectives need their own taught entry.
+- **Follow the entry's spelling even when it looks odd** (よる, すき, まち are entries in kana although their kanji are taught later): the learner must find the word they studied.
+- **Line breaks**: a draft line containing only `/` breaks the line after the previous sentence — use it for notices, lists, timetables and the heading or sign-off of a letter, instead of gluing items into one block.
+- `build.mjs` now checks every word id, grammar id and kanji against what the night has, and prints the plan's target length (stay within ±15 %); `find.mjs uNN =ことば` matches a word exactly and `find.mjs uNN --kanji` lists every kanji taught so far.

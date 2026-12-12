@@ -1223,5 +1223,667 @@
     "answer": 1
    }
   ]
+ },
+ "reading": {
+  "kind": "presentación",
+  "title": {
+   "jp": "こちらはどなたですか。",
+   "es": "¿Quién es esta persona?",
+   "tokens": [
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どなた",
+     "v": "v:どなた"
+    },
+    {
+     "t": "です",
+     "g": "g:desu"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ]
+  },
+  "intro": "Un cartel escrito a mano por Mori, pegado junto a la caja, que les presenta a los clientes la gente de la noche.",
+  "paras": [
+   [
+    {
+     "jp": "みなさん、こんばんは。",
+     "es": "Buenas noches a todos.",
+     "tokens": [
+      {
+       "t": "みなさん",
+       "v": "v:みなさん"
+      },
+      {
+       "t": "、",
+       "x": true
+      },
+      {
+       "t": "こんばんは",
+       "v": "v:こんばんは"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "わたしはもりです。",
+     "es": "Soy Mori.",
+     "tokens": [
+      {
+       "t": "わたし",
+       "v": "v:わたし"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "もり"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "しごとはよるです。",
+     "es": "Trabajo de noche.",
+     "tokens": [
+      {
+       "t": "しごと",
+       "v": "v:しごと"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "よる",
+       "v": "v:よる"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "ねこはすきです。",
+     "es": "Me gustan los gatos.",
+     "tokens": [
+      {
+       "t": "ねこ",
+       "v": "v:ねこ"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "jp": "「あのう、こちらはどなたですか。」",
+     "es": "«Eh… ¿quién es esta persona?»",
+     "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
+      {
+       "t": "あのう",
+       "v": "v:あのう"
+      },
+      {
+       "t": "、",
+       "x": true
+      },
+      {
+       "t": "こちら",
+       "v": "v:こちら",
+       "u": true
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "どなた",
+       "v": "v:どなた"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "こちらはてんいんです。",
+     "es": "Trabaja en la tienda.",
+     "tokens": [
+      {
+       "t": "こちら",
+       "v": "v:こちら"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "てんいん",
+       "v": "v:てんいん"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "しごとはよるです。",
+     "es": "Trabaja de noche.",
+     "tokens": [
+      {
+       "t": "しごと",
+       "v": "v:しごと"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "よる",
+       "v": "v:よる"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "「日本人ですか。」",
+     "es": "«¿Es de Japón?»",
+     "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
+      {
+       "t": "日本人",
+       "r": "にほんじん",
+       "v": "v:日本人"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "いいえ。",
+     "es": "No.",
+     "tokens": [
+      {
+       "t": "いいえ",
+       "v": "v:いいえ"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "「日本はすきですか。」",
+     "es": "«¿Le gusta Japón?»",
+     "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
+      {
+       "t": "日本",
+       "r": "にほん",
+       "v": "v:日本"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "ええ、すきです。",
+     "es": "Sí, le gusta.",
+     "tokens": [
+      {
+       "t": "ええ",
+       "v": "v:ええ"
+      },
+      {
+       "t": "、",
+       "x": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "おにぎりはすきです。",
+     "es": "Le gustan los onigiris.",
+     "tokens": [
+      {
+       "t": "おにぎり",
+       "v": "v:おにぎり"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "jp": "みなさん、どうぞよろしくおねがいします。",
+     "es": "A todos: espero que nos llevemos bien.",
+     "tokens": [
+      {
+       "t": "みなさん",
+       "v": "v:みなさん"
+      },
+      {
+       "t": "、",
+       "x": true
+      },
+      {
+       "t": "どうぞ",
+       "v": "v:どうぞ"
+      },
+      {
+       "t": "よろしくおねがいします",
+       "v": "v:よろしくおねがいします"
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "q": {
+     "jp": "「こちら」はどなたですか。",
+     "es": "¿Quién es «esta persona»?",
+     "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
+      {
+       "t": "こちら",
+       "v": "v:こちら"
+      },
+      {
+       "t": "」",
+       "x": true
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "どなた",
+       "v": "v:どなた"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    "options": [
+     {
+      "jp": "もりさんです。",
+      "es": "Es Mori.",
+      "tokens": [
+       {
+        "t": "もり"
+       },
+       {
+        "t": "さん",
+        "g": "g:name-suffixes"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "てんいんです。",
+      "es": "Es una persona que trabaja en la tienda.",
+      "tokens": [
+       {
+        "t": "てんいん",
+        "v": "v:てんいん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "おきゃくさんです。",
+      "es": "Es un cliente.",
+      "tokens": [
+       {
+        "t": "おきゃくさん",
+        "v": "v:おきゃくさん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "かいしゃいんです。",
+      "es": "Es un oficinista.",
+      "tokens": [
+       {
+        "t": "かいしゃいん",
+        "v": "v:かいしゃいん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     }
+    ],
+    "answer": 1,
+    "why": "La respuesta está en la oración siguiente: «こちらはてんいんです». Mori es el que escribe el cartel (わたし), no la persona que presenta."
+   },
+   {
+    "q": {
+     "jp": "「ねこはすきです。」これはどなたですか。",
+     "es": "«Me gustan los gatos.» ¿Quién es?",
+     "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
+      {
+       "t": "ねこ",
+       "v": "v:ねこ"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      },
+      {
+       "t": "これ",
+       "v": "v:これ"
+      },
+      {
+       "t": "は",
+       "p": true
+      },
+      {
+       "t": "どなた",
+       "v": "v:どなた"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      }
+     ]
+    },
+    "options": [
+     {
+      "jp": "てんいんです。",
+      "es": "Es la persona que trabaja en la tienda.",
+      "tokens": [
+       {
+        "t": "てんいん",
+        "v": "v:てんいん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "おきゃくさんです。",
+      "es": "Es un cliente.",
+      "tokens": [
+       {
+        "t": "おきゃくさん",
+        "v": "v:おきゃくさん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "みなさんです。",
+      "es": "Son todos.",
+      "tokens": [
+       {
+        "t": "みなさん",
+        "v": "v:みなさん"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     },
+     {
+      "jp": "もりさんです。",
+      "es": "Es Mori.",
+      "tokens": [
+       {
+        "t": "もり"
+       },
+       {
+        "t": "さん",
+        "g": "g:name-suffixes"
+       },
+       {
+        "t": "です",
+        "g": "g:desu"
+       },
+       {
+        "t": "。",
+        "x": true
+       }
+      ]
+     }
+    ],
+    "answer": 3,
+    "why": "«ねこはすきです» está en el primer párrafo, donde habla Mori (わたしはもりです). De la persona nueva el cartel dice otra cosa: «おにぎりはすきです»."
+   }
+  ]
  }
 }

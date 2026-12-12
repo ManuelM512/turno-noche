@@ -20,7 +20,7 @@ const mark = (tk) => {
 const line = (l) => `${l.tokens.map(mark).join(' ')} /// ${l.es || ''}`;
 if (process.argv.includes('--draft')) {
   console.log(`KIND: ${r.kind}\nTITLE: ${line(r.title)}\nINTRO: ${r.intro}`);
-  for (const p of r.paras) { console.log('P'); for (const s of p) console.log(line(s)); }
+  for (const p of r.paras) { console.log('P'); for (const s of p) { console.log(line(s)); if (s.br) console.log('/'); } }
   for (const q of r.questions) {
     console.log(`Q: ${line(q.q)}`);
     q.options.forEach((o, i) => console.log(`${i === q.answer ? '+' : '-'} ${line(o)}`));
@@ -36,7 +36,7 @@ console.log(`${unitId} — ${u.level} — ${r.kind} — ${chars} characters`);
 console.log(`【${show(r.title)}】${blind ? '' : '  ' + r.title.es}`);
 console.log(`(${r.intro})\n`);
 for (const p of r.paras) {
-  console.log('　' + p.map(show).join(''));
+  console.log('　' + p.map((s) => show(s) + (s.br ? '\n　' : '')).join('').replace(/\n　$/, ''));
   if (!blind) console.log('   ' + p.map((s) => s.es).join(' ') + '\n');
 }
 const notes = new Map();

@@ -1,6 +1,7 @@
 // Looks up what the course has taught up to a night, for writers of the long readings.
 //   node content-src/lecturas/find.mjs uNN 言葉 ことば "palabra"     # words whose jp, kana or Spanish contains any of the terms
-//   node content-src/lecturas/find.mjs uNN --kanji 筆者文章           # which of these kanji are taught by that night
+//   node content-src/lecturas/find.mjs uNN =ばん                      # a term starting with = must equal the word's jp or kana exactly
+//   node content-src/lecturas/find.mjs uNN --kanji 筆者文章           # which of these kanji are taught by that night (no characters: lists them all)
 //   node content-src/lecturas/find.mjs uNN --grammar [term]          # grammar points taught by that night (title/pattern contains term)
 //   node content-src/lecturas/find.mjs uNN --night                   # this night's own words, kanji and grammar
 import { readFileSync } from 'node:fs';
@@ -11,6 +12,7 @@ const units = []; for (let n = 1; n <= N; n++) units.push(JSON.parse(readFileSyn
 const fmtV = (v, u) => `${u.id}  ${v.id}  ${v.kana}  [${v.pos}]  ${v.es.join('; ')}${v.note ? '  — ' + v.note : ''}`;
 if (args[0] === '--kanji') {
   const at = new Map(); for (const u of units) for (const k of u.kanji || []) if (!at.has(k.ch)) at.set(k.ch, u.id);
+  if (!args.slice(1).join('')) console.log([...at.keys()].join(''));
   for (const c of args.slice(1).join('')) if (/\p{Script=Han}/u.test(c)) console.log(`${c}  ${at.get(c) || 'NOT TAUGHT — write the word in kana or use a note token'}`);
 } else if (args[0] === '--grammar') {
   const t = (args[1] || '').toLowerCase();
@@ -25,7 +27,7 @@ if (args[0] === '--kanji') {
   let hits = 0;
   for (const u of units) for (const v of u.vocab || []) {
     const hay = `${v.jp}\n${v.kana}\n${v.es.join('\n')}`.toLowerCase();
-    if (args.some((a) => hay.includes(a.toLowerCase()))) { console.log(fmtV(v, u)); hits++; }
+    if (args.some((a) => (a.startsWith('=') ? [v.jp, v.kana, v.jp.replace(/^〜/, '')].includes(a.slice(1)) : hay.includes(a.toLowerCase())))) { console.log(fmtV(v, u)); hits++; }
   }
   if (!hits) console.log('no taught word matches — use another word, or a note token if the text really needs it');
 }

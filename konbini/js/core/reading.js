@@ -91,7 +91,9 @@ function tokenView(content, state, tk) {
 function lineView(content, state, line) {
   if (!isObj(line)) return { jp: '', es: '', tokens: [] };
   const tokens = arr(line.tokens).filter((tk) => isObj(tk) && typeof tk.t === 'string').map((tk) => tokenView(content, state, tk));
-  return { jp: typeof line.jp === 'string' ? line.jp : tokens.map((t) => t.t).join(''), es: typeof line.es === 'string' ? line.es : '', tokens };
+  const out = { jp: typeof line.jp === 'string' ? line.jp : tokens.map((t) => t.t).join(''), es: typeof line.es === 'string' ? line.es : '', tokens };
+  if (line.br === true) out.br = true; // a line break after this sentence (notices, lists, letters)
+  return out;
 }
 
 /**

@@ -13,6 +13,7 @@
 //   P                                         <- starts a paragraph
 //   {わたし|=} は {水|みず|=} を {のみます|のむ} 。 /// Yo tomo agua.
 //   …one line per sentence…
+//   /                                         <- (optional) line break after the previous sentence: notices, lists, letter headings
 //   P
 //   …
 //   Q: {水|みず|=} を {のむ|=} の は {だれ|=} です か 。 /// ¿Quién toma agua?
@@ -101,6 +102,7 @@ lines.forEach((raw, i) => {
   else if ((m = /^TITLE:\s*(.+)$/.exec(line))) reading.title = parseLine(m[1]);
   else if ((m = /^INTRO:\s*(.+)$/.exec(line))) reading.intro = m[1];
   else if (line === 'P') { reading.paras.push([]); q = null; }
+  else if (line === '/') { const p = reading.paras[reading.paras.length - 1]; if (!p || !p.length || q) err('"/" (line break) must follow a sentence of the passage'); else p[p.length - 1].br = true; }
   else if ((m = /^Q:\s*(.+)$/.exec(line))) { q = { q: parseLine(m[1]), options: [], answer: -1, why: '' }; reading.questions.push(q); }
   else if ((m = /^([-+])\s+(.+)$/.exec(line)) && q) { if (m[1] === '+') { if (q.answer >= 0) err('two right options (+) in one question'); q.answer = q.options.length; } q.options.push(parseLine(m[2])); }
   else if ((m = /^WHY:\s*(.+)$/.exec(line)) && q) q.why = m[1];
@@ -118,15 +120,47 @@ reading.questions.forEach((x, i) => {
   if (!x.why) err(`question ${i + 1} has no WHY`);
 });
 
+// ---- what the course has taught up to this night (ids, kanji), so mistakes show before validate.mjs
+const N = Number(unitId.slice(1));
+const vocabIds = new Set(), grammarIds = new Set(), kanjiOk = new Set();
+for (let n = 1; n <= N; n++) {
+  const u = JSON.parse(readFileSync(new URL(`../../data/units/u${String(n).padStart(2, '0')}.json`, import.meta.url), 'utf8'));
+  for (const v of u.vocab || []) vocabIds.add(v.id);
+  for (const g of u.grammar || []) grammarIds.add(g.id);
+  for (const k of u.kanji || []) kanjiOk.add(k.ch);
+}
+const allLines = [['title', reading.title], ...reading.paras.flatMap((p, pi) => p.map((s, si) => [`paragraph ${pi + 1}, sentence ${si + 1}`, s])),
+  ...reading.questions.flatMap((x, qi) => [[`question ${qi + 1}`, x.q], ...x.options.map((o, oi) => [`question ${qi + 1}, option ${oi + 1}`, o])])];
+for (const [w, l] of allLines) {
+  if (!l) continue;
+  where = w;
+  for (const t of l.tokens) {
+    if (t.n != null) continue;
+    if (t.v && !vocabIds.has(t.v)) err(`「${t.t}」 → ${t.v} is not a word taught by ${unitId} (look it up: node content-src/lecturas/find.mjs ${unitId} <word>)`);
+    if (t.g && !grammarIds.has(t.g)) err(`「${t.t}」 → ${t.g} is not a grammar point taught by ${unitId}`);
+    for (const c of t.t) if (hasKanji(c) && !kanjiOk.has(c)) err(`「${t.t}」 uses the kanji ${c}, not taught by ${unitId}: use the word's kana entry, another word, or a note token`);
+  }
+}
+where = 'draft';
+
 const count = (s) => [...s].filter((c) => !PUNCT.test(c)).length;
 const chars = reading.paras.flat().reduce((a, s) => a + count(s.jp), 0);
 console.log(`【${reading.title ? reading.title.jp : ''}】 (${reading.kind})`);
-for (const p of reading.paras) console.log('　' + p.map((s) => s.jp).join(''));
+for (const p of reading.paras) console.log('　' + p.map((s) => s.jp + (s.br ? '\n　' : '')).join('').replace(/\n　$/, ''));
 reading.questions.forEach((x, i) => { console.log(`問${i + 1} ${x.q.jp}`); x.options.forEach((o, j) => console.log(`  ${j === x.answer ? '○' : '・'} ${o.jp}`)); });
 const notes = new Map();
 for (const l of [reading.title, ...reading.paras.flat(), ...reading.questions.flatMap((x) => [x.q, ...x.options])]) for (const t of (l && l.tokens) || []) if (t.n) notes.set(t.t, t.n);
 if (notes.size) console.log('（注）' + [...notes].map(([t, n]) => `${t}：${n}`).join('　'));
-console.log(`\n${chars} characters in ${reading.paras.length} paragraph(s), ${reading.paras.flat().length} sentence(s), ${reading.questions.length} question(s), ${notes.size} note(s); right answers at ${reading.questions.map((x) => x.answer + 1).join(', ')}`);
+let target = '';
+try {
+  const plan = JSON.parse(readFileSync(new URL('./plan.json', import.meta.url), 'utf8')).find((e) => e.unit === unitId);
+  if (plan && plan.length) {
+    const lo = Math.round(plan.length * 0.85), hi = Math.round(plan.length * 1.15);
+    target = ` (plan: ${plan.length}; aim for ${lo}–${hi})${chars < lo ? ' — TOO SHORT' : chars > hi ? ' — TOO LONG' : ''}`;
+    if (plan.questions && plan.questions.length !== reading.questions.length) target += `; the plan asks for ${plan.questions.length} questions`;
+  }
+} catch { /* no plan: nothing to compare with */ }
+console.log(`\n${chars} characters${target} , ${reading.paras.length} paragraph(s), ${reading.paras.flat().length} sentence(s), ${reading.questions.length} question(s), ${notes.size} note(s); right answers at ${reading.questions.map((x) => x.answer + 1).join(', ')}`);
 if (errors.length) { console.log(`\n${errors.length} error(s):`); errors.forEach((e) => console.log('  ' + e)); process.exit(1); }
 if (process.argv.includes('--write')) {
   const p = new URL(`../../data/units/${unitId}.json`, import.meta.url);
