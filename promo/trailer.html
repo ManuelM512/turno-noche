@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Turno Noche · tráiler</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --night-950: #0a1024; --night-900: #0f1730; --night-800: #16213f; --night-700: #22305a;
+    --neon: #ff6f7d; --amber: #ffb347; --moon: #f4c95d; --paper: #f4ead4; --paper-2: #fbf6e9;
+    --ink: #2a2118; --text: #f6eedc; --soft: #c9bda3; --verm: #e2552d; --mint: #36bfa0; --mint-glow: #7ff0d2;
+    --ui: "Segoe UI", system-ui, sans-serif;
+    --jp: "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+    --mono: "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #000; overflow: hidden; }
+  #fit { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--night-950); color: var(--text); font-family: var(--ui); }
+  .abs { position: absolute; }
+  .scene { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+  .cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .night-bg { position: absolute; inset: 0; background:
+      radial-gradient(900px 620px at 16% 20%, rgb(255 111 125 / .20), transparent 70%),
+      radial-gradient(1000px 700px at 88% 84%, rgb(255 179 71 / .16), transparent 70%),
+      radial-gradient(800px 600px at 70% 10%, rgb(68 87 200 / .30), transparent 70%),
+      linear-gradient(160deg, #0a1024 0%, #121c3d 55%, #0c1330 100%); }
+  .dots { position: absolute; inset: -60px; background-image: radial-gradient(rgb(246 238 220 / .10) 1.6px, transparent 1.7px); background-size: 46px 46px; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgb(4 7 20 / .78) 100%); pointer-events: none; }
+  .shade { position: absolute; inset: 0; }
+  .grain { position: absolute; inset: 0; opacity: .13; mix-blend-mode: overlay; pointer-events: none; z-index: 50; }
+  .flash { position: absolute; inset: 0; background: #fff3dc; opacity: 0; z-index: 60; pointer-events: none; }
+  .kicker { font: 800 27px/1 var(--ui); letter-spacing: .34em; text-transform: uppercase; color: var(--amber); text-shadow: 0 0 22px rgb(255 179 71 / .55); white-space: nowrap; }
+  .h1 { font: 900 100px/1.02 var(--ui); letter-spacing: -.02em; color: var(--text); text-shadow: 0 6px 0 rgb(0 0 0 / .28), 0 0 60px rgb(10 16 36 / .7); }
+  .h1 em { font-style: normal; color: var(--neon); text-shadow: 0 0 34px rgb(255 111 125 / .65), 0 6px 0 rgb(0 0 0 / .28); }
+  .h1 b { color: var(--amber); font-weight: 900; }
+  .sub { font: 600 35px/1.3 var(--ui); color: var(--soft); }
+  .sub b { color: var(--text); font-weight: 700; }
+  .jp { font-family: var(--jp); }
+  .line { display: block; white-space: nowrap; }
+  .word { display: inline-block; white-space: pre; }
+  /* phone */
+  .phone { position: absolute; border-radius: 46px; background: #05070f; padding: 11px; box-shadow: 0 0 0 2px #2b3352, 0 0 0 5px #0b0f1e, 0 50px 90px rgb(0 0 0 / .62), 0 0 110px rgb(255 111 125 / .16); }
+  .phone__screen { position: relative; width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: var(--night-900); }
+  .phone__screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; }
+  .phone__shine { position: absolute; inset: 0; border-radius: 36px; background: linear-gradient(125deg, rgb(255 255 255 / .12) 0%, transparent 28%); pointer-events: none; }
+  .tap { position: absolute; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; border: 5px solid #fff; background: rgb(255 255 255 / .28); opacity: 0; box-shadow: 0 0 30px rgb(255 255 255 / .7); }
+  .tapdot { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: #fff; opacity: 0; box-shadow: 0 0 18px #fff; }
+  /* cards */
+  .card { position: absolute; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 5px var(--paper), 0 0 0 7px #b49d77, 0 26px 50px rgb(0 0 0 / .55); background: #222; }
+  .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tag { position: absolute; left: 14px; bottom: 14px; padding: 7px 16px 8px; border-radius: 999px; background: var(--paper-2); color: var(--ink); font: 800 26px/1 var(--jp); box-shadow: 0 3px 0 #b49d77; white-space: nowrap; }
+  .tag small { font: 600 18px/1 var(--ui); color: #6b5d4c; margin-left: 8px; }
+  .bubble { position: absolute; background: var(--paper-2); color: var(--ink); border-radius: 30px; padding: 26px 38px 30px; box-shadow: 0 6px 0 #b49d77, 0 24px 46px rgb(0 0 0 / .5); font: 700 54px/1.25 var(--jp); white-space: nowrap; }
+  .bubble::after { content: ""; position: absolute; left: 70px; bottom: -26px; border: 16px solid transparent; border-top-color: var(--paper-2); border-bottom: 0; filter: drop-shadow(0 6px 0 #b49d77); }
+  .bubble small { display: block; font: 600 26px/1.3 var(--ui); color: #6b5d4c; margin-top: 8px; }
+  .neon-sign { font: 900 150px/1 var(--jp); color: #fff1f2; letter-spacing: .02em; white-space: nowrap;
+    text-shadow: 0 0 8px #fff, 0 0 22px var(--neon), 0 0 54px var(--neon), 0 0 120px rgb(255 111 125 / .8); }
+  .neon-sign small { font: 900 62px/1 var(--ui); color: #ffe9c7; text-shadow: 0 0 8px #fff, 0 0 26px var(--amber), 0 0 60px var(--amber); margin-left: 26px; vertical-align: 26px; }
+  .title { font: 900 172px/.92 var(--ui); letter-spacing: -.03em; color: var(--text); text-shadow: 0 8px 0 rgb(0 0 0 / .32); white-space: nowrap; }
+  .clock { font: 700 96px/1 var(--mono); color: var(--amber); text-shadow: 0 0 26px rgb(255 179 71 / .85), 0 0 70px rgb(255 179 71 / .4); letter-spacing: .04em; }
+  .stat { position: absolute; text-align: left; }
+  .stat .n { font: 900 150px/1 var(--ui); letter-spacing: -.03em; color: var(--text); text-shadow: 0 6px 0 rgb(0 0 0 / .3); font-variant-numeric: tabular-nums; }
+  .stat .l { font: 800 30px/1.1 var(--ui); letter-spacing: .2em; text-transform: uppercase; color: var(--amber); margin-top: 10px; }
+  .glyphs { position: absolute; inset: 0; font: 700 120px/1 var(--jp); color: rgb(246 238 220 / .07); }
+  .glyphs span { position: absolute; }
+  .bigkana { position: absolute; font: 800 210px/1 var(--jp); color: var(--mint-glow); text-shadow: 0 0 40px rgb(127 240 210 / .55), 0 8px 0 rgb(0 0 0 / .3); white-space: nowrap; }
+  .bigkana span { display: inline-block; opacity: 0; }
+  .eq { position: absolute; font: 800 150px/1 var(--jp); white-space: nowrap; color: var(--text); text-shadow: 0 8px 0 rgb(0 0 0 / .3); }
+  .eq i { font-style: normal; color: var(--amber); font-size: 110px; margin: 0 22px; vertical-align: 12px; }
+  .eq .res { color: var(--neon); text-shadow: 0 0 40px rgb(255 111 125 / .7), 0 8px 0 rgb(0 0 0 / .3); }
+  .eq small { display: block; font: 700 30px/1 var(--ui); color: var(--soft); letter-spacing: .12em; margin-top: 16px; }
+  .label { position: absolute; text-align: center; font: 800 34px/1.1 var(--ui); color: var(--text); white-space: nowrap; }
+  .label small { display: block; font: 600 23px/1.2 var(--ui); color: var(--soft); margin-top: 7px; }
+  .pill { display: inline-block; padding: 14px 30px 16px; border-radius: 999px; background: rgb(246 238 220 / .1); border: 2px solid rgb(246 238 220 / .28); font: 700 34px/1 var(--ui); color: var(--text); margin-right: 14px; white-space: nowrap; }
+  .rain { position: absolute; inset: -200px; background-image: repeating-linear-gradient(101deg, transparent 0 22px, rgb(190 210 255 / .10) 22px 23px, transparent 23px 61px); }
+  #hud { position: fixed; left: 12px; bottom: 10px; font: 600 13px var(--mono); color: #fff8; z-index: 99; }
+  #start { position: fixed; inset: 0; display: grid; place-items: center; background: rgb(0 0 0 / .72); z-index: 100; cursor: pointer; color: #fff; font: 800 34px var(--ui); }
+</style>
+</head>
+<body>
+<div id="fit"><div id="stage"></div></div>
+<div id="hud"></div>
+<div id="start">▶ Reproducir el tráiler (con sonido)</div>
+<audio id="music" src="out/music.wav" preload="auto"></audio>
+<script>
+'use strict';
+// Turno Noche — trailer. Everything on screen is driven by time: seek(t) puts every animation at second t,
+// so the same page plays live in a browser and renders frame by frame (tools/render.mjs) with identical results.
+const DURATION = 62.5;
+const BEAT = 0.625; // 96 BPM
+const stage = document.getElementById('stage');
+const IMG = 'assets/img/', SHOT = 'assets/s/';
+const ticks = [];
+
+const el = (tag, cls, style, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (style) Object.assign(e.style, style); if (html != null) e.innerHTML = html; return e; };
+const add = (parent, child) => { parent.appendChild(child); return child; };
+const px = (o) => { const out = {}; for (const [k, v] of Object.entries(o)) out[k] = typeof v === 'number' && !['opacity', 'zIndex', 'fontWeight', 'lineHeight'].includes(k) ? v + 'px' : v; return out; };
+const E = { out: 'cubic-bezier(.16,1,.3,1)', back: 'cubic-bezier(.34,1.56,.64,1)', inOut: 'cubic-bezier(.65,0,.35,1)', in: 'cubic-bezier(.5,0,.75,0)', lin: 'linear' };
+/** One animation on absolute trailer time [t0, t1] (seconds). */
+const anim = (e, t0, t1, keyframes, easing = E.out) => e.animate(keyframes, { delay: t0 * 1000, duration: Math.max(1, (t1 - t0) * 1000), fill: 'both', easing });
+/** Visible on [t0, t1] with fades. */
+const life = (e, t0, t1, fin = 0.25, fout = 0.25) => { const d = t1 - t0; return anim(e, t0, t1, [{ opacity: 0, offset: 0 }, { opacity: 1, offset: Math.min(.49, fin / d) }, { opacity: 1, offset: Math.max(.51, 1 - fout / d) }, { opacity: 0, offset: 1 }], E.lin); };
+const appear = (e, t, d = 0.35) => anim(e, t, t + d, [{ opacity: 0 }, { opacity: 1 }], E.lin);
+const rise = (e, t, d = 0.7, dy = 60) => { appear(e, t, Math.min(d, .3)); return anim(e, t, t + d, [{ transform: `translateY(${dy}px)` }, { transform: 'translateY(0)' }]); };
+const slide = (e, t, d = 0.7, dx = 120) => { appear(e, t, Math.min(d, .3)); return anim(e, t, t + d, [{ transform: `translateX(${dx}px)` }, { transform: 'translateX(0)' }]); };
+const pop = (e, t, d = 0.5, from = .55) => { appear(e, t, .14); return anim(e, t, t + d, [{ transform: `scale(${from})` }, { transform: 'scale(1)' }], E.back); };
+const drift = (e, t0, t1, from, to) => anim(e, t0, t1, [{ transform: from }, { transform: to }], E.lin);
+
+function scene(t0, t1, { fin = 0.001, fout = 0.001 } = {}) {
+  const s = add(stage, el('div', 'scene'));
+  life(s, t0, t1, fin, fout);
+  s.t0 = t0; s.t1 = t1;
+  return s;
+}
+/** Headline split in words that come up one after another. html lines separated by "|". */
+function headline(parent, text, t, { x, y, size = 100, step = 0.09, align = 'left', cls = 'h1' } = {}) {
+  const box = add(parent, el('div', cls + ' abs', px({ left: x, top: y, fontSize: size, textAlign: align, ...(align === 'center' ? { width: 1920, left: 0 } : {}) })));
+  let i = 0, mode = null;
+  for (const lineText of text.split('|')) {
+    const line = add(box, el('span', 'line'));
+    for (let w of lineText.split(' ')) {
+      // *several words* = neon emphasis, _several words_ = amber: the mark opens on one word and closes on a later one
+      if (w.startsWith('*')) { mode = 'em'; w = w.slice(1); } else if (w.startsWith('_')) { mode = 'b'; w = w.slice(1); }
+      const closes = (mode === 'em' && w.endsWith('*')) || (mode === 'b' && w.endsWith('_'));
+      if (closes) w = w.slice(0, -1);
+      const span = add(line, el('span', 'word', { opacity: 0 }, (mode ? `<${mode}>${w}</${mode}>` : w) + ' '));
+      if (closes) mode = null;
+      rise(span, t + i * step, 0.6, 46);
+      i++;
+    }
+  }
+  return box;
+}
+function text(parent, cls, html, t, style, { d = 0.6, dy = 40 } = {}) { const e = add(parent, el('div', cls + ' abs', { opacity: 0, ...px(style) }, html)); rise(e, t, d, dy); return e; }
+/** A phone showing real captures. frames: [[name, t], ...]; taps: [[tapName | {x,y}, t], ...] */
+function phone(parent, { x, y, h = 940, rot = 0, t, enter = 'up' }, frames, taps = []) {
+  const w = Math.round(h * 390 / 844);
+  const wrap = add(parent, el('div', 'abs', px({ left: x, top: y, width: w + 22, height: h + 22, opacity: 0 })));
+  const body = add(wrap, el('div', 'phone', { inset: '0', transform: `rotate(${rot}deg)` }));
+  const screen = add(body, el('div', 'phone__screen'));
+  for (const [name, ft] of frames) { const img = add(screen, el('img')); img.src = SHOT + name + '.jpg'; anim(img, ft, ft + 0.09, [{ opacity: 0 }, { opacity: 1 }], E.lin); }
+  for (const [tp, tt] of taps) {
+    const p = typeof tp === 'string' ? TAPS[tp] : tp; if (!p) continue;
+    const left = (p.x / 390 * 100) + '%', top = (p.y / 844 * 100) + '%';
+    const ring = add(screen, el('div', 'tap', { left, top })), dot = add(screen, el('div', 'tapdot', { left, top }));
+    anim(ring, tt - 0.12, tt + 0.42, [{ opacity: 0, transform: 'scale(.25)' }, { opacity: .95, transform: 'scale(.7)', offset: .3 }, { opacity: 0, transform: 'scale(1.5)' }], E.out);
+    anim(dot, tt - 0.2, tt + 0.2, [{ opacity: 0, transform: 'scale(1.8)' }, { opacity: 1, transform: 'scale(1)', offset: .5 }, { opacity: 0, transform: 'scale(.6)' }], E.lin);
+  }
+  add(screen, el('div', 'phone__shine'));
+  drift(body, t, t + 6, `rotate(${rot}deg) translateY(10px)`, `rotate(${rot + (rot < 0 ? -1 : 1) * 0.9}deg) translateY(-10px)`);
+  if (enter === 'up') rise(wrap, t, 0.8, 220); else if (enter === 'left') slide(wrap, t, 0.8, -260); else if (enter === 'right') slide(wrap, t, 0.8, 260); else pop(wrap, t, 0.55, .7);
+  return wrap;
+}
+function card(parent, src, { x, y, w, h, rot = 0, t, tag, small }) {
+  const c = add(parent, el('div', 'card', px({ left: x, top: y, width: w, height: h, opacity: 0, rotate: rot + 'deg' })));
+  add(c, el('img')).src = IMG + src;
+  if (tag) add(c, el('div', 'tag jp', null, tag + (small ? `<small>${small}</small>` : '')));
+  pop(c, t, 0.5, .6);
+  return c;
+}
+function backdrop(parent, { img, blur = 0, dim = .55, t0, t1, from = 'scale(1.06)', to = 'scale(1.16)' }) {
+  if (img) { const i = add(parent, el('img', 'cover', { filter: blur ? `blur(${blur}px)` : 'none' })); i.src = IMG + img; drift(i, t0, t1, from, to); add(parent, el('div', 'shade', { background: `rgb(8 12 30 / ${dim})` })); }
+  else { add(parent, el('div', 'night-bg')); const d = add(parent, el('div', 'dots')); drift(d, t0, t1, 'translate(0,0)', 'translate(-46px,-46px)'); }
+  add(parent, el('div', 'vignette'));
+}
+function flash(t, strength = .5) { const f = add(stage, el('div', 'flash')); anim(f, t - 0.03, t + 0.3, [{ opacity: 0 }, { opacity: strength, offset: .12 }, { opacity: 0 }], E.out); }
+const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+function counter(parent, { x, y, n, label, t, size = 176 }) {
+  const s = add(parent, el('div', 'stat', px({ left: x, top: y, opacity: 0 })));
+  const num = add(s, el('div', 'n', px({ fontSize: size }), '0')); add(s, el('div', 'l', null, label));
+  rise(s, t, 0.5, 50);
+  ticks.push((time) => { const p = Math.min(1, Math.max(0, (time - t) / 0.9)); num.textContent = fmt(n * (1 - Math.pow(1 - p, 3))); });
+  return s;
+}
+
+let TAPS = {};
+function build() {
+  // ---------------------------------------------------------------- 1 · cold open (0 – 5)
+  {
+    const s = scene(0, 5.0, { fin: 1.6 });
+    const bg = add(s, el('img', 'cover')); bg.src = IMG + 'fachada-noche.webp'; drift(bg, 0, 5.2, 'scale(1.28) translate(2%, 3%)', 'scale(1.08) translate(0, 0)');
+    const rain = add(s, el('div', 'rain')); drift(rain, 0, 5, 'translate(0,-180px)', 'translate(-60px,180px)');
+    add(s, el('div', 'shade', { background: 'linear-gradient(90deg, rgb(6 9 24 / .86) 0%, rgb(6 9 24 / .5) 46%, rgb(6 9 24 / .08) 100%)' }));
+    add(s, el('div', 'vignette'));
+    text(s, 'kicker', 'Tokio', 0.9, { left: 130, top: 300 });
+    const c = text(s, 'clock', '22:00', 1.1, { left: 126, top: 346 });
+    anim(c, 1.6, 5, [{ filter: 'brightness(1)' }, { filter: 'brightness(1.5)', offset: .08 }, { filter: 'brightness(.8)', offset: .12 }, { filter: 'brightness(1.2)', offset: .5 }, { filter: 'brightness(1)' }], E.lin);
+    headline(s, 'Esta noche empezás|a trabajar en un *konbini.*', 2.1, { x: 126, y: 500, size: 96, step: 0.12 });
+  }
+  // ---------------------------------------------------------------- 2 · first customer (5 – 10)
+  {
+    const s = scene(5.0, 10.0);
+    backdrop(s, { img: 'mostrador.webp', blur: 14, dim: .62, t0: 5, t1: 10 });
+    const c = card(s, 'tanaka.webp', { x: 1010, y: 190, w: 780, h: 585, rot: 2.5, t: 5.05, tag: '田中さん' });
+    drift(add(s, el('div')), 5, 10, 'none', 'none');
+    const b = add(s, el('div', 'bubble', px({ left: 880, top: 96, opacity: 0, zIndex: 3 }), 'すみません、おにぎりは どこですか。'));
+    pop(b, 5.55, 0.5, .5);
+    text(s, 'kicker', 'Entra tu primer cliente', 5.2, { left: 130, top: 330 });
+    const h = headline(s, 'No entendés|una palabra.', 6.15, { x: 126, y: 388, size: 118, step: 0.14 });
+    anim(h, 7.3, 7.5, [{ opacity: 1 }, { opacity: .28 }], E.lin);
+    const todavia = add(s, el('div', 'h1 abs', px({ left: 126, top: 660, fontSize: 190, opacity: 0 }), '<em>Todavía.</em>'));
+    pop(todavia, 7.5, 0.55, 1.5);
+    text(s, 'sub', 'Pero mañana vas a saber un poco más. Y pasado, otro poco.', 8.5, { left: 132, top: 900 });
+    void c;
+  }
+  // ---------------------------------------------------------------- 3 · title (10 – 12.5)
+  {
+    const s = scene(10.0, 12.5);
+    backdrop(s, { img: 'fachada-madrugada.webp', blur: 22, dim: .72, t0: 10, t1: 12.5 });
+    const sign = add(s, el('div', 'neon-sign abs', { left: '0', width: '1920px', top: '208px', textAlign: 'center', opacity: 0 }, 'ヨルマート<small>24H</small>'));
+    anim(sign, 10.0, 10.75, [{ opacity: 0 }, { opacity: 1, offset: .1 }, { opacity: .2, offset: .2 }, { opacity: 1, offset: .32 }, { opacity: .5, offset: .44 }, { opacity: 1, offset: .56 }, { opacity: 1 }], E.lin);
+    const t = add(s, el('div', 'title abs', { left: '0', width: '1920px', top: '430px', textAlign: 'center', opacity: 0 }, 'TURNO NOCHE'));
+    appear(t, 10.3, .12); anim(t, 10.3, 11.0, [{ transform: 'scale(1.5)', letterSpacing: '.2em' }, { transform: 'scale(1)', letterSpacing: '-.03em' }]);
+    drift(add(s, el('div')), 10, 12.5, 'none', 'none');
+    text(s, 'sub', 'Aprendé japonés <b>detrás del mostrador</b> de un konbini de Tokio.', 11.0, { left: 0, width: 1920, top: 650, textAlign: 'center', fontSize: 44 });
+  }
+  // ---------------------------------------------------------------- 4a · the customer asks (12.5 – 17.5)
+  {
+    const s = scene(12.5, 17.5); backdrop(s, { t0: 12.5, t1: 17.5 });
+    phone(s, { x: 190, y: 62, h: 940, rot: -3, t: 12.5, enter: 'up' }, [['mc-1', 12.5], ['mc-2', 14.45], ['mc-3', 15.75]], [['mc-pick', 14.35], ['mc-ok', 15.65]]);
+    text(s, 'kicker', 'Te piden', 12.55, { left: 780, top: 262 });
+    headline(s, 'Cada cliente trae|*japonés de verdad.*', 12.7, { x: 774, y: 318, size: 120 });
+    text(s, 'sub', 'Leés, entendés y atendés.<br><b>Desde el primer minuto.</b>', 13.6, { left: 780, top: 610, fontSize: 46 });
+    const ok = text(s, 'h1', '<em style="color:var(--mint-glow);text-shadow:0 0 34px rgb(127 240 210 / .6)">¡Eso es!</em>', 15.85, { left: 780, top: 790, fontSize: 116 }, { d: .45, dy: 30 });
+    void ok;
+  }
+  // ---------------------------------------------------------------- 4b · the register (17.5 – 22.5)
+  {
+    const s = scene(17.5, 22.5); backdrop(s, { t0: 17.5, t1: 22.5 });
+    phone(s, { x: 1280, y: 62, h: 940, rot: 3, t: 17.5, enter: 'right' }, [['type-1', 17.5], ['type-2', 18.45], ['type-3', 18.85], ['type-4', 19.25], ['type-5', 19.65], ['type-6', 20.05], ['type-7', 21.05]]);
+    text(s, 'kicker', 'Cobrás', 17.55, { left: 130, top: 120 });
+    headline(s, 'Escribís en japonés|desde *la caja.*', 17.7, { x: 124, y: 176, size: 116 });
+    const k = add(s, el('div', 'bigkana', px({ left: 120, top: 520 })));
+    [['す', 18.45], ['い', 18.85], ['よ', 19.25], ['う', 19.65], ['び', 20.05]].forEach(([ch, t]) => { const sp = add(k, el('span', null, null, ch)); pop(sp, t, .32, 1.6); });
+    text(s, 'sub', 'Tipeás <b style="font-family:var(--mono)">suiyoubi</b> y se vuelve <b class="jp">かな</b> en vivo.', 18.9, { left: 130, top: 776, fontSize: 44 });
+    const eq = text(s, 'sub', '<b class="jp" style="font-size:76px;color:var(--amber)">水曜日</b> &nbsp;=&nbsp; miércoles', 21.1, { left: 130, top: 866, fontSize: 54 }, { d: .45, dy: 30 });
+    void eq;
+  }
+  // ---------------------------------------------------------------- 4c · kanji magnets (22.5 – 25)
+  {
+    const s = scene(22.5, 25.0); backdrop(s, { t0: 22.5, t1: 25 });
+    phone(s, { x: 190, y: 62, h: 940, rot: -3, t: 22.5, enter: 'pop' }, [['kanji-1', 22.5], ['kanji-2', 22.95], ['kanji-3', 23.2], ['kanji-4', 23.55], ['kanji-5', 23.8], ['kanji-6', 24.25]], [['kanji-m0', 22.9], ['kanji-z0', 23.15], ['kanji-m1', 23.5], ['kanji-z1', 23.75], ['kanji-ok', 24.15]]);
+    text(s, 'kicker', 'Armás', 22.55, { left: 780, top: 212 });
+    headline(s, 'Kanji,|*pieza por pieza.*', 22.65, { x: 774, y: 268, size: 122, step: .07 });
+    const eq = add(s, el('div', 'eq', px({ left: 780, top: 606 })));
+    const parts = [['<span>日</span>', 23.15], ['<i>+</i>', 23.4], ['<span>寺</span>', 23.75], ['<i>=</i>', 24.0], ['<span class="res">時</span>', 24.25]];
+    for (const [h, t] of parts) { const sp = add(eq, el('span', null, { display: 'inline-block', opacity: 0 }, h)); pop(sp, t, .32, 1.7); }
+    text(s, 'sub', 'sol + templo = <b>hora</b>', 24.3, { left: 786, top: 812, fontSize: 48 }, { d: .4, dy: 24 });
+  }
+  // ---------------------------------------------------------------- 4d · three at once (25 – 27.5)
+  {
+    const s = scene(25.0, 27.5); backdrop(s, { t0: 25, t1: 27.5 });
+    const H = 760, y = 270;
+    phone(s, { x: 250, y, h: H, rot: -4, t: 25.0, enter: 'pop' }, [['pairs-1', 25.0], ['pairs-2', 25.4], ['pairs-3', 25.7], ['pairs-4', 26.0], ['pairs-5', 26.3], ['pairs-6', 26.75]]);
+    phone(s, { x: 775, y: y - 26, h: H, rot: 0, t: 25.15, enter: 'pop' }, [['trucha-1', 25.15], ['trucha-2', 25.95], ['trucha-3', 26.6]], [['trucha-pick', 25.85], ['trucha-ok', 26.5]]);
+    phone(s, { x: 1300, y, h: H, rot: 4, t: 25.3, enter: 'pop' }, [['build-1', 25.3], ['build-2', 25.6], ['build-3', 25.9], ['build-4', 26.2], ['build-5', 26.5], ['build-6', 26.9]]);
+    headline(s, '_13_ formas de practicar. Todas pasan *en el local.*', 25.05, { x: 0, y: 60, size: 78, align: 'center', step: .05 });
+    text(s, 'sub', 'Reponer la góndola &nbsp;·&nbsp; cazar la etiqueta trucha &nbsp;·&nbsp; armar tu respuesta', 25.5, { left: 0, width: 1920, top: 168, textAlign: 'center', fontSize: 32 }, { d: .4, dy: 20 });
+  }
+  // ---------------------------------------------------------------- 5 · the numbers (27.5 – 32.5)
+  {
+    const s = scene(27.5, 32.5); backdrop(s, { t0: 27.5, t1: 32.5 });
+    const g = add(s, el('div', 'glyphs'));
+    const chars = 'あいうえおかきくけこアイウエオ日月火水木金土時店人口山川読書話語学生';
+    for (let i = 0; i < 44; i++) { const sp = add(g, el('span', null, { left: ((i * 173) % 1900) + 'px', top: ((i * 331) % 1040) + 'px', fontSize: (70 + (i * 37) % 120) + 'px' }, chars[(i * 7) % chars.length])); void sp; }
+    drift(g, 27.5, 32.5, 'translateY(40px) scale(1.04)', 'translateY(-60px) scale(1)');
+    text(s, 'kicker', 'Un curso entero', 27.6, { left: 130, top: 96 });
+    headline(s, 'De cero a *N3.*', 27.7, { x: 124, y: 150, size: 150, step: .1 });
+    counter(s, { x: 130, y: 420, n: 194, label: 'kana', t: 28.125 });
+    counter(s, { x: 640, y: 420, n: 629, label: 'kanji', t: 28.75 });
+    counter(s, { x: 1150, y: 420, n: 2723, label: 'palabras', t: 29.375 });
+    counter(s, { x: 130, y: 700, n: 284, label: 'puntos de gramática', t: 30.0 });
+    counter(s, { x: 1150, y: 700, n: 99, label: 'noches de historia', t: 30.625 });
+    text(s, 'sub', 'Empezás leyendo <b class="jp" style="color:var(--amber)">あ</b>. Terminás leyendo textos de examen.', 31.25, { left: 132, top: 960, fontSize: 38 }, { d: .5, dy: 30 });
+  }
+  // ---------------------------------------------------------------- 6 · the story (32.5 – 40)
+  {
+    const s = scene(32.5, 35.0); backdrop(s, { img: 'fachada-madrugada.webp', blur: 26, dim: .7, t0: 32.5, t1: 35 });
+    headline(s, 'Y una historia que sigue *cada noche.*', 32.55, { x: 0, y: 70, size: 92, align: 'center', step: .07 });
+    const who = [['sato.webp', '佐藤さん'], ['tanaka.webp', '田中さん'], ['yuki.webp', 'ゆきさん'], ['ken.webp', 'ケンくん'], ['mori.webp', '店長'], ['lucia.webp', 'ルシア'], ['tao.webp', 'タオさん'], ['mio.webp', 'みおさん']];
+    who.forEach(([src, tag], i) => { const col = i % 4, row = Math.floor(i / 4); card(s, src, { x: 112 + col * 430, y: 250 + row * 396, w: 406, h: 368, rot: [-2, 1.5, -1, 2, 1.5, -2, 2, -1.5][i], t: 32.75 + i * 0.156, tag }); });
+  }
+  {
+    const s = scene(35.0, 40.0); backdrop(s, { img: 'yuki.webp', blur: 18, dim: .66, t0: 35, t1: 40, from: 'scale(1.1)', to: 'scale(1.2)' });
+    phone(s, { x: 190, y: 62, h: 940, rot: -3, t: 35.0, enter: 'left' }, [['ep-1', 35.0], ['ep-2', 36.25], ['ep-gloss', 38.1]], [['ep-next', 36.15], ['ep-word', 38.0]]);
+    text(s, 'kicker', 'Episodio de hoy', 35.15, { left: 780, top: 150 });
+    headline(s, 'Escrito solo con el|japonés que *ya sabés.*', 35.3, { x: 774, y: 206, size: 106 });
+    const b = add(s, el('div', 'bubble', px({ left: 780, top: 500, opacity: 0, fontSize: 66 }), 'いっしょに あけてください。<small>«Abrámoslo juntos, por favor.»</small>'));
+    pop(b, 36.35, .5, .5);
+    text(s, 'sub', 'Yuki entra con un sobre cerrado.<br><b>¿Qué dice adentro?</b> Volvé mañana.', 37.6, { left: 784, top: 800, fontSize: 46 });
+  }
+  // ---------------------------------------------------------------- 7 · long readings (40 – 45)
+  {
+    const s = scene(40.0, 45.0); backdrop(s, { t0: 40, t1: 45 });
+    phone(s, { x: 1280, y: 62, h: 940, rot: 3, t: 40.0, enter: 'right' }, [['lect-1', 40.0], ['lect-3', 41.6], ['lect-4', 42.85], ['lect-5', 43.75]], [['lect-word', 41.5], ['lect-go', 42.75]]);
+    text(s, 'kicker', 'Para el examen', 40.15, { left: 130, top: 150 });
+    headline(s, '_84_ lecturas largas,|*como las del JLPT.*', 40.3, { x: 124, y: 206, size: 118 });
+    text(s, 'sub', 'Una al final de cada noche, con preguntas en japonés.', 41.2, { left: 130, top: 500, fontSize: 44 });
+    const pills = add(s, el('div', 'abs', px({ left: 130, top: 620 })));
+    [['Modo examen: sin furigana', 42.0], ['Tocás una palabra y aparece su lectura', 42.6]].forEach(([p, t]) => { const e = add(pills, el('div', null, { marginBottom: '18px', opacity: 0 }, `<span class="pill">${p}</span>`)); slide(e, t, .5, -80); });
+    text(s, 'sub', 'Solo con palabras, kanji y gramática <b>que ya viste.</b>', 43.4, { left: 130, top: 850, fontSize: 44 });
+  }
+  // ---------------------------------------------------------------- 8 · break room (45 – 50)
+  {
+    const s = scene(45.0, 50.0); backdrop(s, { img: 'sala-descanso.webp', blur: 10, dim: .62, t0: 45, t1: 50 });
+    headline(s, '¿Un descanso? *Seguís aprendiendo.*', 45.05, { x: 0, y: 50, size: 86, align: 'center', step: .07 });
+    const H = 700, y = 196, xs = [150, 580, 1010, 1440];
+    phone(s, { x: xs[0], y, h: H, rot: -2, t: 45.5, enter: 'pop' }, [['g-kanji-0', 45.5], ['g-kanji-1', 46.3], ['g-kanji-2', 47.0], ['g-kanji-3', 47.7]]);
+    phone(s, { x: xs[1], y, h: H, rot: 1, t: 45.8, enter: 'pop' }, [['g-con-1', 45.8], ['g-con-2', 46.5], ['g-con-3', 46.9], ['g-con-4', 47.4], ['g-con-5', 47.8], ['g-con-6', 48.3], ['g-con-7', 48.7]]);
+    phone(s, { x: xs[2], y, h: H, rot: -1, t: 46.1, enter: 'pop' }, [['g-pico-1', 46.1], ['g-pico-2', 47.2], ['g-pico-3', 48.3]]);
+    phone(s, { x: xs[3], y, h: H, rot: 2, t: 46.4, enter: 'pop' }, [['g-shi-1', 46.4], ['g-shi-2', 47.6], ['g-shi-3', 48.5]]);
+    [['Kanji del día', 'una palabra escondida, seis intentos'], ['Conexiones', 'agrupá las que van juntas'], ['Hora pico', '60 segundos de fila en la caja'], ['Shiritori', 'encadená palabras con 店長']].forEach(([a, b], i) => {
+      const l = add(s, el('div', 'label', px({ left: xs[i] - 40, width: Math.round(H * 390 / 844) + 102, top: 940, opacity: 0 }), `${a}<small>${b}</small>`)); rise(l, 45.7 + i * .3, .5, 30);
+    });
+  }
+  // ---------------------------------------------------------------- 9 · why you come back (50 – 55)
+  {
+    const s = scene(50.0, 55.0); backdrop(s, { t0: 50, t1: 55 });
+    phone(s, { x: 150, y: 62, h: 940, rot: -4, t: 50.0, enter: 'up' }, [['ticket-1', 50.0]]);
+    phone(s, { x: 640, y: 120, h: 860, rot: 3, t: 50.3, enter: 'up' }, [['home-1', 50.3]]);
+    const L = 1150;
+    text(s, 'kicker', 'Para volver cada noche', 50.3, { left: L, top: 170 });
+    headline(s, '_5 minutos_|por noche.', 50.625, { x: L - 6, y: 226, size: 126, step: .1 });
+    text(s, 'sub', 'Repaso espaciado: lo que te cuesta<br>vuelve <b>justo antes de que lo olvides.</b>', 51.875, { left: L, top: 520, fontSize: 40 });
+    const tri = add(s, el('div', 'abs', px({ left: L, top: 700 })));
+    [['Sin vidas.', 53.125], ['Sin castigos.', 53.4375], ['Sin anuncios.', 53.75]].forEach(([w, t]) => { const e = add(tri, el('div', 'h1', { fontSize: '82px', opacity: 0, lineHeight: '1.14' }, w === 'Sin anuncios.' ? `<em>${w}</em>` : w)); pop(e, t, .4, 1.5); });
+  }
+  // ---------------------------------------------------------------- 10 · end card (55 – 62.5)
+  {
+    const s = scene(55.0, DURATION, { fout: 1.1 });
+    const a = add(s, el('img', 'cover')); a.src = IMG + 'fachada-madrugada.webp'; drift(a, 55, DURATION, 'scale(1.16)', 'scale(1.04)');
+    const b = add(s, el('img', 'cover', { opacity: 0 })); b.src = IMG + 'fachada-amanecer.webp'; drift(b, 55, DURATION, 'scale(1.16)', 'scale(1.04)'); anim(b, 56.2, 59.6, [{ opacity: 0 }, { opacity: 1 }], E.inOut);
+    const sh = add(s, el('div', 'shade', { background: 'linear-gradient(180deg, rgb(6 9 24 / .96) 0%, rgb(6 9 24 / .93) 36%, rgb(6 9 24 / .30) 56%, rgb(6 9 24 / .30) 62%, rgb(6 9 24 / .86) 100%)' }));
+    anim(sh, 56.2, 60.0, [{ opacity: 1 }, { opacity: .8 }], E.inOut);
+    const sun = add(s, el('div', 'shade', { background: 'radial-gradient(1500px 640px at 50% 62%, rgb(255 190 110 / .50), rgb(255 120 110 / .16) 55%, transparent 75%)', mixBlendMode: 'screen', opacity: 0 }));
+    anim(sun, 56.2, 60.5, [{ opacity: 0 }, { opacity: 1 }], E.inOut);
+    add(s, el('div', 'vignette'));
+    const sign = add(s, el('div', 'neon-sign abs', { left: '0', width: '1920px', top: '84px', textAlign: 'center', fontSize: '96px', opacity: 0 }, 'ヨルマート<small style="font-size:42px;vertical-align:16px">24H</small>'));
+    appear(sign, 55.3, .5);
+    const t = add(s, el('div', 'title abs', { left: '0', width: '1920px', top: '214px', textAlign: 'center', opacity: 0 }, 'TURNO NOCHE'));
+    appear(t, 55.05, .12); anim(t, 55.05, 55.8, [{ transform: 'scale(1.4)' }, { transform: 'scale(1)' }]);
+    headline(s, 'Tu turno empieza *esta noche.*', 56.9, { x: 0, y: 746, size: 100, align: 'center', step: .12 });
+    const row = add(s, el('div', 'abs', { left: '0', width: '1920px', top: '896px', textAlign: 'center', opacity: 0 }, '<span class="pill">Japonés de cero a N3</span><span class="pill">5 minutos por noche</span><span class="pill" style="margin-right:0">Funciona sin conexión</span>'));
+    rise(row, 58.4, .6, 30);
+    text(s, 'sub jp', 'おつかれさまです。', 59.8, { left: 0, width: 1920, top: 1002, textAlign: 'center', fontSize: 32, color: 'var(--amber)' }, { d: .6, dy: 16 });
+  }
+  // cuts on the beat
+  [5.0, 10.0, 12.5, 17.5, 22.5, 25.0, 27.5, 32.5, 35.0, 40.0, 45.0, 50.0, 55.0].forEach((t) => flash(t, t === 10 || t === 55 ? .8 : .42));
+  // film grain
+  const g = add(stage, el('div', 'grain'));
+  g.innerHTML = '<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>';
+}
+
+let ANIMS = [];
+function seek(t) {
+  const ms = Math.max(0, Math.min(DURATION, t)) * 1000;
+  for (const a of ANIMS) a.currentTime = ms;
+  for (const f of ticks) f(t);
+}
+window.seek = seek; window.DURATION = DURATION;
+window.ready = (async () => {
+  try { TAPS = await (await fetch('assets/taps.json')).json(); } catch (e) { TAPS = {}; }
+  build();
+  ANIMS = document.getAnimations(); for (const a of ANIMS) a.pause();
+  await Promise.all([...document.images].map((i) => (i.decode ? i.decode().catch(() => {}) : null)));
+  if (document.fonts && document.fonts.ready) await document.fonts.ready;
+  seek(0);
+  return true;
+})();
+
+// ------------------------------------------------------------------ live preview (not used when rendering)
+const params = new URLSearchParams(location.search);
+const capture = params.has('capture');
+const fit = document.getElementById('fit');
+function resize() { const k = capture ? 1 : Math.min(innerWidth / 1920, innerHeight / 1080); fit.style.transform = `scale(${k}) translate(-50%, -50%)`; }
+resize(); addEventListener('resize', resize);
+if (capture) { document.getElementById('start').remove(); document.getElementById('hud').remove(); }
+else {
+  const music = document.getElementById('music'), hud = document.getElementById('hud');
+  let playing = false, t0 = 0, base = Number(params.get('t') || 0);
+  const loop = () => { if (!playing) return; const t = base + (performance.now() - t0) / 1000; seek(t); hud.textContent = t.toFixed(2) + ' s · espacio: pausa · ← →: 2,5 s'; if (t >= DURATION) { playing = false; return; } requestAnimationFrame(loop); };
+  const play = () => { playing = true; t0 = performance.now(); music.currentTime = base; music.play().catch(() => {}); requestAnimationFrame(loop); };
+  const pause = () => { base += (performance.now() - t0) / 1000; playing = false; music.pause(); };
+  document.getElementById('start').addEventListener('click', async (e) => { e.currentTarget.remove(); await window.ready; play(); });
+  addEventListener('keydown', (e) => {
+    if (e.key === ' ') { playing ? pause() : play(); }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { if (playing) pause(); base = Math.max(0, Math.min(DURATION, base + (e.key === 'ArrowRight' ? 2.5 : -2.5))); seek(base); hud.textContent = base.toFixed(2) + ' s'; }
+  });
+}
+</script>
+</body>
+</html>

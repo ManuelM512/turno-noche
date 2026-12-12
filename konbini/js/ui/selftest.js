@@ -4,7 +4,7 @@
 // JSON report into <pre id="selftest">.
 // Options: &unit=u13 (earlier nights done, cards matured, some due) · &ep=1 (frontier night almost
 // done so its episode shows up) · &voice=1 (pretend there is a voice: enables listen-pick)
-// · &days=K (clock +K days) · &show=<kind>[&answer=1] (render one task and stop: for screenshots)
+// · &days=K (clock +K days) · &show=<kind>[&answer=1|manual] (render one task and stop: for screenshots; manual = whoever drives the page answers)
 // · &due=N (cards due now in unit mode, default 11) · &stay=1 (stay on the last ticket instead of going home) · &gallery=0 (skip the gallery pass)
 import { applyPlacement, buildExerciseTask, currentTask } from '../core/engine.js';
 import { newCard, review } from '../core/srs.js';
@@ -351,7 +351,9 @@ export async function runSelftest(app, { turns, unit, errors, params }) {
       const bk = report.byKind[task.kind];
       if (bk) bk.rendered++;
       report.tasks++;
-      if (params.get('show') && !params.get('answer')) return;
+      report._task = task; // show mode: lets a screenshot script read the task it is looking at
+      // show=KIND: nobody plays; &answer=1: the scripted player answers; &answer=manual: whoever drives the page answers, feedback is shown
+      if (params.get('show') && (!params.get('answer') || params.get('answer') === 'manual')) return;
       if (params.get('show')) { bot.play(task, root).catch((e) => report.errors.push({ type: 'bot', kind: task.kind, message: e.message, stack: e.stack })); return; }
       // once: re-mount mid-turn (same as a reload) and check the turn resumes on the same task
       if (report.turnsPlayed === 1 && task.n === 3 && report.resumeTested === null && !task.gallery) {
