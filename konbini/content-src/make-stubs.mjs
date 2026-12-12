@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const load = (f) => { try { return JSON.parse(readFileSync(join(here, f), 'utf8')).units; } catch { return []; } };
-const units = [...load('syllabus-kana.json'), ...load('syllabus-n5.json'), ...load('syllabus-n4.json')].sort((a, b) => a.n - b.n);
+const units = [...load('syllabus-kana.json'), ...load('syllabus-n5.json'), ...load('syllabus-n4.json'), ...load('syllabus-n3.json')].sort((a, b) => a.n - b.n);
 const dir = join(here, '..', 'data', 'units');
 mkdirSync(dir, { recursive: true });
 let made = 0, kept = 0;

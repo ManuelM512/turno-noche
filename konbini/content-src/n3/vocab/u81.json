@@ -1,0 +1,307 @@
+[
+ {
+  "jp": "吹く",
+  "kana": "ふく",
+  "es": [
+   "soplar (el viento)"
+  ],
+  "pos": "v5",
+  "note": "Suena igual que 服 (ropa, u04): aquí es el viento que sopla."
+ },
+ {
+  "jp": "危ない",
+  "kana": "あぶない",
+  "es": [
+   "peligroso (que puede causar daño)",
+   "¡cuidado!"
+  ],
+  "pos": "adj-i",
+  "note": "Habla cotidiana; 危険 (きけん) es más formal. Como interjección: ¡危ない! = ¡cuidado!."
+ },
+ {
+  "jp": "最中",
+  "kana": "さいちゅう",
+  "es": [
+   "en pleno (en medio de algo en curso)"
+  ],
+  "pos": "n",
+  "note": "Se usa como 〜の最中に; más enfático que 〜ているとき."
+ },
+ {
+  "jp": "最高",
+  "kana": "さいこう",
+  "es": [
+   "lo mejor (el máximo)",
+   "buenísimo"
+  ],
+  "pos": "adj-na",
+  "note": "Opuesto: 最低 (lo más bajo) y, para lo malo, 最悪."
+ },
+ {
+  "jp": "最悪",
+  "kana": "さいあく",
+  "es": [
+   "lo peor (pésimo)"
+  ],
+  "pos": "adj-na",
+  "note": "Se dice 最悪の場合 «en el peor de los casos»."
+ },
+ {
+  "jp": "最も",
+  "kana": "もっとも",
+  "es": [
+   "el más (superlativo formal)"
+  ],
+  "pos": "adv",
+  "note": "Más formal que 一番. Ojo: 最 se lee さい en 最高 y 最悪, pero もっとも en 最も."
+ },
+ {
+  "jp": "流れる",
+  "kana": "ながれる",
+  "es": [
+   "correr (fluir un líquido o el tiempo)"
+  ],
+  "pos": "v1",
+  "note": "Transitivo: 流す."
+ },
+ {
+  "jp": "流す",
+  "kana": "ながす",
+  "es": [
+   "hacer correr (verter, dar curso al agua)",
+   "echar"
+  ],
+  "pos": "v5",
+  "note": "Transitivo de 流れる; también «tirar la cadena» (トイレを流す)."
+ },
+ {
+  "jp": "流行",
+  "kana": "りゅうこう",
+  "es": [
+   "ponerse de moda (estar en boga)",
+   "difundirse (epidemia)"
+  ],
+  "pos": "vs",
+  "note": "También se lee はやり como sustantivo; 流行る (はやる) es el verbo."
+ },
+ {
+  "jp": "落とし物",
+  "kana": "おとしもの",
+  "es": [
+   "objeto perdido (que se cayó)"
+  ],
+  "pos": "n",
+  "note": "Se dice 落とし物センター o 忘れ物 (algo olvidado, no caído)."
+ },
+ {
+  "jp": "破る",
+  "kana": "やぶる",
+  "es": [
+   "rasgar (romper papel o tela)",
+   "quebrantar"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: 破れる. También 約束を破る (romper una promesa)."
+ },
+ {
+  "jp": "破れる",
+  "kana": "やぶれる",
+  "es": [
+   "romperse (rasgarse una tela o papel)"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo de 破る. Cosas duras: 壊れる."
+ },
+ {
+  "jp": "飛ばす",
+  "kana": "とばす",
+  "es": [
+   "hacer volar (lanzar al aire)",
+   "saltarse"
+  ],
+  "pos": "v5",
+  "note": "Transitivo de 飛ぶ; también «saltear» una página."
+ },
+ {
+  "jp": "飛び出す",
+  "kana": "とびだす",
+  "es": [
+   "salir disparado (lanzarse afuera de golpe)"
+  ],
+  "pos": "v5",
+  "note": "Típico: 道に飛び出す, que es peligroso."
+ },
+ {
+  "jp": "降ろす",
+  "kana": "おろす",
+  "es": [
+   "bajar (de un vehículo a alguien o algo)",
+   "descargar"
+  ],
+  "pos": "v5",
+  "note": "降りる es bajarse uno; 降ろす es hacer bajar. Con 下ろす (bajar algo) suenan igual."
+ },
+ {
+  "jp": "以降",
+  "kana": "いこう",
+  "es": [
+   "a partir de (en adelante, incluido)"
+  ],
+  "pos": "n",
+  "note": "三時以降: de las tres en adelante. Opuesto: 以前."
+ },
+ {
+  "jp": "公害",
+  "kana": "こうがい",
+  "es": [
+   "contaminación (daño público)"
+  ],
+  "pos": "n",
+  "note": "Daño a la población por fábricas, humo, ruido, agua sucia."
+ },
+ {
+  "jp": "ひがい",
+  "kana": "ひがい",
+  "es": [
+   "daños (perjuicio sufrido)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 被害: 被害が出る／被害を受ける es sufrir daños."
+ },
+ {
+  "jp": "自然",
+  "kana": "しぜん",
+  "es": [
+   "natural (que sale solo, sin forzar)",
+   "naturaleza"
+  ],
+  "pos": "adj-na",
+  "note": "Como sustantivo es «la naturaleza» (自然が多い); como adjetivo な y adverbio (自然に) es «natural, sin forzar»."
+ },
+ {
+  "jp": "当然",
+  "kana": "とうぜん",
+  "es": [
+   "obvio (como es natural, por supuesto)"
+  ],
+  "pos": "adj-na",
+  "note": "当然だ: es lógico. Más fuerte que もちろん."
+ },
+ {
+  "jp": "あらし",
+  "kana": "あらし",
+  "es": [
+   "tormenta (con viento fuerte)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 嵐; en kana en esta noche. Más fuerte que 雨."
+ },
+ {
+  "jp": "ていでん",
+  "kana": "ていでん",
+  "es": [
+   "corte de luz (apagón)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 停電; 停電する es cortarse la luz."
+ },
+ {
+  "jp": "雨もり",
+  "kana": "あまもり",
+  "es": [
+   "gotera (que cae por el techo)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 雨漏り."
+ },
+ {
+  "jp": "ずぶぬれ",
+  "kana": "ずぶぬれ",
+  "es": [
+   "empapado (mojado hasta los huesos)"
+  ],
+  "pos": "adj-na",
+  "note": "Se escribe ずぶ濡れ; más fuerte que びしょびしょ."
+ },
+ {
+  "jp": "びしょびしょ",
+  "kana": "びしょびしょ",
+  "es": [
+   "hecho una sopa (muy mojado)"
+  ],
+  "pos": "adj-na",
+  "note": "びしょびしょになる: quedar empapado; también びしょ濡れ."
+ },
+ {
+  "jp": "運休",
+  "kana": "うんきゅう",
+  "es": [
+   "servicio suspendido (cancelación de trenes o buses)"
+  ],
+  "pos": "vs",
+  "note": "Típico de aviso de estación: 全線運休."
+ },
+ {
+  "jp": "見合わせる",
+  "kana": "みあわせる",
+  "es": [
+   "postergar (suspender por ahora)",
+   "mirarse"
+  ],
+  "pos": "v1",
+  "note": "En avisos: 運転を見合わせる. En otro uso, mirarse unos a otros."
+ },
+ {
+  "jp": "ぞくぞく",
+  "kana": "ぞくぞく",
+  "es": [
+   "escalofrío (que recorre el cuerpo)"
+  ],
+  "pos": "adv",
+  "note": "ぞくぞくする: tener escalofríos, de fiebre o de emoción."
+ },
+ {
+  "jp": "がたがた",
+  "kana": "がたがた",
+  "es": [
+   "temblar (traquetear con ruido)"
+  ],
+  "pos": "adv",
+  "note": "Describe ventanas que vibran por el viento o alguien que tiembla de frío."
+ },
+ {
+  "jp": "窓ガラス",
+  "kana": "まどガラス",
+  "es": [
+   "vidrio de la ventana"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "強風",
+  "kana": "きょうふう",
+  "es": [
+   "viento fuerte"
+  ],
+  "pos": "n",
+  "note": "Se oye en avisos meteorológicos: 強風注意報."
+ },
+ {
+  "jp": "大雨",
+  "kana": "おおあめ",
+  "es": [
+   "lluvia torrencial (mucha lluvia)"
+  ],
+  "pos": "n",
+  "note": "Lectura おおあめ."
+ },
+ {
+  "jp": "一晩中",
+  "kana": "ひとばんじゅう",
+  "es": [
+   "toda la noche (de punta a punta)"
+  ],
+  "pos": "adv",
+  "note": "Lectura ひとばん, no いちばん."
+ }
+]

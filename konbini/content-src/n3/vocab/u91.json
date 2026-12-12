@@ -1,0 +1,288 @@
+[
+ {
+  "jp": "単位",
+  "kana": "たんい",
+  "es": [
+   "crédito (de una materia)"
+  ],
+  "pos": "n",
+  "note": "También «unidad» de medida (単位はメートル)."
+ },
+ {
+  "jp": "単語",
+  "kana": "たんご",
+  "es": [
+   "palabra suelta (del vocabulario)"
+  ],
+  "pos": "n",
+  "note": "Una palabra como unidad del idioma, sin contexto; 語 es más abstracto."
+ },
+ {
+  "jp": "女性",
+  "kana": "じょせい",
+  "es": [
+   "mujer (término neutro y formal)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 女の人."
+ },
+ {
+  "jp": "男性",
+  "kana": "だんせい",
+  "es": [
+   "hombre (término neutro y formal)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 男の人."
+ },
+ {
+  "jp": "可能性",
+  "kana": "かのうせい",
+  "es": [
+   "posibilidad (probabilidad de que algo ocurra)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 可能性が高い／低い. Se arma con 可能 + 性."
+ },
+ {
+  "jp": "性別",
+  "kana": "せいべつ",
+  "es": [
+   "sexo (género registrado en un formulario)"
+  ],
+  "pos": "n",
+  "note": "Lo que se pide en formularios."
+ },
+ {
+  "jp": "強調",
+  "kana": "きょうちょう",
+  "es": [
+   "destacar (poner énfasis)"
+  ],
+  "pos": "vs",
+  "note": "Subrayar un punto al hablar o escribir."
+ },
+ {
+  "jp": "体調",
+  "kana": "たいちょう",
+  "es": [
+   "estado físico (cómo anda el cuerpo)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 体調がいい／悪い, 体調を崩す."
+ },
+ {
+  "jp": "関係",
+  "kana": "かんけい",
+  "es": [
+   "relación (vínculo o conexión)"
+  ],
+  "pos": "vs",
+  "note": "Ej.: 人間関係, 関係がない."
+ },
+ {
+  "jp": "関心",
+  "kana": "かんしん",
+  "es": [
+   "interés (atención por un tema)"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 感心 (admirarse); par: 関心がある／感心する."
+ },
+ {
+  "jp": "関西",
+  "kana": "かんさい",
+  "es": [
+   "región de Kansai (Osaka, Kioto)"
+  ],
+  "pos": "n",
+  "note": "Contrasta con 関東."
+ },
+ {
+  "jp": "参考",
+  "kana": "さんこう",
+  "es": [
+   "referencia (algo que se consulta)"
+  ],
+  "pos": "vs",
+  "note": "Ej.: 参考になる, «me sirve de guía»."
+ },
+ {
+  "jp": "持参",
+  "kana": "じさん",
+  "es": [
+   "traer consigo (algo que uno lleva)"
+  ],
+  "pos": "vs",
+  "note": "Formal; en avisos: お弁当を持参ください."
+ },
+ {
+  "jp": "無関心",
+  "kana": "むかんしん",
+  "es": [
+   "indiferente (sin interés)"
+  ],
+  "pos": "adj-na",
+  "note": "Prefijo 無 + 関心."
+ },
+ {
+  "jp": "無責任",
+  "kana": "むせきにん",
+  "es": [
+   "irresponsable (sin sentido de la responsabilidad)"
+  ],
+  "pos": "adj-na"
+ },
+ {
+  "jp": "知識",
+  "kana": "ちしき",
+  "es": [
+   "conocimiento (saber acumulado)"
+  ],
+  "pos": "n",
+  "note": "Lo que se sabe; no lo que se vivió (経験)."
+ },
+ {
+  "jp": "意識",
+  "kana": "いしき",
+  "es": [
+   "conciencia (darse cuenta)"
+  ],
+  "pos": "vs",
+  "note": "También estar consciente (意識がない) y tener presente algo (意識する)."
+ },
+ {
+  "jp": "常識",
+  "kana": "じょうしき",
+  "es": [
+   "sentido común (lo que todos saben)"
+  ],
+  "pos": "n",
+  "note": "Lo que se espera de cualquier persona de la sociedad."
+ },
+ {
+  "jp": "精神",
+  "kana": "せいしん",
+  "es": [
+   "espíritu (mente y ánimo)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 精神的に疲れる. Más mental que 心."
+ },
+ {
+  "jp": "神様",
+  "kana": "かみさま",
+  "es": [
+   "dios (trato respetuoso)"
+  ],
+  "pos": "n",
+  "note": "Para dioses del sintoísmo o «Dios»; 神 sin さま es más seco."
+ },
+ {
+  "jp": "神経",
+  "kana": "しんけい",
+  "es": [
+   "nervio (sistema nervioso)"
+  ],
+  "pos": "n",
+  "note": "También sensibilidad: 神経質, 神経を使う."
+ },
+ {
+  "jp": "中立性",
+  "kana": "ちゅうりつせい",
+  "es": [
+   "neutralidad (cualidad de ser neutral)"
+  ],
+  "pos": "n",
+  "note": "Distinto de 中立 (la posición neutral): 〜性 convierte la posición en cualidad."
+ },
+ {
+  "jp": "地位",
+  "kana": "ちい",
+  "es": [
+   "posición (rango social)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 社会的地位, 地位が高い."
+ },
+ {
+  "jp": "ちょうさ",
+  "kana": "ちょうさ",
+  "es": [
+   "relevamiento (encuesta o estudio de campo)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 調査. Averiguar hechos con datos; más de campo que 研究."
+ },
+ {
+  "jp": "なっとく",
+  "kana": "なっとく",
+  "es": [
+   "quedar convencido (aceptar algo como razonable)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 納得. Ej.: 納得できない, «no me cierra»."
+ },
+ {
+  "jp": "進学",
+  "kana": "しんがく",
+  "es": [
+   "pasar al nivel siguiente de estudios"
+  ],
+  "pos": "vs",
+  "note": "Ej.: 大学に進学する (de secundaria a la universidad, o a un posgrado)."
+ },
+ {
+  "jp": "無言",
+  "kana": "むごん",
+  "es": [
+   "silencio (sin decir palabra)"
+  ],
+  "pos": "n",
+  "note": "Quedarse callado; no es silencio del ambiente (静か)."
+ },
+ {
+  "jp": "関わる",
+  "kana": "かかわる",
+  "es": [
+   "involucrarse (estar vinculado a algo)"
+  ],
+  "pos": "v5",
+  "note": "Con に: 命に関わる, «ser cuestión de vida o muerte»."
+ },
+ {
+  "jp": "単に",
+  "kana": "たんに",
+  "es": [
+   "simplemente (nada más que)"
+  ],
+  "pos": "adv",
+  "note": "Suele ir con だけ o ない…のではない."
+ },
+ {
+  "jp": "気配り",
+  "kana": "きくばり",
+  "es": [
+   "atención a los demás (cuidado de los detalles)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 気配り; no es 気配 (けはい, presencia)."
+ },
+ {
+  "jp": "研究者",
+  "kana": "けんきゅうしゃ",
+  "es": [
+   "investigador (de profesión)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "単なる",
+  "kana": "たんなる",
+  "es": [
+   "mero (nada más que)"
+  ],
+  "pos": "exp",
+  "note": "Solo antes de un sustantivo: 単なるうわさ. No se usa solo."
+ }
+]

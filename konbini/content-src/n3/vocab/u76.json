@@ -1,0 +1,321 @@
+[
+ {
+  "jp": "熱中",
+  "kana": "ねっちゅう",
+  "es": [
+   "absorberse (entregarse de lleno)",
+   "estar absorto en algo"
+  ],
+  "pos": "vs",
+  "note": "Apasionarse y no pensar en otra cosa: ゲームに熱中する. Está dentro de ねっちゅうしょう (熱中症), pero ahí el sentido es otro (golpe de calor)."
+ },
+ {
+  "jp": "熱心",
+  "kana": "ねっしん",
+  "es": [
+   "aplicado (con entusiasmo sostenido)",
+   "dedicado"
+  ],
+  "pos": "adj-na",
+  "note": "Persona que se esfuerza con ganas: 熱心な生徒. 熱中 es estar absorto; 熱心 es ser dedicado."
+ },
+ {
+  "jp": "太陽",
+  "kana": "たいよう",
+  "es": [
+   "sol (la estrella)",
+   "astro rey"
+  ],
+  "pos": "n",
+  "note": "El astro; más científico o poético que 日."
+ },
+ {
+  "jp": "陽気",
+  "kana": "ようき",
+  "es": [
+   "jovial (alegre y animado)",
+   "clima templado"
+  ],
+  "pos": "adj-na",
+  "note": "Dos usos: el carácter alegre y el buen tiempo de la estación (春の陽気)."
+ },
+ {
+  "jp": "疲れ",
+  "kana": "つかれ",
+  "es": [
+   "cansancio (acumulado)",
+   "fatiga"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de つかれる: 疲れがたまる, 疲れをとる."
+ },
+ {
+  "jp": "疲労",
+  "kana": "ひろう",
+  "es": [
+   "fatiga (término técnico)",
+   "agotamiento físico"
+  ],
+  "pos": "vs",
+  "note": "Formal o médico: 疲労回復. Suena igual que ひろう (u48, levantar del suelo)."
+ },
+ {
+  "jp": "苦労",
+  "kana": "くろう",
+  "es": [
+   "pasar penurias (esforzarse y sufrir)",
+   "penurias"
+  ],
+  "pos": "vs",
+  "note": "Trabajo que costó sudor: 苦労する, ご苦労さま. Habla de penalidades, no solo de cansancio."
+ },
+ {
+  "jp": "労働",
+  "kana": "ろうどう",
+  "es": [
+   "labor (trabajo como actividad laboral)",
+   "trabajo asalariado"
+  ],
+  "pos": "vs",
+  "note": "Término general y jurídico: 労働時間, 労働者. No es el lugar de trabajo ni la tarea (仕事)."
+ },
+ {
+  "jp": "苦しい",
+  "kana": "くるしい",
+  "es": [
+   "agobiante (que oprime y duele)",
+   "penoso"
+  ],
+  "pos": "adj-i",
+  "note": "Dolor o aprieto sostenido: 息が苦しい, 生活が苦しい. つらい es más emocional."
+ },
+ {
+  "jp": "息",
+  "kana": "いき",
+  "es": [
+   "aliento (el aire que se respira)",
+   "respiración"
+  ],
+  "pos": "n",
+  "note": "息をする, 息が切れる, 息をのむ."
+ },
+ {
+  "jp": "ため息",
+  "kana": "ためいき",
+  "es": [
+   "suspiro (de cansancio o fastidio)"
+  ],
+  "pos": "n",
+  "note": "ため息をつく: suspirar de pena, cansancio o fastidio, no de alivio."
+ },
+ {
+  "jp": "休息",
+  "kana": "きゅうそく",
+  "es": [
+   "reposo (descanso para recuperarse)",
+   "pausa"
+  ],
+  "pos": "vs",
+  "note": "Más formal que 休み; 休息をとる."
+ },
+ {
+  "jp": "呼吸",
+  "kana": "こきゅう",
+  "es": [
+   "respiración (inhalar y exhalar)",
+   "respirar"
+  ],
+  "pos": "vs",
+  "note": "Cuerpo y medicina: 深呼吸. Figurado: 呼吸が合う = «hay sintonía»."
+ },
+ {
+  "jp": "眠り",
+  "kana": "ねむり",
+  "es": [
+   "sueño (el dormir)",
+   "el dormir"
+  ],
+  "pos": "n",
+  "note": "El estado de dormir, no el deseo de dormir (眠気) ni lo soñado (夢): 深い眠り."
+ },
+ {
+  "jp": "居眠り",
+  "kana": "いねむり",
+  "es": [
+   "cabecear (dormirse sentado)",
+   "dormitar"
+  ],
+  "pos": "vs",
+  "note": "Dormirse en la silla o en clase; 居眠り運転 = manejar dormido."
+ },
+ {
+  "jp": "居間",
+  "kana": "いま",
+  "es": [
+   "living (sala de estar)",
+   "sala de la casa"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 今 (ahora) y se distingue por contexto; es la sala familiar."
+ },
+ {
+  "jp": "怒り",
+  "kana": "いかり",
+  "es": [
+   "enojo (rabia)",
+   "ira"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de いかる/おこる; más hondo que el verbo 怒る. 怒りをおぼえる."
+ },
+ {
+  "jp": "ねっちゅうしょう",
+  "kana": "ねっちゅうしょう",
+  "es": [
+   "golpe de calor",
+   "insolación"
+  ],
+  "pos": "n",
+  "note": "Escrito 熱中症. Hay alertas en verano; se previene con agua y sombra."
+ },
+ {
+  "jp": "夏バテ",
+  "kana": "なつバテ",
+  "es": [
+   "agotamiento de verano (por el calor)",
+   "bajón del verano"
+  ],
+  "pos": "vs",
+  "note": "Cansancio y falta de apetito por el calor; 夏バテ気味 = «medio con el calor encima»."
+ },
+ {
+  "jp": "ふらふら",
+  "kana": "ふらふら",
+  "es": [
+   "tambaleante (mareado y sin fuerzas)",
+   "con la cabeza dando vueltas"
+  ],
+  "pos": "adv",
+  "note": "ふらふらする: tambalearse de mareo o cansancio; también andar sin rumbo."
+ },
+ {
+  "jp": "だるい",
+  "kana": "だるい",
+  "es": [
+   "pesado (cuerpo flojo y sin ganas)",
+   "sin fuerzas"
+  ],
+  "pos": "adj-i",
+  "note": "Cuerpo sin ganas por cansancio o gripe: 体がだるい. Más físico que めんどくさい."
+ },
+ {
+  "jp": "ぐったり",
+  "kana": "ぐったり",
+  "es": [
+   "desplomado (sin una gota de fuerza)",
+   "hecho un trapo"
+  ],
+  "pos": "adv",
+  "note": "ぐったりする: quedar exhausto y caído. Más extremo que つかれた."
+ },
+ {
+  "jp": "むりやり",
+  "kana": "むりやり",
+  "es": [
+   "a la fuerza (contra la voluntad)",
+   "por la fuerza"
+  ],
+  "pos": "adv",
+  "note": "Escrito 無理やり: hacer o hacer hacer algo sin consentimiento: むりやり食べさせる."
+ },
+ {
+  "jp": "水分",
+  "kana": "すいぶん",
+  "es": [
+   "líquido (agua que se toma o contiene)",
+   "hidratación"
+  ],
+  "pos": "n",
+  "note": "水分をとる = tomar líquido (por el calor); también el agua que contiene un alimento."
+ },
+ {
+  "jp": "日かげ",
+  "kana": "ひかげ",
+  "es": [
+   "sombra (lugar donde no da el sol)",
+   "reparo del sol"
+  ],
+  "pos": "n",
+  "note": "Escrito 日陰: 日かげで休む. Distinto de 影 (かげ, silueta)."
+ },
+ {
+  "jp": "きおん",
+  "kana": "きおん",
+  "es": [
+   "temperatura ambiente (del aire)",
+   "temperatura del aire"
+  ],
+  "pos": "n",
+  "note": "Escrito 気温; temperatura del tiempo, no del cuerpo (体温)."
+ },
+ {
+  "jp": "もうしょ",
+  "kana": "もうしょ",
+  "es": [
+   "calor abrasador (extremo)",
+   "calor agobiante"
+  ],
+  "pos": "n",
+  "note": "Escrito 猛暑; 猛暑日 es un día de 35 °C o más."
+ },
+ {
+  "jp": "真夏日",
+  "kana": "まなつび",
+  "es": [
+   "día de más de 30 grados",
+   "día de pleno verano"
+  ],
+  "pos": "n",
+  "note": "Término meteorológico: máxima de 30 °C o más. Rendaku: ひ → び."
+ },
+ {
+  "jp": "れいぼう",
+  "kana": "れいぼう",
+  "es": [
+   "aire frío (refrigeración)",
+   "modo frío del aire"
+  ],
+  "pos": "n",
+  "note": "Escrito 冷房; la calefacción es 暖房. 冷房をつける."
+ },
+ {
+  "jp": "せつでん",
+  "kana": "せつでん",
+  "es": [
+   "ahorro de electricidad",
+   "ahorrar luz"
+  ],
+  "pos": "vs",
+  "note": "Escrito 節電; típico en verano por el aire acondicionado."
+ },
+ {
+  "jp": "意地",
+  "kana": "いじ",
+  "es": [
+   "terquedad (orgullo que no cede)",
+   "obstinación"
+  ],
+  "pos": "n",
+  "note": "意地を張る: aferrarse por orgullo, como Mio al irse. No confundir con 意地悪 (maldad)."
+ },
+ {
+  "jp": "子どもあつかい",
+  "kana": "こどもあつかい",
+  "es": [
+   "tratar como a un niño",
+   "trato de criatura"
+  ],
+  "pos": "vs",
+  "note": "Escrito 子ども扱い; 子どもあつかいする/される. Reproche de quien siente que no lo toman en serio."
+ }
+]

@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const load = (f) => { try { return JSON.parse(readFileSync(join(here, f), 'utf8')).units; } catch { return []; } };
-const units = [...load('syllabus-kana.json'), ...load('syllabus-n5.json'), ...load('syllabus-n4.json')].sort((a, b) => a.n - b.n);
+const units = [...load('syllabus-kana.json'), ...load('syllabus-n5.json'), ...load('syllabus-n4.json'), ...load('syllabus-n3.json')].sort((a, b) => a.n - b.n);
 const id = process.argv[2];
 const u = units.find((x) => x.id === id);
 if (!u) { console.error('unknown unit ' + id + '. Known: ' + units.map((x) => x.id).join(' ')); process.exit(1); }

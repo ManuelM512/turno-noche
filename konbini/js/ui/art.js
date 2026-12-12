@@ -13,6 +13,7 @@ const CAST = {
   'c:ken':    { seal: 'ケ', scene: 'ken.webp', avatar: 'avatar-ken.webp' },
   'c:lucia':  { seal: 'ル', scene: 'lucia.webp', avatar: 'avatar-lucia.webp' },
   'c:tao':    { seal: 'タ', scene: 'tao.webp', avatar: 'avatar-tao.webp' },
+  'c:mio':    { seal: 'み', scene: 'mio.webp', avatar: 'avatar-mio.webp' },
   'c:you':    { seal: '私' },
 };
 

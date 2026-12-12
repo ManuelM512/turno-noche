@@ -1,0 +1,292 @@
+[
+ {
+  "jp": "直前",
+  "kana": "ちょくぜん",
+  "es": [
+   "justo antes (de algo)"
+  ],
+  "pos": "n",
+  "note": "Se usa con の: 出発の直前. Par: 直後."
+ },
+ {
+  "jp": "直後",
+  "kana": "ちょくご",
+  "es": [
+   "justo después (de algo)"
+  ],
+  "pos": "n",
+  "note": "Par de 直前. 直後に = inmediatamente después de."
+ },
+ {
+  "jp": "ちょくせつ",
+  "kana": "ちょくせつ",
+  "es": [
+   "directamente (sin intermediario)"
+  ],
+  "pos": "adv",
+  "note": "Se escribe 直接. Se usa 直接に o 直接 solo; 直接言う = decirlo en persona."
+ },
+ {
+  "jp": "変化",
+  "kana": "へんか",
+  "es": [
+   "cambio (transformación)"
+  ],
+  "pos": "vs",
+  "note": "El cambio como proceso o resultado; no es el verbo. 変える es hacer el cambio, 変わる es que algo cambie."
+ },
+ {
+  "jp": "消化",
+  "kana": "しょうか",
+  "es": [
+   "digestión"
+  ],
+  "pos": "vs",
+  "note": "También figurado: cumplir o terminar una tarea o un cupo (予定を消化する)."
+ },
+ {
+  "jp": "強化",
+  "kana": "きょうか",
+  "es": [
+   "fortalecimiento (reforzar)"
+  ],
+  "pos": "vs",
+  "note": "Típico de noticias: 警備を強化する."
+ },
+ {
+  "jp": "変える",
+  "kana": "かえる",
+  "es": [
+   "cambiar (algo a propósito)"
+  ],
+  "pos": "v1",
+  "note": "Transitivo; suena igual que 帰る (かえる, volver, u17). Intransitivo: 変わる."
+ },
+ {
+  "jp": "変更",
+  "kana": "へんこう",
+  "es": [
+   "modificación (de un plan o dato)"
+  ],
+  "pos": "vs",
+  "note": "Registro formal, de trámites y horarios: 予定を変更する."
+ },
+ {
+  "jp": "抱える",
+  "kana": "かかえる",
+  "es": [
+   "cargar con (un problema o una responsabilidad)",
+   "llevar en brazos"
+  ],
+  "pos": "v1",
+  "note": "Primero: tener a cargo o cargar con algo pesado (問題を抱える, 悩みを抱える). También literal: abrazar contra el cuerpo (荷物を抱える)."
+ },
+ {
+  "jp": "悲しみ",
+  "kana": "かなしみ",
+  "es": [
+   "tristeza (pena profunda)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 悲しい; más hondo y literario que 悲しさ."
+ },
+ {
+  "jp": "悲鳴",
+  "kana": "ひめい",
+  "es": [
+   "grito de terror"
+  ],
+  "pos": "n",
+  "note": "Se dice 悲鳴をあげる. También figurado: 体が悲鳴をあげる."
+ },
+ {
+  "jp": "恥",
+  "kana": "はじ",
+  "es": [
+   "vergüenza (deshonra)"
+  ],
+  "pos": "n",
+  "note": "Es la vergüenza social, lo que te hace quedar mal; 恥ずかしい (はずかしい) es el adjetivo."
+ },
+ {
+  "jp": "恥をかく",
+  "kana": "はじをかく",
+  "es": [
+   "pasar vergüenza (quedar en ridículo)"
+  ],
+  "pos": "exp",
+  "note": "Se usa 恥をかく, no 恥をする. Contraste: 恥をかかせる, hacerle pasar vergüenza a otro."
+ },
+ {
+  "jp": "感想",
+  "kana": "かんそう",
+  "es": [
+   "impresión (lo que uno opina de algo visto o leído)"
+  ],
+  "pos": "n",
+  "note": "Se pide así: ご感想は？ Ojo: 乾燥 (かんそう, sequedad) suena igual."
+ },
+ {
+  "jp": "理想",
+  "kana": "りそう",
+  "es": [
+   "ideal (lo que uno quisiera)"
+  ],
+  "pos": "n",
+  "note": "Su contrario es 現実 (la realidad). 理想の人, 理想的な."
+ },
+ {
+  "jp": "そうぞう",
+  "kana": "そうぞう",
+  "es": [
+   "imaginación (imaginar)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 想像. No confundir con 創造 (そうぞう, creación), mismo sonido."
+ },
+ {
+  "jp": "念のため",
+  "kana": "ねんのため",
+  "es": [
+   "por las dudas (para asegurarse)",
+   "por si acaso"
+  ],
+  "pos": "exp",
+  "note": "Se usa antes de comprobar o avisar: 念のため確認します. Forma formal: 念のために."
+ },
+ {
+  "jp": "信念",
+  "kana": "しんねん",
+  "es": [
+   "convicción (creencia firme)"
+  ],
+  "pos": "n",
+  "note": "Lo que uno sostiene como principio propio: 信念を持つ, 信念を貫く."
+ },
+ {
+  "jp": "夢中",
+  "kana": "むちゅう",
+  "es": [
+   "absorto (metido de lleno)"
+  ],
+  "pos": "adj-na",
+  "note": "Se usa 夢中になる y 〜に夢中だ: ゲームに夢中だ."
+ },
+ {
+  "jp": "悪夢",
+  "kana": "あくむ",
+  "es": [
+   "pesadilla"
+  ],
+  "pos": "n",
+  "note": "Sueño feo, y también una situación horrible (まるで悪夢だ). Dicho en llano: 悪い夢を見る."
+ },
+ {
+  "jp": "絵",
+  "kana": "え",
+  "es": [
+   "dibujo (o cuadro)"
+  ],
+  "pos": "n",
+  "note": "Cubre dibujo, pintura e ilustración: 絵をかく."
+ },
+ {
+  "jp": "絵本",
+  "kana": "えほん",
+  "es": [
+   "libro ilustrado (cuento infantil)"
+  ],
+  "pos": "n",
+  "note": "Libro de imágenes con poco texto, para chicos."
+ },
+ {
+  "jp": "ぶんかさい",
+  "kana": "ぶんかさい",
+  "es": [
+   "festival cultural (escolar)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 文化祭. Evento anual de escuelas y universidades con puestos y exposiciones."
+ },
+ {
+  "jp": "思春期",
+  "kana": "ししゅんき",
+  "es": [
+   "adolescencia (pubertad)"
+  ],
+  "pos": "n",
+  "note": "Se lee ししゅんき; se asocia con la época en que empieza la 反抗期."
+ },
+ {
+  "jp": "はんこうき",
+  "kana": "はんこうき",
+  "es": [
+   "etapa rebelde"
+  ],
+  "pos": "n",
+  "note": "Se escribe 反抗期. Período en que un chico le contesta a los padres; 反抗期の子."
+ },
+ {
+  "jp": "てれくさい",
+  "kana": "てれくさい",
+  "es": [
+   "cohibido (por pudor, no por miedo)"
+  ],
+  "pos": "adj-i",
+  "note": "Se escribe 照れくさい. Cosquilleo de pudor ante un elogio o algo íntimo; menos fuerte que 恥ずかしい."
+ },
+ {
+  "jp": "母親",
+  "kana": "ははおや",
+  "es": [
+   "madre (en su papel de progenitora)"
+  ],
+  "pos": "n",
+  "note": "Habla de la madre como figura o rol, no se usa para llamarla. 母 es 'mi madre' (u17)."
+ },
+ {
+  "jp": "父親",
+  "kana": "ちちおや",
+  "es": [
+   "padre (en su papel de progenitor)"
+  ],
+  "pos": "n",
+  "note": "Par de 母親; describe el rol, no es un tratamiento."
+ },
+ {
+  "jp": "親子",
+  "kana": "おやこ",
+  "es": [
+   "padres e hijos (padre o madre con su hijo)"
+  ],
+  "pos": "n",
+  "note": "Una pareja de padre/madre e hijo: 親子の会話. Compuesto de 親 y 子; 親子丼 es un plato."
+ },
+ {
+  "jp": "けしょう",
+  "kana": "けしょう",
+  "es": [
+   "maquillaje (maquillarse)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 化粧. Se dice 化粧をする; 化粧品 son los cosméticos."
+ },
+ {
+  "jp": "ありのまま",
+  "kana": "ありのまま",
+  "es": [
+   "tal cual es (sin adornos)"
+  ],
+  "pos": "n",
+  "note": "Ni falsea ni disimula: ありのままの自分. Se usa con の o como adverbio (ありのままに話す)."
+ },
+ {
+  "jp": "心残り",
+  "kana": "こころのこり",
+  "es": [
+   "asunto pendiente (que deja pena)"
+  ],
+  "pos": "n",
+  "note": "Pena por algo que no se pudo hacer o decir. 心残りだ / 心残りがある. Se lee こころのこり, con の."
+ }
+]

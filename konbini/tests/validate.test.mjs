@@ -114,7 +114,7 @@ test('issues carry file, id, rule and a readable line', () => {
 test('unit id/n/file/numbering', () => {
   expectError((c) => { U(c).n = 5; }, 'unit-n', 'implies 2');
   expectError((c) => { U(c).n = 5; }, 'unit-sequence', 'consecutively');
-  expectError((c) => { U(c).level = 'N3'; }, 'unit-level', 'kana|N5|N4');
+  expectError((c) => { U(c).level = 'N2'; }, 'unit-level', 'kana|N5|N4|N3');
   expectError((c) => { U(c).id = 'unit2'; }, 'unit-id', 'u + two digits');
   expectError((c) => { U(c).__file = 'u09.json'; }, 'unit-file', 'expected u02.json');
   expectError((c) => { c.units.pop(); c.units[0].n = 2; }, 'unit-sequence');

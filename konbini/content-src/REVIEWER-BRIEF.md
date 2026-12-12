@@ -33,3 +33,11 @@ Per unit: the number of changes and the important ones as `id: before → after 
 - Words must be spelled exactly as their vocabulary entry spells them (`jp`), with kanji only if the course has taught it by that night (the validator enforces the kanji part).
 - Kanji entries (meanings, readings, parts, mnemonics) are being audited separately by another editor: do not edit the `kanji` arrays; report anything you notice.
 - Files use 1-space JSON indentation with a trailing newline unless the file itself differs: keep each file's own formatting.
+
+## Additional points for the third season (nights u65 onward, JLPT N3)
+- Read the "Temporada 3" section of `content-src/STORY-BIBLE.md` and the "Nights at N3 level" section of the writer brief first.
+- N3 is where near-synonymous patterns pile up. For every grammar point check that (1) the formation shown is right for every part of speech the pattern lists, (2) the explanation states the real nuance and says nothing false about a neighbouring pattern, and (3) each example sentence really needs this pattern — if the older, simpler form would be just as natural, the example is weak: replace it.
+- Check with particular care: ようになる／ようにする／ことになる／ことにする; わけだ／わけではない／わけにはいかない／はずだ; ばかり in each of its uses; うちに／あいだ(に)／ところ; ために／ように; によって in each of its uses; について／に対して／にとって／として; らしい／っぽい／みたい／ようだ; せいで／おかげで; causative-passive formation (godan contracted and uncontracted) and who suffers the action; hearsay vs appearance そうだ; keigo direction (尊敬語 for the other person, 謙譲語 for oneself — never the reverse) and double keigo; humble set phrases a konbini clerk really uses.
+- Vocabulary: readings of compounds (on/kun mixes, rendaku, irregular readings), する-verb marking, transitive/intransitive pairs labelled the right way round, な vs の adjectives, and Spanish glosses that tell near-synonyms apart (気分／気持ち／機嫌, 経験／体験, 準備／用意／支度…). The first gloss must not be identical to the first gloss of any other word in the course.
+- みおさん (c:mio) speaks casually and fast; a register slip of hers is only acceptable when the night's grammar is about it and someone corrects it. Everyone else keeps the register the bible gives them.
+- Sensitive topics are told plainly, without invented medical or legal facts.

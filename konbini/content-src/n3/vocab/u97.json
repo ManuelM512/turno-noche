@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "曲",
+  "kana": "きょく",
+  "es": [
+   "canción (pieza musical)"
+  ],
+  "pos": "n",
+  "note": "Una pieza concreta; también contador de piezas. Otra lectura: まがる (doblar)."
+ },
+ {
+  "jp": "名曲",
+  "kana": "めいきょく",
+  "es": [
+   "obra maestra musical (clásico)"
+  ],
+  "pos": "n",
+  "note": "Canción que perdura y todos reconocen."
+ },
+ {
+  "jp": "作曲",
+  "kana": "さっきょく",
+  "es": [
+   "componer (música)"
+  ],
+  "pos": "vs",
+  "note": "Compone el músico; la letra es 作詞."
+ },
+ {
+  "jp": "婚約",
+  "kana": "こんやく",
+  "es": [
+   "compromiso matrimonial"
+  ],
+  "pos": "vs",
+  "note": "Anuncio de que se van a casar: 婚約する, 婚約者."
+ },
+ {
+  "jp": "新婚",
+  "kana": "しんこん",
+  "es": [
+   "recién casados"
+  ],
+  "pos": "n",
+  "note": "Los primeros meses de matrimonio: 新婚旅行."
+ },
+ {
+  "jp": "さいこん",
+  "kana": "さいこん",
+  "es": [
+   "segundo matrimonio (volver a casarse)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 再婚; en kana por el kanji 再."
+ },
+ {
+  "jp": "彼ら",
+  "kana": "かれら",
+  "es": [
+   "ellos"
+  ],
+  "pos": "pn",
+  "note": "Plural de 彼; 'ellas' es 彼女たち."
+ },
+ {
+  "jp": "横顔",
+  "kana": "よこがお",
+  "es": [
+   "perfil (rostro de costado)"
+  ],
+  "pos": "n",
+  "note": "También 'lado poco conocido' de alguien."
+ },
+ {
+  "jp": "横断歩道",
+  "kana": "おうだんほどう",
+  "es": [
+   "paso peatonal (cebra)"
+  ],
+  "pos": "n",
+  "note": "Cruce marcado con rayas; 横断 = cruzar."
+ },
+ {
+  "jp": "横切る",
+  "kana": "よこぎる",
+  "es": [
+   "cruzar (atravesar de lado a lado)"
+  ],
+  "pos": "v5",
+  "note": "Pasar de un lado a otro: 道を横切る. Acá る es godan."
+ },
+ {
+  "jp": "見慣れる",
+  "kana": "みなれる",
+  "es": [
+   "acostumbrarse a ver"
+  ],
+  "pos": "v1",
+  "note": "Casi siempre en 見慣れた〜 (el paisaje que ya conocés de vista)."
+ },
+ {
+  "jp": "偉そう",
+  "kana": "えらそう",
+  "es": [
+   "con aires de superioridad"
+  ],
+  "pos": "adj-na",
+  "note": "Parece creerse más que otros: 偉そうに言う. Viene de 偉い (+そう)."
+ },
+ {
+  "jp": "小箱",
+  "kana": "こばこ",
+  "es": [
+   "cajita"
+  ],
+  "pos": "n",
+  "note": "Caja chica; 'cajita de recuerdos'."
+ },
+ {
+  "jp": "言い争う",
+  "kana": "いいあらそう",
+  "es": [
+   "discutir (con enojo)"
+  ],
+  "pos": "v5",
+  "note": "Pelea de palabras: 夫婦が言い争う."
+ },
+ {
+  "jp": "争い",
+  "kana": "あらそい",
+  "es": [
+   "disputa"
+  ],
+  "pos": "n",
+  "note": "Lucha o conflicto, menos grande que una guerra."
+ },
+ {
+  "jp": "戦争",
+  "kana": "せんそう",
+  "es": [
+   "guerra"
+  ],
+  "pos": "vs",
+  "note": "Entre países; 戦争する."
+ },
+ {
+  "jp": "頂点",
+  "kana": "ちょうてん",
+  "es": [
+   "cima (el punto más alto)"
+  ],
+  "pos": "n",
+  "note": "En sentido figurado: 人気の頂点."
+ },
+ {
+  "jp": "頂上",
+  "kana": "ちょうじょう",
+  "es": [
+   "cumbre (de una montaña)"
+  ],
+  "pos": "n",
+  "note": "Montaña o escalera: 山の頂上. Se usa menos en sentido figurado."
+ },
+ {
+  "jp": "髪",
+  "kana": "かみ",
+  "es": [
+   "pelo (cabello de la cabeza)"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 紙 (papel, u36). 髪を切る."
+ },
+ {
+  "jp": "前髪",
+  "kana": "まえがみ",
+  "es": [
+   "flequillo"
+  ],
+  "pos": "n",
+  "note": "El pelo que cae sobre la frente."
+ },
+ {
+  "jp": "白髪",
+  "kana": "しらが",
+  "es": [
+   "canas"
+  ],
+  "pos": "n",
+  "note": "Lectura especial: しらが, no はくはつ. 白髪が増える."
+ },
+ {
+  "jp": "公演",
+  "kana": "こうえん",
+  "es": [
+   "función (espectáculo en vivo)"
+  ],
+  "pos": "vs",
+  "note": "Obra, concierto o baile ante público; suena igual que 公園 (parque, u09)."
+ },
+ {
+  "jp": "ライブ",
+  "kana": "ライブ",
+  "es": [
+   "concierto en vivo"
+  ],
+  "pos": "n",
+  "note": "Recital con banda; también 'transmisión en vivo'."
+ },
+ {
+  "jp": "ファン",
+  "kana": "ファン",
+  "es": [
+   "fan (admirador)"
+  ],
+  "pos": "n",
+  "note": "Seguidor de un artista o equipo; también 'ventilador' pero en inglés (fan)."
+ },
+ {
+  "jp": "心から",
+  "kana": "こころから",
+  "es": [
+   "de corazón"
+  ],
+  "pos": "adv",
+  "note": "Con sinceridad: 心から感謝します."
+ },
+ {
+  "jp": "親ばなれ",
+  "kana": "おやばなれ",
+  "es": [
+   "independizarse de los padres"
+  ],
+  "pos": "vs",
+  "note": "Escrito 親離れ; la hija se vuelve independiente. Par: 子ばなれ (los padres sueltan al hijo)."
+ },
+ {
+  "jp": "大人げない",
+  "kana": "おとなげない",
+  "es": [
+   "infantil (no digno de un adulto)"
+  ],
+  "pos": "adj-i",
+  "note": "Se dice de adultos que actúan como chicos: 大人げない態度."
+ },
+ {
+  "jp": "引き止める",
+  "kana": "ひきとめる",
+  "es": [
+   "retener (convencer de que no se vaya)"
+  ],
+  "pos": "v1",
+  "note": "Evitar que alguien se vaya: 彼を引き止める."
+ },
+ {
+  "jp": "割り切る",
+  "kana": "わりきる",
+  "es": [
+   "tomarlo con realismo (sin darle más vueltas)"
+  ],
+  "pos": "v5",
+  "note": "Dejar de dudar y aceptar: 仕事と割り切る. る es godan."
+ },
+ {
+  "jp": "くよくよ",
+  "kana": "くよくよ",
+  "es": [
+   "darle vueltas (preocuparse sin parar)"
+  ],
+  "pos": "adv",
+  "note": "Se usa con する: くよくよしない. Rumiar algo que ya pasó."
+ },
+ {
+  "jp": "当時",
+  "kana": "とうじ",
+  "es": [
+   "en aquel entonces"
+  ],
+  "pos": "n",
+  "note": "Referido a una época pasada: 当時の私."
+ },
+ {
+  "jp": "あらためて",
+  "kana": "あらためて",
+  "es": [
+   "una vez más (retomándolo en serio)"
+  ],
+  "pos": "adv",
+  "note": "Escrito 改めて; volver a hacerlo o sentirlo con más consciencia: 改めてお礼を言う."
+ }
+]

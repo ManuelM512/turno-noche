@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "完全",
+  "kana": "かんぜん",
+  "es": [
+   "completo (sin falta)"
+  ],
+  "pos": "adj-na",
+  "note": "Total, sin fallas: 完全な勝利, 完全に忘れた. Contraste con 完成: 完全 es el estado, 完成 la obra terminada."
+ },
+ {
+  "jp": "完成",
+  "kana": "かんせい",
+  "es": [
+   "finalización (de una obra)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 完成する / 完成させる: algo se termina de hacer. 作品が完成した."
+ },
+ {
+  "jp": "全体",
+  "kana": "ぜんたい",
+  "es": [
+   "conjunto (el todo)"
+  ],
+  "pos": "n",
+  "note": "El total de algo: 全体の三割, 全体として."
+ },
+ {
+  "jp": "全国",
+  "kana": "ぜんこく",
+  "es": [
+   "todo el país (a nivel nacional)"
+  ],
+  "pos": "n",
+  "note": "Se usa 全国で, 全国の. 全国大会: torneo nacional."
+ },
+ {
+  "jp": "全く",
+  "kana": "まったく",
+  "es": [
+   "totalmente (del todo)"
+  ],
+  "pos": "adv",
+  "note": "Con negación significa 'en absoluto': 全く分からない. También: 'de verdad' como queja: まったく、もう."
+ },
+ {
+  "jp": "役",
+  "kana": "やく",
+  "es": [
+   "papel (rol que se desempeña)"
+  ],
+  "pos": "n",
+  "note": "Rol en una obra o en un grupo: 主役, 役をやる. Suena igual que 約 (u86) y que やく (asar, u47)."
+ },
+ {
+  "jp": "役に立つ",
+  "kana": "やくにたつ",
+  "es": [
+   "servir (ser útil)"
+  ],
+  "pos": "exp",
+  "note": "Se usa 〜の役に立つ; negativo: 役に立たない. También existe 役立つ."
+ },
+ {
+  "jp": "役目",
+  "kana": "やくめ",
+  "es": [
+   "cometido (función que le toca a uno)"
+  ],
+  "pos": "n",
+  "note": "Lo que uno debe hacer por su posición: 役目を果たす. No es un papel de actor (役)."
+ },
+ {
+  "jp": "役員",
+  "kana": "やくいん",
+  "es": [
+   "directivo (miembro de la dirección)"
+  ],
+  "pos": "n",
+  "note": "Persona con un cargo en una empresa o asociación: 会社の役員, 町内会の役員."
+ },
+ {
+  "jp": "構う",
+  "kana": "かまう",
+  "es": [
+   "importar (prestar atención o hacer caso)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Casi siempre con negación o permiso: かまいません, 構わないで. 構わない: 'no importa, está bien'."
+ },
+ {
+  "jp": "結構",
+  "kana": "けっこう",
+  "es": [
+   "bastante (más de lo esperado)"
+  ],
+  "pos": "adv",
+  "note": "Adverbio: 結構おいしい. Como adjetivo, 結構です significa también \"no, gracias\" (más formal)."
+ },
+ {
+  "jp": "首相",
+  "kana": "しゅしょう",
+  "es": [
+   "primer ministro (jefe de gobierno)"
+  ],
+  "pos": "n",
+  "note": "Cabeza del gobierno, p. ej. de Japón: 首相官邸. No es el jefe de Estado."
+ },
+ {
+  "jp": "相当",
+  "kana": "そうとう",
+  "es": [
+   "considerable (bastante fuerte)"
+  ],
+  "pos": "adj-na",
+  "note": "También adverbio: 相当疲れた, 相当な金額. Intensidad algo mayor que 結構."
+ },
+ {
+  "jp": "相互",
+  "kana": "そうご",
+  "es": [
+   "mutuo (recíproco)"
+  ],
+  "pos": "n",
+  "note": "Se usa con の o en compuestos: 相互理解, 相互に."
+ },
+ {
+  "jp": "面談",
+  "kana": "めんだん",
+  "es": [
+   "entrevista (reunión cara a cara)"
+  ],
+  "pos": "vs",
+  "note": "Reunión formal individual: 面談する, 三者面談. No es 'entrevista periodística'."
+ },
+ {
+  "jp": "草",
+  "kana": "くさ",
+  "es": [
+   "pasto (hierba)"
+  ],
+  "pos": "n",
+  "note": "Lo que crece en el suelo, esp. el yuyo: 草を刈る. 草花 es el compuesto con flores."
+ },
+ {
+  "jp": "雑草",
+  "kana": "ざっそう",
+  "es": [
+   "yuyo (maleza)"
+  ],
+  "pos": "n",
+  "note": "Planta que crece sin querer: 雑草を抜く."
+ },
+ {
+  "jp": "雑",
+  "kana": "ざつ",
+  "es": [
+   "descuidado (hecho a las apuradas)"
+  ],
+  "pos": "adj-na",
+  "note": "Hecho sin cuidado: 雑な仕事, 雑に扱う. Es 'tosco', no 'variado'."
+ },
+ {
+  "jp": "物置",
+  "kana": "ものおき",
+  "es": [
+   "cuarto de trastos (o cobertizo)"
+  ],
+  "pos": "n",
+  "note": "Cuarto o cobertizo para guardar cosas."
+ },
+ {
+  "jp": "置き場",
+  "kana": "おきば",
+  "es": [
+   "lugar para dejar (depósito)"
+  ],
+  "pos": "n",
+  "note": "Sitio donde se deja algo: 自転車置き場. Rendaku: おきば."
+ },
+ {
+  "jp": "目次",
+  "kana": "もくじ",
+  "es": [
+   "índice (tabla de contenidos)"
+  ],
+  "pos": "n",
+  "note": "Lectura especial: もくじ. Al comienzo de un libro."
+ },
+ {
+  "jp": "次回",
+  "kana": "じかい",
+  "es": [
+   "próxima vez (próxima edición)"
+  ],
+  "pos": "n",
+  "note": "Se usa 次回は. Ojo: 次 se lee じ aquí, no つぎ."
+ },
+ {
+  "jp": "つぎつぎ",
+  "kana": "つぎつぎ",
+  "es": [
+   "uno tras otro (en sucesión)"
+  ],
+  "pos": "adv",
+  "note": "Se escribe 次々. Se usa con に: 次々に起こる."
+ },
+ {
+  "jp": "決断",
+  "kana": "けつだん",
+  "es": [
+   "decisión firme (tomada tras dudar)"
+  ],
+  "pos": "vs",
+  "note": "Resolver con valentía: 決断する, 決断を下す. Más fuerte que 決定."
+ },
+ {
+  "jp": "ポリープ",
+  "kana": "ポリープ",
+  "es": [
+   "pólipo"
+  ],
+  "pos": "n",
+  "note": "Del inglés polyp; pequeño bulto en una mucosa, p. ej. del intestino."
+ },
+ {
+  "jp": "しどう",
+  "kana": "しどう",
+  "es": [
+   "instrucción (guiar a otros en su aprendizaje)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 指導. Enseñar o dirigir a otros: 指導する, 指導者."
+ },
+ {
+  "jp": "後任",
+  "kana": "こうにん",
+  "es": [
+   "sucesor en el cargo"
+  ],
+  "pos": "n",
+  "note": "Quien reemplaza a alguien en un puesto: 後任に引き継ぐ. Contrario: 前任."
+ },
+ {
+  "jp": "草花",
+  "kana": "くさばな",
+  "es": [
+   "plantas con flor"
+  ],
+  "pos": "n",
+  "note": "Plantas pequeñas con flor, de jardín o de campo."
+ },
+ {
+  "jp": "草むしり",
+  "kana": "くさむしり",
+  "es": [
+   "desmalezado (arrancar yuyos)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 草むしりをする: arrancar yuyos a mano. むしる = arrancar."
+ },
+ {
+  "jp": "全力",
+  "kana": "ぜんりょく",
+  "es": [
+   "toda la fuerza (a fondo)"
+  ],
+  "pos": "n",
+  "note": "Se usa 全力で, 全力を尽くす. Con toda la fuerza que uno tiene."
+ },
+ {
+  "jp": "なごり",
+  "kana": "なごり",
+  "es": [
+   "resto (huella de lo que pasó)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 名残. Lo que queda de algo que se va: 夏の名残, 名残惜しい."
+ },
+ {
+  "jp": "しだいに",
+  "kana": "しだいに",
+  "es": [
+   "poco a poco (gradualmente)"
+  ],
+  "pos": "adv",
+  "note": "Se escribe 次第に. Con un cambio sostenido y sin acción deliberada: 次第に暗くなる."
+ }
+]

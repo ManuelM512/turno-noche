@@ -1,0 +1,2852 @@
+{
+ "units": [
+  {
+   "id": "u65",
+   "n": 65,
+   "level": "N3",
+   "title": "La carpeta transparente",
+   "theme": "El primer turno de alguien: pedir entre compañeros (〜てもらえませんか), 〜わけだ, 〜わけではない, 〜っけ",
+   "character": "c:mio",
+   "intro": "Principios de abril, la noche siguiente al hanami: los pétalos entran pegados a los zapatos y se quedan en el felpudo. Sobre el mostrador, un delantal nuevo doblado y, al lado, una carpeta de plástico transparente que no es tuya.",
+   "kanji": [
+    "初",
+    "係",
+    "職",
+    "務",
+    "勤",
+    "番",
+    "当",
+    "若",
+    "互",
+    "制"
+   ],
+   "grammar": [
+    {
+     "id": "g:te-moraemasenka",
+     "title": "〜てもらえませんか／〜てもらってもいいですか — pedirle algo a un compañero",
+     "pattern": "[verbo て] もらえませんか／もらっても いいですか／もらえると たすかります"
+    },
+    {
+     "id": "g:wake-da",
+     "title": "〜わけだ — con razón; o sea que (la conclusión que se cae de madura)",
+     "pattern": "[forma simple; sust な／の; adj な な] わけだ"
+    },
+    {
+     "id": "g:wake-dewa-nai",
+     "title": "〜わけではない — no es que… (negar la conclusión que el otro saca)",
+     "pattern": "[forma simple; sust な／の; adj な な] わけでは ない／わけじゃ ない"
+    },
+    {
+     "id": "g:kke",
+     "title": "〜っけ — ¿cómo era…? (preguntar algo que uno sabía y se olvidó)",
+     "pattern": "[forma simple pasada／だった／でした] っけ"
+    }
+   ],
+   "words": [
+    "初日",
+    "初心者",
+    "初め",
+    "係",
+    "係員",
+    "職場",
+    "職業",
+    "勤務",
+    "出勤",
+    "通勤",
+    "事務",
+    "事務所",
+    "当番",
+    "店番",
+    "当日",
+    "当たる",
+    "当たり前",
+    "若者",
+    "若手",
+    "お互い",
+    "制度",
+    "見習い",
+    "教わる",
+    "ため口",
+    "けいご",
+    "うっかり",
+    "つい",
+    "いきなり",
+    "きちんと",
+    "ミス",
+    "フォロー",
+    "かばう",
+    "あくび",
+    "マニュアル",
+    "クリアファイル"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "La persona nueva que anunció Mori es Mio, 22 años, recién llegada al turno noche; Tao vino en su noche semanal para enseñarle la caja y vos la recibís. Pensás en darle un cuaderno nuevo, pero ella deja bajo el mostrador una carpeta transparente llena de turnos de hospital y formularios y dice que papeles ya tiene de sobra. Habla rápido y en ため口 hasta con Satō-san; le pide a Tao 「もう一回やってもらえませんか」 con la boca y 「マジっすか」 con los ojos. Cobra dos veces el mismo onigiri y vos lo arreglás sin que Tao se entere («じゃあ、二回うったわけだ» murmurás). Mio bosteza: 「ねむいわけじゃないです」.",
+    "hook": "A las cinco, con el delantal ya colgado, Mio pregunta por qué no le dijiste a Tao que se equivocó. No le contestás. ¿Qué hay en esa carpeta que no suelta nunca?"
+   },
+   "author_notes": "Primera noche de Mio (c:mio): habla rápido, seco y con humor; con el jugador debería usar です／ます pero se le escapa la ため口 y el 〜っす de las bajas (そうっす, マジっすか); con Satō-san habla como con una amiga y Tao la corrige con dulzura. El jugador le habla en casual amable (es su superior); Tao, en keigo de manual a los dos. En español Mio y el jugador se tratan de vos. てもらえませんか: pedido entre iguales o a alguien con quien hay confianza laboral; てもらってもいいですか pide permiso para el pedido; てもらえると助かります es la forma blanda del trabajo. Contraste con ていただけませんか (u51), para clientes y superiores, y con てもらう (u48). わけだ: conclusión lógica de un dato que se acaba de oír (毎日病院に行っているから、ねむいわけだ); no es «razón» como から (u25). わけではない niega una conclusión ajena, a menudo parcial (きらいなわけじゃない); error típico: usarla para negar un hecho simple. っけ: con pasado o だった (何番だっけ／何番でしたっけ, para cigarrillos pedidos por número); solo para algo que uno ya sabía; no es una pregunta normal. Pares: 初め (comienzo) / はじめて (u37, por primera vez); 当たる / 当たり前; 勤務 / つとめる (u28, en kana). 初日 se lee しょにち. Biblia: el «chico nuevo» de u64 resulta ser Mio (ver temporada 3); Tao la entrenó la primera hora y sigue viniendo una noche por semana; el cuaderno del turno está lleno, bajo el mostrador, y es de Lucía: no se empieza otro."
+  },
+  {
+   "id": "u66",
+   "n": 66,
+   "level": "N3",
+   "title": "Dos llaves",
+   "theme": "Vivir con alguien: 〜うちに, 〜あいだ(に), 〜ことになっている, 〜べきだ",
+   "character": "c:tanaka",
+   "intro": "Mediados de abril, noche templada. Tanaka-san deja sobre el mostrador un llavero con dos llaves iguales y una hoja impresa con el horario de clases de una universidad.",
+   "kanji": [
+    "期",
+    "定",
+    "割",
+    "限",
+    "費",
+    "支",
+    "払",
+    "活",
+    "共",
+    "予"
+   ],
+   "grammar": [
+    {
+     "id": "g:uchi-ni",
+     "title": "〜うちに／〜ないうちに — mientras todavía…; antes de que…",
+     "pattern": "[verbo dic.／ている／ない; adj い; adj な な; sust の] うちに"
+    },
+    {
+     "id": "g:aida-ni",
+     "title": "〜あいだ／〜あいだに — durante todo… / en algún momento de…",
+     "pattern": "[verbo dic.／ている; sust の] あいだ (todo el tiempo)／あいだに (en un punto)"
+    },
+    {
+     "id": "g:koto-ni-natte-iru",
+     "title": "〜ことになっている — está establecido que… (reglas y acuerdos; nuevo uso de 〜ことになる)",
+     "pattern": "[verbo dic.／ない] ことに なって いる"
+    },
+    {
+     "id": "g:beki",
+     "title": "〜べきだ／〜べきではない — habría que… (deber, consejo fuerte)",
+     "pattern": "[verbo dic.] べきだ／べきでは ない (する → するべき／すべき)"
+    }
+   ],
+   "words": [
+    "学期",
+    "定期",
+    "定休日",
+    "時間割",
+    "割合",
+    "わりかん",
+    "期限",
+    "期間",
+    "制限",
+    "限る",
+    "生活費",
+    "食費",
+    "費用",
+    "支払い",
+    "支える",
+    "共通",
+    "共同",
+    "活動",
+    "予習",
+    "もんげん",
+    "仕送り",
+    "おこづかい",
+    "家計",
+    "自立",
+    "家事",
+    "ぶんたん",
+    "合いかぎ",
+    "口うるさい",
+    "かほご",
+    "新生活",
+    "前もって",
+    "ぎりぎり",
+    "のんびり"
+   ],
+   "episode": {
+    "arc": "Tanaka y Mika",
+    "beat": "Mika (18) vive con él desde hace dos semanas y empezó la facultad. Tanaka le hizo una copia de la llave y le armó un reglamento: en casa «está establecido» volver antes de las once (11時までに帰ることになっている), y el estudio es lo primero: 学生は勉強するべきだ. Mika quiere buscar un trabajo de medio tiempo mientras es de primer año, «antes de que se llene el horario» (時間割がきまらないうちに). Él calcula en voz alta cuánto cuesta el pase del tren y la comida; vos le preguntás si se lo preguntó a ella.",
+    "hook": "Tanaka-san guarda la segunda llave en el bolsillo en vez de dársela. ¿Qué va a pasar la primera noche que Mika vuelva después de las once?"
+   },
+   "author_notes": "Tanaka habla formal con el jugador (です／ます) y cita a Mika en casual; Mika no está en el reparto: habla solo en boca de Tanaka o en narración. うちに: «mientras dure» algo que se va a terminar (わかいうちに, 雨がふらないうちに); con ない quiere decir «antes de que», no «mientras no». あいだ = durante todo el lapso, con verbo continuo (ミカがじゅぎょうのあいだ、ずっとまっていた); あいだに = en algún momento de ese lapso (るすのあいだに来た). Error típico: あいだに con una acción que dura todo el tiempo. ことになっている: regla o acuerdo vigente, no decisión puntual; contraste explícito con ことになる y ことにする (u59). べきだ: deber moral u opinión fuerte; する → するべき／すべき; べきではない, no ないべき; suena tajante: entre Tanaka y Mika sirve justamente para que se note que él se pasa de rígido. Pares: 期間 (lapso) / 期限 (fecha límite); 定期 (pase del tren, y periódico) / 定休日; 支える / 支払い. 時間割 se lee じかんわり (sin rendaku en 割). Biblia: Mika aprobó en febrero y vive con Tanaka en el departamento con un cuarto más (u64); se llevaron un gatito de Mochi; cumplió 18 en marzo."
+  },
+  {
+   "id": "u67",
+   "n": 67,
+   "level": "N3",
+   "title": "Primero de secundaria",
+   "theme": "Comparar y ubicarse: 〜っぽい, 〜にとって, 〜だけでなく, 〜に比べて",
+   "character": "c:ken",
+   "intro": "Fines de abril. Ken entra con el uniforme de la secundaria todavía tieso y una mochila más grande que la del año pasado; deja sobre la barra de la ventana un formulario de inscripción a un club.",
+   "kanji": [
+    "部",
+    "育",
+    "科",
+    "徒",
+    "席",
+    "欠",
+    "組",
+    "君",
+    "数",
+    "遊"
+   ],
+   "grammar": [
+    {
+     "id": "g:ppoi",
+     "title": "〜っぽい — medio…, con aire de…",
+     "pattern": "[sust／raíz del verbo／adj sin い] っぽい"
+    },
+    {
+     "id": "g:ni-totte",
+     "title": "〜にとって — para (desde el punto de vista de alguien)",
+     "pattern": "[persona／grupo] に とって"
+    },
+    {
+     "id": "g:dake-de-naku",
+     "title": "〜だけでなく／〜ばかりでなく — no solo… sino también",
+     "pattern": "[sust／forma simple] だけで なく、[B] も"
+    },
+    {
+     "id": "g:ni-kurabete",
+     "title": "〜に比べて — en comparación con",
+     "pattern": "[sust] に くらべて"
+    }
+   ],
+   "words": [
+    "部活",
+    "部員",
+    "体育",
+    "体育館",
+    "教育",
+    "科目",
+    "理科",
+    "教科書",
+    "生徒",
+    "徒歩",
+    "出席",
+    "欠席",
+    "席がえ",
+    "〜組",
+    "番組",
+    "組む",
+    "〜君",
+    "数字",
+    "人数",
+    "遊び",
+    "たんにん",
+    "中学",
+    "なかま",
+    "なじむ",
+    "うらやましい",
+    "ずるい",
+    "気まずい",
+    "めんどくさい",
+    "声がわり",
+    "からかう",
+    "学年",
+    "小学校",
+    "こうはい"
+   ],
+   "episode": {
+    "arc": "Ken y Sōta",
+    "beat": "Ken (13) está en primero de secundaria y no sabe qué club elegir: dice que el de fútbol es «medio de nenes» (子どもっぽい) y se ríe con voz que se le quiebra. Le cuenta al jugador que, comparado con la primaria (小学校に比べて), ahora hay muchos más deberes y además clubes (勉強だけでなく部活も). Para él, lo más importante es estar en la misma clase que Sōta, su compañero de banco de la primaria, el que se llevó un gatito de Mochi. Pero esta semana Sōta faltó dos días y no contesta los mensajes.",
+    "hook": "Ken guarda el formulario sin llenar: va a elegir el club de Sōta, sea cual sea. ¿Por qué Sōta no contesta?"
+   },
+   "author_notes": "Ken habla casual con todos (ぼく, だよ, じゃん); el jugador le habla casual. っぽい: «tirando a», casual (子どもっぽい, 春っぽい, わすれっぽい con raíz de verbo); contraste con らしい (u54: típico de) y みたい (u54: parece). にとって: punto de vista para evaluar (ぼくにとって大切); no va con verbos de acción (×ぼくにとって行く). だけでなく〜も: suma; ばかりでなく es más escrito. に比べて: comparación más formal que より (u35); se escribe くらべて en kana (比 no se enseña). Sōta: nombre nuevo, se escribe そうたくん en kana; no está en el reparto: no habla, aparece por narración o en boca de Ken. 〜君 (くん) se enseña como sufijo escrito; きみ (u52) es otra palabra. 教科書 lleva か sin rendaku; 人数 se lee にんずう. Biblia: Ken terminó la primaria en marzo y estrenó el uniforme en abril (u64); vive con su mamá y Mochi; quiere ser médico de gatos (u39); uno de los cinco gatitos se fue con «el compañero de banco de Ken» (u64): ese es Sōta. La reconciliación con la mamá (tormenta de u52) se muestra recién en u85."
+  },
+  {
+   "id": "u68",
+   "n": 68,
+   "level": "N3",
+   "title": "El camión de las cinco",
+   "theme": "Keigo de trabajo: 〜させていただきます, palabras colchón, keigo de manual que no hay que copiar, 〜でございます",
+   "character": "c:mio",
+   "intro": "Golden Week, principios de mayo. El barrio está vacío y la góndola de bebidas también. Sobre el mostrador, un remito de entrega a medio firmar y la carpeta transparente de Mio, abierta.",
+   "kanji": [
+    "配",
+    "達",
+    "失",
+    "礼",
+    "様",
+    "申",
+    "願",
+    "客",
+    "返",
+    "信"
+   ],
+   "grammar": [
+    {
+     "id": "g:sasete-itadaku",
+     "title": "〜させていただきます — (con su permiso) voy a… (humilde, trabajo)",
+     "pattern": "[causativo て] いただきます"
+    },
+    {
+     "id": "g:kusshon",
+     "title": "Palabras colchón: おそれいりますが／あいにく／お手数ですが／申し訳ございませんが",
+     "pattern": "[colchón]、[pedido o mala noticia]"
+    },
+    {
+     "id": "g:baito-keigo",
+     "title": "Keigo de manual que conviene evitar: 〜になります, 〜のほう, よろしかったでしょうか, 〜からおあずかりします (reconocer y corregir)",
+     "pattern": "×〜に なります → ○〜で ございます／×よろしかったでしょうか → ○よろしいでしょうか"
+    },
+    {
+     "id": "g:de-gozaimasu",
+     "title": "〜でございます — es (muy cortés, frente al cliente)",
+     "pattern": "[sust／adj な] で ございます"
+    }
+   ],
+   "words": [
+    "配達",
+    "配送",
+    "配達員",
+    "失礼",
+    "失う",
+    "礼",
+    "さまざま",
+    "〜様",
+    "願書",
+    "申し出る",
+    "願い",
+    "願う",
+    "客",
+    "乗客",
+    "客席",
+    "返品",
+    "返信",
+    "自信",
+    "信用",
+    "送信",
+    "着信",
+    "業者",
+    "のうひん",
+    "でんぴょう",
+    "あいにく",
+    "お手数",
+    "言い方",
+    "むっと",
+    "生意気",
+    "いんしょう",
+    "品切れ",
+    "にゅうか",
+    "クレーム"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Mio llegó diez minutos tarde y se quedó dormida sentada en la trastienda; cuando llega el camión del reparto, le contesta al repartidor en ため口 y él se ofende. Vos pedís disculpas por ella con palabras colchón (申し訳ございませんが…, お手数ですが…) y después, a solas, le enseñás 「確認させていただきます」 y 「こちらでございます」, y le tachás de la lista lo que el manual de la cadena le hace decir mal (「〜になります」, 「よろしかったでしょうか」). Ella anota, seria, en el dorso de un turno de hospital: «リハビリ 火・金 10時».",
+    "hook": "Mio dobla la hoja del hospital antes de que la leas y pregunta, medio en broma, si vos nunca te dormiste en un turno. ¿De quién es esa rehabilitación de los martes y viernes?"
+   },
+   "author_notes": "El repartidor no es del reparto: habla por narración o en una línea de Mio que lo cita. Mio intenta keigo y se le mezcla con 〜っす: la corrección es el corazón de la noche, siempre amable (el jugador nunca la humilla delante de nadie). させていただきます: humilde de させてもらう; pide permiso para hacer algo propio (説明させていただきます); se abusa: no ponerlo en cada verbo. Contraste con させてください (u56). Palabras colchón: van antes del pedido o la mala noticia (あいにく品切れでございます); あいにく solo para malas noticias. Keigo de manual a evitar (バイト敬語): 〜になります por です (こちら、おつりになります ×), 〜のほう (おはしのほう ×), よろしかったでしょうか (pasado sin motivo), 1000円からおあずかりします; enseñarlos para reconocerlos, no para usarlos; en las oraciones aparecen solo dichos por Mio y corregidos. でございます: です de máximo respeto, solo frente al cliente o por teléfono; nunca con el propio jefe en charla normal. Pares: 失礼 / 失う; 返信 / 返品; 自信 (じしん) suena igual que じしん terremoto (u54). Biblia: el reparto de madrugada llega antes del primer tren; Mori está en el turno de día y no aparece esta noche."
+  },
+  {
+   "id": "u69",
+   "n": 69,
+   "level": "N3",
+   "title": "Un año se termina en junio",
+   "theme": "Suponer y aceptar: 〜としたら, 〜しかない, 〜によって, 〜とは限らない",
+   "character": "c:lucia",
+   "intro": "Mayo, primera noche de calor húmedo. En la tele del local, la noticia de la semana: el precio del arroz subió otra vez y los onigiri cuestan diez yenes más. Lucía apoya en el mostrador el pasaporte y la tarjeta de residencia.",
+   "kanji": [
+    "在",
+    "留",
+    "更",
+    "資",
+    "格",
+    "法",
+    "祖",
+    "米",
+    "値",
+    "現"
+   ],
+   "grammar": [
+    {
+     "id": "g:to-shitara",
+     "title": "〜としたら／〜とすれば — suponiendo que…",
+     "pattern": "[forma simple] と したら／と すれば"
+    },
+    {
+     "id": "g:shika-nai-verb",
+     "title": "〜しかない — no queda otra que… (nuevo uso de しか〜ない)",
+     "pattern": "[verbo dic.] しか ない"
+    },
+    {
+     "id": "g:ni-yotte",
+     "title": "〜によって／〜による — según; depende de; por (causa o autor)",
+     "pattern": "[sust] に よって [verbo]／[sust] に よる [sust]"
+    },
+    {
+     "id": "g:to-wa-kagiranai",
+     "title": "〜とは限らない — no necesariamente…",
+     "pattern": "[forma simple] とは かぎらない"
+    }
+   ],
+   "words": [
+    "在留",
+    "在留資格",
+    "現在",
+    "現代",
+    "現れる",
+    "更新",
+    "資格",
+    "資料",
+    "方法",
+    "祖母",
+    "祖父",
+    "先祖",
+    "米",
+    "お米",
+    "値上がり",
+    "値上げ",
+    "値下げ",
+    "こせき",
+    "にっけい",
+    "ほんせき",
+    "期限切れ",
+    "来日",
+    "出入国",
+    "にゅうかん",
+    "いじゅう",
+    "ルーツ",
+    "ひいおばあさん",
+    "しそん",
+    "ぶっか",
+    "あきらめる",
+    "見通し",
+    "一時",
+    "とりあえず"
+   ],
+   "episode": {
+    "arc": "Los papeles de Lucía",
+    "beat": "La visa de working holiday de Lucía vence el 20 de junio y no se puede renovar. Si se quedara (残るとしたら), ¿con qué visa? «Si no, no queda otra que volver» (帰るしかない). Mori, que pasó a buscar su termo, recuerda en voz baja que la abuela de Lucía nació en Japón: según la ley (ほうりつによって), los nietos y bisnietos de japoneses pueden pedir otra visa, pero «no siempre la dan» (もらえるとは限らない). Para probarlo hace falta el registro familiar (こせき) de la abuela, y el registro se pide en el distrito donde estaba anotada la familia. Lucía abre el cuaderno del turno en la primera página: la dirección vieja de Hana.",
+    "hook": "La dirección de la primera página es, además, el lugar donde estaba anotada la familia de Hana. ¿Seguirá en algún archivo del distrito un registro de hace más de cincuenta años?"
+   },
+   "author_notes": "Lucía habla japonés de manual, cortés, cada vez más seguro; con el jugador, en español, de vos. Mori le habla de usted y en keigo. としたら／とすれば: hipótesis («suponiendo que»), más abierta que たら (u43); muy usada para pensar opciones. しかない con verbo: no hay otra opción (nuevo uso; しか〜ない con sustantivo, u60). によって: «según/depende de» (人によってちがう), «por» como autor de la pasiva (法律によって決められている), y による + sustantivo (地震による被害); contraste con によると (u54, fuente de una noticia). とは限らない: niega una generalización (日本人だからといって…とは限らない); suele ir con かならずしも (u94). Datos fijos: el visado de nietos de japoneses se llama en el texto «visa de residente de largo plazo» (定住者, u79); Lucía es bisnieta de Hana; la abuela (hija de Hana) nació en Japón con nacionalidad japonesa y emigró con Hana. こせき, ほんせき, にゅうかん, にっけい van en kana (籍 y 管 no se enseñan). Pares: 現在 / 現代; 値上がり (sube solo) / 値上げ (alguien lo sube): transitivo-intransitivo, como u57. 米 se lee こめ; お米 es lo normal en la boca de Lucía. Biblia: visa desde junio del año anterior (u46); trabaja de día en un café; el puesto はな abrió en el hanami (u64)."
+  },
+  {
+   "id": "u70",
+   "n": 70,
+   "level": "N3",
+   "title": "Me caí un poquito",
+   "theme": "Casi, y por suerte no: 〜そうになる, 〜について, 〜てからでないと, 〜ないで済む",
+   "character": "c:sato",
+   "intro": "Fines de mayo. Satō-san entra más despacio que de costumbre, con la muñeca derecha vendada y un sobre del hospital del barrio en la bolsa de las compras.",
+   "kanji": [
+    "保",
+    "健",
+    "康",
+    "険",
+    "証",
+    "痛",
+    "折",
+    "治",
+    "倒",
+    "老"
+   ],
+   "grammar": [
+    {
+     "id": "g:sou-ni-naru",
+     "title": "〜そうになる — casi…, estuve a punto de… (nuevo uso de 〜そう)",
+     "pattern": "[raíz del verbo] そうに なる"
+    },
+    {
+     "id": "g:ni-tsuite",
+     "title": "〜について — sobre, acerca de",
+     "pattern": "[sust] に ついて／に ついての [sust]"
+    },
+    {
+     "id": "g:te-kara-de-nai-to",
+     "title": "〜てからでないと — hasta que no…, no se puede",
+     "pattern": "[verbo て] からで ないと、[negativo]"
+    },
+    {
+     "id": "g:naide-sumu",
+     "title": "〜ないで済む／〜ずに済む — zafar de tener que…",
+     "pattern": "[verbo ない]で すむ／[verbo ない sin ない]ずに すむ (する → せずに)"
+    }
+   ],
+   "words": [
+    "保険証",
+    "健康保険",
+    "保険料",
+    "保つ",
+    "証明",
+    "証明書",
+    "痛み",
+    "頭痛",
+    "痛む",
+    "折る",
+    "折れる",
+    "折り返し",
+    "治る",
+    "治す",
+    "倒れる",
+    "倒す",
+    "老人",
+    "老後",
+    "手首",
+    "足首",
+    "ねんざ",
+    "しっぷ",
+    "ほうたい",
+    "ひねる",
+    "こっせつ",
+    "マイナンバーカード",
+    "おとしより",
+    "つえ",
+    "つまずく",
+    "大げさ",
+    "ひやっと",
+    "とうろく",
+    "よろよろ"
+   ],
+   "episode": {
+    "arc": "Satō-san, por su cuenta",
+    "beat": "Satō-san se tropezó con el escalón de la vereda y «casi se cae de cabeza» (頭から倒れそうになった); solo se torció la muñeca y «se salvó de quedar internada» (入院しないで済んだ). En el hospital le pidieron la tarjeta digital del seguro y ella no la tenía registrada: Yuki, de guardia, la ayudó a llenar el formulario en la mesa de entradas, le explicó lo que había que saber sobre el seguro (保険証について) y que hasta que no se registre (とうろくしてからでないと) no puede usar la tarjeta en la máquina. Satō-san repite que no es para tanto, que no es una viejita.",
+    "hook": "Satō-san se niega a usar el bastón que le prestaron en el hospital y lo deja apoyado en el paragüero de ヨルマート. ¿Cuánto va a tardar en reconocer que lo necesita?"
+   },
+   "author_notes": "Satō-san habla cortés y charlatán (〜のよ, 〜わね suaves); Yuki aparece como segunda en el episodio: le habla a Satō-san en keigo de hospital y al jugador en casual; nombrarla en el beat y darle dos o tres líneas. そうになる: casi pasa algo que no se quiere (ころびそうになった, なきそうになった), con raíz del verbo; distinto de そう «parece» (u42) y de そうだ «dicen» (u54). について: «sobre, acerca de» el tema de una charla, una pregunta o un papel (保険証について聞く; について + の + sustantivo); el más neutro de la familia que sigue (に対して u72, に関して u75). てからでないと: condición previa obligatoria con resultado negativo o difícil (しんさつを受けてからでないと、くすりは出せません); más fuerte que てから (u28). ないで済む／ずに済む: alivio por no tener que hacer algo; ず es la forma escrita de ない (する → せずに); presentar ずに aquí solo dentro de 済む: el punto completo es u88. Seguro médico: la tarjeta de número personal sirve de tarjeta del seguro (マイナンバーカード); quien no la tiene registrada recibe un certificado en papel: decirlo así, sin cifras ni fechas. 治る／治す (curarse/curar) suenan igual que なおる／なおす (u45, arreglar): par explícito. 頭痛 se lee ずつう. Biblia: Satō-san vive sola cerca del local, setenta y pico, volvió de México en marzo y tiene el gatito blanco de Mochi (u63–u64); Ken tiene la llave de su casa (u57)."
+  },
+  {
+   "id": "u71",
+   "n": 71,
+   "level": "N3",
+   "title": "Llamar en nombre de otra",
+   "theme": "Hablar por teléfono en el trabajo: keigo telefónico, 〜れる／〜られる de respeto, 〜とのことです, 〜しだい",
+   "character": "c:mio",
+   "intro": "Junio, empezó la temporada de lluvias. Los paraguas gotean en el balde de la entrada. Sobre el mostrador, el celular de Mio boca abajo y un formulario del hospital con un casillero que dice «代理».",
+   "kanji": [
+    "術",
+    "退",
+    "受",
+    "診",
+    "込",
+    "付",
+    "呼",
+    "示",
+    "求",
+    "号"
+   ],
+   "grammar": [
+    {
+     "id": "g:denwa-keigo",
+     "title": "Keigo por teléfono: 〜と申しますが／〜はいらっしゃいますか／おりかえし",
+     "pattern": "[nombre] と もうしますが、[persona] は いらっしゃいますか"
+    },
+    {
+     "id": "g:sonkei-reru",
+     "title": "〜れる／〜られる de respeto (行かれる, 来られる)",
+     "pattern": "[forma pasiva] usada para elevar al otro"
+    },
+    {
+     "id": "g:to-no-koto",
+     "title": "〜とのことです — dice(n) que… (al pasar un mensaje)",
+     "pattern": "[forma simple] との ことです"
+    },
+    {
+     "id": "g:shidai",
+     "title": "〜しだい — apenas…, en cuanto… (trabajo)",
+     "pattern": "[raíz del verbo] しだい、[acción]"
+    }
+   ],
+   "words": [
+    "手術",
+    "退院",
+    "受け持つ",
+    "受診",
+    "申込書",
+    "払い込む",
+    "日付",
+    "付き合う",
+    "気付く",
+    "呼び出す",
+    "呼び出し",
+    "示す",
+    "求める",
+    "要求",
+    "〜号室",
+    "リハビリ",
+    "ないせん",
+    "たんとう",
+    "限度",
+    "早退",
+    "たいくつ",
+    "受かる",
+    "遠回し",
+    "はきはき",
+    "本人",
+    "代理",
+    "込める",
+    "付近",
+    "求人",
+    "退職",
+    "受け入れる",
+    "用紙",
+    "午前中"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Ahora sabés: la mamá de Mio, peluquera, se operó de la columna en marzo, salió del hospital en abril y hace rehabilitación; Mio dejó su trabajo de día para acompañarla y hacer los trámites. Mañana a la mañana tiene que llamar al hospital, como apoderada, para pedir el certificado del límite de gastos, y te pide que le enseñes a hablar por teléfono. Ensayan 「〜と申しますが、担当の方はいらっしゃいますか」, 「先生は何時に来られますか」 y cómo pasar un mensaje: 「しょるいはできしだい送るとのことです」. Pero cuando ella se traba en la segunda frase, le sacás el teléfono imaginario y hacés vos la llamada entera.",
+    "hook": "Mio te mira hacer la llamada de mentira hasta el final y dice, seca: «¿Y mañana también vas a llamar vos?». ¿Le vas a devolver el teléfono?"
+   },
+   "author_notes": "Mio con el jugador: です／ます con escapes casuales; al ensayar, keigo telefónico forzado. El jugador le habla casual. Keigo telefónico: 〜と申しますが (presentarse), 〜はいらっしゃいますか (preguntar por alguien), おりかえしお電話いたします／おりかえしお電話いただけますか (devolver la llamada; 折り返し enseñado en u70). れる／られる de respeto: igual a la pasiva (来られる, 言われる), más neutro y frecuente en el trabajo que お〜になる (u51); el contexto evita la confusión con la pasiva (u55). とのことです: pasar un mensaje recibido, muy de oficina; contraste con そうです (u54), que es más general. しだい: «apenas» en planes y promesas laborales (わかりしだい、れんらくします); solo con acciones futuras de quien habla o de su lado. Datos fijos: la mamá de Mio es peluquera, tuvo una operación de columna (hernia) en marzo, alta en abril, rehabilitación los martes y viernes; no puede trabajar por ahora. El certificado del límite de gastos médicos: mencionarlo como 限度 + がく en kana o como «el certificado», sin nombre técnico completo. 代理 (apoderada) / 本人 (la persona misma): par de formularios. 受診 (ir al médico) / 受かる (aprobar). Biblia: el jugador ya sabe lo de la mamá desde la hoja doblada de u68; no se dice qué carrera estudió Mio hasta u98."
+  },
+  {
+   "id": "u72",
+   "n": 72,
+   "level": "N3",
+   "title": "Las palabras exactas",
+   "theme": "Hablar en nombre de otro: 〜に対して, 〜として, たとえ〜ても",
+   "character": "c:yuki",
+   "intro": "Junio, dos de la mañana y lluvia fina. Yuki llega con la credencial del hospital todavía colgada y pide un té caliente aunque afuera haga calor; deja sobre la barra un glosario de términos médicos lleno de marcas.",
+   "kanji": [
+    "察",
+    "断",
+    "状",
+    "確",
+    "伝",
+    "情",
+    "感",
+    "冷",
+    "静",
+    "疑"
+   ],
+   "grammar": [
+    {
+     "id": "g:ni-taishite",
+     "title": "〜に対して／〜に対する — hacia, frente a; en cambio",
+     "pattern": "[sust] に たいして／に たいする [sust]"
+    },
+    {
+     "id": "g:to-shite",
+     "title": "〜として — como, en calidad de",
+     "pattern": "[sust] と して"
+    },
+    {
+     "id": "g:tatoe-temo",
+     "title": "たとえ〜ても — aunque (supongamos que)…, igual",
+     "pattern": "たとえ [verbo て／adj くて／sust で] も"
+    }
+   ],
+   "words": [
+    "診察",
+    "診断",
+    "健康診断",
+    "現状",
+    "じょうたい",
+    "正確",
+    "伝わる",
+    "伝言",
+    "感情",
+    "同情",
+    "事情",
+    "感心",
+    "冷静",
+    "安静",
+    "疑う",
+    "疑問",
+    "立場",
+    "中立",
+    "かんじゃ",
+    "じんぞう",
+    "とうせき",
+    "しょうじょう",
+    "言いかえる",
+    "あいまい",
+    "やわらげる",
+    "つげる",
+    "本音",
+    "建前",
+    "共感",
+    "情けない",
+    "むね",
+    "心ぼそい",
+    "断言"
+   ],
+   "episode": {
+    "arc": "Las palabras exactas",
+    "beat": "Esta tarde Yuki interpretó un diagnóstico para un paciente peruano, el señor Ramos, que trabaja de noche en la fábrica de bentos que abastece a ヨルマート: los riñones no le andan y pronto va a necesitar diálisis. El médico dijo una frase dura y Yuki, sin pensarlo, la suavizó al traducirla. Ahora no puede dormir: «como intérprete» (通訳として) tenía que decir todo, «aunque fuera duro» (たとえつらくても), y lo que sintió por él (患者さんに対して) no le daba derecho a cambiar una palabra.",
+    "hook": "Yuki tiene otra cita con el señor Ramos dentro de dos semanas. ¿Le va a contar al médico lo que cambió?"
+   },
+   "author_notes": "Yuki habla casual con el jugador y cita al médico en japonés formal; las frases del paciente van en español en la narración (el jugador entiende ambos idiomas). Tema adulto y sin melodrama: no hay muerte ni culpa grande, hay un oficio con reglas. に対して: dirección de una actitud (お客さんに対してていねい) y contraste entre dos cosas (兄に対して弟は…); に対する + sustantivo. Distinto de にとって (u67): にとって es punto de vista, に対して es hacia quién va algo. として: rol o calidad (通訳として、医者として); no confundir con と して de と する. たとえ〜ても: refuerza ても (u60) con una hipótesis extrema; たとえ sin ても es error. Vocabulario médico en kana donde el kanji no se enseña: かんじゃ, じんぞう, とうせき, しょうじょう. 正確 (せいかく, exacto) suena igual que せいかく carácter (u54). 中立 (neutral) / 立場 (posición). 本音 / 建前: par cultural; explicarlo con este caso. Biblia: Yuki hace la práctica de interpretación médica en el hospital del barrio desde noviembre (u59, u64) y quiere hacer un posgrado (u54); Keiko es intérprete en Buenos Aires y amiga, no pareja; Yuki está en el último año de la facultad."
+  },
+  {
+   "id": "u73",
+   "n": 73,
+   "level": "N3",
+   "title": "Treinta grados de reverencia",
+   "theme": "Seguir el modelo: 〜とおりに, 〜ように (como), 〜にしては, 〜さえ",
+   "character": "c:tao",
+   "intro": "Fines de junio, noche pegajosa. Es la noche semanal de Tao: llegó antes de hora, de traje, con un transportador de geometría en el bolsillo y la libreta abierta en una página con dibujos de personas inclinadas.",
+   "kanji": [
+    "式",
+    "形",
+    "師",
+    "宿",
+    "優",
+    "面",
+    "才",
+    "演",
+    "舞",
+    "能"
+   ],
+   "grammar": [
+    {
+     "id": "g:toori-ni",
+     "title": "〜とおりに／〜どおり — tal como…",
+     "pattern": "[verbo dic.／た; sust の] とおりに／[sust] どおり(に)"
+    },
+    {
+     "id": "g:you-ni-as",
+     "title": "〜ように — como (ya dije, como usted sabe; nuevo uso de ように)",
+     "pattern": "[verbo simple; sust の] ように、…"
+    },
+    {
+     "id": "g:ni-shite-wa",
+     "title": "〜にしては — para ser… (contra lo esperado)",
+     "pattern": "[sust／forma simple] に しては"
+    },
+    {
+     "id": "g:sae",
+     "title": "〜さえ／〜さえ〜ば — hasta, incluso; con solo que…",
+     "pattern": "[sust] さえ／[sust] さえ [verbo ば]"
+    }
+   ],
+   "words": [
+    "正式",
+    "式",
+    "方式",
+    "形",
+    "人形",
+    "形式",
+    "教師",
+    "医師",
+    "宿",
+    "下宿",
+    "優先",
+    "女優",
+    "正面",
+    "場面",
+    "画面",
+    "面倒",
+    "天才",
+    "才能",
+    "能力",
+    "演じる",
+    "出演",
+    "舞台",
+    "おもてなし",
+    "みだしなみ",
+    "かくど",
+    "ぎこちない",
+    "ばれる",
+    "にせもの",
+    "ゆうしゅう",
+    "どうどうと",
+    "プロ",
+    "みにつける"
+   ],
+   "episode": {
+    "arc": "La escuela de hotelería",
+    "beat": "En la escuela de hotelería le enseñan la reverencia de quince, treinta y cuarenta y cinco grados, cómo entregar una llave con las dos manos y qué decir en cada caso. Tao hace todo «tal como le enseñaron» (習ったとおりに), «como dijo la profesora» (先生がおっしゃったように), pero un compañero le dijo que hablaba muy bien «para ser extranjera» (外国人にしては) y desde entonces se siente una impostora: «si al menos supiera keigo perfecto» (けいごさえかんぺきなら…). Usa la noche para ensayar con vos de huésped. Mio, desde la góndola, la mira con más respeto que burla.",
+    "hook": "Tao tiene en julio su primera evaluación práctica frente a un hotelero de verdad. ¿Va a poder dejar de actuar y simplemente atender?"
+   },
+   "author_notes": "Tao habla keigo cuidadoso con el jugador y con Mio; cita a la profesora en keigo y al compañero en casual. Mio aparece en una o dos líneas (casual, seca, amable). とおりに: igual al modelo (言われたとおりにする; 予定どおり, sin の y con ど); とおり es «calle» en otros contextos. ように «como»: introduce algo ya sabido o dicho (前にも言ったように; ごぞんじのように), nuevo uso distinto de ように de meta (u50) y de ようだ «parece» (u58). にしては: el resultado no coincide con lo esperable de esa categoría; puede ofender: aquí ofende, y la noche trata de eso. Contraste con わりに (u87), más neutro. さえ: «hasta» (名前さえ書けない) y さえ〜ば «con solo que» (けいごさえできれば); no confundir con だけ (u35). Pares: 正式 / 正面 (正 しょう en 正面); 形 (かたち) / 人形 (にんぎょう) / 形式 (けいしき): tres lecturas; 医師 (formal) / いしゃ (u39). Biblia: Tao entró a la escuela de hotelería en abril (u64), trabaja una noche por semana en ヨルマート (como estudiante extranjera tiene un límite de horas), su familia vive en Hanói y la apoya (u62)."
+  },
+  {
+   "id": "u74",
+   "n": 74,
+   "level": "N3",
+   "title": "Dos sobres",
+   "theme": "Lo que se debe y lo que se posterga: 〜わけにはいかない, 〜ものだ, 〜ないこともない",
+   "character": "c:tencho",
+   "intro": "Principios de julio. Mori pasa a las once, en camisa de manga corta, a dejar las planillas del día. Debajo de las planillas asoman dos sobres de la casa central de la cadena, uno abierto y otro no.",
+   "kanji": [
+    "歳",
+    "指",
+    "迷",
+    "未",
+    "給",
+    "望",
+    "昔",
+    "常",
+    "非",
+    "決"
+   ],
+   "grammar": [
+    {
+     "id": "g:wake-ni-wa-ikanai",
+     "title": "〜わけにはいかない — no puedo (aunque quiera; por deber)",
+     "pattern": "[verbo dic.／ない] わけには いかない"
+    },
+    {
+     "id": "g:mono-da",
+     "title": "〜ものだ／〜たものだ — así son las cosas; antes solía…",
+     "pattern": "[verbo dic.] ものだ／[verbo た] ものだ"
+    },
+    {
+     "id": "g:nai-koto-mo-nai",
+     "title": "〜ないこともない — no es que no… (sí, un poco)",
+     "pattern": "[verbo ない] ことも ない"
+    }
+   ],
+   "words": [
+    "二十歳",
+    "万歳",
+    "指す",
+    "指定",
+    "指示",
+    "迷い",
+    "迷子",
+    "未定",
+    "月給",
+    "支給",
+    "望む",
+    "要望",
+    "失望",
+    "昔話",
+    "日常",
+    "常に",
+    "非常口",
+    "非常に",
+    "決心",
+    "決して",
+    "決まり",
+    "定年退職",
+    "引退",
+    "本部",
+    "のばす",
+    "後回し",
+    "けんさ",
+    "ふうとう",
+    "年金",
+    "正社員",
+    "けんしゅう",
+    "年下",
+    "年上"
+   ],
+   "episode": {
+    "arc": "Lo que Mori no contó",
+    "beat": "El sobre abierto: la cadena le ofrece a Mori, que cumple 65, jubilarse en marzo o pasar desde abril a formar encargados nuevos en el centro de capacitación. El cerrado: el aviso del control médico anual, que posterga hace dos años. «El local no puede quedar sin nadie» (店を休むわけにはいかない), dice, y se ríe: «a mi edad, uno se cansa, así son las cosas» (年をとると、つかれるものだ). Le preguntás si quiere enseñar: «no es que no quiera» (教えたくないこともない).",
+    "hook": "Mori deja el sobre cerrado en el cajón de la caja, debajo de los recibos. ¿Va a ir al control antes de que se lo recuerde alguien más?"
+   },
+   "author_notes": "Mori habla keigo con todos menos cuando bromea consigo mismo; al jugador lo trata con cortesía y cariño (en español, de vos). わけにはいかない: imposibilidad moral o social, no física (休むわけにはいかない); con ない: «no puedo no hacerlo» (行かないわけにはいかない). Contraste con できない (u42 potencial) y con わけではない (u65). ものだ: lo natural o esperable (子どもは元気なものだ), consejo general, y たものだ: recuerdo de un hábito pasado (わかいころはよく歩いたものだ). Distinto de もの／もん de excusa (u86). ないこともない: afirmación tibia, típica de quien no quiere comprometerse; doble negación. Pares: 定年退職 (jubilarse por edad) / 引退 (retirarse); 非常に (adverbio, «sumamente») / 非常口 (salida de emergencia); 二十歳 se lee はたち (lectura especial). Biblia: Mori es encargado empleado de la cadena, no dueño (u11); tiene sesenta y pico; desde u40 hace el turno de día; tiene el gatito de manchas negras (u64); el control médico y la oferta son los dos plazos visibles de su hilo; lo de la colza (u61) queda para u99."
+  },
+  {
+   "id": "u75",
+   "n": 75,
+   "level": "N3",
+   "title": "Fotos de cuatro por tres",
+   "theme": "Papeles y más papeles: 〜に関して, 〜ということだ, 〜ば〜ほど, 〜のに (para)",
+   "character": "c:lucia",
+   "intro": "Julio, la lluvia ya cortó. Sobre la barra de la ventana hay dos pilas de papeles, dos tarjetas de residencia y un sobre de fotos carnet: Lucía y Tao comparan trámites a las tres de la mañana.",
+   "kanji": [
+    "許",
+    "可",
+    "種",
+    "類",
+    "際",
+    "記",
+    "原",
+    "判",
+    "窓",
+    "必"
+   ],
+   "grammar": [
+    {
+     "id": "g:ni-kanshite",
+     "title": "〜に関して／〜に関する — en cuanto a, sobre (formal)",
+     "pattern": "[sust] に かんして／に かんする [sust]"
+    },
+    {
+     "id": "g:to-iu-koto-da",
+     "title": "〜ということだ — o sea que…; según dicen…",
+     "pattern": "[forma simple] と いう ことだ"
+    },
+    {
+     "id": "g:ba-hodo",
+     "title": "〜ば〜ほど — cuanto más…, más…",
+     "pattern": "[verbo ば] [el mismo verbo dic.] ほど／[adj ければ] [adj] ほど"
+    },
+    {
+     "id": "g:noni-purpose",
+     "title": "〜のに — para (uso, costo, tiempo; nuevo uso de のに)",
+     "pattern": "[verbo dic.] のに [ひつよう／つかう／かかる…]"
+    }
+   ],
+   "words": [
+    "許可証",
+    "不許可",
+    "可能",
+    "不可能",
+    "種類",
+    "種",
+    "親類",
+    "分類",
+    "国際",
+    "窓際",
+    "窓口",
+    "記入",
+    "記事",
+    "記号",
+    "暗記",
+    "原本",
+    "保証人",
+    "判断",
+    "必死",
+    "しんせい",
+    "ていしゅつ",
+    "際",
+    "証明写真",
+    "しんさ",
+    "必着",
+    "ややこしい",
+    "そろえる",
+    "そろう",
+    "不足",
+    "ひやひや",
+    "すっきり",
+    "期日"
+   ],
+   "episode": {
+    "arc": "Los papeles de Lucía",
+    "beat": "El distrito encontró el registro: la abuela de Lucía nació en la casa de té. Lucía presentó el pedido de cambio de visa antes del vencimiento y Mori firmó como garante (保証人). Su tarjeta tiene ahora un sello de «en trámite»: puede quedarse hasta dos meses más mientras deciden, «o sea que hasta el 20 de agosto» (8月20日までということです). Tao renueva su visa de estudiante y compara: «cuanto más leo, menos entiendo» (読めば読むほど分からない). Se ríen de las fotos, de lo que hace falta «para pedir un papel» (書類をもらうのに必要な書類).",
+    "hook": "Si para el 20 de agosto no llega la respuesta, Lucía tiene que irse. ¿Qué va a decir la postal de Inmigración?"
+   },
+   "author_notes": "Episodio de dos: Lucía (principal) y Tao (segunda), ambas cortesas entre ellas; con el jugador, Lucía en español de vos y Tao con keigo. に関して: «respecto de», más formal y más de papeles que について (u70); に関する + sustantivo (ビザに関する質問). ということだ: conclusión que reformula (つまり〜ということだ) y también «según lo que se informa»; contraste con とのことです (u71) y そうだ (u54). ば〜ほど: el mismo verbo dos veces (読めば読むほど); con adjetivos い (早ければ早いほど); con な: なら〜ほど (reconocer). のに de finalidad: para qué sirve o cuánto cuesta algo (しんせいするのに三か月かかる), nuevo uso distinto de のに «aunque» (u59) y de ために (u56). Trámite: plazo especial de hasta dos meses después del vencimiento si se pidió a tiempo; no dar más detalles legales. 許可証 / 不許可; 可能 / 不可能: prefijo 不 que vuelve en u91. 窓口 (ventanilla) / 窓際 (junto a la ventana). しんせい, ていしゅつ, しんさ en kana. Biblia: la dirección de la primera página del cuaderno del turno (u24, u46, u61) era también la del registro de la familia de Hana; Tao tiene permiso para trabajar unas horas por semana como estudiante."
+  },
+  {
+   "id": "u76",
+   "n": 76,
+   "level": "N3",
+   "title": "Ola de calor",
+   "theme": "Culpas y gracias: 〜せいで, 〜おかげで, 〜がち, 〜気味",
+   "character": "c:mio",
+   "intro": "Fines de julio, la noticia de la semana es la ola de calor: a medianoche todavía hace treinta grados y la tele repite alertas. Sobre el mostrador, una bolsa de hielo derritiéndose y la carpeta de Mio, húmeda en las puntas.",
+   "kanji": [
+    "熱",
+    "陽",
+    "疲",
+    "労",
+    "苦",
+    "息",
+    "吸",
+    "眠",
+    "居",
+    "怒"
+   ],
+   "grammar": [
+    {
+     "id": "g:sei-de",
+     "title": "〜せいで／〜せいか — por culpa de; tal vez por…",
+     "pattern": "[forma simple; sust の; adj な な] せいで"
+    },
+    {
+     "id": "g:okage-de",
+     "title": "〜おかげで — gracias a",
+     "pattern": "[forma simple; sust の; adj な な] おかげで"
+    },
+    {
+     "id": "g:gachi",
+     "title": "〜がち — tender a… (algo que no conviene)",
+     "pattern": "[raíz del verbo／sust] がち"
+    },
+    {
+     "id": "g:gimi",
+     "title": "〜気味 — medio…, con algo de…",
+     "pattern": "[raíz del verbo／sust] ぎみ"
+    }
+   ],
+   "words": [
+    "熱中",
+    "熱心",
+    "太陽",
+    "陽気",
+    "疲れ",
+    "疲労",
+    "苦労",
+    "労働",
+    "苦しい",
+    "息",
+    "ため息",
+    "休息",
+    "呼吸",
+    "眠り",
+    "居眠り",
+    "居間",
+    "怒り",
+    "ねっちゅうしょう",
+    "夏バテ",
+    "ふらふら",
+    "だるい",
+    "ぐったり",
+    "むりやり",
+    "水分",
+    "日かげ",
+    "きおん",
+    "もうしょ",
+    "真夏日",
+    "れいぼう",
+    "せつでん",
+    "意地",
+    "子どもあつかい"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Mio repone hielo y se marea: está «medio con el calor encima» (夏バテ気味) y no comió nada «por culpa del calor» (暑さのせいで). Le decís que se vaya a su casa y que vos terminás el turno sin ella. Ella se enoja de verdad por primera vez: no es una nena, siempre «tiende a» hacer todo sola porque nadie más lo va a hacer (一人でやりがち), y en su casa no hay aire acondicionado: su mamá la espera. Se va igual, con la mandíbula apretada. Al cerrar la puerta dice que gracias a vos (あなたのおかげで) se va a dormir, pero no suena a gracias.",
+    "hook": "Mio se fue enojada y mañana no le toca. ¿Va a volver el lunes, o mandar un mensaje diciendo que renuncia?"
+   },
+   "author_notes": "Mio habla casual en el enojo (se le cae el です) y el jugador sigue en casual amable; la discusión es adulta: nadie grita, nadie tiene toda la razón. せいで: causa negativa con culpa (雨のせいで); せいか: «tal vez por» (暑さのせいか). おかげで: causa positiva; con ironía puede ser negativa, y Mio la usa así al final: señalarlo en la explicación. Contraste con ので／から (u25, u37), neutros. がち: tendencia a algo no deseado, con raíz de verbo o sustantivo (休みがち, 病気がち, 無理しがち); no para cosas buenas. 気味: un poco de un estado, casi siempre malo (かぜ気味, つかれ気味); no confundir con 気持ち. Noticias: alertas de golpe de calor; ねっちゅうしょう en kana; las cifras de temperatura con 〜ど (u25). 疲労 (ひろう) suena igual que ひろう (u48, levantar del suelo); 居間 (いま) igual que 今. Pares: 熱中 (ねっちゅう) / 熱心 (ねっしん). Biblia: la mamá de Mio está en recuperación, no puede cargar peso; viven cerca del local; el jugador está en la etapa de sobreproteger. Paga u71: al final Mio hizo sola la llamada al hospital y le salió bien; aun así, vos seguís cuidándola de más, y de eso se trata esta noche."
+  },
+  {
+   "id": "u77",
+   "n": 77,
+   "level": "N3",
+   "title": "La puerta de Sōta",
+   "theme": "Querer ayudar: 〜ばいい, por más que (いくら〜ても), 〜ような気がする, 〜ことはない",
+   "character": "c:ken",
+   "intro": "Principios de agosto, vacaciones de verano. Ken entra a la una de la mañana con una pila de hojas de la escuela en una bolsa de plástico y las rodillas rojas de andar en bicicleta.",
+   "kanji": [
+    "登",
+    "閉",
+    "戻",
+    "取",
+    "守",
+    "寄",
+    "背",
+    "追",
+    "鳴",
+    "押"
+   ],
+   "grammar": [
+    {
+     "id": "g:ba-ii",
+     "title": "〜ばいい／〜たらいい — ¿qué hago?; alcanza con…",
+     "pattern": "[verbo ば／たら] いい"
+    },
+    {
+     "id": "g:question-temo",
+     "title": "いくら／どんなに／何度〜ても — por más que…",
+     "pattern": "[interrogativo] [verbo て／adj くて] も"
+    },
+    {
+     "id": "g:you-na-ki-ga-suru",
+     "title": "〜ような気がする — me da la sensación de que…",
+     "pattern": "[forma simple] ような 気が する"
+    },
+    {
+     "id": "g:koto-wa-nai",
+     "title": "〜ことはない — no hace falta…",
+     "pattern": "[verbo dic.] ことは ない"
+    }
+   ],
+   "words": [
+    "登校",
+    "不登校",
+    "登場",
+    "閉じる",
+    "閉じこもる",
+    "戻す",
+    "取り戻す",
+    "取り出す",
+    "取り上げる",
+    "受け取る",
+    "見守る",
+    "寄る",
+    "寄り道",
+    "近寄る",
+    "背",
+    "追う",
+    "追いつく",
+    "鳴る",
+    "鳴らす",
+    "怒鳴る",
+    "押さえる",
+    "押し入れ",
+    "押しつける",
+    "チャイム",
+    "インターホン",
+    "プリント",
+    "気にする",
+    "気になる",
+    "親友",
+    "しつこい",
+    "よけい",
+    "おせっかい",
+    "ひとりぼっち"
+   ],
+   "episode": {
+    "arc": "Ken y Sōta",
+    "beat": "Sōta no va a la escuela desde junio. Ken le lleva las hojas todos los días, toca el timbre, y por más que toque (何度鳴らしても) nadie abre: «siento que me odia» (きらわれているような気がする). Pregunta qué tiene que hacer (どうすればいい). Le contás, sin sermón, que cuando Tao o Mio están mal no siempre quieren que alguien les arregle la vida; «no hace falta que hables» (むりに話すことはない), a veces alcanza con estar. Ken frunce la nariz, poco convencido.",
+    "hook": "Ken decide dejar las hojas en el buzón de Sōta sin tocar el timbre, con un dibujo de su gatito arriba. ¿Va a contestar Sōta de alguna manera?"
+   },
+   "author_notes": "Ken casual; el jugador, casual y sin dar lecciones. ばいい／たらいい: pedir o dar consejo concreto (どうすればいいの？; 電話すればいいよ); contraste con ほうがいい (u40), más insistente. Interrogativo + ても: «por más que» (いくら待っても, 何度言っても, どんなにがんばっても); construye sobre ても (u60) y たとえ〜ても (u72). ような気がする: impresión subjetiva y vaga; más suave que と思う (u37); con ような, no con よう de u58. ことはない: «no hace falta» (あやまることはない); distinto de ことがない (u32, nunca lo hice) y de ことがある (u63). No usar palabras clínicas ni culpar a nadie: Sōta está bien de salud, simplemente no puede ir; el episodio es sobre Ken. 鳴る (sonar) suena igual que なる (u39); 寄る igual que よる noche. Pares: 閉じる (cerrar ojos, libro) / しめる (u24, puerta); 取り戻す / 戻す; 追う / おいかける (u42). Biblia: Ken tiene a Mochi; Sōta tiene un gatito de Mochi (u64); la mamá de Ken trabaja hasta tarde."
+  },
+  {
+   "id": "u78",
+   "n": 78,
+   "level": "N3",
+   "title": "Turno de izakaya",
+   "theme": "Reproches de padre: 〜くせに, 〜てしかたがない, 〜ないと, 〜にしても",
+   "character": "c:tanaka",
+   "intro": "Agosto, semana de Obon, la ciudad medio vacía y todavía calor a la una. Tanaka-san no tomó el último tren: está en la barra de la ventana con una lata de café sin abrir y el celular boca arriba.",
+   "kanji": [
+    "酒",
+    "収",
+    "夫",
+    "婦",
+    "娘",
+    "遅",
+    "深",
+    "寝",
+    "末",
+    "余"
+   ],
+   "grammar": [
+    {
+     "id": "g:kuse-ni",
+     "title": "〜くせに — y encima…, siendo que… (reproche)",
+     "pattern": "[forma simple; sust の; adj な な] くせに"
+    },
+    {
+     "id": "g:te-shikata-ga-nai",
+     "title": "〜てしかたがない／〜てたまらない — no puedo dejar de (sentir)…",
+     "pattern": "[verbo て／adj くて] しかたが ない／たまらない"
+    },
+    {
+     "id": "g:nai-to",
+     "title": "〜ないと — tengo que… (casual, frase cortada)",
+     "pattern": "[verbo ない] と"
+    },
+    {
+     "id": "g:ni-shite-mo",
+     "title": "〜にしても／それにしても — aun así; aunque sea…",
+     "pattern": "[sust／forma simple] に しても"
+    }
+   ],
+   "words": [
+    "居酒屋",
+    "日本酒",
+    "酒屋",
+    "収入",
+    "吸収",
+    "工夫",
+    "夫婦",
+    "主婦",
+    "娘さん",
+    "遅番",
+    "早番",
+    "深夜",
+    "深さ",
+    "寝不足",
+    "寝顔",
+    "月末",
+    "年末",
+    "末っ子",
+    "余る",
+    "余分",
+    "やちん",
+    "かせぐ",
+    "おぼん",
+    "きせい",
+    "帰り道",
+    "一人前",
+    "夜更かし",
+    "口出し",
+    "言い返す",
+    "すなお",
+    "子ばなれ",
+    "たまる"
+   ],
+   "episode": {
+    "arc": "Tanaka y Mika",
+    "beat": "Mika consiguió trabajo en un izakaya cerca de la estación y sale a las doce; Tanaka la espera acá para volver juntos, aunque ella le dijo que no hace falta. «Le preocupa tanto que no puede evitarlo» (心配でしかたがない). Cuenta que discutieron: ella quiere pagar una parte del alquiler y él le dijo que «siendo estudiante» (学生のくせに) no tenía por qué; ahora se arrepiente de la frase. A las doce y diez Mika le manda un mensaje: «andate a dormir, papá». Él se levanta: 「帰らないと」. «Aun así» (それにしても), dice, no sabe dónde termina cuidar y empieza molestar.",
+    "hook": "Mika se va mañana a Osaka a pasar Obon con su mamá, sola, en el tren que ella misma pagó. ¿Le va a decir algo Tanaka antes de que salga?"
+   },
+   "author_notes": "Tanaka formal con el jugador; cita a Mika en casual. Mika no habla en escena (solo el mensaje, leído por Tanaka). くせに: reproche, «y encima», «siendo que»; muy fuerte: decirlo de otro sobre alguien presente es agresivo; Tanaka la usa y se arrepiente: que la explicación diga por qué duele. Contraste con のに (u59), que es queja sin insulto. てしかたがない／てたまらない: sentimiento que no se puede controlar, de primera persona (心配でしかたがない, 会いたくてたまらない). ないと: obligación cortada, casual (行かないと); equivale a ないといけない; contraste con なきゃ (u52) y なければならない (u31). にしても: concesión (それにしても, 学生にしても); distinto de にしては (u73). Pares: 遅番 / 早番 (turnos: lectura くん de 遅, おそ); 夫婦 se lee ふうふ (夫 ふう); 工夫 (くふう) también; 一人前 se lee いちにんまえ. Biblia: Tanaka dejó las horas extra de los viernes (u55); la mamá de Mika vive en Osaka; Tanaka y la ex esposa hablaron una vez, una hora (u55); el último tren de Tanaka sale a las 0:15."
+  },
+  {
+   "id": "u79",
+   "n": 79,
+   "level": "N3",
+   "title": "La postal de Inmigración",
+   "theme": "Resultados: 〜たところ, 〜たとたん, 〜に加えて, 〜こそ",
+   "character": "c:lucia",
+   "intro": "Fines de agosto, las cigarras ya cansadas. Lucía entra con una postal en la mano y la levanta como un boleto ganador; atrás, Mori con dos vasos de té frío del puesto.",
+   "kanji": [
+    "局",
+    "税",
+    "告",
+    "加",
+    "喜",
+    "幸",
+    "福",
+    "民",
+    "消",
+    "報"
+   ],
+   "grammar": [
+    {
+     "id": "g:ta-tokoro-result",
+     "title": "〜たところ — (lo hice) y resultó que… (nuevo uso de ところ)",
+     "pattern": "[verbo た] ところ、[resultado]"
+    },
+    {
+     "id": "g:totan",
+     "title": "〜たとたん — en el instante en que…",
+     "pattern": "[verbo た] とたん(に)"
+    },
+    {
+     "id": "g:ni-kuwaete",
+     "title": "〜に加えて — además de",
+     "pattern": "[sust] に くわえて"
+    },
+    {
+     "id": "g:koso",
+     "title": "〜こそ／〜からこそ — justamente…; precisamente porque…",
+     "pattern": "[sust] こそ／[forma simple] から こそ"
+    }
+   ],
+   "words": [
+    "薬局",
+    "局",
+    "税金",
+    "消費税",
+    "申告",
+    "確定申告",
+    "報告",
+    "広告",
+    "加える",
+    "加入",
+    "追加",
+    "喜び",
+    "幸い",
+    "不幸",
+    "幸福",
+    "国民",
+    "住民",
+    "市民",
+    "国民健康保険",
+    "消費",
+    "情報",
+    "予報",
+    "通知",
+    "開業",
+    "定住者",
+    "こじん",
+    "住民税",
+    "とどけで",
+    "手数料",
+    "一安心",
+    "さっそく",
+    "いよいよ"
+   ],
+   "episode": {
+    "arc": "Los papeles de Lucía",
+    "beat": "La postal llegó el 15 de agosto: «fue a la oficina y resultó que estaba aprobada» (行ってみたところ、許可されていました). Le dieron un año como residente de largo plazo. «En cuanto vio la tarjeta nueva, se puso a llorar» (カードを見たとたん). Pero ahora el puesto はな tiene que ser un negocio de verdad: además del seguro de salud nacional y la pensión (保険に加えて年金も), tiene que presentar el aviso de apertura en la oficina de impuestos y, en marzo, la declaración de ingresos. Mori le dice que gracias justamente a los papeles (書類こそ) el té de Hana va a poder quedarse.",
+    "hook": "Lucía tiene un año y un puesto que ahora paga impuestos. ¿Le alcanza lo que vende los fines de semana para quedarse, o el té va a volver a ser solo un recuerdo?"
+   },
+   "author_notes": "Lucía feliz y nerviosa, cortés con Mori y de vos con el jugador; Mori en keigo, emocionado sin decirlo. たところ «y resultó que»: el resultado de algo que se intentó, a menudo inesperado (聞いてみたところ、だめだった); nuevo uso de ところ (u61) y distinto de たところ «recién» (u61). たとたん: algo inmediato e inesperado justo después (ドアを開けたとたん); no para acciones planeadas por uno mismo en futuro. に加えて: «además de», más formal que だけでなく (u67). こそ: «justamente este» (今年こそ, こちらこそ ya conocido en u11) y からこそ: «precisamente porque». Trámites, sin cifras: aviso de apertura de negocio (開業 + とどけで en kana), declaración de impuestos en marzo (確定申告), seguro de salud nacional (国民健康保険) y pensión (年金, u74). 定住者: escribir así; en español «residente de largo plazo». 幸い (さいわい, por suerte) / 幸福 (こうふく) / しあわせ (u63): tres palabras de felicidad, registros distintos. Biblia: Mori firmó como garante (u75); el puesto abre los fines de semana frente a ヨルマート con la cortina はな; la receta de Hana (sin azúcar, sin hervir de más, esperar que se enfríe) es de u61."
+  },
+  {
+   "id": "u80",
+   "n": 80,
+   "level": "N3",
+   "title": "Un día de reexamen",
+   "theme": "Cosas a medio hacer: 〜かける, 〜ついでに, 〜っぱなし",
+   "character": "c:tencho",
+   "intro": "Principios de septiembre, el calor afloja de noche. En la trastienda, el escritorio de Mori está cubierto de planillas: horarios a medio llenar, pedidos, un informe de inventario. Huele a tierra mojada: alguien dejó una pala apoyada en la puerta del callejón.",
+   "kanji": [
+    "果",
+    "成",
+    "表",
+    "任",
+    "責",
+    "残",
+    "内",
+    "容",
+    "過",
+    "処"
+   ],
+   "grammar": [
+    {
+     "id": "g:kakeru",
+     "title": "〜かける／〜かけの — empezar a… y dejarlo a medias",
+     "pattern": "[raíz del verbo] かける／かけの [sust]"
+    },
+    {
+     "id": "g:tsuide-ni",
+     "title": "〜ついでに — de paso, aprovechando que…",
+     "pattern": "[verbo dic.／た; sust の] ついでに"
+    },
+    {
+     "id": "g:ppanashi",
+     "title": "〜っぱなし — dejar… (y no ocuparse más)",
+     "pattern": "[raíz del verbo] っぱなし"
+    }
+   ],
+   "words": [
+    "果たす",
+    "成果",
+    "作成",
+    "成人",
+    "表",
+    "シフト表",
+    "発表",
+    "代表",
+    "表情",
+    "表す",
+    "主任",
+    "責任者",
+    "責める",
+    "残り",
+    "内容",
+    "以内",
+    "内科",
+    "国内",
+    "過ごす",
+    "過ぎる",
+    "通過",
+    "処理",
+    "処分",
+    "ざいこ",
+    "さいけんさ",
+    "いカメラ",
+    "表示",
+    "過労",
+    "残高",
+    "発注",
+    "ぎっしり",
+    "くたくた",
+    "種まき",
+    "土手"
+   ],
+   "episode": {
+    "arc": "Lo que Mori no contó",
+    "beat": "Mori fue por fin al control: le encontraron algo en el estómago y tiene que hacerse una endoscopía el jueves, «seguramente no es nada». Te pide que ese día te ocupes de los papeles de la cadena: el horario de turnos que dejó a medio escribir (書きかけのシフト表), el pedido, el informe. Confiesa que los papeles los dejó tirados semanas (出しっぱなし). Y cuenta, como de pasada, que a la vuelta del hospital, «aprovechando» (ついでに), sembró semillas de colza en el terraplén del río.",
+    "hook": "El jueves tenés los papeles de Mori y además tu turno. ¿Vas a poder con todo sin pedirle nada a Mio?"
+   },
+   "author_notes": "Mori en keigo, quitándole peso al asunto; el jugador, con preocupación, en cortés. かける: empezar y dejar a medias (読みかけの本, 言いかけてやめる); también «a punto de» con verbos instantáneos (死にかける): mencionarlo, no practicarlo. Contraste con はじめる (u63). ついでに: aprovechar una acción para hacer otra (買い物のついでに; 病院に行ったついでに). っぱなし: dejar algo en un estado que debería cambiarse (電気をつけっぱなし, 出しっぱなし); con carga negativa; contraste con まま (u57), más neutro. La endoscopía: いカメラ (胃 no se enseña); さいけんさ en kana. Nada grave, pero no lo resolver todavía: el resultado llega en u89. 発注 (pedido a proveedor) / 注文 (u60, pedido en general). 表 (ひょう, planilla) / 表す (あらわす). 過ごす (すごす) / 過ぎる (すぎる; ver 〜すぎる de u39). 土手: el terraplén del río, frente al local (nombre fijo desde ahora). Biblia: Mori dijo en u61 que el camino olía a colza antes de ヨルマート; aquí empieza a pagarse ese hilo sin explicarlo; la floración será en u99."
+  },
+  {
+   "id": "u81",
+   "n": 81,
+   "level": "N3",
+   "title": "Noche de tifón",
+   "theme": "Hacer frente: 〜最中に, 〜につき, 〜(よ)うとする, 〜一方",
+   "character": "c:mio",
+   "intro": "Septiembre, noche de tifón: el viento sacude los vidrios y el agua corre por la vereda. En la puerta, un cartel escrito a mano por Mio; en la trastienda, una frazada y un termómetro.",
+   "kanji": [
+    "吹",
+    "危",
+    "最",
+    "流",
+    "落",
+    "破",
+    "飛",
+    "降",
+    "害",
+    "然"
+   ],
+   "grammar": [
+    {
+     "id": "g:saichuu",
+     "title": "〜最中(に) — justo en medio de…",
+     "pattern": "[verbo ている; sust の] さいちゅう(に)"
+    },
+    {
+     "id": "g:ni-tsuki",
+     "title": "〜につき — por motivo de (avisos y carteles)",
+     "pattern": "[sust] に つき"
+    },
+    {
+     "id": "g:you-to-suru",
+     "title": "〜(よ)うとする — intentar…; estar por…",
+     "pattern": "[volitiva] と する／と しない"
+    },
+    {
+     "id": "g:ippou",
+     "title": "〜一方(で)／〜一方だ — mientras que…; no para de…",
+     "pattern": "[forma simple] いっぽう(で)／[verbo dic.] いっぽうだ"
+    }
+   ],
+   "words": [
+    "吹く",
+    "危ない",
+    "最中",
+    "最高",
+    "最悪",
+    "最も",
+    "流れる",
+    "流す",
+    "流行",
+    "落とし物",
+    "破る",
+    "破れる",
+    "飛ばす",
+    "飛び出す",
+    "降ろす",
+    "以降",
+    "公害",
+    "ひがい",
+    "自然",
+    "当然",
+    "あらし",
+    "ていでん",
+    "雨もり",
+    "ずぶぬれ",
+    "びしょびしょ",
+    "運休",
+    "見合わせる",
+    "ぞくぞく",
+    "がたがた",
+    "窓ガラス",
+    "強風",
+    "大雨",
+    "一晩中"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Te agarró la fiebre del cambio de estación y apenas te podés tener en pie. Mio pega en la puerta 「台風につき、商品が少なくなっています」 y te manda a la trastienda. En medio de la tormenta (台風の最中に) llegan dos chicos empapados que perdieron el tren, el techo de la trastienda gotea y se corta la luz un minuto. Vos intentás levantarte (起きようとする) y ella te frena con una mirada. Mientras afuera todo vuela, adentro ella atiende como si nada (外はあらしの一方、店の中は静か). No te llama ni una vez.",
+    "hook": "A las cinco Mio te despierta con un té y el informe de la noche escrito en el dorso de un turno de hospital. ¿Le vas a dejar la caja la próxima vez sin que haga falta un tifón?"
+   },
+   "author_notes": "Primera delegación real. Mio habla cortés con los clientes (bien, ya sin 〜っす) y casual y seca con el jugador, que tiene fiebre; el jugador casi no habla. 最中に: justo en medio de algo en curso, con interrupción (会議の最中に電話が鳴った); más enfático que あいだに (u66) o ている時 (u40). につき: aviso formal de carteles (工事中につき, 台風につき); casi solo escrito: que aparezca en el cartel que el jugador lee (con narración antes, regla del brief). ようとする: intentar (起きようとした), o estar por (出かけようとしたとき); con negativo, no querer (食べようとしない); contraste con てみる (u43). 一方(で): contraste entre dos situaciones; 一方だ: tendencia que solo crece (雨は強くなる一方だ). Tifón y transporte: 運休 (servicio suspendido), 見合わせる; ていでん, あらし, ひがい en kana. 吹く (soplar) suena igual que ふく ropa (u04). 最も (もっとも) / 最高 / 最悪: lectura さい. Biblia: eco de la noche sola de Tao (u56): Mio tampoco llama; tifón de otoño como en la temporada 1 (u25). Paga u76: Mio volvió el lunes como si nada y nunca hablaron de aquella noche; esta es la primera vez que la dejás sola de verdad."
+  },
+  {
+   "id": "u82",
+   "n": 82,
+   "level": "N3",
+   "title": "Neutral no es frío",
+   "theme": "Entre dos lados: 〜というより, 〜ながら(も), 〜を通して",
+   "character": "c:yuki",
+   "intro": "Fines de septiembre, primer fresco de la noche. Yuki pide dos onigiri y no se come ninguno; tiene el celular sobre la barra, con la página de la universidad abierta, recargándola cada cinco minutos.",
+   "kanji": [
+    "論",
+    "結",
+    "議",
+    "頼",
+    "解",
+    "誤",
+    "反",
+    "対",
+    "側",
+    "両"
+   ],
+   "grammar": [
+    {
+     "id": "g:to-iu-yori",
+     "title": "〜というより — más que… (es)…",
+     "pattern": "[sust／forma simple] と いうより"
+    },
+    {
+     "id": "g:nagara-adversative",
+     "title": "〜ながら(も) — aunque… (nuevo uso de ながら)",
+     "pattern": "[raíz del verbo／adj い／sust] ながら(も)"
+    },
+    {
+     "id": "g:wo-tooshite",
+     "title": "〜を通して／〜を通じて — a través de",
+     "pattern": "[sust] を とおして／を つうじて"
+    }
+   ],
+   "words": [
+    "論文",
+    "議論",
+    "結論",
+    "結ぶ",
+    "頼る",
+    "信頼",
+    "頼もしい",
+    "解く",
+    "解ける",
+    "解決",
+    "理解",
+    "誤解",
+    "反対",
+    "対する",
+    "はんせい",
+    "はんのう",
+    "側",
+    "内側",
+    "外側",
+    "両側",
+    "両方",
+    "両手",
+    "院試",
+    "ひみつ",
+    "正反対",
+    "誤り",
+    "頼み",
+    "両立",
+    "そつろん",
+    "寄りそう",
+    "きょり",
+    "対面",
+    "対話"
+   ],
+   "episode": {
+    "arc": "Las palabras exactas",
+    "beat": "Le contó al médico lo que había suavizado, y en la cita siguiente tradujo palabra por palabra; el señor Ramos empezó la diálisis. Pero hoy su esposa le pidió, en el pasillo, que le dijera al marido algo que ella no se anima a decirle: Yuki se negó. Habló por video con Keiko: ser neutral «no es ser fría, es ser exacta» (冷たいというより、正確なんだ). Sabe que tiene razón y aun así (分かっていながら) le duele. A medianoche, a través de la página de la facultad (大学のサイトを通して), se publican los resultados del examen de posgrado: aprobó.",
+    "hook": "Yuki aprobó el examen y en abril empieza el posgrado. ¿Sobre qué va a escribir la tesis, si lo que más aprendió este año fue lo que no puede decir?"
+   },
+   "author_notes": "Yuki casual con el jugador; al recordar al médico y a Keiko, cita en japonés formal o en español (Keiko). というより: corrige la palabra elegida por otra más exacta (先生というより友だち); natural en conversación. ながら(も) adversativo: «aunque» con estados (知っていながら, 小さいながらも); nuevo uso de ながら (u46, simultaneidad): el sujeto suele ser el mismo y el verbo, de estado. を通して／を通じて: medio o intermediario (通訳を通して話す) y también duración (一年を通して). 院試 (いんし): abreviatura de examen de ingreso al posgrado. 頼る / 信頼 / 頼もしい: tres palabras de 頼. 解く / 解ける: par transitivo-intransitivo (u57). 誤解 / 理解 / 解決. 側 (がわ): lado; 両側, 内側, 外側. Biblia: el señor Ramos y su esposa no son del reparto y no hablan en japonés en escena; Keiko (u54) es intérprete en un hospital de Buenos Aires; diferencia horaria de 12 horas (medianoche acá, mediodía allá)."
+  },
+  {
+   "id": "u83",
+   "n": 83,
+   "level": "N3",
+   "title": "La señora de la municipalidad",
+   "theme": "Aceptar ayuda a su manera: 〜おきに／〜ごとに, 〜てもかまわない, 〜も〜ば〜も",
+   "character": "c:sato",
+   "intro": "Octubre, noche fresca y clara. Satō-san llega con el bastón (por fin) y un folleto del distrito sobre ayuda a domicilio, doblado en cuatro; Mio está reponiendo los onigiri y escucha.",
+   "kanji": [
+    "介",
+    "護",
+    "認",
+    "訪",
+    "宅",
+    "助",
+    "段",
+    "差",
+    "由",
+    "程"
+   ],
+   "grammar": [
+    {
+     "id": "g:oki-ni",
+     "title": "〜おきに／〜ごとに — cada…",
+     "pattern": "[número + contador] おきに／[sust] ごとに"
+    },
+    {
+     "id": "g:temo-kamawanai",
+     "title": "〜てもかまわない — no hay problema si…",
+     "pattern": "[verbo て] も かまわない"
+    },
+    {
+     "id": "g:mo-ba-mo",
+     "title": "〜も〜ば〜も — tanto… como…",
+     "pattern": "[A] も [verbo ば／adj ければ] [B] も"
+    }
+   ],
+   "words": [
+    "介護",
+    "介護保険",
+    "保護",
+    "認める",
+    "認定",
+    "訪問",
+    "訪れる",
+    "自宅",
+    "住宅",
+    "帰宅",
+    "宅配",
+    "助ける",
+    "助かる",
+    "手助け",
+    "手段",
+    "段差",
+    "差",
+    "不自由",
+    "程度",
+    "日程",
+    "過程",
+    "ヘルパー",
+    "ケアマネージャー",
+    "しえん",
+    "ちいき",
+    "暗証番号",
+    "顔認証",
+    "手すり",
+    "がんこ",
+    "気を使う",
+    "一段と",
+    "しぶしぶ"
+   ],
+   "episode": {
+    "arc": "Satō-san, por su cuenta",
+    "beat": "En septiembre Satō-san se sentó en la escalera de su casa porque no podía subir, y fue Ken, con su llave, quien la encontró. Mañana viene una señora del distrito a evaluar si le corresponde ayuda. Satō-san dice que no necesita nada: «hay días buenos y días malos» (いい日もあれば、つらい日もある). Mio, que conoce todos esos trámites por su mamá, le explica en voz baja qué preguntan, qué conviene contestar con sinceridad, que una ayudante podría venir «cada tres días» (三日おきに) y que «no pasa nada si dice que no» a lo que no quiera (ことわってもかまわない). Satō-san la mira por primera vez como a una persona y no como a «la chica nueva».",
+    "hook": "Satō-san acepta la evaluación, pero solo si Mio está ahí cuando le hagan las preguntas. ¿Mio va a poder decir que sí, con todo lo que ya carga?"
+   },
+   "author_notes": "Episodio de dos: Satō-san (principal) y Mio (segunda). Mio le habla a Satō-san en cortés (aprendió desde u65) y Satō-san la trata con un tono de abuela, cálido; el jugador escucha casi todo. おきに: con números, «saltando» (一日おきに = día por medio; 三日おきに = cada tres días); ごとに: «cada» unidad (一時間ごとに, 駅ごとに); diferencia sutil: con días, 一日おき = cada dos días, 一日ごと = todos los días: explicarlo con un calendario. てもかまわない: permiso o indiferencia, algo más formal que てもいい (u26); negativo: なくてもかまわない. も〜ば〜も: «tanto… como», para sumar dos hechos, a menudo opuestos. Tema: ayuda pública para mayores, sin tecnicismos: la evaluación de la municipalidad (認定), la ayudante a domicilio (ヘルパー), la persona que organiza la ayuda (ケアマネージャー); しえん y ちいき en kana. 不自由 (dificultad física) / 自由 (u59). 段差 (escalón, desnivel): la palabra exacta de la caída de u70. Biblia: Ken tiene la llave de la casa de Satō-san desde u57; ella quiere seguir viniendo de noche al local; Mio tiene experiencia por la recuperación de su mamá (u71)."
+  },
+  {
+   "id": "u84",
+   "n": 84,
+   "level": "N3",
+   "title": "La queja",
+   "theme": "Responder bien a un reclamo: 〜につれて, 〜にちがいない, 〜わけがない, 〜ほど／〜くらい",
+   "character": "c:tao",
+   "intro": "Octubre, semana de aumentos: la cadena cambió más de cuatrocientos precios de golpe y hay etiquetas nuevas en todas las góndolas. Sobre el mostrador, un rollo de etiquetas y la libreta de Tao abierta en una página titulada «苦情».",
+   "kanji": [
+    "適",
+    "商",
+    "増",
+    "実",
+    "突",
+    "迎",
+    "平",
+    "等",
+    "否",
+    "機"
+   ],
+   "grammar": [
+    {
+     "id": "g:ni-tsurete",
+     "title": "〜につれて／〜にしたがって — a medida que…",
+     "pattern": "[verbo dic.; sust] に つれて"
+    },
+    {
+     "id": "g:ni-chigainai",
+     "title": "〜にちがいない — seguro que… (convicción)",
+     "pattern": "[forma simple; sust／adj な sin だ] に ちがいない"
+    },
+    {
+     "id": "g:wake-ga-nai",
+     "title": "〜わけがない — es imposible que…",
+     "pattern": "[forma simple; sust の／な; adj な な] わけが ない"
+    },
+    {
+     "id": "g:hodo-degree",
+     "title": "〜ほど／〜くらい — tanto que… (grado; nuevo uso)",
+     "pattern": "[verbo dic.／ない; adj] ほど／くらい"
+    }
+   ],
+   "words": [
+    "適切",
+    "最適",
+    "商品",
+    "商売",
+    "商業",
+    "増す",
+    "増加",
+    "増税",
+    "実際",
+    "現実",
+    "実習",
+    "事実",
+    "実力",
+    "実感",
+    "突然",
+    "突き当たり",
+    "出迎え",
+    "送迎",
+    "平日",
+    "平気",
+    "不平",
+    "平等",
+    "等しい",
+    "一等",
+    "否定",
+    "機会",
+    "機能",
+    "危機",
+    "苦情",
+    "たいおう",
+    "しゃざい",
+    "おわび",
+    "いいわけ"
+   ],
+   "episode": {
+    "arc": "La escuela de hotelería",
+    "beat": "Un cliente le gritó a Tao por los precios, como si ella los hubiera subido. Tao dice que «es imposible» que ella pueda trabajar en un hotel (わたしがホテルで働けるわけがない), y que la semana que viene empieza la práctica en un hotel de verdad. Mio se ofrece a hacer de huésped enojado para ensayar: es tan buena actuando que da miedo (こわいくらい). Tao va cambiando a medida que ensayan (れんしゅうするにつれて): baja la voz, pide disculpas sin humillarse, ofrece una solución. Mio le dice: «seguro que mañana te sale» (きっとうまくいくにちがいない).",
+    "hook": "Tao se va con la libreta llena de respuestas a quejas y una frase de Mio escrita en el margen. ¿Cómo le va a ir con el primer huésped de verdad?"
+   },
+   "author_notes": "Episodio de dos: Tao (principal) y Mio (segunda). Tao en keigo; Mio, cuando actúa de cliente, en casual áspero (el único lugar donde se permite), y como compañera, en cortés con chistes. Sin villanos: el cliente real se cuenta por narración y tenía un mal día. につれて／にしたがって: cambio proporcional (時間がたつにつれて); el segundo verbo también expresa cambio. にちがいない: convicción fuerte, más que だろう (u52) y はずだ (u60): はず es razonamiento, にちがいない es certeza personal. わけがない: imposibilidad desde la lógica, fuerte (そんなわけがない); contraste con はずがない (u60), casi igual pero わけがない es más emocional. ほど／くらい de grado: «tanto que» (なきたいほどつらい, こわいくらい上手); ぐらい de cantidad aproximada es u29 y ほど〜ない de comparación es u55. Reclamos: 苦情 (くじょう), たいおう, しゃざい y おわび en kana; nunca «la culpa es del cliente». 機会 (oportunidad) suena igual que 機械 (máquina, u45, en kana きかい); 機能 igual que きのう (ayer). 平気 (へいき) / 平日 (へいじつ) / 平等 (びょうどう): tres lecturas de 平. Biblia: la práctica de Tao es en un hotel del centro, en noviembre. Paga u73: la evaluación de julio salió bien, pero Tao dice que fue suerte."
+  },
+  {
+   "id": "u85",
+   "n": 85,
+   "level": "N3",
+   "title": "La mamá de Ken",
+   "theme": "Darse cuenta tarde: 〜てはじめて, 〜きり, 〜て以来",
+   "character": "c:ken",
+   "intro": "Principios de noviembre, el viernes del festival de la escuela. Ken llega a las once con la cara pintada a medias y un póster enrollado; atrás entra una mujer cansada, con uniforme de trabajo, que no conocés.",
+   "kanji": [
+    "直",
+    "化",
+    "変",
+    "抱",
+    "悲",
+    "恥",
+    "想",
+    "念",
+    "夢",
+    "絵"
+   ],
+   "grammar": [
+    {
+     "id": "g:te-hajimete",
+     "title": "〜てはじめて — recién cuando…",
+     "pattern": "[verbo て] はじめて"
+    },
+    {
+     "id": "g:kiri",
+     "title": "〜きり — solo (二人きり); desde que… y nada más",
+     "pattern": "[número de personas] きり／[verbo た] きり"
+    },
+    {
+     "id": "g:te-irai",
+     "title": "〜て以来 — desde que…",
+     "pattern": "[verbo て] いらい"
+    }
+   ],
+   "words": [
+    "直前",
+    "直後",
+    "ちょくせつ",
+    "変化",
+    "消化",
+    "強化",
+    "変える",
+    "変更",
+    "抱える",
+    "悲しみ",
+    "悲鳴",
+    "恥",
+    "恥をかく",
+    "感想",
+    "理想",
+    "そうぞう",
+    "念のため",
+    "信念",
+    "夢中",
+    "悪夢",
+    "絵",
+    "絵本",
+    "ぶんかさい",
+    "思春期",
+    "はんこうき",
+    "てれくさい",
+    "母親",
+    "父親",
+    "親子",
+    "けしょう",
+    "ありのまま",
+    "心残り"
+   ],
+   "episode": {
+    "arc": "Ken y Sōta",
+    "beat": "Sōta vino al festival una hora, solo a ver el aula donde estaba el dibujo del gatito que Ken le había dejado en el buzón; no habló con nadie y se fue. Ken no lo siguió: eso también aprendió. La mujer es su mamá, que salió temprano del trabajo para verlo. Se sientan en la barra de la ventana y, mientras comen, hablan de la noche de la tormenta: «desde aquella vez» (あの日以来) no habían hablado de verdad. La mamá dice que recién cuando Mochi desapareció «se dio cuenta» (いなくなってはじめて) de lo sola que dejaba a Ken. Por primera vez en mucho tiempo, están «los dos solos» (二人きり) y no se pelean.",
+    "hook": "La mamá le pregunta a Ken quién es ese Sōta del que habla tanto, y Ken no sabe qué contestar sin contar lo que Sōta no quiere que se sepa. ¿Qué es contar y qué es traicionar?"
+   },
+   "author_notes": "Ken casual con su mamá y con el jugador; la mamá no está en el reparto: habla por narración o citada por Ken; el jugador le habla a ella en cortés. てはじめて: recién después de una experiencia se entiende algo (病気になってはじめて健康の大切さがわかる); contraste con はじめて adverbio (u37). きり: «solo» con cantidades de personas (二人きり) y «desde que… y nunca más» (行ったきり帰ってこない); casual: っきり. て以来: desde un hecho hasta ahora, con algo que sigue (日本に来て以来); más formal y más largo que てから (u28). Reconciliación adulta: nadie pide perdón con frases hechas; se dice lo que se siente con pocas palabras. 思春期 se lee ししゅんき; はんこうき en kana. 変える (cambiar algo) suena igual que かえる (u17, volver): par explícito; 変わる (u56) es el intransitivo. 恥 (はじ) / 恥ずかしい (はずかしい, en kana desde u49). Biblia: en u52 Ken le contestó mal a su mamá y salió en plena tormenta a buscar a Mochi; la reconciliación no se había mostrado (hilo abierto de la temporada 2). La mamá trabaja hasta tarde (u01–u39)."
+  },
+  {
+   "id": "u86",
+   "n": 86,
+   "level": "N3",
+   "title": "No puedo con todo",
+   "theme": "Decir que no: 〜きる／〜きれない, 〜もの／〜もん, 〜ばいいのに, 〜において",
+   "character": "c:mio",
+   "intro": "Noviembre, semana de elecciones: en la vereda, los carteles con las caras de los candidatos; en la tele, el conteo de votos. Junto a la caja, una pila de folletos de tortas de Navidad y una planilla con los nombres del personal y una cuota al lado de cada uno.",
+   "kanji": [
+    "選",
+    "政",
+    "投",
+    "権",
+    "利",
+    "負",
+    "勝",
+    "約",
+    "束",
+    "他"
+   ],
+   "grammar": [
+    {
+     "id": "g:kiru",
+     "title": "〜きる／〜きれない — hasta el final; no dar abasto",
+     "pattern": "[raíz del verbo] きる／きれない"
+    },
+    {
+     "id": "g:mon",
+     "title": "〜もの／〜もん — es que… (excusa, casual)",
+     "pattern": "[forma simple] もの／もん (だって … もん)"
+    },
+    {
+     "id": "g:ba-ii-noni",
+     "title": "〜ばいいのに／〜たらいいのに — deberías…; ojalá…",
+     "pattern": "[verbo ば／たら] いいのに"
+    },
+    {
+     "id": "g:ni-oite",
+     "title": "〜において／〜における — en (formal: noticias, documentos)",
+     "pattern": "[sust] に おいて／に おける [sust]"
+    }
+   ],
+   "words": [
+    "選手",
+    "当選",
+    "政治",
+    "政治家",
+    "行政",
+    "投げる",
+    "投げ出す",
+    "権利",
+    "人権",
+    "利用",
+    "有利",
+    "不利",
+    "負ける",
+    "勝負",
+    "勝つ",
+    "勝手",
+    "約",
+    "花束",
+    "束",
+    "他人",
+    "その他",
+    "他人事",
+    "限界",
+    "せんきょ",
+    "とうひょう",
+    "ふたん",
+    "ノルマ",
+    "あまえる",
+    "議員",
+    "引き受ける",
+    "弱音",
+    "抱え込む"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "La cadena le pide a cada empleado que venda cinco tortas de Navidad; Mio dijo que sí a todo: la cuota, un turno extra, acompañar a Satō-san, los trámites de su mamá y una entrevista de trabajo que no se animó a cancelar. Esta noche la carpeta se le cae y los papeles se desparraman por el piso. «No llego», dice (やりきれない), y después, casi riéndose: «es que nadie más lo va a hacer» (だって、ほかにだれもいないんだもん). Vos estás por agarrar la mitad de su lista. No lo hacés: la ayudás a elegir qué dejar. La entrevista sigue; la cuota, no.",
+    "hook": "Mio guarda en la carpeta una tarjeta de la trabajadora social del hospital que nunca llamó. ¿La va a llamar ella, o vas a tener que contenerte otra vez para no llamarla vos?"
+   },
+   "author_notes": "Mio pasa del cortés al casual cuando se quiebra; el jugador, casual y calmo; la escena es íntima: no hay clientes. きる: hasta el final (読みきる, 使いきる) y きれない: no dar abasto o no poder terminar (食べきれない; やりきれない también es «insoportable»). Contraste con 〜おわる (u63), que solo marca el final. もの／もん: excusa o justificación, muy casual y algo infantil (だって、ねむいんだもん); Mio la usa y se avergüenza un poco: buen momento para explicar el matiz. Distinto de ものだ (u74). ばいいのに／たらいいのに: consejo o deseo para otro, a veces queja (ことわればいいのに); contraste con ばよかった (u49, arrepentimiento propio). において: «en» formal de noticias y documentos (選挙において); con lugares, no con personas; においても, における + sustantivo. Elecciones: せんきょ y とうひょう en kana; no nombrar partidos ni posturas. ノルマ: palabra de oficina, en katakana. 弱音 (よわね, quejarse de que no se puede) y あまえる (apoyarse en otro): las dos palabras que Mio no sabe usar. Biblia: es la etapa del medio: el jugador aprende a no resolverle la vida; Mio estudió informática (se dice en u98, no acá)."
+  },
+  {
+   "id": "u87",
+   "n": 87,
+   "level": "N3",
+   "title": "Las estampillas viejas",
+   "theme": "Juzgar y aceptar: 〜わりに, 〜直す, 〜といえば, 〜うえに",
+   "character": "c:tanaka",
+   "intro": "Noviembre, el domingo de las elecciones, ya de madrugada. Tanaka-san llega con un sobre en la mano y dos estampillas viejas, un poco amarillentas, sobre el mostrador.",
+   "kanji": [
+    "便",
+    "賛",
+    "違",
+    "越",
+    "昨",
+    "緒",
+    "暮",
+    "庭",
+    "妻",
+    "探"
+   ],
+   "grammar": [
+    {
+     "id": "g:wari-ni",
+     "title": "〜わりに — para ser… (más o menos de lo esperado)",
+     "pattern": "[forma simple; sust の; adj な な] わりに"
+    },
+    {
+     "id": "g:naosu",
+     "title": "〜直す — volver a hacer (mejor)",
+     "pattern": "[raíz del verbo] なおす"
+    },
+    {
+     "id": "g:to-ieba",
+     "title": "〜といえば／〜というと — hablando de…",
+     "pattern": "[sust] と いえば"
+    },
+    {
+     "id": "g:ue-ni",
+     "title": "〜うえ(に) — y encima, además",
+     "pattern": "[forma simple; sust の; adj な な] うえ(に)"
+    }
+   ],
+   "words": [
+    "不便",
+    "便",
+    "宅配便",
+    "便せん",
+    "賛成",
+    "違反",
+    "間違う",
+    "越える",
+    "乗り越える",
+    "引っ越し",
+    "昨年",
+    "昨夜",
+    "内緒",
+    "暮らす",
+    "暮らし",
+    "家庭",
+    "庭",
+    "元妻",
+    "夫妻",
+    "探し物",
+    "部屋探し",
+    "足す",
+    "シェアハウス",
+    "同居",
+    "別居",
+    "思い違い",
+    "親ばか",
+    "頭ごなし",
+    "あて先",
+    "返送",
+    "言い出す",
+    "ゆずる"
+   ],
+   "episode": {
+    "arc": "Tanaka y Mika",
+    "beat": "Mika votó por primera vez y después le anunció que en abril se muda a una casa compartida cerca de la facultad, con amigas, pagada con su sueldo del izakaya. Tanaka primero dijo que no; hoy dice que «para ser tan joven» lo pensó muy bien (若いわりに), y que encima ya consiguió el lugar (そのうえ). Hablando de cartas (手紙といえば): Mika encontró en su billetera las dos estampillas que él compró el día antes de ir a Osaka; ahora valen menos que el franqueo de hoy y hay que sumarles una más. Mika usó una para escribirle a su mamá: la escribió dos veces (書き直した) antes de mandarla.",
+    "hook": "Queda una estampilla vieja en la billetera de Tanaka-san. ¿A quién le va a escribir él?"
+   },
+   "author_notes": "Tanaka formal con el jugador; Mika solo citada. Episodio de aceptar: Tanaka no está contento y lo dice, pero dice que sí. わりに: más o menos de lo esperable para algo (値段のわりにおいしい); contraste con にしては (u73): わりに admite adjetivos y es más neutro, にしては juzga contra una categoría. 直す: rehacer para corregir (書き直す, 考え直す, 見直す); 直す solo (arreglar) es u45. といえば／というと: retomar un tema que se acaba de nombrar para asociar otro (手紙といえば). うえ(に): suma de cosas del mismo signo (安いうえにおいしい); en registro escrito, そのうえ (u95). Estampillas: las tarifas de correo subieron hace poco; con una estampilla vieja hay que agregar la diferencia (足す, u87); no dar precios exactos. Votar: Mika cumplió 18 en marzo, vota por primera vez; Lucía no puede votar (extranjera): una línea de narración basta. 家庭 (かてい, hogar) suena igual que 過程 (u83). 元妻 (もとつま): así se llama, sin carga. Biblia: las dos estampillas de u38 («por si no se anima a tocar el timbre») y la cajita chica de u23; la mamá de Mika vive en Osaka. Paga u78: en Obon Tanaka la acompañó a la estación sin decir nada y Mika le mandó una foto desde Osaka."
+  },
+  {
+   "id": "u88",
+   "n": 88,
+   "level": "N3",
+   "title": "Cierra la verdulería",
+   "theme": "Lo que se termina: 〜たびに, 〜かわりに, 〜ずに",
+   "character": "c:sato",
+   "intro": "Diciembre, la primera helada. La noticia de la semana no está en la tele sino en el pizarrón de la calle comercial: la verdulería cierra el 28 después de sesenta años. Satō-san trae un ramito de hojas de otoño secas y un repasador bordado envuelto en papel.",
+   "kanji": [
+    "続",
+    "景",
+    "亡",
+    "葉",
+    "経",
+    "済",
+    "皆",
+    "忘",
+    "連",
+    "偶"
+   ],
+   "grammar": [
+    {
+     "id": "g:tabi-ni",
+     "title": "〜たびに — cada vez que…",
+     "pattern": "[verbo dic.; sust の] たびに"
+    },
+    {
+     "id": "g:kawari-ni",
+     "title": "〜かわりに — en vez de; a cambio de",
+     "pattern": "[verbo dic.; sust の] かわりに"
+    },
+    {
+     "id": "g:zu-ni",
+     "title": "〜ず(に) — sin… (escrito o formal)",
+     "pattern": "[verbo ない sin ない] ず(に) (する → せずに)"
+    }
+   ],
+   "words": [
+    "続き",
+    "景気",
+    "不景気",
+    "風景",
+    "夜景",
+    "亡くなる",
+    "亡くす",
+    "葉",
+    "落ち葉",
+    "経済",
+    "返済",
+    "済む",
+    "経由",
+    "皆",
+    "皆様",
+    "忘年会",
+    "偶然",
+    "閉店",
+    "八百屋",
+    "店主",
+    "白菜",
+    "あとつぎ",
+    "おしい",
+    "長年",
+    "常連",
+    "連続",
+    "連れる",
+    "しみじみ",
+    "思い出話",
+    "世代",
+    "店じまい",
+    "デイサービス"
+   ],
+   "episode": {
+    "arc": "Satō-san, por su cuenta",
+    "beat": "El verdulero tiene ochenta y un años y no tiene quién siga el negocio. «Cada vez que iba» (行くたびに), cuenta Satō-san, le regalaba una mandarina o le cobraba de menos; cerrará «sin decir nada a nadie» (だれにも言わずに) si ella no le lleva el regalo. Desde la semana pasada va a un centro de día los jueves: «en vez de quedarse en casa» (家にいるかわりに) canta karaoke con otras viejitas, aunque jura que va solo por la verdulera del centro, que es su amiga. La ayudante viene los lunes para el baño y las compras pesadas; el resto lo hace ella.",
+    "hook": "Satō-san le pide al jugador que la acompañe el 28 a la verdulería a la hora de cerrar, porque sola no se anima. ¿Qué se le dice a alguien que cierra la persiana por última vez?"
+   },
+   "author_notes": "Satō-san cortés y conversadora; nostálgica sin quejarse. たびに: cada vez que, con algo que se repite y un resultado que se repite (会うたびに), más enfático que ときはいつも. かわりに: «en lugar de» (verbo dic. o の) y «a cambio de» (手伝うかわりに教えて); la palabra かわりに se enseñó como adverbio en u48: ahora como patrón con verbo y sustantivo. ず(に): forma escrita o formal de ないで (u61): 言わずに, 食べずに; する → せずに, 来る → こずに; aparece en ずに済む (u70). Noticia de barrio: 閉店, 店じまい, あとつぎ (en kana, 継 no se enseña), 不景気. 八百屋 se lee やおや (lectura especial). 葉 (は) suena igual que 歯 (u96). 済む (terminar, resolverse) suena igual que 住む (u27, en kana すむ). Centro de día: デイサービス. 常連 (cliente habitual) es la palabra de todo el local: que alguien la use con orgullo. Biblia: el verdulero es el que pidió una segunda taza en otoño y ayudó a Lucía con el permiso (u61, u64); Satō-san tiene el gatito blanco; Haruto escribe desde México. Paga u83: Mio estuvo en la evaluación y Satō-san ahora la saluda como a una nieta."
+  },
+  {
+   "id": "u89",
+   "n": 89,
+   "level": "N3",
+   "title": "La decisión de diciembre",
+   "theme": "Casi y no: 〜ところだった, 〜そうにない, 〜つもり (creía que)",
+   "character": "c:tencho",
+   "intro": "Mediados de diciembre, noche seca y fría. Mori entra con guantes de jardín y barro en las rodillas: viene del terraplén, donde arrancó yuyos alrededor de unas plantitas que nadie más mira. Sobre el mostrador, el sobre de la cadena, ahora con una respuesta adentro.",
+   "kanji": [
+    "完",
+    "全",
+    "役",
+    "構",
+    "相",
+    "談",
+    "草",
+    "雑",
+    "置",
+    "次"
+   ],
+   "grammar": [
+    {
+     "id": "g:tokoro-datta",
+     "title": "〜ところだった — casi… (y no pasó; nuevo uso de ところ)",
+     "pattern": "[verbo dic.] ところだった"
+    },
+    {
+     "id": "g:sou-ni-nai",
+     "title": "〜そうにない／〜そうもない — no parece que vaya a…",
+     "pattern": "[raíz del verbo] そうに ない／そうも ない"
+    },
+    {
+     "id": "g:tsumori-de",
+     "title": "〜たつもり／〜つもりで — creía que…; como si… (nuevo uso de つもり)",
+     "pattern": "[verbo た] つもり／[sust の] つもりで"
+    }
+   ],
+   "words": [
+    "完全",
+    "完成",
+    "全体",
+    "全国",
+    "全く",
+    "役",
+    "役に立つ",
+    "役目",
+    "役員",
+    "構う",
+    "結構",
+    "首相",
+    "相当",
+    "相互",
+    "面談",
+    "草",
+    "雑草",
+    "雑",
+    "物置",
+    "置き場",
+    "目次",
+    "次回",
+    "つぎつぎ",
+    "決断",
+    "ポリープ",
+    "しどう",
+    "後任",
+    "草花",
+    "草むしり",
+    "全力",
+    "なごり",
+    "しだいに"
+   ],
+   "episode": {
+    "arc": "Lo que Mori no contó",
+    "beat": "El resultado de la endoscopía: un pólipo pequeño, ya sacado; tiene que hacerse controles una vez por año. «Casi me olvido de ir a buscar el resultado» (忘れるところだった), confiesa. «Yo creía que seguía siendo joven» (まだわかいつもりだった). Decidió aceptar el puesto de formador en el centro de capacitación desde abril, dos días por semana, y dejar el local; la cadena manda un encargado nuevo. Las plantas del terraplén, dice, «no parece que lleguen» al hanami (花見に間に合いそうにない), pero hay que cuidarlas igual.",
+    "hook": "Mori deja el local en abril y nunca dijo por qué pidió trabajar justamente acá. ¿Lo va a contar antes de irse?"
+   },
+   "author_notes": "Mori en keigo tranquilo; el jugador, con tristeza y cortesía, sin dramatizar. ところだった: algo que casi pasa y no pasó, por suerte (おくれるところだった); contraste con そうになる (u70), que describe el «casi» físico o involuntario, y con ところ (u61). そうにない／そうもない: predicción negativa a partir de lo que se ve (雨はやみそうにない); negativo de そう (u42), no そうじゃない. つもり nuevos usos: たつもり «creía haber hecho» (かぎをしめたつもりだった) y つもりで «como si, haciéndose a la idea» (わかいつもりで); つもり de intención es u38. Salud: ポリープ, controles anuales; nada grave: el tono es de alivio, no de miedo. Pares: 完全 / 完成 (completo / terminado de hacer); 役 (やく, papel) suena igual que 約 (u86) y que やく asar (u47); 目次 / 次回 (じ). 雑草 (yuyos) / 草花 (plantas con flor): Mori cuida unas y arranca los otros. Biblia: Mori cumple 65; el encargado nuevo llega en abril; el jugador sigue a cargo de la noche; la colza del terraplén se sembró en septiembre (u80) y florece en u99."
+  },
+  {
+   "id": "u90",
+   "n": 90,
+   "level": "N3",
+   "title": "Fin de año",
+   "theme": "Firmeza amable: ご遠慮ください, 〜てはいられない, 〜に向かって／〜に向けて",
+   "character": "c:mio",
+   "intro": "31 de diciembre, poco antes de medianoche. Desde el templo llegan las campanadas de fin de año; el local está lleno de gente que vuelve del santuario. Junto a la caja hay una caja de amuletos de papel y un cartel nuevo que dice «店内での飲酒はごえんりょください».",
+   "kanji": [
+    "警",
+    "備",
+    "官",
+    "除",
+    "交",
+    "刻",
+    "打",
+    "逃",
+    "恐",
+    "怖"
+   ],
+   "grammar": [
+    {
+     "id": "g:goenryo",
+     "title": "ご遠慮ください／ご遠慮いただけますか — pedirle al cliente que no…",
+     "pattern": "[sust] は ごえんりょ ください"
+    },
+    {
+     "id": "g:te-wa-irarenai",
+     "title": "〜てはいられない — no me puedo quedar…",
+     "pattern": "[verbo て] は いられない"
+    },
+    {
+     "id": "g:ni-mukatte",
+     "title": "〜に向かって／〜に向けて — hacia; de cara a",
+     "pattern": "[sust] に むかって／に むけて"
+    }
+   ],
+   "words": [
+    "警備",
+    "警告",
+    "警官",
+    "警備員",
+    "備える",
+    "除く",
+    "除夜",
+    "交通",
+    "交差点",
+    "時刻",
+    "深刻",
+    "打つ",
+    "打ち合わせ",
+    "逃す",
+    "見逃す",
+    "恐怖",
+    "恐ろしい",
+    "怖がる",
+    "よっぱらい",
+    "年越し",
+    "大みそか",
+    "めいわく",
+    "からむ",
+    "交流",
+    "打ち明ける",
+    "はらはら",
+    "通報",
+    "年明け",
+    "初もうで",
+    "おみくじ",
+    "恐らく",
+    "時刻表"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Un hombre borracho se sienta en la barra de la ventana con una botella abierta y empieza a molestar a una chica. Vos estás contando la caja y Mio se adelanta: le habla de frente, mirándolo, con keigo firme: 「お客様、店内での飲酒はごえんりょいただけますか」. El hombre levanta la voz, ella no. Vos «no podés quedarte mirando» (見てはいられない) y das un paso; ella, sin darse vuelta, levanta la mano. El hombre se va hacia la estación (駅に向かって). Recién entonces a Mio le tiemblan las manos.",
+    "hook": "En el año nuevo, Mio dice que en febrero tiene la entrevista de la empresa y que su mamá vuelve a la peluquería en abril. ¿Qué va a pasar con la noche si ella se va?"
+   },
+   "author_notes": "Mio en keigo firme con el cliente y casual con el jugador después; el borracho no es del reparto: una o dos líneas cortas, sin insultos, y narración. ご遠慮ください／ご遠慮いただけますか: forma estándar de prohibir con respeto en carteles y en voz (おたばこはご遠慮ください); más suave que てはいけません (u26), mucho más que な (u62). てはいられない: no poder seguir en un estado por la urgencia (のんびりしてはいられない, 見てはいられない). に向かって: dirección física o hacia una persona (駅に向かって歩く; 客に向かって); に向けて: hacia una meta o fecha (新年に向けて, 試験に向けて). Fin de año: 年越し, 大みそか, 除夜 (campanadas), 初もうで, おみくじ. 深刻 (grave) suena igual que 申告 (u79). 警官 / 警備員 / 通報: si hace falta, Mio sabe a quién llamar, pero no hace falta. Biblia: el puesto de policía está cruzando el semáforo (temporada 1); la etapa final empieza acá: el jugador ya no interviene. Mori pasa el año nuevo con su gatito. Paga u86: Mio llamó a la trabajadora social del hospital y le consiguieron ayuda con el traslado de su mamá a la rehabilitación."
+  },
+  {
+   "id": "u91",
+   "n": 91,
+   "level": "N3",
+   "title": "La tesis",
+   "theme": "Hablar de un trabajo de investigación: 〜を中心に, 〜をもとに, prefijos 不・無・非・未, sufijos 〜的・〜性・〜化",
+   "character": "c:yuki",
+   "intro": "Enero, una semana después de las fiestas, frío seco. Yuki entra con la tesis encuadernada bajo el brazo y una caja de alfajores, esta vez sana; atrás, a paso lento, un hombre y una mujer que hablan en español.",
+   "kanji": [
+    "位",
+    "単",
+    "性",
+    "調",
+    "関",
+    "参",
+    "無",
+    "識",
+    "精",
+    "神"
+   ],
+   "grammar": [
+    {
+     "id": "g:wo-chuushin-ni",
+     "title": "〜を中心に — con… como centro",
+     "pattern": "[sust] を 中心に／を 中心と して"
+    },
+    {
+     "id": "g:wo-motoni",
+     "title": "〜をもとに — a partir de, basándose en",
+     "pattern": "[sust] を もとに"
+    },
+    {
+     "id": "g:prefix-negative",
+     "title": "Prefijos 不・無・非・未 — negar una palabra",
+     "pattern": "不〜／無〜／非〜／未〜 + sust"
+    },
+    {
+     "id": "g:suffix-teki",
+     "title": "Sufijos 〜的・〜性・〜化 — formar palabras",
+     "pattern": "[sust] てき(な)／せい／か"
+    }
+   ],
+   "words": [
+    "単位",
+    "単語",
+    "女性",
+    "男性",
+    "可能性",
+    "性別",
+    "強調",
+    "体調",
+    "関係",
+    "関心",
+    "関西",
+    "参考",
+    "持参",
+    "無関心",
+    "無責任",
+    "知識",
+    "意識",
+    "常識",
+    "精神",
+    "神様",
+    "神経",
+    "中立性",
+    "地位",
+    "ちょうさ",
+    "なっとく",
+    "進学",
+    "無言",
+    "関わる",
+    "単に",
+    "気配り",
+    "研究者",
+    "単なる"
+   ],
+   "episode": {
+    "arc": "Las palabras exactas",
+    "beat": "Entregó la tesis: trata de la neutralidad de los intérpretes médicos (中立性を中心に), escrita a partir de lo que vivió este año (自分のけいけんをもとに), sin nombres. Los que entran detrás son el señor Ramos y su esposa: él hace diálisis tres veces por semana y sigue trabajando de noche en la fábrica de bentos, con horario reducido. Le agradecen a Yuki en español, y ella les contesta en español, sin traducir nada: esta vez no hace falta. Cuando se van, Yuki te explica sus palabras favoritas de este año: 不安, 無関心, 非常口, 未定, y que 中立 no es lo mismo que 中立性.",
+    "hook": "En abril Yuki empieza el posgrado y Keiko viene a Tokio para un congreso. ¿Va a estar Yuki en la noche final, o de guardia otra vez?"
+   },
+   "author_notes": "Yuki casual con el jugador; los Ramos hablan en español en la narración (no tienen líneas en japonés); el jugador puede saludarlos en cortés. を中心に: centro de un tema o de un grupo (若者を中心に人気がある). をもとに: base de la que sale algo nuevo (実話をもとにした映画); contraste con によって (u69). Prefijos: 不 (不安, 不便, 不自由, 不可能, ya vistos esta temporada), 無 (無関心, 無責任, 無言; むり y むりょう siguen en kana como en N4: son las mismas palabras), 非 (非常口, 非常に), 未 (未定, 未満): que la explicación junte palabras ya aprendidas. Sufijos: 〜的 (的 no se enseña: reconocer en kana, てき); 〜性 (可能性, 中立性, 女性); 〜化 (変化, 強化, 消化). Esto es un punto de vocabulario: las oraciones usan palabras enseñadas, no inventadas. Pares: 関心 (interés) suena igual que 感心 (u72, admiración): par explícito; 単に / 単なる. Biblia: Yuki se recibe en marzo y empieza el posgrado en abril; Keiko es amiga y colega (u54); los Ramos fueron presentados en u72 y u82."
+  },
+  {
+   "id": "u92",
+   "n": 92,
+   "level": "N3",
+   "title": "Primera nevada",
+   "theme": "Entre amigos: 〜合う, なんか／なんて, 〜だって",
+   "character": "c:ken",
+   "intro": "Fines de enero, la noticia de la semana: la primera nevada del año. A las diez y media de la noche la vereda ya está blanca y entran dos chicos con gorro, sacudiéndose los copos en el felpudo.",
+   "kanji": [
+    "雪",
+    "晴",
+    "球",
+    "似",
+    "笑",
+    "猫",
+    "良",
+    "散",
+    "浮",
+    "戦"
+   ],
+   "grammar": [
+    {
+     "id": "g:au",
+     "title": "〜合う — hacerlo mutuamente, entre todos",
+     "pattern": "[raíz del verbo] あう"
+    },
+    {
+     "id": "g:nanka-nante",
+     "title": "なんか／なんて — (quitarle importancia; sorpresa o desprecio)",
+     "pattern": "[sust] なんか／[forma simple] なんて"
+    },
+    {
+     "id": "g:datte",
+     "title": "〜だって — hasta…, incluso (casual)",
+     "pattern": "[sust] だって"
+    }
+   ],
+   "words": [
+    "大雪",
+    "初雪",
+    "雪だるま",
+    "雪合戦",
+    "晴れる",
+    "すばらしい",
+    "見晴らし",
+    "気晴らし",
+    "野球",
+    "地球",
+    "電球",
+    "似顔絵",
+    "笑い",
+    "苦笑い",
+    "笑い声",
+    "猫背",
+    "野良猫",
+    "良い",
+    "良さ",
+    "なかよく",
+    "散らかる",
+    "散らかす",
+    "浮く",
+    "浮かぶ",
+    "作戦",
+    "戦う",
+    "ふわふわ",
+    "ぎゅっと",
+    "冷え込む",
+    "雪かき",
+    "そわそわ",
+    "待ち合わせ"
+   ],
+   "episode": {
+    "arc": "Ken y Sōta",
+    "beat": "Ken viene con Sōta. Es la primera vez en meses que Sōta sale de noche; se queda cerca de la puerta, callado, con la capucha puesta. Ken no le pregunta nada de la escuela. Compran dos cafés con leche, salen al estacionamiento y se tiran nieve el uno al otro (雪を投げ合う) hasta que se ríen. Al volver, Sōta dice bajito que la escuela «no importa» (学校なんか) y Ken contesta que «hasta él» faltó una vez por miedo (ぼくだって). En abril Sōta va a probar ir a una sala especial de la escuela, dos horas por día: lo decidió él.",
+    "hook": "Sōta se va con la capucha baja y un dibujo de Mochi en el bolsillo. ¿Va a cumplir lo de abril, ahora que nadie lo empuja?"
+   },
+   "author_notes": "Ken y Sōta hablan casual entre ellos; Sōta tiene muy pocas líneas, en boca de Ken o en narración (no está en el reparto). 合う: acción recíproca (話し合う, 助け合う, 投げ合う); con raíz del verbo. なんか／なんて: quitar importancia o mostrar sorpresa o desprecio (勉強なんかきらい; そんなことを言うなんて); muy oral; nunca con clientes. だって: «hasta, incluso» con sustantivo (先生だって間違える) y «es que» al comienzo de una frase (ya en u86 con もん): aquí el primer uso. Nieve: 初雪, 大雪, 雪合戦, 雪かき, 冷え込む. Pares: 笑い / 苦笑い (にがわらい); 浮く / 浮かぶ; 散らかる / 散らかす (intransitivo / transitivo, u57). 良い (よい) es la forma escrita de いい: Ken nunca la dice. Biblia: Sōta tiene un gatito de Mochi; Ken quiere ser médico de gatos; la decisión de Sōta es suya y no se presenta como «curación». Paga u85: Ken le dijo a su mamá solo que Sōta es su amigo y que está pasando un mal momento; nada más."
+  },
+  {
+   "id": "u93",
+   "n": 93,
+   "level": "N3",
+   "title": "El examen práctico",
+   "theme": "Explicar el porqué: 〜のは〜からだ, つまり／ようするに, 〜からには",
+   "character": "c:tao",
+   "intro": "Febrero, noche de viento helado. Es la noche semanal de Tao y mañana a las nueve tiene el examen práctico de recepción; sobre el mostrador, la libreta, una llave de hotel de cartón hecha por ella y una foto de sus padres en Hanói.",
+   "kanji": [
+    "渡",
+    "例",
+    "規",
+    "御",
+    "観",
+    "努",
+    "列",
+    "到",
+    "与",
+    "候"
+   ],
+   "grammar": [
+    {
+     "id": "g:no-wa-kara-da",
+     "title": "〜のは〜からだ — si…, es porque…",
+     "pattern": "[forma simple] のは、[razón] からだ"
+    },
+    {
+     "id": "g:tsumari",
+     "title": "つまり／ようするに／というのは — o sea; en resumen; es que",
+     "pattern": "つまり、[reformulación]"
+    },
+    {
+     "id": "g:kara-ni-wa",
+     "title": "〜からには — ya que… (entonces hay que)",
+     "pattern": "[forma simple] からには"
+    }
+   ],
+   "words": [
+    "手渡す",
+    "見渡す",
+    "例",
+    "例外",
+    "例文",
+    "正規",
+    "規定",
+    "御社",
+    "御中",
+    "観客",
+    "観察",
+    "観光客",
+    "努める",
+    "努力家",
+    "行列",
+    "列車",
+    "到着",
+    "与える",
+    "給与",
+    "天候",
+    "気候",
+    "じつぎ",
+    "ロールプレイ",
+    "チェックイン",
+    "しゅくはく",
+    "なりきる",
+    "えんぎ",
+    "見本",
+    "教え子",
+    "送り出す",
+    "背すじ",
+    "ほこり"
+   ],
+   "episode": {
+    "arc": "La escuela de hotelería",
+    "beat": "La práctica en el hotel salió bien (el huésped de noviembre se fue agradeciéndole), pero mañana es el examen y Tao vuelve a sentirse una impostora. Mio, que ya hace la caja sola, le hace de huésped: le cambia la reserva, se queja del clima, pide algo imposible, y Tao responde con calma. Le decís que «si se pone nerviosa es porque le importa» (きんちょうするのは、本気だからだ); Tao lo reformula en su libreta: 「つまり、にせものじゃない」. Al final dice que, «ya que eligió esto» (えらんだからには), va a ir hasta el final. Y nota algo: la mitad de lo que hace bien Mio se lo enseñó ella.",
+    "hook": "Tao se va a dormir a las cinco con la libreta cerrada. ¿Va a llamar mañana para contar el resultado, o va a aparecer el martes con la cara que pone cuando no quiere decir nada?"
+   },
+   "author_notes": "Tao keigo; Mio cortés con Tao y, haciendo de huésped, en keigo de cliente exigente (no grosero). のは〜からだ: dar la razón poniendo el hecho como tema (おくれたのは、雪のせいです), más enfático y explicativo que から (u25); también のは〜ためだ. つまり／ようするに／というのは: reformular, resumir y explicar; ようするに puede sonar cortante. からには: «ya que» con decisión u obligación que sigue (やるからには、最後まで); contraste con から y ので (u25, u37). Hotel: チェックイン, しゅくはく, 到着, じつぎ y えんぎ en kana; 御社 y 御中 son palabras de cartas y entrevistas: Tao las practica, el jugador nunca las usaría en la caja. 努める (esforzarse, つとめる) suena igual que つとめる (u28, trabajar en una empresa): par explícito. 例 (れい) suena igual que 礼 (u68). Biblia: Tao es vietnamita, sus padres le hicieron estudiar japonés desde los quince (u56); habla rápido cuando se pone nerviosa (u62); en la entrevista habló de Tanaka (u64)."
+  },
+  {
+   "id": "u94",
+   "n": 94,
+   "level": "N3",
+   "title": "La noche más larga",
+   "theme": "Aguantar sola: 〜だらけ, 〜から〜にかけて, かならずしも〜ない, 〜おそれがある",
+   "character": "c:mio",
+   "intro": "Febrero, la gran nevada que anunciaban toda la semana: «de la noche a la mañana» caerán veinte centímetros. Vos estás lejos, en la capacitación de encargados nocturnos de la cadena; Mio está sola detrás del mostrador, con botas de lluvia y la carpeta casi vacía bajo la caja.",
+   "kanji": [
+    "積",
+    "杯",
+    "路",
+    "速",
+    "具",
+    "抜",
+    "放",
+    "靴",
+    "困",
+    "難"
+   ],
+   "grammar": [
+    {
+     "id": "g:darake",
+     "title": "〜だらけ — lleno de… (algo que molesta)",
+     "pattern": "[sust] だらけ"
+    },
+    {
+     "id": "g:ni-kakete",
+     "title": "〜から〜にかけて — desde… hasta… (aproximado)",
+     "pattern": "[A] から [B] に かけて"
+    },
+    {
+     "id": "g:kanarazushimo",
+     "title": "かならずしも〜ない — no siempre, no necesariamente",
+     "pattern": "かならずしも [negativo]"
+    },
+    {
+     "id": "g:osore-ga-aru",
+     "title": "〜おそれがある — hay riesgo de que… (noticias, avisos)",
+     "pattern": "[verbo dic.; sust の] おそれが ある"
+    }
+   ],
+   "words": [
+    "積もる",
+    "見積もり",
+    "一杯",
+    "〜杯",
+    "精一杯",
+    "道路",
+    "通路",
+    "速い",
+    "速度",
+    "高速",
+    "速達",
+    "道具",
+    "雨具",
+    "抜く",
+    "抜ける",
+    "追い抜く",
+    "放送",
+    "手放す",
+    "放す",
+    "長靴",
+    "困難",
+    "帰宅困難者",
+    "除雪",
+    "こおる",
+    "せんろ",
+    "足止め",
+    "カイロ",
+    "乗り切る",
+    "雪道",
+    "こごえる",
+    "立ち寄る",
+    "しんしんと"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "La tele avisa que nevará de la noche a la mañana (夜から朝にかけて) y que los trenes pueden pararse (止まるおそれがある). Los trenes se paran; la gente que no puede volver a su casa llena la barra de la ventana. Tu tren de regreso queda varado en una estación y a las cuatro llegás caminando, con los zapatos llenos de nieve (雪だらけ). Por el vidrio de la entrada ves a Mio repartir té caliente, organizar turnos para cargar celulares, palear la vereda. No entrás enseguida: te quedás afuera, mirando, hasta que el último cliente se duerme. Ella te ve y te dice, seca: «para que el local funcione, no siempre hace falta que esté el encargado» (かならずしも店長がいる必要はない).",
+    "hook": "Mio te da un vaso de té y dice que antes de la primavera tiene que preguntarte algo que no le preguntó nunca. ¿Es la pregunta de la primera noche?"
+   },
+   "author_notes": "El turno difícil que Mio sostiene sola (pago del arco). Mio cortés y firme con los clientes varados; con el jugador, casual y cansada. El jugador no da órdenes: llega tarde a propósito de la historia. だらけ: lleno de algo malo o en desorden (雪だらけ, まちがいだらけ); distinto de でいっぱい (neutro). から〜にかけて: rango aproximado de tiempo o lugar (夜から朝にかけて; 関東から東北にかけて), típico del pronóstico; contraste con から〜まで (u19), que marca límites exactos. かならずしも〜ない: negación parcial, «no siempre», muchas veces junto a とは限らない (u69). おそれがある: riesgo, propio de noticias y avisos (大雪のおそれ); no en charla íntima. Nieve y transporte: 帰宅困難者 (la gente que no puede volver: palabra oficial), 足止め, 除雪, せんろ en kana. 速い (rápido) suena igual que はやい (u28, temprano). 手放す (soltar, dejar ir): la palabra de la temporada. Biblia: la noche de Tao (u56) y la del tifón (u81) son el antecedente; la capacitación la organizó la cadena, no Mori; el cuaderno del turno sigue lleno bajo el mostrador."
+  },
+  {
+   "id": "u95",
+   "n": 95,
+   "level": "N3",
+   "title": "La lata de los recibos",
+   "theme": "Contar y sumar: それに／そのうえ／しかも, ところが／それなのに／それでも, 〜向け／〜向き, 〜抜きで",
+   "character": "c:lucia",
+   "intro": "Principios de marzo, la ciruela del callejón en flor. Sobre la barra de la ventana, una lata de té llena de recibos, una calculadora y dos tazas: Lucía y Tanaka-san hacen cuentas a la una de la mañana.",
+   "kanji": [
+    "座",
+    "財",
+    "存",
+    "易",
+    "満",
+    "向",
+    "招",
+    "件",
+    "和",
+    "覚"
+   ],
+   "grammar": [
+    {
+     "id": "g:setsuzoku-addition",
+     "title": "Conectores para sumar: それに／そのうえ／しかも",
+     "pattern": "[oración]。それに／そのうえ／しかも、[oración]"
+    },
+    {
+     "id": "g:setsuzoku-contrast",
+     "title": "Conectores de contraste: ところが／それなのに／それでも",
+     "pattern": "[oración]。ところが／それなのに／それでも、[oración]"
+    },
+    {
+     "id": "g:muke-muki",
+     "title": "〜向け／〜向き — pensado para / que le va bien a",
+     "pattern": "[sust] むけ／むき"
+    },
+    {
+     "id": "g:nuki-de",
+     "title": "〜抜きで／〜抜きの — sin (dejando afuera)",
+     "pattern": "[sust] ぬきで／ぬきの [sust]"
+    }
+   ],
+   "words": [
+    "口座",
+    "座席",
+    "正座",
+    "財産",
+    "保存",
+    "存在",
+    "ご存じ",
+    "容易",
+    "易しい",
+    "不満",
+    "満足",
+    "未満",
+    "向く",
+    "向ける",
+    "向かう",
+    "方向",
+    "招待状",
+    "件",
+    "用件",
+    "事件",
+    "平和",
+    "和食",
+    "和室",
+    "和風",
+    "感覚",
+    "目覚まし",
+    "経費",
+    "売り上げ",
+    "ちょうぼ",
+    "赤字",
+    "黒字",
+    "居場所"
+   ],
+   "episode": {
+    "arc": "Los papeles de Lucía",
+    "beat": "La declaración de impuestos vence el 15 de marzo. Tanaka-san, que sabe de planillas, le ordena los recibos: el puesto tuvo pocas ganancias, pero dio. «Encima», dice Lucía, «la calle comercial quiere que siga» (しかも), y una agencia le pidió té «para turistas» (観光客向け). «Sin embargo» (ところが), si quiere quedarse, tiene que renovar la visa en verano y pensar en algo más que los fines de semana. «Aun así» (それでも), decide quedarse. Tanaka mira la receta de Hana pegada en la lata: «sin azúcar» (砂糖抜きで). Ella dice que acá, por primera vez, tiene un lugar.",
+    "hook": "Lucía firma la declaración y le pide a Mori que le escriba el cartel del segundo hanami. ¿Va a estar Mori en el local para verlo?"
+   },
+   "author_notes": "Episodio de dos: Lucía (principal) y Tanaka (segundo). Lucía cortés con Tanaka; Tanaka formal y práctico, contento de ser útil (le hace bien: Mika se muda en abril). Conectores: それに (además, oral), そのうえ (y encima, algo más formal), しかも (y además, con énfasis); ところが (pero, inesperado, sobre hechos pasados), それなのに (y sin embargo, con queja: cf. のに u59), それでも (aun así). Que cada uno abra una oración en las líneas de la noche. 向け: pensado para un público (子ども向けの本); 向き: apto para (初心者向き); no confundir con 向く (verbo, también de esta noche). 抜きで／抜きの: «sin» algo que normalmente va (わさび抜き, 朝ご飯抜き); la receta de Hana: 砂糖抜き. Impuestos sin cifras: 確定申告 (u79), 経費, 売り上げ, 赤字 / 黒字, ちょうぼ en kana. 易しい (fácil) suena igual que やさしい amable (u23); 容易 (ようい) igual que 用意 (u45). Biblia: la visa de residente de largo plazo es por un año desde agosto (u79); el puesto はな abre los fines de semana; Hana, la receta y la dirección son de las temporadas 1 y 2."
+  },
+  {
+   "id": "u96",
+   "n": 96,
+   "level": "N3",
+   "title": "Se llama León",
+   "theme": "Deseos y orgullo de abuela: 〜かしら, 〜といい, さすが",
+   "character": "c:sato",
+   "intro": "Marzo, una noche tibia de lluvia mansa. Satō-san llega con el bastón decorado con una cinta y el celular en alto: una videollamada desde México en la pantalla, con un nene de pelo negro que golpea la cámara.",
+   "kanji": [
+    "犯",
+    "罪",
+    "捕",
+    "殺",
+    "盗",
+    "歯",
+    "園",
+    "愛",
+    "命",
+    "王"
+   ],
+   "grammar": [
+    {
+     "id": "g:kashira",
+     "title": "〜かしら — me pregunto si… (habla de mujer mayor)",
+     "pattern": "[forma simple] かしら"
+    },
+    {
+     "id": "g:to-ii",
+     "title": "〜といい／〜といいね — ojalá…; qué bueno sería",
+     "pattern": "[verbo dic.／ない] と いい(ですね)"
+    },
+    {
+     "id": "g:sasuga",
+     "title": "さすが(に)／さすがの — como era de esperar de…; aun así",
+     "pattern": "さすが [sust]／さすがに [negativo]"
+    }
+   ],
+   "words": [
+    "犯人",
+    "犯罪",
+    "罪",
+    "捕まる",
+    "捕まえる",
+    "殺人",
+    "殺す",
+    "強盗",
+    "盗難",
+    "歯",
+    "歯医者",
+    "入れ歯",
+    "歯ブラシ",
+    "保育園",
+    "学園",
+    "愛情",
+    "愛する",
+    "愛",
+    "運命",
+    "生命",
+    "王様",
+    "女王",
+    "王子",
+    "けいじ",
+    "すいり",
+    "名付ける",
+    "ばあば",
+    "愛想",
+    "一目ぼれ",
+    "にっこり",
+    "かたこと",
+    "命がけ"
+   ],
+   "episode": {
+    "arc": "Satō-san, por su cuenta",
+    "beat": "El bisnieto tiene dieciséis meses, dice 「ばあば」 y por fin tiene nombre en la historia: se llama León, y en la familia le dicen Leo. Satō-san confiesa que nunca dijo su nombre en voz alta en el local porque le daba miedo pronunciarlo mal; Yuki le enseñó. «¿Se acordará de mí?» (覚えているかしら). Haruto y Sofía vienen en verano: «ojalá pueda llevarlo al río» (川につれて行けるといいね). Mira la pantalla y se ríe: el nene tira todo al piso. «Como era de esperar del hijo de Haruto» (さすがハルトの子). Después, más bajo, cuenta que la ayudante de los lunes ahora es su amiga, y que la deja hacer sola todo lo que puede.",
+    "hook": "Satō-san le muestra a León el local por la cámara y le dice: «acá llegó la carta de tu papá». ¿Qué le va a contar el día que lo traiga de verdad?"
+   },
+   "author_notes": "Satō-san cortés y tierna; en la videollamada dice dos o tres palabras en español que aprendió (narración). León no está en el reparto: se escribe レオン／レオ en katakana, como token sin marcar. かしら: «me pregunto si», habla de mujer mayor o muy formal; equivale a かな (u52); Satō-san la usa, el jugador no. といい／といいね: deseo para otro o para uno, más blando que ますように (u64) (はやくなおるといいですね); contraste con ばいい (u77, consejo) y ばいいのに (u86, queja). さすが: confirmación de lo esperable de alguien (さすが先生); さすがに + negativo: «aun así, ya no» (さすがにつかれた). Vocabulario de la semana: la tele de Satō-san (dramas policiales que mira cuando no duerme): 犯人, 犯罪, 捕まる, けいじ y すいり en kana; usarlo con humor, no con miedo. 歯 (は) suena igual que 葉 (u88). 王様: el nene es «el rey de la casa». Biblia: León nació en noviembre del año anterior en México (u44: parto previsto para noviembre); Haruto es cocinero y está casado con Sofía; Satō-san viajó en noviembre y volvió en marzo (u57, u63); tiene el gatito blanco. Paga u88: el 28 Satō-san fue a la verdulería con el jugador y no hizo falta decir nada: el verdulero le dio la última mandarina."
+  },
+  {
+   "id": "u97",
+   "n": 97,
+   "level": "N3",
+   "title": "Un martes",
+   "theme": "Soltar a una hija: 〜としても, 〜はもちろん, 〜ところへ",
+   "character": "c:tanaka",
+   "intro": "Marzo, un martes. Tanaka-san llega a las once y media de traje y sin corbata, con dos entradas de recital usadas en la mano y una postal ya escrita.",
+   "kanji": [
+    "曲",
+    "婚",
+    "彼",
+    "横",
+    "慣",
+    "偉",
+    "箱",
+    "争",
+    "頂",
+    "髪"
+   ],
+   "grammar": [
+    {
+     "id": "g:to-shite-mo",
+     "title": "〜としても — aun suponiendo que…",
+     "pattern": "[forma simple] と しても"
+    },
+    {
+     "id": "g:wa-mochiron",
+     "title": "〜はもちろん — … ni hablar, y también…",
+     "pattern": "[A] は もちろん、[B] も"
+    },
+    {
+     "id": "g:tokoro-e",
+     "title": "〜ところへ／〜ところに／〜ところを — justo cuando (llega alguien o algo)",
+     "pattern": "[verbo dic.／ている／た] ところへ"
+    }
+   ],
+   "words": [
+    "曲",
+    "名曲",
+    "作曲",
+    "婚約",
+    "新婚",
+    "さいこん",
+    "彼ら",
+    "横顔",
+    "横断歩道",
+    "横切る",
+    "見慣れる",
+    "偉そう",
+    "小箱",
+    "言い争う",
+    "争い",
+    "戦争",
+    "頂点",
+    "頂上",
+    "髪",
+    "前髪",
+    "白髪",
+    "公演",
+    "ライブ",
+    "ファン",
+    "心から",
+    "親ばなれ",
+    "大人げない",
+    "引き止める",
+    "割り切る",
+    "くよくよ",
+    "当時",
+    "あらためて"
+   ],
+   "episode": {
+    "arc": "Tanaka y Mika",
+    "beat": "La banda que a Mika le gustaba de chica volvió a tocar, un martes: esta vez Mika compró dos entradas de adulto y lo invitó a él; Tanaka pidió el día. Cantaron los dos. La postal es para la mamá de Mika, que se casa otra vez en mayo: «aunque me opusiera» (反対したとしても), dice, no cambiaría nada, y además no quiere oponerse. La escribió con la última estampilla vieja y una nueva al lado. Justo cuando está por irse (出ようとしているところへ), entra Mika a buscarlo: se muda el sábado y quería que él viera la caja con sus cosas. Tanaka le da la llave de la casa para que la guarde igual: «Mika, por supuesto, y el gatito también» (ミカはもちろん、ねこも) pueden volver cuando quieran.",
+    "hook": "Tanaka-san se va con Mika del brazo, por primera vez sin mirar la hora del último tren. ¿Va a estar en la noche de las llaves?"
+   },
+   "author_notes": "Tanaka formal con el jugador; Mika entra al final y puede tener, como mucho, una acción en narración (no está en el reparto). としても: concesión hipotética (たとえ〜としても también); contraste con ても (u60), que es más general, y con としたら (u69), que plantea un supuesto sin concesión. はもちろん: «A, ni hablar; también B»; más formal que だけでなく (u67). ところへ／ところに: justo en ese momento llega algo que interrumpe (出かけようとしているところへ電話が来た); ところを: con verbos de ver o ayudar (泣いているところを見られた); nuevo uso de ところ (u61, u79, u89). Pagos de la serie: el recital del martes (u14: aquella vez compró una entrada de niño), la cajita chica (u23), las estampillas (u38, u87). La ex esposa se casa otra vez: tratarlo con respeto, sin dolor exagerado ni broma. 髪 (かみ) suena igual que かみ papel (u36); 公演 igual que こうえん parque (u09). 白髪 se lee しらが (lectura especial). Biblia: Mika se muda a la casa compartida en abril (u87); el último tren sale a las 0:15; la hebilla roja (u03, u38)."
+  },
+  {
+   "id": "u98",
+   "n": 98,
+   "level": "N3",
+   "title": "La pregunta de Mio",
+   "theme": "Mostrar y esconder: 〜てみせる, 〜ふりをする, 〜かと思ったら",
+   "character": "c:mio",
+   "intro": "Fines de marzo, los cerezos de la calle a punto de abrir. A las cuatro de la mañana, con la caja ya contada, Mio pone sobre el mostrador su carpeta transparente: adentro hay solo un horario de turnos y una carta con el logo de una empresa.",
+   "kanji": [
+    "辞",
+    "因",
+    "美",
+    "欲",
+    "敗",
+    "供",
+    "掛",
+    "腹",
+    "忙",
+    "貧"
+   ],
+   "grammar": [
+    {
+     "id": "g:te-miseru",
+     "title": "〜てみせる — te voy a mostrar que… (decisión)",
+     "pattern": "[verbo て] みせる"
+    },
+    {
+     "id": "g:furi",
+     "title": "〜ふりをする — hacerse el que…",
+     "pattern": "[forma simple; sust の; adj な な] ふりを する"
+    },
+    {
+     "id": "g:ka-to-omottara",
+     "title": "〜かと思ったら — cuando pensaba que…, resulta que…",
+     "pattern": "[forma simple] かと 思ったら"
+    }
+   ],
+   "words": [
+    "辞退",
+    "原因",
+    "要因",
+    "美容師",
+    "美人",
+    "美術館",
+    "食欲",
+    "意欲",
+    "勝敗",
+    "お供",
+    "掛け持ち",
+    "掛け声",
+    "腹",
+    "腹が立つ",
+    "満腹",
+    "空腹",
+    "はらぺこ",
+    "忙しさ",
+    "多忙",
+    "貧しい",
+    "内定",
+    "さいよう",
+    "転職",
+    "見抜く",
+    "気づかう",
+    "おんがえし",
+    "給料日",
+    "母子家庭",
+    "こうかい",
+    "遠回り",
+    "とりえ",
+    "ぶきよう"
+   ],
+   "episode": {
+    "arc": "La carpeta de Mio",
+    "beat": "Le ofrecieron un puesto de programadora desde mayo, de día; su mamá vuelve a la peluquería en abril, medio día. Mio había estudiado informática y renunció a su primer trabajo cuando operaron a su mamá. Hace la pregunta de la primera noche: ¿por qué no le dijiste a Tao que se equivocó? Le contestás la verdad: hiciste como que no viste (見なかったふりをした), y durante meses hiciste demasiado por ella. Ella pensaba que no la creías capaz (できないと思われているかと思ったら), y resulta que tenías miedo de que se fuera. Mio dice que va a seguir una noche por semana, como Tao, y que la noche que vos le pidas, la va a sostener sola: 「やってみせます」.",
+    "hook": "Le pedís a Mio la noche del primer sábado de abril: Mori quiere mostrarles algo en el terraplén a la hora del amanecer. ¿Le vas a dar la llave?"
+   },
+   "author_notes": "Mio cortés con el jugador, ya sin 〜っす, con humor seco; el jugador habla más que nunca: es su confesión. Paga el gancho de u65. てみせる: (1) mostrar haciendo (やってみせる «hacer una demostración») y (2) decisión desafiante «te voy a demostrar que» (合格してみせる); contraste con てみる (u43). ふりをする: fingir (知らないふり, ねているふり); con sustantivo の (学生のふり) y adjetivo な (元気なふり). かと思ったら: lo que uno suponía y resultó otra cosa, o algo que pasa enseguida después de otra (来たかと思ったら帰った). Trabajo: 内定, さいよう en kana, 転職, 辞退 (lo que hizo hace un año: rechazar una oferta), 掛け持ち. Mio estudió en una escuela técnica de informática (dato fijo nuevo). 腹が立つ: enojarse por dentro; que Mio admita que la noche de u65 le dio bronca. Pares: 美人 / 美容師 (び); 空腹 / 満腹. Biblia: la mamá de Mio es peluquera (u71); el cuaderno del turno sigue lleno y no se empieza otro: Mio tiene su carpeta, ahora casi vacía."
+  },
+  {
+   "id": "u99",
+   "n": 99,
+   "level": "N3",
+   "title": "La llave de la noche",
+   "theme": "Dejar el lugar: 〜にかわって, 〜をこめて, 〜ことだ",
+   "character": "c:tencho",
+   "intro": "Primer sábado de abril, cinco de la mañana. Por primera vez en un año no estás detrás del mostrador: Mio tiene tu llave y la noche está a su cargo. En el terraplén del río, frente a ヨルマート, la colza que sembró Mori está en flor y Lucía sirve té de un termo.",
+   "kanji": [
+    "船",
+    "港",
+    "馬",
+    "泳",
+    "煙",
+    "石",
+    "途",
+    "絶",
+    "得",
+    "富"
+   ],
+   "grammar": [
+    {
+     "id": "g:ni-kawatte",
+     "title": "〜にかわって／〜にかわり — en lugar de (alguien)",
+     "pattern": "[persona] に かわって"
+    },
+    {
+     "id": "g:wo-komete",
+     "title": "〜をこめて — con (poniendo el sentimiento)",
+     "pattern": "[sust] を こめて"
+    },
+    {
+     "id": "g:koto-da",
+     "title": "〜ことだ — lo que hay que hacer es… (consejo)",
+     "pattern": "[verbo dic.／ない] ことだ"
+    }
+   ],
+   "words": [
+    "船便",
+    "船旅",
+    "港",
+    "港町",
+    "馬",
+    "馬車",
+    "水泳",
+    "泳ぎ",
+    "煙",
+    "煙い",
+    "石",
+    "小石",
+    "石段",
+    "途絶える",
+    "途切れる",
+    "絶える",
+    "得る",
+    "心得",
+    "富",
+    "夜明け",
+    "明け方",
+    "一面",
+    "さく",
+    "みとどける",
+    "うけつぐ",
+    "川原",
+    "旅立つ",
+    "生まれ育つ",
+    "ふるさと",
+    "おだやか",
+    "ゆったり",
+    "船出",
+    "煙突"
+   ],
+   "episode": {
+    "arc": "Lo que Mori no contó",
+    "beat": "Están todos: Lucía y su cortina はな, Satō-san con el bastón, Ken con Sōta, Tanaka con Mika, Yuki saliendo de la guardia, Tao recién llegada en bicicleta. Mori cuenta por fin por qué pidió trabajar acá: Hana se fue en barco desde el puerto, él perdió su dirección, pero ella sabía esta; si alguna vez escribía, alguien tenía que estar en esta dirección para recibir la carta. La carta nunca llegó; llegó Lucía, con la foto. En lugar de Hana (ハナさんにかわって), dice, el té volvió por otro camino. Desde el lunes enseña a encargados nuevos y les va a decir lo único que sabe: «lo que hay que hacer es dejar en manos de otros» (まかせることだ). Levantan los vasos de té, hechos «con todo el cariño» (心をこめて). Detrás, en el vidrio iluminado del local, Mio atiende al primer cliente del día y no mira hacia afuera.",
+    "hook": "Mori te pregunta qué vas a escribir esta noche, si el cuaderno del turno ya está lleno. Vos mirás el local, donde Mio cuenta la caja sin vos, y no escribís nada."
+   },
+   "author_notes": "Final de temporada con todos: cada habitual dice una línea, y Mori la última larga. Mori en keigo; Ken y Sōta casual; Tanaka y Satō-san cortés; Lucía, Yuki y Tao como siempre. Mika, Sōta y Mio (dentro del local) pueden aparecer en narración. にかわって／にかわり: «en lugar de» una persona (店長にかわって, 母にかわって); contraste con かわりに (u88), que es más general y admite verbos. をこめて: poner un sentimiento en algo (心をこめて, 感謝をこめて); こめる se enseñó en u71. ことだ: consejo general, «lo que hay que hacer es»; más de mayor a menor (毎日少しずつ続けることだ); contraste con ものだ (u74) y べきだ (u66). Paga el hilo más viejo: por qué Mori pidió trabajar en este lugar (temporada 1, u39) y la colza de u61. Hana se fue en barco: 船旅, 港; no dar fechas. Mori deja el local; el encargado nuevo llega el lunes; el jugador sigue con la noche. No se llena ningún cuaderno nuevo: el gancho final es no escribir. 得る (える, formal: «obtener») aparece en lo que Mori quiere enseñar: 心得 (las reglas de oro del oficio). Pares: 途絶える / 途切れる / 絶える; 煙 (けむり, humo del termo) / ゆげ (u61, vapor). 石 (いし) suena igual que 医師 (u73). Biblia: el árbol más grande del barrio está frente al local; el puesto はな abre su segundo hanami; en u64 Yuki te dijo que sonreís como Mori: una sola línea puede devolverlo, ahora mirando a Mio. Pagos de ganchos: Tao cuenta en una línea que aprobó el examen práctico (u93); Lucía colgó el cartel que le escribió Mori (u95); Tanaka vino (u97); Yuki sale de la guardia (u91)."
+  }
+ ]
+}

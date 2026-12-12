@@ -1,0 +1,291 @@
+[
+ {
+  "jp": "犯人",
+  "kana": "はんにん",
+  "es": [
+   "culpable (autor del delito)"
+  ],
+  "pos": "n",
+  "note": "El que cometió el crimen: 犯人を捕まえる."
+ },
+ {
+  "jp": "犯罪",
+  "kana": "はんざい",
+  "es": [
+   "delito"
+  ],
+  "pos": "n",
+  "note": "El hecho en sí (犯罪を犯す, 犯罪率). Más general que 事件."
+ },
+ {
+  "jp": "罪",
+  "kana": "つみ",
+  "es": [
+   "culpa (por un delito o una falta)",
+   "pecado"
+  ],
+  "pos": "n",
+  "note": "Falta legal o moral: 罪を犯す (cometer), 罪になる (ser delito). 犯罪 es el delito como hecho."
+ },
+ {
+  "jp": "捕まる",
+  "kana": "つかまる",
+  "es": [
+   "ser atrapado",
+   "agarrarse (a algo)"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: 犯人が捕まる. Par transitivo: 捕まえる. También 'agarrarse' del pasamanos."
+ },
+ {
+  "jp": "捕まえる",
+  "kana": "つかまえる",
+  "es": [
+   "atrapar (capturar)"
+  ],
+  "pos": "v1",
+  "note": "Transitivo: 虫を捕まえる. Par intransitivo: 捕まる."
+ },
+ {
+  "jp": "殺人",
+  "kana": "さつじん",
+  "es": [
+   "homicidio"
+  ],
+  "pos": "n",
+  "note": "Palabra de crónica policial: 殺人事件."
+ },
+ {
+  "jp": "殺す",
+  "kana": "ころす",
+  "es": [
+   "matar"
+  ],
+  "pos": "v5",
+  "note": "Verbo directo y fuerte; también 'contener' (息を殺す)."
+ },
+ {
+  "jp": "強盗",
+  "kana": "ごうとう",
+  "es": [
+   "asalto (robo con violencia)"
+  ],
+  "pos": "n",
+  "note": "Con amenaza o fuerza; distinto del hurto (泥棒)."
+ },
+ {
+  "jp": "盗難",
+  "kana": "とうなん",
+  "es": [
+   "robo (como daño sufrido)"
+  ],
+  "pos": "n",
+  "note": "Hurto visto desde la víctima: 盗難にあう, 自転車の盗難."
+ },
+ {
+  "jp": "歯",
+  "kana": "は",
+  "es": [
+   "diente"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 葉 (hoja, u88). Para el dolor: 歯が痛い."
+ },
+ {
+  "jp": "歯医者",
+  "kana": "はいしゃ",
+  "es": [
+   "dentista"
+  ],
+  "pos": "n",
+  "note": "El consultorio y el profesional; formal: 歯科医."
+ },
+ {
+  "jp": "入れ歯",
+  "kana": "いれば",
+  "es": [
+   "dentadura postiza"
+  ],
+  "pos": "n",
+  "note": "Prótesis dental removible."
+ },
+ {
+  "jp": "歯ブラシ",
+  "kana": "はブラシ",
+  "es": [
+   "cepillo de dientes"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "保育園",
+  "kana": "ほいくえん",
+  "es": [
+   "guardería (jardín de infantes para bebés y niños chicos)"
+  ],
+  "pos": "n",
+  "note": "Cuida niños mientras los padres trabajan; distinto del 幼稚園 (jardín educativo)."
+ },
+ {
+  "jp": "学園",
+  "kana": "がくえん",
+  "es": [
+   "colegio (campus de estudios)"
+  ],
+  "pos": "n",
+  "note": "Suele aparecer en nombres de escuelas privadas: 〜学園."
+ },
+ {
+  "jp": "愛情",
+  "kana": "あいじょう",
+  "es": [
+   "cariño (afecto hacia alguien)"
+  ],
+  "pos": "n",
+  "note": "Amor tierno, de familia o de pareja: 愛情をこめる."
+ },
+ {
+  "jp": "愛する",
+  "kana": "あいする",
+  "es": [
+   "amar (con fuerza)"
+  ],
+  "pos": "exp",
+  "note": "Se usa sobre todo como 愛している／愛された; el negativo es 愛さない (no 愛しない). Más intenso y escrito que 好き; en la charla casi no se dice."
+ },
+ {
+  "jp": "愛",
+  "kana": "あい",
+  "es": [
+   "amor (el sentimiento en general)"
+  ],
+  "pos": "n",
+  "note": "Concepto amplio; en la vida diaria casi no se dice a la persona."
+ },
+ {
+  "jp": "運命",
+  "kana": "うんめい",
+  "es": [
+   "destino (lo que tocó en suerte)"
+  ],
+  "pos": "n",
+  "note": "Fuerza que decide la vida: 運命の人."
+ },
+ {
+  "jp": "生命",
+  "kana": "せいめい",
+  "es": [
+   "vida (biológica)"
+  ],
+  "pos": "n",
+  "note": "La vida como ser vivo; más técnico que いのち."
+ },
+ {
+  "jp": "王様",
+  "kana": "おうさま",
+  "es": [
+   "rey"
+  ],
+  "pos": "n",
+  "note": "Trato cariñoso o de cuento; el nene es el 'rey de la casa'."
+ },
+ {
+  "jp": "女王",
+  "kana": "じょおう",
+  "es": [
+   "reina (que reina por sí misma)"
+  ],
+  "pos": "n",
+  "note": "Reina con poder propio; la esposa del rey es 王妃."
+ },
+ {
+  "jp": "王子",
+  "kana": "おうじ",
+  "es": [
+   "príncipe"
+  ],
+  "pos": "n",
+  "note": "Hijo del rey; la hija es 王女."
+ },
+ {
+  "jp": "けいじ",
+  "kana": "けいじ",
+  "es": [
+   "detective (policía de investigación)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 刑事; acá va en kana. Policía de civil que investiga."
+ },
+ {
+  "jp": "すいり",
+  "kana": "すいり",
+  "es": [
+   "deducción (razonamiento)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 推理; el género es 推理小説 (novela policial)."
+ },
+ {
+  "jp": "名付ける",
+  "kana": "なづける",
+  "es": [
+   "bautizar (poner nombre)"
+  ],
+  "pos": "v1",
+  "note": "Dar nombre a alguien o algo: 孫をレオと名付ける. Lectura なづける."
+ },
+ {
+  "jp": "ばあば",
+  "kana": "ばあば",
+  "es": [
+   "abuelita"
+  ],
+  "pos": "n",
+  "note": "Forma cariñosa que dicen los nietos chicos; en kana por ser habla infantil."
+ },
+ {
+  "jp": "愛想",
+  "kana": "あいそ",
+  "es": [
+   "simpatía (trato amable)"
+  ],
+  "pos": "n",
+  "note": "愛想がいい = ser amable y agradable con la gente. Ojo: no es 'cariño' (愛情)."
+ },
+ {
+  "jp": "一目ぼれ",
+  "kana": "ひとめぼれ",
+  "es": [
+   "amor a primera vista"
+  ],
+  "pos": "vs",
+  "note": "Escrito 一目惚れ; ひとめぼれする."
+ },
+ {
+  "jp": "にっこり",
+  "kana": "にっこり",
+  "es": [
+   "sonreír de modo cálido"
+  ],
+  "pos": "adv",
+  "note": "Sonrisa suave y amistosa: にっこり笑う."
+ },
+ {
+  "jp": "かたこと",
+  "kana": "かたこと",
+  "es": [
+   "hablar con dificultad (en una lengua)"
+  ],
+  "pos": "n",
+  "note": "Escrito 片言; habla de un nene o de quien aprende: 片言のスペイン語."
+ },
+ {
+  "jp": "命がけ",
+  "kana": "いのちがけ",
+  "es": [
+   "arriesgando la vida"
+  ],
+  "pos": "n",
+  "note": "Con total entrega: 命がけで守る. Se usa con で o の."
+ }
+]

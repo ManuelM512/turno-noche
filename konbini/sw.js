@@ -1,12 +1,12 @@
 // Turno Noche — offline support. Network first (so a new version is never hidden by an old cache),
 // falling back to the last copy seen when there is no connection. Same-origin GET requests only.
-const CACHE = 'turno-noche-v5';
+const CACHE = 'turno-noche-v6';
 
 // Art is fetched lazily by the game (a scene only when that customer walks in), so it is warmed here:
 // one request each, failures ignored (an illustration that does not exist yet is simply skipped).
 const ART = ['fachada-noche', 'fachada-madrugada', 'fachada-amanecer', 'mostrador', 'amanecer-ventana', 'sala-descanso',
-  'tanaka', 'yuki', 'sato', 'mori', 'ken', 'lucia', 'tao',
-  'avatar-tanaka', 'avatar-yuki', 'avatar-sato', 'avatar-mori', 'avatar-ken', 'avatar-lucia', 'avatar-tao'].map((n) => `./img/${n}.webp`);
+  'tanaka', 'yuki', 'sato', 'mori', 'ken', 'lucia', 'tao', 'mio',
+  'avatar-tanaka', 'avatar-yuki', 'avatar-sato', 'avatar-mori', 'avatar-ken', 'avatar-lucia', 'avatar-tao', 'avatar-mio'].map((n) => `./img/${n}.webp`);
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

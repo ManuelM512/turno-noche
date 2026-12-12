@@ -1,0 +1,287 @@
+[
+ {
+  "jp": "大雪",
+  "kana": "おおゆき",
+  "es": [
+   "gran nevada (nieve abundante)"
+  ],
+  "pos": "n",
+  "note": "También se lee たいせつ (el período del calendario)."
+ },
+ {
+  "jp": "初雪",
+  "kana": "はつゆき",
+  "es": [
+   "primera nevada (de la temporada)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "雪だるま",
+  "kana": "ゆきだるま",
+  "es": [
+   "muñeco de nieve"
+  ],
+  "pos": "n",
+  "note": "Se escribe también 雪達磨."
+ },
+ {
+  "jp": "雪合戦",
+  "kana": "ゆきがっせん",
+  "es": [
+   "guerra de bolas de nieve"
+  ],
+  "pos": "n",
+  "note": "Con rendaku: かっせん → がっせん."
+ },
+ {
+  "jp": "晴れる",
+  "kana": "はれる",
+  "es": [
+   "despejarse (el cielo)"
+  ],
+  "pos": "v1",
+  "note": "También «aclararse» un ánimo o una duda (気が晴れる)."
+ },
+ {
+  "jp": "すばらしい",
+  "kana": "すばらしい",
+  "es": [
+   "maravilloso (digno de admiración)"
+  ],
+  "pos": "adj-i",
+  "note": "Se escribe 素晴らしい. Más fuerte que いい."
+ },
+ {
+  "jp": "見晴らし",
+  "kana": "みはらし",
+  "es": [
+   "vista panorámica (lugar con buena vista)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 見晴らしがいい."
+ },
+ {
+  "jp": "気晴らし",
+  "kana": "きばらし",
+  "es": [
+   "distracción (algo para despejarse)"
+  ],
+  "pos": "n",
+  "note": "Algo que se hace para olvidarse de las preocupaciones."
+ },
+ {
+  "jp": "野球",
+  "kana": "やきゅう",
+  "es": [
+   "béisbol"
+  ],
+  "pos": "n",
+  "note": "Lectura especial: 野 + 球 = やきゅう (no のきゅう)."
+ },
+ {
+  "jp": "地球",
+  "kana": "ちきゅう",
+  "es": [
+   "la Tierra (el planeta)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "電球",
+  "kana": "でんきゅう",
+  "es": [
+   "lamparita (foco eléctrico)"
+  ],
+  "pos": "n",
+  "note": "En España y otros países: bombilla."
+ },
+ {
+  "jp": "似顔絵",
+  "kana": "にがおえ",
+  "es": [
+   "retrato dibujado (de la cara de alguien)"
+  ],
+  "pos": "n",
+  "note": "Dibujo de la cara de una persona, no una caricatura exagerada."
+ },
+ {
+  "jp": "笑い",
+  "kana": "わらい",
+  "es": [
+   "risa (el acto de reír)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 笑う."
+ },
+ {
+  "jp": "苦笑い",
+  "kana": "にがわらい",
+  "es": [
+   "sonrisa forzada (risa amarga)"
+  ],
+  "pos": "vs",
+  "note": "Reír sin ganas, por vergüenza o resignación. Par: 笑い."
+ },
+ {
+  "jp": "笑い声",
+  "kana": "わらいごえ",
+  "es": [
+   "risas (el sonido de reír)"
+  ],
+  "pos": "n",
+  "note": "Es la voz que se oye, no el gesto."
+ },
+ {
+  "jp": "猫背",
+  "kana": "ねこぜ",
+  "es": [
+   "espalda encorvada (postura jorobada)"
+  ],
+  "pos": "n",
+  "note": "Literalmente «espalda de gato»; lectura ぜ, no せ."
+ },
+ {
+  "jp": "野良猫",
+  "kana": "のらねこ",
+  "es": [
+   "gato callejero (sin dueño)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "良い",
+  "kana": "よい",
+  "es": [
+   "bueno (forma escrita de いい)"
+  ],
+  "pos": "adj-i",
+  "note": "La forma conjugable de いい; en lo oral se dice いい."
+ },
+ {
+  "jp": "良さ",
+  "kana": "よさ",
+  "es": [
+   "lo bueno (virtud de algo)"
+  ],
+  "pos": "n",
+  "note": "De 良い + さ: lo que hace buena a una cosa."
+ },
+ {
+  "jp": "なかよく",
+  "kana": "なかよく",
+  "es": [
+   "amistosamente (llevándose bien)"
+  ],
+  "pos": "adv",
+  "note": "Se escribe 仲良く. Ej.: 仲良くする."
+ },
+ {
+  "jp": "散らかる",
+  "kana": "ちらかる",
+  "es": [
+   "desordenarse (quedar tirado todo por todos lados)"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo; el transitivo es 散らかす."
+ },
+ {
+  "jp": "散らかす",
+  "kana": "ちらかす",
+  "es": [
+   "desparramar (dejar todo tirado)"
+  ],
+  "pos": "v5",
+  "note": "Transitivo; el intransitivo es 散らかる."
+ },
+ {
+  "jp": "浮く",
+  "kana": "うく",
+  "es": [
+   "flotar (estar sobre la superficie)"
+  ],
+  "pos": "v5",
+  "note": "Quedarse en la superficie; 浮かぶ es «aparecer flotando» o «venirse a la mente»."
+ },
+ {
+  "jp": "浮かぶ",
+  "kana": "うかぶ",
+  "es": [
+   "salir a flote (o venirse a la mente)"
+  ],
+  "pos": "v5",
+  "note": "También: アイデアが浮かぶ. Par: 浮く."
+ },
+ {
+  "jp": "作戦",
+  "kana": "さくせん",
+  "es": [
+   "estrategia (plan de acción)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 作戦を立てる."
+ },
+ {
+  "jp": "戦う",
+  "kana": "たたかう",
+  "es": [
+   "luchar (combatir)"
+  ],
+  "pos": "v5",
+  "note": "También se escribe 闘う."
+ },
+ {
+  "jp": "ふわふわ",
+  "kana": "ふわふわ",
+  "es": [
+   "mullido (suave y liviano)"
+  ],
+  "pos": "adv",
+  "note": "Onomatopeya; también flotar ligero. Con する o と."
+ },
+ {
+  "jp": "ぎゅっと",
+  "kana": "ぎゅっと",
+  "es": [
+   "con fuerza (apretando)"
+  ],
+  "pos": "adv",
+  "note": "Onomatopeya: abrazar, agarrar o cerrar algo con fuerza."
+ },
+ {
+  "jp": "冷え込む",
+  "kana": "ひえこむ",
+  "es": [
+   "bajar mucho la temperatura (hacer frío)"
+  ],
+  "pos": "v5",
+  "note": "Típico del pronóstico: 今夜は冷え込む."
+ },
+ {
+  "jp": "雪かき",
+  "kana": "ゆきかき",
+  "es": [
+   "palear nieve (quitar la nieve)"
+  ],
+  "pos": "vs",
+  "note": "Despejar la nieve con una pala."
+ },
+ {
+  "jp": "そわそわ",
+  "kana": "そわそわ",
+  "es": [
+   "inquieto (sin poder quedarse quieto)"
+  ],
+  "pos": "adv",
+  "note": "Onomatopeya, con する: estar nervioso o ansioso por algo."
+ },
+ {
+  "jp": "待ち合わせ",
+  "kana": "まちあわせ",
+  "es": [
+   "encuentro pactado (quedar en verse)"
+  ],
+  "pos": "vs",
+  "note": "Quedar para verse en un lugar y hora; no es una cita romántica (デート)."
+ }
+]

@@ -92,10 +92,10 @@ export function planTestOut(state, content, unitId, seed = 'testout') {
 export function passed(right, total) { return total > 0 && right / total >= PASS_RATE; }
 
 // ------------------------------------------------------------------ placement ladder
-/** Six bands of nights, from the first letters to the end of what is written. */
+/** Bands of nights, from the first letters to the end of what is written (about a dozen nights each from N4 on). */
 export function placementBands(content) {
   const last = lastPlayable(content);
-  const cuts = [[1, 3], [4, 10], [11, 20], [21, 30], [31, 40], [41, last]];
+  const cuts = [[1, 3], [4, 10], [11, 20], [21, 30], [31, 40], [41, 52], [53, 64], [65, 76], [77, 88], [89, 99]];
   return cuts.filter(([a]) => a <= last).map(([a, b]) => ({ from: a, to: Math.min(b, last) }));
 }
 

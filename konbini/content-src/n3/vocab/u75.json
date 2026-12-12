@@ -1,0 +1,320 @@
+[
+ {
+  "jp": "許可証",
+  "kana": "きょかしょう",
+  "es": [
+   "permiso (el documento que lo acredita)",
+   "autorización escrita"
+  ],
+  "pos": "n",
+  "note": "El papel o tarjeta que prueba el permiso; el permiso en sí es 許可."
+ },
+ {
+  "jp": "不許可",
+  "kana": "ふきょか",
+  "es": [
+   "denegación (permiso no concedido)",
+   "no autorizado"
+  ],
+  "pos": "n",
+  "note": "Resultado de una solicitud: «no se concedió». Opuesto de 許可."
+ },
+ {
+  "jp": "可能",
+  "kana": "かのう",
+  "es": [
+   "posible (factible)",
+   "viable"
+  ],
+  "pos": "adj-na",
+  "note": "Registro formal y de papeles: 可能です. Más rígido que できる."
+ },
+ {
+  "jp": "不可能",
+  "kana": "ふかのう",
+  "es": [
+   "imposible (no factible)"
+  ],
+  "pos": "adj-na",
+  "note": "Prefijo 不 «no»; vuelve en u91."
+ },
+ {
+  "jp": "種類",
+  "kana": "しゅるい",
+  "es": [
+   "tipo (clase, variedad)",
+   "clase"
+  ],
+  "pos": "n",
+  "note": "Cuenta variedades: 三種類. No confundir con 種 (たね, semilla)."
+ },
+ {
+  "jp": "種",
+  "kana": "たね",
+  "es": [
+   "semilla (de planta)",
+   "simiente"
+  ],
+  "pos": "n",
+  "note": "Solo, se lee たね; en compuestos es しゅ (種類). También «motivo» o «truco» (心配の種)."
+ },
+ {
+  "jp": "親類",
+  "kana": "しんるい",
+  "es": [
+   "pariente (familiar, aun lejano)",
+   "familiares"
+  ],
+  "pos": "n",
+  "note": "Casi igual que 親戚 (más usado al hablar); 親類 suena algo más escrito."
+ },
+ {
+  "jp": "分類",
+  "kana": "ぶんるい",
+  "es": [
+   "clasificar (ordenar por categorías)",
+   "clasificación"
+  ],
+  "pos": "vs",
+  "note": "Ordenar cosas en grupos según su clase: ごみを分類する."
+ },
+ {
+  "jp": "国際",
+  "kana": "こくさい",
+  "es": [
+   "internacional"
+  ],
+  "pos": "n",
+  "note": "Casi siempre en compuestos: 国際電話, 国際結婚."
+ },
+ {
+  "jp": "窓際",
+  "kana": "まどぎわ",
+  "es": [
+   "junto a la ventana",
+   "lado de la ventana"
+  ],
+  "pos": "n",
+  "note": "際 con rendaku (ぎわ): «borde». 窓際の席 = asiento junto a la ventana."
+ },
+ {
+  "jp": "窓口",
+  "kana": "まどぐち",
+  "es": [
+   "ventanilla (de atención al público)",
+   "mostrador de atención"
+  ],
+  "pos": "n",
+  "note": "Donde se atiende en oficinas y bancos. Rendaku: くち → ぐち."
+ },
+ {
+  "jp": "記入",
+  "kana": "きにゅう",
+  "es": [
+   "completar (rellenar un formulario)",
+   "anotar datos"
+  ],
+  "pos": "vs",
+  "note": "Escribir los datos en los casilleros de un papel: 名前を記入する."
+ },
+ {
+  "jp": "記事",
+  "kana": "きじ",
+  "es": [
+   "artículo (de diario o revista)",
+   "nota periodística"
+  ],
+  "pos": "n",
+  "note": "Una nota de prensa o de un sitio; no es «artículo» de gramática ni de tienda."
+ },
+ {
+  "jp": "記号",
+  "kana": "きごう",
+  "es": [
+   "símbolo (signo, marca)",
+   "signo"
+  ],
+  "pos": "n",
+  "note": "Marcas como ○, ×, ＠ o signos de puntuación."
+ },
+ {
+  "jp": "暗記",
+  "kana": "あんき",
+  "es": [
+   "aprender de memoria",
+   "memorizar"
+  ],
+  "pos": "vs",
+  "note": "Memorizar sin necesariamente entender; 丸暗記 = «a pura memoria»."
+ },
+ {
+  "jp": "原本",
+  "kana": "げんぽん",
+  "es": [
+   "original (el documento, no la copia)",
+   "documento original"
+  ],
+  "pos": "n",
+  "note": "Opuesto a コピー o 写し: 原本を持ってきてください."
+ },
+ {
+  "jp": "保証人",
+  "kana": "ほしょうにん",
+  "es": [
+   "garante (quien firma por otro)",
+   "fiador"
+  ],
+  "pos": "n",
+  "note": "Quien responde por la persona en un trámite o contrato; Mori firma como 保証人."
+ },
+ {
+  "jp": "判断",
+  "kana": "はんだん",
+  "es": [
+   "juzgar (decidir tras evaluar)",
+   "criterio"
+  ],
+  "pos": "vs",
+  "note": "Evaluar y concluir: 正しく判断する, 判断を誤る. Más racional que 決める."
+ },
+ {
+  "jp": "必死",
+  "kana": "ひっし",
+  "es": [
+   "desesperado (con todas las fuerzas)",
+   "a todo o nada"
+  ],
+  "pos": "adj-na",
+  "note": "必死に〜する: hacer algo como quien no puede fallar. No significa «morir»."
+ },
+ {
+  "jp": "しんせい",
+  "kana": "しんせい",
+  "es": [
+   "solicitar (pedir formalmente a la oficina)",
+   "solicitud"
+  ],
+  "pos": "vs",
+  "note": "Escrito 申請: ビザを申請する. Distinto de 申告 (declarar ante la autoridad)."
+ },
+ {
+  "jp": "ていしゅつ",
+  "kana": "ていしゅつ",
+  "es": [
+   "presentar (entregar un papel a la oficina)",
+   "entregar a quien corresponde"
+  ],
+  "pos": "vs",
+  "note": "Escrito 提出: entregar documentos, tareas o informes."
+ },
+ {
+  "jp": "際",
+  "kana": "さい",
+  "es": [
+   "ocasión (cuando llega el momento)",
+   "en caso de"
+  ],
+  "pos": "n",
+  "note": "Formal: 〜の際は, 〜する際に = «al momento de, cuando». Más de papeles que とき."
+ },
+ {
+  "jp": "証明写真",
+  "kana": "しょうめいしゃしん",
+  "es": [
+   "foto carnet (para documentos)",
+   "foto de documento"
+  ],
+  "pos": "n",
+  "note": "Foto de frente y fondo liso para trámites; el fotomatón es 証明写真機."
+ },
+ {
+  "jp": "しんさ",
+  "kana": "しんさ",
+  "es": [
+   "evaluar (examinar un pedido para decidir)",
+   "examen de un pedido"
+  ],
+  "pos": "vs",
+  "note": "Escrito 審査. La oficina examina la solicitud para decidir si la aprueba."
+ },
+ {
+  "jp": "必着",
+  "kana": "ひっちゃく",
+  "es": [
+   "debe llegar para (la fecha)",
+   "llegada obligatoria"
+  ],
+  "pos": "n",
+  "note": "Aviso de plazos: 10日必着 = tiene que haber llegado el 10, no basta con haberlo enviado ese día."
+ },
+ {
+  "jp": "ややこしい",
+  "kana": "ややこしい",
+  "es": [
+   "enredado (complicado y confuso)",
+   "embrollado"
+  ],
+  "pos": "adj-i",
+  "note": "Complicado por estar entreverado (trámites, relaciones), no por exigente."
+ },
+ {
+  "jp": "そろえる",
+  "kana": "そろえる",
+  "es": [
+   "reunir (juntar todo lo necesario)",
+   "completar un juego"
+  ],
+  "pos": "v1",
+  "note": "Transitivo; intransitivo: そろう. 書類をそろえる. También «alinear»."
+ },
+ {
+  "jp": "そろう",
+  "kana": "そろう",
+  "es": [
+   "estar completo (todo reunido)",
+   "estar todo junto"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo, par de そろえる: 書類がそろう, みんなそろう. Godan (そろわない)."
+ },
+ {
+  "jp": "不足",
+  "kana": "ふそく",
+  "es": [
+   "faltar (no alcanzar)",
+   "escasez"
+  ],
+  "pos": "vs",
+  "note": "Falta de algo necesario: 書類が不足している. Más formal que たりない."
+ },
+ {
+  "jp": "ひやひや",
+  "kana": "ひやひや",
+  "es": [
+   "con el alma en un hilo",
+   "pasar nervios"
+  ],
+  "pos": "adv",
+  "note": "ひやひやする: temor a que salga mal algo. No es «frío»."
+ },
+ {
+  "jp": "すっきり",
+  "kana": "すっきり",
+  "es": [
+   "despejado (sin peso encima)",
+   "prolijo y liviano"
+  ],
+  "pos": "adv",
+  "note": "Alivio al resolver algo o al ordenar; すっきりする."
+ },
+ {
+  "jp": "期日",
+  "kana": "きじつ",
+  "es": [
+   "fecha fijada (día señalado)",
+   "día establecido"
+  ],
+  "pos": "n",
+  "note": "Día señalado para pagar o entregar: 期日までに. 期限 (u66) es el plazo; 期日 es la fecha puntual."
+ }
+]

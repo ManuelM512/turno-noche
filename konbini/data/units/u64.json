@@ -1622,7 +1622,7 @@
     "s": "s:u64-22"
    },
    {
-    "narr": "Todos cierran los ojos un segundo. Después levantan las tazas —«かんぱい»— y Mori, por fin, toma. Antes de irse te avisa que mañana entra un chico nuevo en el turno noche: lo va a entrenar Tao, pero quien lo recibe sos vos. Cuando se va el último, abrís el cuaderno del turno. Después de un año de noches, solo queda la última página, la que Mori dijo que seguía en blanco. Escribís una línea y la leés en voz baja."
+    "narr": "Todos cierran los ojos un segundo. Después levantan las tazas —«かんぱい»— y Mori, por fin, toma. Antes de irse te avisa que mañana entra alguien nuevo en el turno noche: Tao le va a enseñar la caja, pero la bienvenida se la das vos. Cuando se va el último, abrís el cuaderno del turno. Después de un año de noches, solo queda la última página, la que Mori dijo que seguía en blanco. Escribís una línea y la leés en voz baja."
    },
    {
     "who": "c:you",
@@ -1630,7 +1630,7 @@
    }
   ],
   "recap": "Hace un año, en la última noche del invierno, Mori le devolvió el cuaderno del turno a Lucía y te puso su llave en la mano: desde ahí, la noche quedó a tu cargo.",
-  "hook": "Mañana a las diez entra un chico nuevo que no sabe nada, y detrás del mostrador lo vas a estar esperando vos. La primera noche, Mori sacó algo de abajo del mostrador y te lo dio: ¿qué vas a sacar vos para él?",
+  "hook": "Mañana a las diez entra alguien nuevo que no sabe nada, y detrás del mostrador vas a estar esperando vos. La primera noche, Mori sacó algo de abajo del mostrador y te lo dio: ¿qué vas a sacar vos esta vez?",
   "questions": [
    {
     "q": "¿Qué le agradece Yuki?",

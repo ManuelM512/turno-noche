@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "辞退",
+  "kana": "じたい",
+  "es": [
+   "declinar (rechazar una oferta)"
+  ],
+  "pos": "vs",
+  "note": "Rechazar un cargo, premio u oferta con cortesía: 内定を辞退する."
+ },
+ {
+  "jp": "原因",
+  "kana": "げんいん",
+  "es": [
+   "causa (por qué ocurrió algo)"
+  ],
+  "pos": "n",
+  "note": "Origen de un problema: 事故の原因. Opuesto: 結果."
+ },
+ {
+  "jp": "要因",
+  "kana": "よういん",
+  "es": [
+   "factor (elemento determinante)"
+  ],
+  "pos": "n",
+  "note": "Una de las causas principales; más técnico que 原因."
+ },
+ {
+  "jp": "美容師",
+  "kana": "びようし",
+  "es": [
+   "peluquero (profesional de la peluquería)"
+  ],
+  "pos": "n",
+  "note": "Persona con título; la peluquería es 美容院."
+ },
+ {
+  "jp": "美人",
+  "kana": "びじん",
+  "es": [
+   "mujer bonita (belleza)"
+  ],
+  "pos": "n",
+  "note": "Se refiere a una mujer; para hombres, イケメン."
+ },
+ {
+  "jp": "美術館",
+  "kana": "びじゅつかん",
+  "es": [
+   "museo de arte"
+  ],
+  "pos": "n",
+  "note": "Museo de pintura y artes; el museo en general es 博物館."
+ },
+ {
+  "jp": "食欲",
+  "kana": "しょくよく",
+  "es": [
+   "apetito"
+  ],
+  "pos": "n",
+  "note": "Ganas de comer: 食欲がない."
+ },
+ {
+  "jp": "意欲",
+  "kana": "いよく",
+  "es": [
+   "ganas (de hacer algo, iniciativa)"
+  ],
+  "pos": "n",
+  "note": "Impulso para lograr algo: 学習意欲. No es 'apetito'."
+ },
+ {
+  "jp": "勝敗",
+  "kana": "しょうはい",
+  "es": [
+   "resultado (quién ganó y quién perdió)"
+  ],
+  "pos": "n",
+  "note": "勝敗を決める."
+ },
+ {
+  "jp": "お供",
+  "kana": "おとも",
+  "es": [
+   "acompañar (ir como compañía)"
+  ],
+  "pos": "vs",
+  "note": "Seguir a un superior: 〜のお供をする. También 'el que acompaña'."
+ },
+ {
+  "jp": "掛け持ち",
+  "kana": "かけもち",
+  "es": [
+   "tener dos trabajos a la vez"
+  ],
+  "pos": "vs",
+  "note": "Hacer dos tareas o empleos en paralelo: アルバイトを掛け持ちする."
+ },
+ {
+  "jp": "掛け声",
+  "kana": "かけごえ",
+  "es": [
+   "grito de ánimo"
+  ],
+  "pos": "n",
+  "note": "Voz para dar ritmo o ánimo: 「よいしょ」という掛け声."
+ },
+ {
+  "jp": "腹",
+  "kana": "はら",
+  "es": [
+   "panza (vientre)"
+  ],
+  "pos": "n",
+  "note": "Coloquial: 腹が減る (tener hambre). Más formal: おなか."
+ },
+ {
+  "jp": "腹が立つ",
+  "kana": "はらがたつ",
+  "es": [
+   "enojarse (de bronca)"
+  ],
+  "pos": "exp",
+  "note": "Bronca que se siente por dentro: 彼の態度に腹が立つ. Se dice también 腹を立てる (enojarse con alguien)."
+ },
+ {
+  "jp": "満腹",
+  "kana": "まんぷく",
+  "es": [
+   "panza llena"
+  ],
+  "pos": "vs",
+  "note": "Haber comido demasiado; opuesto: 空腹."
+ },
+ {
+  "jp": "空腹",
+  "kana": "くうふく",
+  "es": [
+   "hambre (estómago vacío)"
+  ],
+  "pos": "n",
+  "note": "Más formal que お腹がすく; opuesto de 満腹."
+ },
+ {
+  "jp": "はらぺこ",
+  "kana": "はらぺこ",
+  "es": [
+   "muerto de hambre"
+  ],
+  "pos": "adj-na",
+  "note": "Coloquial, infantil: おなかがぺこぺこ. Se escribe 腹ぺこ."
+ },
+ {
+  "jp": "忙しさ",
+  "kana": "いそがしさ",
+  "es": [
+   "ajetreo (cuánto se está ocupado)"
+  ],
+  "pos": "n",
+  "note": "El grado de ocupación: 忙しさのあまり."
+ },
+ {
+  "jp": "多忙",
+  "kana": "たぼう",
+  "es": [
+   "muy ocupado (agenda llena)"
+  ],
+  "pos": "adj-na",
+  "note": "Formal: ご多忙のところ. Se usa en cartas."
+ },
+ {
+  "jp": "貧しい",
+  "kana": "まずしい",
+  "es": [
+   "pobre (de escasos recursos)"
+  ],
+  "pos": "adj-i",
+  "note": "Falta de dinero; también 'pobre' en sentido de poco rico: 貧しい食事."
+ },
+ {
+  "jp": "内定",
+  "kana": "ないてい",
+  "es": [
+   "oferta de empleo (aceptada informalmente)"
+  ],
+  "pos": "vs",
+  "note": "Promesa de contratación antes de empezar: 内定をもらう."
+ },
+ {
+  "jp": "さいよう",
+  "kana": "さいよう",
+  "es": [
+   "contratación (tomar a alguien)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 採用; empresa que contrata. Opuesto: 不採用."
+ },
+ {
+  "jp": "転職",
+  "kana": "てんしょく",
+  "es": [
+   "cambiar de trabajo"
+  ],
+  "pos": "vs",
+  "note": "Pasar a otra empresa u oficio: 転職する."
+ },
+ {
+  "jp": "見抜く",
+  "kana": "みぬく",
+  "es": [
+   "calar (ver a través de alguien)"
+  ],
+  "pos": "v5",
+  "note": "Descubrir lo que otro oculta: 嘘を見抜く. る es godan."
+ },
+ {
+  "jp": "気づかう",
+  "kana": "きづかう",
+  "es": [
+   "preocuparse por (cuidar los sentimientos de alguien)"
+  ],
+  "pos": "v5",
+  "note": "Delicadeza con el otro: 母を気づかう. Escrito también 気遣う."
+ },
+ {
+  "jp": "おんがえし",
+  "kana": "おんがえし",
+  "es": [
+   "devolver un favor"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 恩返し; agradecer con hechos."
+ },
+ {
+  "jp": "給料日",
+  "kana": "きゅうりょうび",
+  "es": [
+   "día de cobro (de sueldo)"
+  ],
+  "pos": "n",
+  "note": "Fecha de pago mensual."
+ },
+ {
+  "jp": "母子家庭",
+  "kana": "ぼしかてい",
+  "es": [
+   "familia monoparental (madre e hijos)"
+  ],
+  "pos": "n",
+  "note": "Hogar con madre e hijos; padre ausente."
+ },
+ {
+  "jp": "こうかい",
+  "kana": "こうかい",
+  "es": [
+   "arrepentirse"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 後悔; lamentar lo hecho. Homófono de 公開, 航海."
+ },
+ {
+  "jp": "遠回り",
+  "kana": "とおまわり",
+  "es": [
+   "dar un rodeo"
+  ],
+  "pos": "vs",
+  "note": "Camino más largo: 遠回りして帰る. También en sentido figurado."
+ },
+ {
+  "jp": "とりえ",
+  "kana": "とりえ",
+  "es": [
+   "virtud (lo bueno de alguien)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 取り柄; 'lo único que sé hacer bien'."
+ },
+ {
+  "jp": "ぶきよう",
+  "kana": "ぶきよう",
+  "es": [
+   "torpe (con las manos o con la gente)"
+  ],
+  "pos": "adj-na",
+  "note": "Se escribe 不器用; falta de maña. Opuesto: 器用."
+ }
+]

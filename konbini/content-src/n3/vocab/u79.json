@@ -1,0 +1,322 @@
+[
+ {
+  "jp": "薬局",
+  "kana": "やっきょく",
+  "es": [
+   "farmacia (con recetas y preparados)",
+   "botica"
+  ],
+  "pos": "n",
+  "note": "Lugar que prepara y vende medicamentos; 薬 + 局 con っ."
+ },
+ {
+  "jp": "局",
+  "kana": "きょく",
+  "es": [
+   "oficina (organismo grande)",
+   "emisora"
+  ],
+  "pos": "n",
+  "note": "Oficina u organismo; también la emisora de TV o radio y 郵便局."
+ },
+ {
+  "jp": "税金",
+  "kana": "ぜいきん",
+  "es": [
+   "impuesto (lo que se paga al Estado)",
+   "tributo"
+  ],
+  "pos": "n",
+  "note": "El dinero que se paga: 税金を払う."
+ },
+ {
+  "jp": "消費税",
+  "kana": "しょうひぜい",
+  "es": [
+   "impuesto al consumo (sobre las compras)",
+   "IVA japonés"
+  ],
+  "pos": "n",
+  "note": "Impuesto sobre las compras; aparece en el recibo."
+ },
+ {
+  "jp": "申告",
+  "kana": "しんこく",
+  "es": [
+   "declarar (ante la autoridad)",
+   "declaración oficial"
+  ],
+  "pos": "vs",
+  "note": "Informar a la oficina: 税金を申告する. Más de trámite que 報告."
+ },
+ {
+  "jp": "確定申告",
+  "kana": "かくていしんこく",
+  "es": [
+   "declaración anual de impuestos",
+   "declaración jurada de ingresos"
+  ],
+  "pos": "n",
+  "note": "Informar los ingresos del año para fijar el impuesto; se hace en marzo."
+ },
+ {
+  "jp": "報告",
+  "kana": "ほうこく",
+  "es": [
+   "informar (dar el parte)",
+   "rendir cuentas"
+  ],
+  "pos": "vs",
+  "note": "Dar cuenta de algo a un superior: 上司に報告する."
+ },
+ {
+  "jp": "広告",
+  "kana": "こうこく",
+  "es": [
+   "publicidad (anuncio)",
+   "aviso publicitario"
+  ],
+  "pos": "n",
+  "note": "Anuncios de TV, diario o web: 広告を出す."
+ },
+ {
+  "jp": "加える",
+  "kana": "くわえる",
+  "es": [
+   "agregar (sumar a lo que hay)",
+   "añadir"
+  ],
+  "pos": "v1",
+  "note": "Transitivo, par de 加わる: 砂糖を加える. Más formal que たす."
+ },
+ {
+  "jp": "加入",
+  "kana": "かにゅう",
+  "es": [
+   "afiliarse (entrar a un seguro o grupo)",
+   "inscribirse"
+  ],
+  "pos": "vs",
+  "note": "保険に加入する."
+ },
+ {
+  "jp": "追加",
+  "kana": "ついか",
+  "es": [
+   "añadir después (sumar más)",
+   "pedir otro más"
+  ],
+  "pos": "vs",
+  "note": "Agregar algo luego del pedido original: 追加注文. Subraya el «además, después»."
+ },
+ {
+  "jp": "喜び",
+  "kana": "よろこび",
+  "es": [
+   "alegría (gozo)",
+   "dicha"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 喜ぶ: contento por algo bueno."
+ },
+ {
+  "jp": "幸い",
+  "kana": "さいわい",
+  "es": [
+   "por suerte (afortunadamente)",
+   "felizmente"
+  ],
+  "pos": "adj-na",
+  "note": "幸いなことに o 幸いにも. Registro formal."
+ },
+ {
+  "jp": "不幸",
+  "kana": "ふこう",
+  "es": [
+   "desgracia (infortunio)",
+   "desdichado"
+  ],
+  "pos": "adj-na",
+  "note": "不幸な出来事. También «luto» en una familia (不幸があった)."
+ },
+ {
+  "jp": "幸福",
+  "kana": "こうふく",
+  "es": [
+   "felicidad (estado duradero)",
+   "dicha plena"
+  ],
+  "pos": "adj-na",
+  "note": "Plenitud y bienestar; más solemne que しあわせ (u63)."
+ },
+ {
+  "jp": "国民",
+  "kana": "こくみん",
+  "es": [
+   "ciudadanos (el pueblo de un país)",
+   "nacionales"
+  ],
+  "pos": "n",
+  "note": "Quienes pertenecen a un país: 日本国民. Se usa en leyes y seguros."
+ },
+ {
+  "jp": "住民",
+  "kana": "じゅうみん",
+  "es": [
+   "vecinos (residentes de un lugar)",
+   "habitantes"
+  ],
+  "pos": "n",
+  "note": "Quienes viven en una zona; 住民票 es el registro de residencia."
+ },
+ {
+  "jp": "市民",
+  "kana": "しみん",
+  "es": [
+   "ciudadano (de una ciudad)",
+   "vecino de la ciudad"
+  ],
+  "pos": "n",
+  "note": "Habitantes de una ciudad con matiz cívico: 市民センター."
+ },
+ {
+  "jp": "国民健康保険",
+  "kana": "こくみんけんこうほけん",
+  "es": [
+   "seguro de salud nacional",
+   "seguro médico público"
+  ],
+  "pos": "n",
+  "note": "El seguro público para quienes no tienen el de una empresa; se abrevia 国保."
+ },
+ {
+  "jp": "消費",
+  "kana": "しょうひ",
+  "es": [
+   "consumo (gasto de bienes)",
+   "gastar"
+  ],
+  "pos": "vs",
+  "note": "Gastar o usar bienes: 消費者, 電力を消費する."
+ },
+ {
+  "jp": "情報",
+  "kana": "じょうほう",
+  "es": [
+   "información (datos)",
+   "datos"
+  ],
+  "pos": "n",
+  "note": "Datos útiles: 個人情報. Es incontable; no es «noticia» (ニュース)."
+ },
+ {
+  "jp": "予報",
+  "kana": "よほう",
+  "es": [
+   "pronóstico (anticipo)",
+   "predecir"
+  ],
+  "pos": "vs",
+  "note": "天気予報: informar de antemano lo que se espera."
+ },
+ {
+  "jp": "通知",
+  "kana": "つうち",
+  "es": [
+   "notificación (aviso oficial)",
+   "aviso"
+  ],
+  "pos": "vs",
+  "note": "Comunicar algo formalmente; también las notificaciones del celular."
+ },
+ {
+  "jp": "開業",
+  "kana": "かいぎょう",
+  "es": [
+   "abrir un negocio (iniciar actividad)",
+   "poner en marcha"
+  ],
+  "pos": "vs",
+  "note": "Comenzar un negocio o consultorio; 開業届 es el aviso de apertura."
+ },
+ {
+  "jp": "定住者",
+  "kana": "ていじゅうしゃ",
+  "es": [
+   "residente de largo plazo (estatus de visa)",
+   "residente de larga estadía"
+  ],
+  "pos": "n",
+  "note": "Estatus de residencia en Japón; también «quien se radica»."
+ },
+ {
+  "jp": "こじん",
+  "kana": "こじん",
+  "es": [
+   "particular (persona individual)",
+   "individuo"
+  ],
+  "pos": "n",
+  "note": "Escrito 個人; opuesto de 会社: 個人情報, 個人事業."
+ },
+ {
+  "jp": "住民税",
+  "kana": "じゅうみんぜい",
+  "es": [
+   "impuesto municipal (de los vecinos)",
+   "impuesto de residencia"
+  ],
+  "pos": "n",
+  "note": "Impuesto local que se paga donde se vive."
+ },
+ {
+  "jp": "とどけで",
+  "kana": "とどけで",
+  "es": [
+   "aviso (declaración a la oficina)",
+   "trámite de aviso"
+  ],
+  "pos": "n",
+  "note": "Escrito 届け出; avisar oficialmente. Distinto de 申請 (pedir permiso)."
+ },
+ {
+  "jp": "手数料",
+  "kana": "てすうりょう",
+  "es": [
+   "comisión (cargo por el trámite)",
+   "tasa de gestión"
+  ],
+  "pos": "n",
+  "note": "Cargo por hacer un trámite o servicio: 手数料がかかる."
+ },
+ {
+  "jp": "一安心",
+  "kana": "ひとあんしん",
+  "es": [
+   "respirar tranquilo (primer alivio)",
+   "quedarse algo más tranquilo"
+  ],
+  "pos": "vs",
+  "note": "一安心する: alivio parcial, todavía no del todo."
+ },
+ {
+  "jp": "さっそく",
+  "kana": "さっそく",
+  "es": [
+   "enseguida (sin demora)",
+   "de inmediato"
+  ],
+  "pos": "adv",
+  "note": "Escrito 早速; hacer algo apenas se puede, con ganas: さっそく試す."
+ },
+ {
+  "jp": "いよいよ",
+  "kana": "いよいよ",
+  "es": [
+   "por fin (ya llegó el momento)",
+   "ahora sí"
+  ],
+  "pos": "adv",
+  "note": "Momento esperado que por fin llega; también «cada vez más» (いよいよひどい)."
+ }
+]

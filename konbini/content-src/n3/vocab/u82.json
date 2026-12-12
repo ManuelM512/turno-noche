@@ -1,0 +1,304 @@
+[
+ {
+  "jp": "論文",
+  "kana": "ろんぶん",
+  "es": [
+   "trabajo académico (tesis o artículo)"
+  ],
+  "pos": "n",
+  "note": "Para tesis de grado: 卒業論文."
+ },
+ {
+  "jp": "議論",
+  "kana": "ぎろん",
+  "es": [
+   "debatir (discutir con argumentos)"
+  ],
+  "pos": "vs",
+  "note": "No es una pelea: 喧嘩 es la disputa."
+ },
+ {
+  "jp": "結論",
+  "kana": "けつろん",
+  "es": [
+   "conclusión (a la que se llega)"
+  ],
+  "pos": "n",
+  "note": "結論から言うと: «para ir a la conclusión»."
+ },
+ {
+  "jp": "結ぶ",
+  "kana": "むすぶ",
+  "es": [
+   "atar (anudar)",
+   "concretar (un contrato)"
+  ],
+  "pos": "v5",
+  "note": "Se usa también para unir lugares (駅と駅を結ぶ)."
+ },
+ {
+  "jp": "頼る",
+  "kana": "たよる",
+  "es": [
+   "recurrir a (apoyarse en alguien)"
+  ],
+  "pos": "v5",
+  "note": "Con に: 友だちに頼る. Parecido a 頼む (pedir), que es otra acción."
+ },
+ {
+  "jp": "信頼",
+  "kana": "しんらい",
+  "es": [
+   "confiar (depositar confianza)",
+   "confianza"
+  ],
+  "pos": "vs",
+  "note": "Más sólido que 信じる; 信頼関係."
+ },
+ {
+  "jp": "頼もしい",
+  "kana": "たのもしい",
+  "es": [
+   "de fiar (que inspira seguridad)"
+  ],
+  "pos": "adj-i",
+  "note": "Se dice de quien da tranquilidad por su aplomo."
+ },
+ {
+  "jp": "解く",
+  "kana": "とく",
+  "es": [
+   "resolver (un problema)",
+   "desatar"
+  ],
+  "pos": "v5",
+  "note": "Transitivo; intransitivo: 解ける. 問題を解く, ひもを解く."
+ },
+ {
+  "jp": "解ける",
+  "kana": "とける",
+  "es": [
+   "resolverse (poder salir una solución)",
+   "desatarse"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo de 解く. Distinto de 溶ける (derretirse)."
+ },
+ {
+  "jp": "解決",
+  "kana": "かいけつ",
+  "es": [
+   "solucionar (resolver un asunto)"
+  ],
+  "pos": "vs",
+  "note": "Se usa para conflictos y asuntos pendientes; 解く es para ejercicios."
+ },
+ {
+  "jp": "理解",
+  "kana": "りかい",
+  "es": [
+   "comprender (captar el sentido)"
+  ],
+  "pos": "vs",
+  "note": "Más profundo que 分かる en tono formal."
+ },
+ {
+  "jp": "誤解",
+  "kana": "ごかい",
+  "es": [
+   "malinterpretar (entender mal)"
+  ],
+  "pos": "vs",
+  "note": "誤解を解く: aclarar un malentendido."
+ },
+ {
+  "jp": "反対",
+  "kana": "はんたい",
+  "es": [
+   "oponerse (estar en contra)",
+   "lo contrario"
+  ],
+  "pos": "vs",
+  "note": "También sustantivo: 反対の方向 (dirección opuesta)."
+ },
+ {
+  "jp": "対する",
+  "kana": "たいする",
+  "es": [
+   "con respecto a (frente a, hacia)"
+  ],
+  "pos": "exp",
+  "note": "Casi siempre 〜に対して／〜に対する. Es verbo en する."
+ },
+ {
+  "jp": "はんせい",
+  "kana": "はんせい",
+  "es": [
+   "reflexionar (arrepentirse de lo hecho)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 反省; mirar los propios errores."
+ },
+ {
+  "jp": "はんのう",
+  "kana": "はんのう",
+  "es": [
+   "reaccionar (respuesta ante algo)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 反応; 反応が早い."
+ },
+ {
+  "jp": "側",
+  "kana": "がわ",
+  "es": [
+   "lado (parte de un par)"
+  ],
+  "pos": "n",
+  "note": "Se dice 右側, 駅の反対側. Con rendaku: がわ."
+ },
+ {
+  "jp": "内側",
+  "kana": "うちがわ",
+  "es": [
+   "parte de adentro (el interior)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 外側."
+ },
+ {
+  "jp": "外側",
+  "kana": "そとがわ",
+  "es": [
+   "parte de afuera (el exterior)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 内側."
+ },
+ {
+  "jp": "両側",
+  "kana": "りょうがわ",
+  "es": [
+   "ambos lados (a los dos costados)"
+  ],
+  "pos": "n",
+  "note": "道の両側: a ambos lados del camino."
+ },
+ {
+  "jp": "両方",
+  "kana": "りょうほう",
+  "es": [
+   "los dos (ambos)"
+  ],
+  "pos": "n",
+  "note": "Lectura りょうほう, no りょうがた. 両方とも: los dos."
+ },
+ {
+  "jp": "両手",
+  "kana": "りょうて",
+  "es": [
+   "ambas manos"
+  ],
+  "pos": "n",
+  "note": "Lectura りょうて; opuesto: 片手 (una mano)."
+ },
+ {
+  "jp": "院試",
+  "kana": "いんし",
+  "es": [
+   "examen de posgrado (de ingreso)"
+  ],
+  "pos": "n",
+  "note": "Abreviatura de 大学院入試."
+ },
+ {
+  "jp": "ひみつ",
+  "kana": "ひみつ",
+  "es": [
+   "secreto (reservado)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 秘密."
+ },
+ {
+  "jp": "正反対",
+  "kana": "せいはんたい",
+  "es": [
+   "justo lo opuesto (diametralmente contrario)"
+  ],
+  "pos": "adj-na",
+  "note": "正反対の性格: caracteres totalmente opuestos."
+ },
+ {
+  "jp": "誤り",
+  "kana": "あやまり",
+  "es": [
+   "error (formal, en un texto o dato)"
+  ],
+  "pos": "n",
+  "note": "Más escrito que まちがい. Verbo: 誤る (あやまる); con 謝る (disculparse) suena igual."
+ },
+ {
+  "jp": "頼み",
+  "kana": "たのみ",
+  "es": [
+   "pedido (favor que se pide)"
+  ],
+  "pos": "n",
+  "note": "頼みがある: tengo un favor que pedirte."
+ },
+ {
+  "jp": "両立",
+  "kana": "りょうりつ",
+  "es": [
+   "compatibilizar (hacer convivir dos cosas)"
+  ],
+  "pos": "vs",
+  "note": "仕事と家庭を両立する."
+ },
+ {
+  "jp": "そつろん",
+  "kana": "そつろん",
+  "es": [
+   "tesis de grado (trabajo final)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 卒論, de 卒業論文."
+ },
+ {
+  "jp": "寄りそう",
+  "kana": "よりそう",
+  "es": [
+   "arrimarse (acompañar de cerca)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 寄り添う; también apoyar con empatía."
+ },
+ {
+  "jp": "きょり",
+  "kana": "きょり",
+  "es": [
+   "distancia (entre dos puntos)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 距離."
+ },
+ {
+  "jp": "対面",
+  "kana": "たいめん",
+  "es": [
+   "cara a cara (encontrarse en persona)"
+  ],
+  "pos": "vs",
+  "note": "Opuesto a online: 対面授業."
+ },
+ {
+  "jp": "対話",
+  "kana": "たいわ",
+  "es": [
+   "dialogar (conversar con intercambio)"
+  ],
+  "pos": "vs",
+  "note": "Más serio que 会話."
+ }
+]

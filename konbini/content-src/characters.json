@@ -63,6 +63,15 @@
     "speech": "formal"
   },
   {
+    "id": "c:mio",
+    "name": "みおさん",
+    "kana": "みおさん",
+    "emoji": "🗂️",
+    "color": "#C2185B",
+    "bio": "Compañera nueva del turno noche, de veintidós años: de día acompaña a su mamá, que se recupera de una operación, y guarda bajo el mostrador una carpeta transparente llena de turnos y formularios. Habla rápido, en casual y con humor seco.",
+    "speech": "casual"
+  },
+  {
     "id": "c:you",
     "name": "あなた",
     "kana": "あなた",

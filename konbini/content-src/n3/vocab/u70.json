@@ -1,0 +1,298 @@
+[
+ {
+  "jp": "保険証",
+  "kana": "ほけんしょう",
+  "es": [
+   "tarjeta del seguro médico"
+  ],
+  "pos": "n",
+  "note": "La que se muestra en el mostrador del hospital; hoy puede ser la tarjeta My Number registrada."
+ },
+ {
+  "jp": "健康保険",
+  "kana": "けんこうほけん",
+  "es": [
+   "seguro de salud (público)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "保険料",
+  "kana": "ほけんりょう",
+  "es": [
+   "cuota del seguro"
+  ],
+  "pos": "n",
+  "note": "Lo que se paga por el seguro (mensual o anual)."
+ },
+ {
+  "jp": "保つ",
+  "kana": "たもつ",
+  "es": [
+   "mantener (un estado)"
+  ],
+  "pos": "v5",
+  "note": "Mantener algo en cierto estado: 健康を保つ, 冷静さを保つ. Termina en つ, no en る."
+ },
+ {
+  "jp": "証明",
+  "kana": "しょうめい",
+  "es": [
+   "comprobar (con pruebas)",
+   "demostrar"
+  ],
+  "pos": "vs",
+  "note": "Comprobar que algo es cierto; también el «certificado» en 〜証明."
+ },
+ {
+  "jp": "証明書",
+  "kana": "しょうめいしょ",
+  "es": [
+   "certificado (papel que acredita)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "痛み",
+  "kana": "いたみ",
+  "es": [
+   "dolor (sensación)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 痛む: 痛みがある, ひどい痛み."
+ },
+ {
+  "jp": "頭痛",
+  "kana": "ずつう",
+  "es": [
+   "dolor de cabeza"
+  ],
+  "pos": "n",
+  "note": "Lectura ずつう (no とうつう); también あたまがいたい en la charla."
+ },
+ {
+  "jp": "痛む",
+  "kana": "いたむ",
+  "es": [
+   "doler (algo que persiste)"
+  ],
+  "pos": "v5",
+  "note": "Se usa para una parte del cuerpo: 足が痛む. En la charla, 痛い es lo habitual."
+ },
+ {
+  "jp": "折る",
+  "kana": "おる",
+  "es": [
+   "quebrar (algo rígido)",
+   "doblar"
+  ],
+  "pos": "v5",
+  "note": "Transitivo; par intransitivo 折れる. 骨を折る = romperse un hueso; 紙を折る = doblar papel."
+ },
+ {
+  "jp": "折れる",
+  "kana": "おれる",
+  "es": [
+   "quebrarse (un hueso, una rama)"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo; par de 折る."
+ },
+ {
+  "jp": "折り返し",
+  "kana": "おりかえし",
+  "es": [
+   "devolución inmediata (de una llamada)"
+  ],
+  "pos": "n",
+  "note": "折り返し電話します: «te devuelvo la llamada apenas pueda». Tipo de frase de teléfono de oficina."
+ },
+ {
+  "jp": "治る",
+  "kana": "なおる",
+  "es": [
+   "curarse (una herida o enfermedad)"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo; par 治す. Suena igual que 直る／なおる (arreglarse, u45): par explícito."
+ },
+ {
+  "jp": "治す",
+  "kana": "なおす",
+  "es": [
+   "curar (a alguien o una enfermedad)"
+  ],
+  "pos": "v5",
+  "note": "Transitivo; par 治る. Suena igual que 直す／なおす (arreglar, u45)."
+ },
+ {
+  "jp": "倒れる",
+  "kana": "たおれる",
+  "es": [
+   "caerse (desplomarse)"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo; par 倒す. También «desmayarse» o «caer enfermo»: 過労で倒れる."
+ },
+ {
+  "jp": "倒す",
+  "kana": "たおす",
+  "es": [
+   "derribar"
+  ],
+  "pos": "v5",
+  "note": "Transitivo; par 倒れる. También «vencer a un rival»."
+ },
+ {
+  "jp": "老人",
+  "kana": "ろうじん",
+  "es": [
+   "anciano (término general)"
+  ],
+  "pos": "n",
+  "note": "Neutro o algo duro; para hablar con respeto se prefiere おとしより."
+ },
+ {
+  "jp": "老後",
+  "kana": "ろうご",
+  "es": [
+   "vejez (los años de después de trabajar)"
+  ],
+  "pos": "n",
+  "note": "老後の生活／老後の心配: el período de la vida tras la jubilación."
+ },
+ {
+  "jp": "手首",
+  "kana": "てくび",
+  "es": [
+   "muñeca"
+  ],
+  "pos": "n",
+  "note": "Parte del cuerpo; el reloj de pulsera va en el 手首."
+ },
+ {
+  "jp": "足首",
+  "kana": "あしくび",
+  "es": [
+   "tobillo"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "ねんざ",
+  "kana": "ねんざ",
+  "es": [
+   "esguince"
+  ],
+  "pos": "vs",
+  "note": "足首をねんざする: torcerse el tobillo con lesión de ligamentos (捻挫)."
+ },
+ {
+  "jp": "しっぷ",
+  "kana": "しっぷ",
+  "es": [
+   "parche analgésico (cataplasma)"
+  ],
+  "pos": "n",
+  "note": "Parche medicinal que se pega en la zona dolorida (湿布); en farmacias japonesas se vende por todos lados."
+ },
+ {
+  "jp": "ほうたい",
+  "kana": "ほうたい",
+  "es": [
+   "venda"
+  ],
+  "pos": "n",
+  "note": "包帯; 〜を巻く = vendar."
+ },
+ {
+  "jp": "ひねる",
+  "kana": "ひねる",
+  "es": [
+   "torcer (girar con fuerza)"
+  ],
+  "pos": "v5",
+  "note": "足首をひねる = «me torcí el tobillo»; también girar una llave o un grifo."
+ },
+ {
+  "jp": "こっせつ",
+  "kana": "こっせつ",
+  "es": [
+   "fractura"
+  ],
+  "pos": "vs",
+  "note": "骨折; 骨折する = fracturarse; también 骨を折る."
+ },
+ {
+  "jp": "マイナンバーカード",
+  "kana": "マイナンバーカード",
+  "es": [
+   "tarjeta My Number"
+  ],
+  "pos": "n",
+  "note": "Tarjeta de número personal japonés; sirve también como tarjeta del seguro médico una vez registrada."
+ },
+ {
+  "jp": "おとしより",
+  "kana": "おとしより",
+  "es": [
+   "persona mayor (trato respetuoso)"
+  ],
+  "pos": "n",
+  "note": "お年寄り: forma cortés de decir «anciano»; la que usan los carteles del transporte."
+ },
+ {
+  "jp": "つえ",
+  "kana": "つえ",
+  "es": [
+   "bastón"
+  ],
+  "pos": "n",
+  "note": "杖; que sirve para apoyarse al caminar."
+ },
+ {
+  "jp": "つまずく",
+  "kana": "つまずく",
+  "es": [
+   "tropezar"
+  ],
+  "pos": "v5",
+  "note": "足がひっかかってころびそうになる; también sentido figurado: «tropezar» con una dificultad."
+ },
+ {
+  "jp": "大げさ",
+  "kana": "おおげさ",
+  "es": [
+   "exagerado"
+  ],
+  "pos": "adj-na",
+  "note": "大袈裟; para actitudes o palabras que inflan las cosas: 大げさに言う."
+ },
+ {
+  "jp": "ひやっと",
+  "kana": "ひやっと",
+  "es": [
+   "con un sobresalto (de susto frío)"
+  ],
+  "pos": "adv",
+  "note": "Con する: ひやっとする = «me corrió un frío» por un susto o peligro evitado."
+ },
+ {
+  "jp": "とうろく",
+  "kana": "とうろく",
+  "es": [
+   "registrar (dar de alta en una lista)"
+  ],
+  "pos": "vs",
+  "note": "登録; inscribir datos o a una persona en un sistema o lista."
+ },
+ {
+  "jp": "よろよろ",
+  "kana": "よろよろ",
+  "es": [
+   "tambaleándose (sin fuerzas)"
+  ],
+  "pos": "adv",
+  "note": "Con と o する: caminar sin firmeza por debilidad o edad."
+ }
+]

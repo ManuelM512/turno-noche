@@ -228,11 +228,11 @@ Vecina de Ken, más chica; lo llama "hermano mayor". En primavera le daba al gat
 - **Satō-san**: primer vuelo de su vida, a mediados de noviembre; volvió en marzo. Lo envuelto en la valija era **el molde de madera para onigiri** de cuando Haruto era chico (ahora Haruto le enseña a Sofía). La frase tachada del cuaderno chiquito era **"Gracias por cuidar a mi nieto"**: la terminó de escribir en el avión, se la dijo a Sofía y Sofía la abrazó. A veces sueña en español. Ken le regó las plantas con su llave. Se queda con el gatito **blanco como un mochi**.
 - **Yuki**: seis meses en Buenos Aires (abril–noviembre), familia anfitriona de asado y mate, se ríen de su "che". Pelo corto. Decidió especializarse en **interpretación médica**; hace la práctica en **el hospital del barrio** (en u64 está de guardia, con credencial). Quiere hacer un posgrado.
 - **Ken, Mochi y los gatitos**: Ken terminó la primaria en marzo y estrena en abril el uniforme de la secundaria. **Mochi es hembra**; se escapó en la tormenta de octubre para parir y la encontraron un mes después en la arboleda del santuario con **cinco gatitos**. En la casa de Ken solo se puede tener un gato (Mochi). Destinos: **Mika (y Tanaka)**, **la nena de al lado**, **el compañero de banco de Ken**, **Mori** (el de manchas negras) y **Satō-san** (el blanco).
-- **El chico nuevo**: entra la noche siguiente a u64; lo entrena Tao, lo recibís vos.
+- **Alguien nuevo**: entra la noche siguiente a u64; Tao le enseña la caja, la bienvenida se la das vos.
 
 ## Hilos abiertos para una posible temporada 3
 
-- ¿Qué le das al chico nuevo la primera noche, ahora que el cuaderno del turno está lleno? ¿Empieza un cuaderno nuevo?
+- ¿Qué le das a quien entra la primera noche, ahora que el cuaderno del turno está lleno? ¿Empieza un cuaderno nuevo?
 - La visa de Lucía vence en junio: ¿el puesto はな sigue? ¿Se queda en Japón?
 - Por qué Mori pidió trabajar justo en este lugar (nunca lo dijo del todo; la colza del camino, u61).
 - Tanaka y la mamá de Mika: hablaron una vez, una hora. Las dos estampillas que Tanaka no usó (u38) y el recital del martes (u14) siguen sin pagarse.
@@ -252,3 +252,124 @@ Vecina de Ken, más chica; lo llama "hermano mayor". En primavera le daba al gat
 7. **u64 "primera noche de primavera"** con los cerezos en flor y Ken ya de secundaria → fin de marzo; Ken estrena el uniforme en abril.
 8. **Marcas de género del jugador**: "el encargado ahora sos vos" (u40), "vos estás distinto" (u59), "tono de madre" (u62), "el encargado (vos)" (u56), "llama al encargado" (u45) → neutralizados.
 9. **Nombres**: vidriera → vidrio/ventana/vitrina; composición → redacción; cuaderno de Hana → cuaderno del turno; "apuntes" de Satō → cuaderno chiquito; "la parte de atrás del local" → el callejón; títulos repetidos "La libreta de Tao" (u51, u62) → "El huésped difícil", "La víspera".
+
+---
+
+# Temporada 3 (noches 65–99)
+
+Escrita como plan (`content-src/n3/spine.json`) antes de que existan los episodios. Mismas reglas que arriba: si un episodio la contradice, manda la biblia; si la biblia tiene que cambiar, se cambia acá primero.
+
+**Arco de la temporada: enseñar es soltar, mientras el barrio cambia.** Un año a cargo de la noche, ahora entrenás a alguien. Primer tercio (u65–u76): la sobreprotegés y le tapás los errores. Medio (u80–u86): los papeles de la cadena, una fiebre y la presión de las cuotas te obligan a delegar de verdad. Final (u90–u99): ella sostiene sola un turno difícil, los hilos de los vecinos se cierran con acuerdos de adultos y, en la noche 99, le das la llave por una noche para estar afuera con Mori y los vecinos. No se llena ningún cuaderno nuevo: cuidar también es saber correrse.
+
+## Calendario (tiempo de la historia)
+
+Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami de u64 al abril siguiente.
+
+| Noche | Cuándo | Hilo | Qué pasa |
+|---|---|---|---|
+| 65 | principios de abril (la noche siguiente a u64; caen los pétalos) | Mio | Primera noche de Mio; Tao le enseña la caja; la carpeta transparente; le tapás un error. |
+| 66 | mediados de abril | Tanaka | Mika vive con él; dos llaves; el reglamento de la casa. |
+| 67 | fines de abril | Ken | Primero de secundaria; elegir club; Sōta falta. |
+| 68 | Golden Week (principios de mayo) | Mio | Se duerme; choca con el repartidor; keigo de trabajo; «rehabilitación martes y viernes». |
+| 69 | mayo (noticia: sube el arroz) | Lucía | La visa vence el 20 de junio; el registro familiar de la abuela; la dirección de la primera página. |
+| 70 | fines de mayo | Satō (+Yuki) | Se cae en un escalón; muñeca torcida; la tarjeta digital del seguro; el bastón queda en el paragüero. |
+| 71 | junio (lluvias) | Mio | La mamá operada de la columna; la llamada al hospital: la hacés vos. |
+| 72 | junio | Yuki | Suaviza un diagnóstico al interpretar (el señor Ramos). |
+| 73 | fines de junio | Tao | La reverencia de treinta grados; «para ser extranjera»; se siente impostora. |
+| 74 | principios de julio | Mori | Dos sobres: jubilarse o formar encargados; el control médico postergado. |
+| 75 | julio | Lucía (+Tao) | Pidió el cambio de visa; Mori es su garante; plazo especial hasta el 20 de agosto. |
+| 76 | fines de julio (ola de calor) | Mio | Se marea; la mandás a su casa; se enoja: «no soy una nena». |
+| 77 | principios de agosto (vacaciones) | Ken | Sōta no va a la escuela desde junio; la puerta que no se abre. |
+| 78 | agosto (Obon) | Tanaka | Mika trabaja en un izakaya; discuten por el alquiler; «siendo estudiante». |
+| 79 | fines de agosto | Lucía | La postal del 15 de agosto: aprobada, residente de largo plazo por un año; ahora, impuestos. |
+| 80 | principios de septiembre | Mori | Reexamen (endoscopía); te deja los papeles de la cadena; sembró colza en el terraplén. |
+| 81 | septiembre (tifón) | Mio | Tenés fiebre; Mio hace la noche sola sin llamarte. |
+| 82 | fines de septiembre | Yuki | «Neutral no es frío»; aprueba el examen del posgrado. |
+| 83 | octubre | Satō (+Mio) | La evaluación de la municipalidad; Mio le explica el trámite. |
+| 84 | octubre (noticia: la cadena sube 400 precios) | Tao (+Mio) | Una queja; ensayan con Mio de huésped enojado; práctica en un hotel en noviembre. |
+| 85 | principios de noviembre (festival de la escuela) | Ken | Sōta viene una hora; Ken y su mamá hablan de la tormenta. |
+| 86 | noviembre (noticia: elecciones) | Mio | La cuota de tortas de Navidad; «no llego»; la ayudás a elegir qué dejar. |
+| 87 | noviembre (domingo de elecciones) | Tanaka | Mika vota por primera vez; se muda en abril a una casa compartida; las estampillas viejas. |
+| 88 | diciembre (primera helada; noticia del barrio: cierra la verdulería) | Satō | El verdulero cierra el 28; Satō-san va los jueves a un centro de día. |
+| 89 | mediados de diciembre | Mori | El pólipo, ya sacado; acepta formar encargados desde abril y deja el local. |
+| 90 | 31 de diciembre | Mio | Un borracho; Mio lo resuelve sola con keigo firme; vos no intervenís. |
+| 91 | enero | Yuki | Entrega la tesis; los Ramos le agradecen. |
+| 92 | fines de enero (primera nevada) | Ken | Ken y Sōta se tiran nieve; Sōta decide probar en abril. |
+| 93 | febrero | Tao | Víspera del examen práctico; «つまり、にせものじゃない». |
+| 94 | febrero (gran nevada) | Mio | Estás en la capacitación de la cadena; Mio sostiene sola la noche de la nieve; la mirás desde afuera. |
+| 95 | principios de marzo | Lucía (+Tanaka) | La declaración de impuestos (vence el 15); decide quedarse. |
+| 96 | marzo | Satō | El bisnieto se llama León (Leo); vienen en verano. |
+| 97 | marzo, un martes | Tanaka | El recital del martes, con dos entradas de adulto; la postal a la mamá de Mika, que se casa otra vez. |
+| 98 | fines de marzo | Mio | La pregunta de la primera noche; trabajo de programadora desde mayo; una noche por semana. |
+| 99 | primer sábado de abril, amanecer (colza y cerezos) | Mori / todos | Le das la llave a Mio; Mori cuenta por qué pidió trabajar acá. |
+
+- **Noticias de la semana** (en la tele del local, el diario o el pizarrón de la calle comercial; cada una toca distinto a cada uno): el precio del arroz (u69–u72), la ola de calor (u76–u78), el tifón (u80–u82), la cadena sube precios (u84), las elecciones (u86–u87), el cierre de la verdulería (u88–u89), la primera nevada y la gran nevada (u92–u94).
+- **Plazos visibles**: la visa de Lucía (vence el 20 de junio; plazo especial hasta el 20 de agosto; declaración de impuestos hasta el 15 de marzo), el control de Mori (julio → septiembre → diciembre), la evaluación de Tao (julio), su práctica (noviembre) y su examen práctico (febrero), la oferta de la cadena (respuesta en diciembre), la entrevista de Mio (febrero).
+- **La pregunta pendiente de Mio**: cada episodio suyo termina con algo que pregunta a las cinco y queda abierto; la primera («¿por qué no le dijiste a Tao que me equivoqué?», u65) se contesta en u98.
+- Tu turno sigue siendo de 22:00 a 05:00, la caja se cuenta a las 4, el relevo llega a las 5. El último tren de Tanaka sigue saliendo a las 0:15.
+
+## Personaje nuevo
+
+### Mio (c:mio) — みおさん
+Veintidós años. Estudió informática en una escuela técnica y trabajó un año de programadora de día en una empresa chica; renunció en el invierno anterior a la temporada, cuando operaron de la columna a su mamá (hernia; operación en marzo, alta en abril, rehabilitación los martes y viernes). Viven las dos solas, cerca del local; el papá no está (母子家庭). La mamá es **peluquera** y no puede trabajar hasta abril del año siguiente. Mio hace la noche porque de día acompaña a su mamá y hace los trámites del hospital y del distrito.
+- Esconde el cansancio crónico y la culpa de no dar abasto; le cuesta poner límites y decir que no puede.
+- Habla rápido, seco, con humor; se le escapa la ため口 con mayores y proveedores y el 〜っす de las bajas (そうっす, マジっすか). Con el jugador debería usar です／ます; el jugador le habla en casual amable y corrige su keigo sin humillarla. En español, vos y Mio se tratan de vos.
+- **Su objeto: la carpeta transparente** (クリアファイル) bajo el mostrador, llena de turnos del hospital, formularios y recibos. Se vacía a lo largo de la temporada; en u98 solo tiene un horario de turnos y la carta de una empresa. En español, siempre «la carpeta de Mio» o «la carpeta transparente» (nunca «la libreta», que es de Tao, ni «el cuaderno»).
+- Es la persona nueva que Mori anunció en u64. Tao la entrenó la primera hora y sigue viniendo su noche semanal.
+- Noches: 65, 68, 71, 76, 81, 86, 90, 94, 98 (y aparece en 73, 83, 84, 99).
+
+## Nombres y lugares nuevos
+
+- **El terraplén del río** (土手): frente a ヨルマート, del otro lado de la calle. Mori siembra colza ahí en septiembre (u80) y florece en u99.
+- **Sōta** (そうたくん, en kana): compañero de banco de Ken en la primaria, el que se llevó un gatito de Mochi (u64); deja de ir a la escuela en junio. No está en el reparto: no habla en escena, aparece por narración o en boca de Ken.
+- **El señor Ramos** y su esposa Rosa: peruanos; él trabaja de noche en la fábrica de bentos que abastece a ヨルマート y empieza diálisis. Solo hablan español, en narración.
+- **La mamá de Ken**: aparece en persona en u85 (narración y líneas citadas).
+- **El verdulero** de la calle comercial (八百屋さん): ochenta y un años, sin quien siga el negocio; cierra el 28 de diciembre. Es el que pidió una segunda taza (u61).
+- **La ayudante de Satō-san** (ヘルパーさん): viene los lunes desde u88. **El centro de día** (デイサービス): Satō-san va los jueves.
+- **León (Leo)**, レオン／レオ: el bisnieto de Satō-san, hijo de Haruto y Sofía, nacido en noviembre de la temporada 2.
+- **La casa compartida de Mika** (シェアハウス), cerca de su facultad; se muda en abril, después de u97.
+- **El centro de capacitación de la cadena**: donde Mori forma encargados desde abril (dos días por semana) y donde vos hacés la capacitación de encargados nocturnos en u94.
+- **El encargado nuevo de día**: llega en abril, después de u99; no tiene nombre en esta temporada.
+- **La supervisora de la cadena**: trae la cuota de tortas de Navidad (u86); hace su trabajo, no es villana; no tiene nombre.
+- Visa de Lucía: **residente de largo plazo** (定住者) por ser bisnieta de japoneses; el registro familiar (こせき) de su abuela estaba en el distrito, con la dirección de la primera página del cuaderno del turno. Mori firmó como **garante** (保証人).
+- En español: «la carpeta de Mio», «el terraplén», «la verdulería», «la casa compartida», «el centro de día», «la diálisis», «la declaración de impuestos». Ningún personaje del reparto marca el género del jugador.
+
+## Hilos, noche por noche
+
+- **Mio**: 65 primera noche, error tapado; 68 se duerme, choca con el repartidor, keigo; 71 la llamada al hospital, la hacés vos; 76 la mandás a casa y se enoja; 81 tifón y fiebre: hace la noche sola; 86 la cuota, admite que no llega, eligen qué dejar; 90 resuelve sola al borracho de fin de año; 94 sostiene sola la noche de la nevada; 98 contesta y pregunta: se va de día en mayo y se queda una noche por semana.
+- **Tanaka y Mika**: 66 dos llaves y un reglamento; 78 el izakaya, «siendo estudiante», Obon en Osaka; 87 Mika vota, se muda en abril, la primera estampilla vieja (la usa Mika para escribirle a su mamá); 97 el recital del martes con entradas de adulto, la segunda estampilla (postal de Tanaka a la mamá de Mika, que se casa otra vez en mayo); le da la llave de casa para que la guarde. (Además, segundo en u95.)
+- **Satō-san**: 70 la caída, el seguro digital, el bastón (con Yuki); 83 acepta la evaluación si está Mio; 88 cierra la verdulería, ayudante los lunes, centro de día los jueves; 96 León, videollamada, vienen en verano.
+- **Yuki**: 72 suaviza un diagnóstico; 82 se lo cuenta al médico, se niega a mentir por la esposa, Keiko, aprueba el posgrado; 91 entrega la tesis sobre neutralidad, los Ramos le agradecen; (70: ayuda a Satō-san; 99: sale de la guardia).
+- **Ken**: 67 primero de secundaria, Sōta falta; 77 la puerta de Sōta, aprender a acompañar; 85 Sōta en el festival, reconciliación con la mamá; 92 primera nevada con Sōta, que decide solo.
+- **Lucía**: 69 la visa vence, el registro de la abuela; 75 trámite con Tao, Mori garante; 79 aprobada, ahora es un negocio; 95 declaración de impuestos con Tanaka, decide quedarse.
+- **Tao**: 73 protocolo y síndrome de impostora; 84 la queja, ensayo con Mio, práctica en noviembre; 93 víspera del examen práctico, entiende que enseñó a Mio.
+- **Mori**: 74 dos sobres; 80 reexamen, te deja los papeles, siembra colza; 89 pólipo sacado, acepta formar encargados, deja el local; 99 cuenta por qué pidió trabajar acá.
+
+## Estado de los hilos al final de la noche 99
+
+- **Vos**: seguís a cargo de la noche. Por primera vez en un año pasás una noche afuera; Mio tiene tu llave por esa noche. No escribís nada: el cuaderno del turno sigue lleno bajo el mostrador, es de Lucía, y no se empieza otro.
+- **Mio**: de mayo en adelante trabaja de día de programadora y hace una noche por semana en ヨルマート, como Tao. Su mamá vuelve a la peluquería en abril, medio día. La carpeta transparente ya no tiene papeles de hospital. Aprendió a decir que no y a pedir ayuda (la trabajadora social del hospital, u86).
+- **Mori**: 65 años; pólipo sacado en diciembre, control una vez por año. Desde abril forma encargados en el centro de capacitación dos días por semana y deja ヨルマート; llega un encargado nuevo de día. Contó por qué pidió trabajar acá: Hana se fue en barco; él perdió la dirección de ella, pero ella sabía esta; si alguna vez escribía, alguien tenía que estar en esta dirección. La carta nunca llegó; llegó Lucía. Sembró la colza en el terraplén porque el camino a la casa de té olía así (u61). Sigue con su gatito de manchas negras.
+- **Lucía**: residente de largo plazo por un año desde agosto (renueva en verano). El puesto はな es un negocio registrado, abre los fines de semana y hace su segundo hanami; tiene una agencia que le pide té para turistas. Presentó la declaración de impuestos en marzo. Decidió quedarse.
+- **Tanaka y Mika**: Mika (19 desde marzo) se muda a la casa compartida en abril; tiene la llave de la casa de su papá. Fueron juntos al recital del martes. Las dos estampillas de u38 se usaron. La mamá de Mika se casa otra vez en mayo; Tanaka le mandó una postal. Él volvió a casa sin mirar la hora del último tren.
+- **Satō-san**: ayudante los lunes (baño y compras pesadas), centro de día los jueves (karaoke), bastón decorado; sigue viniendo de noche al local. El bisnieto se llama **León (Leo)**; Haruto, Sofía y León vienen en verano. Tiene el gatito blanco.
+- **Yuki**: se recibió en marzo y empieza el posgrado en abril; la tesis fue sobre la neutralidad del intérprete médico. Keiko viene a Tokio en abril para un congreso. Sigue en el hospital del barrio.
+- **Ken y Sōta**: Ken (13) termina primero de secundaria; habló con su mamá de la noche de la tormenta. Sōta va a probar desde abril una sala especial de la escuela, dos horas por día: lo decidió él. Ken aprendió que acompañar no es arreglarle la vida a nadie. Mochi sigue en su casa.
+- **Tao**: empieza el segundo año de la escuela de hotelería; aprobó el examen práctico de febrero (lo cuenta en u99, en una línea); sigue una noche por semana en ヨルマート.
+- **El verdulero** cerró. **El señor Ramos** hace diálisis y sigue trabajando, con horario reducido.
+
+## Hilos abiertos para una posible temporada 4
+
+- El encargado nuevo de día: ¿quién es y cómo cambia el local?
+- Mio entre el trabajo de día y su noche semanal; su mamá de vuelta en la peluquería.
+- El verano de León en Tokio; Satō-san con el bisnieto en el río.
+- La renovación de la visa de Lucía y el puesto todo el año.
+- Sōta en abril; Ken en segundo año.
+- Yuki y el posgrado; Keiko en Tokio.
+- Mori fuera del local: ¿pasa de noche a tomar té?
+
+## Contradicciones encontradas al planear (registro)
+
+1. **«El chico nuevo»** (u64: narración, gancho y nota de autor; biblia T2 «Estado de los hilos»: «el chico nuevo… lo entrena Tao») frente a Mio, mujer → manda Mio. Resuelto: el texto de u64 (narración final y `hook`) ya dice «alguien nuevo».
+2. **Destino de los gatitos**: la nota de autor de u64 en `syllabus-n4.json` dice «Ken se queda con la madre y uno, Satō uno, Tanaka y Mika uno, Lucía uno, Yuki uno», pero el episodio u64 y esta biblia dicen Mika, la nena de al lado, el compañero de banco de Ken (Sōta), Mori y Satō-san → manda la biblia (la nota de u64 es un resto del plan).
+3. **Quién entrena**: u64 dice que a la persona nueva «la va a entrenar Tao»; esta temporada la entrenás vos y Tao la ayuda en su noche semanal → compatible: Tao le enseña la caja la primera hora (u65).

@@ -1,0 +1,301 @@
+[
+ {
+  "jp": "手術",
+  "kana": "しゅじゅつ",
+  "es": [
+   "operación (cirugía)"
+  ],
+  "pos": "vs",
+  "note": "手術を受ける = operarse."
+ },
+ {
+  "jp": "退院",
+  "kana": "たいいん",
+  "es": [
+   "alta (salir del hospital)"
+  ],
+  "pos": "vs",
+  "note": "Par con 入院 (internarse)."
+ },
+ {
+  "jp": "受け持つ",
+  "kana": "うけもつ",
+  "es": [
+   "estar a cargo (de un grupo o de pacientes)"
+  ],
+  "pos": "v5",
+  "note": "Docentes, enfermeros o encargados: 担任として受け持つ."
+ },
+ {
+  "jp": "受診",
+  "kana": "じゅしん",
+  "es": [
+   "ir a consulta (con el médico)"
+  ],
+  "pos": "vs",
+  "note": "受診する: asistir a la consulta en un hospital. No confundir con 受かる／うかる."
+ },
+ {
+  "jp": "申込書",
+  "kana": "もうしこみしょ",
+  "es": [
+   "formulario de solicitud"
+  ],
+  "pos": "n",
+  "note": "Papel que se llena para inscribirse o pedir algo."
+ },
+ {
+  "jp": "払い込む",
+  "kana": "はらいこむ",
+  "es": [
+   "depositar (un pago)"
+  ],
+  "pos": "v5",
+  "note": "Pagar poniendo dinero en una cuenta o en el banco o conbini."
+ },
+ {
+  "jp": "日付",
+  "kana": "ひづけ",
+  "es": [
+   "fecha (la anotada en un papel)"
+  ],
+  "pos": "n",
+  "note": "La fecha escrita en un documento; la fecha en sí es 日にち."
+ },
+ {
+  "jp": "付き合う",
+  "kana": "つきあう",
+  "es": [
+   "acompañar (hacerle compañía a alguien)",
+   "salir (como pareja)"
+  ],
+  "pos": "v5",
+  "note": "付き合ってください = «acompañame»; 彼と付き合っている = «sale con él»."
+ },
+ {
+  "jp": "気付く",
+  "kana": "きづく",
+  "es": [
+   "darse cuenta (notar algo)"
+  ],
+  "pos": "v5",
+  "note": "Percibir algo que antes pasaba inadvertido. Se lee きづく."
+ },
+ {
+  "jp": "呼び出す",
+  "kana": "よびだす",
+  "es": [
+   "llamar (hacer venir a alguien)"
+  ],
+  "pos": "v5",
+  "note": "Convocar a alguien a venir: 先生に呼び出された."
+ },
+ {
+  "jp": "呼び出し",
+  "kana": "よびだし",
+  "es": [
+   "convocatoria (aviso para que venga)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 呼び出す: 呼び出しのアナウンス."
+ },
+ {
+  "jp": "示す",
+  "kana": "しめす",
+  "es": [
+   "indicar (mostrar con claridad)"
+  ],
+  "pos": "v5",
+  "note": "Mostrar datos, una señal o una actitud."
+ },
+ {
+  "jp": "求める",
+  "kana": "もとめる",
+  "es": [
+   "solicitar (pedir con firmeza)",
+   "buscar"
+  ],
+  "pos": "v1",
+  "note": "説明を求める: pedir explicaciones; más formal que 頼む."
+ },
+ {
+  "jp": "要求",
+  "kana": "ようきゅう",
+  "es": [
+   "exigencia"
+  ],
+  "pos": "vs",
+  "note": "要求する: exigir algo que se considera un derecho."
+ },
+ {
+  "jp": "〜号室",
+  "kana": "ごうしつ",
+  "es": [
+   "habitación número 〜"
+  ],
+  "pos": "ctr",
+  "note": "Contador de habitaciones: 305号室 = «habitación 305»."
+ },
+ {
+  "jp": "リハビリ",
+  "kana": "リハビリ",
+  "es": [
+   "rehabilitación"
+  ],
+  "pos": "vs",
+  "note": "リハビリテーション abreviado; リハビリをする."
+ },
+ {
+  "jp": "ないせん",
+  "kana": "ないせん",
+  "es": [
+   "interno (extensión telefónica)"
+  ],
+  "pos": "n",
+  "note": "内線; el número interno de un teléfono de empresa u hospital."
+ },
+ {
+  "jp": "たんとう",
+  "kana": "たんとう",
+  "es": [
+   "estar a cargo (de un área o trámite)"
+  ],
+  "pos": "vs",
+  "note": "担当; 〜の担当の方 = «la persona a cargo de». Más de oficina que 受け持つ."
+ },
+ {
+  "jp": "限度",
+  "kana": "げんど",
+  "es": [
+   "tope (límite máximo)"
+  ],
+  "pos": "n",
+  "note": "El máximo que se puede cubrir o aguantar: 限度額 = monto máximo."
+ },
+ {
+  "jp": "早退",
+  "kana": "そうたい",
+  "es": [
+   "retirarse antes de hora (del trabajo o la escuela)"
+  ],
+  "pos": "vs",
+  "note": "Irse antes del horario habitual, con permiso."
+ },
+ {
+  "jp": "たいくつ",
+  "kana": "たいくつ",
+  "es": [
+   "aburrido (por falta de estímulo)"
+  ],
+  "pos": "adj-na",
+  "note": "退屈; aburrimiento de quien no tiene nada que hacer; no es «aburrido» de 面白くない en general."
+ },
+ {
+  "jp": "受かる",
+  "kana": "うかる",
+  "es": [
+   "aprobar (salir bien en un examen de ingreso)"
+  ],
+  "pos": "v5",
+  "note": "Pasar un examen de ingreso o de certificación. Termina en る pero es godan. No confundir con 受診."
+ },
+ {
+  "jp": "遠回し",
+  "kana": "とおまわし",
+  "es": [
+   "indirecto (que da rodeos)"
+  ],
+  "pos": "adj-na",
+  "note": "遠回しに言う: decir las cosas con vueltas. También sustantivo (un rodeo)."
+ },
+ {
+  "jp": "はきはき",
+  "kana": "はきはき",
+  "es": [
+   "con claridad y soltura"
+  ],
+  "pos": "adv",
+  "note": "Hablar o responder con voz clara y decisión; también はきはきする."
+ },
+ {
+  "jp": "本人",
+  "kana": "ほんにん",
+  "es": [
+   "la persona misma (el interesado)"
+  ],
+  "pos": "n",
+  "note": "El interesado en un trámite; par de formulario con 代理."
+ },
+ {
+  "jp": "代理",
+  "kana": "だいり",
+  "es": [
+   "representación (actuar en nombre de otro)"
+  ],
+  "pos": "vs",
+  "note": "代理人 = apoderado. 本人 y 代理 aparecen juntos en los formularios."
+ },
+ {
+  "jp": "込める",
+  "kana": "こめる",
+  "es": [
+   "poner (esmero, sentimiento)"
+  ],
+  "pos": "v1",
+  "note": "心を込める: hacerlo con el corazón; también «cargar» una bala."
+ },
+ {
+  "jp": "付近",
+  "kana": "ふきん",
+  "es": [
+   "alrededores (cercanías)"
+  ],
+  "pos": "n",
+  "note": "この付近 = «por esta zona»; más escrito que 近く."
+ },
+ {
+  "jp": "求人",
+  "kana": "きゅうじん",
+  "es": [
+   "oferta de empleo"
+  ],
+  "pos": "n",
+  "note": "La empresa busca personal: 求人広告."
+ },
+ {
+  "jp": "退職",
+  "kana": "たいしょく",
+  "es": [
+   "renunciar (dejar el empleo)"
+  ],
+  "pos": "vs",
+  "note": "Dejar el trabajo, por propia decisión o jubilación; más formal que やめる."
+ },
+ {
+  "jp": "受け入れる",
+  "kana": "うけいれる",
+  "es": [
+   "aceptar (recibir)"
+  ],
+  "pos": "v1",
+  "note": "Recibir a alguien o aceptar una opinión o una condición."
+ },
+ {
+  "jp": "用紙",
+  "kana": "ようし",
+  "es": [
+   "hoja de formulario"
+  ],
+  "pos": "n",
+  "note": "La hoja preparada para un fin: 記入用紙. Parecido a 申込書 pero más general."
+ },
+ {
+  "jp": "午前中",
+  "kana": "ごぜんちゅう",
+  "es": [
+   "durante la mañana"
+  ],
+  "pos": "n",
+  "note": "«Antes del mediodía»; también adverbial: 午前中に来てください."
+ }
+]

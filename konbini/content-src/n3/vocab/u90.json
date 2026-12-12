@@ -1,0 +1,287 @@
+[
+ {
+  "jp": "警備",
+  "kana": "けいび",
+  "es": [
+   "vigilancia (seguridad de un lugar)"
+  ],
+  "pos": "vs",
+  "note": "Lo que hace un guardia en un edificio o evento."
+ },
+ {
+  "jp": "警告",
+  "kana": "けいこく",
+  "es": [
+   "advertencia (aviso de peligro)"
+  ],
+  "pos": "vs",
+  "note": "Más serio que 注意; se da antes de una sanción o un peligro."
+ },
+ {
+  "jp": "警官",
+  "kana": "けいかん",
+  "es": [
+   "policía (agente)"
+  ],
+  "pos": "n",
+  "note": "Forma común de decir «agente de policía»; en cartas y noticias también 警察官."
+ },
+ {
+  "jp": "警備員",
+  "kana": "けいびいん",
+  "es": [
+   "guardia de seguridad"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "備える",
+  "kana": "そなえる",
+  "es": [
+   "prepararse (para algo que puede pasar)"
+  ],
+  "pos": "v1",
+  "note": "Se usa con に: 地震に備える. Distinto de 準備する, que es preparar algo concreto."
+ },
+ {
+  "jp": "除く",
+  "kana": "のぞく",
+  "es": [
+   "excluir (dejar fuera)"
+  ],
+  "pos": "v5",
+  "note": "Ojo: 覗く (のぞく, espiar) suena igual. Típico: 〜を除いて, «salvo»."
+ },
+ {
+  "jp": "除夜",
+  "kana": "じょや",
+  "es": [
+   "noche de fin de año (la de las campanadas)"
+  ],
+  "pos": "n",
+  "note": "Se dice sobre todo en 除夜の鐘: las 108 campanadas del templo."
+ },
+ {
+  "jp": "交通",
+  "kana": "こうつう",
+  "es": [
+   "tránsito (transporte y circulación)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 交通事故, 交通費."
+ },
+ {
+  "jp": "交差点",
+  "kana": "こうさてん",
+  "es": [
+   "intersección (cruce de calles)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "時刻",
+  "kana": "じこく",
+  "es": [
+   "hora (momento exacto del día)"
+  ],
+  "pos": "n",
+  "note": "Más formal y preciso que 時間 (duración); lo que marca un reloj o un horario."
+ },
+ {
+  "jp": "深刻",
+  "kana": "しんこく",
+  "es": [
+   "grave (de peso serio)"
+  ],
+  "pos": "adj-na",
+  "note": "Una situación seria, no solo molesta. Suena igual que 申告 (u79)."
+ },
+ {
+  "jp": "打つ",
+  "kana": "うつ",
+  "es": [
+   "golpear (dar un golpe)"
+  ],
+  "pos": "v5",
+  "note": "También teclear (キーを打つ), poner una inyección, escribir un mensaje. No confundir con 撃つ (disparar) ni 討つ."
+ },
+ {
+  "jp": "打ち合わせ",
+  "kana": "うちあわせ",
+  "es": [
+   "reunión previa (para coordinar)"
+  ],
+  "pos": "vs",
+  "note": "Una charla de trabajo para acordar los detalles; más informal que 会議."
+ },
+ {
+  "jp": "逃す",
+  "kana": "のがす",
+  "es": [
+   "dejar escapar"
+  ],
+  "pos": "v5",
+  "note": "Una oportunidad o un tren que se pierde por poco; transitivo (intransitivo: 逃げる; 逃がす es «dejar escapar a propósito»)."
+ },
+ {
+  "jp": "見逃す",
+  "kana": "みのがす",
+  "es": [
+   "pasar por alto (no ver o dejar pasar)"
+  ],
+  "pos": "v5",
+  "note": "Ver algo y no actuar, o no notarlo; también «perderse un programa»."
+ },
+ {
+  "jp": "恐怖",
+  "kana": "きょうふ",
+  "es": [
+   "terror (miedo profundo)"
+  ],
+  "pos": "n",
+  "note": "Es el miedo como sentimiento, más fuerte que 不安."
+ },
+ {
+  "jp": "恐ろしい",
+  "kana": "おそろしい",
+  "es": [
+   "espantoso (que da miedo)"
+  ],
+  "pos": "adj-i",
+  "note": "Más fuerte y más escrito que 怖い."
+ },
+ {
+  "jp": "怖がる",
+  "kana": "こわがる",
+  "es": [
+   "asustarse (mostrar miedo)"
+  ],
+  "pos": "v5",
+  "note": "Se usa para terceros: 子どもが犬を怖がる. Para uno mismo se dice 怖い."
+ },
+ {
+  "jp": "よっぱらい",
+  "kana": "よっぱらい",
+  "es": [
+   "borracho (persona ebria)"
+  ],
+  "pos": "n",
+  "note": "Normalmente en kana; se escribe también 酔っ払い."
+ },
+ {
+  "jp": "年越し",
+  "kana": "としこし",
+  "es": [
+   "despedida del año (pasar a año nuevo)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 年越しそば, el soba de Nochevieja."
+ },
+ {
+  "jp": "大みそか",
+  "kana": "おおみそか",
+  "es": [
+   "Nochevieja (31 de diciembre)"
+  ],
+  "pos": "n",
+  "note": "Se escribe también 大晦日. Se lee おおみそか, no おおつごもり."
+ },
+ {
+  "jp": "めいわく",
+  "kana": "めいわく",
+  "es": [
+   "molestia (que se causa a otros)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 迷惑. Típico: 迷惑をかける, ご迷惑をおかけしました. Es lo que provoca el borracho."
+ },
+ {
+  "jp": "からむ",
+  "kana": "からむ",
+  "es": [
+   "provocar (molestar a alguien, típico del borracho)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 絡む. Con に: 客にからむ. Literalmente «enredarse», y también «tener que ver con»."
+ },
+ {
+  "jp": "交流",
+  "kana": "こうりゅう",
+  "es": [
+   "intercambio (contacto entre personas o grupos)"
+  ],
+  "pos": "vs",
+  "note": "Ej.: 国際交流. Distinto de 交換 (cambiar objetos)."
+ },
+ {
+  "jp": "打ち明ける",
+  "kana": "うちあける",
+  "es": [
+   "confesar (contar un secreto)"
+  ],
+  "pos": "v1",
+  "note": "Contar algo íntimo a alguien de confianza."
+ },
+ {
+  "jp": "はらはら",
+  "kana": "はらはら",
+  "es": [
+   "con el corazón en la boca (mirando algo arriesgado)"
+  ],
+  "pos": "adv",
+  "note": "Onomatopeya: ansiedad al ver algo que puede salir mal. Con する: はらはらする."
+ },
+ {
+  "jp": "通報",
+  "kana": "つうほう",
+  "es": [
+   "aviso a las autoridades (dar parte)"
+  ],
+  "pos": "vs",
+  "note": "Llamar para informar de un hecho: 警察に通報する."
+ },
+ {
+  "jp": "年明け",
+  "kana": "としあけ",
+  "es": [
+   "comienzo del año (justo después de pasar a año nuevo)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 年明けに会いましょう, «nos vemos pasado el Año Nuevo»."
+ },
+ {
+  "jp": "初もうで",
+  "kana": "はつもうで",
+  "es": [
+   "primera visita al templo del año"
+  ],
+  "pos": "n",
+  "note": "Se escribe 初詣."
+ },
+ {
+  "jp": "おみくじ",
+  "kana": "おみくじ",
+  "es": [
+   "papelito de la suerte (del templo)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 御神籤 o お神籤; se compra en el templo."
+ },
+ {
+  "jp": "恐らく",
+  "kana": "おそらく",
+  "es": [
+   "probablemente (con cierta preocupación)"
+  ],
+  "pos": "adv",
+  "note": "Suele ir con でしょう, だろう o と思う. Más formal que たぶん."
+ },
+ {
+  "jp": "時刻表",
+  "kana": "じこくひょう",
+  "es": [
+   "horario de trenes (tabla de horarios)"
+  ],
+  "pos": "n"
+ }
+]

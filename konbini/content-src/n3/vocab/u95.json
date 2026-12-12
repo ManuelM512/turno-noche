@@ -1,0 +1,295 @@
+[
+ {
+  "jp": "口座",
+  "kana": "こうざ",
+  "es": [
+   "cuenta bancaria"
+  ],
+  "pos": "n",
+  "note": "Se abre una cuenta: 口座を開く. No es 'cuenta' de restaurante (お勘定)."
+ },
+ {
+  "jp": "座席",
+  "kana": "ざせき",
+  "es": [
+   "asiento (plaza reservada)"
+  ],
+  "pos": "n",
+  "note": "Asiento de tren, avión o cine; no el mueble 'silla' (いす)."
+ },
+ {
+  "jp": "正座",
+  "kana": "せいざ",
+  "es": [
+   "sentarse de rodillas (a la japonesa)"
+  ],
+  "pos": "vs",
+  "note": "Postura formal sobre las piernas; también se dice 正座する."
+ },
+ {
+  "jp": "財産",
+  "kana": "ざいさん",
+  "es": [
+   "patrimonio",
+   "bienes"
+  ],
+  "pos": "n",
+  "note": "Todo lo que alguien posee; también 'tesoro' figurado (健康は財産だ)."
+ },
+ {
+  "jp": "保存",
+  "kana": "ほぞん",
+  "es": [
+   "guardar (conservar un archivo o alimento)"
+  ],
+  "pos": "vs",
+  "note": "Archivos: データを保存する. Alimentos: 保存食."
+ },
+ {
+  "jp": "存在",
+  "kana": "そんざい",
+  "es": [
+   "existencia (lo que existe)"
+  ],
+  "pos": "vs",
+  "note": "También 'presencia' de alguien (大きな存在)."
+ },
+ {
+  "jp": "ご存じ",
+  "kana": "ごぞんじ",
+  "es": [
+   "saber (forma honorífica de 知る)"
+  ],
+  "pos": "n",
+  "note": "Honorífico: ご存じですか, 'usted sabe'. Para uno mismo se usa 存じています/存じ上げる."
+ },
+ {
+  "jp": "容易",
+  "kana": "ようい",
+  "es": [
+   "sencillo (sin complicaciones)",
+   "simple"
+  ],
+  "pos": "adj-na",
+  "note": "Formal; suena igual que 用意 (preparativo, u45). 容易な問題."
+ },
+ {
+  "jp": "易しい",
+  "kana": "やさしい",
+  "es": [
+   "fácil (de entender o resolver)"
+  ],
+  "pos": "adj-i",
+  "note": "Suena igual que 優しい (amable, u23); acá es la dificultad. Opuesto: 難しい."
+ },
+ {
+  "jp": "不満",
+  "kana": "ふまん",
+  "es": [
+   "disconformidad",
+   "descontento"
+  ],
+  "pos": "n",
+  "note": "Queja que uno guarda: 不満がある. Opuesto de 満足."
+ },
+ {
+  "jp": "満足",
+  "kana": "まんぞく",
+  "es": [
+   "satisfacción (estar conforme)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 満足する o 満足な結果; opuesto de 不満."
+ },
+ {
+  "jp": "未満",
+  "kana": "みまん",
+  "es": [
+   "menos de (sin incluir el número)"
+  ],
+  "pos": "n",
+  "note": "18歳未満 = menores de 18 (el 18 no entra). Distinto de 以下, que sí incluye el número."
+ },
+ {
+  "jp": "向く",
+  "kana": "むく",
+  "es": [
+   "mirar hacia",
+   "orientarse a"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: 右を向く. También 'ser apto' (向いている). Par transitivo: 向ける."
+ },
+ {
+  "jp": "向ける",
+  "kana": "むける",
+  "es": [
+   "dirigir (algo hacia)"
+  ],
+  "pos": "v1",
+  "note": "Transitivo: カメラを向ける. Par intransitivo: 向く."
+ },
+ {
+  "jp": "向かう",
+  "kana": "むかう",
+  "es": [
+   "encaminarse a"
+  ],
+  "pos": "v5",
+  "note": "Ir hacia un lugar: 駅に向かう. También 'hacerle frente' a algo."
+ },
+ {
+  "jp": "方向",
+  "kana": "ほうこう",
+  "es": [
+   "dirección (rumbo)"
+  ],
+  "pos": "n",
+  "note": "Rumbo en el espacio o en el plan de vida; no es 'dirección postal' (住所)."
+ },
+ {
+  "jp": "招待状",
+  "kana": "しょうたいじょう",
+  "es": [
+   "invitación (la carta o tarjeta)"
+  ],
+  "pos": "n",
+  "note": "El papel o mensaje de invitación; el acto es 招待."
+ },
+ {
+  "jp": "件",
+  "kana": "けん",
+  "es": [
+   "asunto (el caso del que se habla)"
+  ],
+  "pos": "n",
+  "note": "Se usa en cartas y reuniones: その件. También cuenta casos (一件)."
+ },
+ {
+  "jp": "用件",
+  "kana": "ようけん",
+  "es": [
+   "asunto a tratar (el motivo de una visita o llamada)"
+  ],
+  "pos": "n",
+  "note": "Motivo concreto de una visita o llamada: ご用件は？"
+ },
+ {
+  "jp": "事件",
+  "kana": "じけん",
+  "es": [
+   "suceso (caso, incidente)"
+  ],
+  "pos": "n",
+  "note": "Hecho llamativo, a menudo policial: 殺人事件."
+ },
+ {
+  "jp": "平和",
+  "kana": "へいわ",
+  "es": [
+   "paz (ausencia de guerra)"
+  ],
+  "pos": "adj-na",
+  "note": "También sirve como adjetivo: 平和な町. No es 'tranquilidad' personal."
+ },
+ {
+  "jp": "和食",
+  "kana": "わしょく",
+  "es": [
+   "comida japonesa"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 洋食 (comida occidental)."
+ },
+ {
+  "jp": "和室",
+  "kana": "わしつ",
+  "es": [
+   "habitación de tatami"
+  ],
+  "pos": "n",
+  "note": "Pieza de estilo japonés con tatami; opuesto: 洋室."
+ },
+ {
+  "jp": "和風",
+  "kana": "わふう",
+  "es": [
+   "estilo japonés"
+  ],
+  "pos": "n",
+  "note": "Se usa como adjetivo con の o delante: 和風ハンバーグ."
+ },
+ {
+  "jp": "感覚",
+  "kana": "かんかく",
+  "es": [
+   "sensación (percepción de los sentidos)",
+   "sentido (para algo)"
+  ],
+  "pos": "n",
+  "note": "También criterio personal: お金の感覚. Distinto de 気持ち (ánimo)."
+ },
+ {
+  "jp": "目覚まし",
+  "kana": "めざまし",
+  "es": [
+   "despertador"
+  ],
+  "pos": "n",
+  "note": "Forma corta de 目覚まし時計; también se usa en 目覚ましをかける."
+ },
+ {
+  "jp": "経費",
+  "kana": "けいひ",
+  "es": [
+   "gastos deducibles (costos del negocio)"
+  ],
+  "pos": "n",
+  "note": "Lo que un negocio gasta para funcionar: 経費で落とす."
+ },
+ {
+  "jp": "売り上げ",
+  "kana": "うりあげ",
+  "es": [
+   "ventas (lo facturado)"
+  ],
+  "pos": "n",
+  "note": "Total vendido; no es la ganancia (利益)."
+ },
+ {
+  "jp": "ちょうぼ",
+  "kana": "ちょうぼ",
+  "es": [
+   "libro de cuentas"
+  ],
+  "pos": "n",
+  "note": "Se escribe 帳簿; acá va en kana."
+ },
+ {
+  "jp": "赤字",
+  "kana": "あかじ",
+  "es": [
+   "déficit (números rojos)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 黒字. 赤字になる = dar pérdida."
+ },
+ {
+  "jp": "黒字",
+  "kana": "くろじ",
+  "es": [
+   "superávit (números negros)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 赤字. El puesto dio 黒字: ganó más de lo que gastó."
+ },
+ {
+  "jp": "居場所",
+  "kana": "いばしょ",
+  "es": [
+   "lugar propio (donde uno pertenece)"
+  ],
+  "pos": "n",
+  "note": "Sitio donde uno se siente aceptado; también 'paradero' (居場所がわからない)."
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "jp": "居酒屋",
+  "kana": "いざかや",
+  "es": [
+   "izakaya (bar japonés de comida y bebida)",
+   "taberna japonesa"
+  ],
+  "pos": "n",
+  "note": "Lugar de platitos y bebidas por la noche. Rendaku: 酒 さか → ざか."
+ },
+ {
+  "jp": "日本酒",
+  "kana": "にほんしゅ",
+  "es": [
+   "sake (bebida japonesa de arroz)",
+   "vino de arroz"
+  ],
+  "pos": "n",
+  "note": "En japonés 酒 es alcohol en general; 日本酒 precisa la bebida de arroz."
+ },
+ {
+  "jp": "酒屋",
+  "kana": "さかや",
+  "es": [
+   "licorería (tienda de bebidas)",
+   "almacén de bebidas"
+  ],
+  "pos": "n",
+  "note": "Tienda que vende sake, cerveza y otros alcoholes; 酒 se lee さか en el compuesto."
+ },
+ {
+  "jp": "収入",
+  "kana": "しゅうにゅう",
+  "es": [
+   "ingresos (lo que se cobra)",
+   "entradas de dinero"
+  ],
+  "pos": "n",
+  "note": "Dinero que se recibe por trabajo o negocio; opuesto de 支出. Más amplio que 給料."
+ },
+ {
+  "jp": "吸収",
+  "kana": "きゅうしゅう",
+  "es": [
+   "absorber (líquido, conocimiento)",
+   "asimilar"
+  ],
+  "pos": "vs",
+  "note": "Chupar y asimilar: 水分を吸収する, 知識を吸収する."
+ },
+ {
+  "jp": "工夫",
+  "kana": "くふう",
+  "es": [
+   "ingeniárselas (idear un recurso)",
+   "idear una solución"
+  ],
+  "pos": "vs",
+  "note": "Pensar un modo ingenioso para lograr algo: 工夫して節約する. Lectura くふう, no こうふ."
+ },
+ {
+  "jp": "夫婦",
+  "kana": "ふうふ",
+  "es": [
+   "matrimonio (la pareja casada)",
+   "esposos"
+  ],
+  "pos": "n",
+  "note": "Lectura ふうふ (夫 como ふう). 夫婦げんか = pelea de matrimonio."
+ },
+ {
+  "jp": "主婦",
+  "kana": "しゅふ",
+  "es": [
+   "ama de casa",
+   "amo de casa"
+  ],
+  "pos": "n",
+  "note": "Quien lleva la casa; palabra corriente, aunque la tarea se asocia a la mujer."
+ },
+ {
+  "jp": "娘さん",
+  "kana": "むすめさん",
+  "es": [
+   "hija (ajena, con respeto)",
+   "la hija de usted"
+  ],
+  "pos": "n",
+  "note": "Para la hija de otro; la propia es 娘."
+ },
+ {
+  "jp": "遅番",
+  "kana": "おそばん",
+  "es": [
+   "turno tarde",
+   "turno de la tarde-noche"
+  ],
+  "pos": "n",
+  "note": "Turno que entra y sale tarde; 遅 se lee おそ (kun). Opuesto 早番."
+ },
+ {
+  "jp": "早番",
+  "kana": "はやばん",
+  "es": [
+   "turno temprano",
+   "turno de la mañana"
+  ],
+  "pos": "n",
+  "note": "Turno que arranca temprano; 早 se lee はや. Opuesto 遅番."
+ },
+ {
+  "jp": "深夜",
+  "kana": "しんや",
+  "es": [
+   "altas horas de la noche (madrugada)",
+   "medianoche pasada"
+  ],
+  "pos": "n",
+  "note": "Entre las 23 y la madrugada; 深夜バイト. Más tarde que 夜中."
+ },
+ {
+  "jp": "深さ",
+  "kana": "ふかさ",
+  "es": [
+   "profundidad (medida)",
+   "hondura"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 深い: 川の深さ."
+ },
+ {
+  "jp": "寝不足",
+  "kana": "ねぶそく",
+  "es": [
+   "falta de sueño (dormir poco)",
+   "no haber dormido bien"
+  ],
+  "pos": "n",
+  "note": "Dormir menos de lo necesario: 寝不足で頭が痛い. Lectura ねぶそく."
+ },
+ {
+  "jp": "寝顔",
+  "kana": "ねがお",
+  "es": [
+   "cara dormida (rostro al dormir)",
+   "semblante dormido"
+  ],
+  "pos": "n",
+  "note": "El rostro de alguien que duerme: 子どもの寝顔. Rendaku: かお → がお."
+ },
+ {
+  "jp": "月末",
+  "kana": "げつまつ",
+  "es": [
+   "fin de mes (cierre del mes)",
+   "últimos días del mes"
+  ],
+  "pos": "n",
+  "note": "Plazos y cuentas: 月末までに."
+ },
+ {
+  "jp": "年末",
+  "kana": "ねんまつ",
+  "es": [
+   "fin de año (cierre del año)",
+   "últimos días del año"
+  ],
+  "pos": "n",
+  "note": "Fin de diciembre y vacaciones: 年末年始."
+ },
+ {
+  "jp": "末っ子",
+  "kana": "すえっこ",
+  "es": [
+   "benjamín (el hijo menor)",
+   "el menor de los hermanos"
+  ],
+  "pos": "n",
+  "note": "Se dice de varón o de mujer; 末 se lee すえ."
+ },
+ {
+  "jp": "余る",
+  "kana": "あまる",
+  "es": [
+   "sobrar (quedar de más)",
+   "quedar de resto"
+  ],
+  "pos": "v5",
+  "note": "Godan, intransitivo: お金が余る. 手に余る = ser demasiado para uno."
+ },
+ {
+  "jp": "余分",
+  "kana": "よぶん",
+  "es": [
+   "sobrante (de más)",
+   "excedente"
+  ],
+  "pos": "adj-na",
+  "note": "Lo que sobra de lo necesario: 余分なお金. Más neutro que よけい (u77), que suele molestar."
+ },
+ {
+  "jp": "やちん",
+  "kana": "やちん",
+  "es": [
+   "alquiler (pago mensual de la vivienda)",
+   "canon de arriendo"
+  ],
+  "pos": "n",
+  "note": "Escrito 家賃; lo que se paga al propietario cada mes."
+ },
+ {
+  "jp": "かせぐ",
+  "kana": "かせぐ",
+  "es": [
+   "ganarse (dinero trabajando)",
+   "ganarse la vida"
+  ],
+  "pos": "v5",
+  "note": "Escrito 稼ぐ: 生活費をかせぐ. Subraya el esfuerzo de ganarlo."
+ },
+ {
+  "jp": "おぼん",
+  "kana": "おぼん",
+  "es": [
+   "bandeja (para servir)",
+   "fuente de servir"
+  ],
+  "pos": "n",
+  "note": "Escrito お盆. Ojo: お盆 también es la fiesta de agosto de visita a los antepasados."
+ },
+ {
+  "jp": "きせい",
+  "kana": "きせい",
+  "es": [
+   "volver al pueblo (visita a la casa de los padres)",
+   "regresar al hogar natal"
+  ],
+  "pos": "vs",
+  "note": "Escrito 帰省: 年末に帰省する. Volver a la casa familiar o al lugar de origen."
+ },
+ {
+  "jp": "帰り道",
+  "kana": "かえりみち",
+  "es": [
+   "camino de regreso (volviendo)",
+   "vuelta a casa"
+  ],
+  "pos": "n",
+  "note": "Por dónde se vuelve: 帰り道で会う."
+ },
+ {
+  "jp": "一人前",
+  "kana": "いちにんまえ",
+  "es": [
+   "adulto hecho y derecho (que se vale por sí)",
+   "porción individual"
+  ],
+  "pos": "n",
+  "note": "一人前になる = ser plenamente capaz; también «una porción» (ラーメン一人前). Lectura いちにんまえ."
+ },
+ {
+  "jp": "夜更かし",
+  "kana": "よふかし",
+  "es": [
+   "trasnochar (quedarse despierto hasta tarde)",
+   "acostarse tarde"
+  ],
+  "pos": "vs",
+  "note": "Quedarse despierto hasta muy tarde: 夜更かしして寝不足になる."
+ },
+ {
+  "jp": "口出し",
+  "kana": "くちだし",
+  "es": [
+   "meterse (opinar sin que lo pidan)",
+   "intromisión"
+  ],
+  "pos": "vs",
+  "note": "Dar opiniones en cosas ajenas: 口出しするな. Tono de reproche."
+ },
+ {
+  "jp": "言い返す",
+  "kana": "いいかえす",
+  "es": [
+   "replicar (contestar con una réplica)",
+   "contestarle"
+  ],
+  "pos": "v5",
+  "note": "Responder a lo que alguien dijo, a menudo con enojo: 親に言い返す."
+ },
+ {
+  "jp": "すなお",
+  "kana": "すなお",
+  "es": [
+   "sincero (franco y sin resistencia)",
+   "dócil"
+  ],
+  "pos": "adj-na",
+  "note": "Escrito 素直; aceptar sin vueltas: 素直にあやまる."
+ },
+ {
+  "jp": "子ばなれ",
+  "kana": "こばなれ",
+  "es": [
+   "soltar a los hijos (que los padres los dejen volar)",
+   "independencia respecto de los hijos"
+  ],
+  "pos": "vs",
+  "note": "Escrito 子離れ; los padres aprenden a soltar: 子離れできない親. Par de 親ばなれ."
+ },
+ {
+  "jp": "たまる",
+  "kana": "たまる",
+  "es": [
+   "acumularse (juntarse con el tiempo)",
+   "amontonarse"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: ストレスがたまる. El transitivo es ためる."
+ }
+]

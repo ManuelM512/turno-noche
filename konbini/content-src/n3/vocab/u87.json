@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "不便",
+  "kana": "ふべん",
+  "es": [
+   "incómodo (poco práctico)"
+  ],
+  "pos": "adj-na",
+  "note": "Contrario de 便利. Se dice 不便な場所, 不便を感じる."
+ },
+ {
+  "jp": "便",
+  "kana": "びん",
+  "es": [
+   "servicio de transporte (correo, vuelo)"
+  ],
+  "pos": "n",
+  "note": "Aparece en 郵便, 航空便, 午後の便. Se lee びん (servicio) y べん (comodidad) en 不便 y 便利."
+ },
+ {
+  "jp": "宅配便",
+  "kana": "たくはいびん",
+  "es": [
+   "envío a domicilio (paquetería)"
+  ],
+  "pos": "n",
+  "note": "Servicio de paquetes que llegan a la puerta. Se lee たくはいびん, con 便 = びん."
+ },
+ {
+  "jp": "便せん",
+  "kana": "びんせん",
+  "es": [
+   "papel de cartas"
+  ],
+  "pos": "n",
+  "note": "Se escribe 便箋; acá va en kana. Hojas para escribir una carta, a menudo con renglones."
+ },
+ {
+  "jp": "賛成",
+  "kana": "さんせい",
+  "es": [
+   "estar a favor (de una propuesta)"
+  ],
+  "pos": "vs",
+  "note": "Se usa 賛成する o 〜に賛成だ. Contrario: 反対."
+ },
+ {
+  "jp": "違反",
+  "kana": "いはん",
+  "es": [
+   "infracción (violación de una norma)"
+  ],
+  "pos": "vs",
+  "note": "Se infringe una regla o ley: ルール違反, 交通違反."
+ },
+ {
+  "jp": "間違う",
+  "kana": "まちがう",
+  "es": [
+   "equivocarse (hacer algo mal)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Intransitivo: 答えが間違う; transitivo: 道を間違う. Compuesto con 間違い (error)."
+ },
+ {
+  "jp": "越える",
+  "kana": "こえる",
+  "es": [
+   "cruzar (pasar por encima de un límite)"
+  ],
+  "pos": "v1",
+  "note": "Pasar un monte, una frontera o un límite: 山を越える. Con 超える (superar una cantidad) suena igual."
+ },
+ {
+  "jp": "乗り越える",
+  "kana": "のりこえる",
+  "es": [
+   "superar (un obstáculo o una dificultad)"
+  ],
+  "pos": "v1",
+  "note": "Literal: pasar por encima. Se dice 困難を乗り越える."
+ },
+ {
+  "jp": "引っ越し",
+  "kana": "ひっこし",
+  "es": [
+   "mudanza"
+  ],
+  "pos": "vs",
+  "note": "Se usa 引っ越しする, o el verbo 引っ越す (godan)."
+ },
+ {
+  "jp": "昨年",
+  "kana": "さくねん",
+  "es": [
+   "el año pasado (formal)"
+  ],
+  "pos": "n",
+  "note": "Registro formal; en conversación 去年. Complementa 昨日 (きのう)."
+ },
+ {
+  "jp": "昨夜",
+  "kana": "さくや",
+  "es": [
+   "anoche (formal)"
+  ],
+  "pos": "n",
+  "note": "Registro formal o escrito; en conversación ゆうべ."
+ },
+ {
+  "jp": "内緒",
+  "kana": "ないしょ",
+  "es": [
+   "secreto (que no se cuenta a otros)"
+  ],
+  "pos": "n",
+  "note": "Algo que se oculta a alguien en particular: 内緒にする. Más ligero y personal que 秘密."
+ },
+ {
+  "jp": "暮らす",
+  "kana": "くらす",
+  "es": [
+   "vivir (llevar la vida)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Se refiere al modo de vivir día a día: 一人で暮らす. 住む es el lugar donde se vive."
+ },
+ {
+  "jp": "暮らし",
+  "kana": "くらし",
+  "es": [
+   "vida cotidiana (modo de vivir)"
+  ],
+  "pos": "n",
+  "note": "Lo del día a día: 暮らしが楽だ, 新しい暮らし."
+ },
+ {
+  "jp": "家庭",
+  "kana": "かてい",
+  "es": [
+   "hogar (la familia como unidad)"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 過程 (u83). 家庭を持つ: formar una familia."
+ },
+ {
+  "jp": "庭",
+  "kana": "にわ",
+  "es": [
+   "jardín (de una casa)"
+  ],
+  "pos": "n",
+  "note": "Jardín de una vivienda."
+ },
+ {
+  "jp": "元妻",
+  "kana": "もとつま",
+  "es": [
+   "ex esposa"
+  ],
+  "pos": "n",
+  "note": "Dicho sin carga, solo describe. Contrario: 元夫."
+ },
+ {
+  "jp": "夫妻",
+  "kana": "ふさい",
+  "es": [
+   "matrimonio (marido y mujer, formal)"
+  ],
+  "pos": "n",
+  "note": "Se usa con apellido: 田中夫妻. Suena formal."
+ },
+ {
+  "jp": "探し物",
+  "kana": "さがしもの",
+  "es": [
+   "objeto buscado (lo que se anda buscando)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 探す + 物. 探し物は何ですか: ¿qué está buscando?"
+ },
+ {
+  "jp": "部屋探し",
+  "kana": "へやさがし",
+  "es": [
+   "búsqueda de cuarto (para alquilar)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 部屋探しをする."
+ },
+ {
+  "jp": "足す",
+  "kana": "たす",
+  "es": [
+   "sumar (agregar una cantidad)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Sumar o agregar: 二に三を足す, 塩を足す. Contrario: 引く."
+ },
+ {
+  "jp": "シェアハウス",
+  "kana": "シェアハウス",
+  "es": [
+   "casa compartida"
+  ],
+  "pos": "n",
+  "note": "Del inglés share house: varios inquilinos con habitaciones propias y espacios comunes."
+ },
+ {
+  "jp": "同居",
+  "kana": "どうきょ",
+  "es": [
+   "convivir (vivir bajo el mismo techo)"
+  ],
+  "pos": "vs",
+  "note": "Con familia u otras personas: 親と同居する. Contrario: 別居."
+ },
+ {
+  "jp": "別居",
+  "kana": "べっきょ",
+  "es": [
+   "vivir separados (en casas distintas)"
+  ],
+  "pos": "vs",
+  "note": "Familiares o pareja que viven en casas distintas. Contrario: 同居."
+ },
+ {
+  "jp": "思い違い",
+  "kana": "おもいちがい",
+  "es": [
+   "malentendido propio (idea equivocada)"
+  ],
+  "pos": "n",
+  "note": "Algo que uno creía mal, sin que nadie lo engañe: 私の思い違いでした."
+ },
+ {
+  "jp": "親ばか",
+  "kana": "おやばか",
+  "es": [
+   "padre o madre chocho (orgullo exagerado)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 親ばか o 親馬鹿. Cariñoso, algo autocrítico: うちの子は天才、なんて親ばかですね."
+ },
+ {
+  "jp": "頭ごなし",
+  "kana": "あたまごなし",
+  "es": [
+   "sin escuchar al otro (de entrada)"
+  ],
+  "pos": "n",
+  "note": "Se usa 頭ごなしに: 頭ごなしに怒る, negar o reprochar sin escuchar. Se lee あたまごなし."
+ },
+ {
+  "jp": "あて先",
+  "kana": "あてさき",
+  "es": [
+   "destinatario (dirección de destino)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 宛先 o あて先. Lo que va en el sobre o el campo 'Para' de un correo."
+ },
+ {
+  "jp": "返送",
+  "kana": "へんそう",
+  "es": [
+   "devolución (por correo)"
+  ],
+  "pos": "vs",
+  "note": "Reenviar algo a quien lo mandó: 返送する, 返送先."
+ },
+ {
+  "jp": "言い出す",
+  "kana": "いいだす",
+  "es": [
+   "soltar (empezar a decir algo)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Hablar de algo por primera vez o de pronto: 急に言い出す. Con 言い出しにくい: difícil de plantear."
+ },
+ {
+  "jp": "ゆずる",
+  "kana": "ゆずる",
+  "es": [
+   "ceder (dar o dejar a otro)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 譲る. Godan. Ceder un asiento, un lugar o un precio: 席をゆずる."
+ }
+]

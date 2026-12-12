@@ -32,11 +32,14 @@ export const SECTIONS = [
   { id: 'leer', title: 'Primeras noches', sub: 'Aprender a leer: hiragana y las primeras palabras' },
   { id: 'temp1', title: 'Primera temporada', sub: 'El japonés de todos los días' },
   { id: 'temp2', title: 'Segunda temporada', sub: 'Más gramática y más conversación' },
+  { id: 'temp3', title: 'Tercera temporada', sub: 'Trabajo, trámites y el mundo más allá del barrio' },
 ];
 export function sectionOf(unit, content) {
   const firstN5 = content.units.findIndex((u) => u.level !== 'kana');
   const firstN4 = content.units.findIndex((u) => u.level === 'N4');
+  const firstN3 = content.units.findIndex((u) => u.level === 'N3');
   const i = content.units.indexOf(unit);
+  if (firstN3 >= 0 && i >= firstN3) return 'temp3';
   if (firstN4 >= 0 && i >= firstN4) return 'temp2';
   if (firstN5 >= 0 && i >= firstN5) return 'temp1';
   return 'leer';

@@ -86,7 +86,7 @@ export const welcomeScreen = {
       let t;
       while (alive && (t = ladder.next())) {
         const asked = ladder.asked;
-        const task = { ...t, n: asked + 1, of: Math.max(14, asked + 3) };
+        const task = { ...t, n: asked + 1, of: Math.max(ladder.bands.length * 2 + 2, asked + 3) };
         const outcome = await counter.runTask(task);
         if (!alive) return;
         ladder.answer(!!outcome.correct);

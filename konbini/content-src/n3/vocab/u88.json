@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "続き",
+  "kana": "つづき",
+  "es": [
+   "continuación (lo que sigue)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 続く: 話の続き, 続きはあした."
+ },
+ {
+  "jp": "景気",
+  "kana": "けいき",
+  "es": [
+   "coyuntura económica (marcha de los negocios)"
+  ],
+  "pos": "n",
+  "note": "Se dice 景気がいい / 景気が悪い. No es 'la economía' como ciencia (経済)."
+ },
+ {
+  "jp": "不景気",
+  "kana": "ふけいき",
+  "es": [
+   "recesión (mala racha económica)"
+  ],
+  "pos": "adj-na",
+  "note": "También sustantivo: 不景気だ, 不景気な時代. Contrario: 好景気."
+ },
+ {
+  "jp": "風景",
+  "kana": "ふうけい",
+  "es": [
+   "paisaje (escena que se ve)"
+  ],
+  "pos": "n",
+  "note": "Lo que se ve de un lugar o una escena: 美しい風景. Tiene tinte visual y de cuadro."
+ },
+ {
+  "jp": "夜景",
+  "kana": "やけい",
+  "es": [
+   "vista nocturna (ciudad iluminada)"
+  ],
+  "pos": "n",
+  "note": "Se usa 夜景がきれい. Suele referirse a luces de la ciudad de noche."
+ },
+ {
+  "jp": "亡くなる",
+  "kana": "なくなる",
+  "es": [
+   "fallecer (morir, cortés)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Forma cortés para decir morir; suena igual que なくなる (acabarse): 祖母が亡くなった."
+ },
+ {
+  "jp": "亡くす",
+  "kana": "なくす",
+  "es": [
+   "perder (a un ser querido por su muerte)"
+  ],
+  "pos": "v5",
+  "note": "Godan, transitivo: 夫を亡くす. No es perder un objeto (無くす, escrito con otro kanji)."
+ },
+ {
+  "jp": "葉",
+  "kana": "は",
+  "es": [
+   "hoja (de un árbol o planta)"
+  ],
+  "pos": "n",
+  "note": "Es la palabra neutra; はっぱ (u61) es la coloquial. Suena igual que 歯 (u96). También va en compuestos: 落ち葉, 言葉."
+ },
+ {
+  "jp": "落ち葉",
+  "kana": "おちば",
+  "es": [
+   "hojas caídas (secas, en el suelo)"
+  ],
+  "pos": "n",
+  "note": "Se usa en singular o plural: 落ち葉を集める."
+ },
+ {
+  "jp": "経済",
+  "kana": "けいざい",
+  "es": [
+   "economía (como sistema)"
+  ],
+  "pos": "n",
+  "note": "La economía de un país o de un hogar; también 'económico' (経済的). Contraste con 景気, la coyuntura."
+ },
+ {
+  "jp": "返済",
+  "kana": "へんさい",
+  "es": [
+   "devolución de una deuda (reembolso)"
+  ],
+  "pos": "vs",
+  "note": "Se devuelve dinero prestado: ローンを返済する. 返す es más general."
+ },
+ {
+  "jp": "済む",
+  "kana": "すむ",
+  "es": [
+   "terminarse (quedar resuelto)"
+  ],
+  "pos": "v5",
+  "note": "Godan. Suena igual que 住む (u27, en kana すむ) y 澄む. Se usa 〜ずに済む, 〜で済む."
+ },
+ {
+  "jp": "経由",
+  "kana": "けいゆ",
+  "es": [
+   "vía (pasando por)"
+  ],
+  "pos": "vs",
+  "note": "Para rutas y medios: 東京経由で行く. Se dice 経由する: pasar por."
+ },
+ {
+  "jp": "皆",
+  "kana": "みな",
+  "es": [
+   "todos (cada uno de ellos)"
+  ],
+  "pos": "n",
+  "note": "También se lee みんな (más coloquial). Con la lectura みな es algo más formal."
+ },
+ {
+  "jp": "皆様",
+  "kana": "みなさま",
+  "es": [
+   "estimados todos (trato cortés)"
+  ],
+  "pos": "n",
+  "note": "Forma muy cortés para dirigirse a un grupo: 皆様、おはようございます."
+ },
+ {
+  "jp": "忘年会",
+  "kana": "ぼうねんかい",
+  "es": [
+   "cena de fin de año (para 'olvidar el año')"
+  ],
+  "pos": "n",
+  "note": "Fiesta de oficina o de amigos antes de fin de año."
+ },
+ {
+  "jp": "偶然",
+  "kana": "ぐうぜん",
+  "es": [
+   "casualidad (por azar)"
+  ],
+  "pos": "n",
+  "note": "Puede ser adverbio: 偶然会う, 偶然の出会い. Contrario: 必然."
+ },
+ {
+  "jp": "閉店",
+  "kana": "へいてん",
+  "es": [
+   "cierre del local (por el día o definitivo)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 閉店する. Contrario: 開店. 閉店時間 es la hora de cierre."
+ },
+ {
+  "jp": "八百屋",
+  "kana": "やおや",
+  "es": [
+   "verdulería (verdulero)"
+  ],
+  "pos": "n",
+  "note": "Lectura especial: やおや, no はっぴゃくや. También se usa para el verdulero."
+ },
+ {
+  "jp": "店主",
+  "kana": "てんしゅ",
+  "es": [
+   "dueño del local (comerciante)"
+  ],
+  "pos": "n",
+  "note": "Quien tiene y atiende el negocio."
+ },
+ {
+  "jp": "白菜",
+  "kana": "はくさい",
+  "es": [
+   "repollo chino (col china)"
+  ],
+  "pos": "n",
+  "note": "Verdura de invierno para ollas y encurtidos."
+ },
+ {
+  "jp": "あとつぎ",
+  "kana": "あとつぎ",
+  "es": [
+   "heredero del negocio (sucesor)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 後継ぎ o 跡継ぎ; 継 no se enseña. Quien continúa un negocio o familia."
+ },
+ {
+  "jp": "おしい",
+  "kana": "おしい",
+  "es": [
+   "una lástima (que da pena perder)"
+  ],
+  "pos": "adj-i",
+  "note": "Se escribe 惜しい. Se dice ああ、惜しい: casi, o 'qué lástima que se acabe'."
+ },
+ {
+  "jp": "長年",
+  "kana": "ながねん",
+  "es": [
+   "durante muchos años (tras largo tiempo)"
+  ],
+  "pos": "n",
+  "note": "Se usa también como adverbio: 長年働いた."
+ },
+ {
+  "jp": "常連",
+  "kana": "じょうれん",
+  "es": [
+   "cliente habitual (de siempre)"
+  ],
+  "pos": "n",
+  "note": "Persona que va seguido a un local. 常連さん es el trato cariñoso."
+ },
+ {
+  "jp": "連続",
+  "kana": "れんぞく",
+  "es": [
+   "seguido (consecutivo)"
+  ],
+  "pos": "vs",
+  "note": "Varias veces seguidas: 三日連続. Se dice 連続する."
+ },
+ {
+  "jp": "連れる",
+  "kana": "つれる",
+  "es": [
+   "llevar consigo (a una persona o animal)"
+  ],
+  "pos": "v1",
+  "note": "Con personas o animales, no con cosas: 子供を連れて行く. Cosas: 持つ."
+ },
+ {
+  "jp": "しみじみ",
+  "kana": "しみじみ",
+  "es": [
+   "hondamente (con sentimiento)"
+  ],
+  "pos": "adv",
+  "note": "Describe sentir o decir algo con calma y profundidad: しみじみと思う."
+ },
+ {
+  "jp": "思い出話",
+  "kana": "おもいでばなし",
+  "es": [
+   "charla de recuerdos"
+  ],
+  "pos": "n",
+  "note": "Rendaku: はなし → ばなし. Conversación sobre cosas pasadas."
+ },
+ {
+  "jp": "世代",
+  "kana": "せだい",
+  "es": [
+   "generación (grupo de edad)"
+  ],
+  "pos": "n",
+  "note": "Grupo de personas de edades próximas: 若い世代, 世代交代. No es 'generación' de cosas."
+ },
+ {
+  "jp": "店じまい",
+  "kana": "みせじまい",
+  "es": [
+   "cierre (del día o definitivo)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 店仕舞い. Cerrar un negocio: 店じまいする."
+ },
+ {
+  "jp": "デイサービス",
+  "kana": "デイサービス",
+  "es": [
+   "centro de día (para mayores)"
+  ],
+  "pos": "n",
+  "note": "Servicio diurno para personas mayores, con comida, baño y actividades. En japonés el nombre es el inglés."
+ }
+]

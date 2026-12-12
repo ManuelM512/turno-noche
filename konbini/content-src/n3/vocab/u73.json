@@ -1,0 +1,289 @@
+[
+ {
+  "jp": "正式",
+  "kana": "せいしき",
+  "es": [
+   "oficial (en forma reglamentaria)"
+  ],
+  "pos": "adj-na",
+  "note": "正式な手続き; contrapuesto a «informal» y «provisorio»."
+ },
+ {
+  "jp": "式",
+  "kana": "しき",
+  "es": [
+   "ceremonia"
+  ],
+  "pos": "n",
+  "note": "結婚式, 卒業式. También «fórmula» en matemática."
+ },
+ {
+  "jp": "方式",
+  "kana": "ほうしき",
+  "es": [
+   "sistema (modo establecido)"
+  ],
+  "pos": "n",
+  "note": "Un método ya fijado: 新しい方式."
+ },
+ {
+  "jp": "形",
+  "kana": "かたち",
+  "es": [
+   "forma (figura exterior)"
+  ],
+  "pos": "n",
+  "note": "Se lee かたち; en 形式 se lee けい."
+ },
+ {
+  "jp": "人形",
+  "kana": "にんぎょう",
+  "es": [
+   "muñeco"
+  ],
+  "pos": "n",
+  "note": "人 + 形: aquí 形 se lee ぎょう, distinto de かたち y けい."
+ },
+ {
+  "jp": "形式",
+  "kana": "けいしき",
+  "es": [
+   "formalidad (apariencia sin sustancia)"
+  ],
+  "pos": "n",
+  "note": "形式的 = «de pura forma»; 形 se lee けい."
+ },
+ {
+  "jp": "教師",
+  "kana": "きょうし",
+  "es": [
+   "docente (la profesión)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 先生; 教師 se usa para la profesión."
+ },
+ {
+  "jp": "医師",
+  "kana": "いし",
+  "es": [
+   "médico (en términos oficiales)"
+  ],
+  "pos": "n",
+  "note": "Más formal que いしゃ (医者, u39); se usa en documentos y leyes. Mismo sonido que 石／いし."
+ },
+ {
+  "jp": "宿",
+  "kana": "やど",
+  "es": [
+   "alojamiento (donde se pasa la noche)"
+  ],
+  "pos": "n",
+  "note": "Posada o lugar donde se hospeda uno: 宿をとる."
+ },
+ {
+  "jp": "下宿",
+  "kana": "げしゅく",
+  "es": [
+   "pensión (cuarto alquilado)"
+  ],
+  "pos": "vs",
+  "note": "Alquilar una pieza, a menudo con comidas, típico de estudiantes."
+ },
+ {
+  "jp": "優先",
+  "kana": "ゆうせん",
+  "es": [
+   "prioridad (ir primero)"
+  ],
+  "pos": "vs",
+  "note": "優先席 = asiento reservado."
+ },
+ {
+  "jp": "女優",
+  "kana": "じょゆう",
+  "es": [
+   "actriz"
+  ],
+  "pos": "n",
+  "note": "Par masculino 俳優."
+ },
+ {
+  "jp": "正面",
+  "kana": "しょうめん",
+  "es": [
+   "frente (el lado que da de cara)"
+  ],
+  "pos": "n",
+  "note": "正 se lee しょう; 正面から = «de frente»."
+ },
+ {
+  "jp": "場面",
+  "kana": "ばめん",
+  "es": [
+   "escena (momento de una historia)"
+  ],
+  "pos": "n",
+  "note": "Un momento o situación: 場面が変わる."
+ },
+ {
+  "jp": "画面",
+  "kana": "がめん",
+  "es": [
+   "pantalla (lo que se ve)"
+  ],
+  "pos": "n",
+  "note": "La imagen de una pantalla; el aparato es テレビ, モニター."
+ },
+ {
+  "jp": "面倒",
+  "kana": "めんどう",
+  "es": [
+   "trabajoso (engorroso)"
+  ],
+  "pos": "adj-na",
+  "note": "面倒だ = «qué fiaca»; 面倒をみる = «cuidar de alguien»."
+ },
+ {
+  "jp": "天才",
+  "kana": "てんさい",
+  "es": [
+   "genio (talento innato)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "才能",
+  "kana": "さいのう",
+  "es": [
+   "talento"
+  ],
+  "pos": "n",
+  "note": "Capacidad natural para algo."
+ },
+ {
+  "jp": "能力",
+  "kana": "のうりょく",
+  "es": [
+   "capacidad (poder hacer)"
+  ],
+  "pos": "n",
+  "note": "Más objetiva y medible que 才能."
+ },
+ {
+  "jp": "演じる",
+  "kana": "えんじる",
+  "es": [
+   "interpretar (un papel)"
+  ],
+  "pos": "v1",
+  "note": "También se dice 演ずる."
+ },
+ {
+  "jp": "出演",
+  "kana": "しゅつえん",
+  "es": [
+   "actuar (aparecer en un programa u obra)"
+  ],
+  "pos": "vs",
+  "note": "テレビに出演する."
+ },
+ {
+  "jp": "舞台",
+  "kana": "ぶたい",
+  "es": [
+   "escenario"
+  ],
+  "pos": "n",
+  "note": "También el «escenario» de los hechos."
+ },
+ {
+  "jp": "おもてなし",
+  "kana": "おもてなし",
+  "es": [
+   "hospitalidad (trato esmerado al huésped)"
+  ],
+  "pos": "n",
+  "note": "Atención japonesa sin esperar nada a cambio."
+ },
+ {
+  "jp": "みだしなみ",
+  "kana": "みだしなみ",
+  "es": [
+   "aspecto cuidado (presentación personal)"
+  ],
+  "pos": "n",
+  "note": "身だしなみ; limpieza y prolijidad de la ropa y el cuerpo."
+ },
+ {
+  "jp": "かくど",
+  "kana": "かくど",
+  "es": [
+   "ángulo (grados)"
+  ],
+  "pos": "n",
+  "note": "角度; la inclinación de una reverencia o de una cámara."
+ },
+ {
+  "jp": "ぎこちない",
+  "kana": "ぎこちない",
+  "es": [
+   "torpe (forzado, sin soltura)"
+  ],
+  "pos": "adj-i",
+  "note": "Movimientos o palabras poco naturales por nervios."
+ },
+ {
+  "jp": "ばれる",
+  "kana": "ばれる",
+  "es": [
+   "quedar al descubierto (un secreto)"
+  ],
+  "pos": "v1",
+  "note": "Se descubre algo escondido: 嘘がばれる. Coloquial."
+ },
+ {
+  "jp": "にせもの",
+  "kana": "にせもの",
+  "es": [
+   "falsificación (cosa falsa)"
+  ],
+  "pos": "n",
+  "note": "偽物; lo contrario de 本物."
+ },
+ {
+  "jp": "ゆうしゅう",
+  "kana": "ゆうしゅう",
+  "es": [
+   "sobresaliente (de alto nivel)"
+  ],
+  "pos": "adj-na",
+  "note": "優秀; 優秀な学生."
+ },
+ {
+  "jp": "どうどうと",
+  "kana": "どうどうと",
+  "es": [
+   "con aplomo (sin esconderse)"
+  ],
+  "pos": "adv",
+  "note": "堂々と; actuar con confianza."
+ },
+ {
+  "jp": "プロ",
+  "kana": "プロ",
+  "es": [
+   "profesional"
+  ],
+  "pos": "n",
+  "note": "Abreviación de プロフェッショナル; contrario de アマ(チュア)."
+ },
+ {
+  "jp": "みにつける",
+  "kana": "みにつける",
+  "es": [
+   "incorporar (hacer propia una habilidad)"
+  ],
+  "pos": "v1",
+  "note": "身につける; adquirir un conocimiento o también «ponerse» una prenda."
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "jp": "選手",
+  "kana": "せんしゅ",
+  "es": [
+   "jugador (deportista que compite)"
+  ],
+  "pos": "n",
+  "note": "Atleta o jugador de un equipo o torneo: サッカー選手. No sirve para 'jugar' en general."
+ },
+ {
+  "jp": "当選",
+  "kana": "とうせん",
+  "es": [
+   "resultar elegido (en elecciones o sorteo)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 当選する; su contrario es 落選. Vale también para un premio sorteado."
+ },
+ {
+  "jp": "政治",
+  "kana": "せいじ",
+  "es": [
+   "política (el gobierno de un país)"
+  ],
+  "pos": "n",
+  "note": "Es la política como actividad de gobierno, no 'política' en sentido de táctica personal."
+ },
+ {
+  "jp": "政治家",
+  "kana": "せいじか",
+  "es": [
+   "político (el que se dedica a la política)"
+  ],
+  "pos": "n",
+  "note": "Persona que vive de la política; no incluye a los votantes."
+ },
+ {
+  "jp": "行政",
+  "kana": "ぎょうせい",
+  "es": [
+   "administración pública (el aparato del Estado)"
+  ],
+  "pos": "n",
+  "note": "Oficinas y trámites del Estado: 行政サービス, 行政手続き."
+ },
+ {
+  "jp": "投げる",
+  "kana": "なげる",
+  "es": [
+   "lanzar (arrojar)"
+  ],
+  "pos": "v1",
+  "note": "Transitivo: ボールを投げる. 投げ出す es el compuesto de abandonar."
+ },
+ {
+  "jp": "投げ出す",
+  "kana": "なげだす",
+  "es": [
+   "abandonar a medio hacer (largar todo)"
+  ],
+  "pos": "v5",
+  "note": "Verbo godan (投げ出さない). También: tirar algo lejos, o estirar las piernas (足を投げ出す)."
+ },
+ {
+  "jp": "権利",
+  "kana": "けんり",
+  "es": [
+   "derecho (facultad que uno tiene)"
+  ],
+  "pos": "n",
+  "note": "Lo que uno puede exigir o hacer: 権利がある. Su contrario es 義務 (obligación)."
+ },
+ {
+  "jp": "人権",
+  "kana": "じんけん",
+  "es": [
+   "derechos humanos"
+  ],
+  "pos": "n",
+  "note": "Se usa en singular: 人権を守る."
+ },
+ {
+  "jp": "利用",
+  "kana": "りよう",
+  "es": [
+   "utilizar (sacar provecho de un servicio o cosa)"
+  ],
+  "pos": "vs",
+  "note": "Para servicios e instalaciones: 電車を利用する. 使う es el verbo más cotidiano; 利用 puede tener tinte de 'aprovecharse' si el objeto es una persona."
+ },
+ {
+  "jp": "有利",
+  "kana": "ゆうり",
+  "es": [
+   "ventajoso (que da ventaja)"
+  ],
+  "pos": "adj-na",
+  "note": "Se usa con に: 有利に働く. Contrario: 不利."
+ },
+ {
+  "jp": "不利",
+  "kana": "ふり",
+  "es": [
+   "desventajoso (en desventaja)"
+  ],
+  "pos": "adj-na",
+  "note": "Contrario de 有利: 不利な立場."
+ },
+ {
+  "jp": "負ける",
+  "kana": "まける",
+  "es": [
+   "perder (ser vencido)"
+  ],
+  "pos": "v1",
+  "note": "Se pierde ante alguien: 試合に負ける, 誘惑に負ける. No sirve para perder un objeto (eso es なくす)."
+ },
+ {
+  "jp": "勝負",
+  "kana": "しょうぶ",
+  "es": [
+   "pulseada (disputa en que se gana o se pierde)"
+  ],
+  "pos": "vs",
+  "note": "勝負する: competir; 勝負に出る: jugarse todo a una carta."
+ },
+ {
+  "jp": "勝つ",
+  "kana": "かつ",
+  "es": [
+   "ganar (vencer)"
+  ],
+  "pos": "v5",
+  "note": "Se gana a alguien (に勝つ), no a un premio. Contrario: 負ける."
+ },
+ {
+  "jp": "勝手",
+  "kana": "かって",
+  "es": [
+   "a su antojo (sin pedir permiso)"
+  ],
+  "pos": "adj-na",
+  "note": "Casi siempre con tinte negativo: 勝手な人, 勝手にする."
+ },
+ {
+  "jp": "約",
+  "kana": "やく",
+  "es": [
+   "aproximadamente (unos, alrededor de)"
+  ],
+  "pos": "adv",
+  "note": "Delante de cantidades: 約三十分. Suena igual que 役 (u89) y que やく (asar)."
+ },
+ {
+  "jp": "花束",
+  "kana": "はなたば",
+  "es": [
+   "ramo de flores"
+  ],
+  "pos": "n",
+  "note": "Lectura con rendaku: はなたば (束 pasa a たば)."
+ },
+ {
+  "jp": "束",
+  "kana": "たば",
+  "es": [
+   "manojo (atado de cosas finas)"
+  ],
+  "pos": "n",
+  "note": "Atado de flores, billetes, papeles o leña; también contador de manojos."
+ },
+ {
+  "jp": "他人",
+  "kana": "たにん",
+  "es": [
+   "extraño (persona ajena)"
+  ],
+  "pos": "n",
+  "note": "Quien no es de la familia ni cercano. 赤の他人: un perfecto extraño."
+ },
+ {
+  "jp": "その他",
+  "kana": "そのた",
+  "es": [
+   "otros (el resto de lo mencionado)"
+  ],
+  "pos": "exp",
+  "note": "Cierra una lista: 〜、その他. No confundir con 他の (otro, distinto)."
+ },
+ {
+  "jp": "他人事",
+  "kana": "ひとごと",
+  "es": [
+   "asunto ajeno (algo que no me toca)"
+  ],
+  "pos": "n",
+  "note": "Se lee ひとごと (también たにんごと, más raro). Se usa en 他人事ではない: 'esto también me puede pasar a mí'."
+ },
+ {
+  "jp": "限界",
+  "kana": "げんかい",
+  "es": [
+   "límite (tope de lo que se aguanta)"
+  ],
+  "pos": "n",
+  "note": "Hasta dónde se puede: 限界に来ている, 体力の限界."
+ },
+ {
+  "jp": "せんきょ",
+  "kana": "せんきょ",
+  "es": [
+   "elecciones (votación para elegir cargos)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 選挙. 選挙に出る: presentarse como candidato."
+ },
+ {
+  "jp": "とうひょう",
+  "kana": "とうひょう",
+  "es": [
+   "votación (votar)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 投票. 投票する: votar; 投票所: lugar de votación."
+ },
+ {
+  "jp": "ふたん",
+  "kana": "ふたん",
+  "es": [
+   "carga (peso económico o de trabajo)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 負担. 負担になる: ser una carga; 負担する: hacerse cargo de un costo."
+ },
+ {
+  "jp": "ノルマ",
+  "kana": "ノルマ",
+  "es": [
+   "cuota (meta obligatoria de trabajo)"
+  ],
+  "pos": "n",
+  "note": "Palabra de oficina, del ruso. 売り上げのノルマ: cuota de ventas."
+ },
+ {
+  "jp": "あまえる",
+  "kana": "あまえる",
+  "es": [
+   "apoyarse en el otro (aprovechar su bondad)"
+  ],
+  "pos": "v1",
+  "note": "Se escribe 甘える. No es solo 'ser mimoso': 好意に甘える es aceptar un favor sin vergüenza."
+ },
+ {
+  "jp": "議員",
+  "kana": "ぎいん",
+  "es": [
+   "legislador (miembro de una asamblea)"
+  ],
+  "pos": "n",
+  "note": "Diputado, concejal o senador: 国会議員, 市議会議員. Tiene un cargo electo."
+ },
+ {
+  "jp": "引き受ける",
+  "kana": "ひきうける",
+  "es": [
+   "hacerse cargo (aceptar un encargo)"
+  ],
+  "pos": "v1",
+  "note": "Se acepta una tarea o responsabilidad: 仕事を引き受ける. Contrario implícito: 断る."
+ },
+ {
+  "jp": "弱音",
+  "kana": "よわね",
+  "es": [
+   "queja de debilidad (decir que no se puede)"
+  ],
+  "pos": "n",
+  "note": "Se usa en 弱音をはく: confesar que no se aguanta. Se lee よわね, no じゃくおん."
+ },
+ {
+  "jp": "抱え込む",
+  "kana": "かかえこむ",
+  "es": [
+   "cargar solo (con un problema)"
+  ],
+  "pos": "v5",
+  "note": "Verbo godan (抱え込まない). Figurado: no pedir ayuda: 一人で抱え込む."
+ }
+]

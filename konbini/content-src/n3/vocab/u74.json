@@ -1,0 +1,299 @@
+[
+ {
+  "jp": "二十歳",
+  "kana": "はたち",
+  "es": [
+   "veinte años (la edad)"
+  ],
+  "pos": "n",
+  "note": "Lectura especial: はたち (no にじゅっさい, que también existe)."
+ },
+ {
+  "jp": "万歳",
+  "kana": "ばんざい",
+  "es": [
+   "¡viva! (grito de alegría)"
+  ],
+  "pos": "int",
+  "note": "Se grita con los brazos arriba; también «me rindo» (お手上げ)."
+ },
+ {
+  "jp": "指す",
+  "kana": "さす",
+  "es": [
+   "señalar (con el dedo)"
+  ],
+  "pos": "v5",
+  "note": "Apuntar a algo con el dedo o con la mano; también «indicar»."
+ },
+ {
+  "jp": "指定",
+  "kana": "してい",
+  "es": [
+   "designación (fijar de antemano)"
+  ],
+  "pos": "vs",
+  "note": "指定席 = asiento reservado."
+ },
+ {
+  "jp": "指示",
+  "kana": "しじ",
+  "es": [
+   "indicación (instrucción)"
+  ],
+  "pos": "vs",
+  "note": "Órdenes o instrucciones del jefe."
+ },
+ {
+  "jp": "迷い",
+  "kana": "まよい",
+  "es": [
+   "vacilación (duda al decidir)"
+  ],
+  "pos": "n",
+  "note": "Sustantivo de 迷う: 迷いがある."
+ },
+ {
+  "jp": "迷子",
+  "kana": "まいご",
+  "es": [
+   "niño perdido"
+  ],
+  "pos": "n",
+  "note": "Lectura まいご; también para quien se pierde."
+ },
+ {
+  "jp": "未定",
+  "kana": "みてい",
+  "es": [
+   "sin definir (todavía)"
+  ],
+  "pos": "n",
+  "note": "予定は未定です: «aún no está definido»."
+ },
+ {
+  "jp": "月給",
+  "kana": "げっきゅう",
+  "es": [
+   "sueldo mensual"
+  ],
+  "pos": "n",
+  "note": "Más específico que 給料."
+ },
+ {
+  "jp": "支給",
+  "kana": "しきゅう",
+  "es": [
+   "abonar (entrega de dinero por parte de la empresa)"
+  ],
+  "pos": "vs",
+  "note": "Entrega de dinero o artículos desde la empresa."
+ },
+ {
+  "jp": "望む",
+  "kana": "のぞむ",
+  "es": [
+   "aspirar a (desear algo)"
+  ],
+  "pos": "v5",
+  "note": "Más formal que 欲しい; 望みどおり."
+ },
+ {
+  "jp": "要望",
+  "kana": "ようぼう",
+  "es": [
+   "pedido (solicitud hecha a la empresa)"
+  ],
+  "pos": "vs",
+  "note": "Menos duro que 要求."
+ },
+ {
+  "jp": "失望",
+  "kana": "しつぼう",
+  "es": [
+   "decepción (perder la esperanza)"
+  ],
+  "pos": "vs",
+  "note": "失望する."
+ },
+ {
+  "jp": "昔話",
+  "kana": "むかしばなし",
+  "es": [
+   "cuento antiguo"
+  ],
+  "pos": "n",
+  "note": "Cuentos tradicionales o anécdotas del pasado; 話 con rendaku: はなし → ばなし."
+ },
+ {
+  "jp": "日常",
+  "kana": "にちじょう",
+  "es": [
+   "vida cotidiana (el día a día)"
+  ],
+  "pos": "n",
+  "note": "日常生活; lo habitual de todos los días."
+ },
+ {
+  "jp": "常に",
+  "kana": "つねに",
+  "es": [
+   "constantemente (en todo momento)"
+  ],
+  "pos": "adv",
+  "note": "Más formal que いつも."
+ },
+ {
+  "jp": "非常口",
+  "kana": "ひじょうぐち",
+  "es": [
+   "salida de emergencia"
+  ],
+  "pos": "n",
+  "note": "Con rendaku: くち → ぐち."
+ },
+ {
+  "jp": "非常に",
+  "kana": "ひじょうに",
+  "es": [
+   "sumamente (con gran intensidad)"
+  ],
+  "pos": "adv",
+  "note": "Más formal que とても."
+ },
+ {
+  "jp": "決心",
+  "kana": "けっしん",
+  "es": [
+   "determinación (tomar la decisión firme)"
+  ],
+  "pos": "vs",
+  "note": "決心する; más fuerte que 決める."
+ },
+ {
+  "jp": "決して",
+  "kana": "けっして",
+  "es": [
+   "jamás (con negación)"
+  ],
+  "pos": "adv",
+  "note": "Siempre con negación: 決して〜ない."
+ },
+ {
+  "jp": "決まり",
+  "kana": "きまり",
+  "es": [
+   "regla (norma establecida)"
+  ],
+  "pos": "n",
+  "note": "決まりを守る."
+ },
+ {
+  "jp": "定年退職",
+  "kana": "ていねんたいしょく",
+  "es": [
+   "jubilarse (por edad)"
+  ],
+  "pos": "vs",
+  "note": "Salida al llegar a la edad fijada."
+ },
+ {
+  "jp": "引退",
+  "kana": "いんたい",
+  "es": [
+   "retirarse (dejar una carrera o actividad)"
+  ],
+  "pos": "vs",
+  "note": "Deportistas, artistas: 引退する."
+ },
+ {
+  "jp": "本部",
+  "kana": "ほんぶ",
+  "es": [
+   "sede central"
+  ],
+  "pos": "n",
+  "note": "Oficina principal de una organización."
+ },
+ {
+  "jp": "のばす",
+  "kana": "のばす",
+  "es": [
+   "alargar (estirar o prolongar)"
+  ],
+  "pos": "v5",
+  "note": "伸ばす／延ばす; transitivo, par 伸びる／延びる."
+ },
+ {
+  "jp": "後回し",
+  "kana": "あとまわし",
+  "es": [
+   "dejar para después"
+  ],
+  "pos": "n",
+  "note": "後回しにする = «dejarlo para más tarde»; 後 se lee あと."
+ },
+ {
+  "jp": "けんさ",
+  "kana": "けんさ",
+  "es": [
+   "control (revisión)"
+  ],
+  "pos": "vs",
+  "note": "検査; examen de salud o de calidad."
+ },
+ {
+  "jp": "ふうとう",
+  "kana": "ふうとう",
+  "es": [
+   "sobre (de carta)"
+  ],
+  "pos": "n",
+  "note": "封筒."
+ },
+ {
+  "jp": "年金",
+  "kana": "ねんきん",
+  "es": [
+   "jubilación (pensión)"
+  ],
+  "pos": "n",
+  "note": "Lo que se cobra al retirarse."
+ },
+ {
+  "jp": "正社員",
+  "kana": "せいしゃいん",
+  "es": [
+   "empleado de planta (efectivo)"
+  ],
+  "pos": "n",
+  "note": "Contrapunto de アルバイト o 契約社員."
+ },
+ {
+  "jp": "けんしゅう",
+  "kana": "けんしゅう",
+  "es": [
+   "capacitación (curso de formación)"
+  ],
+  "pos": "vs",
+  "note": "研修; para empleados nuevos."
+ },
+ {
+  "jp": "年下",
+  "kana": "としした",
+  "es": [
+   "menor (de edad)"
+  ],
+  "pos": "n",
+  "note": "Quien tiene menos edad."
+ },
+ {
+  "jp": "年上",
+  "kana": "としうえ",
+  "es": [
+   "mayor (de edad)"
+  ],
+  "pos": "n",
+  "note": "Quien tiene más edad."
+ }
+]

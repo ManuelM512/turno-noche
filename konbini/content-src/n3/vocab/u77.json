@@ -1,0 +1,332 @@
+[
+ {
+  "jp": "登校",
+  "kana": "とうこう",
+  "es": [
+   "ir a la escuela (asistir a clase)",
+   "ir al colegio"
+  ],
+  "pos": "vs",
+  "note": "Asistir a la escuela: 登校日. Opuesto: 下校 (volver)."
+ },
+ {
+  "jp": "不登校",
+  "kana": "ふとうこう",
+  "es": [
+   "no asistir a la escuela (por tiempo prolongado)",
+   "ausentismo escolar"
+  ],
+  "pos": "n",
+  "note": "Estado de no ir a clase por mucho tiempo; neutro, sin culpar: 不登校の生徒."
+ },
+ {
+  "jp": "登場",
+  "kana": "とうじょう",
+  "es": [
+   "entrar en escena (aparecer)",
+   "salir a escena"
+  ],
+  "pos": "vs",
+  "note": "Un personaje que entra a la obra o un producto que sale al mercado: 登場人物."
+ },
+ {
+  "jp": "閉じる",
+  "kana": "とじる",
+  "es": [
+   "cerrar (ojos, libro, tapa)",
+   "cerrar un archivo"
+  ],
+  "pos": "v1",
+  "note": "Cerrar lo que se cierra sobre sí mismo (ojos, libro); しめる (u24) es la puerta o ventana."
+ },
+ {
+  "jp": "閉じこもる",
+  "kana": "とじこもる",
+  "es": [
+   "encerrarse (aislarse)",
+   "quedarse encerrado"
+  ],
+  "pos": "v5",
+  "note": "Quedarse dentro sin salir ni ver a nadie: 部屋に閉じこもる."
+ },
+ {
+  "jp": "戻す",
+  "kana": "もどす",
+  "es": [
+   "devolver (poner en su lugar)",
+   "volver a su sitio"
+  ],
+  "pos": "v5",
+  "note": "Transitivo, par de 戻る. Dejar algo donde estaba: 本を棚に戻す."
+ },
+ {
+  "jp": "取り戻す",
+  "kana": "とりもどす",
+  "es": [
+   "recuperar (lo que se perdió)",
+   "retomar"
+  ],
+  "pos": "v5",
+  "note": "Volver a tener lo perdido: 自信を取り戻す. No es «devolver» a otro (返す)."
+ },
+ {
+  "jp": "取り出す",
+  "kana": "とりだす",
+  "es": [
+   "sacar (de adentro)",
+   "extraer"
+  ],
+  "pos": "v5",
+  "note": "Sacar algo de una bolsa o caja: かばんから取り出す."
+ },
+ {
+  "jp": "取り上げる",
+  "kana": "とりあげる",
+  "es": [
+   "quitar (confiscar)",
+   "tratar un tema"
+  ],
+  "pos": "v1",
+  "note": "Dos usos: quitarle algo a alguien (ゲームを取り上げる) y «tratar» un tema (ニュースで取り上げる)."
+ },
+ {
+  "jp": "受け取る",
+  "kana": "うけとる",
+  "es": [
+   "recibir (tomar en mano)",
+   "interpretar"
+  ],
+  "pos": "v5",
+  "note": "Recibir lo que te dan en mano; también «interpretar» (悪く受け取る). Godan aunque termina en る."
+ },
+ {
+  "jp": "見守る",
+  "kana": "みまもる",
+  "es": [
+   "velar (mirar con cariño, sin intervenir)",
+   "vigilar con la mirada"
+  ],
+  "pos": "v5",
+  "note": "Atento por si hace falta, sin meterse: 成長を見守る. Es lo que hace Ken con Sōta."
+ },
+ {
+  "jp": "寄る",
+  "kana": "よる",
+  "es": [
+   "pasar por (hacer una parada)",
+   "acercarse"
+  ],
+  "pos": "v5",
+  "note": "Pasar un rato por un lugar: 店に寄る. Suena igual que よる (noche). Godan."
+ },
+ {
+  "jp": "寄り道",
+  "kana": "よりみち",
+  "es": [
+   "desvío (parada en el camino)",
+   "dar una vuelta de paso"
+  ],
+  "pos": "vs",
+  "note": "Pasar por otro lado antes de llegar: 寄り道して帰る."
+ },
+ {
+  "jp": "近寄る",
+  "kana": "ちかよる",
+  "es": [
+   "arrimarse (acercarse a alguien o algo)",
+   "aproximarse"
+  ],
+  "pos": "v5",
+  "note": "Ir hacia algo cercano; 近寄りがたい = de trato inaccesible. Godan."
+ },
+ {
+  "jp": "背",
+  "kana": "せ",
+  "es": [
+   "estatura (altura de una persona)",
+   "espalda"
+  ],
+  "pos": "n",
+  "note": "背が高い = ser alto; también la espalda (背中 es la zona del cuerpo). 背を向ける = dar la espalda."
+ },
+ {
+  "jp": "追う",
+  "kana": "おう",
+  "es": [
+   "perseguir (ir tras)",
+   "seguir a alguien"
+  ],
+  "pos": "v5",
+  "note": "Ir detrás de algo que se mueve; 夢を追う. おいかける (u42) subraya el correr tras él."
+ },
+ {
+  "jp": "追いつく",
+  "kana": "おいつく",
+  "es": [
+   "alcanzar (a quien va adelante)",
+   "darle alcance"
+  ],
+  "pos": "v5",
+  "note": "Llegar a donde está otro que iba adelante: 友だちに追いつく."
+ },
+ {
+  "jp": "鳴る",
+  "kana": "なる",
+  "es": [
+   "sonar (timbre, campana)",
+   "resonar"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo, par de 鳴らす. Suena igual que なる (u39, llegar a ser)."
+ },
+ {
+  "jp": "鳴らす",
+  "kana": "ならす",
+  "es": [
+   "hacer sonar (tocar el timbre)",
+   "tocar una campana"
+  ],
+  "pos": "v5",
+  "note": "Transitivo, par de 鳴る: チャイムを鳴らす."
+ },
+ {
+  "jp": "怒鳴る",
+  "kana": "どなる",
+  "es": [
+   "gritar con ira (a alguien)",
+   "vociferar"
+  ],
+  "pos": "v5",
+  "note": "Gritar enojado. Distinto de 叫ぶ (gritar sin reproche). Godan."
+ },
+ {
+  "jp": "押さえる",
+  "kana": "おさえる",
+  "es": [
+   "sujetar (con la mano)",
+   "mantener apretado"
+  ],
+  "pos": "v1",
+  "note": "Aguantar firme con la mano: 口を押さえる. No es «empujar» (押す)."
+ },
+ {
+  "jp": "押し入れ",
+  "kana": "おしいれ",
+  "es": [
+   "placar de futones (armario japonés)",
+   "armario empotrado"
+  ],
+  "pos": "n",
+  "note": "Armario de puertas corredizas donde se guardan los futones."
+ },
+ {
+  "jp": "押しつける",
+  "kana": "おしつける",
+  "es": [
+   "imponer (obligar a aceptar)",
+   "apretar contra"
+  ],
+  "pos": "v1",
+  "note": "Forzar una opinión o una tarea sobre otro: 考えを押しつける."
+ },
+ {
+  "jp": "チャイム",
+  "kana": "チャイム",
+  "es": [
+   "timbre (de la puerta)",
+   "campanilla"
+  ],
+  "pos": "n",
+  "note": "También el timbre de la escuela. El aparato con voz es インターホン."
+ },
+ {
+  "jp": "インターホン",
+  "kana": "インターホン",
+  "es": [
+   "portero eléctrico (intercomunicador)",
+   "intercomunicador"
+  ],
+  "pos": "n",
+  "note": "El aparato junto a la puerta para hablar con quien llama."
+ },
+ {
+  "jp": "プリント",
+  "kana": "プリント",
+  "es": [
+   "hoja de clase (fotocopia de la escuela)",
+   "hoja impresa"
+  ],
+  "pos": "n",
+  "note": "Las hojas que reparte el docente. Como verbo, プリントする = imprimir."
+ },
+ {
+  "jp": "気にする",
+  "kana": "きにする",
+  "es": [
+   "darle importancia (tomárselo a pecho)",
+   "preocuparse por"
+  ],
+  "pos": "exp",
+  "note": "気にしないで = no te preocupes. Es voluntario; 気になる ocurre solo."
+ },
+ {
+  "jp": "気になる",
+  "kana": "きになる",
+  "es": [
+   "quedar dando vueltas (inquietar)",
+   "llamar la atención"
+  ],
+  "pos": "exp",
+  "note": "Algo que no se va de la cabeza sin querer: 結果が気になる. Contraste con 気にする."
+ },
+ {
+  "jp": "親友",
+  "kana": "しんゆう",
+  "es": [
+   "amigo del alma (íntimo)",
+   "mejor amigo"
+  ],
+  "pos": "n",
+  "note": "Amistad profunda y de confianza; más fuerte que 友だち."
+ },
+ {
+  "jp": "しつこい",
+  "kana": "しつこい",
+  "es": [
+   "insistente (pesado, que no suelta)",
+   "persistente"
+  ],
+  "pos": "adj-i",
+  "note": "De quien no afloja o de lo que persiste (tos, mancha, sabor): しつこい人."
+ },
+ {
+  "jp": "よけい",
+  "kana": "よけい",
+  "es": [
+   "de más (innecesario)",
+   "sobrante"
+  ],
+  "pos": "adj-na",
+  "note": "Escrito 余計; よけいなお世話 = «no te metas». Como adverbio, よけいに = todavía más."
+ },
+ {
+  "jp": "おせっかい",
+  "kana": "おせっかい",
+  "es": [
+   "entrometido (ayuda que nadie pidió)",
+   "metido"
+  ],
+  "pos": "adj-na",
+  "note": "Ayudar donde no lo piden: おせっかいな人. Puede ser afectuoso o molesto."
+ },
+ {
+  "jp": "ひとりぼっち",
+  "kana": "ひとりぼっち",
+  "es": [
+   "solito (sin nadie)",
+   "completamente solo"
+  ],
+  "pos": "n",
+  "note": "Soledad con matiz triste: ひとりぼっちになる. Más afectivo que 一人."
+ }
+]

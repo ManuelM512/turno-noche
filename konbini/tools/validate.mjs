@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { isKana, isHiragana, isKanji, hasKanji, toHiragana } from '../js/core/kana.js';
 
 export const POS = ['n', 'v1', 'v5', 'vs', 'vk', 'adj-i', 'adj-na', 'adv', 'prt', 'exp', 'ctr', 'num', 'pn', 'conj', 'int'];
-export const LEVELS = ['kana', 'N5', 'N4'];
+export const LEVELS = ['kana', 'N5', 'N4', 'N3'];
 export const LAYOUTS = ['lr', 'tb', 'enc', 'single'];
 
 const U_ROW = 'うくぐすずつづぬふぶぷむゆるゔ';
@@ -161,7 +161,7 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
     if (!LEVELS.includes(u.level)) err(uid, 'unit-level', `"level" is ${show(u.level)}, expected one of ${LEVELS.join('|')}`);
     else {
       const r = LEVELS.indexOf(u.level);
-      if (r < prevLevelRank) warn(uid, 'unit-level-order', `level ${u.level} comes after a higher level; levels should not go backwards (kana, N5, N4)`);
+      if (r < prevLevelRank) warn(uid, 'unit-level-order', `level ${u.level} comes after a higher level; levels should not go backwards (kana, N5, N4, N3)`);
       prevLevelRank = Math.max(prevLevelRank, r);
     }
     for (const f of ['title', 'theme', 'intro']) if (!nonEmpty(u[f])) err(uid, 'unit-field', `"${f}" must be a non-empty string`);

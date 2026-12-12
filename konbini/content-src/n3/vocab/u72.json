@@ -1,0 +1,299 @@
+[
+ {
+  "jp": "診察",
+  "kana": "しんさつ",
+  "es": [
+   "consulta médica (examen del médico)"
+  ],
+  "pos": "vs",
+  "note": "Lo que hace el médico al examinar; 受診 es lo que hace el paciente al ir."
+ },
+ {
+  "jp": "診断",
+  "kana": "しんだん",
+  "es": [
+   "diagnóstico"
+  ],
+  "pos": "vs",
+  "note": "診断書 = certificado médico."
+ },
+ {
+  "jp": "健康診断",
+  "kana": "けんこうしんだん",
+  "es": [
+   "chequeo médico (anual)"
+  ],
+  "pos": "n",
+  "note": "Se abrevia 健診; el control periódico de empresas y escuelas."
+ },
+ {
+  "jp": "現状",
+  "kana": "げんじょう",
+  "es": [
+   "situación actual"
+  ],
+  "pos": "n",
+  "note": "Cómo están hoy las cosas: 現状を伝える."
+ },
+ {
+  "jp": "じょうたい",
+  "kana": "じょうたい",
+  "es": [
+   "estado (condición)"
+  ],
+  "pos": "n",
+  "note": "状態; 体の状態, 状態が悪い."
+ },
+ {
+  "jp": "正確",
+  "kana": "せいかく",
+  "es": [
+   "exacto (sin errores)"
+  ],
+  "pos": "adj-na",
+  "note": "正確. Suena igual que 性格／せいかく «carácter» (u54): par explícito."
+ },
+ {
+  "jp": "伝わる",
+  "kana": "つたわる",
+  "es": [
+   "transmitirse (llegar al otro)"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo; par 伝える. 気持ちが伝わる: «el sentimiento llega»."
+ },
+ {
+  "jp": "伝言",
+  "kana": "でんごん",
+  "es": [
+   "recado (mensaje que se deja)"
+  ],
+  "pos": "vs",
+  "note": "Mensaje dejado a través de otra persona: 伝言をお願いします."
+ },
+ {
+  "jp": "感情",
+  "kana": "かんじょう",
+  "es": [
+   "emoción (sentimiento)"
+  ],
+  "pos": "n",
+  "note": "Lo que se siente en general; más amplio que 気持ち."
+ },
+ {
+  "jp": "同情",
+  "kana": "どうじょう",
+  "es": [
+   "compasión (lástima)"
+  ],
+  "pos": "vs",
+  "note": "同情する: sentir pena por el otro; ojo, a veces suena a superioridad."
+ },
+ {
+  "jp": "事情",
+  "kana": "じじょう",
+  "es": [
+   "circunstancias (motivos de fondo)"
+  ],
+  "pos": "n",
+  "note": "Lo que explica una situación: 事情がある; 家庭の事情."
+ },
+ {
+  "jp": "感心",
+  "kana": "かんしん",
+  "es": [
+   "admirarse (reconocer el mérito)"
+  ],
+  "pos": "vs",
+  "note": "Admiración ante algo bien hecho; con tono de quien evalúa desde arriba."
+ },
+ {
+  "jp": "冷静",
+  "kana": "れいせい",
+  "es": [
+   "sereno (que no pierde la calma)"
+  ],
+  "pos": "adj-na",
+  "note": "冷静な人; 冷静に考える."
+ },
+ {
+  "jp": "安静",
+  "kana": "あんせい",
+  "es": [
+   "reposo (guardar quietud)"
+  ],
+  "pos": "n",
+  "note": "Indicación médica: 安静にする."
+ },
+ {
+  "jp": "疑う",
+  "kana": "うたがう",
+  "es": [
+   "dudar (sospechar)"
+  ],
+  "pos": "v5",
+  "note": "Dudar de la veracidad de algo o sospechar de alguien."
+ },
+ {
+  "jp": "疑問",
+  "kana": "ぎもん",
+  "es": [
+   "duda (pregunta en la mente)"
+  ],
+  "pos": "n",
+  "note": "Algo que uno se pregunta: 疑問に思う."
+ },
+ {
+  "jp": "立場",
+  "kana": "たちば",
+  "es": [
+   "posición (el lugar que uno ocupa)"
+  ],
+  "pos": "n",
+  "note": "Rol o situación de alguien frente a un asunto: 私の立場では…"
+ },
+ {
+  "jp": "中立",
+  "kana": "ちゅうりつ",
+  "es": [
+   "neutralidad"
+  ],
+  "pos": "n",
+  "note": "No tomar partido."
+ },
+ {
+  "jp": "かんじゃ",
+  "kana": "かんじゃ",
+  "es": [
+   "paciente (el que se atiende)"
+  ],
+  "pos": "n",
+  "note": "患者; el enfermo visto desde el hospital."
+ },
+ {
+  "jp": "じんぞう",
+  "kana": "じんぞう",
+  "es": [
+   "riñón"
+  ],
+  "pos": "n",
+  "note": "腎臓; órgano."
+ },
+ {
+  "jp": "とうせき",
+  "kana": "とうせき",
+  "es": [
+   "diálisis"
+  ],
+  "pos": "vs",
+  "note": "透析; とうせきを受ける."
+ },
+ {
+  "jp": "しょうじょう",
+  "kana": "しょうじょう",
+  "es": [
+   "síntoma"
+  ],
+  "pos": "n",
+  "note": "症状."
+ },
+ {
+  "jp": "言いかえる",
+  "kana": "いいかえる",
+  "es": [
+   "reformular (decir con otras palabras)"
+  ],
+  "pos": "v1",
+  "note": "言い換える; 言いかえると = «dicho de otro modo»."
+ },
+ {
+  "jp": "あいまい",
+  "kana": "あいまい",
+  "es": [
+   "ambiguo (poco claro)"
+  ],
+  "pos": "adj-na",
+  "note": "曖昧; una respuesta o una actitud sin definirse."
+ },
+ {
+  "jp": "やわらげる",
+  "kana": "やわらげる",
+  "es": [
+   "suavizar (hacer menos duro)"
+  ],
+  "pos": "v1",
+  "note": "和らげる; 表現をやわらげる."
+ },
+ {
+  "jp": "つげる",
+  "kana": "つげる",
+  "es": [
+   "comunicar (anunciar con formalidad)"
+  ],
+  "pos": "v1",
+  "note": "告げる; 事実を告げる, 別れを告げる."
+ },
+ {
+  "jp": "本音",
+  "kana": "ほんね",
+  "es": [
+   "lo que uno piensa de verdad"
+  ],
+  "pos": "n",
+  "note": "Par de 建前: lo que se siente de verdad frente a lo que se dice."
+ },
+ {
+  "jp": "建前",
+  "kana": "たてまえ",
+  "es": [
+   "postura de cara afuera (lo que se debe decir)"
+  ],
+  "pos": "n",
+  "note": "Lo que se dice por convención social; par de 本音."
+ },
+ {
+  "jp": "共感",
+  "kana": "きょうかん",
+  "es": [
+   "empatía (sentir lo mismo que el otro)"
+  ],
+  "pos": "vs",
+  "note": "共感する: ponerse en el lugar del otro y coincidir con su sentir."
+ },
+ {
+  "jp": "情けない",
+  "kana": "なさけない",
+  "es": [
+   "lamentable (da vergüenza ajena)"
+  ],
+  "pos": "adj-i",
+  "note": "Para algo penoso o poco digno; también sobre uno mismo."
+ },
+ {
+  "jp": "むね",
+  "kana": "むね",
+  "es": [
+   "pecho (parte del cuerpo y del corazón)"
+  ],
+  "pos": "n",
+  "note": "胸; 胸が痛い = «me duele el pecho» o «me duele el corazón»."
+ },
+ {
+  "jp": "心ぼそい",
+  "kana": "こころぼそい",
+  "es": [
+   "desamparado (sin apoyo, inseguro)"
+  ],
+  "pos": "adj-i",
+  "note": "心細い; sensación de estar solo y sin respaldo."
+ },
+ {
+  "jp": "断言",
+  "kana": "だんげん",
+  "es": [
+   "afirmar de modo categórico"
+  ],
+  "pos": "vs",
+  "note": "Decir algo con seguridad total; con ない, 断言はできない = «no puedo asegurarlo»."
+ }
+]

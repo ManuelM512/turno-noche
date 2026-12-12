@@ -1,0 +1,293 @@
+[
+ {
+  "jp": "介護",
+  "kana": "かいご",
+  "es": [
+   "cuidado de dependientes (asistencia a mayores)"
+  ],
+  "pos": "vs",
+  "note": "No se usa para niños ni sanos."
+ },
+ {
+  "jp": "介護保険",
+  "kana": "かいごほけん",
+  "es": [
+   "seguro de cuidados (de largo plazo)"
+  ],
+  "pos": "n",
+  "note": "Sistema de seguro público japonés para mayores."
+ },
+ {
+  "jp": "保護",
+  "kana": "ほご",
+  "es": [
+   "proteger (amparar, poner a salvo)"
+  ],
+  "pos": "vs",
+  "note": "迷子を保護する; 環境保護."
+ },
+ {
+  "jp": "認める",
+  "kana": "みとめる",
+  "es": [
+   "reconocer (admitir)",
+   "aprobar"
+  ],
+  "pos": "v1",
+  "note": "Reconocer un error o un valor; aceptar algo oficialmente."
+ },
+ {
+  "jp": "認定",
+  "kana": "にんてい",
+  "es": [
+   "acreditar (reconocer oficialmente)"
+  ],
+  "pos": "vs",
+  "note": "要介護認定: evaluación oficial."
+ },
+ {
+  "jp": "訪問",
+  "kana": "ほうもん",
+  "es": [
+   "visita (a un domicilio o lugar)"
+  ],
+  "pos": "vs",
+  "note": "訪問介護: ayuda a domicilio."
+ },
+ {
+  "jp": "訪れる",
+  "kana": "おとずれる",
+  "es": [
+   "acudir de visita (llegar a un lugar)",
+   "llegar (una estación)"
+  ],
+  "pos": "v1",
+  "note": "Formal; también 春が訪れる."
+ },
+ {
+  "jp": "自宅",
+  "kana": "じたく",
+  "es": [
+   "domicilio (la propia casa)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 家; 自宅療養."
+ },
+ {
+  "jp": "住宅",
+  "kana": "じゅうたく",
+  "es": [
+   "vivienda (casa o edificio para vivir)"
+  ],
+  "pos": "n",
+  "note": "住宅街: zona residencial."
+ },
+ {
+  "jp": "帰宅",
+  "kana": "きたく",
+  "es": [
+   "volver a casa (formal)"
+  ],
+  "pos": "vs",
+  "note": "Más formal que 帰る."
+ },
+ {
+  "jp": "宅配",
+  "kana": "たくはい",
+  "es": [
+   "reparto a domicilio (entrega)"
+  ],
+  "pos": "vs",
+  "note": "宅配便: servicio de mensajería."
+ },
+ {
+  "jp": "助ける",
+  "kana": "たすける",
+  "es": [
+   "salvar (sacar de un apuro)",
+   "ayudar"
+  ],
+  "pos": "v1",
+  "note": "Transitivo; intransitivo: 助かる."
+ },
+ {
+  "jp": "助かる",
+  "kana": "たすかる",
+  "es": [
+   "salvarse (resultar de gran ayuda)"
+  ],
+  "pos": "v5",
+  "note": "Godan en る: 助かった = «me salvaste»; 助かります al agradecer."
+ },
+ {
+  "jp": "手助け",
+  "kana": "てだすけ",
+  "es": [
+   "una mano (ayuda puntual)"
+  ],
+  "pos": "vs",
+  "note": "Una ayuda concreta: 手助けする."
+ },
+ {
+  "jp": "手段",
+  "kana": "しゅだん",
+  "es": [
+   "medio (recurso para lograr algo)"
+  ],
+  "pos": "n",
+  "note": "Se usa como 交通手段 o 最後の手段."
+ },
+ {
+  "jp": "段差",
+  "kana": "だんさ",
+  "es": [
+   "desnivel (escalón)"
+  ],
+  "pos": "n",
+  "note": "Se dice 段差に注意."
+ },
+ {
+  "jp": "差",
+  "kana": "さ",
+  "es": [
+   "brecha (diferencia de nivel o cantidad)"
+  ],
+  "pos": "n",
+  "note": "Una cifra o una distancia: 差が大きい. 違い (ちがい) es la diferencia de tipo o carácter."
+ },
+ {
+  "jp": "不自由",
+  "kana": "ふじゆう",
+  "es": [
+   "con limitaciones (incómodo por falta de algo)"
+  ],
+  "pos": "adj-na",
+  "note": "Con 自由 (libertad) forma par opuesto: 体が不自由."
+ },
+ {
+  "jp": "程度",
+  "kana": "ていど",
+  "es": [
+   "grado (nivel, medida)"
+  ],
+  "pos": "n",
+  "note": "Con números: 三日程度 (unos tres días)."
+ },
+ {
+  "jp": "日程",
+  "kana": "にってい",
+  "es": [
+   "cronograma (programa de días)"
+  ],
+  "pos": "n",
+  "note": "Fechas de un viaje o evento."
+ },
+ {
+  "jp": "過程",
+  "kana": "かてい",
+  "es": [
+   "proceso (etapas por las que se pasa)"
+  ],
+  "pos": "n",
+  "note": "Se centra en el camino, no en el resultado."
+ },
+ {
+  "jp": "ヘルパー",
+  "kana": "ヘルパー",
+  "es": [
+   "asistente a domicilio (ayudante que va a la casa)"
+  ],
+  "pos": "n",
+  "note": "Del inglés helper."
+ },
+ {
+  "jp": "ケアマネージャー",
+  "kana": "ケアマネージャー",
+  "es": [
+   "gestor de cuidados (quien organiza la ayuda)"
+  ],
+  "pos": "n",
+  "note": "Abreviado ケアマネ."
+ },
+ {
+  "jp": "しえん",
+  "kana": "しえん",
+  "es": [
+   "apoyar (dar asistencia)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 支援."
+ },
+ {
+  "jp": "ちいき",
+  "kana": "ちいき",
+  "es": [
+   "zona (comunidad local)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 地域."
+ },
+ {
+  "jp": "暗証番号",
+  "kana": "あんしょうばんごう",
+  "es": [
+   "PIN (clave numérica)"
+  ],
+  "pos": "n",
+  "note": "Código de cuatro dígitos de tarjetas."
+ },
+ {
+  "jp": "顔認証",
+  "kana": "かおにんしょう",
+  "es": [
+   "reconocimiento facial"
+  ],
+  "pos": "n",
+  "note": "Lectura かお + にんしょう."
+ },
+ {
+  "jp": "手すり",
+  "kana": "てすり",
+  "es": [
+   "pasamanos (barandilla)"
+  ],
+  "pos": "n",
+  "note": "Se escribe también 手摺."
+ },
+ {
+  "jp": "がんこ",
+  "kana": "がんこ",
+  "es": [
+   "terco (de ideas inamovibles)"
+  ],
+  "pos": "adj-na",
+  "note": "Se escribe 頑固; sin carga ofensiva si es de un mayor."
+ },
+ {
+  "jp": "気を使う",
+  "kana": "きをつかう",
+  "es": [
+   "andar con cuidado (cuidar el trato)"
+  ],
+  "pos": "exp",
+  "note": "Se escribe también 気を遣う; 気を使わせる: incomodar a alguien."
+ },
+ {
+  "jp": "一段と",
+  "kana": "いちだんと",
+  "es": [
+   "todavía más (aún más)"
+  ],
+  "pos": "adv",
+  "note": "Para algo que ya era así y sube de nivel."
+ },
+ {
+  "jp": "しぶしぶ",
+  "kana": "しぶしぶ",
+  "es": [
+   "de mala gana (a regañadientes)"
+  ],
+  "pos": "adv",
+  "note": "Se escribe 渋々."
+ }
+]

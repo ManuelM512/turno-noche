@@ -1,0 +1,323 @@
+[
+ {
+  "jp": "果たす",
+  "kana": "はたす",
+  "es": [
+   "cumplir (un deber, una tarea hasta el final)",
+   "lograr"
+  ],
+  "pos": "v5",
+  "note": "役目を果たす, 約束を果たす: llevar a cabo lo que se debía; 守る sería «respetar». Ojo: 果たして (adv., «¿será que…?») es otra cosa."
+ },
+ {
+  "jp": "成果",
+  "kana": "せいか",
+  "es": [
+   "fruto (resultado de un esfuerzo)",
+   "logro"
+  ],
+  "pos": "n",
+  "note": "Se usa para resultados buenos de un trabajo: 成果をあげる."
+ },
+ {
+  "jp": "作成",
+  "kana": "さくせい",
+  "es": [
+   "elaborar (un documento, una planilla)",
+   "redactar"
+  ],
+  "pos": "vs",
+  "note": "Para papeles, informes, planillas; para cosas materiales se usa 作る."
+ },
+ {
+  "jp": "成人",
+  "kana": "せいじん",
+  "es": [
+   "mayor de edad (adulto legal)"
+  ],
+  "pos": "n",
+  "note": "Término legal/formal: 成人式, 成人の日 (segundo lunes de enero). 大人 es «adulto» en el habla cotidiana."
+ },
+ {
+  "jp": "表",
+  "kana": "ひょう",
+  "es": [
+   "tabla (cuadro de datos)",
+   "planilla"
+  ],
+  "pos": "n",
+  "note": "Lectura ひょう. Con la lectura おもて significa «el frente, la cara de una cosa»."
+ },
+ {
+  "jp": "シフト表",
+  "kana": "シフトひょう",
+  "es": [
+   "cuadro de turnos"
+  ],
+  "pos": "n",
+  "note": "Se lee ひょう aquí; sinónimo cotidiano: シフト."
+ },
+ {
+  "jp": "発表",
+  "kana": "はっぴょう",
+  "es": [
+   "anunciar (dar a conocer en público)",
+   "presentar (una ponencia)"
+  ],
+  "pos": "vs",
+  "note": "発表会: presentación; se usa también para resultados: 結果を発表する."
+ },
+ {
+  "jp": "代表",
+  "kana": "だいひょう",
+  "es": [
+   "representante",
+   "representar"
+  ],
+  "pos": "vs",
+  "note": "Puede ser la persona o la acción: クラスの代表."
+ },
+ {
+  "jp": "表情",
+  "kana": "ひょうじょう",
+  "es": [
+   "expresión del rostro (gesto)"
+  ],
+  "pos": "n",
+  "note": "表情が暗い: cara de preocupación."
+ },
+ {
+  "jp": "表す",
+  "kana": "あらわす",
+  "es": [
+   "expresar (manifestar con palabras o gestos)",
+   "indicar"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: 表れる (あらわれる). No confundir con 現す／現れる (aparecer)."
+ },
+ {
+  "jp": "主任",
+  "kana": "しゅにん",
+  "es": [
+   "encargado de sección (jefe de equipo)"
+  ],
+  "pos": "n",
+  "note": "Rango intermedio, por debajo de 課長."
+ },
+ {
+  "jp": "責任者",
+  "kana": "せきにんしゃ",
+  "es": [
+   "responsable (la persona a cargo)"
+  ],
+  "pos": "n",
+  "note": "Se dice «責任者を呼んでください» al reclamar."
+ },
+ {
+  "jp": "責める",
+  "kana": "せめる",
+  "es": [
+   "reprochar (echar la culpa)",
+   "culpar"
+  ],
+  "pos": "v1",
+  "note": "責める = culpar a otro o a sí mismo; 攻める (atacar) suena igual."
+ },
+ {
+  "jp": "残り",
+  "kana": "のこり",
+  "es": [
+   "lo que queda (el resto)",
+   "sobrante"
+  ],
+  "pos": "n",
+  "note": "Verbo: 残る (quedar, intransitivo) y 残す (dejar, transitivo)."
+ },
+ {
+  "jp": "内容",
+  "kana": "ないよう",
+  "es": [
+   "contenido (de un texto, una charla)"
+  ],
+  "pos": "n",
+  "note": "No se usa para el contenido físico de un envase (中身)."
+ },
+ {
+  "jp": "以内",
+  "kana": "いない",
+  "es": [
+   "dentro de (un límite, incluido)"
+  ],
+  "pos": "n",
+  "note": "Incluye el número: 三日以内 = hasta tres días."
+ },
+ {
+  "jp": "内科",
+  "kana": "ないか",
+  "es": [
+   "medicina interna (clínica médica)"
+  ],
+  "pos": "n",
+  "note": "Es el consultorio general para dolencias del estómago, resfríos, etc."
+ },
+ {
+  "jp": "国内",
+  "kana": "こくない",
+  "es": [
+   "dentro del país (nacional)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 海外 o 国外. Se usa como 国内旅行."
+ },
+ {
+  "jp": "過ごす",
+  "kana": "すごす",
+  "es": [
+   "pasar (un período: las vacaciones, la noche)"
+  ],
+  "pos": "v5",
+  "note": "Transitivo: 休日を過ごす. Intransitivo: 過ぎる. Acaba en す, no en る."
+ },
+ {
+  "jp": "過ぎる",
+  "kana": "すぎる",
+  "es": [
+   "pasar (de largo, un momento o un límite)",
+   "excederse"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo; como sufijo: 食べすぎる (comer de más)."
+ },
+ {
+  "jp": "通過",
+  "kana": "つうか",
+  "es": [
+   "pasar por (un lugar sin detenerse)",
+   "aprobar (un trámite)"
+  ],
+  "pos": "vs",
+  "note": "Típico de trenes: 快速は通過します. También 審査を通過する."
+ },
+ {
+  "jp": "処理",
+  "kana": "しょり",
+  "es": [
+   "tramitar (resolver un asunto o datos)",
+   "procesar"
+  ],
+  "pos": "vs",
+  "note": "Se aplica a papeles, datos y problemas: 事務処理."
+ },
+ {
+  "jp": "処分",
+  "kana": "しょぶん",
+  "es": [
+   "deshacerse de (tirar o vender lo que sobra)",
+   "sancionar"
+  ],
+  "pos": "vs",
+  "note": "Dos usos: 在庫を処分する y 処分を受ける (recibir una sanción)."
+ },
+ {
+  "jp": "ざいこ",
+  "kana": "ざいこ",
+  "es": [
+   "existencias (stock, mercadería en depósito)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 在庫; en kana en esta noche."
+ },
+ {
+  "jp": "さいけんさ",
+  "kana": "さいけんさ",
+  "es": [
+   "nuevo examen (de control)",
+   "reexamen"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 再検査."
+ },
+ {
+  "jp": "いカメラ",
+  "kana": "いカメラ",
+  "es": [
+   "gastrocámara (endoscopía)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 胃カメラ; en el habla corriente designa la endoscopía digestiva."
+ },
+ {
+  "jp": "表示",
+  "kana": "ひょうじ",
+  "es": [
+   "mostrar (en pantalla o cartel)",
+   "indicación"
+  ],
+  "pos": "vs",
+  "note": "Para datos visibles: 価格を表示する. Distinto de 表す, que es expresar."
+ },
+ {
+  "jp": "過労",
+  "kana": "かろう",
+  "es": [
+   "agotamiento (por exceso de trabajo)"
+  ],
+  "pos": "n",
+  "note": "過労死: muerte por exceso de trabajo."
+ },
+ {
+  "jp": "残高",
+  "kana": "ざんだか",
+  "es": [
+   "saldo (de una cuenta)"
+  ],
+  "pos": "n",
+  "note": "預金残高: saldo bancario."
+ },
+ {
+  "jp": "発注",
+  "kana": "はっちゅう",
+  "es": [
+   "hacer un pedido (a un proveedor)"
+  ],
+  "pos": "vs",
+  "note": "Opuesto: 受注 (recibir un pedido). 注文 es pedido en general (cliente)."
+ },
+ {
+  "jp": "ぎっしり",
+  "kana": "ぎっしり",
+  "es": [
+   "repleto (apretado, sin un hueco)"
+  ],
+  "pos": "adv",
+  "note": "予定がぎっしり: agenda llena."
+ },
+ {
+  "jp": "くたくた",
+  "kana": "くたくた",
+  "es": [
+   "molido (agotado de cansancio)"
+  ],
+  "pos": "adj-na",
+  "note": "Se dice くたくただ; también es «gastado» de la ropa."
+ },
+ {
+  "jp": "種まき",
+  "kana": "たねまき",
+  "es": [
+   "siembra (echar semillas)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe también 種蒔き."
+ },
+ {
+  "jp": "土手",
+  "kana": "どて",
+  "es": [
+   "terraplén (del río)"
+  ],
+  "pos": "n",
+  "note": "Lectura mixta: 土 se lee ど (no つち). El terraplén del río frente al local."
+ }
+]

@@ -1,0 +1,283 @@
+[
+ {
+  "jp": "手渡す",
+  "kana": "てわたす",
+  "es": [
+   "entregar en mano"
+  ],
+  "pos": "v5",
+  "note": "Dar directamente de una mano a otra."
+ },
+ {
+  "jp": "見渡す",
+  "kana": "みわたす",
+  "es": [
+   "abarcar con la vista (mirar todo alrededor)"
+  ],
+  "pos": "v5"
+ },
+ {
+  "jp": "例",
+  "kana": "れい",
+  "es": [
+   "ejemplo (caso que ilustra)"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 礼 (u68). Ej.: 例えば."
+ },
+ {
+  "jp": "例外",
+  "kana": "れいがい",
+  "es": [
+   "excepción"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "例文",
+  "kana": "れいぶん",
+  "es": [
+   "oración de ejemplo"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "正規",
+  "kana": "せいき",
+  "es": [
+   "regular (conforme a la norma)"
+  ],
+  "pos": "n",
+  "note": "Ej.: 正規の手続き, 正規雇用 (empleo formal)."
+ },
+ {
+  "jp": "規定",
+  "kana": "きてい",
+  "es": [
+   "reglamento (disposición establecida)"
+  ],
+  "pos": "vs",
+  "note": "Una regla escrita: 規定に従う."
+ },
+ {
+  "jp": "御社",
+  "kana": "おんしゃ",
+  "es": [
+   "su empresa (para hablar a la otra empresa)"
+  ],
+  "pos": "n",
+  "note": "Solo hablado; por escrito se usa 貴社. No se usa para la propia empresa."
+ },
+ {
+  "jp": "御中",
+  "kana": "おんちゅう",
+  "es": [
+   "a la atención de (en sobres a una empresa)"
+  ],
+  "pos": "n",
+  "note": "Se escribe después del nombre de una organización: 株式会社〇〇御中."
+ },
+ {
+  "jp": "観客",
+  "kana": "かんきゃく",
+  "es": [
+   "espectador (público de un espectáculo)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "観察",
+  "kana": "かんさつ",
+  "es": [
+   "observación (mirar con atención)"
+  ],
+  "pos": "vs",
+  "note": "Mirar con detenimiento, para estudiar."
+ },
+ {
+  "jp": "観光客",
+  "kana": "かんこうきゃく",
+  "es": [
+   "turista (visitante)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "努める",
+  "kana": "つとめる",
+  "es": [
+   "esforzarse (poner empeño en algo)"
+  ],
+  "pos": "v1",
+  "note": "Se escribe 努める; par con 勤める (つとめる, trabajar en una empresa, u28)."
+ },
+ {
+  "jp": "努力家",
+  "kana": "どりょくか",
+  "es": [
+   "persona esforzada (que trabaja duro)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "行列",
+  "kana": "ぎょうれつ",
+  "es": [
+   "fila (de gente esperando)"
+  ],
+  "pos": "vs",
+  "note": "Se dice 行列ができる, «se arma una fila»."
+ },
+ {
+  "jp": "列車",
+  "kana": "れっしゃ",
+  "es": [
+   "tren (de larga distancia)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 電車."
+ },
+ {
+  "jp": "到着",
+  "kana": "とうちゃく",
+  "es": [
+   "llegada (arribo a destino)"
+  ],
+  "pos": "vs",
+  "note": "Formal; en hoteles y aeropuertos."
+ },
+ {
+  "jp": "与える",
+  "kana": "あたえる",
+  "es": [
+   "otorgar (dar algo a alguien)"
+  ],
+  "pos": "v1",
+  "note": "Dar un efecto, un premio, una impresión; más formal que あげる."
+ },
+ {
+  "jp": "給与",
+  "kana": "きゅうよ",
+  "es": [
+   "remuneración (salario formal)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 給料."
+ },
+ {
+  "jp": "天候",
+  "kana": "てんこう",
+  "es": [
+   "condición del tiempo (clima de un momento)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 天気; típico de avisos."
+ },
+ {
+  "jp": "気候",
+  "kana": "きこう",
+  "es": [
+   "clima (condiciones de una región)"
+  ],
+  "pos": "n",
+  "note": "El clima de una zona a lo largo del año."
+ },
+ {
+  "jp": "じつぎ",
+  "kana": "じつぎ",
+  "es": [
+   "práctica (examen práctico)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 実技."
+ },
+ {
+  "jp": "ロールプレイ",
+  "kana": "ロールプレイ",
+  "es": [
+   "juego de roles"
+  ],
+  "pos": "vs",
+  "note": "Katakana: ロールプレイ."
+ },
+ {
+  "jp": "チェックイン",
+  "kana": "チェックイン",
+  "es": [
+   "check-in (registro en el hotel)"
+  ],
+  "pos": "vs"
+ },
+ {
+  "jp": "しゅくはく",
+  "kana": "しゅくはく",
+  "es": [
+   "alojamiento (pasar la noche en un hotel)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 宿泊."
+ },
+ {
+  "jp": "なりきる",
+  "kana": "なりきる",
+  "es": [
+   "meterse en el papel (identificarse del todo)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 成り切る."
+ },
+ {
+  "jp": "えんぎ",
+  "kana": "えんぎ",
+  "es": [
+   "actuación (interpretación de un papel)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 演技."
+ },
+ {
+  "jp": "見本",
+  "kana": "みほん",
+  "es": [
+   "muestra (modelo para copiar)"
+  ],
+  "pos": "n",
+  "note": "Algo para imitar o mostrar a clientes."
+ },
+ {
+  "jp": "教え子",
+  "kana": "おしえご",
+  "es": [
+   "alumno (el que uno ha enseñado)"
+  ],
+  "pos": "n",
+  "note": "Visto desde el maestro."
+ },
+ {
+  "jp": "送り出す",
+  "kana": "おくりだす",
+  "es": [
+   "despedir (mandar hacia afuera)"
+  ],
+  "pos": "v5",
+  "note": "Ver partir a alguien a una tarea: 客を送り出す."
+ },
+ {
+  "jp": "背すじ",
+  "kana": "せすじ",
+  "es": [
+   "columna (la línea de la espalda)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 背筋. Ej.: 背すじを伸ばす, «enderezarse»."
+ },
+ {
+  "jp": "ほこり",
+  "kana": "ほこり",
+  "es": [
+   "orgullo (dignidad por lo propio)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 誇り. Ojo: 埃 (ほこり) es polvo, igual en sonido."
+ }
+]

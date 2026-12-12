@@ -1,0 +1,300 @@
+[
+ {
+  "jp": "適切",
+  "kana": "てきせつ",
+  "es": [
+   "apropiado (adecuado a la situación)"
+  ],
+  "pos": "adj-na",
+  "note": "適切な対応: respuesta correcta."
+ },
+ {
+  "jp": "最適",
+  "kana": "さいてき",
+  "es": [
+   "óptimo (lo mejor para algo)"
+  ],
+  "pos": "adj-na",
+  "note": "Más fuerte que 適切: 最適な方法."
+ },
+ {
+  "jp": "商品",
+  "kana": "しょうひん",
+  "es": [
+   "producto (artículo en venta)"
+  ],
+  "pos": "n",
+  "note": "Lo que se vende en el local: 商品を並べる, 商品名. 品物 es el objeto más cotidiano; 製品 es el producto fabricado."
+ },
+ {
+  "jp": "商売",
+  "kana": "しょうばい",
+  "es": [
+   "comercio (hacer negocio)"
+  ],
+  "pos": "vs",
+  "note": "Más coloquial que 商業."
+ },
+ {
+  "jp": "商業",
+  "kana": "しょうぎょう",
+  "es": [
+   "actividad comercial (el comercio en general)"
+  ],
+  "pos": "n",
+  "note": "商業施設."
+ },
+ {
+  "jp": "増す",
+  "kana": "ます",
+  "es": [
+   "ir en aumento (crecer)"
+  ],
+  "pos": "v5",
+  "note": "Más escrito que 増える (aumentar). Intransitivo y transitivo: 数が増す, 勢いを増す; transitivo habitual: 増やす."
+ },
+ {
+  "jp": "増加",
+  "kana": "ぞうか",
+  "es": [
+   "incrementarse (subir una cantidad)"
+  ],
+  "pos": "vs",
+  "note": "Opuesto: 減少. Se aplica a cifras."
+ },
+ {
+  "jp": "増税",
+  "kana": "ぞうぜい",
+  "es": [
+   "subir impuestos"
+  ],
+  "pos": "vs",
+  "note": "Opuesto: 減税."
+ },
+ {
+  "jp": "実際",
+  "kana": "じっさい",
+  "es": [
+   "en realidad (de hecho)"
+  ],
+  "pos": "n",
+  "note": "Se usa con 実際に; opuesto a teoría."
+ },
+ {
+  "jp": "現実",
+  "kana": "げんじつ",
+  "es": [
+   "realidad (lo que es de verdad)"
+  ],
+  "pos": "n",
+  "note": "Contra el ideal: 現実的."
+ },
+ {
+  "jp": "実習",
+  "kana": "じっしゅう",
+  "es": [
+   "pasantía (práctica en un lugar real)"
+  ],
+  "pos": "vs",
+  "note": "Estudio con trabajo real: 実習生; no es la práctica de れんしゅう (repetir para mejorar)."
+ },
+ {
+  "jp": "事実",
+  "kana": "じじつ",
+  "es": [
+   "hecho (lo que de veras sucedió)"
+  ],
+  "pos": "n",
+  "note": "事実上: en la práctica."
+ },
+ {
+  "jp": "実力",
+  "kana": "じつりょく",
+  "es": [
+   "capacidad real (nivel de verdad)"
+  ],
+  "pos": "n",
+  "note": "実力を発揮する: mostrar lo que uno vale de verdad."
+ },
+ {
+  "jp": "実感",
+  "kana": "じっかん",
+  "es": [
+   "sentir en carne propia (darse cuenta de verdad)"
+  ],
+  "pos": "vs",
+  "note": "実感がわく: «caer en la cuenta»; 実感する = sentir algo como real, no solo saberlo (成長を実感する)."
+ },
+ {
+  "jp": "突然",
+  "kana": "とつぜん",
+  "es": [
+   "de repente (sin aviso)"
+  ],
+  "pos": "adv",
+  "note": "Más abrupto que いきなり."
+ },
+ {
+  "jp": "突き当たり",
+  "kana": "つきあたり",
+  "es": [
+   "final (del pasillo o calle)"
+  ],
+  "pos": "n",
+  "note": "Donde termina un camino."
+ },
+ {
+  "jp": "出迎え",
+  "kana": "でむかえ",
+  "es": [
+   "recibimiento (salir a esperar a alguien)"
+  ],
+  "pos": "n",
+  "note": "Verbo: 出迎える."
+ },
+ {
+  "jp": "送迎",
+  "kana": "そうげい",
+  "es": [
+   "traslado (ida y vuelta de personas)"
+  ],
+  "pos": "vs",
+  "note": "送迎バス: bus de traslado."
+ },
+ {
+  "jp": "平日",
+  "kana": "へいじつ",
+  "es": [
+   "día hábil (de lunes a viernes)"
+  ],
+  "pos": "n",
+  "note": "Opuesto: 休日."
+ },
+ {
+  "jp": "平気",
+  "kana": "へいき",
+  "es": [
+   "sin inmutarse (no le afecta)",
+   "tranquilo"
+  ],
+  "pos": "adj-na",
+  "note": "平気だ: no pasa nada, no me molesta. 平気な顔: cara de nada."
+ },
+ {
+  "jp": "不平",
+  "kana": "ふへい",
+  "es": [
+   "queja (descontento que se murmura)"
+  ],
+  "pos": "n",
+  "note": "Se usa como 不平を言う."
+ },
+ {
+  "jp": "平等",
+  "kana": "びょうどう",
+  "es": [
+   "igualitario (sin diferencias de trato)"
+  ],
+  "pos": "adj-na",
+  "note": "Lectura びょうどう, no へいとう."
+ },
+ {
+  "jp": "等しい",
+  "kana": "ひとしい",
+  "es": [
+   "igual (equivalente)"
+  ],
+  "pos": "adj-i",
+  "note": "Para cantidades o valores."
+ },
+ {
+  "jp": "一等",
+  "kana": "いっとう",
+  "es": [
+   "primer premio (primera clase)"
+  ],
+  "pos": "n",
+  "note": "一等賞."
+ },
+ {
+  "jp": "否定",
+  "kana": "ひてい",
+  "es": [
+   "negar (decir que no)"
+  ],
+  "pos": "vs",
+  "note": "Opuesto: 肯定."
+ },
+ {
+  "jp": "機会",
+  "kana": "きかい",
+  "es": [
+   "oportunidad (ocasión)"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 機械 (máquina, kana きかい)."
+ },
+ {
+  "jp": "機能",
+  "kana": "きのう",
+  "es": [
+   "función (capacidad de funcionar)"
+  ],
+  "pos": "vs",
+  "note": "Suena igual que きのう (ayer, en kana); como verbo: 機能する."
+ },
+ {
+  "jp": "危機",
+  "kana": "きき",
+  "es": [
+   "crisis (peligro grave)"
+  ],
+  "pos": "n",
+  "note": "経済危機."
+ },
+ {
+  "jp": "苦情",
+  "kana": "くじょう",
+  "es": [
+   "reclamo (queja formal)"
+  ],
+  "pos": "n",
+  "note": "苦情を言う."
+ },
+ {
+  "jp": "たいおう",
+  "kana": "たいおう",
+  "es": [
+   "atender (responder a una situación)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 対応."
+ },
+ {
+  "jp": "しゃざい",
+  "kana": "しゃざい",
+  "es": [
+   "pedir perdón (disculpa formal)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 謝罪."
+ },
+ {
+  "jp": "おわび",
+  "kana": "おわび",
+  "es": [
+   "disculpa (cortés y humilde)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe お詫び."
+ },
+ {
+  "jp": "いいわけ",
+  "kana": "いいわけ",
+  "es": [
+   "excusa (justificación)"
+  ],
+  "pos": "vs",
+  "note": "Se escribe 言い訳."
+ }
+]

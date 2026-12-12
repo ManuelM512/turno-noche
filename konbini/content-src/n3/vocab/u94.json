@@ -1,0 +1,281 @@
+[
+ {
+  "jp": "積もる",
+  "kana": "つもる",
+  "es": [
+   "acumularse (nieve o polvo)"
+  ],
+  "pos": "v5",
+  "note": "Intransitivo: 雪が積もる."
+ },
+ {
+  "jp": "見積もり",
+  "kana": "みつもり",
+  "es": [
+   "presupuesto (estimación de costo)"
+  ],
+  "pos": "n",
+  "note": "Pedir un presupuesto: 見積もりを出す."
+ },
+ {
+  "jp": "一杯",
+  "kana": "いっぱい",
+  "es": [
+   "lleno (repleto)"
+  ],
+  "pos": "adj-na",
+  "note": "Ej.: お腹がいっぱい. Con otro sentido, 一杯 también es «un vaso de» (コーヒーを一杯); ver 〜杯."
+ },
+ {
+  "jp": "〜杯",
+  "kana": "はい",
+  "es": [
+   "vasos de (contador de bebida)"
+  ],
+  "pos": "ctr",
+  "note": "Con rendaku por número: いっぱい, にはい, さんばい."
+ },
+ {
+  "jp": "精一杯",
+  "kana": "せいいっぱい",
+  "es": [
+   "con todas las fuerzas (al máximo)"
+  ],
+  "pos": "adv",
+  "note": "Lectura especial: せいいっぱい. Hacer todo lo que se puede."
+ },
+ {
+  "jp": "道路",
+  "kana": "どうろ",
+  "es": [
+   "ruta (vía de circulación)"
+  ],
+  "pos": "n",
+  "note": "Más técnico que 道."
+ },
+ {
+  "jp": "通路",
+  "kana": "つうろ",
+  "es": [
+   "pasillo (paso entre asientos)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "速い",
+  "kana": "はやい",
+  "es": [
+   "veloz (de movimiento rápido)"
+  ],
+  "pos": "adj-i",
+  "note": "Suena igual que 早い (temprano, u28): 速い describe velocidad."
+ },
+ {
+  "jp": "速度",
+  "kana": "そくど",
+  "es": [
+   "velocidad (medida)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "高速",
+  "kana": "こうそく",
+  "es": [
+   "alta velocidad (autopista)"
+  ],
+  "pos": "n",
+  "note": "Abreviación de 高速道路."
+ },
+ {
+  "jp": "速達",
+  "kana": "そくたつ",
+  "es": [
+   "correo urgente (envío rápido)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "道具",
+  "kana": "どうぐ",
+  "es": [
+   "herramienta (utensilio)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "雨具",
+  "kana": "あまぐ",
+  "es": [
+   "equipo para la lluvia"
+  ],
+  "pos": "n",
+  "note": "Paraguas, impermeable, etc."
+ },
+ {
+  "jp": "抜く",
+  "kana": "ぬく",
+  "es": [
+   "sacar (extraer)"
+  ],
+  "pos": "v5",
+  "note": "También saltearse algo (朝食を抜く) y adelantar. Par: 抜ける."
+ },
+ {
+  "jp": "抜ける",
+  "kana": "ぬける",
+  "es": [
+   "salirse (caerse o escapar)"
+  ],
+  "pos": "v1",
+  "note": "Intransitivo; el transitivo es 抜く."
+ },
+ {
+  "jp": "追い抜く",
+  "kana": "おいぬく",
+  "es": [
+   "adelantar (pasar a otro)"
+  ],
+  "pos": "v5"
+ },
+ {
+  "jp": "放送",
+  "kana": "ほうそう",
+  "es": [
+   "transmisión (emisión de radio o TV)"
+  ],
+  "pos": "vs"
+ },
+ {
+  "jp": "手放す",
+  "kana": "てばなす",
+  "es": [
+   "soltar (dejar ir lo que se tenía)"
+  ],
+  "pos": "v5",
+  "note": "Desprenderse de algo: 家を手放す. Distinto de 放す."
+ },
+ {
+  "jp": "放す",
+  "kana": "はなす",
+  "es": [
+   "soltar (dejar libre)"
+  ],
+  "pos": "v5",
+  "note": "Soltar lo que se sostenía. Suena igual que 話す, 離す."
+ },
+ {
+  "jp": "長靴",
+  "kana": "ながぐつ",
+  "es": [
+   "botas de lluvia (botas largas)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "困難",
+  "kana": "こんなん",
+  "es": [
+   "dificultad (situación ardua)"
+  ],
+  "pos": "n",
+  "note": "Más formal que 難しい."
+ },
+ {
+  "jp": "帰宅困難者",
+  "kana": "きたくこんなんしゃ",
+  "es": [
+   "persona varada (que no puede volver a casa)"
+  ],
+  "pos": "n",
+  "note": "Término oficial en emergencias."
+ },
+ {
+  "jp": "除雪",
+  "kana": "じょせつ",
+  "es": [
+   "despeje de nieve (limpieza de caminos)"
+  ],
+  "pos": "vs",
+  "note": "Más formal y técnico que 雪かき."
+ },
+ {
+  "jp": "こおる",
+  "kana": "こおる",
+  "es": [
+   "congelarse (volverse hielo)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 凍る."
+ },
+ {
+  "jp": "せんろ",
+  "kana": "せんろ",
+  "es": [
+   "vía férrea (rieles)"
+  ],
+  "pos": "n",
+  "note": "Se escribe 線路."
+ },
+ {
+  "jp": "足止め",
+  "kana": "あしどめ",
+  "es": [
+   "retención forzosa (quedar varado)"
+  ],
+  "pos": "vs",
+  "note": "Impedir seguir un viaje: 雪で足止めになる."
+ },
+ {
+  "jp": "カイロ",
+  "kana": "カイロ",
+  "es": [
+   "calentador de bolsillo (descartable)"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "乗り切る",
+  "kana": "のりきる",
+  "es": [
+   "sortear (superar una situación difícil)"
+  ],
+  "pos": "v5",
+  "note": "Pasar un momento complicado."
+ },
+ {
+  "jp": "雪道",
+  "kana": "ゆきみち",
+  "es": [
+   "camino nevado"
+  ],
+  "pos": "n"
+ },
+ {
+  "jp": "こごえる",
+  "kana": "こごえる",
+  "es": [
+   "entumecerse de frío (helarse)"
+  ],
+  "pos": "v1",
+  "note": "Se escribe 凍える."
+ },
+ {
+  "jp": "立ち寄る",
+  "kana": "たちよる",
+  "es": [
+   "hacer una parada (pasar de camino)"
+  ],
+  "pos": "v5",
+  "note": "Pasar por un lugar sin quedarse demasiado."
+ },
+ {
+  "jp": "しんしんと",
+  "kana": "しんしんと",
+  "es": [
+   "en silencio (caer de a poco la nieve)"
+  ],
+  "pos": "adv",
+  "note": "Se dice de la nieve que cae sin ruido."
+ }
+]

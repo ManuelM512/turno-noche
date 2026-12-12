@@ -1,0 +1,299 @@
+[
+ {
+  "jp": "船便",
+  "kana": "ふなびん",
+  "es": [
+   "correo marítimo (envío por barco)"
+  ],
+  "pos": "n",
+  "note": "Paquetes por vía marítima; el avión es 航空便."
+ },
+ {
+  "jp": "船旅",
+  "kana": "ふなたび",
+  "es": [
+   "viaje en barco"
+  ],
+  "pos": "n",
+  "note": "Travesía en barco por placer o por época."
+ },
+ {
+  "jp": "港",
+  "kana": "みなと",
+  "es": [
+   "puerto"
+  ],
+  "pos": "n",
+  "note": "Lugar donde atracan barcos."
+ },
+ {
+  "jp": "港町",
+  "kana": "みなとまち",
+  "es": [
+   "ciudad portuaria"
+  ],
+  "pos": "n",
+  "note": "Pueblo que vive del puerto."
+ },
+ {
+  "jp": "馬",
+  "kana": "うま",
+  "es": [
+   "caballo"
+  ],
+  "pos": "n",
+  "note": "Animal; para cabalgar, 馬に乗る."
+ },
+ {
+  "jp": "馬車",
+  "kana": "ばしゃ",
+  "es": [
+   "carruaje (tirado por caballos)"
+  ],
+  "pos": "n",
+  "note": "Coche de caballos."
+ },
+ {
+  "jp": "水泳",
+  "kana": "すいえい",
+  "es": [
+   "natación"
+  ],
+  "pos": "n",
+  "note": "Deporte o clase: 水泳を習う."
+ },
+ {
+  "jp": "泳ぎ",
+  "kana": "およぎ",
+  "es": [
+   "estilo de nado (manera de nadar)"
+  ],
+  "pos": "n",
+  "note": "El nado de alguien: 泳ぎが上手い. Verbo: 泳ぐ."
+ },
+ {
+  "jp": "煙",
+  "kana": "けむり",
+  "es": [
+   "humo"
+  ],
+  "pos": "n",
+  "note": "Lo que sale del fuego o de la chimenea; el vapor del té es ゆげ. En compuestos puede leerse えん (煙突)."
+ },
+ {
+  "jp": "煙い",
+  "kana": "けむい",
+  "es": [
+   "lleno de humo (que irrita)"
+  ],
+  "pos": "adj-i",
+  "note": "Coloquial; también けむたい. Se dice del aire: この部屋は煙い."
+ },
+ {
+  "jp": "石",
+  "kana": "いし",
+  "es": [
+   "piedra"
+  ],
+  "pos": "n",
+  "note": "Suena igual que 医師 (médico, u73)."
+ },
+ {
+  "jp": "小石",
+  "kana": "こいし",
+  "es": [
+   "piedrita"
+  ],
+  "pos": "n",
+  "note": "Piedra chica del camino."
+ },
+ {
+  "jp": "石段",
+  "kana": "いしだん",
+  "es": [
+   "escalinata de piedra"
+  ],
+  "pos": "n",
+  "note": "Escalera de piedra, típica de templos."
+ },
+ {
+  "jp": "途絶える",
+  "kana": "とだえる",
+  "es": [
+   "interrumpirse (cortarse del todo)"
+  ],
+  "pos": "v1",
+  "note": "Cortarse algo que fluía: 連絡が途絶える. Distinto de 途切れる (se corta y puede seguir)."
+ },
+ {
+  "jp": "途切れる",
+  "kana": "とぎれる",
+  "es": [
+   "cortarse (quedar a medias)"
+  ],
+  "pos": "v1",
+  "note": "Interrupción a mitad: 話が途切れる. Puede retomarse."
+ },
+ {
+  "jp": "絶える",
+  "kana": "たえる",
+  "es": [
+   "extinguirse (acabar del todo)"
+  ],
+  "pos": "v1",
+  "note": "Cesar del todo: 息が絶える. Distinto de 耐える (aguantar)."
+ },
+ {
+  "jp": "得る",
+  "kana": "える",
+  "es": [
+   "obtener (formal)"
+  ],
+  "pos": "v1",
+  "note": "Escrito y formal; también うる (ありうる). 経験を得る."
+ },
+ {
+  "jp": "心得",
+  "kana": "こころえ",
+  "es": [
+   "regla de oficio (lo que hay que saber tener presente)"
+  ],
+  "pos": "n",
+  "note": "Reglas básicas de un oficio: 接客の心得. No confundir con el verbo 心得る."
+ },
+ {
+  "jp": "富",
+  "kana": "とみ",
+  "es": [
+   "riqueza (fortuna)"
+  ],
+  "pos": "n",
+  "note": "Bienes acumulados; también nombre propio. Se lee ふ en 富士山."
+ },
+ {
+  "jp": "夜明け",
+  "kana": "よあけ",
+  "es": [
+   "amanecer (el momento del alba)"
+  ],
+  "pos": "n",
+  "note": "Cuando empieza a aclarar."
+ },
+ {
+  "jp": "明け方",
+  "kana": "あけがた",
+  "es": [
+   "madrugada (antes de la salida del sol)"
+  ],
+  "pos": "n",
+  "note": "Hora previa al sol; más amplia que 夜明け."
+ },
+ {
+  "jp": "一面",
+  "kana": "いちめん",
+  "es": [
+   "toda la superficie (todo cubierto)"
+  ],
+  "pos": "n",
+  "note": "Un campo cubierto: 一面の雪. También 'una cara' de algo."
+ },
+ {
+  "jp": "さく",
+  "kana": "さく",
+  "es": [
+   "florecer"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 咲く; la flor abre: 桜が咲く."
+ },
+ {
+  "jp": "みとどける",
+  "kana": "みとどける",
+  "es": [
+   "ver hasta el final (comprobar)"
+  ],
+  "pos": "v1",
+  "note": "Se escribe 見届ける; presenciar hasta que algo termine."
+ },
+ {
+  "jp": "うけつぐ",
+  "kana": "うけつぐ",
+  "es": [
+   "heredar (tomar la posta)"
+  ],
+  "pos": "v5",
+  "note": "Se escribe 受け継ぐ; recibir tradición o cargo."
+ },
+ {
+  "jp": "川原",
+  "kana": "かわら",
+  "es": [
+   "orilla pedregosa del río"
+  ],
+  "pos": "n",
+  "note": "Playa de piedras del río; también 河原. Suena como 瓦."
+ },
+ {
+  "jp": "旅立つ",
+  "kana": "たびだつ",
+  "es": [
+   "partir (emprender el viaje)"
+  ],
+  "pos": "v5",
+  "note": "Salir de viaje o dejar el hogar: 故郷を旅立つ. Godan: 旅立った."
+ },
+ {
+  "jp": "生まれ育つ",
+  "kana": "うまれそだつ",
+  "es": [
+   "nacer y crecer"
+  ],
+  "pos": "v5",
+  "note": "Crecer en el mismo lugar donde se nació: この町で生まれ育った."
+ },
+ {
+  "jp": "ふるさと",
+  "kana": "ふるさと",
+  "es": [
+   "tierra natal"
+  ],
+  "pos": "n",
+  "note": "Se escribe 故郷 o 古里; lugar de origen sentimental."
+ },
+ {
+  "jp": "おだやか",
+  "kana": "おだやか",
+  "es": [
+   "sereno (apacible)"
+  ],
+  "pos": "adj-na",
+  "note": "Se escribe 穏やか; mar, clima o carácter sin turbulencia."
+ },
+ {
+  "jp": "ゆったり",
+  "kana": "ゆったり",
+  "es": [
+   "con holgura (relajado)"
+  ],
+  "pos": "adv",
+  "note": "Sin apuro y con espacio: ゆったりした服."
+ },
+ {
+  "jp": "船出",
+  "kana": "ふなで",
+  "es": [
+   "zarpar (salir en barco)"
+  ],
+  "pos": "vs",
+  "note": "Partida de un barco; también 'comienzo' de una vida nueva."
+ },
+ {
+  "jp": "煙突",
+  "kana": "えんとつ",
+  "es": [
+   "chimenea"
+  ],
+  "pos": "n",
+  "note": "El tubo de humo."
+ }
+]

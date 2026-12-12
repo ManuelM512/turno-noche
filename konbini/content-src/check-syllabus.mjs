@@ -1,4 +1,4 @@
-// Validates syllabus-kana.json + syllabus-n5.json (+ syllabus-n4.json when present, characters.json,
+// Validates syllabus-kana.json + syllabus-n5.json (+ syllabus-n4.json and syllabus-n3.json when present, characters.json,
 // and the kana ids against ../data/kana.json). Plain Node, no deps.
 // Usage: node content-src/check-syllabus.mjs   (exit code 1 on any error)
 import { readFileSync, existsSync } from 'node:fs';
@@ -21,6 +21,7 @@ const IGNORE = new Set(['〜']);
 const kanaFile = load('syllabus-kana.json');
 const n5File = load('syllabus-n5.json');
 const n4File = existsSync(join(here, 'syllabus-n4.json')) ? load('syllabus-n4.json') : { units: [] };
+const n3File = existsSync(join(here, 'syllabus-n3.json')) ? load('syllabus-n3.json') : { units: [] };
 let kanaData = [];
 try { kanaData = JSON.parse(readFileSync(join(here, '..', 'data', 'kana.json'), 'utf8')); } catch { err(null, 'data/kana.json missing or invalid'); }
 const kanaIds = new Set(kanaData.map(k => k.id));
@@ -36,8 +37,9 @@ for (const c of chars) {
 for (const u of kanaFile.units) if (u.level !== 'kana') err(u, `in syllabus-kana.json but level=${u.level}`);
 for (const u of n5File.units) if (u.level !== 'N5') err(u, `in syllabus-n5.json but level=${u.level}`);
 for (const u of n4File.units) if (u.level !== 'N4') err(u, `in syllabus-n4.json but level=${u.level}`);
+for (const u of n3File.units) if (u.level !== 'N3') err(u, `in syllabus-n3.json but level=${u.level}`);
 
-const units = [...kanaFile.units, ...n5File.units, ...n4File.units].sort((a, b) => a.n - b.n);
+const units = [...kanaFile.units, ...n5File.units, ...n4File.units, ...n3File.units].sort((a, b) => a.n - b.n);
 
 // ids and numbering
 const seenIds = new Set();
@@ -133,7 +135,7 @@ const n4u = units.filter(u => u.level === 'N4');
 const sum = arr => arr.reduce((a, b) => a + b, 0);
 console.log('Units per level:', byLevel, 'total', units.length);
 console.log('Words:', wc.reduce((a, b) => a + b, 0), '| kanji:', kanjiAt.size, '| grammar points:', grammarAt.size, '| kana items:', taughtKanaItems.size, '| kana characters:', taughtKana.size);
-for (const lv of ['kana', 'N5', 'N4']) {
+for (const lv of ['kana', 'N5', 'N4', 'N3']) {
   const us = units.filter(u => u.level === lv);
   if (us.length) console.log(`Totals ${lv.padEnd(4)}: units ${us.length} | words ${sum(us.map(u => (u.vocab || []).length))} | kanji ${sum(us.map(u => (u.kanji || []).length))} | grammar ${sum(us.map(u => (u.grammar || []).length))}`);
 }
@@ -146,6 +148,12 @@ if (n4u.length) {
   console.log('Words per unit (N4):  ', stats(n4u.map(u => u.vocab.length)));
   console.log('Kanji per N4 unit:     ', stats(n4u.map(u => u.kanji.length)));
   console.log('Grammar per N4 unit:   ', stats(n4u.map(u => u.grammar.length)));
+}
+const n3u = units.filter(u => u.level === 'N3');
+if (n3u.length) {
+  console.log('Words per unit (N3):  ', stats(n3u.map(u => u.vocab.length)));
+  console.log('Kanji per N3 unit:     ', stats(n3u.map(u => u.kanji.length)));
+  console.log('Grammar per N3 unit:   ', stats(n3u.map(u => u.grammar.length)));
 }
 const perChar = {};
 for (const u of units) perChar[u.character] = (perChar[u.character] || []).concat(u.n);

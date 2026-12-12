@@ -10,7 +10,7 @@ import { exerciseFor } from '../ex/index.js';
 const OK_TITLES = ['¡Eso es!', '¡Justo eso!', '¡Bien ahí!', '¡Perfecto!', '¡Impecable!'];
 const OK_REACT = ['{n} se va con una sonrisa.', '{n} asiente y paga.', '{n} sonríe: «ありがとう».', '{n} guarda su compra, conforme.'];
 // the people who work here do not pay or leave: they nod from behind the counter
-const STAFF = ['c:tencho', 'c:tao'];
+const STAFF = ['c:tencho', 'c:tao', 'c:mio'];
 const OK_REACT_STAFF = ['{n} asiente.', '{n} levanta el pulgar.', '{n} sonríe: «いいね».', '{n} sigue acomodando, conforme.'];
 const WRONG_REACT = ['{n} te señala la correcta, sin drama.', '{n} se ríe: «¡a mí también me pasa!».', '{n} te lo muestra con paciencia.'];
 const NEAR_REACT = ['{n} entiende igual, pero te corrige suave.'];
