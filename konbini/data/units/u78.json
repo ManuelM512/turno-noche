@@ -1,0 +1,2387 @@
+{
+ "id": "u78",
+ "n": 78,
+ "level": "N3",
+ "title": "Turno de izakaya",
+ "theme": "Reproches de padre: 〜くせに, 〜てしかたがない, 〜ないと, 〜にしても",
+ "character": "c:tanaka",
+ "intro": "Agosto, semana de Obon, la ciudad medio vacía y todavía calor a la una. Tanaka-san no tomó el último tren: está en la barra de la ventana con una lata de café sin abrir y el celular boca arriba.",
+ "vocab": [
+  {
+   "id": "v:居酒屋",
+   "jp": "居酒屋",
+   "kana": "いざかや",
+   "es": [
+    "izakaya (bar japonés de comida y bebida)",
+    "taberna japonesa"
+   ],
+   "pos": "n",
+   "note": "Lugar de platitos y bebidas por la noche. Rendaku: 酒 さか → ざか."
+  },
+  {
+   "id": "v:日本酒",
+   "jp": "日本酒",
+   "kana": "にほんしゅ",
+   "es": [
+    "sake (bebida japonesa de arroz)",
+    "vino de arroz"
+   ],
+   "pos": "n",
+   "note": "En japonés 酒 es alcohol en general; 日本酒 precisa la bebida de arroz."
+  },
+  {
+   "id": "v:酒屋",
+   "jp": "酒屋",
+   "kana": "さかや",
+   "es": [
+    "licorería (tienda de bebidas)",
+    "almacén de bebidas"
+   ],
+   "pos": "n",
+   "note": "Tienda que vende sake, cerveza y otros alcoholes; 酒 se lee さか en el compuesto."
+  },
+  {
+   "id": "v:収入",
+   "jp": "収入",
+   "kana": "しゅうにゅう",
+   "es": [
+    "ingresos (lo que se cobra)",
+    "entradas de dinero"
+   ],
+   "pos": "n",
+   "note": "Dinero que se recibe por trabajo o negocio; opuesto de 支出. Más amplio que 給料."
+  },
+  {
+   "id": "v:吸収",
+   "jp": "吸収",
+   "kana": "きゅうしゅう",
+   "es": [
+    "absorber (líquido, conocimiento)",
+    "asimilar"
+   ],
+   "pos": "vs",
+   "note": "Chupar y asimilar: 水分を吸収する, 知識を吸収する."
+  },
+  {
+   "id": "v:工夫",
+   "jp": "工夫",
+   "kana": "くふう",
+   "es": [
+    "ingeniárselas (idear un recurso)",
+    "idear una solución"
+   ],
+   "pos": "vs",
+   "note": "Pensar un modo ingenioso para lograr algo: 工夫して節約する. Lectura くふう, no こうふ."
+  },
+  {
+   "id": "v:夫婦",
+   "jp": "夫婦",
+   "kana": "ふうふ",
+   "es": [
+    "matrimonio (la pareja casada)",
+    "esposos"
+   ],
+   "pos": "n",
+   "note": "Lectura ふうふ (夫 como ふう). 夫婦げんか = pelea de matrimonio."
+  },
+  {
+   "id": "v:主婦",
+   "jp": "主婦",
+   "kana": "しゅふ",
+   "es": [
+    "ama de casa",
+    "amo de casa"
+   ],
+   "pos": "n",
+   "note": "Quien lleva la casa; palabra corriente, aunque la tarea se asocia a la mujer."
+  },
+  {
+   "id": "v:娘さん",
+   "jp": "娘さん",
+   "kana": "むすめさん",
+   "es": [
+    "hija (ajena, con respeto)",
+    "la hija de usted"
+   ],
+   "pos": "n",
+   "note": "Para la hija de otro; la propia es 娘."
+  },
+  {
+   "id": "v:遅番",
+   "jp": "遅番",
+   "kana": "おそばん",
+   "es": [
+    "turno tarde",
+    "turno de la tarde-noche"
+   ],
+   "pos": "n",
+   "note": "Turno que entra y sale tarde; 遅 se lee おそ (kun). Opuesto 早番."
+  },
+  {
+   "id": "v:早番",
+   "jp": "早番",
+   "kana": "はやばん",
+   "es": [
+    "turno temprano",
+    "turno de la mañana"
+   ],
+   "pos": "n",
+   "note": "Turno que arranca temprano; 早 se lee はや. Opuesto 遅番."
+  },
+  {
+   "id": "v:深夜",
+   "jp": "深夜",
+   "kana": "しんや",
+   "es": [
+    "altas horas de la noche (madrugada)",
+    "medianoche pasada"
+   ],
+   "pos": "n",
+   "note": "Entre las 23 y la madrugada; 深夜バイト. Más tarde que 夜中."
+  },
+  {
+   "id": "v:深さ",
+   "jp": "深さ",
+   "kana": "ふかさ",
+   "es": [
+    "profundidad (medida)",
+    "hondura"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 深い: 川の深さ."
+  },
+  {
+   "id": "v:寝不足",
+   "jp": "寝不足",
+   "kana": "ねぶそく",
+   "es": [
+    "falta de sueño (dormir poco)",
+    "no haber dormido bien"
+   ],
+   "pos": "n",
+   "note": "Dormir menos de lo necesario: 寝不足で頭が痛い. Lectura ねぶそく."
+  },
+  {
+   "id": "v:寝顔",
+   "jp": "寝顔",
+   "kana": "ねがお",
+   "es": [
+    "cara dormida (rostro al dormir)",
+    "semblante dormido"
+   ],
+   "pos": "n",
+   "note": "El rostro de alguien que duerme: 子どもの寝顔. Rendaku: かお → がお."
+  },
+  {
+   "id": "v:月末",
+   "jp": "月末",
+   "kana": "げつまつ",
+   "es": [
+    "fin de mes (cierre del mes)",
+    "últimos días del mes"
+   ],
+   "pos": "n",
+   "note": "Plazos y cuentas: 月末までに."
+  },
+  {
+   "id": "v:年末",
+   "jp": "年末",
+   "kana": "ねんまつ",
+   "es": [
+    "fin de año (cierre del año)",
+    "últimos días del año"
+   ],
+   "pos": "n",
+   "note": "Fin de diciembre y vacaciones: 年末年始."
+  },
+  {
+   "id": "v:末っ子",
+   "jp": "末っ子",
+   "kana": "すえっこ",
+   "es": [
+    "benjamín (el hijo menor)",
+    "el menor de los hermanos"
+   ],
+   "pos": "n",
+   "note": "Se dice de varón o de mujer; 末 se lee すえ."
+  },
+  {
+   "id": "v:余る",
+   "jp": "余る",
+   "kana": "あまる",
+   "es": [
+    "sobrar (quedar de más)",
+    "quedar de resto"
+   ],
+   "pos": "v5",
+   "note": "Godan, intransitivo: お金が余る. 手に余る = ser demasiado para uno."
+  },
+  {
+   "id": "v:余分",
+   "jp": "余分",
+   "kana": "よぶん",
+   "es": [
+    "sobrante (de más)",
+    "excedente"
+   ],
+   "pos": "adj-na",
+   "note": "Lo que sobra de lo necesario: 余分なお金. Más neutro que よけい (u77), que suele molestar."
+  },
+  {
+   "id": "v:やちん",
+   "jp": "やちん",
+   "kana": "やちん",
+   "es": [
+    "alquiler (pago mensual de la vivienda)",
+    "canon de arriendo"
+   ],
+   "pos": "n",
+   "note": "Escrito 家賃; lo que se paga al propietario cada mes."
+  },
+  {
+   "id": "v:かせぐ",
+   "jp": "かせぐ",
+   "kana": "かせぐ",
+   "es": [
+    "ganarse (dinero trabajando)",
+    "ganarse la vida"
+   ],
+   "pos": "v5",
+   "note": "Escrito 稼ぐ: 生活費をかせぐ. Subraya el esfuerzo de ganarlo."
+  },
+  {
+   "id": "v:おぼん",
+   "jp": "おぼん",
+   "kana": "おぼん",
+   "es": [
+    "bandeja (para servir)",
+    "fuente de servir"
+   ],
+   "pos": "n",
+   "note": "Escrito お盆. Ojo: お盆 también es la fiesta de agosto de visita a los antepasados."
+  },
+  {
+   "id": "v:きせい",
+   "jp": "きせい",
+   "kana": "きせい",
+   "es": [
+    "volver al pueblo (visita a la casa de los padres)",
+    "regresar al hogar natal"
+   ],
+   "pos": "vs",
+   "note": "Escrito 帰省: 年末に帰省する. Volver a la casa familiar o al lugar de origen."
+  },
+  {
+   "id": "v:帰り道",
+   "jp": "帰り道",
+   "kana": "かえりみち",
+   "es": [
+    "camino de regreso (volviendo)",
+    "vuelta a casa"
+   ],
+   "pos": "n",
+   "note": "Por dónde se vuelve: 帰り道で会う."
+  },
+  {
+   "id": "v:一人前",
+   "jp": "一人前",
+   "kana": "いちにんまえ",
+   "es": [
+    "adulto hecho y derecho (que se vale por sí)",
+    "porción individual"
+   ],
+   "pos": "n",
+   "note": "一人前になる = ser plenamente capaz; también «una porción» (ラーメン一人前). Lectura いちにんまえ."
+  },
+  {
+   "id": "v:夜更かし",
+   "jp": "夜更かし",
+   "kana": "よふかし",
+   "es": [
+    "trasnochar (quedarse despierto hasta tarde)",
+    "acostarse tarde"
+   ],
+   "pos": "vs",
+   "note": "Quedarse despierto hasta muy tarde: 夜更かしして寝不足になる."
+  },
+  {
+   "id": "v:口出し",
+   "jp": "口出し",
+   "kana": "くちだし",
+   "es": [
+    "meterse (opinar sin que lo pidan)",
+    "intromisión"
+   ],
+   "pos": "vs",
+   "note": "Dar opiniones en cosas ajenas: 口出しするな. Tono de reproche."
+  },
+  {
+   "id": "v:言い返す",
+   "jp": "言い返す",
+   "kana": "いいかえす",
+   "es": [
+    "replicar (contestar con una réplica)",
+    "contestarle"
+   ],
+   "pos": "v5",
+   "note": "Responder a lo que alguien dijo, a menudo con enojo: 親に言い返す."
+  },
+  {
+   "id": "v:すなお",
+   "jp": "すなお",
+   "kana": "すなお",
+   "es": [
+    "sincero (franco y sin resistencia)",
+    "dócil"
+   ],
+   "pos": "adj-na",
+   "note": "Escrito 素直; aceptar sin vueltas: 素直にあやまる."
+  },
+  {
+   "id": "v:子ばなれ",
+   "jp": "子ばなれ",
+   "kana": "こばなれ",
+   "es": [
+    "soltar a los hijos (que los padres los dejen volar)",
+    "independencia respecto de los hijos"
+   ],
+   "pos": "vs",
+   "note": "Escrito 子離れ; los padres aprenden a soltar: 子離れできない親. Par de 親ばなれ."
+  },
+  {
+   "id": "v:たまる",
+   "jp": "たまる",
+   "kana": "たまる",
+   "es": [
+    "acumularse (juntarse con el tiempo)",
+    "amontonarse"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo: ストレスがたまる. El transitivo es ためる."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:酒",
+   "ch": "酒",
+   "es": [
+    "sake",
+    "bebida alcohólica"
+   ],
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "さか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "酉",
+     "es": "una tinaja de sake"
+    }
+   ],
+   "mn": "Agua (氵) junto a una tinaja de sake (酉): el líquido que se sirve de la tinaja. Se lee シュ en 日本酒 y さか en 酒屋 y 居酒屋 (donde la sílaba se vuelve ざか).",
+   "words": [
+    "v:居酒屋",
+    "v:日本酒",
+    "v:酒屋"
+   ],
+   "confuse": [
+    "j:配"
+   ]
+  },
+  {
+   "id": "j:収",
+   "ch": "収",
+   "es": [
+    "recoger",
+    "recibir"
+   ],
+   "on": [
+    "シュウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "丩",
+     "es": "una soga enroscada"
+    },
+    {
+     "p": "又",
+     "es": "una mano"
+    }
+   ],
+   "mn": "Una soga enroscada (丩) y una mano (又) que la junta: recoger lo que andaba suelto. Por eso 収入 son los ingresos, lo que se junta, y 吸収 es juntar hacia adentro, absorber.",
+   "words": [
+    "v:収入",
+    "v:吸収"
+   ]
+  },
+  {
+   "id": "j:夫",
+   "ch": "夫",
+   "es": [
+    "marido",
+    "hombre adulto"
+   ],
+   "on": [
+    "フウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una raya larga arriba, el alfiler del pelo"
+    },
+    {
+     "p": "大",
+     "es": "una persona con los brazos abiertos"
+    }
+   ],
+   "mn": "Una persona con los brazos abiertos (大) a la que le cruza un alfiler en el pelo (一): el hombre ya adulto, el marido. En 夫婦 se lee フウ y en 工夫, くふう.",
+   "words": [
+    "v:夫婦",
+    "v:工夫"
+   ],
+   "confuse": [
+    "j:天",
+    "j:太"
+   ]
+  },
+  {
+   "id": "j:婦",
+   "ch": "婦",
+   "es": [
+    "esposa",
+    "mujer casada"
+   ],
+   "on": [
+    "フ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "una mujer"
+    },
+    {
+     "p": "帚",
+     "es": "una escoba"
+    }
+   ],
+   "mn": "Una mujer (女) con una escoba (帚): la que atiende la casa. Es el フ de 夫婦 (el matrimonio) y de 主婦, quien lleva el hogar.",
+   "words": [
+    "v:夫婦",
+    "v:主婦"
+   ],
+   "confuse": [
+    "j:帰"
+   ]
+  },
+  {
+   "id": "j:娘",
+   "ch": "娘",
+   "es": [
+    "hija",
+    "muchacha"
+   ],
+   "on": [],
+   "kun": [
+    "むすめ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "una mujer"
+    },
+    {
+     "p": "良",
+     "es": "bueno"
+    }
+   ],
+   "mn": "Una mujer (女) buena (良): la hija querida de la casa. Se lee むすめ, como en 娘さん.",
+   "words": [
+    "v:娘さん"
+   ]
+  },
+  {
+   "id": "j:遅",
+   "ch": "遅",
+   "es": [
+    "tarde",
+    "lento"
+   ],
+   "on": [],
+   "kun": [
+    "おそ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "犀",
+     "es": "un rinoceronte, pesado y lento"
+    }
+   ],
+   "mn": "Por el camino (辶) va un rinoceronte (犀), pesado y lento: llega tarde. Se lee おそ en 遅番, el turno que empieza tarde (el contrario es 早番).",
+   "words": [
+    "v:遅番"
+   ],
+   "confuse": [
+    "j:達"
+   ]
+  },
+  {
+   "id": "j:深",
+   "ch": "深",
+   "es": [
+    "profundo",
+    "alto (la noche)"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "ふか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "罙",
+     "es": "un pozo hondo"
+    }
+   ],
+   "mn": "Agua (氵) en un pozo hondo (罙): profundo. Se lee シン en 深夜, las horas hondas de la noche, y ふか en 深さ.",
+   "words": [
+    "v:深夜",
+    "v:深さ"
+   ]
+  },
+  {
+   "id": "j:寝",
+   "ch": "寝",
+   "es": [
+    "dormir",
+    "acostarse"
+   ],
+   "on": [],
+   "kun": [
+    "ね"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "寝",
+     "es": "arriba un techo (宀); abajo, a la izquierda una cama (爿) y, a la derecha, una mano que arropa"
+    }
+   ],
+   "mn": "Bajo un techo (宀), una cama (爿) y alguien que se arropa: dormir. Se lee ね en 寝不足 y 寝顔; el verbo ねる va en kana en este curso.",
+   "words": [
+    "v:寝不足",
+    "v:寝顔"
+   ],
+   "confuse": [
+    "j:寒"
+   ]
+  },
+  {
+   "id": "j:末",
+   "ch": "末",
+   "es": [
+    "final",
+    "punta"
+   ],
+   "on": [
+    "マツ"
+   ],
+   "kun": [
+    "すえ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una raya larga arriba, la punta"
+    },
+    {
+     "p": "木",
+     "es": "un árbol"
+    }
+   ],
+   "mn": "Un árbol (木) con una raya larga arriba (一): la punta más alta de la rama, el final. En 月末 y 年末 se lee マツ (el fin del mes, el fin del año) y en 末っ子 se lee すえ: el último en llegar.",
+   "words": [
+    "v:月末",
+    "v:年末",
+    "v:末っ子"
+   ],
+   "confuse": [
+    "j:未",
+    "j:木"
+   ]
+  },
+  {
+   "id": "j:余",
+   "ch": "余",
+   "es": [
+    "sobrar",
+    "de más"
+   ],
+   "on": [
+    "ヨ"
+   ],
+   "kun": [
+    "あま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "余",
+     "es": "arriba un techito; abajo, un tronco con ramitas: lo que queda de más"
+    }
+   ],
+   "mn": "Bajo un techito que no llega a cubrir todo, el resto del tronco queda afuera: lo que sobra. Se lee あま en 余る y ヨ en 余分.",
+   "words": [
+    "v:余る",
+    "v:余分"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:kuse-ni",
+   "title": "〜くせに — y encima…, siendo que… (reproche)",
+   "pattern": "[forma simple; sust の; adj な な] くせに",
+   "explain": "〜くせに reprocha: \"y encima, siendo que…\". Une una condición o un hecho con algo que lo contradice: 学生のくせに (siendo estudiante), しっているくせに (sabiéndolo bien). Es duro: dicho a alguien en la cara, juzga a la persona y por eso duele; Tanaka-san se arrepiente de la frase justamente por eso. También se dice de uno mismo, como reproche: ずっと会いに行かなかったくせに. El error típico del hispanohablante es usarlo como un \"aunque\" neutro.",
+   "contrast": "〜のに (u59) es una queja o una sorpresa, sin insultar a nadie; 〜ても (u60) concede con calma. 〜くせに ataca a la persona o a su actitud, y de otro que está presente es agresivo."
+  },
+  {
+   "id": "g:te-shikata-ga-nai",
+   "title": "〜てしかたがない／〜てたまらない — no puedo dejar de (sentir)…",
+   "pattern": "[verbo て／adj くて] しかたが ない／たまらない",
+   "explain": "〜てしかたがない (y 〜てたまらない, un poco más intenso) dice que un sentimiento o una sensación es tan fuerte que no se puede controlar: しんぱいでしかたがない, うれしくてたまらない. Se pega a verbos de sentir o de sensación (気になる, ねむい, さびしい) y, con adjetivos な y sustantivos, lleva で. Es de primera persona: de otro hay que agregar そうだ o ようだ. El error típico es usarlo con una acción (×食べてしかたがない).",
+   "contrast": "〜たい (u34) es querer; 〜てしかたがない es que algo te desborda sin que lo quieras. すぎる (u39) habla de un exceso; acá lo que pesa es la emoción, no la medida."
+  },
+  {
+   "id": "g:nai-to",
+   "title": "〜ないと — tengo que… (casual, frase cortada)",
+   "pattern": "[verbo ない] と",
+   "explain": "〜ないと, dicho a medias, es \"tengo que…\": 帰らないと, あやまらないと. Se corta el いけない porque ya se entiende, y por eso es casual: sirve para hablarse a uno mismo o entre amigos. Con el cliente o con un superior hay que decir 〜なければなりません o 〜ないといけません. El error típico es leerlo como el 〜と de consecuencia (u45), que no se corta así.",
+   "contrast": "〜なければならない (u31) es la forma completa y formal; 〜なきゃ (u52) es otra contracción casual. 〜ないと se oye más como una nota para uno mismo, con la frase en el aire."
+  },
+  {
+   "id": "g:ni-shite-mo",
+   "title": "〜にしても／それにしても — aun así; aunque sea…",
+   "pattern": "[sust／forma simple] に しても",
+   "explain": "〜にしても admite algo y aun así dice que hay un problema: 学生にしても (aunque sea estudiante), しんぱいにしても (aunque sea por preocupación). それにしても retoma lo que se venía diciendo y lo deja atrás: \"aun así, de todos modos\". Se pega a sustantivos y formas simples. El error típico es traducirlo siempre como \"aunque\" y no ver que le concede la razón al otro antes de objetar.",
+   "contrast": "〜にしては (u73) compara con lo esperable: \"para ser…\". 〜にしても concede: \"aunque sea…\". 〜ても (u60) también concede, pero con verbos y adjetivos; con un sustantivo suena más natural 〜にしても."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u78-01",
+   "jp": "ミカのことがしんぱいでしかたがありません。",
+   "es": "Me preocupa tanto lo de Mika que no puedo evitarlo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "しかたがありません",
+     "g": "g:te-shikata-ga-nai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shikata-ga-nai"
+   ],
+   "build": {
+    "chunks": [
+     "ミカのことが",
+     "しんぱいで",
+     "しかたがありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-02",
+   "jp": "深夜の帰り道のことをおもうと、気になってしかたがないんです。",
+   "es": "Cuando pienso en cómo vuelve a casa de madrugada, me queda dando vueltas y no puedo evitarlo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "深夜",
+     "r": "しんや",
+     "v": "v:深夜"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "帰り道",
+     "r": "かえりみち",
+     "v": "v:帰り道"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おもう",
+     "v": "v:おもう"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気になって",
+     "r": "きになって",
+     "v": "v:気になる"
+    },
+    {
+     "t": "しかたがない",
+     "g": "g:te-shikata-ga-nai"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shikata-ga-nai"
+   ]
+  },
+  {
+   "id": "s:u78-03",
+   "jp": "バイトのしごとをどんどん吸収しているミカを見ると、うれしくてたまりません。",
+   "es": "Ver a Mika absorbiendo el trabajo cada vez más rápido me da una alegría que no aguanto.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "バイト",
+     "v": "v:バイト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "どんどん",
+     "v": "v:どんどん"
+    },
+    {
+     "t": "吸収して",
+     "r": "きゅうしゅうして",
+     "v": "v:吸収"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うれしくて",
+     "v": "v:うれしい"
+    },
+    {
+     "t": "たまりません",
+     "g": "g:te-shikata-ga-nai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shikata-ga-nai"
+   ],
+   "build": {
+    "chunks": [
+     "バイトのしごとを",
+     "どんどん",
+     "吸収している",
+     "ミカを",
+     "見ると",
+     "うれしくてたまりません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-04",
+   "jp": "ミカのバイトが居酒屋だとしって、しんぱいでたまりませんでした。",
+   "es": "Cuando supe que el trabajo de Mika era en un izakaya, me moría de preocupación.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "バイト",
+     "v": "v:バイト"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "居酒屋",
+     "r": "いざかや",
+     "v": "v:居酒屋"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "しって",
+     "v": "v:しる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "たまりませんでした",
+     "g": "g:te-shikata-ga-nai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-shikata-ga-nai"
+   ],
+   "build": {
+    "chunks": [
+     "ミカのバイトが",
+     "居酒屋だとしって",
+     "しんぱいで",
+     "たまりませんでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-05",
+   "jp": "「学生のくせに、かせいでやちんをはらうことはない」と言ってしまいました。",
+   "es": "Le terminé diciendo: «Siendo estudiante, no tenés por qué ganarte el alquiler».",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "v": "v:学生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "くせに",
+     "g": "g:kuse-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かせいで",
+     "v": "v:かせぐ"
+    },
+    {
+     "t": "やちん",
+     "v": "v:やちん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はらう",
+     "v": "v:はらう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kuse-ni"
+   ]
+  },
+  {
+   "id": "s:u78-06",
+   "jp": "「お父さんも、わたしぐらいの年には、もうはたらいていたくせに」と言い返されました。",
+   "es": "Me replicó: «¡Si vos también ya trabajabas a mi edad!».",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "お父さん",
+     "r": "おとうさん",
+     "v": "v:お父さん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "ぐらい",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "年",
+     "r": "とし",
+     "v": "v:年"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "はたらいて",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "くせに",
+     "g": "g:kuse-ni"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言い返されました",
+     "r": "いいかえされました",
+     "v": "v:言い返す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kuse-ni"
+   ]
+  },
+  {
+   "id": "s:u78-07",
+   "jp": "ずっと会いに行かなかったくせに、今になって口出しばかりしてしまいます。",
+   "es": "Después de no haber ido a verla durante tanto tiempo, ahora no hago más que meterme en sus cosas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "会い",
+     "r": "あい",
+     "v": "v:会う"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行かなかった",
+     "r": "いかなかった",
+     "v": "v:行く"
+    },
+    {
+     "t": "くせに",
+     "g": "g:kuse-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "口出し",
+     "r": "くちだし",
+     "v": "v:口出し"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "しまいます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kuse-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ずっと",
+     "会いに行かなかったくせに",
+     "今になって",
+     "口出しばかり",
+     "してしまいます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-08",
+   "jp": "わたしも、一人前じゃないくせに、みおさんにおしえているんですよ。",
+   "es": "Yo tampoco soy una persona hecha y derecha y, sin embargo, le estoy enseñando a Mio.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人前",
+     "r": "いちにんまえ",
+     "v": "v:一人前"
+    },
+    {
+     "t": "じゃない"
+    },
+    {
+     "t": "くせに",
+     "g": "g:kuse-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kuse-ni"
+   ]
+  },
+  {
+   "id": "s:u78-09",
+   "jp": "十二時十分に、ミカから「お父さん、もうかえってねてよ」とメールが来ました。",
+   "es": "A las doce y diez me llegó un mensaje de Mika: «Papá, andate a casa a dormir ya».",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "お父さん",
+     "r": "おとうさん",
+     "v": "v:お父さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "ねて",
+     "v": "v:ねる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u78-10",
+   "jp": "それにしても、どこまでが世話で、どこからが口出しなのか、分かりません。",
+   "es": "Aun así, no sé hasta dónde es cuidar y desde dónde es meterme.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "にしても",
+     "g": "g:ni-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "世話",
+     "r": "せわ",
+     "v": "v:世話"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どこ",
+     "v": "v:どこ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "口出し",
+     "r": "くちだし",
+     "v": "v:口出し"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-mo"
+   ]
+  },
+  {
+   "id": "s:u78-11",
+   "jp": "しんぱいにしても、ここでまっているのは、ミカにはいやかもしれません。",
+   "es": "Aunque sea por preocupación, quizás a Mika le molesta que la espere acá.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "にしても",
+     "g": "g:ni-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "まって",
+     "v": "v:まつ"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いや",
+     "v": "v:いや"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-mo"
+   ],
+   "build": {
+    "chunks": [
+     "しんぱいにしても",
+     "ここで",
+     "まっているのは",
+     "ミカにはいやかもしれません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-12",
+   "jp": "学生にしても、ミカがやちんのことを考えるのは、わるいことではありません。",
+   "es": "Aunque sea estudiante, que Mika piense en el alquiler no tiene nada de malo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "v": "v:学生"
+    },
+    {
+     "t": "にしても",
+     "g": "g:ni-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "やちん",
+     "v": "v:やちん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "考える",
+     "r": "かんがえる",
+     "v": "v:考える"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-mo"
+   ]
+  },
+  {
+   "id": "s:u78-13",
+   "jp": "それにしても、娘さんは、早番も遅番もまかされているんですね。",
+   "es": "Aun así, a su hija le confían tanto el turno temprano como el tarde, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "にしても",
+     "g": "g:ni-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "娘さん",
+     "r": "むすめさん",
+     "v": "v:娘さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "早番",
+     "r": "はやばん",
+     "v": "v:早番"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "遅番",
+     "r": "おそばん",
+     "v": "v:遅番"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "まかされて",
+     "v": "v:まかせる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-mo"
+   ],
+   "build": {
+    "chunks": [
+     "それにしても",
+     "娘さんは",
+     "早番も遅番も",
+     "まかされているんですね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-14",
+   "jp": "そろそろかえらないと。",
+   "es": "Ya es hora: tengo que irme a casa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "そろそろ",
+     "v": "v:そろそろ"
+    },
+    {
+     "t": "かえら",
+     "v": "v:かえる"
+    },
+    {
+     "t": "ないと",
+     "g": "g:nai-to"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-to"
+   ]
+  },
+  {
+   "id": "s:u78-15",
+   "jp": "月末までに、やちんの話をきめないと。",
+   "es": "Antes de fin de mes tengo que decidir lo del alquiler.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "月末",
+     "r": "げつまつ",
+     "v": "v:月末"
+    },
+    {
+     "t": "までに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やちん",
+     "v": "v:やちん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "きめ",
+     "v": "v:きめる"
+    },
+    {
+     "t": "ないと",
+     "g": "g:nai-to"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-to"
+   ],
+   "build": {
+    "chunks": [
+     "月末までに",
+     "やちんの話を",
+     "きめないと"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-16",
+   "jp": "すなおにミカにあやまらないと。",
+   "es": "Tengo que pedirle perdón a Mika con sinceridad.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "すなお",
+     "v": "v:すなお"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あやまら",
+     "v": "v:あやまる"
+    },
+    {
+     "t": "ないと",
+     "g": "g:nai-to"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-to"
+   ]
+  },
+  {
+   "id": "s:u78-17",
+   "jp": "わたしも、そろそろ子ばなれしないと。",
+   "es": "Yo también tengo que ir soltando a mi hija.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そろそろ",
+     "v": "v:そろそろ"
+    },
+    {
+     "t": "子ばなれ",
+     "r": "こばなれ",
+     "v": "v:子ばなれ"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ないと",
+     "g": "g:nai-to"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-to"
+   ]
+  },
+  {
+   "id": "s:u78-18",
+   "jp": "ミカは、駅のちかくの酒屋の二かいにある居酒屋で、おぼんで日本酒をはこんでいます。",
+   "es": "Mika lleva sake en una bandeja en un izakaya que está arriba de una licorería, cerca de la estación.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "酒屋",
+     "r": "さかや",
+     "v": "v:酒屋"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "かい",
+     "v": "v:〜かい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "居酒屋",
+     "r": "いざかや",
+     "v": "v:居酒屋"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おぼん",
+     "v": "v:おぼん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "日本酒",
+     "r": "にほんしゅ",
+     "v": "v:日本酒"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はこんで",
+     "v": "v:はこぶ"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u78-19",
+   "jp": "ミカは、収入が少なくても、食費を工夫して、余ったお金をためているそうです。",
+   "es": "Dicen que Mika, aunque gana poco, se las ingenia con la plata de la comida y ahorra lo que le sobra.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "収入",
+     "r": "しゅうにゅう",
+     "v": "v:収入"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "少なくて",
+     "r": "すくなくて",
+     "v": "v:少ない"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "食費",
+     "r": "しょくひ",
+     "v": "v:食費"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "工夫",
+     "r": "くふう",
+     "v": "v:工夫"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "余った",
+     "r": "あまった",
+     "v": "v:余る"
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ためて",
+     "v": "v:ためる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "収入が少なくても",
+     "食費を",
+     "工夫して",
+     "余ったお金を",
+     "ためているそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u78-20",
+   "jp": "夫婦だったころ、ミカの寝顔を見て、よくほっとしたものです。",
+   "es": "Cuando éramos matrimonio, muchas veces me quedaba tranquilo mirando la cara de Mika dormida.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "夫婦",
+     "r": "ふうふ",
+     "v": "v:夫婦"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "寝顔",
+     "r": "ねがお",
+     "v": "v:寝顔"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "ほっと",
+     "v": "v:ほっと"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ものです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u78-21",
+   "jp": "ミカがかえるまで夜更かしして、寝不足がたまってしまいます。",
+   "es": "Me quedo despierto hasta que vuelve Mika y se me va acumulando la falta de sueño.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "夜更かし",
+     "r": "よふかし",
+     "v": "v:夜更かし"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "寝不足",
+     "r": "ねぶそく",
+     "v": "v:寝不足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "たまって",
+     "v": "v:たまる"
+    },
+    {
+     "t": "しまいます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u78-22",
+   "jp": "ミカは、あしたからお母さんのところへきせいして、年末にもまた行くかもしれません。",
+   "es": "Mika se va mañana a lo de su mamá, y puede que a fin de año vuelva a ir.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ところ"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "きせい",
+     "v": "v:きせい"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "年末",
+     "r": "ねんまつ",
+     "v": "v:年末"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Turno de izakaya",
+  "lines": [
+   {
+    "narr": "Agosto, semana de Obon: la ciudad está medio vacía y a la una de la mañana todavía hace calor. Tanaka-san no tomó el último tren, el de las 0:15. Está en la barra de la ventana con una lata de café sin abrir y el celular boca arriba. Mika consiguió trabajo en un izakaya cerca de la estación y sale a las doce; él vino a esperarla para volver juntos, aunque ella le dijo que no hace falta."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u78-08"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-09"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-10"
+   },
+   {
+    "narr": "Tanaka-san mira el celular un rato más. Después se pone de pie, con la lata sin abrir en la mano."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u78-14"
+   }
+  ],
+  "recap": "La última vez que Tanaka fue el protagonista, Mika ya vivía con él desde hacía dos semanas. Le hizo una copia de la llave y le armó un reglamento: volver antes de las once y el estudio primero. Y se quedó con la segunda llave en el bolsillo, sin dársela.",
+  "hook": "Mika se va mañana a Osaka a pasar Obon con su mamá, sola, en el tren que ella misma pagó. ¿Le va a decir algo Tanaka antes de que salga?",
+  "questions": [
+   {
+    "q": "¿Cómo está Tanaka con respecto a Mika?",
+    "options": [
+     "Tan preocupado que no puede evitarlo",
+     "Enojado porque ella trabaja de noche",
+     "Tranquilo, porque ella ya es grande"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le contestó Mika cuando discutieron?",
+    "options": [
+     "Que él también ya trabajaba a su edad",
+     "Que no quería vivir con él",
+     "Que iba a dejar el izakaya"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le escribió Mika a las doce y diez?",
+    "options": [
+     "Que lo esperara en la estación",
+     "Que se volviera a casa a dormir",
+     "Que le llevara un paraguas"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

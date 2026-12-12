@@ -1,0 +1,2571 @@
+{
+ "id": "u83",
+ "n": 83,
+ "level": "N3",
+ "title": "La señora de la municipalidad",
+ "theme": "Aceptar ayuda a su manera: 〜おきに／〜ごとに, 〜てもかまわない, 〜も〜ば〜も",
+ "character": "c:sato",
+ "intro": "Octubre, noche fresca y clara. Satō-san llega con el bastón (por fin) y un folleto del distrito sobre ayuda a domicilio, doblado en cuatro; Mio está reponiendo los onigiri y escucha.",
+ "vocab": [
+  {
+   "id": "v:介護",
+   "jp": "介護",
+   "kana": "かいご",
+   "es": [
+    "cuidado de dependientes (asistencia a mayores)"
+   ],
+   "pos": "vs",
+   "note": "No se usa para niños ni sanos."
+  },
+  {
+   "id": "v:介護保険",
+   "jp": "介護保険",
+   "kana": "かいごほけん",
+   "es": [
+    "seguro de cuidados (de largo plazo)"
+   ],
+   "pos": "n",
+   "note": "Sistema de seguro público japonés para mayores."
+  },
+  {
+   "id": "v:保護",
+   "jp": "保護",
+   "kana": "ほご",
+   "es": [
+    "proteger (amparar, poner a salvo)"
+   ],
+   "pos": "vs",
+   "note": "迷子を保護する; 環境保護."
+  },
+  {
+   "id": "v:認める",
+   "jp": "認める",
+   "kana": "みとめる",
+   "es": [
+    "reconocer (admitir)",
+    "aprobar"
+   ],
+   "pos": "v1",
+   "note": "Reconocer un error o un valor; aceptar algo oficialmente."
+  },
+  {
+   "id": "v:認定",
+   "jp": "認定",
+   "kana": "にんてい",
+   "es": [
+    "acreditar (reconocer oficialmente)"
+   ],
+   "pos": "vs",
+   "note": "要介護認定: evaluación oficial."
+  },
+  {
+   "id": "v:訪問",
+   "jp": "訪問",
+   "kana": "ほうもん",
+   "es": [
+    "visita (a un domicilio o lugar)"
+   ],
+   "pos": "vs",
+   "note": "訪問介護: ayuda a domicilio."
+  },
+  {
+   "id": "v:訪れる",
+   "jp": "訪れる",
+   "kana": "おとずれる",
+   "es": [
+    "acudir de visita (llegar a un lugar)",
+    "llegar (una estación)"
+   ],
+   "pos": "v1",
+   "note": "Formal; también 春が訪れる."
+  },
+  {
+   "id": "v:自宅",
+   "jp": "自宅",
+   "kana": "じたく",
+   "es": [
+    "domicilio (la propia casa)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 家; 自宅療養."
+  },
+  {
+   "id": "v:住宅",
+   "jp": "住宅",
+   "kana": "じゅうたく",
+   "es": [
+    "vivienda (casa o edificio para vivir)"
+   ],
+   "pos": "n",
+   "note": "住宅街: zona residencial."
+  },
+  {
+   "id": "v:帰宅",
+   "jp": "帰宅",
+   "kana": "きたく",
+   "es": [
+    "volver a casa (formal)"
+   ],
+   "pos": "vs",
+   "note": "Más formal que 帰る."
+  },
+  {
+   "id": "v:宅配",
+   "jp": "宅配",
+   "kana": "たくはい",
+   "es": [
+    "reparto a domicilio (entrega)"
+   ],
+   "pos": "vs",
+   "note": "宅配便: servicio de mensajería."
+  },
+  {
+   "id": "v:助ける",
+   "jp": "助ける",
+   "kana": "たすける",
+   "es": [
+    "ayudar (sacar de un apuro)",
+    "salvar"
+   ],
+   "pos": "v1",
+   "note": "Transitivo; intransitivo: 助かる."
+  },
+  {
+   "id": "v:助かる",
+   "jp": "助かる",
+   "kana": "たすかる",
+   "es": [
+    "salvarse (resultar de gran ayuda)"
+   ],
+   "pos": "v5",
+   "note": "Godan en る: 助かった = «me salvaste»; 助かります al agradecer."
+  },
+  {
+   "id": "v:手助け",
+   "jp": "手助け",
+   "kana": "てだすけ",
+   "es": [
+    "una mano (ayuda puntual)"
+   ],
+   "pos": "vs",
+   "note": "Una ayuda concreta: 手助けする."
+  },
+  {
+   "id": "v:手段",
+   "jp": "手段",
+   "kana": "しゅだん",
+   "es": [
+    "medio (recurso para lograr algo)"
+   ],
+   "pos": "n",
+   "note": "Se usa como 交通手段 o 最後の手段."
+  },
+  {
+   "id": "v:段差",
+   "jp": "段差",
+   "kana": "だんさ",
+   "es": [
+    "desnivel (escalón)"
+   ],
+   "pos": "n",
+   "note": "Se dice 段差に注意."
+  },
+  {
+   "id": "v:差",
+   "jp": "差",
+   "kana": "さ",
+   "es": [
+    "brecha (diferencia de nivel o cantidad)"
+   ],
+   "pos": "n",
+   "note": "Una cifra o una distancia: 差が大きい. 違い (ちがい) es la diferencia de tipo o carácter."
+  },
+  {
+   "id": "v:不自由",
+   "jp": "不自由",
+   "kana": "ふじゆう",
+   "es": [
+    "con limitaciones (incómodo por falta de algo)"
+   ],
+   "pos": "adj-na",
+   "note": "Con 自由 (libertad) forma par opuesto: 体が不自由."
+  },
+  {
+   "id": "v:程度",
+   "jp": "程度",
+   "kana": "ていど",
+   "es": [
+    "grado (nivel, medida)"
+   ],
+   "pos": "n",
+   "note": "Con números: 三日程度 (unos tres días)."
+  },
+  {
+   "id": "v:日程",
+   "jp": "日程",
+   "kana": "にってい",
+   "es": [
+    "cronograma (programa de días)"
+   ],
+   "pos": "n",
+   "note": "Fechas de un viaje o evento."
+  },
+  {
+   "id": "v:過程",
+   "jp": "過程",
+   "kana": "かてい",
+   "es": [
+    "proceso (etapas por las que se pasa)"
+   ],
+   "pos": "n",
+   "note": "Se centra en el camino, no en el resultado."
+  },
+  {
+   "id": "v:ヘルパー",
+   "jp": "ヘルパー",
+   "kana": "ヘルパー",
+   "es": [
+    "asistente a domicilio (ayudante que va a la casa)"
+   ],
+   "pos": "n",
+   "note": "Del inglés helper."
+  },
+  {
+   "id": "v:ケアマネージャー",
+   "jp": "ケアマネージャー",
+   "kana": "ケアマネージャー",
+   "es": [
+    "gestor de cuidados (quien organiza la ayuda)"
+   ],
+   "pos": "n",
+   "note": "Abreviado ケアマネ."
+  },
+  {
+   "id": "v:しえん",
+   "jp": "しえん",
+   "kana": "しえん",
+   "es": [
+    "apoyo (asistencia)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 支援."
+  },
+  {
+   "id": "v:ちいき",
+   "jp": "ちいき",
+   "kana": "ちいき",
+   "es": [
+    "zona (comunidad local)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 地域."
+  },
+  {
+   "id": "v:暗証番号",
+   "jp": "暗証番号",
+   "kana": "あんしょうばんごう",
+   "es": [
+    "PIN (clave numérica)"
+   ],
+   "pos": "n",
+   "note": "Clave numérica, por ejemplo la de una tarjeta."
+  },
+  {
+   "id": "v:顔認証",
+   "jp": "顔認証",
+   "kana": "かおにんしょう",
+   "es": [
+    "reconocimiento facial"
+   ],
+   "pos": "n",
+   "note": "Lectura かお + にんしょう."
+  },
+  {
+   "id": "v:手すり",
+   "jp": "手すり",
+   "kana": "てすり",
+   "es": [
+    "pasamanos (barandilla)"
+   ],
+   "pos": "n",
+   "note": "Se escribe también 手摺."
+  },
+  {
+   "id": "v:がんこ",
+   "jp": "がんこ",
+   "kana": "がんこ",
+   "es": [
+    "terco (de ideas inamovibles)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe 頑固; es un reproche suave: dicho de otra persona en su cara puede ofender."
+  },
+  {
+   "id": "v:気を使う",
+   "jp": "気を使う",
+   "kana": "きをつかう",
+   "es": [
+    "andar con cuidado (cuidar el trato)"
+   ],
+   "pos": "exp",
+   "note": "Se escribe también 気を遣う; 気を使わせる: hacer que el otro se desviva por uno."
+  },
+  {
+   "id": "v:一段と",
+   "jp": "一段と",
+   "kana": "いちだんと",
+   "es": [
+    "todavía más (aún más)"
+   ],
+   "pos": "adv",
+   "note": "Para algo que ya era así y sube de nivel."
+  },
+  {
+   "id": "v:しぶしぶ",
+   "jp": "しぶしぶ",
+   "kana": "しぶしぶ",
+   "es": [
+    "de mala gana (a regañadientes)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 渋々."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:介",
+   "ch": "介",
+   "es": [
+    "mediar",
+    "entre"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "介",
+     "es": "una persona (人) parada en el medio, con un trazo a cada lado"
+    }
+   ],
+   "mn": "Una persona parada en el medio, con un trazo a cada lado: la que se mete entre dos para ayudar. En 介護 se lee カイ.",
+   "words": [
+    "v:介護",
+    "v:介護保険"
+   ]
+  },
+  {
+   "id": "j:護",
+   "ch": "護",
+   "es": [
+    "proteger",
+    "amparar"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "蒦",
+     "es": "un pajarito (隹) entre hierbas (艹), sujetado por una mano (又)"
+    }
+   ],
+   "mn": "Palabras (言) de quien cubre con la mano a un pajarito entre las hierbas (蒦): defender y cuidar a lo frágil. En 介護 y 保護 se lee ゴ.",
+   "words": [
+    "v:介護",
+    "v:保護",
+    "v:介護保険"
+   ],
+   "confuse": [
+    "j:読"
+   ]
+  },
+  {
+   "id": "j:認",
+   "ch": "認",
+   "es": [
+    "reconocer",
+    "admitir"
+   ],
+   "on": [
+    "ニン"
+   ],
+   "kun": [
+    "みと"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "忍",
+     "es": "un filo (刃) sobre el corazón (心)"
+    }
+   ],
+   "mn": "Palabras (言) para decir en voz alta lo que un filo sobre el corazón (忍) hace aguantar: reconocer algo aunque cueste. En 認める se lee みと; en 認定, ニン.",
+   "words": [
+    "v:認める",
+    "v:認定",
+    "v:顔認証"
+   ]
+  },
+  {
+   "id": "j:訪",
+   "ch": "訪",
+   "es": [
+    "visitar"
+   ],
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "おとず"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "方",
+     "es": "un poste con una señal que indica hacia dónde ir"
+    }
+   ],
+   "mn": "Palabras (言) llevadas hacia el lugar que marca el poste (方): ir en persona a saludar a una casa. En 訪問 se lee ホウ; en 訪れる, おとず.",
+   "words": [
+    "v:訪問",
+    "v:訪れる"
+   ],
+   "confuse": [
+    "j:話"
+   ]
+  },
+  {
+   "id": "j:宅",
+   "ch": "宅",
+   "es": [
+    "casa",
+    "hogar"
+   ],
+   "on": [
+    "タク"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "el techo de una casa"
+    },
+    {
+     "p": "乇",
+     "es": "un brote que echa raíz"
+    }
+   ],
+   "mn": "Un techo (宀) sobre algo que echa raíz (乇): el lugar fijo donde uno vive. En 自宅, 住宅, 帰宅 y 宅配 se lee タク.",
+   "words": [
+    "v:自宅",
+    "v:住宅",
+    "v:帰宅",
+    "v:宅配"
+   ]
+  },
+  {
+   "id": "j:助",
+   "ch": "助",
+   "es": [
+    "ayudar",
+    "salvar"
+   ],
+   "on": [],
+   "kun": [
+    "たす"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "且",
+     "es": "una pila de cosas, una sobre otra"
+    },
+    {
+     "p": "力",
+     "es": "fuerza"
+    }
+   ],
+   "mn": "Una pila de cosas (且) y fuerza (力): poner el hombro para sostener la carga de otro. En 助ける y 助かる se lee たす.",
+   "words": [
+    "v:助ける",
+    "v:助かる",
+    "v:手助け"
+   ],
+   "confuse": [
+    "j:動"
+   ]
+  },
+  {
+   "id": "j:段",
+   "ch": "段",
+   "es": [
+    "peldaño",
+    "escalón"
+   ],
+   "on": [
+    "ダン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "段",
+     "es": "a la izquierda, peldaños tallados uno sobre otro; a la derecha 殳, una mano con un palo"
+    }
+   ],
+   "mn": "Peldaños tallados a golpe de palo, uno sobre otro (a la derecha, 殳: una mano con un palo): un escalón, un nivel. En 段差 y 手段 se lee ダン.",
+   "words": [
+    "v:段差",
+    "v:手段",
+    "v:一段と"
+   ]
+  },
+  {
+   "id": "j:差",
+   "ch": "差",
+   "es": [
+    "diferencia",
+    "brecha"
+   ],
+   "on": [
+    "サ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "羊",
+     "es": "una oveja recortada: sin las patas"
+    },
+    {
+     "p": "左",
+     "es": "izquierda"
+    }
+   ],
+   "mn": "Arriba una oveja recortada y abajo la izquierda (左): una no alcanza a la otra y queda una brecha. En 差 se lee サ; en 段差, ダンサ.",
+   "words": [
+    "v:差",
+    "v:段差"
+   ],
+   "confuse": [
+    "j:左"
+   ]
+  },
+  {
+   "id": "j:由",
+   "ch": "由",
+   "es": [
+    "razón",
+    "origen"
+   ],
+   "on": [
+    "ユウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "由",
+     "es": "un campo (田) con un brote que sale por arriba"
+    }
+   ],
+   "mn": "Un campo (田) del que sale un brote hacia arriba: de ahí viene todo, el origen y la razón. En 自由 y 不自由 se lee ユウ.",
+   "words": [
+    "v:不自由"
+   ],
+   "confuse": [
+    "j:田"
+   ]
+  },
+  {
+   "id": "j:程",
+   "ch": "程",
+   "es": [
+    "grado",
+    "medida"
+   ],
+   "on": [
+    "テイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de arroz"
+    },
+    {
+     "p": "呈",
+     "es": "presentar (una boca sobre un rey)"
+    }
+   ],
+   "mn": "Una espiga de arroz (禾) que se presenta (呈) ante el rey: se mide cuánto hay de cosecha, hasta qué grado. En 程度, 日程 y 過程 se lee テイ.",
+   "words": [
+    "v:程度",
+    "v:日程",
+    "v:過程"
+   ],
+   "confuse": [
+    "j:種"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:oki-ni",
+   "title": "〜おきに／〜ごとに — cada…",
+   "pattern": "[número + contador] おきに／[sust] ごとに",
+   "explain": "Las dos dicen «cada…», pero no cuentan igual. 〜ごとに repite en cada unidad: 一時間ごとに es todas las horas, 区ごとに es en cada distrito, 日ごとに es «a medida que pasan los días». 〜おきに deja un hueco: 一日おき es un día sí y otro no. Mirá un calendario: lunes, miércoles y viernes es 一日おき; lunes, martes y miércoles es 一日ごと (o 毎日). Con números más grandes hay trampa: tomado al pie de la letra, 三日おき deja tres días en el medio (o sea, cada cuatro días), pero mucha gente lo usa como «cada tres días». Si de eso depende una visita, conviene confirmar los días concretos.",
+   "contrast": "毎〜 (u21: 毎日, 毎週) es «todos los…» y no lleva número; 〜ごとに también va con sustantivos (駅ごとに, 区ごとに) y 〜おきに pide número y contador (三日おきに). El error típico es poner おき donde querías decir «en cada uno»: ahí va ごとに."
+  },
+  {
+   "id": "g:temo-kamawanai",
+   "title": "〜てもかまわない — no hay problema si…",
+   "pattern": "[verbo て] も かまわない",
+   "explain": "Es el 〜てもいい de u26 con más tacto: «no pasa nada si…», «no me molesta que…». Sirve para dar permiso quitándole peso a lo que el otro teme hacer (ことわってもかまいません: «puede decir que no, no pasa nada»), y también para decir que algo te da igual. En negativo, 〜なくてもかまいません es «no hace falta que…, no pasa nada si no». El error de un hispanohablante es usarlo para pedir permiso a alguien de arriba (「帰ってもかまいませんか」 suena seco, como «¿te da igual?»): ahí conviene 〜てもよろしいでしょうか.",
+   "contrast": "〜てもいい (u26) concede o pide permiso sin más; 〜てもかまわない agrega «a mí no me hace problema», más parejo y algo más formal. Para prohibir, 〜てはいけません (u26); para decir que no hace falta, también 〜なくてもいい (u40), que no mira cómo se siente el otro."
+  },
+  {
+   "id": "g:mo-ba-mo",
+   "title": "〜も〜ば〜も — tanto… como…",
+   "pattern": "[A] も [verbo ば／adj ければ] [B] も",
+   "explain": "Suma dos cosas que existen a la vez poniéndolas una frente a la otra, muchas veces opuestas: いい日もあれば、つらい日もある es «hay días buenos y también días duros». El primer verbo va en forma ば (ある → あれば, いる → いれば) y los dos sustantivos llevan も. Dice que la realidad tiene las dos caras, y por eso se usa tanto para hablar de personas, de lugares o de una situación como la de Satō-san. El error típico es enumerar con と o や (A と B があります): eso lista, pero no lleva ese «y también lo contrario».",
+   "contrast": "や (u21) y 〜し (u42) también suman, pero や lista cosas sin contrastarlas y 〜し suma razones para una conclusión. 〜ば〜ほど (u75) usa el mismo ば pero dice «cuanto más… más…», otra cosa; 〜も〜も de u13 es solo «también»."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u83-01",
+   "jp": "あした、区の人が自宅を訪問するのよ。",
+   "es": "Mañana una persona del distrito viene a visitar mi casa.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "自宅",
+     "r": "じたく",
+     "v": "v:自宅"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "訪問",
+     "r": "ほうもん",
+     "v": "v:訪問"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-02",
+   "jp": "からだが不自由なわけじゃないし、手助けが要るおとしよりでもないわよ。",
+   "es": "No es que tenga el cuerpo con limitaciones, ni soy de esas personas mayores que necesitan una mano.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "からだ",
+     "v": "v:からだ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "不自由",
+     "r": "ふじゆう",
+     "v": "v:不自由"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "わけ"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "し"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手助け",
+     "r": "てだすけ",
+     "v": "v:手助け"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "要る",
+     "r": "いる",
+     "v": "v:要る"
+    },
+    {
+     "t": "おとしより",
+     "v": "v:おとしより"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-03",
+   "jp": "いい日もあれば、つらい日もあるのは、みんなおなじでしょう？",
+   "es": "A todo el mundo le pasa que hay días buenos y días duros, ¿no?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある",
+     "g": "g:mo-ba-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つらい",
+     "v": "v:つらい"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-ba-mo"
+   ]
+  },
+  {
+   "id": "s:u83-04",
+   "jp": "びょういんのきかいは、顔認証もあれば、暗証番号もあるけど、もう一人でできるのよ。",
+   "es": "En la máquina del hospital hay reconocimiento facial y también PIN, pero ya puedo sola.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きかい",
+     "v": "v:きかい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "顔認証",
+     "r": "かおにんしょう",
+     "v": "v:顔認証"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある",
+     "g": "g:mo-ba-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "暗証番号",
+     "r": "あんしょうばんごう",
+     "v": "v:暗証番号"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-ba-mo"
+   ]
+  },
+  {
+   "id": "s:u83-05",
+   "jp": "うちは古い住宅で、段差もあれば、手すりのないかいだんもあるのよ。",
+   "es": "Mi casa es una vivienda vieja: hay escalones y también escaleras sin pasamanos.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "住宅",
+     "r": "じゅうたく",
+     "v": "v:住宅"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "段差",
+     "r": "だんさ",
+     "v": "v:段差"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある",
+     "g": "g:mo-ba-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手すり",
+     "r": "てすり",
+     "v": "v:手すり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "かいだん",
+     "v": "v:かいだん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mo-ba-mo"
+   ]
+  },
+  {
+   "id": "s:u83-06",
+   "jp": "あきが訪れて、よるは日ごとにひえるので、帰宅のときの段差が一段とこわいのよ。",
+   "es": "Llegó el otoño y, como la noche se enfría más cada día, el escalón al volver a casa me da todavía más miedo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あき",
+     "v": "v:あき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "訪れて",
+     "r": "おとずれて",
+     "v": "v:訪れる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "ごとに",
+     "g": "g:oki-ni"
+    },
+    {
+     "t": "ひえる",
+     "v": "v:ひえる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "帰宅",
+     "r": "きたく",
+     "v": "v:帰宅"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "段差",
+     "r": "だんさ",
+     "v": "v:段差"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "一段と",
+     "r": "いちだんと",
+     "v": "v:一段と"
+    },
+    {
+     "t": "こわい",
+     "v": "v:こわい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:oki-ni"
+   ]
+  },
+  {
+   "id": "s:u83-07",
+   "jp": "九月に、うちのかいだんで動けなくなったとき、ケン君が来てくれて助かったのよ。",
+   "es": "En septiembre, cuando no podía moverme en la escalera de casa, menos mal que vino Ken.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "九",
+     "r": "く",
+     "v": "v:九"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かいだん",
+     "v": "v:かいだん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "動け",
+     "r": "うごけ",
+     "v": "v:動く"
+    },
+    {
+     "t": "なく"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれて",
+     "v": "v:くれる"
+    },
+    {
+     "t": "助かった",
+     "r": "たすかった",
+     "v": "v:助かる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "九月に",
+     "うちのかいだんで",
+     "動けなくなったとき",
+     "ケン君が",
+     "来てくれて",
+     "助かったのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-08",
+   "jp": "介護保険は、ずっとはらってきたのに、一度もつかったことがないのよ。",
+   "es": "Pagué el seguro de cuidados todo este tiempo y nunca lo usé.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "介護保険",
+     "r": "かいごほけん",
+     "v": "v:介護保険"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "はらって",
+     "v": "v:はらう"
+    },
+    {
+     "t": "きた"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "つかった",
+     "v": "v:つかう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-09",
+   "jp": "ちいきのしえんは、さいごの手段だとおもっていたのよ。",
+   "es": "Pensaba que el apoyo de la zona era el último recurso.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ちいき",
+     "v": "v:ちいき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しえん",
+     "v": "v:しえん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいご",
+     "v": "v:さいご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "手段",
+     "r": "しゅだん",
+     "v": "v:手段"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-10",
+   "jp": "介護の認定の過程で、食事やあるくことが、どの程度できるか聞かれます。",
+   "es": "En el proceso de acreditación de los cuidados, le preguntan hasta qué punto puede con las comidas y con caminar.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "介護",
+     "r": "かいご",
+     "v": "v:介護"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "認定",
+     "r": "にんてい",
+     "v": "v:認定"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "過程",
+     "r": "かてい",
+     "v": "v:過程"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "v": "v:食事"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "あるく",
+     "v": "v:あるく"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "程度",
+     "r": "ていど",
+     "v": "v:程度"
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "聞かれます",
+     "r": "きかれます",
+     "v": "v:聞く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-11",
+   "jp": "いい日とつらい日の差が大きいからこそ、しょうじきに話したほうがいいですよ。",
+   "es": "Justamente porque hay mucha diferencia entre los días buenos y los duros, conviene que lo cuente con sinceridad.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "つらい",
+     "v": "v:つらい"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "差",
+     "r": "さ",
+     "v": "v:差"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "こそ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうじき",
+     "v": "v:しょうじき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話した",
+     "r": "はなした",
+     "v": "v:話す"
+    },
+    {
+     "t": "ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-12",
+   "jp": "ヘルパーさんは、一日おきに来てもらう人もいれば、一週間に一度の人もいます。",
+   "es": "Hay quienes reciben a la ayudante un día sí y otro no, y quienes la reciben una vez por semana.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ヘルパー",
+     "v": "v:ヘルパー"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "日",
+     "r": "にち",
+     "v": "v:〜日"
+    },
+    {
+     "t": "おきに",
+     "g": "g:oki-ni"
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いれば",
+     "v": "v:いる",
+     "g": "g:mo-ba-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いっ",
+     "v": "v:一"
+    },
+    {
+     "t": "週間",
+     "r": "しゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:oki-ni",
+    "g:mo-ba-mo"
+   ],
+   "build": {
+    "chunks": [
+     "ヘルパーさんは",
+     "一日おきに来てもらう人も",
+     "いれば",
+     "一週間に一度の人も",
+     "います"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-13",
+   "jp": "ケアマネージャーという人が、ヘルパーさんの日程をいっしょにきめてくれます。",
+   "es": "Una persona llamada gestor de cuidados decide con usted el cronograma de la ayudante.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ケアマネージャー",
+     "v": "v:ケアマネージャー"
+    },
+    {
+     "t": "という"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ヘルパー",
+     "v": "v:ヘルパー"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "日程",
+     "r": "にってい",
+     "v": "v:日程"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "きめて",
+     "v": "v:きめる"
+    },
+    {
+     "t": "くれます",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-14",
+   "jp": "いやなことは、ことわってもかまいません。",
+   "es": "Lo que le desagrade, puede rechazarlo sin problema.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "いや",
+     "v": "v:いや"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ことわって",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かまいません",
+     "g": "g:temo-kamawanai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:temo-kamawanai"
+   ],
+   "build": {
+    "chunks": [
+     "いやなことは",
+     "ことわっても",
+     "かまいません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-15",
+   "jp": "ヘルパーさんには、気を使わなくてもかまいませんよ。",
+   "es": "Con la ayudante no hace falta que se preocupe por cuidar el trato; no pasa nada.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ヘルパー",
+     "v": "v:ヘルパー"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気を使わなくても",
+     "r": "きをつかわなくても",
+     "v": "v:気を使う"
+    },
+    {
+     "t": "かまいません",
+     "g": "g:temo-kamawanai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:temo-kamawanai"
+   ],
+   "build": {
+    "chunks": [
+     "ヘルパーさんには",
+     "気を使わなくても",
+     "かまいませんよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-16",
+   "jp": "うちの母はがんこで、初めは、手助けをことわっていました。",
+   "es": "Mi mamá es terca; al principio rechazaba la ayuda.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "がんこ",
+     "v": "v:がんこ"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "初め",
+     "r": "はじめ",
+     "v": "v:初め"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手助け",
+     "r": "てだすけ",
+     "v": "v:手助け"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ことわって",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u83-17",
+   "jp": "手助けが要ると認めるのは、人を助けるのより、ずっとむずかしいのよ。",
+   "es": "Reconocer que hace falta una mano es mucho más difícil que ayudar a los demás.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "手助け",
+     "r": "てだすけ",
+     "v": "v:手助け"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "要る",
+     "r": "いる",
+     "v": "v:要る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "認める",
+     "r": "みとめる",
+     "v": "v:認める"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "助ける",
+     "r": "たすける",
+     "v": "v:助ける"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "手助けが要ると",
+     "認めるのは",
+     "人を助けるのより",
+     "ずっと",
+     "むずかしいのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-18",
+   "jp": "おもい買い物は宅配にしてもかまわないけど、よるここに来るのだけはやめないわよ。",
+   "es": "Que las compras pesadas me las traigan a casa no me molesta, pero lo de venir acá de noche no lo dejo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "v": "v:買い物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "宅配",
+     "r": "たくはい",
+     "v": "v:宅配"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かまわない",
+     "g": "g:temo-kamawanai"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やめ",
+     "v": "v:やめる"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:temo-kamawanai"
+   ]
+  },
+  {
+   "id": "s:u83-19",
+   "jp": "つかれたら、そこのいすで休んでもかまいませんよ。",
+   "es": "Si se cansa, puede descansar en esa silla; no hay problema.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "つかれたら",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いす",
+     "v": "v:いす"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "休んで",
+     "r": "やすんで",
+     "v": "v:休む"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かまいません",
+     "g": "g:temo-kamawanai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:temo-kamawanai"
+   ],
+   "build": {
+    "chunks": [
+     "つかれたら",
+     "そこのいすで",
+     "休んでも",
+     "かまいませんよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-20",
+   "jp": "しぶしぶだけど、みおさんがとなりにいてくれるなら、区の人に会うわ。",
+   "es": "De mala gana, pero si Mio se queda a mi lado, me reúno con la persona del distrito.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "しぶしぶ",
+     "v": "v:しぶしぶ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "となり",
+     "v": "v:となり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "くれる",
+     "v": "v:くれる"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会う",
+     "r": "あう",
+     "v": "v:会う"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "しぶしぶだけど",
+     "みおさんが",
+     "となりに",
+     "いてくれるなら",
+     "区の人に",
+     "会うわ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-21",
+   "jp": "おにぎりのたなは、一時間ごとに見ていますから、さけはまだありますよ。",
+   "es": "Reviso el estante de onigiri cada hora, así que todavía queda salmón.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "ごとに",
+     "g": "g:oki-ni"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さけ",
+     "v": "v:さけ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:oki-ni"
+   ],
+   "build": {
+    "chunks": [
+     "おにぎりのたなは",
+     "一時間ごとに",
+     "見ていますから",
+     "さけはまだ",
+     "ありますよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u83-22",
+   "jp": "しえんは、区ごとに少しずつちがうそうよ。",
+   "es": "Dicen que el apoyo cambia un poco de un distrito a otro.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "しえん",
+     "v": "v:しえん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "ごとに",
+     "g": "g:oki-ni"
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:oki-ni"
+   ],
+   "build": {
+    "chunks": [
+     "しえんは",
+     "区ごとに",
+     "少しずつ",
+     "ちがうそうよ"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La señora de la municipalidad",
+  "lines": [
+   {
+    "narr": "Octubre, noche fresca y clara. Satō-san llega con el bastón, por fin, y un folleto del distrito sobre ayuda a domicilio, doblado en cuatro. Mañana la va a visitar una persona del distrito para evaluar si le corresponde alguna ayuda; en septiembre Ken, con su llave, la encontró sentada en la escalera de su casa, sin poder subir. Ella dice que no necesita nada. Mio repone los onigiri y escucha."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u83-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u83-03"
+   },
+   {
+    "narr": "Mio sigue acomodando los onigiri, pero baja la voz. Estos trámites los conoce de memoria: los hizo con su mamá."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u83-10"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u83-11"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u83-12"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u83-14"
+   },
+   {
+    "narr": "Satō-san deja el folleto sobre el mostrador. Por primera vez mira a Mio de verdad, como a una persona y no como a «la chica nueva»."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u83-17"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u83-20"
+   },
+   {
+    "narr": "Mio abre la boca y no dice nada. Su mano baja, sin querer, hacia la carpeta transparente que está bajo el mostrador."
+   }
+  ],
+  "recap": "La última vez, Satō-san se tropezó con el escalón de la vereda y solo se torció la muñeca; Yuki, que estaba de guardia, la ayudó en el hospital con el trámite de la tarjeta del seguro. Ella repetía que no era para tanto y dejó apoyado en el paragüero de ヨルマート el bastón que le prestaron.",
+  "hook": "Satō-san acepta la evaluación, pero solo si Mio está a su lado cuando le hagan las preguntas. ¿Va a poder Mio decir que sí, con todo lo que ya carga?",
+  "questions": [
+   {
+    "q": "¿Qué dice Satō-san sobre los días buenos y los días duros?",
+    "options": [
+     "Que le pasa a todo el mundo y por eso no necesita ayuda",
+     "Que casi todos sus días son duros",
+     "Que nunca tiene un día duro"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le aconseja Mio sobre las preguntas de mañana?",
+    "options": [
+     "Que cuente con sinceridad cómo son sus días",
+     "Que diga que puede con todo",
+     "Que no conteste ninguna"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Con qué condición acepta Satō-san la evaluación?",
+    "options": [
+     "Que Ken la acompañe",
+     "Que Mio esté a su lado",
+     "Que la ayudante venga todos los días"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

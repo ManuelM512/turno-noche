@@ -1,0 +1,2373 @@
+{
+ "id": "u94",
+ "n": 94,
+ "level": "N3",
+ "title": "La noche más larga",
+ "theme": "Aguantar sola: 〜だらけ, 〜から〜にかけて, かならずしも〜ない, 〜おそれがある",
+ "character": "c:mio",
+ "intro": "Febrero, la gran nevada que anunciaban toda la semana: «de la noche a la mañana» caerán veinte centímetros. Vos estás lejos, en la capacitación de encargados nocturnos de la cadena; Mio está sola detrás del mostrador, con botas de lluvia y la carpeta casi vacía bajo la caja.",
+ "vocab": [
+  {
+   "id": "v:積もる",
+   "jp": "積もる",
+   "kana": "つもる",
+   "es": [
+    "acumularse (nieve o polvo)"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo: 雪が積もる."
+  },
+  {
+   "id": "v:見積もり",
+   "jp": "見積もり",
+   "kana": "みつもり",
+   "es": [
+    "estimación (cálculo previo)",
+    "presupuesto (de un costo)"
+   ],
+   "pos": "n",
+   "note": "En el trabajo, sobre todo el presupuesto de un costo: 見積もりを出す."
+  },
+  {
+   "id": "v:一杯",
+   "jp": "一杯",
+   "kana": "いっぱい",
+   "es": [
+    "lleno (repleto)"
+   ],
+   "pos": "adj-na",
+   "note": "Ej.: お腹がいっぱい. Con otro sentido, 一杯 también es «un vaso de» (コーヒーを一杯); ver 〜杯."
+  },
+  {
+   "id": "v:〜杯",
+   "jp": "〜杯",
+   "kana": "はい",
+   "es": [
+    "vasos de (contador de bebida)"
+   ],
+   "pos": "ctr",
+   "note": "El sonido cambia según el número: いっぱい, にはい, さんばい, ろっぱい, じゅっぱい."
+  },
+  {
+   "id": "v:精一杯",
+   "jp": "精一杯",
+   "kana": "せいいっぱい",
+   "es": [
+    "con todas las fuerzas (al máximo)"
+   ],
+   "pos": "adv",
+   "note": "Lectura especial: せいいっぱい. Hacer todo lo que se puede."
+  },
+  {
+   "id": "v:道路",
+   "jp": "道路",
+   "kana": "どうろ",
+   "es": [
+    "ruta (vía de circulación)"
+   ],
+   "pos": "n",
+   "note": "Más técnico que 道."
+  },
+  {
+   "id": "v:通路",
+   "jp": "通路",
+   "kana": "つうろ",
+   "es": [
+    "pasillo (paso entre asientos)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:速い",
+   "jp": "速い",
+   "kana": "はやい",
+   "es": [
+    "veloz (de movimiento rápido)"
+   ],
+   "pos": "adj-i",
+   "note": "Suena igual que 早い (temprano, u28): 速い describe velocidad."
+  },
+  {
+   "id": "v:速度",
+   "jp": "速度",
+   "kana": "そくど",
+   "es": [
+    "velocidad (medida)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:高速",
+   "jp": "高速",
+   "kana": "こうそく",
+   "es": [
+    "alta velocidad (autopista)"
+   ],
+   "pos": "n",
+   "note": "Abreviación de 高速道路."
+  },
+  {
+   "id": "v:速達",
+   "jp": "速達",
+   "kana": "そくたつ",
+   "es": [
+    "correo urgente (envío rápido)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:道具",
+   "jp": "道具",
+   "kana": "どうぐ",
+   "es": [
+    "herramienta (utensilio)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:雨具",
+   "jp": "雨具",
+   "kana": "あまぐ",
+   "es": [
+    "equipo para la lluvia"
+   ],
+   "pos": "n",
+   "note": "Paraguas, impermeable, etc."
+  },
+  {
+   "id": "v:抜く",
+   "jp": "抜く",
+   "kana": "ぬく",
+   "es": [
+    "sacar (extraer)"
+   ],
+   "pos": "v5",
+   "note": "También saltearse algo (朝食を抜く) y adelantar. Par: 抜ける."
+  },
+  {
+   "id": "v:抜ける",
+   "jp": "抜ける",
+   "kana": "ぬける",
+   "es": [
+    "salirse (caerse o escapar)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; el transitivo es 抜く."
+  },
+  {
+   "id": "v:追い抜く",
+   "jp": "追い抜く",
+   "kana": "おいぬく",
+   "es": [
+    "adelantar (pasar a otro)"
+   ],
+   "pos": "v5"
+  },
+  {
+   "id": "v:放送",
+   "jp": "放送",
+   "kana": "ほうそう",
+   "es": [
+    "transmisión (emisión de radio o TV)"
+   ],
+   "pos": "vs"
+  },
+  {
+   "id": "v:手放す",
+   "jp": "手放す",
+   "kana": "てばなす",
+   "es": [
+    "soltar (dejar ir lo que se tenía)"
+   ],
+   "pos": "v5",
+   "note": "Desprenderse de algo: 家を手放す. Distinto de 放す."
+  },
+  {
+   "id": "v:放す",
+   "jp": "放す",
+   "kana": "はなす",
+   "es": [
+    "soltar (dejar libre)"
+   ],
+   "pos": "v5",
+   "note": "Soltar lo que se sostenía. Suena igual que 話す, 離す."
+  },
+  {
+   "id": "v:長靴",
+   "jp": "長靴",
+   "kana": "ながぐつ",
+   "es": [
+    "botas de lluvia (botas largas)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:困難",
+   "jp": "困難",
+   "kana": "こんなん",
+   "es": [
+    "dificultad (situación ardua)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 難しい."
+  },
+  {
+   "id": "v:帰宅困難者",
+   "jp": "帰宅困難者",
+   "kana": "きたくこんなんしゃ",
+   "es": [
+    "persona varada (que no puede volver a casa)"
+   ],
+   "pos": "n",
+   "note": "Término oficial en emergencias."
+  },
+  {
+   "id": "v:除雪",
+   "jp": "除雪",
+   "kana": "じょせつ",
+   "es": [
+    "despeje de nieve (limpieza de caminos)"
+   ],
+   "pos": "vs",
+   "note": "Más formal y técnico que 雪かき."
+  },
+  {
+   "id": "v:こおる",
+   "jp": "こおる",
+   "kana": "こおる",
+   "es": [
+    "congelarse (volverse hielo)"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 凍る."
+  },
+  {
+   "id": "v:せんろ",
+   "jp": "せんろ",
+   "kana": "せんろ",
+   "es": [
+    "vía férrea (rieles)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 線路."
+  },
+  {
+   "id": "v:足止め",
+   "jp": "足止め",
+   "kana": "あしどめ",
+   "es": [
+    "retención forzosa (quedar varado)"
+   ],
+   "pos": "vs",
+   "note": "Impedir seguir un viaje: 雪で足止めになる."
+  },
+  {
+   "id": "v:カイロ",
+   "jp": "カイロ",
+   "kana": "カイロ",
+   "es": [
+    "calentador de bolsillo (descartable)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:乗り切る",
+   "jp": "乗り切る",
+   "kana": "のりきる",
+   "es": [
+    "sortear (superar una situación difícil)"
+   ],
+   "pos": "v5",
+   "note": "Pasar un momento complicado."
+  },
+  {
+   "id": "v:雪道",
+   "jp": "雪道",
+   "kana": "ゆきみち",
+   "es": [
+    "camino nevado"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:こごえる",
+   "jp": "こごえる",
+   "kana": "こごえる",
+   "es": [
+    "entumecerse de frío (helarse)"
+   ],
+   "pos": "v1",
+   "note": "Se escribe 凍える."
+  },
+  {
+   "id": "v:立ち寄る",
+   "jp": "立ち寄る",
+   "kana": "たちよる",
+   "es": [
+    "hacer una parada (pasar de camino)"
+   ],
+   "pos": "v5",
+   "note": "Pasar por un lugar sin quedarse demasiado."
+  },
+  {
+   "id": "v:しんしんと",
+   "jp": "しんしんと",
+   "kana": "しんしんと",
+   "es": [
+    "en silencio (caer de a poco la nieve)"
+   ],
+   "pos": "adv",
+   "note": "Se dice de la nieve que cae sin ruido."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:積",
+   "ch": "積",
+   "es": [
+    "acumular",
+    "amontonar"
+   ],
+   "on": [],
+   "kun": [
+    "つ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "責",
+     "es": "una responsabilidad (責)"
+    }
+   ],
+   "mn": "Espigas (禾) apiladas que alguien tiene a su cargo (責): se acumulan, se amontonan, como la nieve. Se lee つも- en 積もる y 見積もり.",
+   "words": [
+    "v:積もる",
+    "v:見積もり"
+   ]
+  },
+  {
+   "id": "j:杯",
+   "ch": "杯",
+   "es": [
+    "copa",
+    "vaso (contador de bebidas)"
+   ],
+   "on": [
+    "ハイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol, madera"
+    },
+    {
+     "p": "不",
+     "es": "una raya arriba y debajo algo que se abre: «no»"
+    }
+   ],
+   "mn": "Una copa de madera (木) de la que «no» (不) se derrama nada. Se lee ハイ y suena いっぱい, にはい, さんばい según el número, como en 一杯 y 精一杯.",
+   "words": [
+    "v:一杯",
+    "v:〜杯",
+    "v:精一杯"
+   ]
+  },
+  {
+   "id": "j:路",
+   "ch": "路",
+   "es": [
+    "ruta",
+    "camino"
+   ],
+   "on": [
+    "ロ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "⻊",
+     "es": "un pie"
+    },
+    {
+     "p": "各",
+     "es": "cada uno"
+    }
+   ],
+   "mn": "El pie (⻊) de cada uno (各) pisa el mismo trazado: la ruta, la vía. Se lee ロ en 道路 y 通路.",
+   "words": [
+    "v:道路",
+    "v:通路"
+   ]
+  },
+  {
+   "id": "j:速",
+   "ch": "速",
+   "es": [
+    "rápido",
+    "veloz"
+   ],
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "はや"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "束",
+     "es": "un atado"
+    },
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    }
+   ],
+   "mn": "Un atado (束) que se lleva por el camino (辶) a toda prisa: rápido, veloz. Se lee ソク en 速度, 高速 y 速達, y はや- en 速い.",
+   "words": [
+    "v:速い",
+    "v:速度",
+    "v:高速",
+    "v:速達"
+   ],
+   "confuse": [
+    "j:早"
+   ]
+  },
+  {
+   "id": "j:具",
+   "ch": "具",
+   "es": [
+    "utensilio",
+    "herramienta"
+   ],
+   "on": [
+    "グ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "目",
+     "es": "ojo (aquí, una caja con estantes)"
+    },
+    {
+     "p": "一",
+     "es": "una tabla"
+    },
+    {
+     "p": "八",
+     "es": "dos patas abiertas"
+    }
+   ],
+   "mn": "Una caja con estantes (目) sobre una tabla (一) con dos patas abiertas (八): un mueble, un utensilio, una herramienta. Se lee グ en 道具 y 雨具.",
+   "words": [
+    "v:道具",
+    "v:雨具"
+   ]
+  },
+  {
+   "id": "j:抜",
+   "ch": "抜",
+   "es": [
+    "sacar",
+    "extraer"
+   ],
+   "on": [],
+   "kun": [
+    "ぬ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "犮",
+     "es": "un amigo (友) con un puntito"
+    }
+   ],
+   "mn": "Una mano (扌) que tira de un amigo (友 con un puntito) para sacarlo de ahí: sacar, extraer. Se lee ぬ- en 抜く, 抜ける y 追い抜く.",
+   "words": [
+    "v:抜く",
+    "v:抜ける",
+    "v:追い抜く"
+   ]
+  },
+  {
+   "id": "j:放",
+   "ch": "放",
+   "es": [
+    "soltar",
+    "dejar libre"
+   ],
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "はな"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "方",
+     "es": "un poste con una señal que indica hacia dónde ir"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    }
+   ],
+   "mn": "Con una vara en la mano (攵) se manda hacia otra dirección (方) lo que se tenía agarrado: soltar, dejar libre. Se lee ホウ en 放送 y はな- en 放す y 手放す.",
+   "words": [
+    "v:放送",
+    "v:放す",
+    "v:手放す"
+   ]
+  },
+  {
+   "id": "j:靴",
+   "ch": "靴",
+   "es": [
+    "zapato",
+    "bota"
+   ],
+   "on": [],
+   "kun": [
+    "くつ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "革",
+     "es": "cuero"
+    },
+    {
+     "p": "化",
+     "es": "cambiar, transformarse"
+    }
+   ],
+   "mn": "Cuero (革) transformado (化) en lo que se pone en los pies: zapatos, botas. Se lee くつ en 長靴.",
+   "words": [
+    "v:長靴"
+   ]
+  },
+  {
+   "id": "j:困",
+   "ch": "困",
+   "es": [
+    "estar en apuros",
+    "pasar un mal momento"
+   ],
+   "on": [
+    "コン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "un recinto, un cerco"
+    },
+    {
+     "p": "木",
+     "es": "árbol"
+    }
+   ],
+   "mn": "Un árbol (木) metido en un cerco (囗): no tiene lugar para crecer, está en apuros. Se lee コン en 困難 y 帰宅困難者.",
+   "words": [
+    "v:困難",
+    "v:帰宅困難者"
+   ]
+  },
+  {
+   "id": "j:難",
+   "ch": "難",
+   "es": [
+    "difícil",
+    "desgracia"
+   ],
+   "on": [
+    "ナン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "難",
+     "es": "a la derecha un pajarito (隹); a la izquierda una pieza de tierra seca y dura"
+    }
+   ],
+   "mn": "Un pájaro (隹) que no puede salir de un terreno seco y duro (la pieza de la izquierda): qué difícil. Se lee ナン en 困難.",
+   "words": [
+    "v:困難",
+    "v:帰宅困難者"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:darake",
+   "title": "〜だらけ — lleno de… (algo que molesta)",
+   "pattern": "[sust] だらけ",
+   "explain": "〜だらけ se pega a un sustantivo y dice que algo está lleno de eso, casi siempre algo que molesta o ensucia: くつがゆきだらけ (los zapatos cubiertos de nieve), 人だらけ (lleno de gente hasta el tope), まちがいだらけ. Va directo sobre el sustantivo; si sigue otro sustantivo, lleva の: ゆきだらけの道路. El error típico es usarlo para algo lindo (×花だらけの庭): ahí va いっぱい.",
+   "contrast": "でいっぱい (como la palabra 一杯 de esta noche) es neutro: 人でいっぱいの店 puede ser buena señal. 〜だらけ siempre pesa en contra, y se parece más a 〜がち (u76) en el reproche que a un simple «mucho»."
+  },
+  {
+   "id": "g:ni-kakete",
+   "title": "〜から〜にかけて — desde… hasta… (aproximado)",
+   "pattern": "[A] から [B] に かけて",
+   "explain": "〜から〜にかけて marca un tramo de tiempo o de lugar con los bordes borrosos: よるからあさにかけて es «más o menos de la noche a la mañana». Es lo que dice el pronóstico: el fenómeno ocupa todo el tramo, pero nadie sabe la hora exacta. Va con sustantivos de tiempo o de lugar. El error típico es usarlo con límites exactos (九時から五時にかけて): ahí corresponde まで.",
+   "contrast": "から〜まで (u19) marca inicio y fin exactos: 九時から五時まで. En から〜にかけて los dos extremos son aproximados, por eso aparece tanto en noticias del clima y en mapas."
+  },
+  {
+   "id": "g:kanarazushimo",
+   "title": "かならずしも〜ない — no siempre, no necesariamente",
+   "pattern": "かならずしも [negativo]",
+   "explain": "かならずしも〜ない es «no siempre, no necesariamente»: niega solo una parte. かならずしもせんぱいがいるひつようはありません no dice que la otra persona sobre; dice que no siempre hace falta que esté. Siempre pide un final negativo (〜ない, 〜わけではない, 〜とはかぎらない). El error típico es traducirlo como «nunca» o usarlo con una oración afirmativa.",
+   "contrast": "とは限らない (u69) dice lo mismo con otra estructura, y suelen ir juntos: かならずしも〜とはかぎらない. ぜんぜん〜ない (u21) niega todo («no viene nada»); かならずしも〜ない deja lugar a que a veces sí («no siempre viene»)."
+  },
+  {
+   "id": "g:osore-ga-aru",
+   "title": "〜おそれがある — hay riesgo de que… (noticias, avisos)",
+   "pattern": "[verbo dic.; sust の] おそれが ある",
+   "explain": "〜おそれがある dice «existe el riesgo de que…»: es el lenguaje de los avisos y las noticias para algo malo que todavía no pasó: 電車が止まるおそれがあります, 大雪のおそれ. Va con el verbo en forma de diccionario o con un sustantivo + の. Hoy lo leés en kana; en un texto lo vas a ver como 恐れ. El error típico es usarlo para algo bueno o en una charla íntima (×あしたは晴れるおそれがある): ahí va かもしれない.",
+   "contrast": "かもしれない (u44) es una sospecha personal y sirve para cualquier cosa, buena o mala, en cualquier tono. 〜おそれがある solo habla de males posibles y suena a comunicado; 〜そうだ (u54) solo cuenta lo que se escuchó, sin decir que sea un riesgo."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u94-01",
+   "jp": "放送では、よるからあさにかけて、高速道路も電車も止まるおそれがあります。",
+   "es": "Según el aviso de la tele, de la noche a la mañana hay riesgo de que se paren la autopista y los trenes.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "放送",
+     "r": "ほうそう",
+     "v": "v:放送"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かけて",
+     "g": "g:ni-kakete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "高速",
+     "r": "こうそく",
+     "v": "v:高速"
+    },
+    {
+     "t": "道路",
+     "r": "どうろ",
+     "v": "v:道路"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "止まる",
+     "r": "とまる",
+     "v": "v:止まる"
+    },
+    {
+     "t": "おそれ",
+     "g": "g:osore-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kakete",
+    "g:osore-ga-aru"
+   ]
+  },
+  {
+   "id": "s:u94-02",
+   "jp": "ゆきで足止めになって、駅は人だらけです。",
+   "es": "Con la nieve quedé varado, y la estación está repleta de gente.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "足止め",
+     "r": "あしどめ",
+     "v": "v:足止め"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "だらけ",
+     "g": "g:darake"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darake"
+   ]
+  },
+  {
+   "id": "s:u94-03",
+   "jp": "帰宅困難者の方は、こごえないように、カイロとおちゃを一杯どうぞ。",
+   "es": "Quienes no pueden volver a su casa, para no quedarse helados, tomen un calentador y una taza de té.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "帰宅困難者",
+     "r": "きたくこんなんしゃ",
+     "v": "v:帰宅困難者"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "v": "v:方"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こごえ",
+     "v": "v:こごえる"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "カイロ",
+     "v": "v:カイロ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一杯",
+     "r": "いっぱい",
+     "v": "v:〜杯"
+    },
+    {
+     "t": "どうぞ",
+     "v": "v:どうぞ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u94-04",
+   "jp": "店の中は一杯なので、けいたいのコンセントは、一人五分ずつです。",
+   "es": "El local está lleno, así que el enchufe para los celulares es de cinco minutos por persona.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一杯",
+     "r": "いっぱい",
+     "v": "v:一杯"
+    },
+    {
+     "t": "なので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいたい",
+     "v": "v:けいたい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "コンセント",
+     "v": "v:コンセント"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "五分",
+     "r": "ごふん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "ずつ",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u94-05",
+   "jp": "入口がゆきだらけなので、長靴をはいて、雪かきをしてきます。",
+   "es": "Como la entrada está cubierta de nieve, me pongo las botas y voy a palear.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "入口",
+     "r": "いりぐち",
+     "v": "v:入口"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "だらけ",
+     "g": "g:darake"
+    },
+    {
+     "t": "なので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "長靴",
+     "r": "ながぐつ",
+     "v": "v:長靴"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はいて",
+     "v": "v:はく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雪かき",
+     "r": "ゆきかき",
+     "v": "v:雪かき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "てき"
+    },
+    {
+     "t": "ます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darake"
+   ],
+   "build": {
+    "chunks": [
+     "入口が",
+     "ゆきだらけなので",
+     "長靴をはいて",
+     "雪かきを",
+     "してきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-06",
+   "jp": "通路では、お子さんの手を放さないでください。",
+   "es": "En el pasillo, por favor no suelten la mano de los niños.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "通路",
+     "r": "つうろ",
+     "v": "v:通路"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お子さん",
+     "r": "おこさん",
+     "v": "v:お子さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "放さ",
+     "r": "はなさ",
+     "v": "v:放す"
+    },
+    {
+     "t": "ないで"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u94-07",
+   "jp": "今夜は、精一杯、みんなで乗り切りましょう。",
+   "es": "Esta noche, con todas las fuerzas, vamos a salir adelante entre todos.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "精一杯",
+     "r": "せいいっぱい",
+     "v": "v:精一杯"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "乗り切り",
+     "r": "のりきり",
+     "v": "v:乗り切る"
+    },
+    {
+     "t": "ましょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "今夜は",
+     "精一杯",
+     "みんなで",
+     "乗り切りましょう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-08",
+   "jp": "ゆきがしんしんとふる中、せんぱいはそこでずっと見ていたんですか。",
+   "es": "¿Estuviste ahí todo el rato mirando, con la nieve cayendo en silencio?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しんしんと",
+     "v": "v:しんしんと"
+    },
+    {
+     "t": "ふる",
+     "v": "v:ふる"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "そこ",
+     "v": "v:そこ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u94-09",
+   "jp": "ただいま。止まった車を追い抜いてあるいたら、くつがゆきだらけになったよ。",
+   "es": "Ya llegué. Vine caminando, pasando a los autos parados, y se me llenaron de nieve los zapatos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ただいま",
+     "v": "v:ただいま"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "止まった",
+     "r": "とまった",
+     "v": "v:止まる"
+    },
+    {
+     "t": "車",
+     "r": "くるま",
+     "v": "v:車"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "追い抜いて",
+     "r": "おいぬいて",
+     "v": "v:追い抜く"
+    },
+    {
+     "t": "あるいたら",
+     "v": "v:あるく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くつ",
+     "v": "v:くつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "だらけ",
+     "g": "g:darake"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darake"
+   ]
+  },
+  {
+   "id": "s:u94-10",
+   "jp": "かならずしもせんぱいがいるひつようはありません。",
+   "es": "No siempre hace falta que estés vos.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "かならずしも",
+     "g": "g:kanarazushimo"
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kanarazushimo"
+   ],
+   "build": {
+    "chunks": [
+     "かならずしも",
+     "せんぱいが",
+     "いるひつようは",
+     "ありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-11",
+   "jp": "せんぱいは、力を抜くのも、手放すのも下手ですね。",
+   "es": "Lo tuyo no es ni aflojar ni soltar, ¿eh?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "力",
+     "r": "ちから",
+     "v": "v:力"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "抜く",
+     "r": "ぬく",
+     "v": "v:抜く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手放す",
+     "r": "てばなす",
+     "v": "v:手放す"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "下手",
+     "r": "へた",
+     "v": "v:下手"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u94-12",
+   "jp": "はるになる前に、せんぱいに聞きたいことがあります。",
+   "es": "Antes de que llegue la primavera, hay algo que quiero preguntarte.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "はる",
+     "v": "v:はる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "聞き",
+     "r": "きき",
+     "v": "v:聞く"
+    },
+    {
+     "t": "たい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "はるになる前に",
+     "せんぱいに",
+     "聞きたいことが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-13",
+   "jp": "ゆきだらけの道路で、足が抜けなくなって、この店に立ち寄りました。",
+   "es": "En el camino cubierto de nieve se me quedaron atascados los pies, así que paré en esta tienda.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "だらけ",
+     "g": "g:darake"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "道路",
+     "r": "どうろ",
+     "v": "v:道路"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "抜けなく",
+     "r": "ぬけなく",
+     "v": "v:抜ける"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "立ち寄り",
+     "r": "たちより",
+     "v": "v:立ち寄る"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:darake"
+   ]
+  },
+  {
+   "id": "s:u94-14",
+   "jp": "夜中からあさにかけて、せんろにゆきが積もるおそれがあります。",
+   "es": "De la medianoche a la mañana hay riesgo de que se acumule nieve en las vías.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "夜中",
+     "r": "よなか",
+     "v": "v:夜中"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かけて",
+     "g": "g:ni-kakete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんろ",
+     "v": "v:せんろ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "積もる",
+     "r": "つもる",
+     "v": "v:積もる"
+    },
+    {
+     "t": "おそれ",
+     "g": "g:osore-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kakete",
+    "g:osore-ga-aru"
+   ],
+   "build": {
+    "chunks": [
+     "夜中から",
+     "あさにかけて",
+     "せんろに",
+     "ゆきが",
+     "積もるおそれが",
+     "あります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-15",
+   "jp": "店から駅にかけて、雪道がこおっていて、除雪もまだです。",
+   "es": "De la tienda a la estación el camino nevado está congelado, y tampoco pasaron todavía a despejarlo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かけて",
+     "g": "g:ni-kakete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雪道",
+     "r": "ゆきみち",
+     "v": "v:雪道"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こおって",
+     "v": "v:こおる"
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "除雪",
+     "r": "じょせつ",
+     "v": "v:除雪"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kakete"
+   ]
+  },
+  {
+   "id": "s:u94-16",
+   "jp": "駅から店にかけて、車はみんな、あるくくらいの速度ではしっています。",
+   "es": "Desde la estación hasta acá, todos los autos van a la velocidad de alguien caminando.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かけて",
+     "g": "g:ni-kakete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "車",
+     "r": "くるま",
+     "v": "v:車"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あるく",
+     "v": "v:あるく"
+    },
+    {
+     "t": "くらい",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "速度",
+     "r": "そくど",
+     "v": "v:速度"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はしって",
+     "v": "v:はしる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kakete"
+   ],
+   "build": {
+    "chunks": [
+     "駅から",
+     "店にかけて",
+     "車はみんな",
+     "あるくくらいの速度で",
+     "はしっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-17",
+   "jp": "道がこおるおそれがあるので、ゆっくりあるいてください。",
+   "es": "Existe el riesgo de que el camino se congele, así que caminen despacio.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こおる",
+     "v": "v:こおる"
+    },
+    {
+     "t": "おそれ",
+     "g": "g:osore-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "あるいて",
+     "v": "v:あるく"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:osore-ga-aru"
+   ],
+   "build": {
+    "chunks": [
+     "道がこおる",
+     "おそれがあるので",
+     "ゆっくり",
+     "あるいてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u94-18",
+   "jp": "このままだと、あさまでかえるのが困難になるおそれがありますね。",
+   "es": "Así como van las cosas, hay riesgo de que volver a casa se vuelva difícil hasta la mañana.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "困難",
+     "r": "こんなん",
+     "v": "v:困難"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "おそれ",
+     "g": "g:osore-ga-aru"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:osore-ga-aru"
+   ]
+  },
+  {
+   "id": "s:u94-19",
+   "jp": "おちゃの見積もりは三十杯ですが、かならずしも正しくありません。",
+   "es": "Mi estimación del té es de treinta vasos, pero no necesariamente es correcta.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "見積もり",
+     "r": "みつもり",
+     "v": "v:見積もり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "三十杯",
+     "r": "さんじゅっぱい",
+     "v": "v:〜杯"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かならずしも",
+     "g": "g:kanarazushimo"
+    },
+    {
+     "t": "正しく",
+     "r": "ただしく",
+     "v": "v:正しい"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kanarazushimo"
+   ]
+  },
+  {
+   "id": "s:u94-20",
+   "jp": "ゆきのときは、速達でもかならずしもはやく着くわけではありません。",
+   "es": "Cuando nieva, ni siquiera el correo urgente llega necesariamente antes.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "速達",
+     "r": "そくたつ",
+     "v": "v:速達"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "かならずしも",
+     "g": "g:kanarazushimo"
+    },
+    {
+     "t": "はやく",
+     "v": "v:はやい"
+    },
+    {
+     "t": "着く",
+     "r": "つく",
+     "v": "v:着く"
+    },
+    {
+     "t": "わけ"
+    },
+    {
+     "t": "では"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kanarazushimo"
+   ]
+  },
+  {
+   "id": "s:u94-21",
+   "jp": "ゆきがふると、かならずしも電車のほうが速いわけじゃないね。",
+   "es": "Cuando nieva, no necesariamente el tren es más rápido, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふる",
+     "v": "v:ふる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かならずしも",
+     "g": "g:kanarazushimo"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "速い",
+     "r": "はやい",
+     "v": "v:速い"
+    },
+    {
+     "t": "わけ"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kanarazushimo"
+   ]
+  },
+  {
+   "id": "s:u94-22",
+   "jp": "長靴も雨具も雪かきの道具も、ぜんぶ品切れです。",
+   "es": "Las botas, los impermeables y las herramientas para palear: todo agotado.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "長靴",
+     "r": "ながぐつ",
+     "v": "v:長靴"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "雨具",
+     "r": "あまぐ",
+     "v": "v:雨具"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "雪かき",
+     "r": "ゆきかき",
+     "v": "v:雪かき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "道具",
+     "r": "どうぐ",
+     "v": "v:道具"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "品切れ",
+     "r": "しなぎれ",
+     "v": "v:品切れ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "長靴も",
+     "雨具も",
+     "雪かきの道具も",
+     "ぜんぶ",
+     "品切れです"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La noche más larga",
+  "lines": [
+   {
+    "narr": "Febrero, la gran nevada que anunciaban toda la semana. Estás del otro lado de la ciudad, en la capacitación de encargados nocturnos de la cadena; Mio hace la noche sola, con botas de lluvia y la carpeta casi vacía bajo la caja. A las diez te llega un mensaje suyo:"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-01"
+   },
+   {
+    "narr": "Los trenes se paran. El tuyo queda varado en una estación y volvés caminando entre autos parados. Son las cuatro cuando llegás. No entrás: por el vidrio de la entrada ves la barra de la ventana llena de gente que no pudo volver a su casa, y a Mio en el medio. Cada vez que la puerta automática se abre, te llega su voz."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-03"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-04"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-07"
+   },
+   {
+    "narr": "Reparte té, anota en el dorso de un papel quién carga el celular y hasta cuándo, le hace lugar en la barra a Tanaka-san, que perdió el último tren. Uno por uno se van durmiendo. Cuando se duerme el último, Mio se pone las botas, sale con la pala a la vereda y te ve."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-08"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u94-09"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-10"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-11"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u94-12"
+   }
+  ],
+  "recap": "La última vez, la noche del 31, un borracho se sentó en la barra de la ventana y empezó a molestar a una chica. Mio se adelantó y le habló de frente, con keigo firme, sin levantar la voz; vos diste un paso y ella levantó la mano. Recién cuando el hombre se fue a la estación le temblaron las manos.",
+  "hook": "Mio te da un vaso de té y dice que antes de la primavera tiene que preguntarte algo que nunca te preguntó. ¿Será la pregunta de la primera noche?",
+  "questions": [
+   {
+    "q": "¿Cuánto tiempo puede cargar el celular cada persona?",
+    "options": [
+     "Toda la noche",
+     "Media hora",
+     "Cinco minutos"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué les ofrece Mio a quienes no pueden volver a casa?",
+    "options": [
+     "Un calentador y una taza de té",
+     "Un taxi y un paraguas",
+     "Una frazada y una comida caliente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dice Mio al jugador cuando por fin hablan?",
+    "options": [
+     "Que tendría que haber vuelto antes",
+     "Que no siempre hace falta que esté",
+     "Que la próxima vez la llame"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

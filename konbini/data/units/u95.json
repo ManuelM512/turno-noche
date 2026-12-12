@@ -1,0 +1,2594 @@
+{
+ "id": "u95",
+ "n": 95,
+ "level": "N3",
+ "title": "La lata de los recibos",
+ "theme": "Contar y sumar: それに／そのうえ／しかも, ところが／それなのに／それでも, 〜向け／〜向き, 〜抜きで",
+ "character": "c:lucia",
+ "intro": "Principios de marzo, la ciruela del callejón en flor. Sobre la barra de la ventana, una lata de té llena de recibos, una calculadora y dos tazas: Lucía y Tanaka-san hacen cuentas a la una de la mañana.",
+ "vocab": [
+  {
+   "id": "v:口座",
+   "jp": "口座",
+   "kana": "こうざ",
+   "es": [
+    "cuenta bancaria"
+   ],
+   "pos": "n",
+   "note": "Se abre una cuenta: 口座を開く. No es 'cuenta' de restaurante (お勘定)."
+  },
+  {
+   "id": "v:座席",
+   "jp": "座席",
+   "kana": "ざせき",
+   "es": [
+    "asiento (plaza reservada)"
+   ],
+   "pos": "n",
+   "note": "Asiento de tren, avión o cine; no el mueble 'silla' (いす)."
+  },
+  {
+   "id": "v:正座",
+   "jp": "正座",
+   "kana": "せいざ",
+   "es": [
+    "sentarse de rodillas (a la japonesa)"
+   ],
+   "pos": "vs",
+   "note": "Postura formal sobre las piernas; también se dice 正座する."
+  },
+  {
+   "id": "v:財産",
+   "jp": "財産",
+   "kana": "ざいさん",
+   "es": [
+    "patrimonio",
+    "bienes"
+   ],
+   "pos": "n",
+   "note": "Todo lo que alguien posee; también 'tesoro' figurado (健康は財産だ)."
+  },
+  {
+   "id": "v:保存",
+   "jp": "保存",
+   "kana": "ほぞん",
+   "es": [
+    "guardar (conservar un archivo o alimento)"
+   ],
+   "pos": "vs",
+   "note": "Archivos: データを保存する. Alimentos: 保存食."
+  },
+  {
+   "id": "v:存在",
+   "jp": "存在",
+   "kana": "そんざい",
+   "es": [
+    "existencia (lo que existe)"
+   ],
+   "pos": "vs",
+   "note": "También 'presencia' de alguien (大きな存在)."
+  },
+  {
+   "id": "v:ご存じ",
+   "jp": "ご存じ",
+   "kana": "ごぞんじ",
+   "es": [
+    "saber (forma honorífica de 知る)"
+   ],
+   "pos": "n",
+   "note": "Honorífico: ご存じですか, 'usted sabe'. Para uno mismo se usa 存じています/存じ上げる."
+  },
+  {
+   "id": "v:容易",
+   "jp": "容易",
+   "kana": "ようい",
+   "es": [
+    "sencillo (sin complicaciones)",
+    "simple"
+   ],
+   "pos": "adj-na",
+   "note": "Formal; suena igual que 用意 (preparativo, u45). 容易な問題."
+  },
+  {
+   "id": "v:易しい",
+   "jp": "易しい",
+   "kana": "やさしい",
+   "es": [
+    "fácil (de entender o resolver)"
+   ],
+   "pos": "adj-i",
+   "note": "Suena igual que 優しい (amable, u23); acá es la dificultad. Opuesto: 難しい."
+  },
+  {
+   "id": "v:不満",
+   "jp": "不満",
+   "kana": "ふまん",
+   "es": [
+    "disconformidad",
+    "descontento"
+   ],
+   "pos": "n",
+   "note": "Queja que uno guarda: 不満がある. Opuesto de 満足."
+  },
+  {
+   "id": "v:満足",
+   "jp": "満足",
+   "kana": "まんぞく",
+   "es": [
+    "satisfacción (estar conforme)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 満足する o 満足な結果; opuesto de 不満."
+  },
+  {
+   "id": "v:未満",
+   "jp": "未満",
+   "kana": "みまん",
+   "es": [
+    "menos de (sin incluir el número)"
+   ],
+   "pos": "n",
+   "note": "18歳未満 = menores de 18 (el 18 no entra). Distinto de 以下, que sí incluye el número."
+  },
+  {
+   "id": "v:向く",
+   "jp": "向く",
+   "kana": "むく",
+   "es": [
+    "mirar hacia",
+    "orientarse a"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo: 右を向く. También 'ser apto' (向いている). Par transitivo: 向ける."
+  },
+  {
+   "id": "v:向ける",
+   "jp": "向ける",
+   "kana": "むける",
+   "es": [
+    "dirigir (algo hacia)"
+   ],
+   "pos": "v1",
+   "note": "Transitivo: カメラを向ける. Par intransitivo: 向く."
+  },
+  {
+   "id": "v:向かう",
+   "jp": "向かう",
+   "kana": "むかう",
+   "es": [
+    "encaminarse a"
+   ],
+   "pos": "v5",
+   "note": "Ir hacia un lugar: 駅に向かう. También 'hacerle frente' a algo."
+  },
+  {
+   "id": "v:方向",
+   "jp": "方向",
+   "kana": "ほうこう",
+   "es": [
+    "dirección (rumbo)"
+   ],
+   "pos": "n",
+   "note": "Rumbo en el espacio o en el plan de vida; no es 'dirección postal' (住所)."
+  },
+  {
+   "id": "v:招待状",
+   "jp": "招待状",
+   "kana": "しょうたいじょう",
+   "es": [
+    "invitación (la carta o tarjeta)"
+   ],
+   "pos": "n",
+   "note": "El papel o mensaje de invitación; el acto es 招待."
+  },
+  {
+   "id": "v:件",
+   "jp": "件",
+   "kana": "けん",
+   "es": [
+    "asunto (el caso del que se habla)"
+   ],
+   "pos": "n",
+   "note": "Se usa en cartas y reuniones: その件. También cuenta casos (一件)."
+  },
+  {
+   "id": "v:用件",
+   "jp": "用件",
+   "kana": "ようけん",
+   "es": [
+    "asunto a tratar (el motivo de una visita o llamada)"
+   ],
+   "pos": "n",
+   "note": "Motivo concreto de una visita o llamada: ご用件は？"
+  },
+  {
+   "id": "v:事件",
+   "jp": "事件",
+   "kana": "じけん",
+   "es": [
+    "suceso (caso, incidente)"
+   ],
+   "pos": "n",
+   "note": "Hecho llamativo, a menudo policial: 殺人事件."
+  },
+  {
+   "id": "v:平和",
+   "jp": "平和",
+   "kana": "へいわ",
+   "es": [
+    "paz (ausencia de guerra)"
+   ],
+   "pos": "adj-na",
+   "note": "También sirve como adjetivo: 平和な町. No es 'tranquilidad' personal."
+  },
+  {
+   "id": "v:和食",
+   "jp": "和食",
+   "kana": "わしょく",
+   "es": [
+    "comida japonesa"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 洋食 (comida occidental)."
+  },
+  {
+   "id": "v:和室",
+   "jp": "和室",
+   "kana": "わしつ",
+   "es": [
+    "habitación de tatami"
+   ],
+   "pos": "n",
+   "note": "Pieza de estilo japonés con tatami; opuesto: 洋室."
+  },
+  {
+   "id": "v:和風",
+   "jp": "和風",
+   "kana": "わふう",
+   "es": [
+    "estilo japonés"
+   ],
+   "pos": "n",
+   "note": "Se usa como adjetivo con の o delante: 和風ハンバーグ."
+  },
+  {
+   "id": "v:感覚",
+   "jp": "感覚",
+   "kana": "かんかく",
+   "es": [
+    "sensación (percepción de los sentidos)",
+    "sentido (para algo)"
+   ],
+   "pos": "n",
+   "note": "También criterio personal: お金の感覚. Distinto de 気持ち (ánimo)."
+  },
+  {
+   "id": "v:目覚まし",
+   "jp": "目覚まし",
+   "kana": "めざまし",
+   "es": [
+    "despertador"
+   ],
+   "pos": "n",
+   "note": "Forma corta de 目覚まし時計; también se usa en 目覚ましをかける."
+  },
+  {
+   "id": "v:経費",
+   "jp": "経費",
+   "kana": "けいひ",
+   "es": [
+    "gastos (del negocio)"
+   ],
+   "pos": "n",
+   "note": "Lo que un negocio gasta para funcionar: 経費で落とす."
+  },
+  {
+   "id": "v:売り上げ",
+   "jp": "売り上げ",
+   "kana": "うりあげ",
+   "es": [
+    "ventas (lo facturado)"
+   ],
+   "pos": "n",
+   "note": "Total vendido; no es la ganancia (利益)."
+  },
+  {
+   "id": "v:ちょうぼ",
+   "jp": "ちょうぼ",
+   "kana": "ちょうぼ",
+   "es": [
+    "libro de cuentas"
+   ],
+   "pos": "n",
+   "note": "Se escribe 帳簿; acá va en kana."
+  },
+  {
+   "id": "v:赤字",
+   "jp": "赤字",
+   "kana": "あかじ",
+   "es": [
+    "déficit (números rojos)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 黒字. 赤字になる = dar pérdida."
+  },
+  {
+   "id": "v:黒字",
+   "jp": "黒字",
+   "kana": "くろじ",
+   "es": [
+    "superávit (números negros)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 赤字. El puesto dio 黒字: ganó más de lo que gastó."
+  },
+  {
+   "id": "v:居場所",
+   "jp": "居場所",
+   "kana": "いばしょ",
+   "es": [
+    "lugar propio (donde uno pertenece)"
+   ],
+   "pos": "n",
+   "note": "Sitio donde uno se siente aceptado; también 'paradero' (居場所がわからない)."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:座",
+   "ch": "座",
+   "es": [
+    "sentarse",
+    "asiento"
+   ],
+   "on": [
+    "ザ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "广",
+     "es": "techo"
+    },
+    {
+     "p": "人人",
+     "es": "dos personas"
+    },
+    {
+     "p": "土",
+     "es": "tierra"
+    }
+   ],
+   "mn": "Bajo un techo (广), dos personas (人人) sobre la tierra (土): están sentadas. Se lee ザ en 座席, 正座 y 口座.",
+   "words": [
+    "v:座席",
+    "v:正座",
+    "v:口座"
+   ],
+   "confuse": [
+    "j:席"
+   ]
+  },
+  {
+   "id": "j:財",
+   "ch": "財",
+   "es": [
+    "bienes",
+    "riqueza"
+   ],
+   "on": [
+    "ザイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    },
+    {
+     "p": "才",
+     "es": "una rayita vertical con un gancho, cruzada por otra horizontal: un brotecito"
+    }
+   ],
+   "mn": "Una concha (貝), el dinero de antes, con un brote (才) que crece: lo que se junta y crece son los bienes. Se lee ザイ en 財産.",
+   "words": [
+    "v:財産"
+   ]
+  },
+  {
+   "id": "j:存",
+   "ch": "存",
+   "es": [
+    "existir",
+    "conservar"
+   ],
+   "on": [
+    "ソン",
+    "ゾン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "ナ",
+     "es": "una mano"
+    },
+    {
+     "p": "子",
+     "es": "niño"
+    }
+   ],
+   "mn": "Una mano (ナ) que sostiene a un niño (子): lo cuida para que siga existiendo. Se lee ソン en 存在 y ゾン en 保存 y en ご存じ.",
+   "words": [
+    "v:保存",
+    "v:存在",
+    "v:ご存じ"
+   ],
+   "confuse": [
+    "j:在"
+   ]
+  },
+  {
+   "id": "j:易",
+   "ch": "易",
+   "es": [
+    "fácil",
+    "sencillo"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [
+    "やさ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "勿",
+     "es": "\"no\" antiguo, con rayas que se agitan"
+    }
+   ],
+   "mn": "El sol (日) sobre unas rayas que se agitan sin esfuerzo (勿): todo fluye y nada cuesta, así de fácil. Se lee イ en 容易 y やさ(しい) en 易しい.",
+   "words": [
+    "v:容易",
+    "v:易しい"
+   ]
+  },
+  {
+   "id": "j:満",
+   "ch": "満",
+   "es": [
+    "lleno",
+    "satisfecho"
+   ],
+   "on": [
+    "マン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "艹",
+     "es": "hierbas"
+    },
+    {
+     "p": "両",
+     "es": "una balanza con dos platillos (acá sin su raya de arriba)"
+    }
+   ],
+   "mn": "Agua (氵) que tapa las hierbas (艹) y carga los dos platillos de la balanza (両): lleno hasta arriba, y quien está lleno queda satisfecho. Se lee マン en 満足, 不満 y 未満.",
+   "words": [
+    "v:満足",
+    "v:不満",
+    "v:未満"
+   ]
+  },
+  {
+   "id": "j:向",
+   "ch": "向",
+   "es": [
+    "dirigirse",
+    "mirar hacia"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "む"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "冂",
+     "es": "un marco"
+    },
+    {
+     "p": "口",
+     "es": "una boca abierta, cuadrada (acá, una ventana)"
+    }
+   ],
+   "mn": "Una casa con un tejadito arriba y, dentro del marco (冂), una ventana (口) que mira hacia afuera. Se lee コウ en 方向 y む(く), む(ける), む(かう) en los verbos.",
+   "words": [
+    "v:向く",
+    "v:向ける",
+    "v:向かう",
+    "v:方向"
+   ]
+  },
+  {
+   "id": "j:招",
+   "ch": "招",
+   "es": [
+    "invitar",
+    "convocar"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "召",
+     "es": "un cuchillo (刀) sobre una boca (口): la voz que llama"
+    }
+   ],
+   "mn": "La mano (扌) hace una seña mientras la boca (口) llama: así se invita a alguien. Se lee ショウ en 招待状.",
+   "words": [
+    "v:招待状"
+   ]
+  },
+  {
+   "id": "j:件",
+   "ch": "件",
+   "es": [
+    "asunto",
+    "caso"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "牛",
+     "es": "una vaca"
+    }
+   ],
+   "mn": "Una persona (亻) junto a una vaca (牛): imaginá un asunto concreto que hay que resolver, ¿qué hacemos con la vaca? Un caso. Se lee ケン en 件, 用件 y 事件.",
+   "words": [
+    "v:件",
+    "v:用件",
+    "v:事件"
+   ]
+  },
+  {
+   "id": "j:和",
+   "ch": "和",
+   "es": [
+    "armonía",
+    "japonés (estilo)"
+   ],
+   "on": [
+    "ワ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "Una espiga de arroz (禾) y una boca (口): se come el arroz juntos, en armonía. Se lee ワ en 平和 y en 和食, 和室 y 和風 (lo de estilo japonés).",
+   "words": [
+    "v:平和",
+    "v:和食",
+    "v:和室",
+    "v:和風"
+   ]
+  },
+  {
+   "id": "j:覚",
+   "ch": "覚",
+   "es": [
+    "despertar",
+    "darse cuenta",
+    "sensación"
+   ],
+   "on": [
+    "カク"
+   ],
+   "kun": [
+    "さま"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "⺍",
+     "es": "tres rayitas (luces)"
+    },
+    {
+     "p": "冖",
+     "es": "un toldo"
+    },
+    {
+     "p": "見",
+     "es": "ver"
+    }
+   ],
+   "mn": "Unas luces (⺍) bajo un toldo (冖) que dejan ver (見): uno abre los ojos, se despierta o se da cuenta. Se lee カク en 感覚 y さま(す) en 目覚まし.",
+   "words": [
+    "v:感覚",
+    "v:目覚まし"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:setsuzoku-addition",
+   "title": "Conectores para sumar: それに／そのうえ／しかも",
+   "pattern": "[oración]。それに／そのうえ／しかも、[oración]",
+   "explain": "Cuando ya dijiste algo y querés sumarle otra cosa en la misma dirección, abrís la oración siguiente con uno de estos tres. それに es el más oral y liviano (\"además\"); そのうえ suena un poco más ordenado, como quien cuenta las razones una por una (\"y encima\"); しかも pone énfasis: lo que viene es todavía más grande o más sorprendente. El error típico es usarlos como un \"pero\": acá nunca se opone, siempre se suma.",
+   "contrast": "だから (u25) da la causa y それに agrega otra razón más; それから (u13) solo ordena en el tiempo (\"y después\"). 〜うえ(に) (u87) suma dentro de una misma oración; acá la suma abre una oración nueva."
+  },
+  {
+   "id": "g:setsuzoku-contrast",
+   "title": "Conectores de contraste: ところが／それなのに／それでも",
+   "pattern": "[oración]。ところが／それなのに／それでも、[oración]",
+   "explain": "Los tres dicen \"pero\", cada uno con su matiz. ところが cuenta algo que salió al revés de lo esperado, siempre sobre hechos ya pasados (nunca un pedido ni un plan). それなのに es \"y sin embargo\", con queja o sorpresa: ya tenías la razón de tu lado y igual pasó lo contrario. それでも es \"aun así\": lo anterior era un obstáculo y vos seguís adelante. El error típico es traducirlos todos igual que でも y perder esa voz de queja o de decisión.",
+   "contrast": "でも (u8) solo opone, sin matiz. のに (u59) y ても (u60) hacen lo mismo dentro de una oración; それなのに y それでも lo dicen en una oración nueva, y por eso suenan más fuertes."
+  },
+  {
+   "id": "g:muke-muki",
+   "title": "〜向け／〜向き — pensado para / que le va bien a",
+   "pattern": "[sust] むけ／むき",
+   "explain": "子ども向け, 観光客向け: algo hecho a propósito para ese público (el que lo hace piensa en quién lo va a usar). 初心者向き, 夏向き: algo que le sienta bien, que es apto para ese alguien o esa época, aunque no se haya hecho pensando en eso. El error típico es traducir los dos como \"para\": 向け mira al destinatario, 向き a la aptitud.",
+   "contrast": "No es el verbo 向く (esta noche también), que suelta 〜に向いている (\"ser apto para\"); 向け／向き van pegados a un sustantivo. Tampoco es 〜ために (u56), que lleva un verbo y dice el fin de una acción."
+  },
+  {
+   "id": "g:nuki-de",
+   "title": "〜抜きで／〜抜きの — sin (dejando afuera)",
+   "pattern": "[sust] ぬきで／ぬきの [sust]",
+   "explain": "抜き es dejar afuera lo que normalmente va: さとう抜きで (sin el azúcar), 正座抜きで (sin ponerse de rodillas). Con で modifica al verbo (\"lo hago sin…\"), con の describe al sustantivo (さとう抜きのおちゃ). Se pega a un sustantivo y siempre suena a algo que se decide dejar fuera, no a algo que simplemente falta.",
+   "contrast": "〜ないで (u61) y 〜ずに (u88) dicen \"sin\" con un verbo (食べないで); 抜きで se une a un sustantivo. No es el verbo 抜く (u94, \"sacar, sacarse\"), aunque de ahí viene."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u95-01",
+   "jp": "確定申告は三月十五日までですから、りょうしゅうしょを日付ごとにならべましょう。",
+   "es": "La declaración de impuestos es hasta el 15 de marzo, así que ordenemos los recibos por fecha.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "確定申告",
+     "r": "かくていしんこく",
+     "v": "v:確定申告"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "三月",
+     "r": "さんがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "十五日",
+     "r": "じゅうごにち",
+     "v": "v:〜日"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "りょうしゅうしょ",
+     "v": "v:りょうしゅうしょ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "日付",
+     "r": "ひづけ",
+     "v": "v:日付"
+    },
+    {
+     "t": "ごとに",
+     "p": true
+    },
+    {
+     "t": "ならべましょう",
+     "v": "v:ならべる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "確定申告は",
+     "三月十五日までですから",
+     "りょうしゅうしょを",
+     "日付ごとに",
+     "ならべましょう"
+    ],
+    "alts": [
+     [
+      "確定申告は",
+      "三月十五日までですから",
+      "日付ごとに",
+      "りょうしゅうしょを",
+      "ならべましょう"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-02",
+   "jp": "たなかさんは、お金の感覚もよくて、しょるいのこともよくご存じですね。",
+   "es": "Usted tiene muy buen sentido del dinero y también conoce bien el tema de los papeles, ¿no?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "たなかさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "感覚",
+     "r": "かんかく",
+     "v": "v:感覚"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "よくて",
+     "v": "v:いい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "ご存じ",
+     "r": "ごぞんじ",
+     "v": "v:ご存じ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u95-03",
+   "jp": "売り上げは口座に入れて、りょうしゅうしょはこのはこに保存してあります。",
+   "es": "Las ventas las deposito en la cuenta y los recibos los tengo guardados en esta caja.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "売り上げ",
+     "r": "うりあげ",
+     "v": "v:売り上げ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "口座",
+     "r": "こうざ",
+     "v": "v:口座"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入れて",
+     "r": "いれて",
+     "v": "v:入れる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "りょうしゅうしょ",
+     "v": "v:りょうしゅうしょ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "保存",
+     "r": "ほぞん",
+     "v": "v:保存"
+    },
+    {
+     "t": "してあります"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u95-04",
+   "jp": "ちょうぼを見ると、売り上げが経費より多かったので、少しですが、黒字ですよ。",
+   "es": "En el libro de cuentas, las ventas fueron mayores que los gastos, así que, aunque poco, hay superávit.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ちょうぼ",
+     "v": "v:ちょうぼ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "売り上げ",
+     "r": "うりあげ",
+     "v": "v:売り上げ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "経費",
+     "r": "けいひ",
+     "v": "v:経費"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "多かった",
+     "r": "おおかった",
+     "v": "v:多い"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "黒字",
+     "r": "くろじ",
+     "v": "v:黒字"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u95-05",
+   "jp": "それなのに、わたしはずっと赤字だとおもって、しんぱいしていました。",
+   "es": "Y sin embargo, yo pensaba que estaba siempre en números rojos y me preocupaba.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "それなのに",
+     "g": "g:setsuzoku-contrast"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "赤字",
+     "r": "あかじ",
+     "v": "v:赤字"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "していました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-contrast"
+   ]
+  },
+  {
+   "id": "s:u95-06",
+   "jp": "それに、数字を見ると、お店はいい方向に向かっていますね。",
+   "es": "Además, mirando los números, el negocio va en buena dirección.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "それに",
+     "g": "g:setsuzoku-addition"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "数字",
+     "r": "すうじ",
+     "v": "v:数字"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見る",
+     "r": "みる",
+     "v": "v:見る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お店",
+     "r": "おみせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "方向",
+     "r": "ほうこう",
+     "v": "v:方向"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "向かって",
+     "r": "むかって",
+     "v": "v:向かう"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-addition"
+   ]
+  },
+  {
+   "id": "s:u95-07",
+   "jp": "ところが、ふゆは、土曜日でも、おきゃくさんが三十人未満のことが多かったです。",
+   "es": "Pero en invierno, hasta los sábados, muchas veces vinieron menos de treinta clientes.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ところが",
+     "g": "g:setsuzoku-contrast"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふゆ",
+     "v": "v:ふゆ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "三十人",
+     "r": "さんじゅうにん",
+     "v": "v:〜人"
+    },
+    {
+     "t": "未満",
+     "r": "みまん",
+     "v": "v:未満"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多かった",
+     "r": "おおかった",
+     "v": "v:多い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-contrast"
+   ]
+  },
+  {
+   "id": "s:u95-08",
+   "jp": "それでも、黒字は黒字ですよ。",
+   "es": "Aun así, superávit es superávit.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "それでも",
+     "g": "g:setsuzoku-contrast"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "黒字",
+     "r": "くろじ",
+     "v": "v:黒字"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "黒字",
+     "r": "くろじ",
+     "v": "v:黒字"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-contrast"
+   ]
+  },
+  {
+   "id": "s:u95-09",
+   "jp": "しかも、しょうてんがいの人たちが、来年もつづけてほしいと言ってくれました。",
+   "es": "Y encima, la gente de la calle comercial me dijo que quiere que siga el año que viene.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しかも",
+     "g": "g:setsuzoku-addition"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうてんがい",
+     "v": "v:しょうてんがい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "たち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "v": "v:来年"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "つづけて",
+     "v": "v:つづける"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-addition"
+   ],
+   "build": {
+    "chunks": [
+     "しかも",
+     "しょうてんがいの人たちが",
+     "来年も",
+     "つづけてほしいと",
+     "言ってくれました"
+    ],
+    "alts": [
+     [
+      "しかも",
+      "来年も",
+      "しょうてんがいの人たちが",
+      "つづけてほしいと",
+      "言ってくれました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-10",
+   "jp": "そのうえ、りょこう会社から、観光客向けのおちゃを売ってほしいと言われました。",
+   "es": "Además, una agencia de viajes me pidió que le vendiera té para turistas.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "そのうえ",
+     "g": "g:setsuzoku-addition"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "りょこう",
+     "v": "v:りょこう"
+    },
+    {
+     "t": "会社",
+     "r": "がいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "観光客",
+     "r": "かんこうきゃく",
+     "v": "v:観光客"
+    },
+    {
+     "t": "向け",
+     "r": "むけ",
+     "g": "g:muke-muki"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "売って",
+     "r": "うって",
+     "v": "v:売る"
+    },
+    {
+     "t": "ほしい",
+     "v": "v:ほしい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-addition",
+    "g:muke-muki"
+   ]
+  },
+  {
+   "id": "s:u95-11",
+   "jp": "用件は、バスの座席で飲める、観光客向けのおちゃのことでした。",
+   "es": "El asunto era un té para turistas que se pueda tomar en el asiento del colectivo.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "用件",
+     "r": "ようけん",
+     "v": "v:用件"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "座席",
+     "r": "ざせき",
+     "v": "v:座席"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "飲める",
+     "r": "のめる",
+     "v": "v:飲む"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "観光客",
+     "r": "かんこうきゃく",
+     "v": "v:観光客"
+    },
+    {
+     "t": "向け",
+     "r": "むけ",
+     "g": "g:muke-muki"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:muke-muki"
+   ]
+  },
+  {
+   "id": "s:u95-12",
+   "jp": "その件は、容易ではありませんから、数字に目を向けて、あわてないで考えましょう。",
+   "es": "Ese asunto no es sencillo, así que fijémonos en los números y pensémoslo sin apuro.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "件",
+     "r": "けん",
+     "v": "v:件"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "容易",
+     "r": "ようい",
+     "v": "v:容易"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "数字",
+     "r": "すうじ",
+     "v": "v:数字"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "目",
+     "r": "め",
+     "v": "v:目"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "向けて",
+     "r": "むけて",
+     "v": "v:向ける"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あわてないで",
+     "v": "v:あわてる"
+    },
+    {
+     "t": "考えましょう",
+     "r": "かんがえましょう",
+     "v": "v:考える"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u95-13",
+   "jp": "ところが、なつにビザの更新があることを、すっかりわすれていました。",
+   "es": "Pero me había olvidado por completo de que en verano hay que renovar la visa.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ところが",
+     "g": "g:setsuzoku-contrast"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なつ",
+     "v": "v:なつ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "更新",
+     "r": "こうしん",
+     "v": "v:更新"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すっかり",
+     "v": "v:すっかり"
+    },
+    {
+     "t": "わすれて",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "いました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-contrast"
+   ],
+   "build": {
+    "chunks": [
+     "ところが",
+     "なつにビザの更新があることを",
+     "すっかり",
+     "わすれていました"
+    ],
+    "alts": [
+     [
+      "ところが",
+      "すっかり",
+      "なつにビザの更新があることを",
+      "わすれていました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-14",
+   "jp": "それでも、このまちにのこることにしました。",
+   "es": "Aun así, decidí quedarme acá, en este barrio.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "それでも",
+     "g": "g:setsuzoku-contrast"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のこる",
+     "v": "v:のこる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-contrast"
+   ],
+   "build": {
+    "chunks": [
+     "それでも",
+     "このまちに",
+     "のこることに",
+     "しました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u95-15",
+   "jp": "ハナさんのおちゃは、さとう抜きで、水もわかさないんですね。",
+   "es": "El té de Hana es sin azúcar y ni siquiera se hierve el agua, ¿verdad?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さとう",
+     "v": "v:さとう"
+    },
+    {
+     "t": "抜き",
+     "r": "ぬき",
+     "g": "g:nuki-de"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "わかさない",
+     "v": "v:わかす"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nuki-de"
+   ],
+   "build": {
+    "chunks": [
+     "ハナさんのおちゃは",
+     "さとう抜きで",
+     "水もわかさないんですね"
+    ],
+    "alts": [
+     [
+      "さとう抜きで",
+      "ハナさんのおちゃは",
+      "水もわかさないんですね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-16",
+   "jp": "さとう抜きのおちゃは、ハナさんがのこしてくれた、わたしの財産です。",
+   "es": "El té sin azúcar es el patrimonio que me dejó Hana.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "さとう",
+     "v": "v:さとう"
+    },
+    {
+     "t": "抜き",
+     "r": "ぬき",
+     "g": "g:nuki-de"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "のこして",
+     "v": "v:のこす"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "財産",
+     "r": "ざいさん",
+     "v": "v:財産"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nuki-de"
+   ]
+  },
+  {
+   "id": "s:u95-17",
+   "jp": "このまちで、はじめて自分の居場所ができて、とても満足しています。",
+   "es": "Por primera vez tengo mi propio lugar en este barrio, y estoy muy conforme.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "居場所",
+     "r": "いばしょ",
+     "v": "v:居場所"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "できて",
+     "v": "v:できる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とても",
+     "v": "v:とても"
+    },
+    {
+     "t": "満足して",
+     "r": "まんぞくして",
+     "v": "v:満足"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "このまちで",
+     "はじめて",
+     "自分の居場所が",
+     "できて",
+     "とても",
+     "満足しています"
+    ],
+    "alts": [
+     [
+      "はじめて",
+      "このまちで",
+      "自分の居場所が",
+      "できて",
+      "とても",
+      "満足しています"
+     ],
+     [
+      "このまちで",
+      "自分の居場所が",
+      "はじめて",
+      "できて",
+      "とても",
+      "満足しています"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-18",
+   "jp": "ルシアさんのおちゃは、もうこのまちで、大きな存在ですよ。",
+   "es": "El té de Lucía ya es una presencia importante en este barrio.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ルシアさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大きな",
+     "r": "おおきな",
+     "v": "v:大きな"
+    },
+    {
+     "t": "存在",
+     "r": "そんざい",
+     "v": "v:存在"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ルシアさんのおちゃは",
+     "もう",
+     "このまちで",
+     "大きな存在ですよ"
+    ],
+    "alts": [
+     [
+      "もう",
+      "ルシアさんのおちゃは",
+      "このまちで",
+      "大きな存在ですよ"
+     ],
+     [
+      "ルシアさんのおちゃは",
+      "このまちで",
+      "もう",
+      "大きな存在ですよ"
+     ],
+     [
+      "このまちで",
+      "ルシアさんのおちゃは",
+      "もう",
+      "大きな存在ですよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u95-19",
+   "jp": "こども向けのおちゃを、さとう抜きで出したら、不満を言われるかもしれません。",
+   "es": "Si el té para chicos se sirve sin azúcar, quizá alguien se queje.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "向け",
+     "r": "むけ",
+     "g": "g:muke-muki"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さとう",
+     "v": "v:さとう"
+    },
+    {
+     "t": "抜き",
+     "r": "ぬき",
+     "g": "g:nuki-de"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "出したら",
+     "r": "だしたら",
+     "v": "v:出す"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "不満",
+     "r": "ふまん",
+     "v": "v:不満"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言われる",
+     "r": "いわれる",
+     "v": "v:言う"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:muke-muki",
+    "g:nuki-de"
+   ]
+  },
+  {
+   "id": "s:u95-20",
+   "jp": "この本は易しくて、数字のしごとに向いていない人でも読めるので、初心者向きですよ。",
+   "es": "Este libro es fácil y lo puede leer hasta quien no tiene facilidad para los números, así que es apto para principiantes.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "易しくて",
+     "r": "やさしくて",
+     "v": "v:易しい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "数字",
+     "r": "すうじ",
+     "v": "v:数字"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "向いて",
+     "r": "むいて",
+     "v": "v:向く"
+    },
+    {
+     "t": "いない"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "読める",
+     "r": "よめる",
+     "v": "v:読む"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "初心者",
+     "r": "しょしんしゃ",
+     "v": "v:初心者"
+    },
+    {
+     "t": "向き",
+     "r": "むき",
+     "g": "g:muke-muki"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:muke-muki"
+   ]
+  },
+  {
+   "id": "s:u95-21",
+   "jp": "花見は和室ではないので、招待状には、正座抜きで立って飲めると書くつもりです。",
+   "es": "El hanami no es en una sala de tatami, así que en la invitación voy a escribir que se puede tomar de pie, sin sentarse de rodillas.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "花見",
+     "r": "はなみ",
+     "v": "v:花見"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "和室",
+     "r": "わしつ",
+     "v": "v:和室"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "招待状",
+     "r": "しょうたいじょう",
+     "v": "v:招待状"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "正座",
+     "r": "せいざ",
+     "v": "v:正座"
+    },
+    {
+     "t": "抜き",
+     "r": "ぬき",
+     "g": "g:nuki-de"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "立って",
+     "r": "たって",
+     "v": "v:立つ"
+    },
+    {
+     "t": "飲める",
+     "r": "のめる",
+     "v": "v:飲む"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "書く",
+     "r": "かく",
+     "v": "v:書く"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nuki-de"
+   ],
+   "build": {
+    "chunks": [
+     "花見は",
+     "和室ではないので",
+     "招待状には",
+     "正座抜きで",
+     "立って飲めると",
+     "書くつもりです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u95-22",
+   "jp": "それに、このまちは事件も少なくて平和で、和食もおいしいです。",
+   "es": "Además, este barrio tiene pocos casos policiales, es pacífico y la comida japonesa es rica.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "それに",
+     "g": "g:setsuzoku-addition"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "事件",
+     "r": "じけん",
+     "v": "v:事件"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "少なくて",
+     "r": "すくなくて",
+     "v": "v:少ない"
+    },
+    {
+     "t": "平和",
+     "r": "へいわ",
+     "v": "v:平和"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "和食",
+     "r": "わしょく",
+     "v": "v:和食"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "おいしい",
+     "v": "v:おいしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:setsuzoku-addition"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La lata de los recibos",
+  "lines": [
+   {
+    "narr": "Principios de marzo, la una de la mañana. Sobre la barra de la ventana hay una lata de té llena de recibos, una calculadora y dos tazas. Tanaka-san, que sabe de planillas, ya empezó a ordenar; en la tapa de la lata está pegada la receta de Hana."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u95-01"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u95-04"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u95-06"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u95-08"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-09"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-10"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-13"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-14"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u95-16"
+   }
+  ],
+  "recap": "La última vez, la postal de Inmigración llegó el 15 de agosto: el permiso de Lucía estaba aprobado y podía quedarse un año como residente de largo plazo. Pero el puesto はな tenía que ser un negocio de verdad, con impuestos.",
+  "hook": "Lucía firma la declaración y le pide a Mori que le escriba el cartel del segundo hanami. ¿Va a estar Mori en el local para verlo?",
+  "questions": [
+   {
+    "q": "¿Hasta cuándo es la declaración de impuestos?",
+    "options": [
+     "Hasta el 5 de marzo",
+     "Hasta el 15 de marzo",
+     "Hasta fin de marzo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pidió a Lucía una agencia de viajes?",
+    "options": [
+     "Té para turistas",
+     "Una cena para un grupo",
+     "Un cartel para su local"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué se le había olvidado a Lucía?",
+    "options": [
+     "Que tenía que pagar el alquiler",
+     "Que en verano hay que renovar la visa",
+     "Que el puesto abre los fines de semana"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,2722 @@
+{
+ "id": "u91",
+ "n": 91,
+ "level": "N3",
+ "title": "La tesis",
+ "theme": "Hablar de un trabajo de investigación: 〜を中心に, 〜をもとに, prefijos 不・無・非・未, sufijos 〜的・〜性・〜化",
+ "character": "c:yuki",
+ "intro": "Enero, una semana después de las fiestas, frío seco. Yuki entra con la tesis encuadernada bajo el brazo y una caja de alfajores, esta vez sana; atrás, a paso lento, un hombre y una mujer que hablan en español.",
+ "vocab": [
+  {
+   "id": "v:単位",
+   "jp": "単位",
+   "kana": "たんい",
+   "es": [
+    "crédito (de una materia)"
+   ],
+   "pos": "n",
+   "note": "También «unidad» de medida (単位はメートル)."
+  },
+  {
+   "id": "v:単語",
+   "jp": "単語",
+   "kana": "たんご",
+   "es": [
+    "palabra suelta (del vocabulario)"
+   ],
+   "pos": "n",
+   "note": "Una palabra como unidad del idioma, sin contexto; 語 es más abstracto."
+  },
+  {
+   "id": "v:女性",
+   "jp": "女性",
+   "kana": "じょせい",
+   "es": [
+    "mujer (término neutro y formal)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 女の人."
+  },
+  {
+   "id": "v:男性",
+   "jp": "男性",
+   "kana": "だんせい",
+   "es": [
+    "hombre (término neutro y formal)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 男の人."
+  },
+  {
+   "id": "v:可能性",
+   "jp": "可能性",
+   "kana": "かのうせい",
+   "es": [
+    "posibilidad (probabilidad de que algo ocurra)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 可能性が高い／低い. Se arma con 可能 + 性."
+  },
+  {
+   "id": "v:性別",
+   "jp": "性別",
+   "kana": "せいべつ",
+   "es": [
+    "sexo (género registrado en un formulario)"
+   ],
+   "pos": "n",
+   "note": "Lo que se pide en formularios."
+  },
+  {
+   "id": "v:強調",
+   "jp": "強調",
+   "kana": "きょうちょう",
+   "es": [
+    "destacar (poner énfasis)"
+   ],
+   "pos": "vs",
+   "note": "Subrayar un punto al hablar o escribir."
+  },
+  {
+   "id": "v:体調",
+   "jp": "体調",
+   "kana": "たいちょう",
+   "es": [
+    "estado físico (cómo anda el cuerpo)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 体調がいい／悪い, 体調を崩す."
+  },
+  {
+   "id": "v:関係",
+   "jp": "関係",
+   "kana": "かんけい",
+   "es": [
+    "relación (vínculo o conexión)"
+   ],
+   "pos": "vs",
+   "note": "Ej.: 人間関係, 関係がない."
+  },
+  {
+   "id": "v:関心",
+   "jp": "関心",
+   "kana": "かんしん",
+   "es": [
+    "interés (atención por un tema)"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 感心 (admirarse); par: 関心がある／感心する."
+  },
+  {
+   "id": "v:関西",
+   "jp": "関西",
+   "kana": "かんさい",
+   "es": [
+    "región de Kansai (Osaka, Kioto)"
+   ],
+   "pos": "n",
+   "note": "Contrasta con 関東."
+  },
+  {
+   "id": "v:参考",
+   "jp": "参考",
+   "kana": "さんこう",
+   "es": [
+    "referencia (algo que se consulta)"
+   ],
+   "pos": "vs",
+   "note": "Ej.: 参考になる, «me sirve de guía»."
+  },
+  {
+   "id": "v:持参",
+   "jp": "持参",
+   "kana": "じさん",
+   "es": [
+    "traer consigo (algo que uno lleva)"
+   ],
+   "pos": "vs",
+   "note": "Formal; en avisos: お弁当をご持参ください."
+  },
+  {
+   "id": "v:無関心",
+   "jp": "無関心",
+   "kana": "むかんしん",
+   "es": [
+    "indiferente (sin interés)"
+   ],
+   "pos": "adj-na",
+   "note": "Prefijo 無 + 関心."
+  },
+  {
+   "id": "v:無責任",
+   "jp": "無責任",
+   "kana": "むせきにん",
+   "es": [
+    "irresponsable (sin sentido de la responsabilidad)"
+   ],
+   "pos": "adj-na"
+  },
+  {
+   "id": "v:知識",
+   "jp": "知識",
+   "kana": "ちしき",
+   "es": [
+    "conocimiento (saber acumulado)"
+   ],
+   "pos": "n",
+   "note": "Lo que se sabe; no lo que se vivió (経験)."
+  },
+  {
+   "id": "v:意識",
+   "jp": "意識",
+   "kana": "いしき",
+   "es": [
+    "conciencia (darse cuenta)"
+   ],
+   "pos": "vs",
+   "note": "También estar consciente (意識がない) y tener presente algo (意識する)."
+  },
+  {
+   "id": "v:常識",
+   "jp": "常識",
+   "kana": "じょうしき",
+   "es": [
+    "sentido común (lo que todos saben)"
+   ],
+   "pos": "n",
+   "note": "Lo que se espera de cualquier persona de la sociedad."
+  },
+  {
+   "id": "v:精神",
+   "jp": "精神",
+   "kana": "せいしん",
+   "es": [
+    "espíritu (mente y ánimo)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 精神てきに疲れる. Más mental que 心."
+  },
+  {
+   "id": "v:神様",
+   "jp": "神様",
+   "kana": "かみさま",
+   "es": [
+    "dios (trato respetuoso)"
+   ],
+   "pos": "n",
+   "note": "Para dioses del sintoísmo o «Dios»; 神 sin さま es más seco."
+  },
+  {
+   "id": "v:神経",
+   "jp": "神経",
+   "kana": "しんけい",
+   "es": [
+    "nervio (sistema nervioso)"
+   ],
+   "pos": "n",
+   "note": "También sensibilidad: 神経質, 神経を使う."
+  },
+  {
+   "id": "v:中立性",
+   "jp": "中立性",
+   "kana": "ちゅうりつせい",
+   "es": [
+    "neutralidad (cualidad de ser neutral)"
+   ],
+   "pos": "n",
+   "note": "Distinto de 中立 (la posición neutral): 〜性 convierte la posición en cualidad."
+  },
+  {
+   "id": "v:地位",
+   "jp": "地位",
+   "kana": "ちい",
+   "es": [
+    "posición (rango social)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 社会てきな地位, 地位が高い."
+  },
+  {
+   "id": "v:ちょうさ",
+   "jp": "ちょうさ",
+   "kana": "ちょうさ",
+   "es": [
+    "relevamiento (encuesta o estudio de campo)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 調査. Averiguar hechos con datos; más de campo que 研究."
+  },
+  {
+   "id": "v:なっとく",
+   "jp": "なっとく",
+   "kana": "なっとく",
+   "es": [
+    "quedar convencido (aceptar algo como razonable)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 納得. Ej.: 納得できない, «no me cierra»."
+  },
+  {
+   "id": "v:進学",
+   "jp": "進学",
+   "kana": "しんがく",
+   "es": [
+    "pasar al nivel siguiente de estudios"
+   ],
+   "pos": "vs",
+   "note": "Ej.: 大学に進学する (de secundaria a la universidad, o a un posgrado)."
+  },
+  {
+   "id": "v:無言",
+   "jp": "無言",
+   "kana": "むごん",
+   "es": [
+    "silencio (sin decir palabra)"
+   ],
+   "pos": "n",
+   "note": "Quedarse callado; no es silencio del ambiente (静か)."
+  },
+  {
+   "id": "v:関わる",
+   "jp": "関わる",
+   "kana": "かかわる",
+   "es": [
+    "involucrarse (estar vinculado a algo)"
+   ],
+   "pos": "v5",
+   "note": "Con に: 命に関わる, «ser cuestión de vida o muerte»."
+  },
+  {
+   "id": "v:単に",
+   "jp": "単に",
+   "kana": "たんに",
+   "es": [
+    "simplemente (nada más que)"
+   ],
+   "pos": "adv",
+   "note": "Suele ir con だけ o ない…のではない."
+  },
+  {
+   "id": "v:気配り",
+   "jp": "気配り",
+   "kana": "きくばり",
+   "es": [
+    "atención a los demás (cuidado de los detalles)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 気配り; no es 気配 (けはい, presencia)."
+  },
+  {
+   "id": "v:研究者",
+   "jp": "研究者",
+   "kana": "けんきゅうしゃ",
+   "es": [
+    "investigador (de profesión)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:単なる",
+   "jp": "単なる",
+   "kana": "たんなる",
+   "es": [
+    "mero (nada más que)"
+   ],
+   "pos": "exp",
+   "note": "Solo antes de un sustantivo: 単なるうわさ. No se usa solo."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:位",
+   "ch": "位",
+   "es": [
+    "posición",
+    "rango"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "立",
+     "es": "estar de pie"
+    }
+   ],
+   "mn": "Una persona (亻) parada (立) en su lugar: cada uno tiene su puesto, su rango. En 地位 se lee イ: la posición que uno ocupa en la sociedad.",
+   "words": [
+    "v:地位"
+   ],
+   "confuse": [
+    "j:立"
+   ]
+  },
+  {
+   "id": "j:単",
+   "ch": "単",
+   "es": [
+    "solo",
+    "simple"
+   ],
+   "on": [
+    "タン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "単",
+     "es": "arriba dos cuernitos; debajo una caja partida, cruzada por un palo vertical"
+    }
+   ],
+   "mn": "Un solo palo cruza todo de arriba abajo: una sola pieza, sin nada más. De ahí \"solo, simple\". Se lee タン en 単位, 単語, 単に y 単なる.",
+   "words": [
+    "v:単位",
+    "v:単語",
+    "v:単に",
+    "v:単なる"
+   ]
+  },
+  {
+   "id": "j:性",
+   "ch": "性",
+   "es": [
+    "naturaleza",
+    "sexo"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "忄",
+     "es": "corazón (a la izquierda)"
+    },
+    {
+     "p": "生",
+     "es": "un brote que sale de la tierra"
+    }
+   ],
+   "mn": "Un corazón (忄) y lo que nace (生) con uno: la naturaleza de cada cual. De ahí la cualidad (可能性, 中立性) y también el sexo (女性, 男性, 性別). Se lee セイ.",
+   "words": [
+    "v:女性",
+    "v:男性",
+    "v:可能性",
+    "v:性別",
+    "v:中立性"
+   ],
+   "confuse": [
+    "j:生",
+    "j:情"
+   ]
+  },
+  {
+   "id": "j:調",
+   "ch": "調",
+   "es": [
+    "investigar",
+    "ajustar",
+    "estado"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "周",
+     "es": "dar la vuelta, ciclo"
+    }
+   ],
+   "mn": "Palabras (言) que dan vueltas (周) alrededor de un asunto: así se averigua y se pone a punto lo que anda mal. En 体調 (cómo anda el cuerpo) se lee チョウ; también es la 調 de しらべる y de 調査 (ちょうさ).",
+   "words": [
+    "v:体調"
+   ],
+   "confuse": [
+    "j:週"
+   ]
+  },
+  {
+   "id": "j:関",
+   "ch": "関",
+   "es": [
+    "relación",
+    "barrera"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "かか"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "portón"
+    },
+    {
+     "p": "关",
+     "es": "dos manos que alzan un paquete"
+    }
+   ],
+   "mn": "Un portón (門) y adentro dos manos que alzan un paquete (关): quien maneja el paso une un lado con el otro. De ahí la relación. Se lee カン en 関係, 関心, 関西 y 無関心; en 関わる, かか.",
+   "words": [
+    "v:関係",
+    "v:関心",
+    "v:関西",
+    "v:無関心",
+    "v:関わる"
+   ],
+   "confuse": [
+    "j:閉",
+    "j:開",
+    "j:間",
+    "j:聞"
+   ]
+  },
+  {
+   "id": "j:参",
+   "ch": "参",
+   "es": [
+    "ir",
+    "consultar"
+   ],
+   "on": [
+    "サン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "厶",
+     "es": "un rulito, como un brazo que abraza"
+    },
+    {
+     "p": "大",
+     "es": "una persona con los brazos abiertos"
+    },
+    {
+     "p": "彡",
+     "es": "tres pinceladas"
+    }
+   ],
+   "mn": "Un rulito (厶) sobre una persona con los brazos abiertos (大) a la que le caen tres pinceladas, como rayos (彡): alguien que se presenta ante algo para consultarlo. Se lee サン en 参考 y 持参.",
+   "words": [
+    "v:参考",
+    "v:持参"
+   ]
+  },
+  {
+   "id": "j:無",
+   "ch": "無",
+   "es": [
+    "sin",
+    "nada"
+   ],
+   "on": [
+    "ム"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "無",
+     "es": "arriba un entramado como una reja; abajo cuatro puntitos (fuego)"
+    }
+   ],
+   "mn": "Una reja sobre unas brasas apagadas (los cuatro puntitos, 灬): no queda nada. Es el \"sin\" de 無関心, 無責任 y 無言, donde se lee ム.",
+   "words": [
+    "v:無関心",
+    "v:無責任",
+    "v:無言"
+   ],
+   "confuse": [
+    "j:舞"
+   ]
+  },
+  {
+   "id": "j:識",
+   "ch": "識",
+   "es": [
+    "conocer",
+    "distinguir"
+   ],
+   "on": [
+    "シキ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "音",
+     "es": "sonido, voz"
+    },
+    {
+     "p": "戈",
+     "es": "una lanza"
+    }
+   ],
+   "mn": "Palabras (言) y sonidos (音) que se distinguen con la punta de una lanza (戈): reconocer qué es cada cosa. Se lee シキ en 知識, 意識 y 常識.",
+   "words": [
+    "v:知識",
+    "v:意識",
+    "v:常識"
+   ],
+   "confuse": [
+    "j:職"
+   ]
+  },
+  {
+   "id": "j:精",
+   "ch": "精",
+   "es": [
+    "espíritu",
+    "esencia"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "米",
+     "es": "arroz"
+    },
+    {
+     "p": "青",
+     "es": "azul"
+    }
+   ],
+   "mn": "Arroz (米) pulido hasta quedar limpio y con un brillo azulado (青): lo más puro, la esencia. De ahí 精神, el espíritu. Se lee セイ.",
+   "words": [
+    "v:精神"
+   ],
+   "confuse": [
+    "j:情",
+    "j:静"
+   ]
+  },
+  {
+   "id": "j:神",
+   "ch": "神",
+   "es": [
+    "dios",
+    "espíritu"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "かみ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "礻",
+     "es": "altar"
+    },
+    {
+     "p": "申",
+     "es": "un campo (田) atravesado de arriba abajo por una línea"
+    }
+   ],
+   "mn": "Un altar (礻) y, a su lado, 申, el de もうす (hablar con humildad): ahí uno se dirige a los dioses. 神様 se lee かみさま; en 精神 y 神経, シン.",
+   "words": [
+    "v:神様",
+    "v:神経",
+    "v:精神"
+   ],
+   "confuse": [
+    "j:申"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:wo-chuushin-ni",
+   "title": "〜を中心に — con… como centro",
+   "pattern": "[sust] を 中心に／を 中心と して",
+   "explain": "Ponés un núcleo y el resto gira alrededor: 中立性を中心に書いた es \"escribí con la neutralidad como eje\"; 若者を中心に人気がある, \"es popular sobre todo entre los jóvenes\". Sirve para el centro de un tema, de un grupo o de un lugar, y deja lugar para lo demás. La versión escrita es 〜を中心として. El error típico es traducirlo como \"sobre\" o como \"solo\": no excluye nada, solo dice dónde está el centro.",
+   "contrast": "〜について (u70) nombra el tema entero (\"sobre\"); 〜を中心に marca qué parte del tema o del grupo pesa más. 〜だけ (u35) deja afuera todo lo demás; 〜を中心に no."
+  },
+  {
+   "id": "g:wo-motoni",
+   "title": "〜をもとに — a partir de, basándose en",
+   "pattern": "[sust] を もとに",
+   "explain": "Lo que va antes de もとに es el material de partida y lo que sale es algo nuevo: ちょうさのけっかをもとに表を作成した, \"armé la tabla a partir de los resultados\". Para describir un sustantivo se dice 〜をもとにした＋sust: ほんとうにあった話をもとにしたえいが, \"una película basada en hechos reales\". El error típico es usarlo para el tema (\"sobre\") o para una causa: acá la fuente se transforma en algo distinto.",
+   "contrast": "〜によって (u69) dice \"según\" o \"depende de\" y cambia con cada caso; 〜をもとに toma una fuente concreta y construye algo con ella. 〜について (u70) solo nombra de qué se habla."
+  },
+  {
+   "id": "g:prefix-negative",
+   "title": "Prefijos 不・無・非・未 — negar una palabra",
+   "pattern": "不〜／無〜／非〜／未〜 + sust",
+   "explain": "Estos cuatro prefijos le ponen un \"no\" a una palabra y la convierten en otra, pero no son intercambiables: 不 (no es así, falta algo) en 不安, 不便, 不自由, 不可能; 無 (\"sin\", no hay nada) en 無関心, 無責任, 無言; 非 (fuera de lo normal) en 非常口 y 非常に; 未 (todavía no) en 未定 (en los carteles también verás 未満, \"menos de\"). Cuál va con cuál es cuestión de vocabulario, como en español infeliz, desorden o apolítico: se aprende cada palabra entera. Se dice 無関心, no ×不関心, y 不安, no ×無安. Las palabras むり y むりょう llevan el mismo 無 pero siguen en kana.",
+   "contrast": "ない (u31) y くない (u23) niegan verbos y adjetivos; estos prefijos niegan sustantivos y forman una palabra nueva, sin partícula en el medio. 未定 se parece a まだ〜ていません (u28), pero es una sola palabra: \"aún sin decidir\"."
+  },
+  {
+   "id": "g:suffix-teki",
+   "title": "Sufijos 〜てき・〜性・〜化 — formar palabras",
+   "pattern": "[sust] てき(な)／せい／か",
+   "explain": "Tres sufijos que forman palabras de vocabulario. 〜てき (todavía no tenemos su kanji, por eso va en kana) dice \"de tipo…\" y se usa con な o に: 精神てきにつかれる, 社会てきな地位. 〜性 es la cualidad: 可能性 (posibilidad), 中立性 (neutralidad), y el kanji también está en 女性, 男性 y 性別. 〜化 es \"volverse\" o \"hacer que algo se vuelva\": 強化 (volverse o hacer más fuerte), 変化 (cambio); también está en 消化 (digestión), que se aprende entera. Ojo: no se pegan a cualquier sustantivo; se usan los que ya existen. Y 中立 es la postura, mientras que 中立性 es qué tan neutral se es.",
+   "contrast": "〜さ (u63) sale de un adjetivo y mide cuánto (暑さ, 大きさ); 〜性 sale de un sustantivo y nombra la cualidad (可能性), más abstracta y formal. 〜っぽい (u67) es el \"medio…\" casual; 〜てき suele sonar más formal o técnico."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u91-01",
+   "jp": "そつろんをていしゅつして、単位もたりているなら、もうそつぎょうだね。",
+   "es": "Entregaste la tesis y, si además te alcanzan los créditos, ya te recibís, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ていしゅつして",
+     "v": "v:ていしゅつ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "単位",
+     "r": "たんい",
+     "v": "v:単位"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "たりて",
+     "v": "v:たりる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "そつぎょう",
+     "v": "v:そつぎょう"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u91-02",
+   "jp": "つうやくの中立性を中心に、そつろんを書いたんだ。",
+   "es": "Escribí la tesis centrada en la neutralidad de los intérpretes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中立性",
+     "r": "ちゅうりつせい",
+     "v": "v:中立性",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "中心に",
+     "r": "ちゅうしんに",
+     "g": "g:wo-chuushin-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki",
+    "g:wo-chuushin-ni"
+   ],
+   "build": {
+    "chunks": [
+     "つうやくの中立性を",
+     "中心に",
+     "そつろんを",
+     "書いたんだ"
+    ],
+    "alts": [
+     [
+      "そつろんを",
+      "つうやくの中立性を",
+      "中心に",
+      "書いたんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u91-03",
+   "jp": "この一年のけいけんをもとに、かんじゃさんの名前は出さないで、書いたんだよ。",
+   "es": "La escribí a partir de la experiencia de este año, sin poner el nombre de los pacientes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けいけん",
+     "v": "v:けいけん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もとに",
+     "g": "g:wo-motoni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "出さないで",
+     "r": "ださないで",
+     "v": "v:出す"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-motoni"
+   ],
+   "build": {
+    "chunks": [
+     "この一年のけいけんをもとに",
+     "かんじゃさんの名前は",
+     "出さないで",
+     "書いたんだよ"
+    ],
+    "alts": [
+     [
+      "かんじゃさんの名前は",
+      "出さないで",
+      "この一年のけいけんをもとに",
+      "書いたんだよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u91-04",
+   "jp": "後ろの男性と女性は、わたしにとって、単なるかんじゃさんじゃないんだ。",
+   "es": "El hombre y la mujer de atrás no son, para mí, simples pacientes.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "後ろ",
+     "r": "うしろ",
+     "v": "v:後ろ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "男性",
+     "r": "だんせい",
+     "v": "v:男性",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "女性",
+     "r": "じょせい",
+     "v": "v:女性",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "にとって",
+     "g": "g:ni-totte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "単なる",
+     "r": "たんなる",
+     "v": "v:単なる"
+    },
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki",
+    "g:ni-totte"
+   ]
+  },
+  {
+   "id": "s:u91-05",
+   "jp": "今年すきになったことばは、不安、無関心、非常口、未定の四つなんだ。",
+   "es": "Las palabras que me terminaron gustando este año son cuatro: inquietud, indiferencia, salida de emergencia y sin definir.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "今年",
+     "r": "ことし",
+     "v": "v:今年"
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "不安",
+     "r": "ふあん",
+     "v": "v:不安",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "無関心",
+     "r": "むかんしん",
+     "v": "v:無関心",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "非常口",
+     "r": "ひじょうぐち",
+     "v": "v:非常口",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "未定",
+     "r": "みてい",
+     "v": "v:未定",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "四つ",
+     "r": "よっつ",
+     "v": "v:四つ"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:prefix-negative"
+   ]
+  },
+  {
+   "id": "s:u91-06",
+   "jp": "無関心は、きらいなんじゃなくて、関心がないことなんだ。",
+   "es": "La indiferencia no es que algo te caiga mal, sino no tener interés.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "無関心",
+     "r": "むかんしん",
+     "v": "v:無関心",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きらい",
+     "v": "v:きらい"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んじゃ"
+    },
+    {
+     "t": "なくて",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "関心",
+     "r": "かんしん",
+     "v": "v:関心"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:prefix-negative"
+   ]
+  },
+  {
+   "id": "s:u91-07",
+   "jp": "中立は立場のことで、中立性は、どのくらい中立か、と言うことなんだ。",
+   "es": "«Neutral» es una postura; «neutralidad» es qué tan neutral se es.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "立場",
+     "r": "たちば",
+     "v": "v:立場"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "中立性",
+     "r": "ちゅうりつせい",
+     "v": "v:中立性",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "くらい",
+     "p": true
+    },
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki"
+   ],
+   "build": {
+    "chunks": [
+     "中立は",
+     "立場のことで",
+     "中立性は",
+     "どのくらい中立か",
+     "と言うことなんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u91-08",
+   "jp": "かんじゃさんが無言になると、つい、何か言いたくなってしまうんだ。",
+   "es": "Cuando el paciente se queda en silencio, sin querer me dan ganas de decir algo.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "無言",
+     "r": "むごん",
+     "v": "v:無言",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つい",
+     "v": "v:つい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "言いたく",
+     "r": "いいたく",
+     "v": "v:言う"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "しまう"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:prefix-negative"
+   ]
+  },
+  {
+   "id": "s:u91-09",
+   "jp": "つうやくの常識では、先生のことばを勝手に変えるのは、無責任なんだ。",
+   "es": "Para el sentido común de los intérpretes, cambiar a su antojo las palabras del doctor es una irresponsabilidad.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "常識",
+     "r": "じょうしき",
+     "v": "v:常識"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "勝手",
+     "r": "かって",
+     "v": "v:勝手"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "変える",
+     "r": "かえる",
+     "v": "v:変える"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "無責任",
+     "r": "むせきにん",
+     "v": "v:無責任",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:prefix-negative"
+   ]
+  },
+  {
+   "id": "s:u91-10",
+   "jp": "かんじゃさんの性別も、社会てきな地位も、つうやくのしごとには関係がないんだ。",
+   "es": "El sexo del paciente y su posición social no tienen nada que ver con el trabajo del intérprete.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "性別",
+     "r": "せいべつ",
+     "v": "v:性別"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "社会",
+     "r": "しゃかい",
+     "v": "v:社会"
+    },
+    {
+     "t": "てきな",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "地位",
+     "r": "ちい",
+     "v": "v:地位"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "関係",
+     "r": "かんけい",
+     "v": "v:関係"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki"
+   ]
+  },
+  {
+   "id": "s:u91-11",
+   "jp": "関西のびょういんを中心にちょうさをして、そのけっかをもとに表を作成したんだ。",
+   "es": "Hice un relevamiento centrado en los hospitales de Kansai y armé una tabla a partir de los resultados.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "関西",
+     "r": "かんさい",
+     "v": "v:関西"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "中心に",
+     "r": "ちゅうしんに",
+     "g": "g:wo-chuushin-ni"
+    },
+    {
+     "t": "ちょうさ",
+     "v": "v:ちょうさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もとに",
+     "g": "g:wo-motoni"
+    },
+    {
+     "t": "表",
+     "r": "ひょう",
+     "v": "v:表"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "作成した",
+     "r": "さくせいした",
+     "v": "v:作成"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-chuushin-ni",
+    "g:wo-motoni"
+   ],
+   "build": {
+    "chunks": [
+     "関西のびょういんを中心に",
+     "ちょうさをして",
+     "そのけっかをもとに",
+     "表を",
+     "作成したんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u91-12",
+   "jp": "いのちに関わるから、神経をつかうし、知識も意識も大切なんだ。",
+   "es": "Como tiene que ver con la vida de la gente, hay que prestar mucha atención, y importan tanto el conocimiento como la conciencia.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "いのち",
+     "v": "v:いのち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "関わる",
+     "r": "かかわる",
+     "v": "v:関わる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "神経",
+     "r": "しんけい",
+     "v": "v:神経"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかう",
+     "v": "v:つかう"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "知識",
+     "r": "ちしき",
+     "v": "v:知識"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "意識",
+     "r": "いしき",
+     "v": "v:意識"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u91-13",
+   "jp": "ことばを変えると、ちがうことが伝わってしまう可能性があるんだ。",
+   "es": "Si cambio las palabras, existe la posibilidad de que llegue algo distinto.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "変える",
+     "r": "かえる",
+     "v": "v:変える"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "伝わって",
+     "r": "つたわって",
+     "v": "v:伝わる"
+    },
+    {
+     "t": "しまう"
+    },
+    {
+     "t": "可能性",
+     "r": "かのうせい",
+     "v": "v:可能性",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki"
+   ]
+  },
+  {
+   "id": "s:u91-14",
+   "jp": "精神てきにつらい一年で、体調もきもちも、ずいぶん変化したんだ。",
+   "es": "Fue un año duro de ánimo, y mi estado físico y mis sentimientos cambiaron mucho.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "精神",
+     "r": "せいしん",
+     "v": "v:精神"
+    },
+    {
+     "t": "てきに",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "つらい",
+     "v": "v:つらい"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "体調",
+     "r": "たいちょう",
+     "v": "v:体調"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "変化した",
+     "r": "へんかした",
+     "v": "v:変化",
+     "g": "g:suffix-teki"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:suffix-teki"
+   ]
+  },
+  {
+   "id": "s:u91-15",
+   "jp": "研究者になるつもりはなくて、医学の単語を中心に、べんきょうしているんだ。",
+   "es": "No pienso ser investigadora; estudio sobre todo el vocabulario médico.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "研究者",
+     "r": "けんきゅうしゃ",
+     "v": "v:研究者"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "なくて",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "医学",
+     "r": "いがく",
+     "v": "v:医学"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "単語",
+     "r": "たんご",
+     "v": "v:単語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "中心に",
+     "r": "ちゅうしんに",
+     "g": "g:wo-chuushin-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-chuushin-ni"
+   ],
+   "build": {
+    "chunks": [
+     "研究者になるつもりはなくて",
+     "医学の単語を中心に",
+     "べんきょうしているんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u91-16",
+   "jp": "ほんとうにあった話をもとにしたえいがが、そつろんの参考になったんだ。",
+   "es": "Una película basada en una historia real me sirvió de referencia para la tesis.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あった",
+     "v": "v:ある"
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もとに",
+     "g": "g:wo-motoni"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "えいが",
+     "v": "v:えいが"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "参考",
+     "r": "さんこう",
+     "v": "v:参考"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-motoni"
+   ]
+  },
+  {
+   "id": "s:u91-17",
+   "jp": "ことばは変えられなくても、まっている間の気配りは、できるよね。",
+   "es": "Aunque no puedas cambiar las palabras, un gesto de atención mientras esperan sí se puede, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "変えられなくて",
+     "r": "かえられなくて",
+     "v": "v:変える"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まって",
+     "v": "v:まつ"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "間",
+     "r": "あいだ",
+     "v": "v:間"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "気配り",
+     "r": "きくばり",
+     "v": "v:気配り"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u91-18",
+   "jp": "中立は単につめたいことじゃなくて、正確なことだと、そつろんで強調したんだ。",
+   "es": "En la tesis destaqué que ser neutral no es simplemente ser frío, sino ser exacto.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "単に",
+     "r": "たんに",
+     "v": "v:単に"
+    },
+    {
+     "t": "つめたい",
+     "v": "v:つめたい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "なくて",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "正確",
+     "r": "せいかく",
+     "v": "v:正確"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "強調した",
+     "r": "きょうちょうした",
+     "v": "v:強調"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "中立は",
+     "単につめたいことじゃなくて",
+     "正確なことだと",
+     "そつろんで",
+     "強調したんだ"
+    ],
+    "alts": [
+     [
+      "そつろんで",
+      "中立は",
+      "単につめたいことじゃなくて",
+      "正確なことだと",
+      "強調したんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u91-19",
+   "jp": "大学院に進学するから、入学式には、しょるいを持参するように言われたんだ。",
+   "es": "Voy a hacer el posgrado, así que me dijeron que lleve los papeles a la ceremonia de ingreso.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "大学院",
+     "r": "だいがくいん",
+     "v": "v:大学院"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "進学",
+     "r": "しんがく",
+     "v": "v:進学"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "入学",
+     "r": "にゅうがく",
+     "v": "v:入学"
+    },
+    {
+     "t": "式",
+     "r": "しき",
+     "v": "v:式"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "持参",
+     "r": "じさん",
+     "v": "v:持参"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-iu"
+    },
+    {
+     "t": "言われた",
+     "r": "いわれた",
+     "v": "v:言う"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-iu"
+   ],
+   "build": {
+    "chunks": [
+     "大学院に進学するから",
+     "入学式には",
+     "しょるいを",
+     "持参するように",
+     "言われたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u91-20",
+   "jp": "先生の意見をもとに書き直したら、やっとなっとくしてもらえたんだ。",
+   "es": "Después de reescribirla a partir de la opinión del profesor, por fin quedó convencido.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "意見",
+     "r": "いけん",
+     "v": "v:意見"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もとに",
+     "g": "g:wo-motoni"
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "直したら",
+     "r": "なおしたら",
+     "g": "g:naosu"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やっと",
+     "v": "v:やっと"
+    },
+    {
+     "t": "なっとく",
+     "v": "v:なっとく"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "もらえた"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-motoni",
+    "g:naosu"
+   ]
+  },
+  {
+   "id": "s:u91-21",
+   "jp": "体調がわるくて不安なときは、神様にいのってから、そつろんを書いたんだ。",
+   "es": "Los días en que me sentía mal del cuerpo y con inquietud, rezaba a los dioses antes de escribir la tesis.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "体調",
+     "r": "たいちょう",
+     "v": "v:体調"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "わるくて",
+     "v": "v:わるい"
+    },
+    {
+     "t": "不安",
+     "r": "ふあん",
+     "v": "v:不安",
+     "g": "g:prefix-negative"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "神様",
+     "r": "かみさま",
+     "v": "v:神様"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いのって",
+     "v": "v:いのる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:prefix-negative"
+   ],
+   "build": {
+    "chunks": [
+     "体調がわるくて不安なときは",
+     "神様にいのってから",
+     "そつろんを",
+     "書いたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u91-22",
+   "jp": "若者を中心に、スペイン語をべんきょうする人が、ふえているらしいよ。",
+   "es": "Parece que viene aumentando la gente que estudia español, sobre todo entre los jóvenes.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "若者",
+     "r": "わかもの",
+     "v": "v:若者"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "中心に",
+     "r": "ちゅうしんに",
+     "g": "g:wo-chuushin-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スペイン語",
+     "r": "すぺいんご",
+     "v": "v:スペイン語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふえて",
+     "v": "v:ふえる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "らしい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-chuushin-ni"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Cuatro palabras",
+  "lines": [
+   {
+    "narr": "Yuki entra con la tesis encuadernada bajo el brazo y una caja de alfajores. Acaba de entregarla. Detrás, despacio, entran un hombre y una mujer que hablan en español: el señor Ramos y su esposa."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u91-01"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-02"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-04"
+   },
+   {
+    "narr": "Los Ramos le agradecen a Yuki en español, con la voz baja. Él hace diálisis tres veces por semana y sigue trabajando de noche en la fábrica de bentos, con horario reducido. Yuki les contesta en español, sin traducir nada: esta vez no hace falta. Cuando se van, Yuki se queda mirando la puerta."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-05"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-06"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-07"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u91-17"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u91-19"
+   }
+  ],
+  "recap": "La vez anterior, Yuki aprobó el examen del posgrado. Antes le había contado al médico lo que había suavizado, y habló con Keiko, que le dijo que ser neutral no es ser fría, sino exacta. Quedó la pregunta de sobre qué iba a escribir la tesis.",
+  "hook": "En abril Yuki empieza el posgrado, y Keiko viene a Tokio para un congreso. ¿Va a estar Yuki en la noche final, o de guardia otra vez?",
+  "questions": [
+   {
+    "q": "¿Sobre qué escribió Yuki la tesis?",
+    "options": [
+     "Sobre la neutralidad de los intérpretes",
+     "Sobre los precios de los hospitales",
+     "Sobre su viaje a Buenos Aires"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Según Yuki, ¿qué es 無関心?",
+    "options": [
+     "Que algo no te gusta",
+     "No tener interés",
+     "No tener plata"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Yuki del hombre y la mujer que entraron detrás de ella?",
+    "options": [
+     "Que son sus padres",
+     "Que no son simples pacientes para ella",
+     "Que no los conoce"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

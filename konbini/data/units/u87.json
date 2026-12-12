@@ -1,0 +1,2616 @@
+{
+ "id": "u87",
+ "n": 87,
+ "level": "N3",
+ "title": "Las estampillas viejas",
+ "theme": "Juzgar y aceptar: 〜わりに, 〜直す, 〜といえば, 〜うえに",
+ "character": "c:tanaka",
+ "intro": "Noviembre, el domingo de las elecciones, ya de madrugada. Tanaka-san llega con un sobre en la mano y una estampilla vieja, un poco amarillenta, sobre el mostrador.",
+ "vocab": [
+  {
+   "id": "v:不便",
+   "jp": "不便",
+   "kana": "ふべん",
+   "es": [
+    "incómodo (poco práctico)"
+   ],
+   "pos": "adj-na",
+   "note": "Contrario de 便利. Se dice 不便な場所, 不便を感じる."
+  },
+  {
+   "id": "v:便",
+   "jp": "便",
+   "kana": "びん",
+   "es": [
+    "servicio de transporte (correo, vuelo)"
+   ],
+   "pos": "n",
+   "note": "Aparece en 郵便, 航空便, 午後の便. Se lee びん (servicio) y べん (comodidad) en 不便 y 便利."
+  },
+  {
+   "id": "v:宅配便",
+   "jp": "宅配便",
+   "kana": "たくはいびん",
+   "es": [
+    "envío a domicilio (paquetería)"
+   ],
+   "pos": "n",
+   "note": "Servicio de paquetes que llegan a la puerta. Se lee たくはいびん, con 便 = びん."
+  },
+  {
+   "id": "v:便せん",
+   "jp": "便せん",
+   "kana": "びんせん",
+   "es": [
+    "papel de cartas"
+   ],
+   "pos": "n",
+   "note": "Se escribe 便箋; acá va en kana. Hojas para escribir una carta, a menudo con renglones."
+  },
+  {
+   "id": "v:賛成",
+   "jp": "賛成",
+   "kana": "さんせい",
+   "es": [
+    "estar a favor (de una propuesta)"
+   ],
+   "pos": "vs",
+   "note": "Se usa 賛成する o 〜に賛成だ. Contrario: 反対."
+  },
+  {
+   "id": "v:違反",
+   "jp": "違反",
+   "kana": "いはん",
+   "es": [
+    "infracción (violación de una norma)"
+   ],
+   "pos": "vs",
+   "note": "Se infringe una regla o ley: ルール違反, 交通違反."
+  },
+  {
+   "id": "v:間違う",
+   "jp": "間違う",
+   "kana": "まちがう",
+   "es": [
+    "equivocarse (hacer algo mal)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Intransitivo: 答えが間違う; transitivo: 道を間違う. Compuesto con 間違い (error)."
+  },
+  {
+   "id": "v:越える",
+   "jp": "越える",
+   "kana": "こえる",
+   "es": [
+    "cruzar (pasar por encima de un límite)"
+   ],
+   "pos": "v1",
+   "note": "Pasar un monte, una frontera o un límite: 山を越える. Con 超える (superar una cantidad) suena igual."
+  },
+  {
+   "id": "v:乗り越える",
+   "jp": "乗り越える",
+   "kana": "のりこえる",
+   "es": [
+    "superar (un obstáculo o una dificultad)"
+   ],
+   "pos": "v1",
+   "note": "Literal: pasar por encima. Se dice 困難を乗り越える."
+  },
+  {
+   "id": "v:引っ越し",
+   "jp": "引っ越し",
+   "kana": "ひっこし",
+   "es": [
+    "mudanza"
+   ],
+   "pos": "vs",
+   "note": "Se usa 引っ越しする, o el verbo 引っ越す (godan)."
+  },
+  {
+   "id": "v:昨年",
+   "jp": "昨年",
+   "kana": "さくねん",
+   "es": [
+    "el año pasado (formal)"
+   ],
+   "pos": "n",
+   "note": "Registro formal; en conversación 去年. Complementa 昨日 (きのう)."
+  },
+  {
+   "id": "v:昨夜",
+   "jp": "昨夜",
+   "kana": "さくや",
+   "es": [
+    "anoche (formal)"
+   ],
+   "pos": "n",
+   "note": "Registro formal o escrito; en conversación ゆうべ."
+  },
+  {
+   "id": "v:内緒",
+   "jp": "内緒",
+   "kana": "ないしょ",
+   "es": [
+    "secreto (que no se cuenta a otros)"
+   ],
+   "pos": "n",
+   "note": "Algo que se oculta a alguien en particular: 内緒にする. Más ligero y personal que 秘密."
+  },
+  {
+   "id": "v:暮らす",
+   "jp": "暮らす",
+   "kana": "くらす",
+   "es": [
+    "vivir (llevar la vida)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Se refiere al modo de vivir día a día: 一人で暮らす. 住む es el lugar donde se vive."
+  },
+  {
+   "id": "v:暮らし",
+   "jp": "暮らし",
+   "kana": "くらし",
+   "es": [
+    "vida cotidiana (modo de vivir)"
+   ],
+   "pos": "n",
+   "note": "Lo del día a día: 暮らしが楽だ, 新しい暮らし."
+  },
+  {
+   "id": "v:家庭",
+   "jp": "家庭",
+   "kana": "かてい",
+   "es": [
+    "hogar (la familia como unidad)"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 過程 (u83). 家庭を持つ: formar una familia."
+  },
+  {
+   "id": "v:庭",
+   "jp": "庭",
+   "kana": "にわ",
+   "es": [
+    "jardín (de una casa)"
+   ],
+   "pos": "n",
+   "note": "Jardín de una vivienda."
+  },
+  {
+   "id": "v:元妻",
+   "jp": "元妻",
+   "kana": "もとつま",
+   "es": [
+    "ex esposa"
+   ],
+   "pos": "n",
+   "note": "Dicho sin carga, solo describe. Contrario: 元夫."
+  },
+  {
+   "id": "v:夫妻",
+   "jp": "夫妻",
+   "kana": "ふさい",
+   "es": [
+    "matrimonio (marido y mujer, formal)"
+   ],
+   "pos": "n",
+   "note": "Se usa con apellido: 田中夫妻. Suena formal."
+  },
+  {
+   "id": "v:探し物",
+   "jp": "探し物",
+   "kana": "さがしもの",
+   "es": [
+    "objeto buscado (lo que se anda buscando)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 探す + 物. 探し物は何ですか: ¿qué está buscando?"
+  },
+  {
+   "id": "v:部屋探し",
+   "jp": "部屋探し",
+   "kana": "へやさがし",
+   "es": [
+    "búsqueda de cuarto (para alquilar)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 部屋探しをする."
+  },
+  {
+   "id": "v:足す",
+   "jp": "足す",
+   "kana": "たす",
+   "es": [
+    "sumar (agregar una cantidad)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Sumar o agregar: 二に三を足す, 塩を足す. Contrario: 引く."
+  },
+  {
+   "id": "v:シェアハウス",
+   "jp": "シェアハウス",
+   "kana": "シェアハウス",
+   "es": [
+    "casa compartida"
+   ],
+   "pos": "n",
+   "note": "Del inglés share house: varios inquilinos con habitaciones propias y espacios comunes."
+  },
+  {
+   "id": "v:同居",
+   "jp": "同居",
+   "kana": "どうきょ",
+   "es": [
+    "convivir (vivir bajo el mismo techo)"
+   ],
+   "pos": "vs",
+   "note": "Con familia u otras personas: 親と同居する. Contrario: 別居."
+  },
+  {
+   "id": "v:別居",
+   "jp": "別居",
+   "kana": "べっきょ",
+   "es": [
+    "vivir separados (en casas distintas)"
+   ],
+   "pos": "vs",
+   "note": "Familiares o pareja que viven en casas distintas. Contrario: 同居."
+  },
+  {
+   "id": "v:思い違い",
+   "jp": "思い違い",
+   "kana": "おもいちがい",
+   "es": [
+    "malentendido propio (idea equivocada)"
+   ],
+   "pos": "n",
+   "note": "Algo que uno creía mal, sin que nadie lo engañe: 私の思い違いでした."
+  },
+  {
+   "id": "v:親ばか",
+   "jp": "親ばか",
+   "kana": "おやばか",
+   "es": [
+    "padre o madre chocho (orgullo exagerado)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 親ばか o 親馬鹿. Cariñoso, algo autocrítico: うちの子は天才、なんて親ばかですね."
+  },
+  {
+   "id": "v:頭ごなし",
+   "jp": "頭ごなし",
+   "kana": "あたまごなし",
+   "es": [
+    "sin escuchar al otro (de entrada)"
+   ],
+   "pos": "n",
+   "note": "Se usa 頭ごなしに: 頭ごなしに怒る, negar o reprochar sin escuchar. Se lee あたまごなし."
+  },
+  {
+   "id": "v:あて先",
+   "jp": "あて先",
+   "kana": "あてさき",
+   "es": [
+    "destinatario (dirección de destino)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 宛先 o あて先. Lo que va en el sobre o el campo 'Para' de un correo."
+  },
+  {
+   "id": "v:返送",
+   "jp": "返送",
+   "kana": "へんそう",
+   "es": [
+    "devolución (por correo)"
+   ],
+   "pos": "vs",
+   "note": "Reenviar algo a quien lo mandó: 返送する, 返送先."
+  },
+  {
+   "id": "v:言い出す",
+   "jp": "言い出す",
+   "kana": "いいだす",
+   "es": [
+    "soltar (empezar a decir algo)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Hablar de algo por primera vez o de pronto: 急に言い出す. Con 言い出しにくい: difícil de plantear."
+  },
+  {
+   "id": "v:ゆずる",
+   "jp": "ゆずる",
+   "kana": "ゆずる",
+   "es": [
+    "ceder (dar o dejar a otro)"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 譲る. Godan. Ceder un asiento, un lugar o un precio: 席をゆずる."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:便",
+   "ch": "便",
+   "es": [
+    "correo, envío",
+    "comodidad"
+   ],
+   "on": [
+    "ビン",
+    "ベン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "una persona"
+    },
+    {
+     "p": "更",
+     "es": "renovar (una raya arriba, una caja ancha en el medio y un trazo cruzado abajo)"
+    }
+   ],
+   "mn": "Una persona (亻) que renueva (更) lo que hace falta, día tras día: la que lleva y trae las cosas. De ahí el servicio de envío y también lo cómodo, lo práctico. Se lee ビン en 宅配便 y 便せん, y ベン en 不便.",
+   "words": [
+    "v:不便",
+    "v:便",
+    "v:宅配便",
+    "v:便せん"
+   ],
+   "confuse": [
+    "j:使"
+   ]
+  },
+  {
+   "id": "j:賛",
+   "ch": "賛",
+   "es": [
+    "estar a favor",
+    "apoyar"
+   ],
+   "on": [
+    "サン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "夫夫",
+     "es": "dos hombres hechos y derechos, uno al lado del otro"
+    },
+    {
+     "p": "貝",
+     "es": "una concha (antiguo dinero)"
+    }
+   ],
+   "mn": "Dos hombres (夫夫) que ponen juntos sus ahorros, la concha (貝) de los tiempos antiguos: así se respalda un proyecto, se está a favor. Se lee サン en 賛成.",
+   "words": [
+    "v:賛成"
+   ]
+  },
+  {
+   "id": "j:違",
+   "ch": "違",
+   "es": [
+    "ser distinto",
+    "equivocarse"
+   ],
+   "on": [
+    "イ"
+   ],
+   "kun": [
+    "ちが"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, andar"
+    },
+    {
+     "p": "韋",
+     "es": "dos pies que van en sentidos opuestos alrededor de un recinto"
+    }
+   ],
+   "mn": "Por el camino (辶) dos pies van en sentidos opuestos (韋): no se encuentran, no coinciden. De ahí salen «ser distinto» y «equivocarse». Se lee イ en 違反 y ちが en 間違う.",
+   "words": [
+    "v:違反",
+    "v:間違う",
+    "v:思い違い"
+   ],
+   "confuse": [
+    "j:遠"
+   ]
+  },
+  {
+   "id": "j:越",
+   "ch": "越",
+   "es": [
+    "cruzar",
+    "superar"
+   ],
+   "on": [],
+   "kun": [
+    "こ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "走",
+     "es": "correr"
+    },
+    {
+     "p": "戉",
+     "es": "un hacha de guerra con mango largo"
+    }
+   ],
+   "mn": "Alguien que corre (走) con un hacha (戉) en la mano, abriéndose paso: sigue de largo y pasa por encima de lo que le cierra el camino. Se lee こ en 越える, 乗り越える y 引っ越し.",
+   "words": [
+    "v:越える",
+    "v:乗り越える",
+    "v:引っ越し"
+   ]
+  },
+  {
+   "id": "j:昨",
+   "ch": "昨",
+   "es": [
+    "ayer",
+    "pasado"
+   ],
+   "on": [
+    "サク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol, día"
+    },
+    {
+     "p": "乍",
+     "es": "trazos de alguien manos a la obra"
+    }
+   ],
+   "mn": "El día (日) en el que ya se hizo todo lo que se tenía que hacer, como en 作 (乍): el que quedó atrás, ayer o el año pasado. Se lee サク en 昨年 y 昨夜.",
+   "words": [
+    "v:昨年",
+    "v:昨夜"
+   ],
+   "confuse": [
+    "j:作"
+   ]
+  },
+  {
+   "id": "j:緒",
+   "ch": "緒",
+   "es": [
+    "cabo de hilo",
+    "principio"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "un hilo"
+    },
+    {
+     "p": "者",
+     "es": "una persona (la que hace algo)"
+    }
+   ],
+   "mn": "Un hilo (糸) que una persona (者) sostiene por la punta: el cabo del hilo, algo que se guarda adentro y se comparte con muy pocos. Se lee ショ en 内緒.",
+   "words": [
+    "v:内緒"
+   ]
+  },
+  {
+   "id": "j:暮",
+   "ch": "暮",
+   "es": [
+    "anochecer",
+    "vivir el día a día"
+   ],
+   "on": [],
+   "kun": [
+    "く"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "pasto, hierbas"
+    },
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "大",
+     "es": "una persona grande con los brazos abiertos"
+    },
+    {
+     "p": "日",
+     "es": "sol (abajo)"
+    }
+   ],
+   "mn": "El sol (日) se hunde entre el pasto (艹), una persona (大) lo despide con los brazos abiertos y abajo queda el día (日) que se acaba: la caída de la tarde y, de ahí, el día a día que se va viviendo. Se lee く en 暮らす y 暮らし.",
+   "words": [
+    "v:暮らす",
+    "v:暮らし"
+   ]
+  },
+  {
+   "id": "j:庭",
+   "ch": "庭",
+   "es": [
+    "jardín"
+   ],
+   "on": [
+    "テイ"
+   ],
+   "kun": [
+    "にわ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "广",
+     "es": "el techo de un galpón"
+    },
+    {
+     "p": "廷",
+     "es": "una persona de pie en la tierra y un trazo largo que se estira"
+    }
+   ],
+   "mn": "Bajo el techo de la casa (广), un espacio abierto (廷) donde se pueden plantar los pies y caminar largo: el jardín. Se lee テイ en 家庭 y にわ en 庭.",
+   "words": [
+    "v:庭",
+    "v:家庭"
+   ]
+  },
+  {
+   "id": "j:妻",
+   "ch": "妻",
+   "es": [
+    "esposa"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "つま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "妻",
+     "es": "abajo una mujer (女) y, arriba, una mano que le acomoda el pelo"
+    }
+   ],
+   "mn": "Abajo está la mujer (女) y arriba una mano que le acomoda el pelo: la esposa, la que comparte la casa. Se lee つま en 元妻 y サイ en 夫妻.",
+   "words": [
+    "v:元妻",
+    "v:夫妻"
+   ]
+  },
+  {
+   "id": "j:探",
+   "ch": "探",
+   "es": [
+    "buscar"
+   ],
+   "on": [],
+   "kun": [
+    "さが"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "una mano"
+    },
+    {
+     "p": "罙",
+     "es": "la parte de 深 (profundo), algo que se mete bien adentro"
+    }
+   ],
+   "mn": "Una mano (扌) que se mete bien hondo (la parte de 深) para encontrar lo que se perdió: buscar. Se lee さが en 探し物 y 部屋探し.",
+   "words": [
+    "v:探し物",
+    "v:部屋探し"
+   ],
+   "confuse": [
+    "j:深"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:wari-ni",
+   "title": "〜わりに — para ser… (más o menos de lo esperado)",
+   "pattern": "[forma simple; sust の; adj な な] わりに",
+   "explain": "〜わりに es «para ser…»: ponés lo que ves frente a lo que se esperaría por la edad, el precio o el esfuerzo, y decís que el resultado se sale un poco de esa medida. わかいわりに、よく考えていました es «para lo joven que es, lo había pensado muy bien»; 安いわりに、書きやすい es «para lo barato que es, escribe bien». Va después de la forma simple del verbo o del adjetivo い, de un sustantivo + の (年のわりに) o de un adjetivo な + な (便利なわりに). El error típico es usarlo sin una expectativa de por medio: tiene que haber algo esperable, y lo que viene después lo sorprende, para bien o para mal.",
+   "contrast": "〜にしては (u73) también juzga contra lo esperable, pero parte de una categoría («para ser profesor, escribe mal») y marca más la sorpresa; わりに mide contra algo graduable (precio, edad, esfuerzo) y es más neutro. 〜のに (u59) trae una queja o una sorpresa con carga; わりに solo constata la diferencia."
+  },
+  {
+   "id": "g:naosu",
+   "title": "〜直す — volver a hacer (mejor)",
+   "pattern": "[raíz del verbo] なおす",
+   "explain": "〜なおす (también se escribe 直す, con el 直 que ya conocés) se pega a la raíz de otro verbo y dice «volver a hacerlo, y esta vez mejor»: 書きなおす, 考えなおす, 読みなおす, 見なおす. No es solo repetir: hay un intento de corregir o de mejorar lo que ya estaba hecho. Con 見なおす, además, cambia la mirada: «verlo con otros ojos», como cuando empezás a ver distinto a una persona. El error típico es traducirlo como «hacer otra vez» a secas: para repetir sin más se dice もういちど〜.",
+   "contrast": "なおす solo (u45) es «arreglar» algo roto, y 治す (u70) es «curar»; pegado a la raíz de otro verbo ya no arregla nada: rehace. もういちど書く (u13) vuelve a escribir sin más; 書きなおす lo escribe de nuevo para que quede mejor."
+  },
+  {
+   "id": "g:to-ieba",
+   "title": "〜といえば／〜というと — hablando de…",
+   "pattern": "[sust] と いえば",
+   "explain": "AといえばB sirve para pegar algo nuevo a lo que acaba de salir en la conversación: A ya se nombró, y B es lo que te hace acordar, una novedad o una pregunta. てがみといえば、さいふの中に古い切手がありました es «hablando de cartas, en la billetera había estampillas viejas». Con というと pasa lo mismo, apenas más oral. El error típico es usarlo como un «si…» o para abrir un tema de la nada: A tiene que estar ya en el aire, y B no repite A, lo asocia con otra cosa.",
+   "contrast": "〜なら (u53) responde a un tema con un consejo o una opción («si se trata de cartas, mejor un sobre blanco»); といえば solo salta a lo que ese tema te recuerda. Y は (u11) pone el tema sin cambiar el hilo de la conversación."
+  },
+  {
+   "id": "g:ue-ni",
+   "title": "〜うえ(に) — y encima, además",
+   "pattern": "[forma simple; sust の; adj な な] うえ(に)",
+   "explain": "〜うえに suma una cosa más del mismo signo a lo que ya dijiste: dos buenas (安いうえにおいしい) o dos malas (遠くて不便なうえに、もんげんもある). Es un «y encima», por eso suele sonar a evaluación. Antes va la forma simple (verbo, adjetivo い), un sustantivo + の o un adjetivo な + な. El error típico es juntar una cosa buena con una mala: ahí hace falta が o けど, no うえに.",
+   "contrast": "〜だけでなく (u67) abre un «no solo… sino también» más neutro y ordenado; うえに es más de acumular, de «y para colmo». 〜し (u42) enumera razones que apuntan a una conclusión; うえに suma hechos o cualidades aunque no sirvan de razón."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u87-01",
+   "jp": "せんきょといえば、わたしがはじめてとうひょうしたのは二十歳のときでした。",
+   "es": "Hablando de elecciones, la primera vez que voté fue a los veinte años.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "せんきょ",
+     "v": "v:せんきょ"
+    },
+    {
+     "t": "といえば",
+     "g": "g:to-ieba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "とうひょうした",
+     "v": "v:とうひょう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "二十歳",
+     "r": "はたち",
+     "v": "v:二十歳"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ieba"
+   ]
+  },
+  {
+   "id": "s:u87-02",
+   "jp": "ミカは、とうひょうからかえってくると、四月にシェアハウスへ引っ越しすると言い出しました。",
+   "es": "Al volver de votar, Mika me soltó que en abril se muda a una casa compartida.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とうひょう",
+     "v": "v:とうひょう"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "くる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "シェアハウス",
+     "v": "v:シェアハウス"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "引っ越し",
+     "r": "ひっこし",
+     "v": "v:引っ越し"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言い出しました",
+     "r": "いいだしました",
+     "v": "v:言い出す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "とうひょうからかえってくると",
+     "四月に",
+     "シェアハウスへ",
+     "引っ越しすると",
+     "言い出しました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-03",
+   "jp": "頭ごなしに反対しましたが、考えなおしたら、ミカの言うことが少し分かりました。",
+   "es": "Me opuse sin escucharla, pero cuando lo pensé de nuevo, entendí un poco lo que dice Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "頭ごなし",
+     "r": "あたまごなし",
+     "v": "v:頭ごなし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "反対しました",
+     "r": "はんたいしました",
+     "v": "v:反対"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "考え",
+     "r": "かんがえ",
+     "v": "v:考える"
+    },
+    {
+     "t": "なおしたら",
+     "v": "v:なおす",
+     "g": "g:naosu"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "分かりました",
+     "r": "わかりました",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naosu"
+   ]
+  },
+  {
+   "id": "s:u87-04",
+   "jp": "親ばかかもしれませんが、ミカはわかいわりに、よく考えていました。",
+   "es": "Quizás sea un padre chocho, pero para lo joven que es, Mika lo había pensado muy bien.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "親ばか",
+     "r": "おやばか",
+     "v": "v:親ばか"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "わかい",
+     "v": "v:わかい"
+    },
+    {
+     "t": "わりに",
+     "g": "g:wari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "考えて",
+     "r": "かんがえて",
+     "v": "v:考える"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "親ばかかもしれませんが",
+     "ミカは",
+     "わかいわりに",
+     "よく",
+     "考えていました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-05",
+   "jp": "ずいぶんしんぱいしていたわりに、おちついていますね。",
+   "es": "Para lo preocupado que estaba, se lo ve tranquilo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "わりに",
+     "g": "g:wari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちついて",
+     "v": "v:おちつく"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wari-ni"
+   ]
+  },
+  {
+   "id": "s:u87-06",
+   "jp": "心から賛成しているわけではありませんが、わたしのほうがゆずることにしました。",
+   "es": "No es que esté de acuerdo de corazón, pero decidí ceder yo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "賛成して",
+     "r": "さんせいして",
+     "v": "v:賛成"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "わけでは"
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ゆずる",
+     "v": "v:ゆずる"
+    },
+    {
+     "t": "ことにしました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u87-07",
+   "jp": "ミカは昨夜、元妻に引っ越しを知らせるてがみを、便せんに二回書きなおしました。",
+   "es": "Ayer a la noche Mika reescribió dos veces, en papel de cartas, la carta con la que le avisa de la mudanza a mi exesposa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "昨夜",
+     "r": "さくや",
+     "v": "v:昨夜"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "元妻",
+     "r": "もとつま",
+     "v": "v:元妻"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "引っ越し",
+     "r": "ひっこし",
+     "v": "v:引っ越し"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "知らせる",
+     "r": "しらせる",
+     "v": "v:知らせる"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "便せん",
+     "r": "びんせん",
+     "v": "v:便せん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "回",
+     "r": "かい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "なおしました",
+     "v": "v:なおす",
+     "g": "g:naosu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naosu"
+   ]
+  },
+  {
+   "id": "s:u87-08",
+   "jp": "てがみといえば、ミカの探し物は切手で、わたしのさいふから古いのが二まい出てきました。",
+   "es": "Hablando de cartas: lo que buscaba Mika era una estampilla, y de mi billetera salieron dos viejas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "といえば",
+     "g": "g:to-ieba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "探し物",
+     "r": "さがしもの",
+     "v": "v:探し物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "さいふ",
+     "v": "v:さいふ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "まい",
+     "v": "v:〜まい"
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "きました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ieba"
+   ]
+  },
+  {
+   "id": "s:u87-09",
+   "jp": "古い切手は今の料金より安いので、ミカは一まいに新しいのを足して送りました。",
+   "es": "Como las estampillas viejas valen menos que la tarifa de ahora, Mika le sumó una nueva a una y la mandó.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "v": "v:古い"
+    },
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "料金",
+     "r": "りょうきん",
+     "v": "v:料金"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "安い",
+     "r": "やすい",
+     "v": "v:安い"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "まい",
+     "v": "v:〜まい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "足して",
+     "r": "たして",
+     "v": "v:足す"
+    },
+    {
+     "t": "送りました",
+     "r": "おくりました",
+     "v": "v:送る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "古い切手は",
+     "今の料金より",
+     "安いので",
+     "ミカは",
+     "一まいに",
+     "新しいのを",
+     "足して送りました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-10",
+   "jp": "切手といえば、あのときのはがきを思い出しますね。",
+   "es": "Hablando de estampillas, me acuerdo de la tarjeta de aquella vez.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "といえば",
+     "g": "g:to-ieba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出します",
+     "r": "おもいだします",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ieba"
+   ]
+  },
+  {
+   "id": "s:u87-11",
+   "jp": "あのときは、県をいくつも越えて、ミカにちょくせつ会えたので、あの切手はつかわずにすみました。",
+   "es": "Esa vez crucé varias prefecturas y pude ver a Mika en persona, así que me ahorré usar esas estampillas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "県",
+     "r": "けん",
+     "v": "v:県"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "いくつ",
+     "v": "v:いくつ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "越えて",
+     "r": "こえて",
+     "v": "v:越える"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ちょくせつ",
+     "v": "v:ちょくせつ"
+    },
+    {
+     "t": "会えた",
+     "r": "あえた",
+     "v": "v:会う"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つかわ",
+     "v": "v:つかう"
+    },
+    {
+     "t": "ずに"
+    },
+    {
+     "t": "すみました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あのときは",
+     "県をいくつも越えて",
+     "ミカに",
+     "ちょくせつ会えたので",
+     "あの切手は",
+     "つかわずにすみました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-12",
+   "jp": "引っ越しといえば、にもつは宅配便で、少しずつ送るそうです。",
+   "es": "Hablando de la mudanza, dicen que mandan las cosas de a poco por servicio de paquetería.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "引っ越し",
+     "r": "ひっこし",
+     "v": "v:引っ越し"
+    },
+    {
+     "t": "といえば",
+     "g": "g:to-ieba"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "にもつ",
+     "v": "v:にもつ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "宅配便",
+     "r": "たくはいびん",
+     "v": "v:宅配便"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "送る",
+     "r": "おくる",
+     "v": "v:送る"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ieba"
+   ]
+  },
+  {
+   "id": "s:u87-13",
+   "jp": "同居しているのに、ミカは部屋探しを内緒にしていたうえに、一人できめてしまいました。",
+   "es": "Aunque vivimos juntos, Mika mantuvo en secreto la búsqueda de cuarto y, encima, lo decidió sola.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "同居して",
+     "r": "どうきょして",
+     "v": "v:同居"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "部屋探し",
+     "r": "へやさがし",
+     "v": "v:部屋探し"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "内緒",
+     "r": "ないしょ",
+     "v": "v:内緒"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "うえに",
+     "g": "g:ue-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "きめて",
+     "v": "v:きめる"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ue-ni"
+   ]
+  },
+  {
+   "id": "s:u87-14",
+   "jp": "シェアハウスは、庭があるうえに、ねこをかってもいいそうです。",
+   "es": "La casa compartida tiene jardín y, además, dicen que se puede tener un gato.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "シェアハウス",
+     "v": "v:シェアハウス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "庭",
+     "r": "にわ",
+     "v": "v:庭"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "うえに",
+     "g": "g:ue-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かって",
+     "v": "v:かう"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ue-ni"
+   ],
+   "build": {
+    "chunks": [
+     "シェアハウスは",
+     "庭があるうえに",
+     "ねこを",
+     "かってもいいそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-15",
+   "jp": "おなじ家にご夫妻がすんでいるうえに、ミカのともだちもいっしょにすむので、安心です。",
+   "es": "En la misma casa vive un matrimonio y, además, también van a vivir allí amigas de Mika, así que me quedo tranquilo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ご夫妻",
+     "r": "ごふさい",
+     "v": "v:夫妻"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "すんで",
+     "v": "v:すむ"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "うえに",
+     "g": "g:ue-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "すむ",
+     "v": "v:すむ"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安心",
+     "r": "あんしん",
+     "v": "v:安心"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ue-ni"
+   ]
+  },
+  {
+   "id": "s:u87-16",
+   "jp": "もんげんに違反すると、わたしがおこるうえに、うちは大学からとおくて不便ですからね。",
+   "es": "Es que si no respeta el toque de queda me enojo y, encima, mi casa le queda lejos de la facultad y es incómoda.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "もんげん",
+     "v": "v:もんげん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "違反する",
+     "r": "いはんする",
+     "v": "v:違反"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おこる",
+     "v": "v:おこる"
+    },
+    {
+     "t": "うえに",
+     "g": "g:ue-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "とおくて",
+     "v": "v:とおい"
+    },
+    {
+     "t": "不便",
+     "r": "ふべん",
+     "v": "v:不便"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ue-ni"
+   ]
+  },
+  {
+   "id": "s:u87-17",
+   "jp": "シェアハウスは、やちんが安いわりに、大学にちかいそうです。",
+   "es": "Para lo barato que es el alquiler, dicen que la casa compartida queda cerca de la facultad.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "シェアハウス",
+     "v": "v:シェアハウス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やちん",
+     "v": "v:やちん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "安い",
+     "r": "やすい",
+     "v": "v:安い"
+    },
+    {
+     "t": "わりに",
+     "g": "g:wari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ちかい",
+     "v": "v:ちかい"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "シェアハウスは",
+     "やちんが",
+     "安いわりに",
+     "大学に",
+     "ちかいそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-18",
+   "jp": "この便せんは、安いわりに、書きやすいですね。",
+   "es": "Para lo barato que es, este papel de cartas es cómodo para escribir.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "便せん",
+     "r": "びんせん",
+     "v": "v:便せん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安い",
+     "r": "やすい",
+     "v": "v:安い"
+    },
+    {
+     "t": "わりに",
+     "g": "g:wari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "やすい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "この便せんは",
+     "安いわりに",
+     "書きやすいですね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u87-19",
+   "jp": "ミカをこどもだとおもっていたのは、わたしの思い違いで、ミカを見なおしました。",
+   "es": "Que yo creyera que Mika era una niña fue una idea equivocada mía, y ahora la veo con otros ojos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "思い違い",
+     "r": "おもいちがい",
+     "v": "v:思い違い"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "なおしました",
+     "v": "v:なおす",
+     "g": "g:naosu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naosu"
+   ]
+  },
+  {
+   "id": "s:u87-20",
+   "jp": "あて先が間違っていると返送されますから、午後の便で送る前に、読みなおしたほうがいいですよ。",
+   "es": "Si el destinatario está mal, la devuelven; por eso conviene releerlo antes de mandarla en el correo de la tarde.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あて先",
+     "r": "あてさき",
+     "v": "v:あて先"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "間違って",
+     "r": "まちがって",
+     "v": "v:間違う"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "返送",
+     "r": "へんそう",
+     "v": "v:返送"
+    },
+    {
+     "t": "されます",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "v": "v:午後"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "便",
+     "r": "びん",
+     "v": "v:便"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "送る",
+     "r": "おくる",
+     "v": "v:送る"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "読み",
+     "r": "よみ",
+     "v": "v:読む"
+    },
+    {
+     "t": "なおした",
+     "v": "v:なおす",
+     "g": "g:naosu"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naosu"
+   ]
+  },
+  {
+   "id": "s:u87-21",
+   "jp": "家庭をちゃんとつくれなかったわたしに、ミカの暮らしに口を出す資格はありません。",
+   "es": "Yo, que no supe formar bien un hogar, no tengo derecho a meterme en la vida de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "家庭",
+     "r": "かてい",
+     "v": "v:家庭"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "つくれなかった",
+     "v": "v:つくる"
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "暮らし",
+     "r": "くらし",
+     "v": "v:暮らし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "口",
+     "r": "くち",
+     "v": "v:口"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出す",
+     "r": "だす",
+     "v": "v:出す"
+    },
+    {
+     "t": "資格",
+     "r": "しかく",
+     "v": "v:資格"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u87-22",
+   "jp": "昨年は一人で暮らしていたんですから、四月からミカと別居しても、きっと乗り越えられます。",
+   "es": "El año pasado ya vivía solo, así que aunque desde abril vivamos separados con Mika, seguro lo supero.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "昨年",
+     "r": "さくねん",
+     "v": "v:昨年"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "暮らして",
+     "r": "くらして",
+     "v": "v:暮らす"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "別居",
+     "r": "べっきょ",
+     "v": "v:別居"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "乗り越えられます",
+     "r": "のりこえられます",
+     "v": "v:乗り越える"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Las estampillas viejas",
+  "lines": [
+   {
+    "narr": "Pasada la medianoche del domingo de elecciones, Tanaka-san llega con un sobre en la mano y apoya sobre el mostrador una estampilla vieja, un poco amarillenta."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u87-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-07"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-08"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u87-10"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u87-11"
+   },
+   {
+    "narr": "Mika usó una; la que queda vuelve a la billetera de Tanaka-san, entre los billetes. Antes de irse, se queda un rato frente al estante del papel de cartas."
+   }
+  ],
+  "recap": "La última vez, Tanaka-san esperó acá a que Mika saliera del izakaya y te contó que habían discutido por el alquiler: ella quería pagar una parte y él le dijo que «siendo estudiante» no hacía falta; ya se arrepentía de la frase. En Obon la acompañó a la estación sin decir nada, y ella le mandó una foto desde Osaka.",
+  "hook": "Queda una estampilla vieja en la billetera de Tanaka-san. ¿A quién le va a escribir él?",
+  "questions": [
+   {
+    "q": "¿Qué le contó Mika a Tanaka-san al volver de votar?",
+    "options": [
+     "Que en abril se muda a una casa compartida",
+     "Que deja la facultad",
+     "Que se va a vivir con su mamá a Osaka"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo dice Tanaka-san que se siente con la decisión de Mika?",
+    "options": [
+     "Muy contento: la apoya de corazón",
+     "No está de acuerdo de corazón, pero decidió ceder él",
+     "Sigue opuesto y no va a ceder"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué no usó las estampillas viejas el día que viajó a Osaka?",
+    "options": [
+     "Porque se le perdieron en el tren",
+     "Porque pudo ver a Mika en persona",
+     "Porque cambió la tarifa de correo"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,2607 @@
+{
+ "id": "u88",
+ "n": 88,
+ "level": "N3",
+ "title": "Cierra la verdulería",
+ "theme": "Lo que se termina: 〜たびに, 〜かわりに, 〜ずに",
+ "character": "c:sato",
+ "intro": "Diciembre, la primera helada. La noticia de la semana no está en la tele sino en el pizarrón de la calle comercial: la verdulería cierra el 28 después de sesenta años. Satō-san trae un ramito de hojas de otoño secas y una toalla bordada envuelto en papel.",
+ "vocab": [
+  {
+   "id": "v:続き",
+   "jp": "続き",
+   "kana": "つづき",
+   "es": [
+    "continuación (lo que sigue)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 続く: 話の続き, 続きはあした."
+  },
+  {
+   "id": "v:景気",
+   "jp": "景気",
+   "kana": "けいき",
+   "es": [
+    "coyuntura económica (marcha de los negocios)"
+   ],
+   "pos": "n",
+   "note": "Se dice 景気がいい / 景気が悪い. No es 'la economía' como ciencia (経済)."
+  },
+  {
+   "id": "v:不景気",
+   "jp": "不景気",
+   "kana": "ふけいき",
+   "es": [
+    "recesión (mala racha económica)"
+   ],
+   "pos": "adj-na",
+   "note": "También sustantivo: 不景気だ, 不景気な時代. Contrario: 好景気."
+  },
+  {
+   "id": "v:風景",
+   "jp": "風景",
+   "kana": "ふうけい",
+   "es": [
+    "paisaje (escena que se ve)"
+   ],
+   "pos": "n",
+   "note": "Lo que se ve de un lugar o una escena: 美しい風景. Tiene tinte visual y de cuadro."
+  },
+  {
+   "id": "v:夜景",
+   "jp": "夜景",
+   "kana": "やけい",
+   "es": [
+    "vista nocturna (ciudad iluminada)"
+   ],
+   "pos": "n",
+   "note": "Se usa 夜景がきれい. Suele referirse a luces de la ciudad de noche."
+  },
+  {
+   "id": "v:亡くなる",
+   "jp": "亡くなる",
+   "kana": "なくなる",
+   "es": [
+    "fallecer (morir, cortés)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Forma cortés para decir morir; suena igual que なくなる (acabarse): 祖母が亡くなった."
+  },
+  {
+   "id": "v:亡くす",
+   "jp": "亡くす",
+   "kana": "なくす",
+   "es": [
+    "perder (a un ser querido por su muerte)"
+   ],
+   "pos": "v5",
+   "note": "Godan, transitivo: 夫を亡くす. No es perder un objeto (無くす, escrito con otro kanji)."
+  },
+  {
+   "id": "v:葉",
+   "jp": "葉",
+   "kana": "は",
+   "es": [
+    "hoja (de un árbol o planta)"
+   ],
+   "pos": "n",
+   "note": "Es la palabra neutra; はっぱ (u61) es la coloquial. Suena igual que 歯 (diente). También va en compuestos: 落ち葉, 言葉."
+  },
+  {
+   "id": "v:落ち葉",
+   "jp": "落ち葉",
+   "kana": "おちば",
+   "es": [
+    "hojas caídas (secas, en el suelo)"
+   ],
+   "pos": "n",
+   "note": "Se usa en singular o plural: 落ち葉を集める."
+  },
+  {
+   "id": "v:経済",
+   "jp": "経済",
+   "kana": "けいざい",
+   "es": [
+    "economía (como sistema)"
+   ],
+   "pos": "n",
+   "note": "La economía de un país o de un hogar; también 'económico' (経済的). Contraste con 景気, la coyuntura."
+  },
+  {
+   "id": "v:返済",
+   "jp": "返済",
+   "kana": "へんさい",
+   "es": [
+    "devolución de una deuda (reembolso)"
+   ],
+   "pos": "vs",
+   "note": "Se devuelve dinero prestado: ローンを返済する. 返す es más general."
+  },
+  {
+   "id": "v:済む",
+   "jp": "済む",
+   "kana": "すむ",
+   "es": [
+    "terminarse (quedar resuelto)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Suena igual que 住む (u27, en kana すむ) y 澄む. Se usa 〜ずに済む, 〜で済む."
+  },
+  {
+   "id": "v:経由",
+   "jp": "経由",
+   "kana": "けいゆ",
+   "es": [
+    "vía (pasando por)"
+   ],
+   "pos": "vs",
+   "note": "Para rutas y medios: 東京経由で行く. Se dice 経由する: pasar por."
+  },
+  {
+   "id": "v:皆",
+   "jp": "皆",
+   "kana": "みな",
+   "es": [
+    "todos (cada uno de ellos)"
+   ],
+   "pos": "n",
+   "note": "También se lee みんな (más coloquial). Con la lectura みな es algo más formal."
+  },
+  {
+   "id": "v:皆様",
+   "jp": "皆様",
+   "kana": "みなさま",
+   "es": [
+    "estimados todos (trato cortés)"
+   ],
+   "pos": "n",
+   "note": "Forma muy cortés para dirigirse a un grupo: 皆様、おはようございます."
+  },
+  {
+   "id": "v:忘年会",
+   "jp": "忘年会",
+   "kana": "ぼうねんかい",
+   "es": [
+    "cena de fin de año (para 'olvidar el año')"
+   ],
+   "pos": "n",
+   "note": "Fiesta de oficina o de amigos antes de fin de año."
+  },
+  {
+   "id": "v:偶然",
+   "jp": "偶然",
+   "kana": "ぐうぜん",
+   "es": [
+    "casualidad (por azar)"
+   ],
+   "pos": "n",
+   "note": "Puede ser adverbio: 偶然会う, 偶然の出会い. Contrario: 必然."
+  },
+  {
+   "id": "v:閉店",
+   "jp": "閉店",
+   "kana": "へいてん",
+   "es": [
+    "cierre del local (por el día o definitivo)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 閉店する. Contrario: 開店. 閉店時間 es la hora de cierre."
+  },
+  {
+   "id": "v:八百屋",
+   "jp": "八百屋",
+   "kana": "やおや",
+   "es": [
+    "verdulería (verdulero)"
+   ],
+   "pos": "n",
+   "note": "Lectura especial: やおや, no はっぴゃくや. También se usa para el verdulero."
+  },
+  {
+   "id": "v:店主",
+   "jp": "店主",
+   "kana": "てんしゅ",
+   "es": [
+    "dueño del local (comerciante)"
+   ],
+   "pos": "n",
+   "note": "Quien tiene y atiende el negocio."
+  },
+  {
+   "id": "v:白菜",
+   "jp": "白菜",
+   "kana": "はくさい",
+   "es": [
+    "repollo chino (col china)"
+   ],
+   "pos": "n",
+   "note": "Verdura de invierno para ollas y encurtidos."
+  },
+  {
+   "id": "v:あとつぎ",
+   "jp": "あとつぎ",
+   "kana": "あとつぎ",
+   "es": [
+    "heredero del negocio (sucesor)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 後継ぎ o 跡継ぎ; 継 no se enseña. Quien continúa un negocio o familia."
+  },
+  {
+   "id": "v:おしい",
+   "jp": "おしい",
+   "kana": "おしい",
+   "es": [
+    "una lástima (que da pena perder)"
+   ],
+   "pos": "adj-i",
+   "note": "Se escribe 惜しい. Se dice ああ、惜しい: casi, o 'qué lástima que se acabe'."
+  },
+  {
+   "id": "v:長年",
+   "jp": "長年",
+   "kana": "ながねん",
+   "es": [
+    "durante muchos años (tras largo tiempo)"
+   ],
+   "pos": "n",
+   "note": "Se usa también como adverbio: 長年働いた."
+  },
+  {
+   "id": "v:常連",
+   "jp": "常連",
+   "kana": "じょうれん",
+   "es": [
+    "cliente habitual (de siempre)"
+   ],
+   "pos": "n",
+   "note": "Persona que va seguido a un local. 常連さん es el trato cariñoso."
+  },
+  {
+   "id": "v:連続",
+   "jp": "連続",
+   "kana": "れんぞく",
+   "es": [
+    "seguido (consecutivo)"
+   ],
+   "pos": "vs",
+   "note": "Varias veces seguidas: 三日連続. Se dice 連続する."
+  },
+  {
+   "id": "v:連れる",
+   "jp": "連れる",
+   "kana": "つれる",
+   "es": [
+    "llevar consigo (a una persona o animal)"
+   ],
+   "pos": "v1",
+   "note": "Con personas o animales, no con cosas: 子供を連れて行く. Cosas: 持つ."
+  },
+  {
+   "id": "v:しみじみ",
+   "jp": "しみじみ",
+   "kana": "しみじみ",
+   "es": [
+    "hondamente (con sentimiento)"
+   ],
+   "pos": "adv",
+   "note": "Describe sentir o decir algo con calma y profundidad: しみじみと思う."
+  },
+  {
+   "id": "v:思い出話",
+   "jp": "思い出話",
+   "kana": "おもいでばなし",
+   "es": [
+    "charla de recuerdos"
+   ],
+   "pos": "n",
+   "note": "Rendaku: はなし → ばなし. Conversación sobre cosas pasadas."
+  },
+  {
+   "id": "v:世代",
+   "jp": "世代",
+   "kana": "せだい",
+   "es": [
+    "generación (grupo de edad)"
+   ],
+   "pos": "n",
+   "note": "Grupo de personas de edades próximas: 若い世代, 世代交代. No es 'generación' de cosas."
+  },
+  {
+   "id": "v:店じまい",
+   "jp": "店じまい",
+   "kana": "みせじまい",
+   "es": [
+    "cierre (del día o definitivo)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 店仕舞い. Cerrar un negocio: 店じまいする."
+  },
+  {
+   "id": "v:デイサービス",
+   "jp": "デイサービス",
+   "kana": "デイサービス",
+   "es": [
+    "centro de día (para mayores)"
+   ],
+   "pos": "n",
+   "note": "Servicio diurno para personas mayores, con comida, baño y actividades. En japonés el nombre es el inglés."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:続",
+   "ch": "続",
+   "es": [
+    "continuar",
+    "seguir"
+   ],
+   "on": [
+    "ゾク"
+   ],
+   "kun": [
+    "つづ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "un hilo"
+    },
+    {
+     "p": "売",
+     "es": "vender"
+    }
+   ],
+   "mn": "Un hilo (糸) que se sigue vendiendo, metro tras metro, sin cortarse: lo que continúa. Se lee つづ en 続き y ゾク en 連続.",
+   "words": [
+    "v:続き",
+    "v:連続"
+   ]
+  },
+  {
+   "id": "j:景",
+   "ch": "景",
+   "es": [
+    "paisaje",
+    "coyuntura"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "京",
+     "es": "la capital"
+    }
+   ],
+   "mn": "El sol (日) brillando sobre la capital (京): la vista luminosa de una ciudad, el paisaje; y de ahí la marcha de los negocios, que también puede brillar o apagarse. Se lee ケイ en 景気, 不景気, 風景 y 夜景.",
+   "words": [
+    "v:景気",
+    "v:不景気",
+    "v:風景",
+    "v:夜景"
+   ]
+  },
+  {
+   "id": "j:亡",
+   "ch": "亡",
+   "es": [
+    "fallecer",
+    "perder (por muerte)"
+   ],
+   "on": [],
+   "kun": [
+    "な"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "亡",
+     "es": "una persona tapada por arriba, que ya no se ve"
+    }
+   ],
+   "mn": "Una persona tapada por arriba, escondida: ya no está a la vista. Se lee な en 亡くなる y 亡くす.",
+   "words": [
+    "v:亡くなる",
+    "v:亡くす"
+   ]
+  },
+  {
+   "id": "j:葉",
+   "ch": "葉",
+   "es": [
+    "hoja"
+   ],
+   "on": [],
+   "kun": [
+    "は"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas, plantas"
+    },
+    {
+     "p": "世",
+     "es": "mundo (acá, hojitas finas apiladas)"
+    },
+    {
+     "p": "木",
+     "es": "árbol"
+    }
+   ],
+   "mn": "Encima de un árbol (木), una planta (艹) con hojitas finas apiladas (世): la hoja. Se lee は en 葉 y ば en 落ち葉.",
+   "words": [
+    "v:葉",
+    "v:落ち葉"
+   ]
+  },
+  {
+   "id": "j:経",
+   "ch": "経",
+   "es": [
+    "pasar por",
+    "economía"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "un hilo"
+    },
+    {
+     "p": "圣",
+     "es": "una mano (又) sobre la tierra (土)"
+    }
+   ],
+   "mn": "Un hilo (糸) tendido sobre la tierra, de punta a punta: lo que pasa por un lugar y recorre un camino. Se lee ケイ en 経済 y 経由.",
+   "words": [
+    "v:経済",
+    "v:経由"
+   ]
+  },
+  {
+   "id": "j:済",
+   "ch": "済",
+   "es": [
+    "terminar",
+    "resolverse"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "す"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "斉",
+     "es": "parejo, todo en orden"
+    }
+   ],
+   "mn": "Agua (氵) que se asienta y deja todo parejo (斉): el asunto queda resuelto y se termina. Se lee す en 済む y サイ en 経済 y 返済.",
+   "words": [
+    "v:済む",
+    "v:経済",
+    "v:返済"
+   ]
+  },
+  {
+   "id": "j:皆",
+   "ch": "皆",
+   "es": [
+    "todos"
+   ],
+   "on": [],
+   "kun": [
+    "みな"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "比",
+     "es": "dos personas lado a lado"
+    },
+    {
+     "p": "白",
+     "es": "blanco, claro"
+    }
+   ],
+   "mn": "Dos personas lado a lado (比) y debajo algo claro, a la vista (白): nadie falta, todos están. Se lee みな en 皆 y 皆様.",
+   "words": [
+    "v:皆",
+    "v:皆様"
+   ]
+  },
+  {
+   "id": "j:忘",
+   "ch": "忘",
+   "es": [
+    "olvidar"
+   ],
+   "on": [
+    "ボウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亡",
+     "es": "lo que ya no está"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Lo que ya no está (亡) en el corazón (心): se olvidó. Se lee ボウ en 忘年会.",
+   "words": [
+    "v:忘年会"
+   ],
+   "confuse": [
+    "j:亡"
+   ]
+  },
+  {
+   "id": "j:連",
+   "ch": "連",
+   "es": [
+    "llevar consigo",
+    "encadenar"
+   ],
+   "on": [
+    "レン"
+   ],
+   "kun": [
+    "つ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, andar"
+    },
+    {
+     "p": "車",
+     "es": "carro"
+    }
+   ],
+   "mn": "Carros (車) que avanzan uno tras otro por el camino (辶), encadenados: lo que va junto y lo que se lleva consigo. Se lee レン en 連続 y 常連, y つ en 連れる.",
+   "words": [
+    "v:連続",
+    "v:連れる",
+    "v:常連"
+   ]
+  },
+  {
+   "id": "j:偶",
+   "ch": "偶",
+   "es": [
+    "casualidad",
+    "par"
+   ],
+   "on": [
+    "グウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "una persona"
+    },
+    {
+     "p": "禺",
+     "es": "un campo (田) con trazos que se cruzan"
+    }
+   ],
+   "mn": "Una persona (亻) que se cruza con algo en un mismo campo (禺): coinciden sin haberlo buscado, por casualidad. Se lee グウ en 偶然.",
+   "words": [
+    "v:偶然"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:tabi-ni",
+   "title": "〜たびに — cada vez que…",
+   "pattern": "[verbo dic.; sust の] たびに",
+   "explain": "〜たびに es «cada vez que…»: lo que pasa antes se repite y lo de después también, siempre igual. 八百屋に行くたびに、みかんを一つくれました es «cada vez que iba, me daba una mandarina». Va con el verbo en forma de diccionario o con un sustantivo + の (旅行のたびに). El error típico es usarlo para una sola vez o para algo que no se repite: ahí va とき.",
+   "contrast": "〜とき (u40) marca un momento cualquiera; たびに dice que ese momento se repite y que el resultado se repite con él, y suena más enfático que いつも〜とき. 〜ごとに (u83) cuenta por cada unidad (一時間ごと); たびに mira cada ocasión."
+  },
+  {
+   "id": "g:kawari-ni",
+   "title": "〜かわりに — en vez de; a cambio de",
+   "pattern": "[verbo dic.; sust の] かわりに",
+   "explain": "〜かわりに tiene dos usos. Uno es «en lugar de»: 家にいるかわりに、デイサービスで歌っています. El otro es «a cambio de»: 重い買い物をたのむかわりに、ほかは自分でします. Va después del verbo en forma de diccionario o de un sustantivo + の (ごはんのかわりに). Ya conocías かわり como adverbio (u48): acá es un patrón que conecta dos cosas. El error típico es traducirlo siempre como «en lugar de» y no ver cuándo es un trueque.",
+   "contrast": "〜ないで (u61) también dice «sin hacer X, hago Y» pero solo cambia una acción por otra; かわりに además puede compensar («ya que pido ayuda, hago el resto»). 〜ず(に) dice «sin hacer» sin proponer qué se hace en su lugar."
+  },
+  {
+   "id": "g:zu-ni",
+   "title": "〜ず(に) — sin… (escrito o formal)",
+   "pattern": "[verbo ない sin ない] ず(に) (する → せずに)",
+   "explain": "〜ず(に) es «sin hacer…» y viene de ない: se saca ない y se pone ず (言わない → 言わずに, 食べない → 食べずに). する pasa a せずに. Suena algo más cuidado o escrito que 〜ないで: aparece en carteles, cartas y frases hechas como 〜ずに済む, aunque también se oye en el habla (何も言わずに). Con ないで no hay error; ず(に) solo da un tono más firme. El error típico es decir しずに en vez de せずに.",
+   "contrast": "〜ないで (u61) dice lo mismo en el habla corriente; 〜ず(に) es la versión más escrita o más seria. Con 〜なくて (causa) no se puede usar ず."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u88-01",
+   "jp": "偶然、しょうてんがいのかんばんで、八百屋さんの閉店をしりました。",
+   "es": "Me enteré de casualidad, en el cartel de la calle comercial, del cierre de la verdulería.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "偶然",
+     "r": "ぐうぜん",
+     "v": "v:偶然"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうてんがい",
+     "v": "v:しょうてんがい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かんばん",
+     "v": "v:かんばん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "閉店",
+     "r": "へいてん",
+     "v": "v:閉店"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しりました",
+     "v": "v:しる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-02",
+   "jp": "店主はもう八十一さいで、あとつぎもいないそうです。",
+   "es": "El dueño ya tiene ochenta y un años y, según dicen, no tiene quien siga el negocio.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "店主",
+     "r": "てんしゅ",
+     "v": "v:店主"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "v": "v:八"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "一",
+     "r": "いっ",
+     "v": "v:一"
+    },
+    {
+     "t": "さい",
+     "v": "v:〜さい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あとつぎ",
+     "v": "v:あとつぎ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-03",
+   "jp": "長年、八百屋に行くたびに、店主はみかんを一つくれました。",
+   "es": "Durante muchos años, cada vez que iba a la verdulería, el dueño me daba una mandarina.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "長年",
+     "r": "ながねん",
+     "v": "v:長年"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "たびに",
+     "g": "g:tabi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店主",
+     "r": "てんしゅ",
+     "v": "v:店主"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "みかん",
+     "v": "v:みかん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tabi-ni"
+   ],
+   "build": {
+    "chunks": [
+     "長年",
+     "八百屋に",
+     "行くたびに",
+     "店主は",
+     "みかんを",
+     "一つくれました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-04",
+   "jp": "わたしの世代は、皆、ふゆの白菜を八百屋でえらんで買ったものです。",
+   "es": "Los de mi generación, todos, comprábamos la col china del invierno escogiéndola en la verdulería.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "世代",
+     "r": "せだい",
+     "v": "v:世代"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "皆",
+     "r": "みな",
+     "v": "v:皆"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふゆ",
+     "v": "v:ふゆ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "白菜",
+     "r": "はくさい",
+     "v": "v:白菜"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "えらんで",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "買った",
+     "r": "かった",
+     "v": "v:買う"
+    },
+    {
+     "t": "ものです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-05",
+   "jp": "不景気になるたびに、返済にこまる小さい店が出てきます。",
+   "es": "Cada vez que hay recesión, aparecen negocios chicos con problemas para devolver lo que deben.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "不景気",
+     "r": "ふけいき",
+     "v": "v:不景気"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "たびに",
+     "g": "g:tabi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "返済",
+     "r": "へんさい",
+     "v": "v:返済"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "こまる",
+     "v": "v:こまる"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "きます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tabi-ni"
+   ],
+   "build": {
+    "chunks": [
+     "不景気になるたびに",
+     "返済にこまる",
+     "小さい店が",
+     "出てきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-06",
+   "jp": "景気や経済のことは分かりませんが、小さい店が閉店するたびに、まちの風景がかわります。",
+   "es": "No entiendo de coyuntura ni de economía, pero cada vez que cierra un negocio chico, cambia el paisaje del pueblo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "景気",
+     "r": "けいき",
+     "v": "v:景気"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "経済",
+     "r": "けいざい",
+     "v": "v:経済"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "閉店",
+     "r": "へいてん",
+     "v": "v:閉店"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "たびに",
+     "g": "g:tabi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "風景",
+     "r": "ふうけい",
+     "v": "v:風景"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かわります",
+     "v": "v:かわる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tabi-ni"
+   ]
+  },
+  {
+   "id": "s:u88-07",
+   "jp": "おっとが亡くなったとき、八百屋さんは何も言わずに、みかんを一つくれました。",
+   "es": "Cuando murió mi esposo, el verdulero me dio una mandarina sin decir nada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おっと",
+     "v": "v:おっと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "亡くなった",
+     "r": "なくなった",
+     "v": "v:亡くなる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言わ",
+     "r": "いわ",
+     "v": "v:言う"
+    },
+    {
+     "t": "ずに",
+     "g": "g:zu-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みかん",
+     "v": "v:みかん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:zu-ni"
+   ],
+   "build": {
+    "chunks": [
+     "おっとが亡くなったとき",
+     "八百屋さんは",
+     "何も言わずに",
+     "みかんを",
+     "一つくれました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-08",
+   "jp": "おっとを亡くしてからは、八百屋さんで思い出話をするのがいちばんの楽しみでしたから、おしいんです。",
+   "es": "Desde que perdí a mi esposo, charlar de recuerdos en la verdulería era lo que más esperaba, y por eso me da lástima.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おっと",
+     "v": "v:おっと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "亡くして",
+     "r": "なくして",
+     "v": "v:亡くす"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "思い出話",
+     "r": "おもいでばなし",
+     "v": "v:思い出話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "楽しみ",
+     "r": "たのしみ",
+     "v": "v:楽しみ"
+    },
+    {
+     "t": "でしたから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おしい",
+     "v": "v:おしい"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-09",
+   "jp": "おれいのかわりに、落ち葉とこのタオルをわたしたいんです。",
+   "es": "En lugar de un gracias, quiero darle estas hojas secas y esta toalla.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おれい",
+     "v": "v:おれい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かわりに",
+     "g": "g:kawari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "落ち葉",
+     "r": "おちば",
+     "v": "v:落ち葉"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "タオル",
+     "v": "v:タオル"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わたしたい",
+     "v": "v:わたす"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kawari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "おれいのかわりに",
+     "落ち葉と",
+     "このタオルを",
+     "わたしたいんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-10",
+   "jp": "あの人は、常連のわたしにも言わずに、店じまいするつもりなんです。",
+   "es": "Ese hombre piensa cerrar el negocio sin decírselo ni a mí, que soy clienta de toda la vida.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "常連",
+     "r": "じょうれん",
+     "v": "v:常連"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言わ",
+     "r": "いわ",
+     "v": "v:言う"
+    },
+    {
+     "t": "ずに",
+     "g": "g:zu-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店じまい",
+     "r": "みせじまい",
+     "v": "v:店じまい"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "なんです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:zu-ni"
+   ]
+  },
+  {
+   "id": "s:u88-11",
+   "jp": "あいさつもせずに店じまいするのは、八百屋さんらしいですね。",
+   "es": "Cerrar sin siquiera saludar es muy propio del verdulero.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "せ",
+     "v": "v:する"
+    },
+    {
+     "t": "ずに",
+     "g": "g:zu-ni"
+    },
+    {
+     "t": "店じまい",
+     "r": "みせじまい",
+     "v": "v:店じまい"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "らしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:zu-ni"
+   ]
+  },
+  {
+   "id": "s:u88-12",
+   "jp": "葉のいろがかわるたびに、もうふゆだと、しみじみおもいます。",
+   "es": "Cada vez que cambia el color de las hojas, pienso con hondura que ya es invierno.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "葉",
+     "r": "は",
+     "v": "v:葉"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いろ",
+     "v": "v:いろ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かわる",
+     "v": "v:かわる"
+    },
+    {
+     "t": "たびに",
+     "g": "g:tabi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "ふゆ",
+     "v": "v:ふゆ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しみじみ",
+     "v": "v:しみじみ"
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tabi-ni"
+   ]
+  },
+  {
+   "id": "s:u88-13",
+   "jp": "先週から、木曜日はうちにいるかわりに、デイサービスでカラオケをうたっています。",
+   "es": "Desde la semana pasada, los jueves, en lugar de quedarme en casa, canto karaoke en el centro de día.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "v": "v:先週"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "かわりに",
+     "g": "g:kawari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "デイサービス",
+     "v": "v:デイサービス"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "カラオケ",
+     "v": "v:カラオケ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "うたって",
+     "v": "v:うたう"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kawari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "先週から",
+     "木曜日は",
+     "うちにいるかわりに",
+     "デイサービスで",
+     "カラオケを",
+     "うたっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-14",
+   "jp": "ともだちに会いに、駅を経由するバスで、雨でも休まずに通うつもりです。",
+   "es": "Voy a ver a una amiga, en un colectivo que pasa por la estación, y pienso ir sin faltar ni cuando llueva.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会い",
+     "r": "あい",
+     "v": "v:会う"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "経由する",
+     "r": "けいゆする",
+     "v": "v:経由"
+    },
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "休ま",
+     "r": "やすま",
+     "v": "v:休む"
+    },
+    {
+     "t": "ずに",
+     "g": "g:zu-ni"
+    },
+    {
+     "t": "通う",
+     "r": "かよう",
+     "v": "v:通う"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:zu-ni"
+   ]
+  },
+  {
+   "id": "s:u88-15",
+   "jp": "月曜日は、おふろとおもい買い物はヘルパーさんにたのむかわりに、ほかは自分でします。",
+   "es": "Los lunes, el baño y las compras pesadas se las pido a la ayudante; a cambio, lo demás lo hago yo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "v": "v:月曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おふろ",
+     "v": "v:おふろ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "v": "v:買い物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ヘルパー",
+     "v": "v:ヘルパー"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "たのむ",
+     "v": "v:たのむ"
+    },
+    {
+     "t": "かわりに",
+     "g": "g:kawari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kawari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "月曜日は",
+     "おふろとおもい買い物は",
+     "ヘルパーさんに",
+     "たのむかわりに",
+     "ほかは",
+     "自分でします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-16",
+   "jp": "今夜は、ばんごはんのかわりに、おにぎり二つで済みます。",
+   "es": "Esta noche, en lugar de una cena, me alcanza con dos onigiri.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ばんごはん",
+     "v": "v:ばんごはん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かわりに",
+     "g": "g:kawari-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "二つ",
+     "r": "ふたつ",
+     "v": "v:二つ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "済みます",
+     "r": "すみます",
+     "v": "v:済む"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kawari-ni"
+   ],
+   "build": {
+    "chunks": [
+     "今夜は",
+     "ばんごはんのかわりに",
+     "おにぎり二つで",
+     "済みます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-17",
+   "jp": "八百屋さんは、まちの皆様におれいを言いたいはずなんです。",
+   "es": "El verdulero seguramente quiere darles las gracias a todos en el barrio.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "皆様",
+     "r": "みなさま",
+     "v": "v:皆様"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おれい",
+     "v": "v:おれい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言い",
+     "r": "いい",
+     "v": "v:言う"
+    },
+    {
+     "t": "たい"
+    },
+    {
+     "t": "はず"
+    },
+    {
+     "t": "なんです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-18",
+   "jp": "ともだちの忘年会で、みんなの前でうたうので、今、れんしゅうしているところです。",
+   "es": "En la cena de fin de año de mis amigas voy a cantar delante de todos, así que ahora estoy practicando.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "忘年会",
+     "r": "ぼうねんかい",
+     "v": "v:忘年会"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "うたう",
+     "v": "v:うたう"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れんしゅうして",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ところです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-19",
+   "jp": "かんばんを見てから、三日連続で八百屋の前まで行きましたが、まだ何も言えません。",
+   "es": "Desde que vi el cartel fui a la verdulería tres días seguidos, pero todavía no puedo decir nada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "かんばん",
+     "v": "v:かんばん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "三日",
+     "r": "みっか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "連続",
+     "r": "れんぞく",
+     "v": "v:連続"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "v": "v:行く"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言えません",
+     "r": "いえません",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-20",
+   "jp": "一人では行けないので、二十八日の閉店の時間に、連れて行ってもらえませんか。",
+   "es": "Como no puedo ir sola, ¿podría llevarme el 28, a la hora del cierre?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "行けない",
+     "r": "いけない",
+     "v": "v:行く"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "v": "v:八"
+    },
+    {
+     "t": "日",
+     "r": "にち",
+     "v": "v:〜日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "閉店",
+     "r": "へいてん",
+     "v": "v:閉店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "連れて",
+     "r": "つれて",
+     "v": "v:連れる"
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "もらえません"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "一人では",
+     "行けないので",
+     "二十八日の",
+     "閉店の時間に",
+     "連れて行って",
+     "もらえませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u88-21",
+   "jp": "八百屋さんの電気がきえると、この道の夜景もかわりますね。",
+   "es": "Cuando se apague la luz de la verdulería, también va a cambiar la vista nocturna de esta calle.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "八百屋",
+     "r": "やおや",
+     "v": "v:八百屋"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電気",
+     "r": "でんき",
+     "v": "v:電気"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きえる",
+     "v": "v:きえる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "夜景",
+     "r": "やけい",
+     "v": "v:夜景"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かわります",
+     "v": "v:かわる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u88-22",
+   "jp": "二十八日は、わたしもいっしょに行きますから、お話の続きは、そのとき聞かせてください。",
+   "es": "El 28 voy con usted; la continuación de su historia me la cuenta entonces.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "v": "v:八"
+    },
+    {
+     "t": "日",
+     "r": "にち",
+     "v": "v:〜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "v": "v:行く"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お話",
+     "r": "おはなし",
+     "v": "v:話"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "続き",
+     "r": "つづき",
+     "v": "v:続き"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "聞かせて",
+     "r": "きかせて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Cierra la verdulería",
+  "lines": [
+   {
+    "narr": "Diciembre, primera helada. La noticia de la semana no está en la tele sino en el cartel de la calle comercial. Satō-san trae un ramito de hojas de otoño secas y una toalla bordada envuelto en papel."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-01"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u88-11"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-09"
+   },
+   {
+    "narr": "Cambia de tema, con un poco de orgullo."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-13"
+   },
+   {
+    "narr": "Jura que va solo para ver a una amiga del centro."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-14"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-15"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u88-20"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u88-22"
+   },
+   {
+    "narr": "Satō-san acomoda el paquete sobre el mostrador, con las hojas encima, como para que no se arrugue hasta el 28."
+   }
+  ],
+  "recap": "La última vez, Satō-san aceptó la evaluación de la municipalidad, pero solo si Mio estaba a su lado cuando le hicieran las preguntas. Mio, que conoce esos trámites por su mamá, la acompañó, y desde entonces Satō-san la saluda como a una nieta.",
+  "hook": "Satō-san te pide que la acompañes el 28 a la verdulería a la hora de cerrar, porque sola no se anima. ¿Qué se le dice a alguien que cierra la persiana por última vez?",
+  "questions": [
+   {
+    "q": "¿Dónde se enteró Satō-san de que la verdulería cierra?",
+    "options": [
+     "En el cartel de la calle comercial",
+     "En la tele del local",
+     "Se lo contó el verdulero"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué quiere hacer Satō-san con las hojas secas y la toalla?",
+    "options": [
+     "Dárselas al verdulero como agradecimiento",
+     "Venderlas en la calle comercial",
+     "Usarlas para decorar el local"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hace Satō-san los jueves, desde la semana pasada?",
+    "options": [
+     "Canta karaoke en el centro de día",
+     "Va a la verdulería",
+     "Hace las compras pesadas con la ayudante"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

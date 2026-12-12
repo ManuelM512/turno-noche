@@ -1,0 +1,2455 @@
+{
+ "id": "u97",
+ "n": 97,
+ "level": "N3",
+ "title": "Un martes",
+ "theme": "Soltar a una hija: 〜としても, 〜はもちろん, 〜ところへ",
+ "character": "c:tanaka",
+ "intro": "Marzo, un martes. Tanaka-san llega a las once y media de traje y sin corbata, con dos entradas de recital usadas en la mano y una postal ya escrita.",
+ "vocab": [
+  {
+   "id": "v:曲",
+   "jp": "曲",
+   "kana": "きょく",
+   "es": [
+    "canción (pieza musical)"
+   ],
+   "pos": "n",
+   "note": "Una pieza concreta; también contador de piezas. Otra lectura: まがる (doblar)."
+  },
+  {
+   "id": "v:名曲",
+   "jp": "名曲",
+   "kana": "めいきょく",
+   "es": [
+    "obra maestra musical (clásico)"
+   ],
+   "pos": "n",
+   "note": "Canción que perdura y todos reconocen."
+  },
+  {
+   "id": "v:作曲",
+   "jp": "作曲",
+   "kana": "さっきょく",
+   "es": [
+    "componer (música)"
+   ],
+   "pos": "vs",
+   "note": "Compone el músico; la letra es 作詞."
+  },
+  {
+   "id": "v:婚約",
+   "jp": "婚約",
+   "kana": "こんやく",
+   "es": [
+    "compromiso matrimonial"
+   ],
+   "pos": "vs",
+   "note": "Anuncio de que se van a casar: 婚約する, 婚約者."
+  },
+  {
+   "id": "v:新婚",
+   "jp": "新婚",
+   "kana": "しんこん",
+   "es": [
+    "recién casados"
+   ],
+   "pos": "n",
+   "note": "Los primeros meses de matrimonio: 新婚旅行."
+  },
+  {
+   "id": "v:さいこん",
+   "jp": "さいこん",
+   "kana": "さいこん",
+   "es": [
+    "segundo matrimonio (volver a casarse)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 再婚; en kana por el kanji 再."
+  },
+  {
+   "id": "v:彼ら",
+   "jp": "彼ら",
+   "kana": "かれら",
+   "es": [
+    "ellos"
+   ],
+   "pos": "pn",
+   "note": "Plural de 彼; 'ellas' es 彼女たち."
+  },
+  {
+   "id": "v:横顔",
+   "jp": "横顔",
+   "kana": "よこがお",
+   "es": [
+    "perfil (rostro de costado)"
+   ],
+   "pos": "n",
+   "note": "También 'lado poco conocido' de alguien."
+  },
+  {
+   "id": "v:横断歩道",
+   "jp": "横断歩道",
+   "kana": "おうだんほどう",
+   "es": [
+    "paso peatonal (cebra)"
+   ],
+   "pos": "n",
+   "note": "Cruce marcado con rayas; 横断 = cruzar."
+  },
+  {
+   "id": "v:横切る",
+   "jp": "横切る",
+   "kana": "よこぎる",
+   "es": [
+    "cruzar (atravesar de lado a lado)"
+   ],
+   "pos": "v5",
+   "note": "Pasar de un lado a otro: 道を横切る. Acá る es godan."
+  },
+  {
+   "id": "v:見慣れる",
+   "jp": "見慣れる",
+   "kana": "みなれる",
+   "es": [
+    "acostumbrarse a ver"
+   ],
+   "pos": "v1",
+   "note": "Casi siempre en 見慣れた〜 (el paisaje que ya conocés de vista)."
+  },
+  {
+   "id": "v:偉そう",
+   "jp": "偉そう",
+   "kana": "えらそう",
+   "es": [
+    "con aires de superioridad"
+   ],
+   "pos": "adj-na",
+   "note": "Parece creerse más que otros: 偉そうに言う. Viene de 偉い (+そう)."
+  },
+  {
+   "id": "v:小箱",
+   "jp": "小箱",
+   "kana": "こばこ",
+   "es": [
+    "cajita"
+   ],
+   "pos": "n",
+   "note": "Caja chica; 'cajita de recuerdos'."
+  },
+  {
+   "id": "v:言い争う",
+   "jp": "言い争う",
+   "kana": "いいあらそう",
+   "es": [
+    "discutir (con enojo)"
+   ],
+   "pos": "v5",
+   "note": "Pelea de palabras: 夫婦が言い争う."
+  },
+  {
+   "id": "v:争い",
+   "jp": "争い",
+   "kana": "あらそい",
+   "es": [
+    "disputa"
+   ],
+   "pos": "n",
+   "note": "Lucha o conflicto, menos grande que una guerra."
+  },
+  {
+   "id": "v:戦争",
+   "jp": "戦争",
+   "kana": "せんそう",
+   "es": [
+    "guerra"
+   ],
+   "pos": "vs",
+   "note": "Entre países; 戦争する."
+  },
+  {
+   "id": "v:頂点",
+   "jp": "頂点",
+   "kana": "ちょうてん",
+   "es": [
+    "cima (el punto más alto)"
+   ],
+   "pos": "n",
+   "note": "En sentido figurado: 人気の頂点."
+  },
+  {
+   "id": "v:頂上",
+   "jp": "頂上",
+   "kana": "ちょうじょう",
+   "es": [
+    "cumbre (de una montaña)"
+   ],
+   "pos": "n",
+   "note": "Montaña o escalera: 山の頂上. Se usa menos en sentido figurado."
+  },
+  {
+   "id": "v:髪",
+   "jp": "髪",
+   "kana": "かみ",
+   "es": [
+    "pelo (cabello de la cabeza)"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 紙 (papel, u36). 髪を切る."
+  },
+  {
+   "id": "v:前髪",
+   "jp": "前髪",
+   "kana": "まえがみ",
+   "es": [
+    "flequillo"
+   ],
+   "pos": "n",
+   "note": "El pelo que cae sobre la frente."
+  },
+  {
+   "id": "v:白髪",
+   "jp": "白髪",
+   "kana": "しらが",
+   "es": [
+    "canas"
+   ],
+   "pos": "n",
+   "note": "Lectura especial: しらが (はくはつ es de la lengua escrita). 白髪がふえる."
+  },
+  {
+   "id": "v:公演",
+   "jp": "公演",
+   "kana": "こうえん",
+   "es": [
+    "función (espectáculo en vivo)"
+   ],
+   "pos": "vs",
+   "note": "Obra, concierto o baile ante público; suena igual que 公園 (parque, u09)."
+  },
+  {
+   "id": "v:ライブ",
+   "jp": "ライブ",
+   "kana": "ライブ",
+   "es": [
+    "concierto en vivo"
+   ],
+   "pos": "n",
+   "note": "Recital con banda; también 'transmisión en vivo'."
+  },
+  {
+   "id": "v:ファン",
+   "jp": "ファン",
+   "kana": "ファン",
+   "es": [
+    "fan (admirador)"
+   ],
+   "pos": "n",
+   "note": "Seguidor de un artista o de un equipo: 〜のファン."
+  },
+  {
+   "id": "v:心から",
+   "jp": "心から",
+   "kana": "こころから",
+   "es": [
+    "de corazón"
+   ],
+   "pos": "adv",
+   "note": "Con sinceridad: 心から感謝します."
+  },
+  {
+   "id": "v:親ばなれ",
+   "jp": "親ばなれ",
+   "kana": "おやばなれ",
+   "es": [
+    "independizarse de los padres"
+   ],
+   "pos": "vs",
+   "note": "Escrito 親離れ; la hija se vuelve independiente. Par: 子ばなれ (los padres sueltan al hijo)."
+  },
+  {
+   "id": "v:大人げない",
+   "jp": "大人げない",
+   "kana": "おとなげない",
+   "es": [
+    "infantil (no digno de un adulto)"
+   ],
+   "pos": "adj-i",
+   "note": "Se dice de adultos que actúan como chicos: 大人げない態度."
+  },
+  {
+   "id": "v:引き止める",
+   "jp": "引き止める",
+   "kana": "ひきとめる",
+   "es": [
+    "retener (convencer de que no se vaya)"
+   ],
+   "pos": "v1",
+   "note": "Evitar que alguien se vaya: 彼を引き止める."
+  },
+  {
+   "id": "v:割り切る",
+   "jp": "割り切る",
+   "kana": "わりきる",
+   "es": [
+    "tomarlo con realismo (sin darle más vueltas)"
+   ],
+   "pos": "v5",
+   "note": "Dejar de dudar y aceptar: 仕事と割り切る. る es godan."
+  },
+  {
+   "id": "v:くよくよ",
+   "jp": "くよくよ",
+   "kana": "くよくよ",
+   "es": [
+    "darle vueltas (preocuparse sin parar)"
+   ],
+   "pos": "adv",
+   "note": "Se usa con する: くよくよしない. Rumiar algo que ya pasó."
+  },
+  {
+   "id": "v:当時",
+   "jp": "当時",
+   "kana": "とうじ",
+   "es": [
+    "en aquel entonces"
+   ],
+   "pos": "n",
+   "note": "Referido a una época pasada: 当時の私."
+  },
+  {
+   "id": "v:あらためて",
+   "jp": "あらためて",
+   "kana": "あらためて",
+   "es": [
+    "una vez más (retomándolo en serio)"
+   ],
+   "pos": "adv",
+   "note": "Escrito 改めて; volver a hacerlo o sentirlo con más consciencia: 改めてお礼を言う."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:曲",
+   "ch": "曲",
+   "es": [
+    "pieza musical",
+    "curva"
+   ],
+   "on": [
+    "キョク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "曲",
+     "es": "una tira que se dobla en curvas, como una melodía que sube y baja"
+    }
+   ],
+   "mn": "Una tira que se dobla curva tras curva, igual que una melodía que sube y baja: una pieza de música. Se lee キョク en 曲, 名曲 y 作曲.",
+   "words": [
+    "v:曲",
+    "v:名曲",
+    "v:作曲"
+   ]
+  },
+  {
+   "id": "j:婚",
+   "ch": "婚",
+   "es": [
+    "casamiento"
+   ],
+   "on": [
+    "コン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "女",
+     "es": "una mujer"
+    },
+    {
+     "p": "昏",
+     "es": "el atardecer (氏 sobre el sol 日)"
+    }
+   ],
+   "mn": "Una mujer (女) y el atardecer (昏): según la tradición china, las bodas se hacían al caer la tarde. Se lee コン en 婚約 y 新婚.",
+   "words": [
+    "v:婚約",
+    "v:新婚"
+   ]
+  },
+  {
+   "id": "j:彼",
+   "ch": "彼",
+   "es": [
+    "él",
+    "aquel"
+   ],
+   "on": [],
+   "kun": [
+    "かれ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "un paso en el camino"
+    },
+    {
+     "p": "皮",
+     "es": "la piel"
+    }
+   ],
+   "mn": "Alguien que va por el camino (彳) y al que solo ves por fuera, la piel (皮): una tercera persona, «él». Se lee かれ en 彼ら.",
+   "words": [
+    "v:彼ら"
+   ],
+   "confuse": [
+    "j:疲"
+   ]
+  },
+  {
+   "id": "j:横",
+   "ch": "横",
+   "es": [
+    "lado",
+    "de costado"
+   ],
+   "on": [
+    "オウ"
+   ],
+   "kun": [
+    "よこ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "黄",
+     "es": "amarillo (también se lee オウ)"
+    }
+   ],
+   "mn": "Un tronco (木) tirado de costado sobre algo amarillo (黄): lo que está atravesado, de lado. Se lee オウ en 横断歩道 y よこ en 横顔 y 横切る.",
+   "words": [
+    "v:横顔",
+    "v:横断歩道",
+    "v:横切る"
+   ]
+  },
+  {
+   "id": "j:慣",
+   "ch": "慣",
+   "es": [
+    "acostumbrarse"
+   ],
+   "on": [],
+   "kun": [
+    "な"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "忄",
+     "es": "corazón (a la izquierda)"
+    },
+    {
+     "p": "貫",
+     "es": "atravesar: un hilo que pasa por las conchas"
+    }
+   ],
+   "mn": "El corazón (忄) por el que pasó el hilo (貫) tantas veces que ya se acostumbró. Se lee な en 見慣れる.",
+   "words": [
+    "v:見慣れる"
+   ]
+  },
+  {
+   "id": "j:偉",
+   "ch": "偉",
+   "es": [
+    "grande",
+    "admirable"
+   ],
+   "on": [],
+   "kun": [
+    "えら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "韋",
+     "es": "dos pies que van en sentidos opuestos alrededor de un recinto"
+    }
+   ],
+   "mn": "Una persona (亻) que da la vuelta alrededor de un recinto (韋) como quien lo cuida: alguien grande, importante. Se lee えら en 偉そう.",
+   "words": [
+    "v:偉そう"
+   ],
+   "confuse": [
+    "j:違"
+   ]
+  },
+  {
+   "id": "j:箱",
+   "ch": "箱",
+   "es": [
+    "caja"
+   ],
+   "on": [],
+   "kun": [
+    "はこ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "竹",
+     "es": "bambú (arriba se escribe achatado)"
+    },
+    {
+     "p": "相",
+     "es": "un árbol (木) y un ojo (目): mirar"
+    }
+   ],
+   "mn": "Una caja hecha de tiras de bambú (竹) que se abre para mirar (相: árbol y ojo) qué hay adentro. Se lee はこ en 小箱 (こばこ).",
+   "words": [
+    "v:小箱"
+   ]
+  },
+  {
+   "id": "j:争",
+   "ch": "争",
+   "es": [
+    "disputar",
+    "pelear"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [
+    "あらそ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "争",
+     "es": "dos manos que tiran de un mismo palo, cada una para su lado"
+    }
+   ],
+   "mn": "Dos manos que tiran de un mismo palo, cada una para su lado: una disputa. Se lee あらそ en 争い y ソウ en 戦争.",
+   "words": [
+    "v:争い",
+    "v:言い争う",
+    "v:戦争"
+   ]
+  },
+  {
+   "id": "j:頂",
+   "ch": "頂",
+   "es": [
+    "cima",
+    "coronilla"
+   ],
+   "on": [
+    "チョウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "丁",
+     "es": "un clavo"
+    },
+    {
+     "p": "頁",
+     "es": "una cabeza sobre su cuerpo"
+    }
+   ],
+   "mn": "Un clavo (丁) clavado derecho al lado de una cabeza (頁): lo que queda más arriba de todo, la coronilla, la cima. Se lee チョウ en 頂点 y 頂上.",
+   "words": [
+    "v:頂点",
+    "v:頂上"
+   ]
+  },
+  {
+   "id": "j:髪",
+   "ch": "髪",
+   "es": [
+    "pelo"
+   ],
+   "on": [],
+   "kun": [
+    "かみ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "髟",
+     "es": "pelo largo que cae (como 長 con pinceladas)"
+    },
+    {
+     "p": "友",
+     "es": "amigo"
+    }
+   ],
+   "mn": "Arriba el pelo largo que cae (髟) y abajo un amigo (友): el pelo que acompaña a la cabeza. Se lee かみ en 髪 y 前髪; 白髪 tiene una lectura especial: しらが.",
+   "words": [
+    "v:髪",
+    "v:前髪",
+    "v:白髪"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:to-shite-mo",
+   "title": "〜としても — aun suponiendo que…",
+   "pattern": "[forma simple] と しても",
+   "explain": "〜としても es «aun suponiendo que…»: ponés una situación, a veces solo imaginada, y decís que igual el resultado no cambia (反対したとしても、何もかわりません). Va detrás de la forma simple del verbo o adjetivo, y con sustantivo y adjetivo な lleva だ (子どもだとしても). El error típico es usarlo para algo que ya es un hecho: ahí va のに o けど; としても trata lo dicho como una hipótesis que concedés.",
+   "contrast": "〜ても (u60) sirve para todo, lo real y lo supuesto (雨でも行く); としても pone la suposición a distancia y suena a argumento. たとえ〜ても (u72) refuerza lo mismo con «supongamos» (y también se dice たとえ〜としても). 〜としたら (u69) plantea un supuesto y sigue una consecuencia normal; con としても sigue un «aun así», un resultado contrario o que no cambia."
+  },
+  {
+   "id": "g:wa-mochiron",
+   "title": "〜はもちろん — … ni hablar, y también…",
+   "pattern": "[A] は もちろん、[B] も",
+   "explain": "〜はもちろん、…も dice «A, ni hablar; y también B»: A es lo que cualquiera da por hecho, y B suma algo más (ミカはもちろん、わたしも). Sirve también en negativo: 反対はもちろん、いやなかおもしません. El error típico es olvidar el も de B, o poner en A lo que no es obvio.",
+   "contrast": "〜だけでなく (u67) dice «no solo A, sino también B» como un dato; はもちろん le agrega que A ni se discute y tiene un aire más firme y formal. Con だけでなく podés discutir el A; con はもちろん, no."
+  },
+  {
+   "id": "g:tokoro-e",
+   "title": "〜ところへ／〜ところに／〜ところを — justo cuando (llega alguien o algo)",
+   "pattern": "[verbo dic.／ている／た] ところへ",
+   "explain": "〜ところへ／ところに／ところを es «justo cuando…»: algo está pasando (o por empezar) y en ese momento entra otra cosa desde afuera. へ y に van con lo que llega (出ようとしているところへ、電話が来た); を, con lo que alguien ve o descubre (なきそうになっているところを見られた). Se pega a る, ている o た. El error típico es olvidar el hecho que irrumpe: sin él, el ところ solo dice «estoy en eso».",
+   "contrast": "〜ところだ (u61) describe solo en qué punto está tu acción (a punto de, en medio de, recién). ところへ agrega otra cosa que interrumpe. Distinto de 〜ところだった (u89, casi pasó) y de 〜たところ (u79, hice algo y resultó que…)."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u97-01",
+   "jp": "ちょうどたなかさんのことを思い出していたところへ、いらっしゃいましたね。",
+   "es": "Justo me estaba acordando de usted, Tanaka-san, y llegó.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "たなかさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出していた",
+     "r": "おもいだしていた",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-e"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いらっしゃいました",
+     "v": "v:いらっしゃる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-e"
+   ]
+  },
+  {
+   "id": "s:u97-02",
+   "jp": "今日の公演は、ミカが大人のチケットを二まい買って、わたしをさそってくれたんです。",
+   "es": "Para la función de hoy, Mika compró dos entradas de adulto y me invitó.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "公演",
+     "r": "こうえん",
+     "v": "v:公演"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大人",
+     "r": "おとな",
+     "v": "v:大人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "チケット",
+     "v": "v:チケット"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "まい",
+     "v": "v:〜まい"
+    },
+    {
+     "t": "買って",
+     "r": "かって",
+     "v": "v:買う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "さそって",
+     "v": "v:さそう"
+    },
+    {
+     "t": "くれた"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-03",
+   "jp": "彼らは十年前に作曲した名曲で、人気の頂点に立ちました。",
+   "es": "Llegaron a la cima de su popularidad con un clásico que compusieron hace diez años.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "彼ら",
+     "r": "かれら",
+     "v": "v:彼ら"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "作曲した",
+     "r": "さっきょくした",
+     "v": "v:作曲"
+    },
+    {
+     "t": "名曲",
+     "r": "めいきょく",
+     "v": "v:名曲"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人気",
+     "r": "にんき",
+     "v": "v:人気"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "頂点",
+     "r": "ちょうてん",
+     "v": "v:頂点"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "立ちました",
+     "r": "たちました",
+     "v": "v:立つ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-04",
+   "jp": "ライブは、ファンの人はもちろん、わたしのような親も多かったですよ。",
+   "es": "En el recital había muchos fans, por supuesto, y también muchos padres como yo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ライブ",
+     "v": "v:ライブ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ファン",
+     "v": "v:ファン"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "はもちろん",
+     "g": "g:wa-mochiron"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ような"
+    },
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "多かった",
+     "r": "おおかった",
+     "v": "v:多い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-mochiron"
+   ],
+   "build": {
+    "chunks": [
+     "ライブは",
+     "ファンの人はもちろん",
+     "わたしのような親も",
+     "多かったですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-05",
+   "jp": "見慣れた横顔のはずなのに、髪を切って前髪もみじかくしたミカは、しらない人のようでした。",
+   "es": "Era un perfil que conocía de memoria y, sin embargo, Mika, con el pelo cortado y el flequillo corto, parecía otra persona.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "見慣れた",
+     "r": "みなれた",
+     "v": "v:見慣れる"
+    },
+    {
+     "t": "横顔",
+     "r": "よこがお",
+     "v": "v:横顔"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "はず"
+    },
+    {
+     "t": "なのに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "髪",
+     "r": "かみ",
+     "v": "v:髪"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "切って",
+     "r": "きって",
+     "v": "v:切る"
+    },
+    {
+     "t": "前髪",
+     "r": "まえがみ",
+     "v": "v:前髪"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "みじかく",
+     "v": "v:みじかい"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しらない",
+     "v": "v:しる"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ようでした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-06",
+   "jp": "あらためて、わたしは白髪がふえて、ミカは大人になったとおもいました。",
+   "es": "Lo pensé de nuevo, ahora en serio: a mí me aumentaron las canas y Mika se hizo adulta.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "あらためて",
+     "v": "v:あらためて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "白髪",
+     "r": "しらが",
+     "v": "v:白髪"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふえて",
+     "v": "v:ふえる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大人",
+     "r": "おとな",
+     "v": "v:大人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいました",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-07",
+   "jp": "なきそうになっているところを、ミカに見られてしまいました。",
+   "es": "Mika me vio justo cuando estaba por llorar.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "なき",
+     "v": "v:なく"
+    },
+    {
+     "t": "そうに"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-e"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "見られて",
+     "r": "みられて",
+     "v": "v:見る"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-e"
+   ],
+   "build": {
+    "chunks": [
+     "なきそうになっているところを",
+     "ミカに",
+     "見られてしまいました"
+    ],
+    "alts": [
+     [
+      "ミカに",
+      "なきそうになっているところを",
+      "見られてしまいました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u97-08",
+   "jp": "ミカはもちろん、わたしも、この一週間で、彼らの曲をぜんぶおぼえました。",
+   "es": "Mika, por supuesto, y yo también: en esta semana me aprendí todas sus canciones.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "はもちろん",
+     "g": "g:wa-mochiron"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一週間",
+     "r": "いっしゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "彼ら",
+     "r": "かれら",
+     "v": "v:彼ら"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "曲",
+     "r": "きょく",
+     "v": "v:曲"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "おぼえました",
+     "v": "v:おぼえる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-mochiron"
+   ],
+   "build": {
+    "chunks": [
+     "ミカはもちろん",
+     "わたしも",
+     "この一週間で",
+     "彼らの曲を",
+     "ぜんぶおぼえました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-09",
+   "jp": "さいごの曲をミカとうたいおわったとき、山の頂上に着いたようなきもちでした。",
+   "es": "Cuando terminé de cantar la última canción con Mika, me sentí como si hubiera llegado a la cumbre de una montaña.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "さいご",
+     "v": "v:さいご"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "曲",
+     "r": "きょく",
+     "v": "v:曲"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "うたい",
+     "v": "v:うたう"
+    },
+    {
+     "t": "おわった",
+     "v": "v:おわる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "v": "v:山"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "頂上",
+     "r": "ちょうじょう",
+     "v": "v:頂上"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "着いた",
+     "r": "ついた",
+     "v": "v:着く"
+    },
+    {
+     "t": "ような"
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-10",
+   "jp": "ミカのお母さんは、先月婚約して、五月にさいこんして、六月に新婚りょこうに行くそうです。",
+   "es": "La mamá de Mika se comprometió el mes pasado, se vuelve a casar en mayo y, según me dijeron, en junio hace el viaje de luna de miel.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先月",
+     "r": "せんげつ",
+     "v": "v:先月"
+    },
+    {
+     "t": "婚約して",
+     "r": "こんやくして",
+     "v": "v:婚約"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "さいこんして",
+     "v": "v:さいこん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "新婚",
+     "r": "しんこん",
+     "v": "v:新婚"
+    },
+    {
+     "t": "りょこう",
+     "v": "v:りょこう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-11",
+   "jp": "このはがきに、心から「おめでとうございます」と書きました。",
+   "es": "En esta postal escribí «felicitaciones», de corazón.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心から",
+     "r": "こころから",
+     "v": "v:心から"
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "おめでとうございます",
+     "v": "v:おめでとうございます"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "書きました",
+     "r": "かきました",
+     "v": "v:書く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-12",
+   "jp": "反対したとしても、何もかわりませんし、わたしが偉そうに言えることでもありません。",
+   "es": "Aunque me opusiera, no cambiaría nada, y tampoco soy quién para hablar con aires de superioridad.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "反対した",
+     "r": "はんたいした",
+     "v": "v:反対"
+    },
+    {
+     "t": "としても",
+     "g": "g:to-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かわりません",
+     "v": "v:かわる"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "偉そうに",
+     "r": "えらそうに",
+     "v": "v:偉そう"
+    },
+    {
+     "t": "言える",
+     "r": "いえる",
+     "v": "v:言う"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite-mo"
+   ],
+   "build": {
+    "chunks": [
+     "反対したとしても",
+     "何もかわりませんし",
+     "わたしが偉そうに言えることでもありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-13",
+   "jp": "反対はもちろん、いやなかおもしません。",
+   "es": "Oponerme, ni hablar, y mala cara tampoco voy a poner.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "反対",
+     "r": "はんたい",
+     "v": "v:反対"
+    },
+    {
+     "t": "はもちろん",
+     "g": "g:wa-mochiron"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いやな",
+     "v": "v:いや"
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "しません",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-mochiron"
+   ],
+   "build": {
+    "chunks": [
+     "反対はもちろん",
+     "いやなかおも",
+     "しません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-14",
+   "jp": "ちょうど新しい切手を買おうとしているところへ、ミカからメールが来たんです。",
+   "es": "Justo cuando iba a comprar una estampilla nueva, me llegó un mensaje de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "切手",
+     "r": "きって",
+     "v": "v:切手"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買おうと",
+     "r": "かおうと",
+     "v": "v:買う"
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-e"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-e"
+   ],
+   "build": {
+    "chunks": [
+     "ちょうど",
+     "新しい切手を",
+     "買おうとしているところへ",
+     "ミカから",
+     "メールが来たんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-15",
+   "jp": "こんどの土曜日にミカがひっこしますが、引き止めたとしても、行くでしょうし、大人げないだけです。",
+   "es": "Mika se muda este sábado; aunque intentara retenerla, igual se iría, y no sería más que una actitud infantil de mi parte.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "こんど",
+     "v": "v:こんど"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひっこします",
+     "v": "v:ひっこす"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "引き止めた",
+     "r": "ひきとめた",
+     "v": "v:引き止める"
+    },
+    {
+     "t": "としても",
+     "g": "g:to-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大人げない",
+     "r": "おとなげない",
+     "v": "v:大人げない"
+    },
+    {
+     "t": "だけ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite-mo"
+   ]
+  },
+  {
+   "id": "s:u97-16",
+   "jp": "さびしいとしても、ミカさんが自分でえらんだことですよね。",
+   "es": "Aunque sea triste, es algo que Mika eligió por sí misma, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さびしい",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "としても",
+     "g": "g:to-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "えらんだ",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite-mo"
+   ],
+   "build": {
+    "chunks": [
+     "さびしいとしても",
+     "ミカさんが",
+     "自分でえらんだことですよね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-17",
+   "jp": "ミカの親ばなれはいいことだと割り切ったとしても、きっと、くよくよしてしまうでしょう。",
+   "es": "Aunque me convenciera de que es bueno que Mika se independice, seguro que igual me quedaría dándole vueltas.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "親ばなれ",
+     "r": "おやばなれ",
+     "v": "v:親ばなれ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "割り切った",
+     "r": "わりきった",
+     "v": "v:割り切る"
+    },
+    {
+     "t": "としても",
+     "g": "g:to-shite-mo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くよくよ",
+     "v": "v:くよくよ"
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "しまう"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite-mo"
+   ]
+  },
+  {
+   "id": "s:u97-18",
+   "jp": "当時は、小さなことで言い争ってばかりでしたから、あんな争いは、もうミカにみせたくありません。",
+   "es": "En aquel entonces solo discutíamos por cosas chicas; no quiero que Mika vuelva a ver una pelea así.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "当時",
+     "r": "とうじ",
+     "v": "v:当時"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さな"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "言い争って",
+     "r": "いいあらそって",
+     "v": "v:言い争う"
+    },
+    {
+     "t": "ばかり"
+    },
+    {
+     "t": "でしたから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あんな"
+    },
+    {
+     "t": "争い",
+     "r": "あらそい",
+     "v": "v:争い"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "みせたく",
+     "v": "v:みせる"
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-19",
+   "jp": "ミカが小さいころ、横断歩道のない場所で道を横切ってはいけないと、よく言ったものです。",
+   "es": "Cuando Mika era chica, siempre le decía que no cruzara la calle donde no hay paso peatonal.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "横断歩道",
+     "r": "おうだんほどう",
+     "v": "v:横断歩道"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "場所",
+     "r": "ばしょ",
+     "v": "v:場所"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "v": "v:道"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "横切って",
+     "r": "よこぎって",
+     "v": "v:横切る"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いけない"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "ものです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-20",
+   "jp": "ちょうど出ようとしているところへ、むかえに来てくれたのか。",
+   "es": "Justo cuando me estaba por ir, ¿viniste a buscarme?",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ちょうど",
+     "v": "v:ちょうど"
+    },
+    {
+     "t": "出よう",
+     "r": "でよう",
+     "v": "v:出る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-e"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むかえに",
+     "v": "v:むかえる"
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれた"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-e"
+   ],
+   "build": {
+    "chunks": [
+     "ちょうど",
+     "出ようとしているところへ",
+     "むかえに",
+     "来てくれたのか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u97-21",
+   "jp": "この小箱、まだもっていたんだな。",
+   "es": "Esta cajita... todavía la tenías.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "小箱",
+     "r": "こばこ",
+     "v": "v:小箱"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "いた"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u97-22",
+   "jp": "ミカはもちろん、ねこも、いつでもかえってきていいからな。",
+   "es": "Mika, por supuesto, y el gato también: pueden volver cuando quieran.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "はもちろん",
+     "g": "g:wa-mochiron"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつ",
+     "v": "v:いつ"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "きて"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wa-mochiron"
+   ],
+   "build": {
+    "chunks": [
+     "ミカはもちろん",
+     "ねこも",
+     "いつでも",
+     "かえってきていいからな"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Dos entradas de adulto",
+  "lines": [
+   {
+    "narr": "Marzo, un martes, once y media de la noche. Tanaka-san llega de traje y sin corbata: hoy se tomó el día. Deja sobre el mostrador dos entradas de recital usadas, las dos de adulto. Hace años, en la máquina de entradas, había elegido por costumbre una de niño."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-02"
+   },
+   {
+    "narr": "Después apoya una postal ya escrita, para la mamá de Mika. Saca de la billetera la última estampilla vieja: ya no alcanza para el franqueo de hoy, así que te compra una nueva y la pega al lado."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-10"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-12"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-15"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u97-16"
+   },
+   {
+    "narr": "Tanaka-san se pone el saco para irse. En ese momento se abre la puerta: es Mika, con una caja de cartón en los brazos. Quería que su papá viera lo que se lleva el sábado. Arriba de todo está la cajita chica de aquel cumpleaños, con la hebilla roja adentro."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-20"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-21"
+   },
+   {
+    "narr": "Mika saca su llave de la casa para devolvérsela. Él le cierra la mano sobre la llave."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u97-22"
+   }
+  ],
+  "recap": "La última vez, Tanaka-san te contó que Mika se muda a una casa compartida en abril y que en su billetera le quedaba una sola estampilla vieja: la otra la usó Mika para escribirle a su mamá.",
+  "hook": "Tanaka-san se va con Mika del brazo y, por primera vez, no mira la hora del último tren. Falta poco para la noche de las llaves: ¿va a estar él?",
+  "questions": [
+   {
+    "q": "¿Quién compró las entradas del recital?",
+    "options": [
+     "Tanaka-san",
+     "Mika",
+     "El jefe de Tanaka-san"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Tanaka-san sobre oponerse al casamiento de la mamá de Mika?",
+    "options": [
+     "Que no cambiaría nada y que no le corresponde hablar con aires de superioridad",
+     "Que se opone, pero no se lo va a decir a nadie",
+     "Que le gustaría que Mika opine por él"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dice Tanaka-san a Mika al final?",
+    "options": [
+     "Que él y el gato se mudan con ella",
+     "Que ella y el gato pueden volver cuando quieran",
+     "Que mejor no se mude el sábado"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

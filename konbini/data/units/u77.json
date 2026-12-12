@@ -1,0 +1,2525 @@
+{
+ "id": "u77",
+ "n": 77,
+ "level": "N3",
+ "title": "La puerta de Sōta",
+ "theme": "Querer ayudar: 〜ばいい, por más que (いくら〜ても), 〜ような気がする, 〜ことはない",
+ "character": "c:ken",
+ "intro": "Principios de agosto, vacaciones de verano. Ken entra a la una de la mañana con una pila de hojas de la escuela en una bolsa de plástico y las rodillas rojas de andar en bicicleta.",
+ "vocab": [
+  {
+   "id": "v:登校",
+   "jp": "登校",
+   "kana": "とうこう",
+   "es": [
+    "ir a la escuela (asistir a clase)",
+    "ir al colegio"
+   ],
+   "pos": "vs",
+   "note": "Asistir a la escuela: 登校日. Opuesto: 下校 (volver)."
+  },
+  {
+   "id": "v:不登校",
+   "jp": "不登校",
+   "kana": "ふとうこう",
+   "es": [
+    "no asistir a la escuela (por tiempo prolongado)",
+    "ausentismo escolar"
+   ],
+   "pos": "n",
+   "note": "Estado de no ir a clase por mucho tiempo; neutro, sin culpar: 不登校の生徒."
+  },
+  {
+   "id": "v:登場",
+   "jp": "登場",
+   "kana": "とうじょう",
+   "es": [
+    "entrar en escena (aparecer)",
+    "salir a escena"
+   ],
+   "pos": "vs",
+   "note": "Un personaje que entra a la obra o un producto que sale al mercado: 登場人物."
+  },
+  {
+   "id": "v:閉じる",
+   "jp": "閉じる",
+   "kana": "とじる",
+   "es": [
+    "cerrar (ojos, libro, tapa)",
+    "cerrar un archivo"
+   ],
+   "pos": "v1",
+   "note": "Cerrar lo que se cierra sobre sí mismo (ojos, libro); しめる (u24) es la puerta o ventana."
+  },
+  {
+   "id": "v:閉じこもる",
+   "jp": "閉じこもる",
+   "kana": "とじこもる",
+   "es": [
+    "encerrarse (aislarse)",
+    "quedarse encerrado"
+   ],
+   "pos": "v5",
+   "note": "Quedarse dentro sin salir ni ver a nadie: 部屋に閉じこもる."
+  },
+  {
+   "id": "v:戻す",
+   "jp": "戻す",
+   "kana": "もどす",
+   "es": [
+    "devolver (poner en su lugar)",
+    "volver a su sitio"
+   ],
+   "pos": "v5",
+   "note": "Transitivo, par de 戻る. Dejar algo donde estaba: 本を棚に戻す."
+  },
+  {
+   "id": "v:取り戻す",
+   "jp": "取り戻す",
+   "kana": "とりもどす",
+   "es": [
+    "recuperar (lo que se perdió)",
+    "retomar"
+   ],
+   "pos": "v5",
+   "note": "Volver a tener lo perdido: 自信を取り戻す. No es «devolver» a otro (返す)."
+  },
+  {
+   "id": "v:取り出す",
+   "jp": "取り出す",
+   "kana": "とりだす",
+   "es": [
+    "sacar (de adentro)",
+    "extraer"
+   ],
+   "pos": "v5",
+   "note": "Sacar algo de una bolsa o caja: かばんから取り出す."
+  },
+  {
+   "id": "v:取り上げる",
+   "jp": "取り上げる",
+   "kana": "とりあげる",
+   "es": [
+    "quitar (confiscar)",
+    "tratar un tema"
+   ],
+   "pos": "v1",
+   "note": "Dos usos: quitarle algo a alguien (ゲームを取り上げる) y «tratar» un tema (ニュースで取り上げる)."
+  },
+  {
+   "id": "v:受け取る",
+   "jp": "受け取る",
+   "kana": "うけとる",
+   "es": [
+    "recibir (tomar en mano)",
+    "interpretar"
+   ],
+   "pos": "v5",
+   "note": "Recibir lo que te dan en mano; también «interpretar» (悪く受け取る). Godan aunque termina en る."
+  },
+  {
+   "id": "v:見守る",
+   "jp": "見守る",
+   "kana": "みまもる",
+   "es": [
+    "velar (mirar con cariño, sin intervenir)",
+    "vigilar con la mirada"
+   ],
+   "pos": "v5",
+   "note": "Atento por si hace falta, sin meterse: 成長を見守る. Es lo que hace Ken con Sōta."
+  },
+  {
+   "id": "v:寄る",
+   "jp": "寄る",
+   "kana": "よる",
+   "es": [
+    "pasar por (hacer una parada)",
+    "acercarse"
+   ],
+   "pos": "v5",
+   "note": "Pasar un rato por un lugar: 店に寄る. Suena igual que よる (noche). Godan."
+  },
+  {
+   "id": "v:寄り道",
+   "jp": "寄り道",
+   "kana": "よりみち",
+   "es": [
+    "desvío (parada en el camino)",
+    "dar una vuelta de paso"
+   ],
+   "pos": "vs",
+   "note": "Pasar por otro lado antes de llegar: 寄り道して帰る."
+  },
+  {
+   "id": "v:近寄る",
+   "jp": "近寄る",
+   "kana": "ちかよる",
+   "es": [
+    "arrimarse (acercarse a alguien o algo)",
+    "aproximarse"
+   ],
+   "pos": "v5",
+   "note": "Ir hacia algo cercano; 近寄りがたい = de trato inaccesible. Godan."
+  },
+  {
+   "id": "v:背",
+   "jp": "背",
+   "kana": "せ",
+   "es": [
+    "estatura (altura de una persona)",
+    "espalda"
+   ],
+   "pos": "n",
+   "note": "背が高い = ser alto; también la espalda (背中 es la zona del cuerpo). 背を向ける = dar la espalda."
+  },
+  {
+   "id": "v:追う",
+   "jp": "追う",
+   "kana": "おう",
+   "es": [
+    "perseguir (ir tras)",
+    "seguir a alguien"
+   ],
+   "pos": "v5",
+   "note": "Ir detrás de algo que se mueve; 夢を追う. おいかける (u42) subraya el correr tras él."
+  },
+  {
+   "id": "v:追いつく",
+   "jp": "追いつく",
+   "kana": "おいつく",
+   "es": [
+    "alcanzar (a quien va adelante)",
+    "darle alcance"
+   ],
+   "pos": "v5",
+   "note": "Llegar a donde está otro que iba adelante: 友だちに追いつく."
+  },
+  {
+   "id": "v:鳴る",
+   "jp": "鳴る",
+   "kana": "なる",
+   "es": [
+    "sonar (timbre, campana)",
+    "resonar"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo, par de 鳴らす. Suena igual que なる (u39, llegar a ser)."
+  },
+  {
+   "id": "v:鳴らす",
+   "jp": "鳴らす",
+   "kana": "ならす",
+   "es": [
+    "hacer sonar (tocar el timbre)",
+    "tocar una campana"
+   ],
+   "pos": "v5",
+   "note": "Transitivo, par de 鳴る: チャイムを鳴らす."
+  },
+  {
+   "id": "v:怒鳴る",
+   "jp": "怒鳴る",
+   "kana": "どなる",
+   "es": [
+    "gritar con ira (a alguien)",
+    "vociferar"
+   ],
+   "pos": "v5",
+   "note": "Gritar enojado. Distinto de 叫ぶ (gritar sin reproche). Godan."
+  },
+  {
+   "id": "v:押さえる",
+   "jp": "押さえる",
+   "kana": "おさえる",
+   "es": [
+    "sujetar (con la mano)",
+    "mantener apretado"
+   ],
+   "pos": "v1",
+   "note": "Aguantar firme con la mano: 口を押さえる. No es «empujar» (押す)."
+  },
+  {
+   "id": "v:押し入れ",
+   "jp": "押し入れ",
+   "kana": "おしいれ",
+   "es": [
+    "placar de futones (armario japonés)",
+    "armario empotrado"
+   ],
+   "pos": "n",
+   "note": "Armario de puertas corredizas donde se guardan los futones."
+  },
+  {
+   "id": "v:押しつける",
+   "jp": "押しつける",
+   "kana": "おしつける",
+   "es": [
+    "imponer (obligar a aceptar)",
+    "apretar contra"
+   ],
+   "pos": "v1",
+   "note": "Forzar una opinión o una tarea sobre otro: 考えを押しつける."
+  },
+  {
+   "id": "v:チャイム",
+   "jp": "チャイム",
+   "kana": "チャイム",
+   "es": [
+    "timbre (de la puerta)",
+    "campanilla"
+   ],
+   "pos": "n",
+   "note": "También el timbre de la escuela. El aparato con voz es インターホン."
+  },
+  {
+   "id": "v:インターホン",
+   "jp": "インターホン",
+   "kana": "インターホン",
+   "es": [
+    "portero eléctrico (intercomunicador)",
+    "intercomunicador"
+   ],
+   "pos": "n",
+   "note": "El aparato junto a la puerta para hablar con quien llama."
+  },
+  {
+   "id": "v:プリント",
+   "jp": "プリント",
+   "kana": "プリント",
+   "es": [
+    "hoja de clase (fotocopia de la escuela)",
+    "hoja impresa"
+   ],
+   "pos": "n",
+   "note": "Las hojas que reparte el docente. Como verbo, プリントする = imprimir."
+  },
+  {
+   "id": "v:気にする",
+   "jp": "気にする",
+   "kana": "きにする",
+   "es": [
+    "darle importancia (tomárselo a pecho)",
+    "preocuparse por"
+   ],
+   "pos": "exp",
+   "note": "気にしないで = no te preocupes. Es voluntario; 気になる ocurre solo."
+  },
+  {
+   "id": "v:気になる",
+   "jp": "気になる",
+   "kana": "きになる",
+   "es": [
+    "quedar dando vueltas (inquietar)",
+    "llamar la atención"
+   ],
+   "pos": "exp",
+   "note": "Algo que no se va de la cabeza sin querer: 結果が気になる. Contraste con 気にする."
+  },
+  {
+   "id": "v:親友",
+   "jp": "親友",
+   "kana": "しんゆう",
+   "es": [
+    "amigo del alma (íntimo)",
+    "mejor amigo"
+   ],
+   "pos": "n",
+   "note": "Amistad profunda y de confianza; más fuerte que 友だち."
+  },
+  {
+   "id": "v:しつこい",
+   "jp": "しつこい",
+   "kana": "しつこい",
+   "es": [
+    "insistente (pesado, que no suelta)",
+    "persistente"
+   ],
+   "pos": "adj-i",
+   "note": "De quien no afloja o de lo que persiste (tos, mancha, sabor): しつこい人."
+  },
+  {
+   "id": "v:よけい",
+   "jp": "よけい",
+   "kana": "よけい",
+   "es": [
+    "de más (innecesario)",
+    "sobrante"
+   ],
+   "pos": "adj-na",
+   "note": "Escrito 余計; よけいなお世話 = «no te metas». Como adverbio, よけいに = todavía más."
+  },
+  {
+   "id": "v:おせっかい",
+   "jp": "おせっかい",
+   "kana": "おせっかい",
+   "es": [
+    "entrometido (ayuda que nadie pidió)",
+    "metido"
+   ],
+   "pos": "adj-na",
+   "note": "Ayudar donde no lo piden: おせっかいな人. Puede ser afectuoso o molesto."
+  },
+  {
+   "id": "v:ひとりぼっち",
+   "jp": "ひとりぼっち",
+   "kana": "ひとりぼっち",
+   "es": [
+    "solito (sin nadie)",
+    "completamente solo"
+   ],
+   "pos": "n",
+   "note": "Soledad con matiz triste: ひとりぼっちになる. Más afectivo que 一人."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:登",
+   "ch": "登",
+   "es": [
+    "subir",
+    "trepar"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "癶",
+     "es": "dos pies que suben, uno tras otro"
+    },
+    {
+     "p": "豆",
+     "es": "un poroto"
+    }
+   ],
+   "mn": "Dos pies que suben (癶) hacia un poroto (豆) que está en lo alto: subir paso a paso. Se lee トウ en 登校 y 不登校 (subir las escaleras de la escuela) y en 登場 (subir al escenario).",
+   "words": [
+    "v:登校",
+    "v:不登校",
+    "v:登場"
+   ],
+   "confuse": [
+    "j:発"
+   ]
+  },
+  {
+   "id": "j:閉",
+   "ch": "閉",
+   "es": [
+    "cerrar"
+   ],
+   "on": [],
+   "kun": [
+    "と"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "門",
+     "es": "portón"
+    },
+    {
+     "p": "才",
+     "es": "una tranca atravesada"
+    }
+   ],
+   "mn": "Un portón (門) con una tranca atravesada adentro (才): quedó cerrado y nadie entra ni sale. Es el cerrar de 閉じる (ojos, libro) y de 閉じこもる; para la puerta o la ventana se usa しめる (u24), que en este curso va en kana.",
+   "words": [
+    "v:閉じる",
+    "v:閉じこもる"
+   ],
+   "confuse": [
+    "j:開",
+    "j:間"
+   ]
+  },
+  {
+   "id": "j:戻",
+   "ch": "戻",
+   "es": [
+    "volver",
+    "devolver"
+   ],
+   "on": [],
+   "kun": [
+    "もど"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "戸",
+     "es": "una puerta de una hoja"
+    },
+    {
+     "p": "大",
+     "es": "una persona con los brazos abiertos"
+    }
+   ],
+   "mn": "Una puerta (戸) y, debajo, una persona con los brazos abiertos (大) que vuelve a su lugar: regresar y dejar algo donde estaba. Está en 戻す y en 取り戻す; el もどる (u47) que ya conocías va en kana en este curso.",
+   "words": [
+    "v:戻す",
+    "v:取り戻す"
+   ]
+  },
+  {
+   "id": "j:取",
+   "ch": "取",
+   "es": [
+    "tomar",
+    "agarrar"
+   ],
+   "on": [],
+   "kun": [
+    "と"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "耳",
+     "es": "una oreja"
+    },
+    {
+     "p": "又",
+     "es": "una mano"
+    }
+   ],
+   "mn": "Una oreja (耳) agarrada por una mano (又): tomar, agarrar. Es el と de 取り出す, 取り戻す, 取り上げる y 受け取る, donde la mano siempre agarra algo.",
+   "words": [
+    "v:取り戻す",
+    "v:取り出す",
+    "v:取り上げる",
+    "v:受け取る"
+   ]
+  },
+  {
+   "id": "j:守",
+   "ch": "守",
+   "es": [
+    "proteger",
+    "cuidar"
+   ],
+   "on": [],
+   "kun": [
+    "まも"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "寸",
+     "es": "una mano que mide un poquito"
+    }
+   ],
+   "mn": "Bajo un techo (宀), una mano que mide con cuidado (寸): cuidar la casa y a los que viven en ella. En 見守る se lee まも: cuidar mirando, sin meterse.",
+   "words": [
+    "v:見守る"
+   ]
+  },
+  {
+   "id": "j:寄",
+   "ch": "寄",
+   "es": [
+    "arrimarse",
+    "pasar por"
+   ],
+   "on": [],
+   "kun": [
+    "よ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "大",
+     "es": "una persona grande"
+    },
+    {
+     "p": "可",
+     "es": "poder, permitido"
+    }
+   ],
+   "mn": "Bajo un techo (宀), una persona grande (大) a la que se le permite (可) pasar: arrimarse a una casa y quedarse un rato. Es el よ de 寄る, 寄り道 y 近寄る.",
+   "words": [
+    "v:寄る",
+    "v:寄り道",
+    "v:近寄る"
+   ]
+  },
+  {
+   "id": "j:背",
+   "ch": "背",
+   "es": [
+    "espalda",
+    "estatura"
+   ],
+   "on": [],
+   "kun": [
+    "せ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "北",
+     "es": "dos personas dándose la espalda (el norte)"
+    },
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    }
+   ],
+   "mn": "Arriba, dos personas dándose la espalda (北), y abajo un trozo de carne (月): la espalda del cuerpo, y por extensión lo alto que uno es. 背が高い es ser alto.",
+   "words": [
+    "v:背"
+   ]
+  },
+  {
+   "id": "j:追",
+   "ch": "追",
+   "es": [
+    "perseguir",
+    "ir detrás"
+   ],
+   "on": [],
+   "kun": [
+    "お"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "追",
+     "es": "el camino (辶) que pasa por debajo de un montículo, como una loma"
+    }
+   ],
+   "mn": "Avanzando por el camino (辶) detrás de los que ya subieron la loma: ir tras alguien, perseguir. Es el お de 追う y de 追いつく (alcanzar al que iba adelante).",
+   "words": [
+    "v:追う",
+    "v:追いつく"
+   ],
+   "confuse": [
+    "j:退",
+    "j:近"
+   ]
+  },
+  {
+   "id": "j:鳴",
+   "ch": "鳴",
+   "es": [
+    "sonar",
+    "cantar (un pájaro)"
+   ],
+   "on": [],
+   "kun": [
+    "な"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "口",
+     "es": "boca"
+    },
+    {
+     "p": "鳥",
+     "es": "un pájaro"
+    }
+   ],
+   "mn": "Un pájaro (鳥) con la boca (口) abierta: suena, canta. Es el な de 鳴る y 鳴らす (el timbre) y está en 怒鳴る, gritar con la boca bien abierta.",
+   "words": [
+    "v:鳴る",
+    "v:鳴らす",
+    "v:怒鳴る"
+   ],
+   "confuse": [
+    "j:鳥"
+   ]
+  },
+  {
+   "id": "j:押",
+   "ch": "押",
+   "es": [
+    "empujar",
+    "apretar"
+   ],
+   "on": [],
+   "kun": [
+    "お"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "甲",
+     "es": "un caparazón"
+    }
+   ],
+   "mn": "Una mano (扌) que aprieta sobre un caparazón (甲): empujar, apretar contra algo duro. Es el お de 押さえる, 押し入れ y 押しつける.",
+   "words": [
+    "v:押さえる",
+    "v:押し入れ",
+    "v:押しつける"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ba-ii",
+   "title": "〜ばいい／〜たらいい — ¿qué hago?; alcanza con…",
+   "pattern": "[verbo ば／たら] いい",
+   "explain": "〜ばいい sirve para preguntar o dar una salida concreta: どうすればいいですか es \"¿qué tengo que hacer?\" y 電話すればいいよ es \"alcanza con que llames\". Marca la sola cosa que hace falta y por eso suena más a puerta abierta que a orden; también vale para \"alcanza con estar\": いっしょにいればいい. Para cosas que ya pasaron se usa 〜ばよかった (u49). El error típico del hispanohablante es traducirlo como \"si hacés esto, está bien\" y olvidar que lo que está bien es la salida, no el permiso.",
+   "contrast": "〜たほうがいい (u40) aconseja entre dos caminos y empuja un poco: \"te conviene\". 〜ばいい (y 〜たらいい) muestra el camino que alcanza, sin presión, y es la forma natural de pedir consejo: どうすればいい. 〜てもいい (u26) da permiso; 〜ばいい dice cuál es la salida."
+  },
+  {
+   "id": "g:question-temo",
+   "title": "いくら／どんなに／何度〜ても — por más que…",
+   "pattern": "[interrogativo] [verbo て／adj くて] も",
+   "explain": "Un interrogativo (いくら, どんなに, 何度, 何回) más 〜ても dice \"por más que…\": el esfuerzo o la cantidad crece, pero el resultado no cambia. 何度鳴らしても、だれも出てこない es \"por más veces que toque, no sale nadie\". Lo que viene después tiene que ser algo que no se cumple o que sigue igual; casi siempre trae cansancio o ganas de tirar la toalla. El error típico es poner un resultado esperable (×いくら食べても、おなかがいっぱいだ) o dejar el interrogativo afuera y perder la insistencia.",
+   "contrast": "〜ても (u60) es un \"aunque\" simple; たとえ〜ても (u72) imagina un caso (\"supongamos que…\"). いくら〜ても habla de algo que ya viene pasando y se repite, con la idea de \"no hay caso\"."
+  },
+  {
+   "id": "g:you-na-ki-ga-suru",
+   "title": "〜ような気がする — me da la sensación de que…",
+   "pattern": "[forma simple] ような 気が する",
+   "explain": "〜ような気がする dice una sensación vaga, sin pruebas: \"me da la impresión de que…\". Se pone la forma simple antes de ような (会いたくないような気がする; con sustantivo, 〜のような気がする). Suaviza: no afirmás nada, contás cómo te suena por dentro, y por eso sirve para hablar de lo que siente otra persona sin dárselo por cierto. El error típico es usarlo para hechos que ya sabés o que ves (×今日は水曜日のような気がする cuando mirás el calendario).",
+   "contrast": "〜と思う (u37) es una opinión con algún motivo detrás; 〜ような気がする es una corazonada, más suave y sin motivo claro. 〜ようだ (u58) juzga por indicios que ves u oís; 気がする nace de adentro."
+  },
+  {
+   "id": "g:koto-wa-nai",
+   "title": "〜ことはない — no hace falta…",
+   "pattern": "[verbo dic.] ことは ない",
+   "explain": "〜ことはない dice \"no hace falta…\" y se usa sobre todo para tranquilizar: あやまることはないよ, しんぱいすることはない. Es lo que decís cuando el otro cree que tiene que hacer algo y no es necesario. Va con el verbo en forma de diccionario y casi siempre suena a consuelo, no a regla. El error típico es confundirlo con 〜ことがない (nunca lo hice), que se parece muchísimo en la escritura.",
+   "contrast": "〜ことがない (u32) es \"nunca lo hice\" y 〜ことがある (u63) es \"a veces pasa\": las tres son parecidas pero distintas. 〜なくてもいい (u40) es un permiso neutro; 〜ことはない lleva el matiz de \"quedate tranquilo, no es necesario\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u77-01",
+   "jp": "六月から登校していないそうた君のうちに寄って、プリントをとどけたんだ。",
+   "es": "Pasé por la casa de Sōta, que no va a la escuela desde junio, y le llevé las hojas.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "登校",
+     "r": "とうこう",
+     "v": "v:登校"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "寄って",
+     "r": "よって",
+     "v": "v:寄る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "プリント",
+     "v": "v:プリント"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とどけた",
+     "v": "v:とどける"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "六月から登校していない",
+     "そうた君のうちに",
+     "寄って",
+     "プリントを",
+     "とどけたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-02",
+   "jp": "ドアの前でプリントを取り出したのに、チャイムがおせなくて、ふくろに戻したこともあるんだ。",
+   "es": "Hubo veces en que saqué las hojas frente a la puerta, pero no pude tocar el timbre y las volví a meter en la bolsa.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "プリント",
+     "v": "v:プリント"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "取り出した",
+     "r": "とりだした",
+     "v": "v:取り出す"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "チャイム",
+     "v": "v:チャイム"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おせなくて",
+     "v": "v:おす"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふくろ",
+     "v": "v:ふくろ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "戻した",
+     "r": "もどした",
+     "v": "v:戻す"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ドアの前で",
+     "プリントを",
+     "取り出したのに",
+     "チャイムがおせなくて",
+     "ふくろに",
+     "戻したこともあるんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-03",
+   "jp": "テレビのニュースで不登校を取り上げていたけど、ぼくにはよく分からなかったよ。",
+   "es": "En las noticias de la tele trataron el tema de los chicos que no van a la escuela, pero yo no lo entendí bien.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "テレビ",
+     "v": "v:テレビ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ニュース",
+     "v": "v:ニュース"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "不登校",
+     "r": "ふとうこう",
+     "v": "v:不登校"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "取り上げて",
+     "r": "とりあげて",
+     "v": "v:取り上げる"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "分からなかった",
+     "r": "わからなかった",
+     "v": "v:分かる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u77-04",
+   "jp": "何度チャイムを鳴らしても、だれも出てこないんだ。",
+   "es": "Por más veces que toque el timbre, no sale nadie.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "度",
+     "r": "ど"
+    },
+    {
+     "t": "チャイム",
+     "v": "v:チャイム"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "鳴らし",
+     "r": "ならし",
+     "v": "v:鳴らす"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:question-temo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "こない"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:question-temo"
+   ]
+  },
+  {
+   "id": "s:u77-05",
+   "jp": "いくらインターホンのボタンをおしても、へんじがないんだ。",
+   "es": "Por más que apriete el botón del portero eléctrico, no hay respuesta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "インターホン",
+     "v": "v:インターホン"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ボタン",
+     "v": "v:ボタン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おし",
+     "v": "v:おす"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:question-temo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "へんじ",
+     "v": "v:へんじ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:question-temo"
+   ]
+  },
+  {
+   "id": "s:u77-06",
+   "jp": "どんなにつかれていても、帰りに寄り道して、プリントをとどけるよ。",
+   "es": "Por más cansado que esté, de vuelta hago un desvío y le llevo las hojas.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "どんなに"
+    },
+    {
+     "t": "つかれて",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "い",
+     "v": "v:いる"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:question-temo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "帰り",
+     "r": "かえり",
+     "v": "v:帰り"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "寄り道",
+     "r": "よりみち",
+     "v": "v:寄り道"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "プリント",
+     "v": "v:プリント"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とどける",
+     "v": "v:とどける"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:question-temo"
+   ],
+   "build": {
+    "chunks": [
+     "どんなにつかれていても",
+     "帰りに",
+     "寄り道して",
+     "プリントをとどけるよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-07",
+   "jp": "いくら考えても、ケン君のきもちを、そうた君がどう受け取っているかは、わたしには分からないな。",
+   "es": "Por más que lo pienso, no sé cómo está recibiendo Sōta lo que vos sentís.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "いくら",
+     "v": "v:いくら"
+    },
+    {
+     "t": "考え",
+     "r": "かんがえ",
+     "v": "v:考える"
+    },
+    {
+     "t": "ても",
+     "p": true,
+     "g": "g:question-temo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "受け取って",
+     "r": "うけとって",
+     "v": "v:受け取る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "分からない",
+     "r": "わからない",
+     "v": "v:分かる"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:question-temo"
+   ]
+  },
+  {
+   "id": "s:u77-08",
+   "jp": "そうた君は、ぼくに会いたくないような気がするんだ。",
+   "es": "Siento que Sōta no quiere verme.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会いたくない",
+     "r": "あいたくない",
+     "v": "v:会う"
+    },
+    {
+     "t": "ような",
+     "g": "g:you-na-ki-ga-suru"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-na-ki-ga-suru"
+   ]
+  },
+  {
+   "id": "s:u77-09",
+   "jp": "へやに閉じこもって、ひとりぼっちでいるような気がするんだ。",
+   "es": "Me da la sensación de que se encerró en su cuarto y está solito.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "へや",
+     "v": "v:へや"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "閉じこもって",
+     "r": "とじこもって",
+     "v": "v:閉じこもる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひとりぼっち",
+     "v": "v:ひとりぼっち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ような",
+     "g": "g:you-na-ki-ga-suru"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-na-ki-ga-suru"
+   ]
+  },
+  {
+   "id": "s:u77-10",
+   "jp": "インターホンのむこうで、だれかが動いたような気がしたんだけど。",
+   "es": "Me pareció que alguien se movió del otro lado del portero eléctrico, pero…",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "インターホン",
+     "v": "v:インターホン"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "むこう",
+     "v": "v:むこう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "動いた",
+     "r": "うごいた",
+     "v": "v:動く"
+    },
+    {
+     "t": "ような",
+     "g": "g:you-na-ki-ga-suru"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-na-ki-ga-suru"
+   ]
+  },
+  {
+   "id": "s:u77-11",
+   "jp": "ケン君のきもちは、ちゃんと伝わっているような気がするよ。",
+   "es": "Me da la impresión de que lo que sentís le está llegando bien.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "伝わって",
+     "r": "つたわって",
+     "v": "v:伝わる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ような",
+     "g": "g:you-na-ki-ga-suru"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-na-ki-ga-suru"
+   ]
+  },
+  {
+   "id": "s:u77-12",
+   "jp": "ぼくのきもちを押しつけたくないんだけど、どうすればいいとおもう？",
+   "es": "No quiero imponerle lo que siento, pero ¿qué creés que debería hacer?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "押しつけたくない",
+     "r": "おしつけたくない",
+     "v": "v:押しつける"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "すれば",
+     "v": "v:する",
+     "g": "g:ba-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもう",
+     "v": "v:おもう"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくのきもちを",
+     "押しつけたくないんだけど",
+     "どうすれば",
+     "いいとおもう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-13",
+   "jp": "チャイムは鳴らさないで、プリントだけドアの前においてくればいいかな。",
+   "es": "¿Alcanzaría con no tocar el timbre y dejar solo las hojas frente a la puerta?",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "チャイム",
+     "v": "v:チャイム"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "鳴らさないで",
+     "r": "ならさないで",
+     "v": "v:鳴らす"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "プリント",
+     "v": "v:プリント"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おいて",
+     "v": "v:おく"
+    },
+    {
+     "t": "くれば",
+     "g": "g:ba-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "かな",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii"
+   ],
+   "build": {
+    "chunks": [
+     "チャイムは",
+     "鳴らさないで",
+     "プリントだけ",
+     "ドアの前に",
+     "おいてくればいいかな"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-14",
+   "jp": "何も言わなくても、ちかくで見守っていればいいときもあるよ。",
+   "es": "A veces, aunque no se diga nada, alcanza con acompañar de cerca, mirando con cariño.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言わなくて",
+     "r": "いわなくて",
+     "v": "v:言う"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "見守って",
+     "r": "みまもって",
+     "v": "v:見守る"
+    },
+    {
+     "t": "いれば",
+     "v": "v:いる",
+     "g": "g:ba-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii"
+   ],
+   "build": {
+    "chunks": [
+     "何も",
+     "言わなくても",
+     "ちかくで",
+     "見守っていれば",
+     "いいときもあるよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-15",
+   "jp": "タオさんやみおさんがつかれているとき、わたしはいっしょにいればいいとおもっているよ。",
+   "es": "Cuando Tao o Mio están cansadas, yo pienso que alcanza con estar con ellas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つかれて",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "いれば",
+     "v": "v:いる",
+     "g": "g:ba-ii"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii"
+   ]
+  },
+  {
+   "id": "s:u77-16",
+   "jp": "むりに話すことはないよ。",
+   "es": "No hace falta que hables a la fuerza.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-wa-nai"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-wa-nai"
+   ]
+  },
+  {
+   "id": "s:u77-17",
+   "jp": "そうた君のことで、ケン君があやまることはないよ。",
+   "es": "No hace falta que pidas perdón por lo de Sōta.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あやまる",
+     "v": "v:あやまる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-wa-nai"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-wa-nai"
+   ],
+   "build": {
+    "chunks": [
+     "そうた君のことで",
+     "ケン君が",
+     "あやまることは",
+     "ないよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u77-18",
+   "jp": "しつこいかな、よけいなおせっかいかなと、そんなに気にすることはないよ。",
+   "es": "No hace falta que le des tanta importancia a si sos insistente o si te metés donde nadie te llamó.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "しつこい",
+     "v": "v:しつこい"
+    },
+    {
+     "t": "かな",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よけい",
+     "v": "v:よけい"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "おせっかい",
+     "v": "v:おせっかい"
+    },
+    {
+     "t": "かな",
+     "p": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そんなに",
+     "v": "v:そんなに"
+    },
+    {
+     "t": "気にする",
+     "r": "きにする",
+     "v": "v:気にする"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-wa-nai"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-wa-nai"
+   ]
+  },
+  {
+   "id": "s:u77-19",
+   "jp": "そうた君を、むりに追うことはないよ。",
+   "es": "No hace falta que vayas detrás de Sōta a la fuerza.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "追う",
+     "r": "おう",
+     "v": "v:追う"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-wa-nai"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-wa-nai"
+   ]
+  },
+  {
+   "id": "s:u77-20",
+   "jp": "気にしないようにしているのに、目を閉じると、チャイムが鳴る音が気になるんだ。",
+   "es": "Trato de no tomármelo a pecho, pero cuando cierro los ojos me queda dando vueltas el sonido del timbre.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "気にしない",
+     "r": "きにしない",
+     "v": "v:気にする"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "目",
+     "r": "め",
+     "v": "v:目"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "閉じる",
+     "r": "とじる",
+     "v": "v:閉じる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "チャイム",
+     "v": "v:チャイム"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "鳴る",
+     "r": "なる",
+     "v": "v:鳴る"
+    },
+    {
+     "t": "音",
+     "r": "おと",
+     "v": "v:音"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "気になる",
+     "r": "きになる",
+     "v": "v:気になる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u77-21",
+   "jp": "親友のそうた君と、押し入れにかくれてあそんだあのころを、取り戻したいんだ。",
+   "es": "Quiero recuperar aquella época en que jugaba a esconderme en el placar con mi amigo del alma, Sōta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "親友",
+     "r": "しんゆう",
+     "v": "v:親友"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "押し入れ",
+     "r": "おしいれ",
+     "v": "v:押し入れ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かくれて",
+     "v": "v:かくれる"
+    },
+    {
+     "t": "あそんだ",
+     "v": "v:あそぶ"
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "取り戻したい",
+     "r": "とりもどしたい",
+     "v": "v:取り戻す"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u77-22",
+   "jp": "四月から背が高くなったのに、そうた君のうちに近寄ると、足がおもくなるんだ。",
+   "es": "Desde abril crecí y soy más alto, pero cuando me arrimo a la casa de Sōta se me ponen pesados los pies.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "背",
+     "r": "せ",
+     "v": "v:背"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "高く",
+     "r": "たかく",
+     "v": "v:高い"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "近寄る",
+     "r": "ちかよる",
+     "v": "v:近寄る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもく",
+     "v": "v:おもい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "四月から",
+     "背が高くなったのに",
+     "そうた君のうちに",
+     "近寄ると",
+     "足がおもくなるんだ"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La puerta de Sōta",
+  "lines": [
+   {
+    "narr": "Principios de agosto, la una de la mañana, vacaciones de verano. Ken apoya sobre la barra de la ventana una bolsa de plástico con una pila de hojas de la escuela. Tiene las rodillas rojas de tanto andar en bicicleta: viene de la casa de Sōta, su compañero de banco, el que se llevó un gatito de Mochi."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u77-04"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u77-08"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u77-07"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u77-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u77-15"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u77-16"
+   },
+   {
+    "narr": "Ken frunce la nariz: no está convencido. Mira la bolsa un rato largo, sin decir nada."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u77-13"
+   },
+   {
+    "narr": "Saca un lápiz y, en el margen de la hoja de arriba, dibuja un gatito. Esta noche las va a dejar en la puerta de Sōta, en el buzón, sin tocar el timbre."
+   }
+  ],
+  "recap": "La última vez que Ken fue el protagonista, ya en primero de secundaria, no sabía qué club elegir y guardó el formulario sin llenar: iba a elegir el club de Sōta, sea cual sea. Pero Sōta faltaba a clase y no contestaba los mensajes.",
+  "hook": "Ken decide dejar las hojas en el buzón de Sōta sin tocar el timbre, con un dibujo de su gatito arriba. ¿Va a contestar Sōta de alguna manera?",
+  "questions": [
+   {
+    "q": "¿Qué pasa por más veces que Ken toca el timbre de Sōta?",
+    "options": [
+     "Sōta sale a recibir las hojas",
+     "No sale nadie",
+     "La mamá de Sōta lo hace pasar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué piensa el jugador de cuando Tao o Mio están cansadas?",
+    "options": [
+     "Que hay que hacerlas hablar",
+     "Que alcanza con estar con ellas",
+     "Que conviene dejarlas solas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué se le ocurre a Ken al final?",
+    "options": [
+     "Tocar el timbre más fuerte",
+     "Dejar de llevar las hojas",
+     "Dejar solo las hojas frente a la puerta, sin tocar el timbre"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -16,12 +16,13 @@ let n = 0;
 for (const u of pick) {
   for (const s of u.sentences || []) {
     for (const t of s.tokens || []) {
-      if (t.x || t.p) continue;
+      if (t.x || t.p || t.g) continue; // punctuation, particles and tokens of a grammar pattern
       if (t.v) {
         const e = entry.get(t.v);
-        if (!e) continue;
+        if (!e || /^[〜～]/.test(e.jp) || e.pos === 'ctr' || e.pos === 'num') continue; // counters and numbers take a numeral
+        if (/^[\p{Script=Han}〇]+$/u.test(t.t) && /^[一二三四五六七八九十百千万〇]/.test(t.t)) continue;
         if (kan(t.t) !== kan(e.jp)) { n++; console.log(`${s.id}  「${t.t}」 → ${t.v} (entry spelled ${e.jp})`); }
-      } else if (kan(t.t)) { n++; console.log(`${s.id}  unmarked token with kanji 「${t.t}」`); }
+      } else if (kan(t.t) && !['日', '気', '度'].includes(t.t)) { n++; console.log(`${s.id}  unmarked token with kanji 「${t.t}」`); } // 日(ひ), 気 and 度 inside taught patterns have no entry of their own
     }
   }
 }

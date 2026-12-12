@@ -1,0 +1,2490 @@
+{
+ "id": "u84",
+ "n": 84,
+ "level": "N3",
+ "title": "La queja",
+ "theme": "Responder bien a un reclamo: 〜につれて, 〜にちがいない, 〜わけがない, 〜ほど／〜くらい",
+ "character": "c:tao",
+ "intro": "Octubre, semana de aumentos: la cadena cambió más de cuatrocientos precios de golpe y hay etiquetas nuevas en todas las góndolas. Sobre el mostrador, un rollo de etiquetas y la libreta de Tao abierta en una página titulada «苦情».",
+ "vocab": [
+  {
+   "id": "v:適切",
+   "jp": "適切",
+   "kana": "てきせつ",
+   "es": [
+    "apropiado (adecuado a la situación)"
+   ],
+   "pos": "adj-na",
+   "note": "適切な対応: respuesta correcta."
+  },
+  {
+   "id": "v:最適",
+   "jp": "最適",
+   "kana": "さいてき",
+   "es": [
+    "óptimo (lo mejor para algo)"
+   ],
+   "pos": "adj-na",
+   "note": "Más fuerte que 適切: 最適な方法."
+  },
+  {
+   "id": "v:商品",
+   "jp": "商品",
+   "kana": "しょうひん",
+   "es": [
+    "producto (artículo en venta)"
+   ],
+   "pos": "n",
+   "note": "Lo que se vende en el local: 商品を並べる, 商品名. 品物 es el objeto más cotidiano; 製品 es el producto fabricado."
+  },
+  {
+   "id": "v:商売",
+   "jp": "商売",
+   "kana": "しょうばい",
+   "es": [
+    "comercio (hacer negocio)"
+   ],
+   "pos": "vs",
+   "note": "Más coloquial que 商業."
+  },
+  {
+   "id": "v:商業",
+   "jp": "商業",
+   "kana": "しょうぎょう",
+   "es": [
+    "actividad comercial (el comercio en general)"
+   ],
+   "pos": "n",
+   "note": "商業施設."
+  },
+  {
+   "id": "v:増す",
+   "jp": "増す",
+   "kana": "ます",
+   "es": [
+    "ir en aumento (crecer)"
+   ],
+   "pos": "v5",
+   "note": "Más escrito que 増える (aumentar). Intransitivo y transitivo: 数が増す, 勢いを増す; transitivo habitual: 増やす."
+  },
+  {
+   "id": "v:増加",
+   "jp": "増加",
+   "kana": "ぞうか",
+   "es": [
+    "incrementarse (subir una cantidad)"
+   ],
+   "pos": "vs",
+   "note": "Opuesto: 減少. Se aplica a cifras."
+  },
+  {
+   "id": "v:増税",
+   "jp": "増税",
+   "kana": "ぞうぜい",
+   "es": [
+    "subir impuestos"
+   ],
+   "pos": "vs",
+   "note": "Opuesto: 減税."
+  },
+  {
+   "id": "v:実際",
+   "jp": "実際",
+   "kana": "じっさい",
+   "es": [
+    "en realidad (de hecho)"
+   ],
+   "pos": "n",
+   "note": "Se usa con 実際に; opuesto a teoría."
+  },
+  {
+   "id": "v:現実",
+   "jp": "現実",
+   "kana": "げんじつ",
+   "es": [
+    "realidad (lo que es de verdad)"
+   ],
+   "pos": "n",
+   "note": "Contra el ideal: 現実的."
+  },
+  {
+   "id": "v:実習",
+   "jp": "実習",
+   "kana": "じっしゅう",
+   "es": [
+    "pasantía (práctica en un lugar real)"
+   ],
+   "pos": "vs",
+   "note": "Estudio con trabajo real: 実習生; no es la práctica de れんしゅう (repetir para mejorar)."
+  },
+  {
+   "id": "v:事実",
+   "jp": "事実",
+   "kana": "じじつ",
+   "es": [
+    "hecho (lo que de veras sucedió)"
+   ],
+   "pos": "n",
+   "note": "事実上: en la práctica."
+  },
+  {
+   "id": "v:実力",
+   "jp": "実力",
+   "kana": "じつりょく",
+   "es": [
+    "capacidad real (nivel de verdad)"
+   ],
+   "pos": "n",
+   "note": "実力を発揮する: mostrar lo que uno vale de verdad."
+  },
+  {
+   "id": "v:実感",
+   "jp": "実感",
+   "kana": "じっかん",
+   "es": [
+    "sentir en carne propia (darse cuenta de verdad)"
+   ],
+   "pos": "vs",
+   "note": "実感がわく: «caer en la cuenta»; 実感する = sentir algo como real, no solo saberlo (成長を実感する)."
+  },
+  {
+   "id": "v:突然",
+   "jp": "突然",
+   "kana": "とつぜん",
+   "es": [
+    "de repente (sin aviso)"
+   ],
+   "pos": "adv",
+   "note": "Más abrupto que いきなり."
+  },
+  {
+   "id": "v:突き当たり",
+   "jp": "突き当たり",
+   "kana": "つきあたり",
+   "es": [
+    "final (del pasillo o calle)"
+   ],
+   "pos": "n",
+   "note": "Donde termina un camino."
+  },
+  {
+   "id": "v:出迎え",
+   "jp": "出迎え",
+   "kana": "でむかえ",
+   "es": [
+    "recibimiento (salir a esperar a alguien)"
+   ],
+   "pos": "n",
+   "note": "Verbo: 出迎える."
+  },
+  {
+   "id": "v:送迎",
+   "jp": "送迎",
+   "kana": "そうげい",
+   "es": [
+    "traslado (ida y vuelta de personas)"
+   ],
+   "pos": "vs",
+   "note": "送迎バス: bus de traslado."
+  },
+  {
+   "id": "v:平日",
+   "jp": "平日",
+   "kana": "へいじつ",
+   "es": [
+    "día hábil (de lunes a viernes)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 休日."
+  },
+  {
+   "id": "v:平気",
+   "jp": "平気",
+   "kana": "へいき",
+   "es": [
+    "sin inmutarse (no le afecta)",
+    "tranquilo"
+   ],
+   "pos": "adj-na",
+   "note": "平気だ: no pasa nada, no me molesta. 平気な顔: cara de nada."
+  },
+  {
+   "id": "v:不平",
+   "jp": "不平",
+   "kana": "ふへい",
+   "es": [
+    "queja (descontento que se murmura)"
+   ],
+   "pos": "n",
+   "note": "Se usa como 不平を言う."
+  },
+  {
+   "id": "v:平等",
+   "jp": "平等",
+   "kana": "びょうどう",
+   "es": [
+    "igualitario (sin diferencias de trato)"
+   ],
+   "pos": "adj-na",
+   "note": "Lectura びょうどう, no へいとう."
+  },
+  {
+   "id": "v:等しい",
+   "jp": "等しい",
+   "kana": "ひとしい",
+   "es": [
+    "igual (equivalente)"
+   ],
+   "pos": "adj-i",
+   "note": "Para cantidades o valores."
+  },
+  {
+   "id": "v:一等",
+   "jp": "一等",
+   "kana": "いっとう",
+   "es": [
+    "primer premio (primera clase)"
+   ],
+   "pos": "n",
+   "note": "一等賞."
+  },
+  {
+   "id": "v:否定",
+   "jp": "否定",
+   "kana": "ひてい",
+   "es": [
+    "negar (decir que no)"
+   ],
+   "pos": "vs",
+   "note": "Opuesto: 肯定."
+  },
+  {
+   "id": "v:機会",
+   "jp": "機会",
+   "kana": "きかい",
+   "es": [
+    "oportunidad (ocasión)"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 機械 (máquina, kana きかい)."
+  },
+  {
+   "id": "v:機能",
+   "jp": "機能",
+   "kana": "きのう",
+   "es": [
+    "función (capacidad de funcionar)"
+   ],
+   "pos": "vs",
+   "note": "Suena igual que きのう (ayer, en kana); como verbo: 機能する."
+  },
+  {
+   "id": "v:危機",
+   "jp": "危機",
+   "kana": "きき",
+   "es": [
+    "crisis (peligro grave)"
+   ],
+   "pos": "n",
+   "note": "経済危機."
+  },
+  {
+   "id": "v:苦情",
+   "jp": "苦情",
+   "kana": "くじょう",
+   "es": [
+    "reclamo (queja formal)"
+   ],
+   "pos": "n",
+   "note": "苦情を言う."
+  },
+  {
+   "id": "v:たいおう",
+   "jp": "たいおう",
+   "kana": "たいおう",
+   "es": [
+    "atender (responder a una situación)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 対応."
+  },
+  {
+   "id": "v:しゃざい",
+   "jp": "しゃざい",
+   "kana": "しゃざい",
+   "es": [
+    "pedir perdón (disculpa formal)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 謝罪."
+  },
+  {
+   "id": "v:おわび",
+   "jp": "おわび",
+   "kana": "おわび",
+   "es": [
+    "disculpa (cortés y humilde)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe お詫び."
+  },
+  {
+   "id": "v:いいわけ",
+   "jp": "いいわけ",
+   "kana": "いいわけ",
+   "es": [
+    "excusa (justificación)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 言い訳."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:適",
+   "ch": "適",
+   "es": [
+    "adecuado",
+    "encajar"
+   ],
+   "on": [
+    "テキ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "andar, avanzar por el camino"
+    },
+    {
+     "p": "啇",
+     "es": "una caja con tapa y base, bien cerrada"
+    }
+   ],
+   "mn": "Un camino (辶) que lleva hasta la caja bien cerrada que encaja justo (啇): lo que calza, lo apropiado. En 適切 y 最適 se lee テキ.",
+   "words": [
+    "v:適切",
+    "v:最適"
+   ],
+   "confuse": [
+    "j:商"
+   ]
+  },
+  {
+   "id": "j:商",
+   "ch": "商",
+   "es": [
+    "comercio",
+    "vender"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "商",
+     "es": "arriba una tapa (亠) con dos patas (八), abajo un marco (冂) con una boca (口) que pregona"
+    }
+   ],
+   "mn": "Un puesto de mercado con su toldo y, adentro, una boca (口) que pregona lo que vende: el comercio. En 商品, 商売 y 商業 se lee ショウ.",
+   "words": [
+    "v:商品",
+    "v:商売",
+    "v:商業"
+   ],
+   "confuse": [
+    "j:適"
+   ]
+  },
+  {
+   "id": "j:増",
+   "ch": "増",
+   "es": [
+    "aumentar",
+    "crecer"
+   ],
+   "on": [
+    "ゾウ"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "土",
+     "es": "tierra"
+    },
+    {
+     "p": "曽",
+     "es": "capas apiladas una sobre otra"
+    }
+   ],
+   "mn": "Tierra (土) que se apila en capas, una sobre otra (曽): el montón crece. En 増す se lee ま; en 増加 y 増税, ゾウ.",
+   "words": [
+    "v:増す",
+    "v:増加",
+    "v:増税"
+   ]
+  },
+  {
+   "id": "j:実",
+   "ch": "実",
+   "es": [
+    "real",
+    "fruto"
+   ],
+   "on": [
+    "ジツ",
+    "ジッ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "実",
+     "es": "un techo (宀) y debajo el fruto bien lleno"
+    }
+   ],
+   "mn": "Bajo un techo (宀), el fruto bien lleno: lo que de verdad hay, lo real. En 実際, 現実 y 事実 se lee ジツ o ジッ (じっさい, じっしゅう).",
+   "words": [
+    "v:実際",
+    "v:現実",
+    "v:実習",
+    "v:事実",
+    "v:実力",
+    "v:実感"
+   ]
+  },
+  {
+   "id": "j:突",
+   "ch": "突",
+   "es": [
+    "de golpe",
+    "empujar"
+   ],
+   "on": [
+    "トツ"
+   ],
+   "kun": [
+    "つ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "穴",
+     "es": "agujero, cueva"
+    },
+    {
+     "p": "犬",
+     "es": "un perro"
+    }
+   ],
+   "mn": "Un perro (犬) que sale disparado de un agujero (穴): de repente, y chocando con todo. En 突然 se lee トツ; en 突き当たり, つ.",
+   "words": [
+    "v:突然",
+    "v:突き当たり"
+   ]
+  },
+  {
+   "id": "j:迎",
+   "ch": "迎",
+   "es": [
+    "recibir",
+    "salir al encuentro"
+   ],
+   "on": [
+    "ゲイ"
+   ],
+   "kun": [
+    "むか"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "andar, avanzar por el camino"
+    },
+    {
+     "p": "卬",
+     "es": "una persona que mira hacia arriba a otra"
+    }
+   ],
+   "mn": "Caminar (辶) hacia alguien que levanta la vista para verte llegar (卬): salir a recibirlo. En 出迎え se lee むか; en 送迎, ゲイ.",
+   "words": [
+    "v:出迎え",
+    "v:送迎"
+   ]
+  },
+  {
+   "id": "j:平",
+   "ch": "平",
+   "es": [
+    "plano",
+    "parejo"
+   ],
+   "on": [
+    "ヘイ",
+    "ビョウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "平",
+     "es": "una raya larga en el medio con apoyos parejos a cada lado"
+    }
+   ],
+   "mn": "Una raya larga y a cada lado un apoyo parejo, como una balanza en equilibrio: todo al mismo nivel. En 平日, 平気 y 不平 se lee ヘイ; en 平等, ビョウ.",
+   "words": [
+    "v:平日",
+    "v:平気",
+    "v:不平",
+    "v:平等"
+   ]
+  },
+  {
+   "id": "j:等",
+   "ch": "等",
+   "es": [
+    "igual",
+    "clase"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "ひと"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "竹",
+     "es": "bambú (arriba se escribe achatado)"
+    },
+    {
+     "p": "寺",
+     "es": "un templo"
+    }
+   ],
+   "mn": "Bambú (⺮) cortado en tiras parejas frente al templo (寺): todas iguales, de la misma clase. En 一等 se lee トウ; en 平等, ドウ (びょうどう); en 等しい, ひと.",
+   "words": [
+    "v:平等",
+    "v:等しい",
+    "v:一等"
+   ]
+  },
+  {
+   "id": "j:否",
+   "ch": "否",
+   "es": [
+    "no",
+    "negar"
+   ],
+   "on": [
+    "ヒ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "不",
+     "es": "una raya arriba y debajo algo que se abre: «no»"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "Una boca (口) que dice «no» (不): negar. En 否定 se lee ヒ.",
+   "words": [
+    "v:否定"
+   ]
+  },
+  {
+   "id": "j:機",
+   "ch": "機",
+   "es": [
+    "máquina",
+    "ocasión"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol, madera"
+    },
+    {
+     "p": "幾",
+     "es": "hilos (幺幺) y una lanza (戈) con una persona"
+    }
+   ],
+   "mn": "Una máquina de madera (木) con sus hilos y su pieza que golpea (幾): un telar. De ahí viene la máquina, su función y el momento justo en que engrana, la oportunidad. En 機会, 機能 y 危機 se lee キ.",
+   "words": [
+    "v:機会",
+    "v:機能",
+    "v:危機"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ni-tsurete",
+   "title": "〜につれて／〜にしたがって — a medida que…",
+   "pattern": "[verbo dic.; sust] に つれて",
+   "explain": "〜につれて junta dos cambios que avanzan a la par: cuando uno sube, baja o se acerca, el otro lo acompaña. れんしゅうするにつれて、声がひくくなった es «mientras más ensayábamos, más bajaba la voz». Lo que va después tiene que ser un cambio (なる, 増える, 少なくなる…), no una acción cualquiera, ni un pedido. Si le contás a Mio cómo funciona: no sirve para «mientras» a secas, solo cuando una cosa va empujando a la otra.",
+   "contrast": "〜ながら (u46) es «mientras» sin que nada cambie; 〜ば〜ほど (u75) repite el mismo verbo (読めば読むほど) y 〜につれて puede unir dos cosas distintas; 〜ていく／てくる (u47) muestra el cambio, pero no dice qué lo acompaña. 〜にしたがって es casi igual y un poco más formal."
+  },
+  {
+   "id": "g:ni-chigainai",
+   "title": "〜にちがいない — seguro que… (convicción)",
+   "pattern": "[forma simple; sust／adj な sin だ] に ちがいない",
+   "explain": "Es lo que decís cuando estás convencida o convencido de algo, sin lugar a dudas, por lo que viste o sentiste: 手がふるえていたから、いやなことがあったにちがいない. Con sustantivo y adjetivo な se saca だ (本気にちがいない). A un cliente o a alguien de arriba se le dice 〜にちがいありません. Error típico: usarlo para algo que sabés de primera mano; ahí va el hecho, sin にちがいない.",
+   "contrast": "かもしれない (u44) es «quizás»; でしょう (u25) busca acuerdo; はずだ (u60) sale de un razonamiento («según lo esperable»); にちがいない es convicción personal, más fuerte que cualquiera de los tres."
+  },
+  {
+   "id": "g:wake-ga-nai",
+   "title": "〜わけがない — es imposible que…",
+   "pattern": "[forma simple; sust の／な; adj な な] わけが ない",
+   "explain": "Dice que algo no puede ser verdad, con la lógica y con el corazón: わたしが値段を決めたわけがありません es «no hay manera de que yo haya decidido el precio». Se arma con la forma simple (sust の, adj な な) y わけが ない; en cortés, わけがありません. Es un rechazo fuerte: lo usás cuando algo te parece absurdo, no cuando solo dudás. El error típico es confundirlo con わけではない (u65), que solo discute una conclusión («no es que…»).",
+   "contrast": "〜はずがない (u60) es casi igual, pero más frío, de razonamiento; わけがない suena más a protesta. 〜わけではない (u65) matiza («no es que…»); 〜わけにはいかない (u74) dice «no puedo, por mi deber»; 〜ことはない (u77) es «no hace falta»."
+  },
+  {
+   "id": "g:hodo-degree",
+   "title": "〜ほど／〜くらい — tanto que… (grado; nuevo uso)",
+   "pattern": "[verbo dic.／ない; adj] ほど／くらい",
+   "explain": "Mide hasta dónde llega algo con un ejemplo: ねむれないほどきんちょうした es «tan nervioso que no podía dormir», こわいくらい上手 es «tan bueno que da miedo». Antes va el verbo en forma simple o el adjetivo, y lo que viene después no es un hecho aparte sino la medida. ほど es un poco más escrito y くらい más de charla. El error típico es traducirlo con «como» y olvidar que lo que sigue es un «hasta el punto de».",
+   "contrast": "ほど〜ない (u55) compara («no tan… como»); ぐらい／ごろ (u29) aproximan una cantidad o una hora; 〜すぎる (u39) dice «demasiado» sin mostrar la medida."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u84-01",
+   "jp": "突然、大声でねだんのことを言われて、何も言えなくなりました。",
+   "es": "De repente me dijeron a los gritos algo sobre los precios y no pude decir nada.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "突然",
+     "r": "とつぜん",
+     "v": "v:突然"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大声",
+     "r": "おおごえ",
+     "v": "v:大声"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ねだん",
+     "v": "v:ねだん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言われて",
+     "r": "いわれて",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言え",
+     "r": "いえ",
+     "v": "v:言う"
+    },
+    {
+     "t": "なく"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u84-02",
+   "jp": "値上げが事実でも、実際にきめたのは本部で、わたしがきめたわけがありません。",
+   "es": "Aunque el aumento sea un hecho, quien lo decidió de verdad fue la sede central: es imposible que lo haya decidido yo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "事実",
+     "r": "じじつ",
+     "v": "v:事実"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "実際",
+     "r": "じっさい",
+     "v": "v:実際"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "きめた",
+     "v": "v:きめる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きめた",
+     "v": "v:きめる"
+    },
+    {
+     "t": "わけ",
+     "g": "g:wake-ga-nai"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ga-nai"
+   ]
+  },
+  {
+   "id": "s:u84-03",
+   "jp": "ホテルではたらくことが、もうすぐ現実になるのに、わたしにできるわけがありません。",
+   "es": "Trabajar en un hotel está por hacerse realidad y, aun así, es imposible que yo pueda.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "はたらく",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もうすぐ",
+     "v": "v:もうすぐ"
+    },
+    {
+     "t": "現実",
+     "r": "げんじつ",
+     "v": "v:現実"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "わけ",
+     "g": "g:wake-ga-nai"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ga-nai"
+   ]
+  },
+  {
+   "id": "s:u84-04",
+   "jp": "このねだんで、ふつうの人が買えるわけがないだろう！",
+   "es": "¡Con este precio, no hay manera de que una persona común pueda comprar!",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ねだん",
+     "v": "v:ねだん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふつう",
+     "v": "v:ふつう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "買える",
+     "r": "かえる",
+     "v": "v:買う"
+    },
+    {
+     "t": "わけ",
+     "g": "g:wake-ga-nai"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "だろう"
+    },
+    {
+     "t": "！",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ga-nai"
+   ]
+  },
+  {
+   "id": "s:u84-05",
+   "jp": "値上げも増税も、タオさんがきめたわけがありませんよ。",
+   "es": "Ni el aumento de precios ni el aumento de impuestos los decidiste vos: es imposible.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "増税",
+     "r": "ぞうぜい",
+     "v": "v:増税"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きめた",
+     "v": "v:きめる"
+    },
+    {
+     "t": "わけ",
+     "g": "g:wake-ga-nai"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ga-nai"
+   ]
+  },
+  {
+   "id": "s:u84-06",
+   "jp": "値上げされる商品が増すにつれて、不平を言うおきゃくさまも増加しました。",
+   "es": "A medida que fueron aumentando los productos con aumento de precio, creció también el número de clientes que se quejan.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "される",
+     "v": "v:する"
+    },
+    {
+     "t": "商品",
+     "r": "しょうひん",
+     "v": "v:商品"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "増す",
+     "r": "ます",
+     "v": "v:増す"
+    },
+    {
+     "t": "につれて",
+     "g": "g:ni-tsurete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "不平",
+     "r": "ふへい",
+     "v": "v:不平"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "増加",
+     "r": "ぞうか",
+     "v": "v:増加"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsurete"
+   ]
+  },
+  {
+   "id": "s:u84-07",
+   "jp": "れんしゅうするにつれて、タオさんのこえがひくくなって、おちついてきましたよ。",
+   "es": "A medida que ensayábamos, tu voz fue bajando y te fuiste calmando.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "につれて",
+     "g": "g:ni-tsurete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひくく",
+     "v": "v:ひくい"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おちついて",
+     "v": "v:おちつく"
+    },
+    {
+     "t": "きました"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsurete"
+   ],
+   "build": {
+    "chunks": [
+     "れんしゅうするにつれて",
+     "タオさんのこえが",
+     "ひくくなって",
+     "おちついてきましたよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-08",
+   "jp": "おきゃくさまの話を聞くにつれて、レジの機能では解決できないことが分かりました。",
+   "es": "A medida que escuchaba lo que decía el cliente, entendí que hay cosas que las funciones de la caja no pueden resolver.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞く",
+     "r": "きく",
+     "v": "v:聞く"
+    },
+    {
+     "t": "につれて",
+     "g": "g:ni-tsurete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "機能",
+     "r": "きのう",
+     "v": "v:機能"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "解決",
+     "r": "かいけつ",
+     "v": "v:解決"
+    },
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "分かりました",
+     "r": "わかりました",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsurete"
+   ]
+  },
+  {
+   "id": "s:u84-09",
+   "jp": "くやしくて、ねむれないほどでしたが、れんしゅうになれるにつれて、手のふるえも少なくなりました。",
+   "es": "Me daba tanta bronca que no podía dormir, pero a medida que me acostumbré a ensayar, el temblor de las manos también fue bajando.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "くやしくて",
+     "v": "v:くやしい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねむれない",
+     "v": "v:ねむる"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:hodo-degree"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なれる",
+     "v": "v:なれる"
+    },
+    {
+     "t": "につれて",
+     "g": "g:ni-tsurete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ふるえ",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "少なく",
+     "r": "すくなく",
+     "v": "v:少ない"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-degree",
+    "g:ni-tsurete"
+   ]
+  },
+  {
+   "id": "s:u84-10",
+   "jp": "みおさん、おこったおきゃくさまを、こわいくらい上手に演じますね。",
+   "es": "Mio, hacés de cliente enojado tan bien que da miedo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おこった",
+     "v": "v:おこる"
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こわい",
+     "v": "v:こわい"
+    },
+    {
+     "t": "くらい",
+     "g": "g:hodo-degree"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "演じます",
+     "r": "えんじます",
+     "v": "v:演じる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-degree"
+   ],
+   "build": {
+    "chunks": [
+     "みおさん",
+     "おこったおきゃくさまを",
+     "こわいくらい",
+     "上手に",
+     "演じますね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-11",
+   "jp": "平気なかおをしていますが、手があせでぬれるくらい、きんちょうしていますね。",
+   "es": "Tenés cara de nada, pero estás tan nerviosa que las manos se te mojan de sudor.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "平気",
+     "r": "へいき",
+     "v": "v:平気"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あせ",
+     "v": "v:あせ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ぬれる",
+     "v": "v:ぬれる"
+    },
+    {
+     "t": "くらい",
+     "g": "g:hodo-degree"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きんちょう",
+     "v": "v:きんちょう"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-degree"
+   ]
+  },
+  {
+   "id": "s:u84-12",
+   "jp": "しゃざいはみじかく言って、たいおうは適切にします。",
+   "es": "Hago la disculpa breve y respondo al problema de manera apropiada.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "しゃざい",
+     "v": "v:しゃざい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "みじかく",
+     "v": "v:みじかい"
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たいおう",
+     "v": "v:たいおう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "適切",
+     "r": "てきせつ",
+     "v": "v:適切"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "しゃざいは",
+     "みじかく言って",
+     "たいおうは",
+     "適切にします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-13",
+   "jp": "おきゃくさまのきもちを否定しないで、いいわけもしないで、まずおわびをします。",
+   "es": "Sin negar lo que siente el cliente y sin poner excusas, primero pido disculpas.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "否定",
+     "r": "ひてい",
+     "v": "v:否定"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ないで"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いいわけ",
+     "v": "v:いいわけ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ないで"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まず",
+     "v": "v:まず"
+    },
+    {
+     "t": "おわび",
+     "v": "v:おわび"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "おきゃくさまのきもちを",
+     "否定しないで",
+     "いいわけもしないで",
+     "まずおわびをします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-14",
+   "jp": "苦情は危機ではなく、いい機会だと考えるようにしています。",
+   "es": "Procuro pensar que un reclamo no es una crisis, sino una buena oportunidad.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "苦情",
+     "r": "くじょう",
+     "v": "v:苦情"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "危機",
+     "r": "きき",
+     "v": "v:危機"
+    },
+    {
+     "t": "では",
+     "p": true
+    },
+    {
+     "t": "なく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "機会",
+     "r": "きかい",
+     "v": "v:機会"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "考える",
+     "r": "かんがえる",
+     "v": "v:考える"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "苦情は",
+     "危機ではなく",
+     "いい機会だと",
+     "考えるようにしています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-15",
+   "jp": "どのおきゃくさまにも平等にたいおうするのが、いちばん大切です。",
+   "es": "Lo más importante es atender a todos los clientes por igual.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "平等",
+     "r": "びょうどう",
+     "v": "v:平等"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "たいおう",
+     "v": "v:たいおう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u84-16",
+   "jp": "商売は、あいさつがいちばんだと店長に教わりましたが、今夜はじめて、実感しました。",
+   "es": "El encargado me enseñó que en el negocio lo principal es el saludo, y recién esta noche lo sentí de verdad.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "商売",
+     "r": "しょうばい",
+     "v": "v:商売"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あいさつ",
+     "v": "v:あいさつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "教わり",
+     "r": "おそわり",
+     "v": "v:教わる"
+    },
+    {
+     "t": "ました"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "実感",
+     "r": "じっかん",
+     "v": "v:実感"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u84-17",
+   "jp": "実習では、平日のあさから、おきゃくさまの出迎えと、送迎バスのあんないをします。",
+   "es": "En la práctica, desde la mañana de los días hábiles, voy a recibir a los huéspedes y a dar indicaciones sobre el bus de traslado.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "実習",
+     "r": "じっしゅう",
+     "v": "v:実習"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "平日",
+     "r": "へいじつ",
+     "v": "v:平日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "出迎え",
+     "r": "でむかえ",
+     "v": "v:出迎え"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "送迎",
+     "r": "そうげい",
+     "v": "v:送迎"
+    },
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あんない",
+     "v": "v:あんない"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "実習では",
+     "平日のあさから",
+     "おきゃくさまの出迎えと",
+     "送迎バスのあんないを",
+     "します"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-18",
+   "jp": "お手洗いは、まっすぐ行った突き当たりでございます。",
+   "es": "El baño está al final, yendo derecho.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "お手洗い",
+     "r": "おてあらい",
+     "v": "v:お手洗い"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まっすぐ",
+     "v": "v:まっすぐ"
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "突き当たり",
+     "r": "つきあたり",
+     "v": "v:突き当たり"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "ございます",
+     "v": "v:ございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "お手洗いは",
+     "まっすぐ行った",
+     "突き当たりでございます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-19",
+   "jp": "あのおきゃくさまは、手がふるえるほど、いやなことがあったにちがいありません。",
+   "es": "Seguro que a ese cliente le pasó algo tan feo que hasta le temblaban las manos.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふるえる",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:hodo-degree"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いや",
+     "v": "v:いや"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あった",
+     "v": "v:ある"
+    },
+    {
+     "t": "にちがいありません",
+     "g": "g:ni-chigainai"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:hodo-degree",
+    "g:ni-chigainai"
+   ]
+  },
+  {
+   "id": "s:u84-20",
+   "jp": "あの人は、あやまってほしかったのではなく、話を聞いてほしかったにちがいありませんよ。",
+   "es": "Esa persona seguro que no quería que le pidieran perdón, sino que le escucharan.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あやまって",
+     "v": "v:あやまる"
+    },
+    {
+     "t": "ほしかった",
+     "v": "v:ほしい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "なく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ほしかった",
+     "v": "v:ほしい"
+    },
+    {
+     "t": "にちがいありません",
+     "g": "g:ni-chigainai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-chigainai"
+   ]
+  },
+  {
+   "id": "s:u84-21",
+   "jp": "タオさんの実力なら、きっと上手にできるにちがいありませんよ。",
+   "es": "Con tu capacidad, seguro que te va a salir bien.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "実力",
+     "r": "じつりょく",
+     "v": "v:実力"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "にちがいありません",
+     "g": "g:ni-chigainai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-chigainai"
+   ],
+   "build": {
+    "chunks": [
+     "タオさんの実力なら",
+     "きっと",
+     "上手に",
+     "できるにちがいありませんよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u84-22",
+   "jp": "タオさんは、ホテルのしごとに最適な人にちがいありませんよ。",
+   "es": "Seguro que sos la persona ideal para el trabajo en un hotel.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "最適",
+     "r": "さいてき",
+     "v": "v:最適"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "にちがいありません",
+     "g": "g:ni-chigainai"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-chigainai"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "La queja",
+  "lines": [
+   {
+    "narr": "Octubre, semana de aumentos: la cadena subió más de cuatrocientos precios de golpe. Tao tiene su libreta abierta en una página titulada «苦情». Esta noche un cliente le gritó por los precios, como si los hubiera subido ella; ya se fue, tenía un mal día. Mio, desde la góndola de los onigiri, escucha."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u84-01"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u84-02"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u84-03"
+   },
+   {
+    "narr": "Tao dice que la semana que viene empieza su práctica en un hotel de verdad. Mio deja los onigiri y se ofrece a hacer de huésped enojado para ensayar. Habla en casual áspero, como un huésped furioso: solo en el ensayo se permite hablar así."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u84-04"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u84-10"
+   },
+   {
+    "narr": "Ensayan una vez, y otra, y otra."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u84-07"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u84-13"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u84-20"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u84-21"
+   },
+   {
+    "narr": "Tao copia la última frase de Mio en el margen de la libreta y la subraya dos veces."
+   }
+  ],
+  "recap": "La última vez, en la escuela de hotelería le habían enseñado la reverencia de treinta grados y a entregar una llave con las dos manos, y ensayó con vos. Pero un compañero le dijo que hablaba muy bien «para ser extranjera», y desde entonces se sentía una impostora. Su evaluación práctica de julio salió bien, aunque ella dice que fue suerte.",
+  "hook": "Tao se va con la libreta llena de respuestas a quejas y una frase de Mio escrita en el margen. ¿Cómo le va a ir con el primer huésped de verdad?",
+  "questions": [
+   {
+    "q": "¿Qué le pasó a Tao esa noche?",
+    "options": [
+     "Un cliente le gritó por los precios",
+     "Se rompió la caja registradora",
+     "Llegó tarde a su práctica"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hace Mio para ayudarla a ensayar?",
+    "options": [
+     "Llama al hotel",
+     "Hace de huésped enojado",
+     "Cambia las etiquetas de los precios"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué cambia en Tao mientras ensayan?",
+    "options": [
+     "Se enoja con Mio",
+     "Deja de escribir en la libreta",
+     "Baja la voz y se calma"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

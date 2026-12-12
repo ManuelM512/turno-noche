@@ -1,0 +1,2382 @@
+{
+ "id": "u89",
+ "n": 89,
+ "level": "N3",
+ "title": "La decisión de diciembre",
+ "theme": "Casi y no: 〜ところだった, 〜そうにない, 〜つもり (creía que)",
+ "character": "c:tencho",
+ "intro": "Mediados de diciembre, noche seca y fría. Mori entra con guantes de jardín y barro en las rodillas: viene del terraplén, donde arrancó yuyos alrededor de unas plantitas que nadie más mira. Sobre el mostrador, el sobre de la cadena, ahora con una respuesta adentro.",
+ "vocab": [
+  {
+   "id": "v:完全",
+   "jp": "完全",
+   "kana": "かんぜん",
+   "es": [
+    "completo (sin falta)"
+   ],
+   "pos": "adj-na",
+   "note": "Total, sin fallas: 完全な勝利, 完全に忘れた. Contraste con 完成: 完全 es el estado, 完成 la obra terminada."
+  },
+  {
+   "id": "v:完成",
+   "jp": "完成",
+   "kana": "かんせい",
+   "es": [
+    "finalización (de una obra)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 完成する / 完成させる: algo se termina de hacer. 作品が完成した."
+  },
+  {
+   "id": "v:全体",
+   "jp": "全体",
+   "kana": "ぜんたい",
+   "es": [
+    "conjunto (el todo)"
+   ],
+   "pos": "n",
+   "note": "El total de algo: 全体の三割, 全体として."
+  },
+  {
+   "id": "v:全国",
+   "jp": "全国",
+   "kana": "ぜんこく",
+   "es": [
+    "todo el país (a nivel nacional)"
+   ],
+   "pos": "n",
+   "note": "Se usa 全国で, 全国の. 全国大会: torneo nacional."
+  },
+  {
+   "id": "v:全く",
+   "jp": "全く",
+   "kana": "まったく",
+   "es": [
+    "totalmente (del todo)"
+   ],
+   "pos": "adv",
+   "note": "Con negación significa 'en absoluto': 全く分からない. También: 'de verdad' como queja: まったく、もう."
+  },
+  {
+   "id": "v:役",
+   "jp": "役",
+   "kana": "やく",
+   "es": [
+    "papel (rol que se desempeña)"
+   ],
+   "pos": "n",
+   "note": "Rol en una obra o en un grupo: 主役, 役をやる. Suena igual que 約 (u86) y que やく (asar, u47)."
+  },
+  {
+   "id": "v:役に立つ",
+   "jp": "役に立つ",
+   "kana": "やくにたつ",
+   "es": [
+    "servir (ser útil)"
+   ],
+   "pos": "exp",
+   "note": "Se usa 〜の役に立つ; negativo: 役に立たない. También existe 役立つ."
+  },
+  {
+   "id": "v:役目",
+   "jp": "役目",
+   "kana": "やくめ",
+   "es": [
+    "cometido (función que le toca a uno)"
+   ],
+   "pos": "n",
+   "note": "Lo que uno debe hacer por su posición: 役目を果たす. No es un papel de actor (役)."
+  },
+  {
+   "id": "v:役員",
+   "jp": "役員",
+   "kana": "やくいん",
+   "es": [
+    "directivo (miembro de la dirección)"
+   ],
+   "pos": "n",
+   "note": "Persona con un cargo en una empresa o asociación: 会社の役員, 町内会の役員."
+  },
+  {
+   "id": "v:構う",
+   "jp": "構う",
+   "kana": "かまう",
+   "es": [
+    "importar (prestar atención o hacer caso)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Casi siempre con negación o permiso: かまいません, 構わないで. 構わない: 'no importa, está bien'."
+  },
+  {
+   "id": "v:結構",
+   "jp": "結構",
+   "kana": "けっこう",
+   "es": [
+    "bastante (más de lo esperado)"
+   ],
+   "pos": "adv",
+   "note": "Adverbio: 結構おいしい. Como adjetivo, 結構です significa también \"no, gracias\" (más formal)."
+  },
+  {
+   "id": "v:首相",
+   "jp": "首相",
+   "kana": "しゅしょう",
+   "es": [
+    "primer ministro (jefe de gobierno)"
+   ],
+   "pos": "n",
+   "note": "Cabeza del gobierno, p. ej. de Japón: 首相官邸. No es el jefe de Estado."
+  },
+  {
+   "id": "v:相当",
+   "jp": "相当",
+   "kana": "そうとう",
+   "es": [
+    "considerable (bastante fuerte)"
+   ],
+   "pos": "adj-na",
+   "note": "También adverbio: 相当疲れた, 相当な金額. Intensidad algo mayor que 結構."
+  },
+  {
+   "id": "v:相互",
+   "jp": "相互",
+   "kana": "そうご",
+   "es": [
+    "mutuo (recíproco)"
+   ],
+   "pos": "n",
+   "note": "Se usa con の o en compuestos: 相互理解, 相互に."
+  },
+  {
+   "id": "v:面談",
+   "jp": "面談",
+   "kana": "めんだん",
+   "es": [
+    "entrevista (reunión cara a cara)"
+   ],
+   "pos": "vs",
+   "note": "Reunión formal individual: 面談する, 三者面談. No es 'entrevista periodística'."
+  },
+  {
+   "id": "v:草",
+   "jp": "草",
+   "kana": "くさ",
+   "es": [
+    "pasto (hierba)"
+   ],
+   "pos": "n",
+   "note": "Lo que crece en el suelo, esp. el yuyo: 草を刈る. 草花 es el compuesto con flores."
+  },
+  {
+   "id": "v:雑草",
+   "jp": "雑草",
+   "kana": "ざっそう",
+   "es": [
+    "yuyo (maleza)"
+   ],
+   "pos": "n",
+   "note": "Planta que crece sin querer: 雑草を抜く."
+  },
+  {
+   "id": "v:雑",
+   "jp": "雑",
+   "kana": "ざつ",
+   "es": [
+    "descuidado (hecho a las apuradas)"
+   ],
+   "pos": "adj-na",
+   "note": "Hecho sin cuidado: 雑な仕事, 雑に扱う. Es 'tosco', no 'variado'."
+  },
+  {
+   "id": "v:物置",
+   "jp": "物置",
+   "kana": "ものおき",
+   "es": [
+    "cuarto de trastos (o cobertizo)"
+   ],
+   "pos": "n",
+   "note": "Cuarto o cobertizo para guardar cosas."
+  },
+  {
+   "id": "v:置き場",
+   "jp": "置き場",
+   "kana": "おきば",
+   "es": [
+    "lugar para dejar (depósito)"
+   ],
+   "pos": "n",
+   "note": "Sitio donde se deja algo: 自転車置き場, ごみ置き場. 場 se lee ば."
+  },
+  {
+   "id": "v:目次",
+   "jp": "目次",
+   "kana": "もくじ",
+   "es": [
+    "índice (tabla de contenidos)"
+   ],
+   "pos": "n",
+   "note": "Lectura on: もく + じ (目 モク, 次 ジ). Está al comienzo de un libro."
+  },
+  {
+   "id": "v:次回",
+   "jp": "次回",
+   "kana": "じかい",
+   "es": [
+    "próxima vez (próxima edición)"
+   ],
+   "pos": "n",
+   "note": "Se usa 次回は. Ojo: 次 se lee じ aquí, no つぎ."
+  },
+  {
+   "id": "v:つぎつぎ",
+   "jp": "つぎつぎ",
+   "kana": "つぎつぎ",
+   "es": [
+    "uno tras otro (en sucesión)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 次々. Se usa con に: 次々に起こる."
+  },
+  {
+   "id": "v:決断",
+   "jp": "決断",
+   "kana": "けつだん",
+   "es": [
+    "decisión firme (tomada tras dudar)"
+   ],
+   "pos": "vs",
+   "note": "Resolver con valentía: 決断する, 決断を下す. Más fuerte que 決定."
+  },
+  {
+   "id": "v:ポリープ",
+   "jp": "ポリープ",
+   "kana": "ポリープ",
+   "es": [
+    "pólipo"
+   ],
+   "pos": "n",
+   "note": "Del inglés polyp; pequeño bulto que crece sobre una mucosa."
+  },
+  {
+   "id": "v:しどう",
+   "jp": "しどう",
+   "kana": "しどう",
+   "es": [
+    "instrucción (guiar a otros en su aprendizaje)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 指導. Enseñar o dirigir a otros: 指導する, 指導者."
+  },
+  {
+   "id": "v:後任",
+   "jp": "後任",
+   "kana": "こうにん",
+   "es": [
+    "sucesor en el cargo"
+   ],
+   "pos": "n",
+   "note": "Quien reemplaza a alguien en un puesto: 後任に引き継ぐ. Contrario: 前任."
+  },
+  {
+   "id": "v:草花",
+   "jp": "草花",
+   "kana": "くさばな",
+   "es": [
+    "plantas con flor"
+   ],
+   "pos": "n",
+   "note": "Plantas pequeñas con flor, de jardín o de campo."
+  },
+  {
+   "id": "v:草むしり",
+   "jp": "草むしり",
+   "kana": "くさむしり",
+   "es": [
+    "desmalezado (arrancar yuyos)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 草むしりをする: arrancar yuyos a mano. むしる = arrancar."
+  },
+  {
+   "id": "v:全力",
+   "jp": "全力",
+   "kana": "ぜんりょく",
+   "es": [
+    "toda la fuerza (a fondo)"
+   ],
+   "pos": "n",
+   "note": "Se usa 全力で, 全力を尽くす. Con toda la fuerza que uno tiene."
+  },
+  {
+   "id": "v:なごり",
+   "jp": "なごり",
+   "kana": "なごり",
+   "es": [
+    "resto (huella de lo que pasó)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 名残. Lo que queda de algo que se va: 夏の名残, 名残惜しい."
+  },
+  {
+   "id": "v:しだいに",
+   "jp": "しだいに",
+   "kana": "しだいに",
+   "es": [
+    "poco a poco (gradualmente)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 次第に. Con un cambio sostenido y sin acción deliberada: 次第に暗くなる."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:完",
+   "ch": "完",
+   "es": [
+    "completo",
+    "terminar"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "el techo de una casa"
+    },
+    {
+     "p": "元",
+     "es": "origen, principio"
+    }
+   ],
+   "mn": "Un techo (宀) sobre el origen (元): la casa se levantó desde el principio hasta ponerle el techo y quedó completa. Se lee カン en 完全 (かんぜん) y 完成 (かんせい).",
+   "words": [
+    "v:完全",
+    "v:完成"
+   ]
+  },
+  {
+   "id": "j:全",
+   "ch": "全",
+   "es": [
+    "todo",
+    "entero"
+   ],
+   "on": [
+    "ゼン"
+   ],
+   "kun": [
+    "まった"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "入",
+     "es": "una flecha que se mete por una abertura"
+    },
+    {
+     "p": "王",
+     "es": "un rey"
+    }
+   ],
+   "mn": "Algo que entra (入) hasta la corte del rey (王): no se queda nada afuera, es todo. Se lee ゼン en 全体, 全国, 全力 y 完全, y まった en 全く.",
+   "words": [
+    "v:全体",
+    "v:全国",
+    "v:全く",
+    "v:全力",
+    "v:完全"
+   ]
+  },
+  {
+   "id": "j:役",
+   "ch": "役",
+   "es": [
+    "papel",
+    "cargo"
+   ],
+   "on": [
+    "ヤク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "un paso en el camino"
+    },
+    {
+     "p": "殳",
+     "es": "una mano que sostiene un palo"
+    }
+   ],
+   "mn": "Un paso (彳) y una mano con un palo (殳): quien da el paso y toma lo que le toca hacer, su papel. Se lee ヤク en 役, 役目, 役員 y 役に立つ.",
+   "words": [
+    "v:役",
+    "v:役に立つ",
+    "v:役目",
+    "v:役員"
+   ]
+  },
+  {
+   "id": "j:構",
+   "ch": "構",
+   "es": [
+    "armar",
+    "ocuparse de"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "かま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol, madera"
+    },
+    {
+     "p": "冓",
+     "es": "piezas cruzadas, un armazón"
+    }
+   ],
+   "mn": "Madera (木) con piezas que se cruzan (冓): un armazón que se arma. Para el verbo, pensá en alguien que se ocupa de armar algo: 構う (かまう), prestar atención. Se lee コウ en 結構.",
+   "words": [
+    "v:構う",
+    "v:結構"
+   ]
+  },
+  {
+   "id": "j:相",
+   "ch": "相",
+   "es": [
+    "mutuo",
+    "aspecto"
+   ],
+   "on": [
+    "ソウ",
+    "ショウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "目",
+     "es": "un ojo"
+    }
+   ],
+   "mn": "Un árbol (木) y un ojo (目) que lo mira: uno frente al otro, mutuamente. Se lee ソウ en 相当 y 相互, y ショウ en 首相 (しゅしょう).",
+   "words": [
+    "v:相当",
+    "v:相互",
+    "v:首相"
+   ],
+   "confuse": [
+    "j:想"
+   ]
+  },
+  {
+   "id": "j:談",
+   "ch": "談",
+   "es": [
+    "conversar",
+    "charla"
+   ],
+   "on": [
+    "ダン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "炎",
+     "es": "dos fuegos, uno sobre otro"
+    }
+   ],
+   "mn": "Palabras (言) que arden como una llama (炎): una charla animada, cara a cara. Se lee ダン en 面談 (めんだん).",
+   "words": [
+    "v:面談"
+   ]
+  },
+  {
+   "id": "j:草",
+   "ch": "草",
+   "es": [
+    "pasto",
+    "yuyo"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [
+    "くさ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas, una planta"
+    },
+    {
+     "p": "早",
+     "es": "temprano"
+    }
+   ],
+   "mn": "Hierbas (艹) que brotaron temprano (早): el pasto asoma antes que nada. Se lee くさ en 草, 草花 y 草むしり, y ソウ en 雑草 (ざっそう).",
+   "words": [
+    "v:草",
+    "v:雑草",
+    "v:草花",
+    "v:草むしり"
+   ]
+  },
+  {
+   "id": "j:雑",
+   "ch": "雑",
+   "es": [
+    "mezclado",
+    "descuidado"
+   ],
+   "on": [
+    "ザツ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "九",
+     "es": "un 9 con gancho"
+    },
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "隹",
+     "es": "un pajarito"
+    }
+   ],
+   "mn": "Un nueve (九) y un árbol (木) a un lado, un pajarito (隹) al otro: de todo un poco, mezclado, sin orden. Se lee ザツ en 雑 y ザッ en 雑草 (ざっそう).",
+   "words": [
+    "v:雑",
+    "v:雑草"
+   ]
+  },
+  {
+   "id": "j:置",
+   "ch": "置",
+   "es": [
+    "poner",
+    "dejar"
+   ],
+   "on": [],
+   "kun": [
+    "お"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "罒",
+     "es": "red (arriba)"
+    },
+    {
+     "p": "直",
+     "es": "derecho, recto"
+    }
+   ],
+   "mn": "Una red (罒) sobre algo derecho (直): lo dejás bien puesto en su lugar. Se lee お(く) en 置き場 (おきば) y en 物置 (ものおき).",
+   "words": [
+    "v:置き場",
+    "v:物置"
+   ],
+   "confuse": [
+    "j:直"
+   ]
+  },
+  {
+   "id": "j:次",
+   "ch": "次",
+   "es": [
+    "siguiente",
+    "próximo"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "つぎ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "冫",
+     "es": "dos gotas de hielo"
+    },
+    {
+     "p": "欠",
+     "es": "una persona con la boca bien abierta, bostezando"
+    }
+   ],
+   "mn": "Dos gotas (冫) junto a alguien que bosteza (欠): espera su turno, el que sigue. Se lee ジ en 目次 (もくじ) y 次回 (じかい).",
+   "words": [
+    "v:目次",
+    "v:次回"
+   ],
+   "confuse": [
+    "j:欠"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:tokoro-datta",
+   "title": "〜ところだった — casi… (y no pasó; nuevo uso de ところ)",
+   "pattern": "[verbo dic.／ない] ところだった",
+   "explain": "Cuando algo estuvo a un paso de pasar y por suerte no pasó: わすれるところでした es \"por poco me olvido\", y no me olvidé. Casi siempre cuenta una mala consecuencia que se evitó, y por eso lo acompañan もう少しで o あぶなく. Va con el verbo en forma de diccionario (también en ない: おくれないところだった, \"por poco no llego\"). El error típico es usarlo para algo que sí pasó: eso se dice わすれてしまった.",
+   "contrast": "ところ de u61 (食べるところです) dice \"estoy por…\" y describe el momento, sin drama; ところだった mira atrás y respira: \"zafé\". Y そうになる (u70) describe el casi físico, que ya empezó a pasar (ころびそうになった: me tambaleé); con ところだった ni siquiera empezó, y sirve para descuidos (わすれるところ)."
+  },
+  {
+   "id": "g:sou-ni-nai",
+   "title": "〜そうにない／〜そうもない — no parece que vaya a…",
+   "pattern": "[raíz del verbo] そうに ない／そうも ない",
+   "explain": "Es una predicción negativa a partir de lo que ves ahora: 終わりそうにありません, \"no parece que vaya a terminar\". そうもない dice lo mismo, un poco más enfático. Se une a la raíz del verbo (la de ます): 間に合いそうにない. Con verbos, no uses そうじゃない para esto; ese se reserva para adjetivos (おいしそうじゃない, \"no se ve rico\").",
+   "contrast": "〜そう de u42 dice \"parece que va a…\" en positivo (雨がふりそうだ); そうにない es su negativo. No lo mezcles con 〜そうだ de u54 (\"dicen que…\"), que va después de la forma simple: ふるそうだ. Y que no te confunda con そうになる (u70), \"casi…\"."
+  },
+  {
+   "id": "g:tsumori-de",
+   "title": "〜たつもり／〜つもりで — creía que…; como si… (nuevo uso de つもり)",
+   "pattern": "[verbo た／adj い／sust の] つもり(だった)／[verbo た／sust の] つもりで",
+   "explain": "Dos usos nuevos. 〜たつもりだった es \"creía haber…\": かぎをしめたつもりでしたが、開いていました; la realidad desmintió lo que yo daba por hecho. Con adjetivo い o sustantivo + の dice \"creía ser…\": まだわかいつもりでした. 〜つもりで es \"como si…\": 新しい店長になったつもりで見てください. El error típico es leer 〜たつもり como intención: la intención va con el verbo en diccionario.",
+   "contrast": "つもり de u38 (行くつもりです) es lo que pienso hacer, con verbo en diccionario. Acá se mira lo ya hecho (o lo que uno se creía) y casi siempre hay sorpresa. Con 〜と思っていた (u37) creías algo sin más; つもりだった agrega \"yo estaba seguro, y no era así\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u89-01",
+   "jp": "よごれたままですが、構いませんか。",
+   "es": "Vengo así, todavía sucio. ¿No te molesta?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "よごれた",
+     "v": "v:よごれる"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "構いません",
+     "r": "かまいません",
+     "v": "v:構う"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-02",
+   "jp": "雑草はつぎつぎに出てきて、少なくなりそうにありません。",
+   "es": "Los yuyos salen uno tras otro y no parece que vayan a disminuir.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "雑草",
+     "r": "ざっそう",
+     "v": "v:雑草"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つぎつぎ",
+     "v": "v:つぎつぎ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "きて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少なく",
+     "r": "すくなく",
+     "v": "v:少ない"
+    },
+    {
+     "t": "なり",
+     "v": "v:なる"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-nai"
+   ]
+  },
+  {
+   "id": "s:u89-03",
+   "jp": "あきのなごりの落ち葉は、しだいに少なくなって、よるも相当さむくなりました。",
+   "es": "Las hojas caídas, lo que queda del otoño, son cada vez menos, y las noches ya se pusieron bastante frías.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あき",
+     "v": "v:あき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "なごり",
+     "v": "v:なごり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "落ち葉",
+     "r": "おちば",
+     "v": "v:落ち葉"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しだいに",
+     "v": "v:しだいに"
+    },
+    {
+     "t": "少なく",
+     "r": "すくなく",
+     "v": "v:少ない"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "相当",
+     "r": "そうとう",
+     "v": "v:相当"
+    },
+    {
+     "t": "さむく",
+     "v": "v:さむい"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-04",
+   "jp": "土手全体は、結構ひろくて、全力で草むしりをしても、おわりそうもありません。",
+   "es": "El terraplén entero es bastante extenso: aunque arranque yuyos a fondo, no parece que vaya a terminar.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "土手",
+     "r": "どて",
+     "v": "v:土手"
+    },
+    {
+     "t": "全体",
+     "r": "ぜんたい",
+     "v": "v:全体"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "結構",
+     "r": "けっこう",
+     "v": "v:結構"
+    },
+    {
+     "t": "ひろくて",
+     "v": "v:ひろい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "全力",
+     "r": "ぜんりょく",
+     "v": "v:全力"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "草むしり",
+     "r": "くさむしり",
+     "v": "v:草むしり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おわり",
+     "v": "v:おわる"
+    },
+    {
+     "t": "そうも",
+     "g": "g:sou-ni-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-nai"
+   ]
+  },
+  {
+   "id": "s:u89-05",
+   "jp": "あの草花は花見に間に合いそうにありませんが、世話はつづけます。",
+   "es": "No parece que esas plantitas lleguen a tiempo para el hanami, pero las sigo cuidando.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "草花",
+     "r": "くさばな",
+     "v": "v:草花"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "花見",
+     "r": "はなみ",
+     "v": "v:花見"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "間に合い",
+     "r": "まにあい",
+     "v": "v:間に合う"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "世話",
+     "r": "せわ",
+     "v": "v:世話"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つづけます",
+     "v": "v:つづける"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-nai"
+   ],
+   "build": {
+    "chunks": [
+     "あの草花は",
+     "花見に",
+     "間に合いそうにありませんが",
+     "世話は",
+     "つづけます"
+    ],
+    "alts": [
+     [
+      "花見に",
+      "あの草花は",
+      "間に合いそうにありませんが",
+      "世話は",
+      "つづけます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u89-06",
+   "jp": "さっきも、雑に草むしりをして、草花までだめにするところでした。",
+   "es": "Hace un rato, por arrancar yuyos a las apuradas, casi arruino hasta las plantitas.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雑",
+     "r": "ざつ",
+     "v": "v:雑"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "草むしり",
+     "r": "くさむしり",
+     "v": "v:草むしり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "草花",
+     "r": "くさばな",
+     "v": "v:草花"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "だめ",
+     "v": "v:だめ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-datta"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-datta"
+   ],
+   "build": {
+    "chunks": [
+     "さっきも",
+     "雑に",
+     "草むしりをして",
+     "草花まで",
+     "だめにする",
+     "ところでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u89-07",
+   "jp": "けんさのけっかはどうでしたか。",
+   "es": "¿Cómo salió el resultado del control?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-08",
+   "jp": "ポリープは小さくてもう取り出してもらいました。",
+   "es": "El pólipo era chico, y ya me lo sacaron.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ポリープ",
+     "v": "v:ポリープ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "小さくて",
+     "r": "ちいさくて",
+     "v": "v:小さい"
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "取り出して",
+     "r": "とりだして",
+     "v": "v:取り出す"
+    },
+    {
+     "t": "もらいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-09",
+   "jp": "けっかを聞きに行くのを、もう少しでわすれるところでした。",
+   "es": "Por poco me olvido de ir a escuchar el resultado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞き",
+     "r": "きき",
+     "v": "v:聞く"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "わすれる",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-datta"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-datta"
+   ],
+   "build": {
+    "chunks": [
+     "けっかを",
+     "聞きに行くのを",
+     "もう少しで",
+     "わすれるところでした"
+    ],
+    "alts": [
+     [
+      "もう少しで",
+      "けっかを",
+      "聞きに行くのを",
+      "わすれるところでした"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u89-10",
+   "jp": "まだわかいつもりでしたが、六十五さいになりました。",
+   "es": "Creía que todavía era joven, pero cumplí sesenta y cinco.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "わかい",
+     "v": "v:わかい"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori-de"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "さい",
+     "v": "v:〜さい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori-de"
+   ]
+  },
+  {
+   "id": "s:u89-11",
+   "jp": "毎年けんさをうけることになって、次回は来年の十二月です。",
+   "es": "Quedó decidido que me haga el control todos los años; el próximo es en diciembre del año que viene.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "毎年",
+     "r": "まいとし",
+     "v": "v:毎年"
+    },
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "うける",
+     "v": "v:うける"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "次回",
+     "r": "じかい",
+     "v": "v:次回"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "v": "v:来年"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "十二月",
+     "r": "じゅうにがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-12",
+   "jp": "役員との面談で、四月から全国の新しい店長をしどうする決断をしました。",
+   "es": "En la entrevista con un directivo, decidí que desde abril voy a instruir a los encargados nuevos de todo el país.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "役員",
+     "r": "やくいん",
+     "v": "v:役員"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "面談",
+     "r": "めんだん",
+     "v": "v:面談"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "全国",
+     "r": "ぜんこく",
+     "v": "v:全国"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しどう",
+     "v": "v:しどう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "決断",
+     "r": "けつだん",
+     "v": "v:決断"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "役員との面談で",
+     "四月から",
+     "全国の新しい店長を",
+     "しどうする",
+     "決断をしました"
+    ],
+    "alts": [
+     [
+      "役員との面談で",
+      "全国の新しい店長を",
+      "四月から",
+      "しどうする",
+      "決断をしました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u89-13",
+   "jp": "ここでのしごとは三月までで、後任は四月に来るそうです。",
+   "es": "Mi trabajo acá llega hasta marzo, y me dicen que el reemplazo llega en abril.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "三月",
+     "r": "さんがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "後任",
+     "r": "こうにん",
+     "v": "v:後任"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ここでのしごとは",
+     "三月までで",
+     "後任は",
+     "四月に",
+     "来るそうです"
+    ],
+    "alts": [
+     [
+      "ここでのしごとは",
+      "三月までで",
+      "四月に",
+      "後任は",
+      "来るそうです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u89-14",
+   "jp": "さびしくなりますが、店長のけいけんは、きっと役に立ちます。",
+   "es": "Va a ser triste sin vos, pero tu experiencia va a servir, seguro.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "さびしく",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けいけん",
+     "v": "v:けいけん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "役に立ちます",
+     "r": "やくにたちます",
+     "v": "v:役に立つ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-15",
+   "jp": "この店のよるを見守るのが役目でしたが、四月からは、おしえる役です。",
+   "es": "Mi cometido era velar por las noches de este local; desde abril mi papel es enseñar.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見守る",
+     "r": "みまもる",
+     "v": "v:見守る"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "役目",
+     "r": "やくめ",
+     "v": "v:役目"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おしえる",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "役",
+     "r": "やく",
+     "v": "v:役"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "この店のよるを",
+     "見守るのが",
+     "役目でしたが",
+     "四月からは",
+     "おしえる役です"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u89-16",
+   "jp": "送ったつもりでしたが、へんじは引き出しの中にあって、期限におくれるところでした。",
+   "es": "Creía haberla mandado, pero la respuesta estaba en el cajón, y por poco me paso del plazo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "送った",
+     "r": "おくった",
+     "v": "v:送る"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori-de"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "へんじ",
+     "v": "v:へんじ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "引き出し",
+     "r": "ひきだし",
+     "v": "v:引き出し"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あって",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "期限",
+     "r": "きげん",
+     "v": "v:期限"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おくれる",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-datta"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori-de",
+    "g:tokoro-datta"
+   ]
+  },
+  {
+   "id": "s:u89-17",
+   "jp": "物置のかぎをしめたつもりでしたが、開いていました。",
+   "es": "Creía haber cerrado con llave el cuarto de trastos, pero estaba abierto.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "物置",
+     "r": "ものおき",
+     "v": "v:物置"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かぎ",
+     "v": "v:かぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しめた",
+     "v": "v:しめる"
+    },
+    {
+     "t": "つもり",
+     "g": "g:tsumori-de"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "開いて",
+     "r": "あいて",
+     "v": "v:開く"
+    },
+    {
+     "t": "いました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori-de"
+   ]
+  },
+  {
+   "id": "s:u89-18",
+   "jp": "ノートの目次を書くのを、わすれるところでしたが、やっと完成しました。",
+   "es": "Por poco me olvido de escribir el índice del cuaderno, pero por fin quedó terminado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "目次",
+     "r": "もくじ",
+     "v": "v:目次"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書く",
+     "r": "かく",
+     "v": "v:書く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わすれる",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-datta"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やっと",
+     "v": "v:やっと"
+    },
+    {
+     "t": "完成",
+     "r": "かんせい",
+     "v": "v:完成"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-datta"
+   ]
+  },
+  {
+   "id": "s:u89-19",
+   "jp": "新しい店長になったつもりで、店全体を見てください。",
+   "es": "Mirá todo el local como si fueras el encargado nuevo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "つもりで",
+     "g": "g:tsumori-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "全体",
+     "r": "ぜんたい",
+     "v": "v:全体"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsumori-de"
+   ],
+   "build": {
+    "chunks": [
+     "新しい店長に",
+     "なったつもりで",
+     "店全体を",
+     "見てください"
+    ],
+    "alts": [
+     [
+      "店全体を",
+      "新しい店長に",
+      "なったつもりで",
+      "見てください"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u89-20",
+   "jp": "テレビの首相の話は、全くおわりそうにありませんね。",
+   "es": "El discurso del primer ministro en la tele no parece que vaya a terminar para nada.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "テレビ",
+     "v": "v:テレビ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "首相",
+     "r": "しゅしょう",
+     "v": "v:首相"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "全く",
+     "r": "まったく",
+     "v": "v:全く"
+    },
+    {
+     "t": "おわり",
+     "v": "v:おわる"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-nai"
+   ]
+  },
+  {
+   "id": "s:u89-21",
+   "jp": "完全にはおしえられなくても、相互の信頼があれば、だいじょうぶです。",
+   "es": "Aunque no se pueda enseñar todo a la perfección, con confianza mutua alcanza.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "完全",
+     "r": "かんぜん",
+     "v": "v:完全"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おしえられなくて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "相互",
+     "r": "そうご",
+     "v": "v:相互"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "信頼",
+     "r": "しんらい",
+     "v": "v:信頼"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u89-22",
+   "jp": "集めた草は、ごみ置き場にはこんでおきました。",
+   "es": "Los yuyos que junté ya los llevé al lugar de la basura.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "集めた",
+     "r": "あつめた",
+     "v": "v:集める"
+    },
+    {
+     "t": "草",
+     "r": "くさ",
+     "v": "v:草"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ごみ",
+     "v": "v:ごみ"
+    },
+    {
+     "t": "置き場",
+     "r": "おきば",
+     "v": "v:置き場"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "はこんで",
+     "v": "v:はこぶ"
+    },
+    {
+     "t": "おきました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "集めた草は",
+     "ごみ置き場に",
+     "はこんでおきました"
+    ],
+    "alts": [
+     [
+      "ごみ置き場に",
+      "集めた草は",
+      "はこんでおきました"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La decisión de diciembre",
+  "lines": [
+   {
+    "narr": "Mediados de diciembre, noche seca y fría. Mori entra con guantes de jardín y barro en las rodillas, y deja sobre el mostrador el sobre de la cadena: ahora tiene la respuesta adentro."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-01"
+   },
+   {
+    "narr": "Le decís que pase. Mori se saca los guantes, huele a tierra fría, y cuenta del terraplén."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u89-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-08"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-09"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-10"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-12"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u89-14"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u89-15"
+   }
+  ],
+  "recap": "La última vez, Mori te contó que lo habían llamado del hospital para repetir el control y que el jueves le harían una endoscopía («probablemente no es nada»). Te dejó los papeles de la cadena y, a la vuelta del hospital, aprovechó para sembrar en el terraplén.",
+  "hook": "Mori deja el local en abril y nunca dijo por qué pidió trabajar justamente acá. ¿Lo va a contar antes de irse?",
+  "questions": [
+   {
+    "q": "¿Qué dice Mori de las plantas del terraplén?",
+    "options": [
+     "Que no parece que lleguen a tiempo para el hanami, pero las va a seguir cuidando",
+     "Que las va a arrancar porque son yuyos",
+     "Que ya florecieron"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo salió el control de Mori?",
+    "options": [
+     "Tenía un pólipo chico y ya se lo sacaron",
+     "No le encontraron nada",
+     "Tiene que operarse otra vez este mes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué decidió Mori para abril?",
+    "options": [
+     "Formar encargados nuevos y dejar el local",
+     "Jubilarse del todo",
+     "Quedarse a cargo de la noche"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

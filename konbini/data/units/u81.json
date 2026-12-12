@@ -1,0 +1,2311 @@
+{
+ "id": "u81",
+ "n": 81,
+ "level": "N3",
+ "title": "Noche de tifón",
+ "theme": "Hacer frente: 〜最中に, 〜につき, 〜(よ)うとする, 〜一方",
+ "character": "c:mio",
+ "intro": "Septiembre, noche de tifón: el viento sacude los vidrios y el agua corre por la vereda. En la puerta, un cartel escrito a mano por Mio; en la trastienda, una frazada y un termómetro.",
+ "vocab": [
+  {
+   "id": "v:吹く",
+   "jp": "吹く",
+   "kana": "ふく",
+   "es": [
+    "soplar (el viento)"
+   ],
+   "pos": "v5",
+   "note": "Suena igual que 服 (ropa, u04): aquí es el viento que sopla."
+  },
+  {
+   "id": "v:危ない",
+   "jp": "危ない",
+   "kana": "あぶない",
+   "es": [
+    "peligroso (que puede causar daño)",
+    "¡cuidado!"
+   ],
+   "pos": "adj-i",
+   "note": "Habla cotidiana; 危険 (きけん) es más formal. Como interjección: ¡危ない! = ¡cuidado!."
+  },
+  {
+   "id": "v:最中",
+   "jp": "最中",
+   "kana": "さいちゅう",
+   "es": [
+    "en pleno (en medio de algo en curso)"
+   ],
+   "pos": "n",
+   "note": "Se usa como 〜の最中に; más enfático que 〜ているとき."
+  },
+  {
+   "id": "v:最高",
+   "jp": "最高",
+   "kana": "さいこう",
+   "es": [
+    "lo mejor (el máximo)",
+    "buenísimo"
+   ],
+   "pos": "adj-na",
+   "note": "Opuesto: 最低 (lo más bajo). En la charla, 最高！ es «¡buenísimo!»."
+  },
+  {
+   "id": "v:最悪",
+   "jp": "最悪",
+   "kana": "さいあく",
+   "es": [
+    "lo peor (pésimo)"
+   ],
+   "pos": "adj-na",
+   "note": "Se dice 最悪の場合 «en el peor de los casos»."
+  },
+  {
+   "id": "v:最も",
+   "jp": "最も",
+   "kana": "もっとも",
+   "es": [
+    "el más (superlativo formal)"
+   ],
+   "pos": "adv",
+   "note": "Más formal que 一番. Ojo: 最 se lee さい en 最高 y 最悪, pero もっとも en 最も."
+  },
+  {
+   "id": "v:流れる",
+   "jp": "流れる",
+   "kana": "ながれる",
+   "es": [
+    "correr (fluir un líquido o el tiempo)"
+   ],
+   "pos": "v1",
+   "note": "Transitivo: 流す."
+  },
+  {
+   "id": "v:流す",
+   "jp": "流す",
+   "kana": "ながす",
+   "es": [
+    "hacer correr (verter, dar curso al agua)",
+    "echar"
+   ],
+   "pos": "v5",
+   "note": "Transitivo de 流れる; también «tirar la cadena» (トイレを流す)."
+  },
+  {
+   "id": "v:流行",
+   "jp": "流行",
+   "kana": "りゅうこう",
+   "es": [
+    "ponerse de moda (estar en boga)",
+    "difundirse (epidemia)"
+   ],
+   "pos": "vs",
+   "note": "También se lee はやり como sustantivo; 流行る (はやる) es el verbo."
+  },
+  {
+   "id": "v:落とし物",
+   "jp": "落とし物",
+   "kana": "おとしもの",
+   "es": [
+    "objeto perdido (que se cayó)"
+   ],
+   "pos": "n",
+   "note": "Algo que a alguien se le cayó o se le perdió por ahí; わすれもの (u41) es lo que alguien se olvidó en un lugar."
+  },
+  {
+   "id": "v:破る",
+   "jp": "破る",
+   "kana": "やぶる",
+   "es": [
+    "rasgar (romper papel o tela)",
+    "quebrantar"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo: 破れる. También 約束を破る (romper una promesa)."
+  },
+  {
+   "id": "v:破れる",
+   "jp": "破れる",
+   "kana": "やぶれる",
+   "es": [
+    "romperse (rasgarse una tela o papel)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo de 破る. Cosas duras: 壊れる."
+  },
+  {
+   "id": "v:飛ばす",
+   "jp": "飛ばす",
+   "kana": "とばす",
+   "es": [
+    "hacer volar (lanzar al aire)",
+    "saltarse"
+   ],
+   "pos": "v5",
+   "note": "Transitivo de 飛ぶ; también «saltear» una página."
+  },
+  {
+   "id": "v:飛び出す",
+   "jp": "飛び出す",
+   "kana": "とびだす",
+   "es": [
+    "salir disparado (lanzarse afuera de golpe)"
+   ],
+   "pos": "v5",
+   "note": "Típico: 道に飛び出す, que es peligroso."
+  },
+  {
+   "id": "v:降ろす",
+   "jp": "降ろす",
+   "kana": "おろす",
+   "es": [
+    "bajar (de un vehículo a alguien o algo)",
+    "descargar"
+   ],
+   "pos": "v5",
+   "note": "降りる es bajarse uno; 降ろす es hacer bajar. Con 下ろす (bajar algo) suenan igual."
+  },
+  {
+   "id": "v:以降",
+   "jp": "以降",
+   "kana": "いこう",
+   "es": [
+    "a partir de (en adelante, incluido)"
+   ],
+   "pos": "n",
+   "note": "三時以降: de las tres en adelante. Opuesto: 以前."
+  },
+  {
+   "id": "v:公害",
+   "jp": "公害",
+   "kana": "こうがい",
+   "es": [
+    "contaminación (daño público)"
+   ],
+   "pos": "n",
+   "note": "Daño a la población por fábricas, humo, ruido, agua sucia."
+  },
+  {
+   "id": "v:ひがい",
+   "jp": "ひがい",
+   "kana": "ひがい",
+   "es": [
+    "daños (perjuicio sufrido)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 被害: 被害が出る／被害を受ける es sufrir daños."
+  },
+  {
+   "id": "v:自然",
+   "jp": "自然",
+   "kana": "しぜん",
+   "es": [
+    "natural (que sale solo, sin forzar)",
+    "naturaleza"
+   ],
+   "pos": "adj-na",
+   "note": "Como sustantivo es «la naturaleza» (自然が多い); como adjetivo な y adverbio (自然に) es «natural, sin forzar»."
+  },
+  {
+   "id": "v:当然",
+   "jp": "当然",
+   "kana": "とうぜん",
+   "es": [
+    "obvio (como es natural, por supuesto)"
+   ],
+   "pos": "adj-na",
+   "note": "当然だ: es lógico. Más fuerte que もちろん."
+  },
+  {
+   "id": "v:あらし",
+   "jp": "あらし",
+   "kana": "あらし",
+   "es": [
+    "tormenta (con viento fuerte)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 嵐; en kana en esta noche. Más fuerte que 雨."
+  },
+  {
+   "id": "v:ていでん",
+   "jp": "ていでん",
+   "kana": "ていでん",
+   "es": [
+    "corte de luz (apagón)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 停電; 停電する es cortarse la luz."
+  },
+  {
+   "id": "v:雨もり",
+   "jp": "雨もり",
+   "kana": "あまもり",
+   "es": [
+    "gotera (que cae por el techo)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 雨漏り."
+  },
+  {
+   "id": "v:ずぶぬれ",
+   "jp": "ずぶぬれ",
+   "kana": "ずぶぬれ",
+   "es": [
+    "empapado (mojado hasta los huesos)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe ずぶ濡れ; más fuerte que びしょびしょ."
+  },
+  {
+   "id": "v:びしょびしょ",
+   "jp": "びしょびしょ",
+   "kana": "びしょびしょ",
+   "es": [
+    "hecho una sopa (muy mojado)"
+   ],
+   "pos": "adj-na",
+   "note": "びしょびしょになる: quedar empapado; también びしょ濡れ."
+  },
+  {
+   "id": "v:運休",
+   "jp": "運休",
+   "kana": "うんきゅう",
+   "es": [
+    "servicio suspendido (cancelación de trenes o buses)"
+   ],
+   "pos": "vs",
+   "note": "Típico de aviso de estación: 全線運休."
+  },
+  {
+   "id": "v:見合わせる",
+   "jp": "見合わせる",
+   "kana": "みあわせる",
+   "es": [
+    "postergar (suspender por ahora)",
+    "mirarse"
+   ],
+   "pos": "v1",
+   "note": "En avisos: 運転を見合わせる. En otro uso, mirarse unos a otros."
+  },
+  {
+   "id": "v:ぞくぞく",
+   "jp": "ぞくぞく",
+   "kana": "ぞくぞく",
+   "es": [
+    "escalofrío (que recorre el cuerpo)"
+   ],
+   "pos": "adv",
+   "note": "ぞくぞくする: tener escalofríos, de fiebre o de emoción."
+  },
+  {
+   "id": "v:がたがた",
+   "jp": "がたがた",
+   "kana": "がたがた",
+   "es": [
+    "temblar (traquetear con ruido)"
+   ],
+   "pos": "adv",
+   "note": "Describe ventanas que vibran por el viento o alguien que tiembla de frío."
+  },
+  {
+   "id": "v:窓ガラス",
+   "jp": "窓ガラス",
+   "kana": "まどガラス",
+   "es": [
+    "vidrio de la ventana"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:強風",
+   "jp": "強風",
+   "kana": "きょうふう",
+   "es": [
+    "viento fuerte"
+   ],
+   "pos": "n",
+   "note": "Se oye en avisos meteorológicos: 強風注意報."
+  },
+  {
+   "id": "v:大雨",
+   "jp": "大雨",
+   "kana": "おおあめ",
+   "es": [
+    "lluvia torrencial (mucha lluvia)"
+   ],
+   "pos": "n",
+   "note": "Lectura おおあめ."
+  },
+  {
+   "id": "v:一晩中",
+   "jp": "一晩中",
+   "kana": "ひとばんじゅう",
+   "es": [
+    "toda la noche (de punta a punta)"
+   ],
+   "pos": "adv",
+   "note": "Lectura ひとばん, no いちばん."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:吹",
+   "ch": "吹",
+   "es": [
+    "soplar"
+   ],
+   "on": [],
+   "kun": [
+    "ふ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "口",
+     "es": "una boca"
+    },
+    {
+     "p": "欠",
+     "es": "una persona con la boca bien abierta, bostezando"
+    }
+   ],
+   "mn": "A la izquierda una boca (口) y a la derecha una persona que abre bien grande la boca (欠) y larga el aire: sopla. Es el viento que sopla, ふく. Ojo: 吹く no es 服 (ふく, la ropa).",
+   "words": [
+    "v:吹く"
+   ]
+  },
+  {
+   "id": "j:危",
+   "ch": "危",
+   "es": [
+    "peligro",
+    "peligroso"
+   ],
+   "on": [],
+   "kun": [
+    "あぶ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "危",
+     "es": "arriba, alguien parado al borde de un peñasco (厂); abajo, una figura agachada (卩)"
+    }
+   ],
+   "mn": "Alguien en el borde de un peñasco (厂) y otra figura agachada abajo, lista para caerse: eso es peligro, あぶない.",
+   "words": [
+    "v:危ない"
+   ]
+  },
+  {
+   "id": "j:最",
+   "ch": "最",
+   "es": [
+    "lo más",
+    "extremo"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "もっと"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "日",
+     "es": "arriba, una tapa con forma parecida a 日"
+    },
+    {
+     "p": "取",
+     "es": "agarrar (una oreja y una mano)"
+    }
+   ],
+   "mn": "Una tapa arriba y, abajo, 取: agarrar lo que está más arriba de todo, el máximo. Se lee サイ en 最高 y 最悪 y もっと en 最も; en 最中 es さいちゅう.",
+   "words": [
+    "v:最中",
+    "v:最高",
+    "v:最悪",
+    "v:最も"
+   ],
+   "confuse": [
+    "j:取"
+   ]
+  },
+  {
+   "id": "j:流",
+   "ch": "流",
+   "es": [
+    "fluir",
+    "corriente"
+   ],
+   "on": [
+    "リュウ"
+   ],
+   "kun": [
+    "なが"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "㐬",
+     "es": "un bebé cabeza abajo, y debajo el río (川)"
+    }
+   ],
+   "mn": "Agua (氵) y, a la derecha, un bebé cabeza abajo que se desliza sobre un río (川): todo se va corriendo. En 流れる y 流す se lee なが; en 流行, リュウ.",
+   "words": [
+    "v:流れる",
+    "v:流す",
+    "v:流行"
+   ]
+  },
+  {
+   "id": "j:落",
+   "ch": "落",
+   "es": [
+    "caer",
+    "dejar caer"
+   ],
+   "on": [],
+   "kun": [
+    "お"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas"
+    },
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "各",
+     "es": "cada uno"
+    }
+   ],
+   "mn": "Hierbas (艹) que caen al agua (氵), cada una (各) por su lado: caer, dejar caer. En 落とし物 se lee お.",
+   "words": [
+    "v:落とし物"
+   ],
+   "confuse": [
+    "j:薬"
+   ]
+  },
+  {
+   "id": "j:破",
+   "ch": "破",
+   "es": [
+    "romper",
+    "rasgar"
+   ],
+   "on": [],
+   "kun": [
+    "やぶ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "石",
+     "es": "una piedra"
+    },
+    {
+     "p": "皮",
+     "es": "la piel"
+    }
+   ],
+   "mn": "Una piedra (石) que golpea una piel (皮): se rasga, se rompe. En 破る y 破れる se lee やぶ.",
+   "words": [
+    "v:破る",
+    "v:破れる"
+   ],
+   "confuse": [
+    "j:疲"
+   ]
+  },
+  {
+   "id": "j:飛",
+   "ch": "飛",
+   "es": [
+    "volar"
+   ],
+   "on": [],
+   "kun": [
+    "と"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "飛",
+     "es": "un pájaro con las alas abiertas que despega"
+    }
+   ],
+   "mn": "Un pájaro con las alas bien abiertas que despega: volar, salir volando. En 飛ばす y 飛び出す se lee と.",
+   "words": [
+    "v:飛ばす",
+    "v:飛び出す"
+   ]
+  },
+  {
+   "id": "j:降",
+   "ch": "降",
+   "es": [
+    "bajar",
+    "caer (lluvia)"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "お"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "夅",
+     "es": "unos pies (夂) que bajan"
+    }
+   ],
+   "mn": "Una colina (阝) y, a su lado, unos pies que bajan de ella (夂): bajar, descender. En 降ろす se lee お y en 以降, コウ: de ahí en adelante, “bajando” por el tiempo.",
+   "words": [
+    "v:降ろす",
+    "v:以降"
+   ]
+  },
+  {
+   "id": "j:害",
+   "ch": "害",
+   "es": [
+    "daño"
+   ],
+   "on": [
+    "ガイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "un techo"
+    },
+    {
+     "p": "丰",
+     "es": "unos palitos cruzados"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Un techo (宀) que tapa una boca (口), atravesada por unos palos (丰): te callan y te hacen daño. Se lee ガイ en 公害.",
+   "words": [
+    "v:公害"
+   ],
+   "confuse": [
+    "j:割"
+   ]
+  },
+  {
+   "id": "j:然",
+   "ch": "然",
+   "es": [
+    "así, tal cual",
+    "de forma natural"
+   ],
+   "on": [
+    "ゼン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    },
+    {
+     "p": "犬",
+     "es": "un perro"
+    },
+    {
+     "p": "灬",
+     "es": "cuatro llamitas (fuego)"
+    }
+   ],
+   "mn": "Carne (月) de perro (犬) sobre cuatro llamitas (灬): se hace sola, así nomás, sin forzar. Eso es lo natural. Se lee ゼン en 自然 y 当然.",
+   "words": [
+    "v:自然",
+    "v:当然"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:saichuu",
+   "title": "〜最中(に) — justo en medio de…",
+   "pattern": "[verbo ている; sust の] さいちゅう(に)",
+   "explain": "Con 最中(に) contás que algo pasó justo en el medio de una acción que estaba en curso, y casi siempre lo que pasó fue una interrupción o una sorpresa: おつりをわたしている最中に、ていでんになった es «en pleno vuelto, se cortó la luz». Va después de un verbo en ている o de un sustantivo con の (あらしの最中に). El error típico es usarlo para cualquier coincidencia o para algo que no tiene un «medio»: si no hay nada en marcha que se corte, no va.",
+   "contrast": "〜ているとき (u40) solo dice que dos cosas coinciden, sin drama; 〜あいだに (u66) es «en algún momento dentro de un lapso»; 〜ているところ (u61) marca el instante justo en que algo estaba pasando. 最中に pone el acento en lo que irrumpe en medio de algo que venía andando."
+  },
+  {
+   "id": "g:ni-tsuki",
+   "title": "〜につき — por motivo de (avisos y carteles)",
+   "pattern": "[sust] に つき",
+   "explain": "につき es «por motivo de» y vive en los carteles y avisos: quien escribe le habla al público con la voz de la institución. たいふうにつき、品物が少なくなっています es «por el tifón, queda poca mercadería». Va detrás de un sustantivo (たいふう, 雨もり, 大雨) y lo que sigue es lo que pasa o lo que se pide. El error típico es meterlo en una charla (suena a cartel hablando) o ponerlo detrás de un verbo: para eso están から y ので. Ojo: 一人につき一つ («uno por persona») es otro uso, que no es este.",
+   "contrast": "から (u25) y ので (u37) dan razones en el habla, entre personas. につき es la razón escrita, seca y sin tono personal, de quien avisa al público. Con せいで (u76) culpás a algo; con によって (u69) decís «según / por causa de»; につき solo informa el motivo de la medida."
+  },
+  {
+   "id": "g:you-to-suru",
+   "title": "〜(よ)うとする — intentar…; estar por…",
+   "pattern": "[volitiva] と する／と しない",
+   "explain": "Con 〜(よ)うとする contás que alguien hizo el gesto de hacer algo, y casi siempre la frase deja ver que no llegó o que algo lo cortó: おきようとしたけど、立てなかった es «intenté levantarme, pero no pude ponerme de pie». También sirve para «estar por» hacer algo cuando justo pasó otra cosa: うちへかえろうとしたら、バスが運休になった. Con el negativo (食べようとしない) dice que alguien ni lo intenta, que no quiere. Se arma con la forma volitiva (u44) más とする; el error típico es usarlo como «pensar en hacer» (eso es ようと思う) o como «probar a ver qué tal» (eso es てみる).",
+   "contrast": "〜てみる (u43) es probar algo para ver cómo sale, sin que importe si funciona; ようとする es el esfuerzo concreto de hacerlo, muchas veces frustrado o interrumpido. 〜(よ)うと思う (u44) queda en el pensamiento; ようとする ya es acción. Y 〜ところ (u61) señala el instante de «a punto de»; ようとする agrega que se hizo el intento."
+  },
+  {
+   "id": "g:ippou",
+   "title": "〜一方(で)／〜一方だ — mientras que…; no para de…",
+   "pattern": "[forma simple] いっぽう(で)／[verbo dic.] いっぽうだ",
+   "explain": "一方 tiene dos usos. 〜一方で, después de un verbo o un adjetivo い en forma simple, pone lado a lado dos situaciones del mismo momento, como una foto partida en dos: おきゃくさんは少ない一方で、かさは十本も売りました, «clientes hubo pocos; en cambio, vendí diez paraguas». Suena más a informe o a noticia que a charla. 〜一方だ, con el verbo en diccionario (ふえる, つよくなる, ひどくなる), dice que algo cambia en una sola dirección y no para: 雨はつよくなる一方だ. El error típico es usar 一方で para sumar dos cosas que hiciste una tras otra (タオルをかして、おちゃも出した: eso va con て), o 一方だ con algo que no es un cambio.",
+   "contrast": "が y けど (u23, u30) solo oponen dos frases; 一方で pone dos escenas lado a lado y las deja valer a las dos. 〜に対して (u72) compara dos cosas o personas; 一方で, dos situaciones. Y 〜ていく (u47) (ふえていく) solo cuenta que algo va cambiando; 一方だ subraya que sigue en la misma dirección sin señal de parar, muchas veces hacia algo que preocupa."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u81-01",
+   "jp": "たいふうにつき、品物が少なくなっています。",
+   "es": "Debido al tifón, hay poca mercadería.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たいふう",
+     "v": "v:たいふう"
+    },
+    {
+     "t": "につき",
+     "g": "g:ni-tsuki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "品物",
+     "r": "しなもの",
+     "v": "v:品物"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "少なく",
+     "r": "すくなく",
+     "v": "v:少ない"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuki"
+   ],
+   "build": {
+    "chunks": [
+     "たいふうにつき",
+     "品物が",
+     "少なくなっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-02",
+   "jp": "雨もりにつき、トイレはつかえません。",
+   "es": "Por goteras, el baño no se puede usar.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "雨もり",
+     "r": "あまもり",
+     "v": "v:雨もり"
+    },
+    {
+     "t": "につき",
+     "g": "g:ni-tsuki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "トイレ",
+     "v": "v:トイレ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つかえません",
+     "v": "v:つかう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuki"
+   ],
+   "build": {
+    "chunks": [
+     "雨もりにつき",
+     "トイレは",
+     "つかえません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-03",
+   "jp": "強風につき、電車は運転を見合わせています。",
+   "es": "Por el viento fuerte, los trenes tienen el servicio suspendido.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "強風",
+     "r": "きょうふう",
+     "v": "v:強風"
+    },
+    {
+     "t": "につき",
+     "g": "g:ni-tsuki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "v": "v:電車"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "運転",
+     "r": "うんてん",
+     "v": "v:運転"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見合わせて",
+     "r": "みあわせて",
+     "v": "v:見合わせる"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuki"
+   ]
+  },
+  {
+   "id": "s:u81-04",
+   "jp": "大雨につき、あしたのあさ以降の配送は、おくれることがあります。",
+   "es": "Por lluvias intensas, las entregas a partir de mañana por la mañana pueden demorarse.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "大雨",
+     "r": "おおあめ",
+     "v": "v:大雨"
+    },
+    {
+     "t": "につき",
+     "g": "g:ni-tsuki"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "以降",
+     "r": "いこう",
+     "v": "v:以降"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "配送",
+     "r": "はいそう",
+     "v": "v:配送"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おくれる",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuki"
+   ]
+  },
+  {
+   "id": "s:u81-05",
+   "jp": "雨もりの水を流している最中に、ずぶぬれのおきゃくさんが二人来たんですよ。",
+   "es": "Justo mientras tiraba el agua de la gotera, entraron dos clientes empapados.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "雨もり",
+     "r": "あまもり",
+     "v": "v:雨もり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "流して",
+     "r": "ながして",
+     "v": "v:流す"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "最中",
+     "r": "さいちゅう",
+     "v": "v:最中",
+     "g": "g:saichuu"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずぶぬれ",
+     "v": "v:ずぶぬれ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:saichuu"
+   ]
+  },
+  {
+   "id": "s:u81-06",
+   "jp": "おつりをわたしている最中に、ていでんになったんですよ。",
+   "es": "Justo cuando estaba dando el vuelto, se cortó la luz.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わたして",
+     "v": "v:わたす"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "最中",
+     "r": "さいちゅう",
+     "v": "v:最中",
+     "g": "g:saichuu"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ていでん",
+     "v": "v:ていでん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:saichuu"
+   ],
+   "build": {
+    "chunks": [
+     "おつりを",
+     "わたしている最中に",
+     "ていでんに",
+     "なったんですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-07",
+   "jp": "ねている最中に、音がしたけど、雨もり？",
+   "es": "Mientras dormía se oyó un ruido… ¿es una gotera?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ねて",
+     "v": "v:ねる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "最中",
+     "r": "さいちゅう",
+     "v": "v:最中",
+     "g": "g:saichuu"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "音",
+     "r": "おと",
+     "v": "v:音"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雨もり",
+     "r": "あまもり",
+     "v": "v:雨もり"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:saichuu"
+   ]
+  },
+  {
+   "id": "s:u81-08",
+   "jp": "たいふうの最中に、流行しているパンを買いに来た人もいましたよ。",
+   "es": "En pleno tifón, hasta vino alguien a comprar el pan que está de moda.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "たいふう",
+     "v": "v:たいふう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "最中",
+     "r": "さいちゅう",
+     "v": "v:最中",
+     "g": "g:saichuu"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "流行して",
+     "r": "りゅうこうして",
+     "v": "v:流行"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "パン",
+     "v": "v:パン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "買い",
+     "r": "かい",
+     "v": "v:買う"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:saichuu"
+   ]
+  },
+  {
+   "id": "s:u81-09",
+   "jp": "うちへかえろうとしたら、バスが運休になって、ここで降ろされたんだそうです。",
+   "es": "Dicen que, cuando iban a volver a casa, el colectivo suspendió el servicio y los bajaron acá.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "かえろう",
+     "v": "v:かえる"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:you-to-suru"
+    },
+    {
+     "t": "したら",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "バス",
+     "v": "v:バス"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "運休",
+     "r": "うんきゅう",
+     "v": "v:運休"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "降ろされた",
+     "r": "おろされた",
+     "v": "v:降ろす"
+    },
+    {
+     "t": "んだそうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-to-suru"
+   ],
+   "build": {
+    "chunks": [
+     "うちへ",
+     "かえろうとしたら",
+     "バスが",
+     "運休になって",
+     "ここで",
+     "降ろされたんだそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-10",
+   "jp": "せんぱい、今おきようとしましたよね。",
+   "es": "Senpai, recién trataste de levantarte, ¿no?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "おきよう",
+     "v": "v:おきる"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:you-to-suru"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "よね"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-to-suru"
+   ]
+  },
+  {
+   "id": "s:u81-11",
+   "jp": "おきようとしたけど、ふらふらして立てなかった。",
+   "es": "Intenté levantarme, pero me tambaleé y no pude ponerme de pie.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おきよう",
+     "v": "v:おきる"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:you-to-suru"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふらふら",
+     "v": "v:ふらふら"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "立てなかった",
+     "r": "たてなかった",
+     "v": "v:立つ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-to-suru"
+   ]
+  },
+  {
+   "id": "s:u81-12",
+   "jp": "なんでも一人でしようとするのは、せんぱいのほうですよね。",
+   "es": "Quien quiere hacer todo sin ayuda de nadie sos vos, senpai, ¿no?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "なんでも",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "しよう",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true,
+     "g": "g:you-to-suru"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よね"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-to-suru"
+   ],
+   "build": {
+    "chunks": [
+     "なんでも",
+     "一人で",
+     "しようとするのは",
+     "せんぱいのほうですよね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-13",
+   "jp": "あらしはつよくなる一方ですから、ひがいが出ないといいですね。",
+   "es": "La tormenta no hace más que ponerse más fuerte, así que ojalá no haya daños.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あらし",
+     "v": "v:あらし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つよく",
+     "v": "v:つよい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう",
+     "g": "g:ippou"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひがい",
+     "v": "v:ひがい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出ない",
+     "r": "でない",
+     "v": "v:出る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ippou"
+   ]
+  },
+  {
+   "id": "s:u81-14",
+   "jp": "おきゃくさんは少ない一方で、かさは十本も売りましたよ。",
+   "es": "Clientes hubo pocos; en cambio, vendí nada menos que diez paraguas.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少ない",
+     "r": "すくない",
+     "v": "v:少ない"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう",
+     "g": "g:ippou"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "本",
+     "r": "ぽん",
+     "v": "v:〜本"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "売りました",
+     "r": "うりました",
+     "v": "v:売る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ippou"
+   ],
+   "build": {
+    "chunks": [
+     "おきゃくさんは",
+     "少ない一方で",
+     "かさは",
+     "十本も",
+     "売りましたよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-15",
+   "jp": "まちはかぜがつよい一方で、店の中はしずかだな。",
+   "es": "Afuera el viento sopla fuerte; en cambio, acá en el local está todo tranquilo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つよい",
+     "v": "v:つよい"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう",
+     "g": "g:ippou"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "しずか",
+     "v": "v:しずか"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ippou"
+   ],
+   "build": {
+    "chunks": [
+     "まちは",
+     "かぜがつよい一方で",
+     "店の中は",
+     "しずかだな"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-16",
+   "jp": "事務所の雨もりは、ひどくなる一方ですよ。",
+   "es": "La gotera de la trastienda no para de empeorar.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "事務所",
+     "r": "じむしょ",
+     "v": "v:事務所"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "雨もり",
+     "r": "あまもり",
+     "v": "v:雨もり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひどく",
+     "v": "v:ひどい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう",
+     "g": "g:ippou"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ippou"
+   ],
+   "build": {
+    "chunks": [
+     "事務所の",
+     "雨もりは",
+     "ひどくなる一方ですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u81-17",
+   "jp": "かぜでお知らせが破れたので、ノートのかみを破って、また書きましたよ。",
+   "es": "Con el viento se rompió el aviso, así que arranqué una hoja de un cuaderno y lo escribí de nuevo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "お知らせ",
+     "r": "おしらせ",
+     "v": "v:お知らせ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "破れた",
+     "r": "やぶれた",
+     "v": "v:破れる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かみ",
+     "v": "v:かみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "破って",
+     "r": "やぶって",
+     "v": "v:破る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "書きました",
+     "r": "かきました",
+     "v": "v:書く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u81-18",
+   "jp": "ねつがある人が休むのは、当然ですよ。",
+   "es": "Que descanse quien tiene fiebre es lo más lógico.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ねつ",
+     "v": "v:ねつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "休む",
+     "r": "やすむ",
+     "v": "v:休む"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "当然",
+     "r": "とうぜん",
+     "v": "v:当然"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u81-19",
+   "jp": "ぞくぞくするけど、もうふの中は最高だよ。",
+   "es": "Tengo escalofríos, pero abajo de la frazada se está buenísimo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぞくぞく",
+     "v": "v:ぞくぞく"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もうふ",
+     "v": "v:もうふ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "最高",
+     "r": "さいこう",
+     "v": "v:最高"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u81-20",
+   "jp": "窓ガラスががたがた鳴っているし、かぜは一晩中吹くらしいし、最悪ですよ。",
+   "es": "Los vidrios traquetean y dicen que el viento va a soplar toda la noche: lo peor.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "窓ガラス",
+     "r": "まどがらす",
+     "v": "v:窓ガラス"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "がたがた",
+     "v": "v:がたがた"
+    },
+    {
+     "t": "鳴って",
+     "r": "なって",
+     "v": "v:鳴る"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一晩中",
+     "r": "ひとばんじゅう",
+     "v": "v:一晩中"
+    },
+    {
+     "t": "吹く",
+     "r": "ふく",
+     "v": "v:吹く"
+    },
+    {
+     "t": "らしい"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "最悪",
+     "r": "さいあく",
+     "v": "v:最悪"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u81-21",
+   "jp": "歩道を水が流れているので、店から飛び出すと危ないですよ。",
+   "es": "Por la vereda corre agua, así que salir corriendo del local es peligroso.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "歩道",
+     "r": "ほどう",
+     "v": "v:歩道"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "流れて",
+     "r": "ながれて",
+     "v": "v:流れる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "飛び出す",
+     "r": "とびだす",
+     "v": "v:飛び出す"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "危ない",
+     "r": "あぶない",
+     "v": "v:危ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u81-22",
+   "jp": "今年最もつよいかぜに、かさを飛ばされて、びしょびしょになったそうです。",
+   "es": "Dicen que el viento más fuerte del año les voló el paraguas y quedaron hechos una sopa.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "今年",
+     "r": "ことし",
+     "v": "v:今年"
+    },
+    {
+     "t": "最も",
+     "r": "もっとも",
+     "v": "v:最も"
+    },
+    {
+     "t": "つよい",
+     "v": "v:つよい"
+    },
+    {
+     "t": "かぜ",
+     "v": "v:かぜ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かさ",
+     "v": "v:かさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飛ばされて",
+     "r": "とばされて",
+     "v": "v:飛ばす"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "びしょびしょ",
+     "v": "v:びしょびしょ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Noche de tifón",
+  "lines": [
+   {
+    "narr": "Septiembre, noche de tifón. Te agarró la fiebre del cambio de estación y apenas te tenés en pie. Antes de mandarte a la trastienda con una frazada y un termómetro, Mio escribe un cartel a mano, lo pega en la puerta y te pide que lo leas en voz alta, «a ver si se entiende»."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u81-01"
+   },
+   {
+    "narr": "Desde la trastienda oís el viento contra los vidrios. Al rato el techo empieza a gotear en un rincón: Mio trae un balde, lo vacía, vuelve a la caja. En una de esas vueltas se queda en la puerta, con el balde en la mano."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u81-05"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u81-09"
+   },
+   {
+    "narr": "Más tarde se corta la luz un minuto entero. En lo oscuro no se oye ni una queja: solo la voz de Mio, igual que siempre. Cuando vuelve la luz, vos ya tenés medio cuerpo fuera de la frazada, y ella está en la puerta."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u81-06"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u81-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u81-11"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u81-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u81-15"
+   },
+   {
+    "narr": "Mio no contesta. Cierra la puerta despacio y vuelve a la caja. Hasta el amanecer no te llama ni una vez; entre ráfaga y ráfaga, de vez en cuando, oís su «いらっしゃいませ»."
+   }
+  ],
+  "recap": "La última vez, en pleno verano, Mio se mareó con el calor y le dijiste que se fuera a su casa. Se enojó: no era una nena, y hacía todo sola porque nadie más lo iba a hacer. Se fue con la mandíbula apretada, volvió el lunes como si nada y nunca hablaron de esa noche.",
+  "hook": "A las cinco Mio te despierta con un té y el informe de la noche, escrito en el dorso de un turno de hospital. Abajo de todo, con su letra apurada, una línea más: «¿Y la próxima vez me vas a dejar la caja sin que haga falta un tifón?»",
+  "questions": [
+   {
+    "q": "¿Qué dice el cartel que Mio pegó en la puerta?",
+    "options": [
+     "Que por el tifón hay poca mercadería",
+     "Que el local cierra hasta que pase el tifón",
+     "Que nadie puede entrar a la trastienda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Según Mio, ¿por qué terminaron en el local los dos clientes?",
+    "options": [
+     "Querían comprar paraguas nuevos",
+     "Iban a volver a casa y el colectivo suspendió el servicio",
+     "Vinieron a mirar las noticias de la tele"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le dice Mio al jugador cuando trata de levantarse?",
+    "options": [
+     "Que quien quiere hacer todo sin ayuda es el jugador",
+     "Que se quede, pero que le alcance el termómetro",
+     "Que ya puede volver a la caja"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

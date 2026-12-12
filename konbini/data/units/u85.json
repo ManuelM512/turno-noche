@@ -1,0 +1,2617 @@
+{
+ "id": "u85",
+ "n": 85,
+ "level": "N3",
+ "title": "La mamá de Ken",
+ "theme": "Darse cuenta tarde: 〜てはじめて, 〜きり, 〜て以来",
+ "character": "c:ken",
+ "intro": "Principios de noviembre, el viernes del festival de la escuela. Ken llega a las once con la cara pintada a medias y un póster enrollado; atrás entra una mujer cansada, con uniforme de trabajo, que no conocés.",
+ "vocab": [
+  {
+   "id": "v:直前",
+   "jp": "直前",
+   "kana": "ちょくぜん",
+   "es": [
+    "justo antes (de algo)"
+   ],
+   "pos": "n",
+   "note": "Se usa con の: 出発の直前. Par: 直後."
+  },
+  {
+   "id": "v:直後",
+   "jp": "直後",
+   "kana": "ちょくご",
+   "es": [
+    "justo después (de algo)"
+   ],
+   "pos": "n",
+   "note": "Par de 直前. 直後に = inmediatamente después de."
+  },
+  {
+   "id": "v:ちょくせつ",
+   "jp": "ちょくせつ",
+   "kana": "ちょくせつ",
+   "es": [
+    "directamente (sin intermediario)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 直接. Se usa 直接に o 直接 solo; 直接言う = decirlo en persona."
+  },
+  {
+   "id": "v:変化",
+   "jp": "変化",
+   "kana": "へんか",
+   "es": [
+    "cambio (transformación)"
+   ],
+   "pos": "vs",
+   "note": "El cambio como proceso o resultado. Con する es «cambiar» cuando la cosa cambia sola (天気が変化する); 変える es hacer el cambio, 変わる es que algo cambie."
+  },
+  {
+   "id": "v:消化",
+   "jp": "消化",
+   "kana": "しょうか",
+   "es": [
+    "digestión"
+   ],
+   "pos": "vs",
+   "note": "También figurado: cumplir o terminar una tarea o un cupo (予定を消化する)."
+  },
+  {
+   "id": "v:強化",
+   "jp": "強化",
+   "kana": "きょうか",
+   "es": [
+    "fortalecimiento (reforzar)"
+   ],
+   "pos": "vs",
+   "note": "Típico de noticias: 警備を強化する."
+  },
+  {
+   "id": "v:変える",
+   "jp": "変える",
+   "kana": "かえる",
+   "es": [
+    "cambiar (algo a propósito)"
+   ],
+   "pos": "v1",
+   "note": "Transitivo; suena igual que 帰る (かえる, volver, u17). Intransitivo: 変わる."
+  },
+  {
+   "id": "v:変更",
+   "jp": "変更",
+   "kana": "へんこう",
+   "es": [
+    "modificación (de un plan o dato)"
+   ],
+   "pos": "vs",
+   "note": "Registro formal, de trámites y horarios: 予定を変更する."
+  },
+  {
+   "id": "v:抱える",
+   "jp": "抱える",
+   "kana": "かかえる",
+   "es": [
+    "cargar con (un problema o una responsabilidad)",
+    "llevar en brazos"
+   ],
+   "pos": "v1",
+   "note": "Primero: tener a cargo o cargar con algo pesado (問題を抱える, 悩みを抱える). También literal: abrazar contra el cuerpo (荷物を抱える)."
+  },
+  {
+   "id": "v:悲しみ",
+   "jp": "悲しみ",
+   "kana": "かなしみ",
+   "es": [
+    "tristeza (pena profunda)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 悲しい; más hondo y literario que 悲しさ."
+  },
+  {
+   "id": "v:悲鳴",
+   "jp": "悲鳴",
+   "kana": "ひめい",
+   "es": [
+    "grito de terror"
+   ],
+   "pos": "n",
+   "note": "Se dice 悲鳴をあげる. También figurado: 体が悲鳴をあげる."
+  },
+  {
+   "id": "v:恥",
+   "jp": "恥",
+   "kana": "はじ",
+   "es": [
+    "vergüenza (deshonra)"
+   ],
+   "pos": "n",
+   "note": "Es la vergüenza social, lo que te hace quedar mal; 恥ずかしい (はずかしい) es el adjetivo."
+  },
+  {
+   "id": "v:恥をかく",
+   "jp": "恥をかく",
+   "kana": "はじをかく",
+   "es": [
+    "pasar vergüenza (quedar en ridículo)"
+   ],
+   "pos": "exp",
+   "note": "Se usa 恥をかく, no 恥をする. Contraste: 恥をかかせる, hacerle pasar vergüenza a otro."
+  },
+  {
+   "id": "v:感想",
+   "jp": "感想",
+   "kana": "かんそう",
+   "es": [
+    "impresión (lo que uno opina de algo visto o leído)"
+   ],
+   "pos": "n",
+   "note": "Se pide así: ご感想は？ Ojo: 乾燥 (かんそう, sequedad) suena igual."
+  },
+  {
+   "id": "v:理想",
+   "jp": "理想",
+   "kana": "りそう",
+   "es": [
+    "ideal (lo que uno quisiera)"
+   ],
+   "pos": "n",
+   "note": "Su contrario es 現実 (la realidad). 理想の人, 理想的な."
+  },
+  {
+   "id": "v:そうぞう",
+   "jp": "そうぞう",
+   "kana": "そうぞう",
+   "es": [
+    "imaginación (imaginar)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 想像. No confundir con 創造 (そうぞう, creación), mismo sonido."
+  },
+  {
+   "id": "v:念のため",
+   "jp": "念のため",
+   "kana": "ねんのため",
+   "es": [
+    "por las dudas (para asegurarse)",
+    "por si acaso"
+   ],
+   "pos": "exp",
+   "note": "Se usa antes de comprobar o avisar: 念のため確認します. Forma formal: 念のために."
+  },
+  {
+   "id": "v:信念",
+   "jp": "信念",
+   "kana": "しんねん",
+   "es": [
+    "convicción (creencia firme)"
+   ],
+   "pos": "n",
+   "note": "Lo que uno sostiene como principio propio: 信念を持つ, 信念を貫く."
+  },
+  {
+   "id": "v:夢中",
+   "jp": "夢中",
+   "kana": "むちゅう",
+   "es": [
+    "absorto (metido de lleno)"
+   ],
+   "pos": "adj-na",
+   "note": "Se usa 夢中になる y 〜に夢中だ: ゲームに夢中だ."
+  },
+  {
+   "id": "v:悪夢",
+   "jp": "悪夢",
+   "kana": "あくむ",
+   "es": [
+    "pesadilla"
+   ],
+   "pos": "n",
+   "note": "Sueño feo, y también una situación horrible (まるで悪夢だ). Dicho en llano: 悪い夢を見る."
+  },
+  {
+   "id": "v:絵",
+   "jp": "絵",
+   "kana": "え",
+   "es": [
+    "dibujo (o cuadro)"
+   ],
+   "pos": "n",
+   "note": "Cubre dibujo, pintura e ilustración: 絵をかく."
+  },
+  {
+   "id": "v:絵本",
+   "jp": "絵本",
+   "kana": "えほん",
+   "es": [
+    "libro ilustrado (cuento infantil)"
+   ],
+   "pos": "n",
+   "note": "Libro de imágenes con poco texto, para chicos."
+  },
+  {
+   "id": "v:ぶんかさい",
+   "jp": "ぶんかさい",
+   "kana": "ぶんかさい",
+   "es": [
+    "festival cultural (escolar)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 文化祭. Evento anual de escuelas y universidades con puestos y exposiciones."
+  },
+  {
+   "id": "v:思春期",
+   "jp": "思春期",
+   "kana": "ししゅんき",
+   "es": [
+    "adolescencia (pubertad)"
+   ],
+   "pos": "n",
+   "note": "Se lee ししゅんき; se asocia con la época en que empieza la 反抗期."
+  },
+  {
+   "id": "v:はんこうき",
+   "jp": "はんこうき",
+   "kana": "はんこうき",
+   "es": [
+    "etapa rebelde"
+   ],
+   "pos": "n",
+   "note": "Se escribe 反抗期. Período en que un chico le contesta a los padres; 反抗期の子."
+  },
+  {
+   "id": "v:てれくさい",
+   "jp": "てれくさい",
+   "kana": "てれくさい",
+   "es": [
+    "cohibido (por pudor, no por miedo)"
+   ],
+   "pos": "adj-i",
+   "note": "Se escribe 照れくさい. Cosquilleo de pudor ante un elogio o algo íntimo; menos fuerte que 恥ずかしい."
+  },
+  {
+   "id": "v:母親",
+   "jp": "母親",
+   "kana": "ははおや",
+   "es": [
+    "madre (en su papel de progenitora)"
+   ],
+   "pos": "n",
+   "note": "Habla de la madre como figura o rol, no se usa para llamarla. 母 es 'mi madre' (u17)."
+  },
+  {
+   "id": "v:父親",
+   "jp": "父親",
+   "kana": "ちちおや",
+   "es": [
+    "padre (en su papel de progenitor)"
+   ],
+   "pos": "n",
+   "note": "Par de 母親; describe el rol, no es un tratamiento."
+  },
+  {
+   "id": "v:親子",
+   "jp": "親子",
+   "kana": "おやこ",
+   "es": [
+    "padres e hijos (padre o madre con su hijo)"
+   ],
+   "pos": "n",
+   "note": "Una pareja de padre/madre e hijo: 親子の会話. Compuesto de 親 y 子; 親子丼 es un plato."
+  },
+  {
+   "id": "v:けしょう",
+   "jp": "けしょう",
+   "kana": "けしょう",
+   "es": [
+    "maquillaje (maquillarse)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 化粧. Se dice 化粧をする; 化粧品 son los cosméticos."
+  },
+  {
+   "id": "v:ありのまま",
+   "jp": "ありのまま",
+   "kana": "ありのまま",
+   "es": [
+    "tal cual es (sin adornos)"
+   ],
+   "pos": "n",
+   "note": "Ni falsea ni disimula: ありのままの自分. Se usa con の o como adverbio (ありのままに話す)."
+  },
+  {
+   "id": "v:心残り",
+   "jp": "心残り",
+   "kana": "こころのこり",
+   "es": [
+    "asunto pendiente (que deja pena)"
+   ],
+   "pos": "n",
+   "note": "Pena por algo que no se pudo hacer o decir. 心残りだ / 心残りがある. Se lee こころのこり, con の."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:直",
+   "ch": "直",
+   "es": [
+    "derecho",
+    "directo"
+   ],
+   "on": [
+    "チョク"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "直",
+     "es": "una cruz (十) arriba, un ojo (目) en el medio y un ángulo recto que lo sostiene desde abajo a la izquierda"
+    }
+   ],
+   "mn": "Una cruz de mira 十 sobre un ojo 目, apoyado en un ángulo recto: mirás en línea recta, sin desvíos. Por eso 直 es «derecho, directo», y se lee チョク en 直前, 直後 y ちょくせつ (直接). No lo confundas con 真, que lleva dos patitas 八 abajo.",
+   "words": [
+    "v:直前",
+    "v:直後"
+   ],
+   "confuse": [
+    "j:真"
+   ]
+  },
+  {
+   "id": "j:化",
+   "ch": "化",
+   "es": [
+    "transformarse",
+    "cambiar de forma"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "匕",
+     "es": "una persona que se inclina"
+    }
+   ],
+   "mn": "Una persona 亻 y, al lado, otra que se inclina 匕: la misma gente que cambia de posición, que se transforma. Se lee カ en 変化, 消化 y 強化.",
+   "words": [
+    "v:変化",
+    "v:消化",
+    "v:強化"
+   ],
+   "confuse": [
+    "j:北"
+   ]
+  },
+  {
+   "id": "j:変",
+   "ch": "変",
+   "es": [
+    "cambiar",
+    "raro"
+   ],
+   "on": [
+    "ヘン"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "変",
+     "es": "un techito (亠) arriba, algo que se retuerce en el medio y unos pies que caminan despacio (夂) abajo"
+    }
+   ],
+   "mn": "Un techito 亠, algo que se retuerce en el medio y unos pies 夂 que se van: la cosa no se queda como estaba, cambia. Se lee ヘン en 変化 y 変更, y か en 変える (ojo: no es el かえる de «volver», que se escribe en kana).",
+   "words": [
+    "v:変化",
+    "v:変える",
+    "v:変更"
+   ]
+  },
+  {
+   "id": "j:抱",
+   "ch": "抱",
+   "es": [
+    "abrazar",
+    "cargar"
+   ],
+   "on": [],
+   "kun": [
+    "かか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "包",
+     "es": "envolver, un paquete"
+    }
+   ],
+   "mn": "Una mano 扌 que envuelve 包 algo contra el cuerpo: abrazar, cargar en brazos. 抱える es llevar encima un paquete, o un problema, y se lee かか.",
+   "words": [
+    "v:抱える"
+   ]
+  },
+  {
+   "id": "j:悲",
+   "ch": "悲",
+   "es": [
+    "tristeza"
+   ],
+   "on": [
+    "ヒ"
+   ],
+   "kun": [
+    "かな"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "非",
+     "es": "dos alas que se abren hacia lados opuestos"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Un corazón 心 con algo que se abre hacia los dos lados encima (非): el corazón partido, la tristeza. Se lee かな en 悲しみ y ヒ en 悲鳴.",
+   "words": [
+    "v:悲しみ",
+    "v:悲鳴"
+   ],
+   "confuse": [
+    "j:悪"
+   ]
+  },
+  {
+   "id": "j:恥",
+   "ch": "恥",
+   "es": [
+    "vergüenza"
+   ],
+   "on": [],
+   "kun": [
+    "はじ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "耳",
+     "es": "oreja"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Una oreja 耳 y un corazón 心: oís lo que dicen de vos, el corazón se encoge y las orejas arden. Es la vergüenza de quedar mal, y se lee はじ en 恥 y 恥をかく.",
+   "words": [
+    "v:恥",
+    "v:恥をかく"
+   ]
+  },
+  {
+   "id": "j:想",
+   "ch": "想",
+   "es": [
+    "imaginar",
+    "pensar en"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "木",
+     "es": "un árbol"
+    },
+    {
+     "p": "目",
+     "es": "ojo"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Un árbol 木 que se mira con el ojo 目 y, debajo, el corazón 心: ver con el corazón algo que no tenés delante, imaginarlo. Se lee ソウ en 感想 y 理想 (y en そうぞう, 想像).",
+   "words": [
+    "v:感想",
+    "v:理想"
+   ],
+   "confuse": [
+    "j:思"
+   ]
+  },
+  {
+   "id": "j:念",
+   "ch": "念",
+   "es": [
+    "pensamiento",
+    "deseo"
+   ],
+   "on": [
+    "ネン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "今",
+     "es": "ahora (un techito con una rayita y un gancho debajo)"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Lo que tenés ahora 今 en el corazón 心: una idea que no se va, un deseo, un pensamiento firme. Se lee ネン en 念のため y 信念.",
+   "words": [
+    "v:念のため",
+    "v:信念"
+   ],
+   "confuse": [
+    "j:今"
+   ]
+  },
+  {
+   "id": "j:夢",
+   "ch": "夢",
+   "es": [
+    "sueño (al dormir)"
+   ],
+   "on": [
+    "ム"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas"
+    },
+    {
+     "p": "罒",
+     "es": "una red"
+    },
+    {
+     "p": "冖",
+     "es": "un techo"
+    },
+    {
+     "p": "夕",
+     "es": "atardecer, la noche"
+    }
+   ],
+   "mn": "Hierbas 艹 y una red 罒 enredadas bajo un techo 冖, y abajo la noche 夕: lo que se te enreda en la cabeza mientras dormís, el sueño (la ゆめ de u05). En 夢中 y 悪夢 se lee ム.",
+   "words": [
+    "v:夢中",
+    "v:悪夢"
+   ]
+  },
+  {
+   "id": "j:絵",
+   "ch": "絵",
+   "es": [
+    "dibujo",
+    "cuadro"
+   ],
+   "on": [
+    "エ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "会",
+     "es": "encontrarse"
+    }
+   ],
+   "mn": "Hilos 糸 de colores que se encuentran 会 y se juntan hasta formar una imagen: un dibujo. Se lee エ en 絵 y 絵本.",
+   "words": [
+    "v:絵",
+    "v:絵本"
+   ],
+   "confuse": [
+    "j:会"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-hajimete",
+   "title": "〜てはじめて — recién cuando…",
+   "pattern": "[verbo て] はじめて",
+   "explain": "〜てはじめて junta un hecho y un descubrimiento: «recién después de X, entendí o noté Y». Va con el verbo en forma て y lo que viene después casi siempre es darse cuenta, entender o sentir algo que antes no se veía (いなくなってはじめて、大事さに気がついた). Es lo que le decís a Mio cuando aprende algo recién después de vivirlo. El error típico es leerlo como はじめて «por primera vez», o usarlo para una simple secuencia, donde alcanza con 〜てから.",
+   "contrast": "〜てから (u28) solo ordena: «después de X, Y» (食べてから、ねる). 〜てはじめて dice que X fue lo que te abrió los ojos: sin X, Y no se habría entendido, y Y es casi siempre un hallazgo. はじめて solo (u37) es «por primera vez» y va suelto: はじめて食べた es «lo comí por primera vez»; 食べてはじめて、おいしさが分かった es «recién al comerlo supe lo rico que era»."
+  },
+  {
+   "id": "g:kiri",
+   "title": "〜きり — solo (二人きり); desde que… y nada más",
+   "pattern": "[número de personas] きり／[verbo た] きり",
+   "explain": "〜きり tiene dos usos. Con cantidades de personas (二人きり, 一人きり) es «solos, nadie más», con un aire íntimo o de soledad. Con un verbo en た (会ったきり, 行ったきり) dice «pasó eso y después nada más»: lo que se esperaba nunca llegó, y casi siempre sigue una negación (会ったきり、会っていない). En la charla se alarga a っきり (ふたりっきり). El error típico es usarlo con algo que sigue repitiéndose: ahí va 〜て以来.",
+   "contrast": "〜だけ (u35) cuenta: 二人だけ es «apenas dos». 二人きり agrega que están aparte, sin nadie más alrededor. Con un verbo, 〜てから (u28) deja la historia abierta y 〜たきり la cierra: «y después, nada». 〜て以来 también mira desde el pasado hasta hoy, pero lo que cuenta sigue pasando; きり habla de un corte."
+  },
+  {
+   "id": "g:te-irai",
+   "title": "〜て以来 — desde que…",
+   "pattern": "[verbo て] 以来／[sust] 以来",
+   "explain": "〜て以来 (いらい) es «desde que…»: marca un hecho del pasado como punto de partida, y lo que sigue vale desde entonces hasta hoy: casi siempre un estado o una costumbre que continúa (日本に来て以来、ずっと…), o lo que pasa por primera vez desde aquel hecho (〜て以来はじめて). Suena más formal y más de relato que 〜てから. También va detrás de un sustantivo (あの日以来). El error típico es ponerle detrás una acción suelta que pasó una vez y listo, o algo futuro: eso no es «desde entonces».",
+   "contrast": "〜てから (u28) es neutro y puede encadenar una sola acción: 食べてから、ねた. 〜て以来 pide que lo que sigue dure hasta ahora: あの日以来、話していない. Y a diferencia de 〜たきり, que corta («y nunca más»), 以来 habla de lo que sí fue pasando desde entonces."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u85-01",
+   "jp": "ぶんかさいで、かおにねこのけしょうをしたまま来ちゃったんだ。",
+   "es": "Me maquillé la cara de gato en el festival y me vine así, sin sacármelo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぶんかさい",
+     "v": "v:ぶんかさい"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けしょう",
+     "v": "v:けしょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "来",
+     "r": "き",
+     "v": "v:来る"
+    },
+    {
+     "t": "ちゃった"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-02",
+   "jp": "ぶんかさいの感想を聞かせてよ。",
+   "es": "Contame qué te pareció el festival.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぶんかさい",
+     "v": "v:ぶんかさい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "感想",
+     "r": "かんそう",
+     "v": "v:感想"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞かせて",
+     "r": "きかせて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ぶんかさいの",
+     "感想を",
+     "聞かせてよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u85-03",
+   "jp": "このポスターは、母が読んでくれた絵本を思い出しながら、夢中でつくったんだ。",
+   "es": "Este póster lo hice absorto, acordándome de los libros ilustrados que me leía mi mamá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ポスター",
+     "v": "v:ポスター"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "読んで",
+     "r": "よんで",
+     "v": "v:読む"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "絵本",
+     "r": "えほん",
+     "v": "v:絵本"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出し",
+     "r": "おもいだし",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "ながら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "夢中",
+     "r": "むちゅう",
+     "v": "v:夢中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つくった",
+     "v": "v:つくる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-04",
+   "jp": "そうた君が学校に来なくなって以来、はじめてぶんかさいに来たんだ。",
+   "es": "Sōta vino al festival: es la primera vez que pisa la escuela desde que dejó de venir.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来なく",
+     "r": "こなく",
+     "v": "v:来る"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "以来",
+     "r": "いらい",
+     "g": "g:te-irai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "ぶんかさい",
+     "v": "v:ぶんかさい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-irai"
+   ],
+   "build": {
+    "chunks": [
+     "そうた君が",
+     "学校に来なくなって以来",
+     "はじめて",
+     "ぶんかさいに",
+     "来たんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u85-05",
+   "jp": "ちょくせつ話せなかったのは心残りだけど、絵を見に来てくれただけで、じゅうぶんだよ。",
+   "es": "Me da pena no haber podido hablarle directamente, pero con que haya venido a ver el dibujo me alcanza.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ちょくせつ",
+     "v": "v:ちょくせつ"
+    },
+    {
+     "t": "話せなかった",
+     "r": "はなせなかった",
+     "v": "v:話す"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "心残り",
+     "r": "こころのこり",
+     "v": "v:心残り"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "絵",
+     "r": "え",
+     "v": "v:絵"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "じゅうぶん",
+     "v": "v:じゅうぶん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-06",
+   "jp": "ぶんかさいの直前に、母が、しごとのよていを変更したと電話をくれたんだ。",
+   "es": "Justo antes del festival, mi mamá me llamó para avisarme que había cambiado sus planes de trabajo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぶんかさい",
+     "v": "v:ぶんかさい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "直前",
+     "r": "ちょくぜん",
+     "v": "v:直前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "変更",
+     "r": "へんこう",
+     "v": "v:変更"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-07",
+   "jp": "そうた君がかえった直後に、母が学校に着いたんだ。",
+   "es": "Mi mamá llegó a la escuela justo después de que Sōta se fue.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かえった",
+     "v": "v:かえる"
+    },
+    {
+     "t": "直後",
+     "r": "ちょくご",
+     "v": "v:直後"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "着いた",
+     "r": "ついた",
+     "v": "v:着く"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-08",
+   "jp": "母が来たら、ともだちの前で恥をかくとおもって、初めは来てほしくなかったんだ。",
+   "es": "Pensé que si venía mi mamá iba a pasar vergüenza delante de mis amigos, y al principio no quería que viniera.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来たら",
+     "r": "きたら",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "恥をかく",
+     "r": "はじをかく",
+     "v": "v:恥をかく"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "初め",
+     "r": "はじめ",
+     "v": "v:初め"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "ほしくなかった",
+     "v": "v:ほしい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-09",
+   "jp": "おそい時間ですから、消化にいい食べ物がいいですよ。",
+   "es": "A esta hora tan tarde, le conviene algo que se digiera bien.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おそい",
+     "v": "v:おそい"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "消化",
+     "r": "しょうか",
+     "v": "v:消化"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "食べ物",
+     "r": "たべもの",
+     "v": "v:食べ物"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-10",
+   "jp": "親子二人きりでごはんを食べるのは、ひさしぶりなんだ。",
+   "es": "Hacía mucho que no comíamos así, mi mamá y yo, solos los dos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "親子",
+     "r": "おやこ",
+     "v": "v:親子"
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "きり",
+     "g": "g:kiri"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ごはん",
+     "v": "v:ごはん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひさしぶり",
+     "v": "v:ひさしぶり"
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiri"
+   ],
+   "build": {
+    "chunks": [
+     "親子二人きりで",
+     "ごはんを",
+     "食べるのは",
+     "ひさしぶりなんだ"
+    ],
+    "alts": [
+     [
+      "ごはんを",
+      "親子二人きりで",
+      "食べるのは",
+      "ひさしぶりなんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u85-11",
+   "jp": "あの悪夢みたいなあらしのよる以来、母とちゃんと話していなかったんだ。",
+   "es": "Desde aquella noche de tormenta, que fue como una pesadilla, no había vuelto a hablar bien con mi mamá.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "悪夢",
+     "r": "あくむ",
+     "v": "v:悪夢"
+    },
+    {
+     "t": "みたいな"
+    },
+    {
+     "t": "あらし",
+     "v": "v:あらし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "以来",
+     "r": "いらい",
+     "g": "g:te-irai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "いなかった",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-irai"
+   ],
+   "build": {
+    "chunks": [
+     "あの悪夢みたいな",
+     "あらしのよる以来",
+     "母と",
+     "ちゃんと",
+     "話していなかったんだ"
+    ],
+    "alts": [
+     [
+      "あの悪夢みたいな",
+      "あらしのよる以来",
+      "ちゃんと",
+      "母と",
+      "話していなかったんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u85-12",
+   "jp": "ぼくが思春期に入って以来、母は、はんこうきだとおもって、何も聞かなかったんだって。",
+   "es": "Dice mi mamá que, desde que entré en la adolescencia, no me preguntaba nada porque pensaba que era la etapa rebelde.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "思春期",
+     "r": "ししゅんき",
+     "v": "v:思春期"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "v": "v:入る"
+    },
+    {
+     "t": "以来",
+     "r": "いらい",
+     "g": "g:te-irai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はんこうき",
+     "v": "v:はんこうき"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "聞かなかった",
+     "r": "きかなかった",
+     "v": "v:聞く"
+    },
+    {
+     "t": "んだって"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-irai"
+   ]
+  },
+  {
+   "id": "s:u85-13",
+   "jp": "母は、モチがいなくなってはじめて、ぼくをどれだけ一人にしていたか、気がついたんだって。",
+   "es": "Dice mi mamá que recién cuando Mochi desapareció se dio cuenta de cuánto me había dejado solo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "モチ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いなくなって",
+     "v": "v:いなくなる"
+    },
+    {
+     "t": "はじめて",
+     "g": "g:te-hajimete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "どれ",
+     "v": "v:どれ"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気がついた",
+     "r": "きがついた",
+     "v": "v:気がつく"
+    },
+    {
+     "t": "んだって"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hajimete"
+   ],
+   "build": {
+    "chunks": [
+     "母は",
+     "モチがいなくなって",
+     "はじめて",
+     "ぼくを",
+     "どれだけ一人にしていたか",
+     "気がついたんだって"
+    ],
+    "alts": [
+     [
+      "モチがいなくなって",
+      "はじめて",
+      "母は",
+      "ぼくを",
+      "どれだけ一人にしていたか",
+      "気がついたんだって"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u85-14",
+   "jp": "足が悲鳴をあげてはじめて、母がいつもつかれているりゆうが分かったよ。",
+   "es": "Recién cuando los pies me pidieron a gritos un descanso entendí por qué mi mamá está siempre cansada.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "悲鳴",
+     "r": "ひめい",
+     "v": "v:悲鳴"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "あげて"
+    },
+    {
+     "t": "はじめて",
+     "g": "g:te-hajimete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "つかれて",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "りゆう",
+     "v": "v:りゆう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "分かった",
+     "r": "わかった",
+     "v": "v:分かる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hajimete"
+   ]
+  },
+  {
+   "id": "s:u85-15",
+   "jp": "母に話してはじめて、ずっと抱えていた悲しみが、少しかるくなったんだ。",
+   "es": "Recién cuando se lo conté a mi mamá, la tristeza que venía cargando se me alivió un poco.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "はじめて",
+     "g": "g:te-hajimete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "抱えて",
+     "r": "かかえて",
+     "v": "v:抱える"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "悲しみ",
+     "r": "かなしみ",
+     "v": "v:悲しみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "かるく",
+     "v": "v:かるい"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hajimete"
+   ]
+  },
+  {
+   "id": "s:u85-16",
+   "jp": "人は、いつもちかくにいる人がいなくなってはじめて、その大事さに気がつくものだよね。",
+   "es": "Uno recién se da cuenta de lo importante que es alguien cuando esa persona que siempre tenía cerca ya no está.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いなくなって",
+     "v": "v:いなくなる"
+    },
+    {
+     "t": "はじめて",
+     "g": "g:te-hajimete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "大事さ",
+     "r": "だいじさ",
+     "v": "v:大事"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "気がつく",
+     "r": "きがつく",
+     "v": "v:気がつく"
+    },
+    {
+     "t": "ものだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-hajimete"
+   ]
+  },
+  {
+   "id": "s:u85-17",
+   "jp": "六月に会ったきり、そうた君のかおは見ていなかったんだ。",
+   "es": "Desde que nos vimos en junio, no volví a ver la cara de Sōta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会った",
+     "r": "あった",
+     "v": "v:会う"
+    },
+    {
+     "t": "きり",
+     "g": "g:kiri"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "いなかった",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiri"
+   ],
+   "build": {
+    "chunks": [
+     "六月に",
+     "会ったきり",
+     "そうた君のかおは",
+     "見ていなかったんだ"
+    ],
+    "alts": [
+     [
+      "そうた君のかおは",
+      "六月に",
+      "会ったきり",
+      "見ていなかったんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u85-18",
+   "jp": "絵をとどけたきり、へんじがなくて、そうぞうしたくないことばかり考えていたんだ。",
+   "es": "Le dejé el dibujo y después, nada: no hubo respuesta, y me la pasé pensando en cosas que no quería imaginar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "絵",
+     "r": "え",
+     "v": "v:絵"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とどけた",
+     "v": "v:とどける"
+    },
+    {
+     "t": "きり",
+     "g": "g:kiri"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "へんじ",
+     "v": "v:へんじ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "なくて",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうぞう",
+     "v": "v:そうぞう"
+    },
+    {
+     "t": "したくない",
+     "v": "v:する"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "考えて",
+     "r": "かんがえて",
+     "v": "v:考える"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiri"
+   ]
+  },
+  {
+   "id": "s:u85-19",
+   "jp": "母と二人きりで話してみて、自分を少し変えようとおもったんだ。",
+   "es": "Después de hablar a solas con mi mamá, me dieron ganas de cambiar un poco.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "きり",
+     "g": "g:kiri"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "みて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "変えよう",
+     "r": "かえよう",
+     "v": "v:変える"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもった",
+     "v": "v:おもう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiri"
+   ]
+  },
+  {
+   "id": "s:u85-20",
+   "jp": "ここではたらいて以来、ケン君がお母さんの話をたくさんするのは、はじめてだね。",
+   "es": "Desde que trabajo acá, es la primera vez que me hablás tanto de tu mamá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらいて",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "以来",
+     "r": "いらい",
+     "g": "g:te-irai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "お母さん",
+     "r": "おかあさん",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-irai"
+   ],
+   "build": {
+    "chunks": [
+     "ここではたらいて以来",
+     "ケン君が",
+     "お母さんの話を",
+     "たくさんするのは",
+     "はじめてだね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u85-21",
+   "jp": "理想の母親じゃなくても、ありのままの母がいいって、てれくさくて言えないんだ。",
+   "es": "Prefiero a mi mamá tal cual es, aunque no sea la madre ideal, pero me da cosa decírselo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "理想",
+     "r": "りそう",
+     "v": "v:理想"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "母親",
+     "r": "ははおや",
+     "v": "v:母親"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "なくて",
+     "v": "v:ある"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありのまま",
+     "v": "v:ありのまま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "って",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "てれくさくて",
+     "v": "v:てれくさい"
+    },
+    {
+     "t": "言えない",
+     "r": "いえない",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u85-22",
+   "jp": "念のため言っておくけど、ともだちのひみつは話さないというのが、ぼくの信念だからね。",
+   "es": "Por las dudas te aviso: no contar los secretos de un amigo es una convicción mía.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "念のため",
+     "r": "ねんのため",
+     "v": "v:念のため"
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "おく"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ひみつ",
+     "v": "v:ひみつ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "話さない",
+     "r": "はなさない",
+     "v": "v:話す"
+    },
+    {
+     "t": "という"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "信念",
+     "r": "しんねん",
+     "v": "v:信念"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "念のため",
+     "言っておくけど",
+     "ともだちのひみつは",
+     "話さないというのが",
+     "ぼくの信念だからね"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La mamá de Ken",
+  "lines": [
+   {
+    "narr": "Principios de noviembre, viernes del festival de la escuela. A las once llega Ken con la cara de gato pintada a medias y un póster enrollado; detrás entra una mujer cansada, con uniforme de trabajo. Es su mamá: salió temprano del trabajo para ir al festival y todavía no pasaron por casa. Mientras Ken habla, ella mira sin entusiasmo el pollo frito de la vitrina."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u85-02"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-04"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u85-09"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-10"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-11"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u85-16"
+   },
+   {
+    "narr": "Comen en la barra de la ventana, los dos solos, y no se pelean. Cuando pasás a levantar las bandejas, la mamá le pregunta bajito a Ken quién es ese Sōta del que habla tanto. Ken no contesta: se acerca a la caja y te dice, en voz baja:"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u85-22"
+   }
+  ],
+  "recap": "La última vez, Ken te contó que Sōta no va a la escuela desde junio: le lleva las hojas todos los días, toca el timbre y nadie abre. Le dijiste, sin sermón, que a veces alcanza con estar. Ken decidió dejar las hojas en el buzón, sin tocar el timbre, con un dibujo de su gatito arriba.",
+  "hook": "La mamá de Ken quiere saber quién es ese Sōta, y Ken no sabe qué contestar sin contar lo que Sōta no quiere que se sepa. ¿Dónde termina contar y empieza traicionar?",
+  "questions": [
+   {
+    "q": "¿Por qué dice Ken que con lo de Sōta le alcanza?",
+    "options": [
+     "Porque Sōta vino a ver su dibujo, aunque no pudieron hablar",
+     "Porque Sōta le prometió volver a la escuela",
+     "Porque Sōta se llevó el dibujo a su casa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Desde cuándo no hablaban de verdad Ken y su mamá?",
+    "options": [
+     "Desde que Ken entró a la secundaria",
+     "Desde aquella noche de tormenta",
+     "Desde que Ken encontró a los gatitos"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿De qué se dio cuenta la mamá cuando Mochi desapareció?",
+    "options": [
+     "De que había dejado muy solo a Ken",
+     "De que Ken no quería al gato",
+     "De que tenía que cambiar de trabajo"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

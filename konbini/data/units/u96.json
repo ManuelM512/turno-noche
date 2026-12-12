@@ -1,0 +1,2411 @@
+{
+ "id": "u96",
+ "n": 96,
+ "level": "N3",
+ "title": "Se llama León",
+ "theme": "Deseos y orgullo de abuela: 〜かしら, 〜といい, さすが",
+ "character": "c:sato",
+ "intro": "Marzo, una noche tibia de lluvia mansa. Satō-san llega con el bastón decorado con una cinta y el celular en alto: una videollamada desde México en la pantalla, con un nene de pelo negro que golpea la cámara.",
+ "vocab": [
+  {
+   "id": "v:犯人",
+   "jp": "犯人",
+   "kana": "はんにん",
+   "es": [
+    "culpable (autor del delito)"
+   ],
+   "pos": "n",
+   "note": "El que cometió el crimen: 犯人を捕まえる."
+  },
+  {
+   "id": "v:犯罪",
+   "jp": "犯罪",
+   "kana": "はんざい",
+   "es": [
+    "delito"
+   ],
+   "pos": "n",
+   "note": "El hecho en sí (犯罪を犯す, 犯罪率). Más general que 事件."
+  },
+  {
+   "id": "v:罪",
+   "jp": "罪",
+   "kana": "つみ",
+   "es": [
+    "culpa (por un delito o una falta)",
+    "pecado"
+   ],
+   "pos": "n",
+   "note": "Falta legal o moral: 罪を犯す (cometer), 罪になる (ser delito). 犯罪 es el delito como hecho."
+  },
+  {
+   "id": "v:捕まる",
+   "jp": "捕まる",
+   "kana": "つかまる",
+   "es": [
+    "ser atrapado",
+    "agarrarse (a algo)"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo: 犯人が捕まる. Par transitivo: 捕まえる. También 'agarrarse' del pasamanos."
+  },
+  {
+   "id": "v:捕まえる",
+   "jp": "捕まえる",
+   "kana": "つかまえる",
+   "es": [
+    "atrapar (capturar)"
+   ],
+   "pos": "v1",
+   "note": "Transitivo: 虫を捕まえる. Par intransitivo: 捕まる."
+  },
+  {
+   "id": "v:殺人",
+   "jp": "殺人",
+   "kana": "さつじん",
+   "es": [
+    "homicidio"
+   ],
+   "pos": "n",
+   "note": "Palabra de crónica policial: 殺人事件."
+  },
+  {
+   "id": "v:殺す",
+   "jp": "殺す",
+   "kana": "ころす",
+   "es": [
+    "matar"
+   ],
+   "pos": "v5",
+   "note": "Verbo directo y fuerte; también 'contener' (息を殺す)."
+  },
+  {
+   "id": "v:強盗",
+   "jp": "強盗",
+   "kana": "ごうとう",
+   "es": [
+    "asalto (robo con violencia)"
+   ],
+   "pos": "n",
+   "note": "Con amenaza o fuerza; distinto del hurto (泥棒)."
+  },
+  {
+   "id": "v:盗難",
+   "jp": "盗難",
+   "kana": "とうなん",
+   "es": [
+    "robo (como daño sufrido)"
+   ],
+   "pos": "n",
+   "note": "Hurto visto desde la víctima: 盗難にあう, 自転車の盗難."
+  },
+  {
+   "id": "v:歯",
+   "jp": "歯",
+   "kana": "は",
+   "es": [
+    "diente"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 葉 (hoja, u88). Para el dolor: 歯が痛い."
+  },
+  {
+   "id": "v:歯医者",
+   "jp": "歯医者",
+   "kana": "はいしゃ",
+   "es": [
+    "dentista"
+   ],
+   "pos": "n",
+   "note": "El consultorio y el profesional; formal: 歯科医."
+  },
+  {
+   "id": "v:入れ歯",
+   "jp": "入れ歯",
+   "kana": "いれば",
+   "es": [
+    "dentadura postiza"
+   ],
+   "pos": "n",
+   "note": "Prótesis dental removible."
+  },
+  {
+   "id": "v:歯ブラシ",
+   "jp": "歯ブラシ",
+   "kana": "はブラシ",
+   "es": [
+    "cepillo de dientes"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:保育園",
+   "jp": "保育園",
+   "kana": "ほいくえん",
+   "es": [
+    "guardería (jardín de infantes para bebés y niños chicos)"
+   ],
+   "pos": "n",
+   "note": "Cuida niños mientras los padres trabajan; distinto del 幼稚園 (jardín educativo)."
+  },
+  {
+   "id": "v:学園",
+   "jp": "学園",
+   "kana": "がくえん",
+   "es": [
+    "colegio (campus de estudios)"
+   ],
+   "pos": "n",
+   "note": "Suele aparecer en nombres de escuelas privadas: 〜学園."
+  },
+  {
+   "id": "v:愛情",
+   "jp": "愛情",
+   "kana": "あいじょう",
+   "es": [
+    "cariño (afecto hacia alguien)"
+   ],
+   "pos": "n",
+   "note": "Amor tierno, de familia o de pareja: 愛情をこめる."
+  },
+  {
+   "id": "v:愛する",
+   "jp": "愛する",
+   "kana": "あいする",
+   "es": [
+    "amar (con fuerza)"
+   ],
+   "pos": "exp",
+   "note": "Se usa sobre todo como 愛している／愛された; el negativo es 愛さない (no 愛しない). Más intenso y escrito que 好き; en la charla casi no se dice."
+  },
+  {
+   "id": "v:愛",
+   "jp": "愛",
+   "kana": "あい",
+   "es": [
+    "amor (el sentimiento en general)"
+   ],
+   "pos": "n",
+   "note": "Concepto amplio; en la vida diaria casi no se dice a la persona."
+  },
+  {
+   "id": "v:運命",
+   "jp": "運命",
+   "kana": "うんめい",
+   "es": [
+    "destino (lo que tocó en suerte)"
+   ],
+   "pos": "n",
+   "note": "Fuerza que decide la vida: 運命の人."
+  },
+  {
+   "id": "v:生命",
+   "jp": "生命",
+   "kana": "せいめい",
+   "es": [
+    "vida (biológica)"
+   ],
+   "pos": "n",
+   "note": "La vida como ser vivo; más técnico que いのち."
+  },
+  {
+   "id": "v:王様",
+   "jp": "王様",
+   "kana": "おうさま",
+   "es": [
+    "rey"
+   ],
+   "pos": "n",
+   "note": "Trato cariñoso o de cuento; el nene es el 'rey de la casa'."
+  },
+  {
+   "id": "v:女王",
+   "jp": "女王",
+   "kana": "じょおう",
+   "es": [
+    "reina (que reina por sí misma)"
+   ],
+   "pos": "n",
+   "note": "Reina con poder propio; la esposa del rey es 王妃."
+  },
+  {
+   "id": "v:王子",
+   "jp": "王子",
+   "kana": "おうじ",
+   "es": [
+    "príncipe"
+   ],
+   "pos": "n",
+   "note": "Hijo del rey; la hija es 王女."
+  },
+  {
+   "id": "v:けいじ",
+   "jp": "けいじ",
+   "kana": "けいじ",
+   "es": [
+    "detective (policía de investigación)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 刑事; acá va en kana. Policía de civil que investiga."
+  },
+  {
+   "id": "v:すいり",
+   "jp": "すいり",
+   "kana": "すいり",
+   "es": [
+    "deducción (razonamiento)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 推理; el género es 推理小説 (novela policial)."
+  },
+  {
+   "id": "v:名付ける",
+   "jp": "名付ける",
+   "kana": "なづける",
+   "es": [
+    "bautizar (poner nombre)"
+   ],
+   "pos": "v1",
+   "note": "Dar nombre a alguien o algo: 孫をレオと名付ける. Lectura なづける."
+  },
+  {
+   "id": "v:ばあば",
+   "jp": "ばあば",
+   "kana": "ばあば",
+   "es": [
+    "abuelita"
+   ],
+   "pos": "n",
+   "note": "Forma cariñosa que dicen los nietos chicos; en kana por ser habla infantil."
+  },
+  {
+   "id": "v:愛想",
+   "jp": "愛想",
+   "kana": "あいそ",
+   "es": [
+    "simpatía (trato amable)"
+   ],
+   "pos": "n",
+   "note": "愛想がいい = ser amable y agradable con la gente. Ojo: no es 'cariño' (愛情)."
+  },
+  {
+   "id": "v:一目ぼれ",
+   "jp": "一目ぼれ",
+   "kana": "ひとめぼれ",
+   "es": [
+    "amor a primera vista"
+   ],
+   "pos": "vs",
+   "note": "Escrito 一目惚れ; ひとめぼれする."
+  },
+  {
+   "id": "v:にっこり",
+   "jp": "にっこり",
+   "kana": "にっこり",
+   "es": [
+    "sonreír de modo cálido"
+   ],
+   "pos": "adv",
+   "note": "Sonrisa suave y amistosa: にっこり笑う."
+  },
+  {
+   "id": "v:かたこと",
+   "jp": "かたこと",
+   "kana": "かたこと",
+   "es": [
+    "chapurreo (hablar un idioma a medias)"
+   ],
+   "pos": "n",
+   "note": "Escrito 片言; habla de un nene o de quien aprende: 片言のスペイン語."
+  },
+  {
+   "id": "v:命がけ",
+   "jp": "命がけ",
+   "kana": "いのちがけ",
+   "es": [
+    "arriesgando la vida"
+   ],
+   "pos": "n",
+   "note": "Con total entrega: 命がけで守る. Se usa con で o の."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:犯",
+   "ch": "犯",
+   "es": [
+    "cometer un delito",
+    "delito"
+   ],
+   "on": [
+    "ハン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "犭",
+     "es": "un animal de cuatro patas"
+    },
+    {
+     "p": "㔾",
+     "es": "una persona arrodillada"
+    }
+   ],
+   "mn": "Una fiera (犭) junto a una persona arrodillada (㔾): quien actúa sin freno como una fiera comete un delito. Se lee ハン en 犯人 y 犯罪.",
+   "words": [
+    "v:犯人",
+    "v:犯罪"
+   ]
+  },
+  {
+   "id": "j:罪",
+   "ch": "罪",
+   "es": [
+    "culpa",
+    "delito"
+   ],
+   "on": [
+    "ザイ"
+   ],
+   "kun": [
+    "つみ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "罒",
+     "es": "una red"
+    },
+    {
+     "p": "非",
+     "es": "dos alas que se abren hacia lados opuestos"
+    }
+   ],
+   "mn": "Una red (罒) que cae sobre lo que no (非) está bien: la culpa te atrapa. Se lee ザイ en 犯罪 y つみ en 罪.",
+   "words": [
+    "v:罪",
+    "v:犯罪"
+   ],
+   "confuse": [
+    "j:非"
+   ]
+  },
+  {
+   "id": "j:捕",
+   "ch": "捕",
+   "es": [
+    "atrapar",
+    "capturar"
+   ],
+   "on": [],
+   "kun": [
+    "つか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "甫",
+     "es": "una trama cuadriculada que cubre"
+    }
+   ],
+   "mn": "La mano (扌) tendida sobre una trama (甫) que atrapa: capturar, agarrar. Se lee つか(まる) y つか(まえる) en los verbos.",
+   "words": [
+    "v:捕まる",
+    "v:捕まえる"
+   ]
+  },
+  {
+   "id": "j:殺",
+   "ch": "殺",
+   "es": [
+    "matar"
+   ],
+   "on": [
+    "サツ"
+   ],
+   "kun": [
+    "ころ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "杀",
+     "es": "a la izquierda, un trazo cruzado con una pata"
+    },
+    {
+     "p": "殳",
+     "es": "una mano que sostiene un palo"
+    }
+   ],
+   "mn": "A la izquierda un trazo cruzado y a la derecha una mano con un palo (殳): algo que hace cesar. Solo vas a leerlo en noticias y dramas policiales. Se lee サツ en 殺人 y ころ(す) en 殺す.",
+   "words": [
+    "v:殺人",
+    "v:殺す"
+   ]
+  },
+  {
+   "id": "j:盗",
+   "ch": "盗",
+   "es": [
+    "robar"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "次",
+     "es": "siguiente"
+    },
+    {
+     "p": "皿",
+     "es": "un plato"
+    }
+   ],
+   "mn": "Primero va uno y después el siguiente (次): se lleva el plato (皿) que no era suyo, a escondidas. Se lee トウ en 盗難 y 強盗.",
+   "words": [
+    "v:盗難",
+    "v:強盗"
+   ]
+  },
+  {
+   "id": "j:歯",
+   "ch": "歯",
+   "es": [
+    "diente"
+   ],
+   "on": [],
+   "kun": [
+    "は"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "歯",
+     "es": "una boca abierta con una fila de dientes y una huella de pie (止) encima"
+    }
+   ],
+   "mn": "Una boca con su fila de dientes bien alineados, y arriba la huella de pie (止) de 止まる: los dientes quietos en su lugar. Se lee は en 歯, 歯医者, 入れ歯 y 歯ブラシ.",
+   "words": [
+    "v:歯",
+    "v:歯医者",
+    "v:入れ歯",
+    "v:歯ブラシ"
+   ]
+  },
+  {
+   "id": "j:園",
+   "ch": "園",
+   "es": [
+    "jardín",
+    "parque"
+   ],
+   "on": [
+    "エン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "un cerco"
+    },
+    {
+     "p": "袁",
+     "es": "una túnica larga que arrastra (la misma de 遠)"
+    }
+   ],
+   "mn": "Un cerco (囗) y adentro el mismo grupo (袁) que en 遠: un terreno cercado, un jardín. Se lee エン en 保育園 y 学園.",
+   "words": [
+    "v:保育園",
+    "v:学園"
+   ],
+   "confuse": [
+    "j:遠"
+   ]
+  },
+  {
+   "id": "j:愛",
+   "ch": "愛",
+   "es": [
+    "amor",
+    "cariño"
+   ],
+   "on": [
+    "アイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "爫",
+     "es": "una mano que baja desde arriba"
+    },
+    {
+     "p": "冖",
+     "es": "un toldo"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    },
+    {
+     "p": "夂",
+     "es": "unos pies que caminan despacio"
+    }
+   ],
+   "mn": "Una mano (爫) que baja bajo un toldo (冖) y cuida un corazón (心), mientras unos pies que caminan despacio (夂) lo acompañan: cariño que protege. Se lee アイ en 愛, 愛情, 愛する y 愛想.",
+   "words": [
+    "v:愛",
+    "v:愛情",
+    "v:愛する",
+    "v:愛想"
+   ]
+  },
+  {
+   "id": "j:命",
+   "ch": "命",
+   "es": [
+    "vida",
+    "destino",
+    "orden"
+   ],
+   "on": [
+    "メイ"
+   ],
+   "kun": [
+    "いのち"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "人",
+     "es": "una tapa en forma de sombrero (arriba)"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    },
+    {
+     "p": "卩",
+     "es": "una persona arrodillada"
+    }
+   ],
+   "mn": "Bajo un sombrero, una boca (口) da una orden y alguien arrodillado (卩) la acata: lo que se manda decide la vida y el destino. Se lee メイ en 運命 y 生命, e いのち en 命がけ.",
+   "words": [
+    "v:運命",
+    "v:生命",
+    "v:命がけ"
+   ]
+  },
+  {
+   "id": "j:王",
+   "ch": "王",
+   "es": [
+    "rey"
+   ],
+   "on": [
+    "オウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "王",
+     "es": "tres rayas horizontales unidas por una vertical"
+    }
+   ],
+   "mn": "Tres rayas unidas por una vertical: el rey que une lo de arriba con lo de abajo. Se lee オウ en 王様 y 王子, y también en 女王 (じょおう).",
+   "words": [
+    "v:王様",
+    "v:王子",
+    "v:女王"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:kashira",
+   "title": "〜かしら — me pregunto si… (habla de mujer mayor)",
+   "pattern": "[forma simple] かしら",
+   "explain": "かしら es pensar en voz alta: \"¿vendrá?\", \"¿se acordará de mí?\". Va pegado a la forma simple (おぼえているかしら); con un sustantivo o un adjetivo な no lleva だ (へんかしら), y con の queda más suave (運命だったのかしら). Hoy lo dicen sobre todo mujeres mayores o muy formales, y lo vas a oír en boca de personajes de ficción; las mujeres jóvenes dicen かな y los hombres no dicen かしら. Por eso lo reconocés, pero lo tuyo es かな: dicho por vos sonaría a teatro.",
+   "contrast": "かな (u52) dice lo mismo y lo usa cualquiera; かしら es la versión de mujer mayor y suena más suave y más de otra época. Tampoco es 〜かどうか (u53), que va dentro de una oración (わかるかどうか); かしら cierra la oración."
+  },
+  {
+   "id": "g:to-ii",
+   "title": "〜といい／〜といいね — ojalá…; qué bueno sería",
+   "pattern": "[verbo dic.／ない] と いい(ですね)",
+   "explain": "〜といい dice un deseo sobre algo que todavía no pasó: 川につれて行けるといいね es \"ojalá pueda llevarlo al río\". Va con la forma de diccionario o con ない, y con ね o ですね lo compartís con la otra persona (はやくなおるといいですね). Es más blando que ますように (u64), que suena a plegaria. El error típico es usarlo para algo que ya pasó, o para dar un consejo.",
+   "contrast": "〜ばいい (u77) es un consejo (\"con que hagas X alcanza\"); 〜ばいいのに (u86) es una queja (\"podrías haberlo hecho\"). 〜といい solo desea, sin pedirle nada a nadie."
+  },
+  {
+   "id": "g:sasuga",
+   "title": "さすが(に)／さすがの — como era de esperar de…; aun así",
+   "pattern": "さすが [sust]／さすがに [negativo]",
+   "explain": "さすが + persona o cosa dice \"como era de esperar de\": sabías que era bueno (o terrible) y se confirmó: さすがハルトの子 es \"es hijo de Haruto, qué le vas a pedir\". さすがに + negativo dice \"aun así, eso ya no\": hay un límite hasta para quien lo aguanta todo (さすがに食べられない). Es un comentario sobre lo que ya sabías de la persona, no un halago cualquiera: no se usa con quien no conocés.",
+   "contrast": "やっぱり (u44) es \"como yo pensaba\", una opinión tuya; さすが reconoce la fama o la forma de ser del otro. たしかに (u56) da la razón; さすがに marca un límite."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u96-01",
+   "jp": "ハルトとソフィアが、ひまごをレオンと名付けたのよ。",
+   "es": "Haruto y Sofía le pusieron León a mi bisnieto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "レオン"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "名付けた",
+     "r": "なづけた",
+     "v": "v:名付ける"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ハルトとソフィアが",
+     "ひまごを",
+     "レオンと",
+     "名付けたのよ"
+    ],
+    "alts": [
+     [
+      "ひまごを",
+      "ハルトとソフィアが",
+      "レオンと",
+      "名付けたのよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u96-02",
+   "jp": "名前をまちがえるかしらとおもって、ゆきさんにおしえてもらうまで、言えなかったの。",
+   "es": "Me preguntaba si me iba a equivocar con el nombre, y no pude decirlo hasta que Yuki me lo enseñó.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "まちがえる",
+     "v": "v:まちがえる"
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "言えなかった",
+     "r": "いえなかった",
+     "v": "v:言う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ]
+  },
+  {
+   "id": "s:u96-03",
+   "jp": "あんなに小さな生命が、十六か月で、もうばあばと言うのよ。",
+   "es": "¡Una vida tan chiquita y a los dieciséis meses ya dice «ばあば»!",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "あんなに",
+     "v": "v:あんなに"
+    },
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さな"
+    },
+    {
+     "t": "生命",
+     "r": "せいめい",
+     "v": "v:生命"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "十六か月",
+     "r": "じゅうろっかげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "ばあば",
+     "v": "v:ばあば"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "あんなに小さな生命が",
+     "十六か月で",
+     "もう",
+     "ばあばと言うのよ"
+    ],
+    "alts": [
+     [
+      "十六か月で",
+      "あんなに小さな生命が",
+      "もう",
+      "ばあばと言うのよ"
+     ],
+     [
+      "あんなに小さな生命が",
+      "もう",
+      "十六か月で",
+      "ばあばと言うのよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u96-04",
+   "jp": "レオは、ばあばのかおをおぼえているかしら。",
+   "es": "¿Se acordará de la cara de su abuela?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ばあば",
+     "v": "v:ばあば"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おぼえて",
+     "v": "v:おぼえる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ],
+   "build": {
+    "chunks": [
+     "レオは",
+     "ばあばの",
+     "かおを",
+     "おぼえているかしら"
+    ],
+    "alts": [
+     [
+      "ばあばの",
+      "かおを",
+      "レオは",
+      "おぼえているかしら"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u96-05",
+   "jp": "きっと、おぼえていますよ。",
+   "es": "Seguro que se acuerda.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きっと",
+     "v": "v:きっと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おぼえて",
+     "v": "v:おぼえる"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u96-06",
+   "jp": "なつに、レオを川に連れて行けるといいね。",
+   "es": "Ojalá en verano pueda llevarlo al río.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "なつ",
+     "v": "v:なつ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "連れて",
+     "r": "つれて",
+     "v": "v:連れる"
+    },
+    {
+     "t": "行ける",
+     "r": "いける",
+     "v": "v:行く"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "g": "g:to-ii"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ii"
+   ],
+   "build": {
+    "chunks": [
+     "なつに",
+     "レオを",
+     "川に",
+     "連れて行ける",
+     "といいね"
+    ],
+    "alts": [
+     [
+      "なつに",
+      "川に",
+      "レオを",
+      "連れて行ける",
+      "といいね"
+     ],
+     [
+      "レオを",
+      "なつに",
+      "川に",
+      "連れて行ける",
+      "といいね"
+     ],
+     [
+      "レオを",
+      "川に",
+      "なつに",
+      "連れて行ける",
+      "といいね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u96-07",
+   "jp": "おもちゃを下に投げるなんて、さすがハルトのこどもね。",
+   "es": "Tira el juguete al piso: tenía que ser hijo de Haruto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "おもちゃ",
+     "v": "v:おもちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "v": "v:下"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "投げる",
+     "r": "なげる",
+     "v": "v:投げる"
+    },
+    {
+     "t": "なんて",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さすが",
+     "g": "g:sasuga"
+    },
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasuga"
+   ],
+   "build": {
+    "chunks": [
+     "おもちゃを",
+     "下に",
+     "投げるなんて",
+     "さすが",
+     "ハルトのこどもね"
+    ],
+    "alts": [
+     [
+      "下に",
+      "おもちゃを",
+      "投げるなんて",
+      "さすが",
+      "ハルトのこどもね"
+     ],
+     [
+      "さすが",
+      "ハルトのこどもね",
+      "おもちゃを",
+      "下に",
+      "投げるなんて"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u96-08",
+   "jp": "月曜日のヘルパーさんは、学園ドラマの話もできる、ともだちなのよ。",
+   "es": "La ayudante de los lunes es una amiga con la que hasta puedo charlar de dramas de colegio.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "v": "v:月曜日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ヘルパー",
+     "v": "v:ヘルパー"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "学園",
+     "r": "がくえん",
+     "v": "v:学園"
+    },
+    {
+     "t": "ドラマ",
+     "v": "v:ドラマ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u96-09",
+   "jp": "できることは、ぜんぶ、わたしにさせてくれるの。",
+   "es": "Todo lo que puedo hacer, me deja hacerlo a mí.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "させて",
+     "v": "v:する"
+    },
+    {
+     "t": "くれる",
+     "v": "v:くれる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u96-10",
+   "jp": "ばあばの愛情が、レオにもとどくといいわね。",
+   "es": "Ojalá el cariño de la abuela le llegue también a León.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ばあば",
+     "v": "v:ばあば"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "愛情",
+     "r": "あいじょう",
+     "v": "v:愛情"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "とどく",
+     "v": "v:とどく"
+    },
+    {
+     "t": "といい",
+     "g": "g:to-ii"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ii"
+   ]
+  },
+  {
+   "id": "s:u96-11",
+   "jp": "かたことでも、愛していると言えば、愛は伝わるのよ。",
+   "es": "Aunque sea hablando a medias, si uno dice «te amo», el amor llega.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "かたこと",
+     "v": "v:かたこと"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "愛して",
+     "r": "あいして",
+     "v": "v:愛する"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言えば",
+     "r": "いえば",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "愛",
+     "r": "あい",
+     "v": "v:愛"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "伝わる",
+     "r": "つたわる",
+     "v": "v:伝わる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u96-12",
+   "jp": "ひこうきにのるのは命がけだったけれど、またレオに会えるといいわ。",
+   "es": "Subir al avión fue jugarme la vida, pero ojalá pueda volver a verlo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひこうき",
+     "v": "v:ひこうき"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のる",
+     "v": "v:のる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "命がけ",
+     "r": "いのちがけ",
+     "v": "v:命がけ"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "けれど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会える",
+     "r": "あえる",
+     "v": "v:会う"
+    },
+    {
+     "t": "といい",
+     "g": "g:to-ii"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ii"
+   ],
+   "build": {
+    "chunks": [
+     "ひこうきにのるのは",
+     "命がけだったけれど",
+     "またレオに",
+     "会えるといいわ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u96-13",
+   "jp": "レオ君が、歯医者さんを怖がらないといいですね。",
+   "es": "Ojalá León no le tenga miedo al dentista.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "歯医者",
+     "r": "はいしゃ",
+     "v": "v:歯医者"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "怖がらない",
+     "r": "こわがらない",
+     "v": "v:怖がる"
+    },
+    {
+     "t": "といい",
+     "g": "g:to-ii"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-ii"
+   ]
+  },
+  {
+   "id": "s:u96-14",
+   "jp": "歯は入れ歯でも、なんでも食べるけれど、さすがに、かたい食べ物は食べられないわ。",
+   "es": "Aunque mis dientes sean postizos, como de todo; pero la comida dura, eso sí que no puedo comerla.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "歯",
+     "r": "は",
+     "v": "v:歯"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "入れ歯",
+     "r": "いれば",
+     "v": "v:入れ歯"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なんでも",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "けれど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さすがに",
+     "g": "g:sasuga"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かたい",
+     "v": "v:かたい"
+    },
+    {
+     "t": "食べ物",
+     "r": "たべもの",
+     "v": "v:食べ物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "食べられない",
+     "r": "たべられない",
+     "v": "v:食べる"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasuga"
+   ]
+  },
+  {
+   "id": "s:u96-15",
+   "jp": "レオが保育園でつかえるように、日本の歯ブラシを送ってもいいかしら。",
+   "es": "¿Estará bien que le mande un cepillo de dientes japonés para que lo use en la guardería?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "保育園",
+     "r": "ほいくえん",
+     "v": "v:保育園"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つかえる",
+     "v": "v:つかう"
+    },
+    {
+     "t": "ように",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "歯ブラシ",
+     "r": "はぶらし",
+     "v": "v:歯ブラシ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "送って",
+     "r": "おくって",
+     "v": "v:送る"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ]
+  },
+  {
+   "id": "s:u96-16",
+   "jp": "ハルトとソフィアが会ったのは、運命だったのかしら。",
+   "es": "¿Habrá sido el destino que Haruto y Sofía se encontraran?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "会った",
+     "r": "あった",
+     "v": "v:会う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "運命",
+     "r": "うんめい",
+     "v": "v:運命"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ],
+   "build": {
+    "chunks": [
+     "ハルトとソフィアが",
+     "会ったのは",
+     "運命だったのかしら"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u96-17",
+   "jp": "ハルトは、わたしの王子だったけれど、今は、レオが王様で、ソフィアが女王なのよ。",
+   "es": "Haruto era mi príncipe, pero ahora el rey es León y la reina es Sofía.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "王子",
+     "r": "おうじ",
+     "v": "v:王子"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "けれど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "王様",
+     "r": "おうさま",
+     "v": "v:王様"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "女王",
+     "r": "じょおう",
+     "v": "v:女王"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u96-18",
+   "jp": "ソフィアは愛想がよくて、いつもにっこりわらってくれるから、ハルトの一目ぼれだったのかしら。",
+   "es": "Como Sofía es simpática y siempre me sonríe, ¿habrá sido amor a primera vista de parte de Haruto?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ソフィア"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "愛想",
+     "r": "あいそ",
+     "v": "v:愛想"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "よくて",
+     "v": "v:いい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "にっこり",
+     "v": "v:にっこり"
+    },
+    {
+     "t": "わらって",
+     "v": "v:わらう"
+    },
+    {
+     "t": "くれる",
+     "v": "v:くれる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハルト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "一目ぼれ",
+     "r": "ひとめぼれ",
+     "v": "v:一目ぼれ"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ]
+  },
+  {
+   "id": "s:u96-19",
+   "jp": "殺人のドラマはだいすきだけど、さすがに、人が殺されるニュースは見られないわ。",
+   "es": "Los dramas de asesinatos me encantan, pero las noticias en que matan a alguien, eso sí que no puedo mirarlas.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "殺人",
+     "r": "さつじん",
+     "v": "v:殺人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ドラマ",
+     "v": "v:ドラマ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "だいすき",
+     "v": "v:だいすき"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さすがに",
+     "g": "g:sasuga"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "殺される",
+     "r": "ころされる",
+     "v": "v:殺す"
+    },
+    {
+     "t": "ニュース",
+     "v": "v:ニュース"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "見られない",
+     "r": "みられない",
+     "v": "v:見る"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasuga"
+   ]
+  },
+  {
+   "id": "s:u96-20",
+   "jp": "さすがけいじさん、すいりが当たって、犯人を捕まえたわ。",
+   "es": "Como era de esperar del detective: acertó con la deducción y atrapó al culpable.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "さすが",
+     "g": "g:sasuga"
+    },
+    {
+     "t": "けいじ",
+     "v": "v:けいじ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すいり",
+     "v": "v:すいり"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "当たって",
+     "r": "あたって",
+     "v": "v:当たる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "犯人",
+     "r": "はんにん",
+     "v": "v:犯人"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "捕まえた",
+     "r": "つかまえた",
+     "v": "v:捕まえる"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasuga"
+   ]
+  },
+  {
+   "id": "s:u96-21",
+   "jp": "ぬすんだら罪になるのに、盗難も犯罪も、へらないのかしら。",
+   "es": "Aunque robar es delito, ¿será que los robos y los delitos no disminuyen?",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ぬすんだら",
+     "v": "v:ぬすむ"
+    },
+    {
+     "t": "罪",
+     "r": "つみ",
+     "v": "v:罪"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "盗難",
+     "r": "とうなん",
+     "v": "v:盗難"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "犯罪",
+     "r": "はんざい",
+     "v": "v:犯罪"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "へらない",
+     "v": "v:へる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かしら",
+     "g": "g:kashira"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kashira"
+   ]
+  },
+  {
+   "id": "s:u96-22",
+   "jp": "ニュースで、強盗の犯人が捕まったと言っているわ。",
+   "es": "En las noticias dicen que atraparon al culpable de un asalto.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ニュース",
+     "v": "v:ニュース"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "強盗",
+     "r": "ごうとう",
+     "v": "v:強盗"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "犯人",
+     "r": "はんにん",
+     "v": "v:犯人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "捕まった",
+     "r": "つかまった",
+     "v": "v:捕まる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "わ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ニュースで",
+     "強盗の犯人が",
+     "捕まったと",
+     "言っているわ"
+    ],
+    "alts": [
+     [
+      "強盗の犯人が",
+      "ニュースで",
+      "捕まったと",
+      "言っているわ"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Se llama León",
+  "lines": [
+   {
+    "narr": "Marzo, una noche tibia de lluvia mansa. Satō-san llega con el bastón decorado con una cinta y el celular en alto: videollamada desde México, con un nene de pelo negro que golpea la cámara. En la tele del local pasa, bajito, un noticiero policial; ella ni lo mira."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-01"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-03"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u96-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-07"
+   },
+   {
+    "narr": "Satō-san baja la voz, como si la ayudante pudiera oírla desde la calle."
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-08"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u96-09"
+   }
+  ],
+  "recap": "La última vez, Satō-san te contó que el verdulero cerraba y que ahora va a un centro de día los jueves; la ayudante viene los lunes. Te pidió que la acompañaras el 28 a la verdulería, porque sola no se animaba.",
+  "hook": "Satō-san le muestra a León el local por la cámara y le dice: «acá llegó la carta de tu papá». ¿Qué le va a contar el día que lo traiga de verdad?",
+  "questions": [
+   {
+    "q": "¿Cómo se llama el bisnieto de Satō-san?",
+    "options": [
+     "Haruto",
+     "León (Leo)",
+     "Sōta"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué no había dicho su nombre en el local?",
+    "options": [
+     "Porque no se acordaba",
+     "Porque tenía miedo de pronunciarlo mal",
+     "Porque era un secreto de la familia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué ojalá pueda hacer Satō-san en verano?",
+    "options": [
+     "Llevarlo al río",
+     "Viajar a México",
+     "Llevarlo al dentista"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

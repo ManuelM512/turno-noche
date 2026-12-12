@@ -1,0 +1,2355 @@
+{
+ "id": "u82",
+ "n": 82,
+ "level": "N3",
+ "title": "Neutral no es frío",
+ "theme": "Entre dos lados: 〜というより, 〜ながら(も), 〜を通して",
+ "character": "c:yuki",
+ "intro": "Fines de septiembre, primer fresco de la noche. Yuki pide dos onigiri y no se come ninguno; tiene el celular sobre la barra, con la página de la universidad abierta, recargándola cada cinco minutos.",
+ "vocab": [
+  {
+   "id": "v:論文",
+   "jp": "論文",
+   "kana": "ろんぶん",
+   "es": [
+    "trabajo académico (tesis o artículo)"
+   ],
+   "pos": "n",
+   "note": "Para tesis de grado: 卒業論文."
+  },
+  {
+   "id": "v:議論",
+   "jp": "議論",
+   "kana": "ぎろん",
+   "es": [
+    "debatir (discutir con argumentos)"
+   ],
+   "pos": "vs",
+   "note": "No es una pelea: 喧嘩 es la disputa."
+  },
+  {
+   "id": "v:結論",
+   "jp": "結論",
+   "kana": "けつろん",
+   "es": [
+    "conclusión (a la que se llega)"
+   ],
+   "pos": "n",
+   "note": "結論から言うと: «para ir a la conclusión»."
+  },
+  {
+   "id": "v:結ぶ",
+   "jp": "結ぶ",
+   "kana": "むすぶ",
+   "es": [
+    "atar (anudar)",
+    "concretar (un contrato)"
+   ],
+   "pos": "v5",
+   "note": "Se usa también para unir lugares (駅と駅を結ぶ)."
+  },
+  {
+   "id": "v:頼る",
+   "jp": "頼る",
+   "kana": "たよる",
+   "es": [
+    "recurrir a (apoyarse en alguien)"
+   ],
+   "pos": "v5",
+   "note": "Con に: 友だちに頼る. Parecido a 頼む (pedir), que es otra acción."
+  },
+  {
+   "id": "v:信頼",
+   "jp": "信頼",
+   "kana": "しんらい",
+   "es": [
+    "confiar (depositar confianza)",
+    "confianza"
+   ],
+   "pos": "vs",
+   "note": "Más sólido que 信じる; 信頼関係."
+  },
+  {
+   "id": "v:頼もしい",
+   "jp": "頼もしい",
+   "kana": "たのもしい",
+   "es": [
+    "de fiar (que inspira seguridad)"
+   ],
+   "pos": "adj-i",
+   "note": "Se dice de quien da tranquilidad por su aplomo."
+  },
+  {
+   "id": "v:解く",
+   "jp": "解く",
+   "kana": "とく",
+   "es": [
+    "resolver (un problema)",
+    "desatar"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; intransitivo: 解ける. 問題を解く, ひもを解く."
+  },
+  {
+   "id": "v:解ける",
+   "jp": "解ける",
+   "kana": "とける",
+   "es": [
+    "resolverse (poder salir una solución)",
+    "desatarse"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo de 解く. Distinto de 溶ける (derretirse)."
+  },
+  {
+   "id": "v:解決",
+   "jp": "解決",
+   "kana": "かいけつ",
+   "es": [
+    "solucionar (resolver un asunto)"
+   ],
+   "pos": "vs",
+   "note": "Se usa para conflictos y asuntos pendientes; 解く es para ejercicios."
+  },
+  {
+   "id": "v:理解",
+   "jp": "理解",
+   "kana": "りかい",
+   "es": [
+    "comprender (captar el sentido)"
+   ],
+   "pos": "vs",
+   "note": "Más profundo que 分かる en tono formal."
+  },
+  {
+   "id": "v:誤解",
+   "jp": "誤解",
+   "kana": "ごかい",
+   "es": [
+    "malinterpretar (entender mal)"
+   ],
+   "pos": "vs",
+   "note": "誤解を解く: aclarar un malentendido."
+  },
+  {
+   "id": "v:反対",
+   "jp": "反対",
+   "kana": "はんたい",
+   "es": [
+    "oponerse (estar en contra)",
+    "lo contrario"
+   ],
+   "pos": "vs",
+   "note": "También sustantivo: 反対の方向 (dirección opuesta)."
+  },
+  {
+   "id": "v:対する",
+   "jp": "対する",
+   "kana": "たいする",
+   "es": [
+    "con respecto a (frente a, hacia)"
+   ],
+   "pos": "exp",
+   "note": "Casi siempre 〜に対して／〜に対する. Es verbo en する."
+  },
+  {
+   "id": "v:はんせい",
+   "jp": "はんせい",
+   "kana": "はんせい",
+   "es": [
+    "reflexionar (arrepentirse de lo hecho)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 反省; mirar los propios errores."
+  },
+  {
+   "id": "v:はんのう",
+   "jp": "はんのう",
+   "kana": "はんのう",
+   "es": [
+    "reaccionar (respuesta ante algo)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 反応; 反応が早い."
+  },
+  {
+   "id": "v:側",
+   "jp": "側",
+   "kana": "がわ",
+   "es": [
+    "lado (parte de un par)"
+   ],
+   "pos": "n",
+   "note": "Solo se lee がわ: 右側 (みぎがわ), 駅の反対側."
+  },
+  {
+   "id": "v:内側",
+   "jp": "内側",
+   "kana": "うちがわ",
+   "es": [
+    "parte de adentro (el interior)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 外側."
+  },
+  {
+   "id": "v:外側",
+   "jp": "外側",
+   "kana": "そとがわ",
+   "es": [
+    "parte de afuera (el exterior)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 内側."
+  },
+  {
+   "id": "v:両側",
+   "jp": "両側",
+   "kana": "りょうがわ",
+   "es": [
+    "ambos lados (a los dos costados)"
+   ],
+   "pos": "n",
+   "note": "道の両側: a ambos lados del camino."
+  },
+  {
+   "id": "v:両方",
+   "jp": "両方",
+   "kana": "りょうほう",
+   "es": [
+    "los dos (ambos)"
+   ],
+   "pos": "n",
+   "note": "Lectura りょうほう, no りょうがた. 両方とも: los dos."
+  },
+  {
+   "id": "v:両手",
+   "jp": "両手",
+   "kana": "りょうて",
+   "es": [
+    "ambas manos"
+   ],
+   "pos": "n",
+   "note": "Lectura りょうて; opuesto: 片手 (una mano)."
+  },
+  {
+   "id": "v:院試",
+   "jp": "院試",
+   "kana": "いんし",
+   "es": [
+    "examen de posgrado (de ingreso)"
+   ],
+   "pos": "n",
+   "note": "Abreviatura de 大学院入試."
+  },
+  {
+   "id": "v:ひみつ",
+   "jp": "ひみつ",
+   "kana": "ひみつ",
+   "es": [
+    "secreto (reservado)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 秘密."
+  },
+  {
+   "id": "v:正反対",
+   "jp": "正反対",
+   "kana": "せいはんたい",
+   "es": [
+    "justo lo opuesto (diametralmente contrario)"
+   ],
+   "pos": "adj-na",
+   "note": "正反対の性格: caracteres totalmente opuestos."
+  },
+  {
+   "id": "v:誤り",
+   "jp": "誤り",
+   "kana": "あやまり",
+   "es": [
+    "error (formal, en un texto o dato)"
+   ],
+   "pos": "n",
+   "note": "Más escrito que まちがい. Verbo: 誤る (あやまる); con 謝る (disculparse) suena igual."
+  },
+  {
+   "id": "v:頼み",
+   "jp": "頼み",
+   "kana": "たのみ",
+   "es": [
+    "pedido (favor que se pide)"
+   ],
+   "pos": "n",
+   "note": "頼みがある: tengo un favor que pedirte."
+  },
+  {
+   "id": "v:両立",
+   "jp": "両立",
+   "kana": "りょうりつ",
+   "es": [
+    "compatibilizar (hacer convivir dos cosas)"
+   ],
+   "pos": "vs",
+   "note": "仕事と家庭を両立する."
+  },
+  {
+   "id": "v:そつろん",
+   "jp": "そつろん",
+   "kana": "そつろん",
+   "es": [
+    "tesis de grado (trabajo final)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 卒論, de 卒業論文."
+  },
+  {
+   "id": "v:寄りそう",
+   "jp": "寄りそう",
+   "kana": "よりそう",
+   "es": [
+    "arrimarse (acompañar de cerca)"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 寄り添う; también apoyar con empatía."
+  },
+  {
+   "id": "v:きょり",
+   "jp": "きょり",
+   "kana": "きょり",
+   "es": [
+    "distancia (entre dos puntos)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 距離."
+  },
+  {
+   "id": "v:対面",
+   "jp": "対面",
+   "kana": "たいめん",
+   "es": [
+    "cara a cara (encontrarse en persona)"
+   ],
+   "pos": "vs",
+   "note": "Opuesto a online: 対面授業."
+  },
+  {
+   "id": "v:対話",
+   "jp": "対話",
+   "kana": "たいわ",
+   "es": [
+    "dialogar (conversar con intercambio)"
+   ],
+   "pos": "vs",
+   "note": "Más serio que 会話."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:論",
+   "ch": "論",
+   "es": [
+    "argumento",
+    "teoría"
+   ],
+   "on": [
+    "ロン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "侖",
+     "es": "cosas ordenadas en fila"
+    }
+   ],
+   "mn": "Palabras (言) puestas en orden, una detrás de otra (侖): eso es un razonamiento, un argumento. Se lee ロン en 論文, 議論 y 結論 (en 議論 suena ぎろん).",
+   "words": [
+    "v:論文",
+    "v:議論",
+    "v:結論"
+   ]
+  },
+  {
+   "id": "j:結",
+   "ch": "結",
+   "es": [
+    "atar",
+    "concretar"
+   ],
+   "on": [
+    "ケツ"
+   ],
+   "kun": [
+    "むす"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "吉",
+     "es": "buen augurio"
+    }
+   ],
+   "mn": "Un hilo (糸) con un buen augurio (吉): se anuda y queda firme, atado. En 結ぶ se lee むす; en 結論, ケツ (la conclusión es el nudo final de un razonamiento).",
+   "words": [
+    "v:結ぶ",
+    "v:結論"
+   ]
+  },
+  {
+   "id": "j:議",
+   "ch": "議",
+   "es": [
+    "deliberar",
+    "debate"
+   ],
+   "on": [
+    "ギ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "義",
+     "es": "lo justo, el sentido"
+    }
+   ],
+   "mn": "Palabras (言) para buscar lo justo (義): un debate, discutir con argumentos. Se lee ギ en 議論.",
+   "words": [
+    "v:議論"
+   ]
+  },
+  {
+   "id": "j:頼",
+   "ch": "頼",
+   "es": [
+    "depender",
+    "pedir un favor"
+   ],
+   "on": [
+    "ライ"
+   ],
+   "kun": [
+    "たよ",
+    "たの"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "束",
+     "es": "un atado"
+    },
+    {
+     "p": "頁",
+     "es": "una cabeza sobre su cuerpo"
+    }
+   ],
+   "mn": "Un atado (束) al lado de una persona (頁): alguien que carga con un peso y busca en quién apoyarse. En 頼る, たよ; en 頼み y 頼もしい, たの; en 信頼, ライ.",
+   "words": [
+    "v:頼る",
+    "v:信頼",
+    "v:頼もしい",
+    "v:頼み"
+   ]
+  },
+  {
+   "id": "j:解",
+   "ch": "解",
+   "es": [
+    "desatar",
+    "resolver",
+    "entender"
+   ],
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "と"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "角",
+     "es": "un cuerno"
+    },
+    {
+     "p": "刀",
+     "es": "un cuchillo"
+    },
+    {
+     "p": "牛",
+     "es": "una vaca"
+    }
+   ],
+   "mn": "Un cuerno (角), un cuchillo (刀) y una vaca (牛): se despieza la vaca con el cuchillo, pieza por pieza, hasta que todo queda a la vista. Así se desata, se resuelve y se entiende. En 解く y 解ける se lee と; en 理解, 誤解 y 解決, カイ.",
+   "words": [
+    "v:解く",
+    "v:解ける",
+    "v:解決",
+    "v:理解",
+    "v:誤解"
+   ]
+  },
+  {
+   "id": "j:誤",
+   "ch": "誤",
+   "es": [
+    "equivocarse",
+    "error"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [
+    "あやま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "呉",
+     "es": "una boca grande abierta y, debajo, alguien con los brazos abiertos"
+    }
+   ],
+   "mn": "Palabras (言) dichas a boca llena y a lo grande (呉): se te va la lengua y metés la pata. Un error. En 誤り se lee あやま; en 誤解, ゴ.",
+   "words": [
+    "v:誤解",
+    "v:誤り"
+   ]
+  },
+  {
+   "id": "j:反",
+   "ch": "反",
+   "es": [
+    "contrario",
+    "ir en contra"
+   ],
+   "on": [
+    "ハン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "厂",
+     "es": "un peñasco, una ladera"
+    },
+    {
+     "p": "又",
+     "es": "una mano"
+    }
+   ],
+   "mn": "Una mano (又) que empuja contra un peñasco (厂) y rebota hacia atrás: lo contrario, ir en contra. Se lee ハン en 反対 y 正反対 (y en はんせい y はんのう, que se escriben con 反).",
+   "words": [
+    "v:反対",
+    "v:正反対"
+   ]
+  },
+  {
+   "id": "j:対",
+   "ch": "対",
+   "es": [
+    "frente a",
+    "par"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "文",
+     "es": "un texto, una escritura"
+    },
+    {
+     "p": "寸",
+     "es": "una mano que mide un poquito"
+    }
+   ],
+   "mn": "Un texto (文) y una mano que mide (寸) lo que tiene enfrente: dos cosas puestas cara a cara, frente a frente. Se lee タイ en 対する, 対面, 対話 y 反対.",
+   "words": [
+    "v:対する",
+    "v:対面",
+    "v:対話",
+    "v:反対"
+   ]
+  },
+  {
+   "id": "j:側",
+   "ch": "側",
+   "es": [
+    "lado"
+   ],
+   "on": [],
+   "kun": [
+    "がわ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "則",
+     "es": "una regla, un reglamento"
+    }
+   ],
+   "mn": "Una persona (亻) parada junto a la regla (則) que marca el límite: está de un lado o del otro. En 側, 内側, 外側 y 両側 se lee がわ.",
+   "words": [
+    "v:側",
+    "v:内側",
+    "v:外側",
+    "v:両側"
+   ]
+  },
+  {
+   "id": "j:両",
+   "ch": "両",
+   "es": [
+    "ambos",
+    "los dos"
+   ],
+   "on": [
+    "リョウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "両",
+     "es": "una balanza con dos platillos a los costados"
+    }
+   ],
+   "mn": "Una balanza con un platillo a cada lado: los dos, ambos. Se lee リョウ en 両側, 両方, 両手 y 両立.",
+   "words": [
+    "v:両側",
+    "v:両方",
+    "v:両手",
+    "v:両立"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:to-iu-yori",
+   "title": "〜というより — más que… (es)…",
+   "pattern": "[sust／forma simple] と いうより",
+   "explain": "Con 〜というより corregís la palabra que acaba de usarse (o que vos mismo ibas a usar) por otra que encaja mejor: つめたいというより、正確なんだ es «más que fría, exacta». No tira la primera palabra a la basura: dice que tiene algo de cierto, pero que la segunda describe mejor. Va detrás de un sustantivo, un adjetivo o una frase en forma simple, y es muy natural en la conversación. El error típico es traducirlo como «en vez de» o usarlo para comparar cantidades: acá se compara cuál palabra describe mejor, no cuánto hay de algo.",
+   "contrast": "より (u35) compara dos cosas («A es más… que B»); じゃなくて niega A de plano. というより no niega: deja A como una opción que existe y propone B como la más exacta, con un tono más suave y reflexivo."
+  },
+  {
+   "id": "g:nagara-adversative",
+   "title": "〜ながら(も) — aunque… (nuevo uso de ながら)",
+   "pattern": "[raíz del verbo／adj い／sust] ながら(も)",
+   "explain": "Este 〜ながら(も) no es el de «mientras» (u46): acá no hay dos acciones a la vez, hay una contradicción dentro de la misma persona o cosa: 理解していながら、きもちは正反対 es «aun entendiéndolo, lo que siento es lo contrario». Se pega a la raíz del verbo (casi siempre de estado: 知っていながら, 分かっていながら, おもいながら), a un adjetivo い (小さいながらも) o a un sustantivo, y el sujeto es el mismo en las dos partes. El error típico es usarlo con dos sujetos distintos o con acciones puntuales; ahí se usa のに o けど.",
+   "contrast": "のに (u59) también es «aunque», pero lleva queja o sorpresa y admite sujetos distintos; ても (u60) es «aunque» o «incluso si», muchas veces sobre algo supuesto. ながら(も) es más sereno y algo escrito: describe a alguien que sabe, que es chico, que tiene miedo, y aun así hace o es lo otro. El ながら de «mientras» (u46) suma acciones; este las enfrenta."
+  },
+  {
+   "id": "g:wo-tooshite",
+   "title": "〜を通して／〜を通じて — a través de",
+   "pattern": "[sust] を とおして／を つうじて",
+   "explain": "〜を通して es «a través de»: marca el canal o el intermediario por el que algo llega. 画面を通して対話した es «conversamos por la pantalla»; 通訳を通して話す es «hablar a través de un intérprete». También cubre un período entero («a lo largo de»): 一年を通して es «durante todo el año». Va detrás de un sustantivo (también se dice を通じて). El error típico es usarlo para «pasar por un lugar» (eso es を通る) o cuando el medio es solo un instrumento, como el teléfono (ahí alcanza で).",
+   "contrast": "で (u29) dice con qué hacés algo y nada más; を通して subraya que hay alguien o algo en el medio, que la información pasa por ahí. によって (u69) es «según» o «por causa de», sin intermediario; について (u70) es «sobre» un tema. Con un período de tiempo, を通して es «de punta a punta», más abarcador que の間."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u82-01",
+   "jp": "両手でスマホをもったまま、おにぎりは両方ともまだ食べていないね。",
+   "es": "Con el celular agarrado con las dos manos, todavía no comiste ninguno de los dos onigiri.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "両手",
+     "r": "りょうて",
+     "v": "v:両手"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もった",
+     "v": "v:もつ"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "両方",
+     "r": "りょうほう",
+     "v": "v:両方"
+    },
+    {
+     "t": "とも",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "v": "v:食べる"
+    },
+    {
+     "t": "いない"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "両手で",
+     "スマホをもったまま",
+     "おにぎりは",
+     "両方とも",
+     "まだ",
+     "食べていないね"
+    ],
+    "alts": [
+     [
+      "両手で",
+      "スマホをもったまま",
+      "おにぎりは",
+      "まだ",
+      "両方とも",
+      "食べていないね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u82-02",
+   "jp": "院試のけっかは、夜中に大学のページを通して発表されるんだ。",
+   "es": "Los resultados del examen de posgrado se publican a medianoche, a través de la página de la universidad.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "院試",
+     "r": "いんし",
+     "v": "v:院試"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "夜中",
+     "r": "よなか",
+     "v": "v:夜中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通して",
+     "r": "とおして",
+     "g": "g:wo-tooshite"
+    },
+    {
+     "t": "発表される",
+     "r": "はっぴょうされる",
+     "v": "v:発表"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-tooshite"
+   ],
+   "build": {
+    "chunks": [
+     "院試のけっかは",
+     "夜中に",
+     "大学の",
+     "ページを通して",
+     "発表されるんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-03",
+   "jp": "できないと分かっていながらも、おくさんはわたしに頼みがあると言ったんだ。",
+   "es": "Aun sabiendo que no se podía, la esposa me dijo que tenía un pedido para mí.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "分かって",
+     "r": "わかって",
+     "v": "v:分かる"
+    },
+    {
+     "t": "いながらも",
+     "g": "g:nagara-adversative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おくさん",
+     "v": "v:おくさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "頼み",
+     "r": "たのみ",
+     "v": "v:頼み"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara-adversative"
+   ]
+  },
+  {
+   "id": "s:u82-04",
+   "jp": "ひみつというより、言ってはいけないことなんだよ。",
+   "es": "Más que un secreto, es algo que no debo contar.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ひみつ",
+     "v": "v:ひみつ"
+    },
+    {
+     "t": "というより",
+     "g": "g:to-iu-yori"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "言っては",
+     "r": "いっては",
+     "v": "v:言う"
+    },
+    {
+     "t": "いけない"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-yori"
+   ]
+  },
+  {
+   "id": "s:u82-05",
+   "jp": "かんじゃさんと先生は、わたしを通して話すんだ。",
+   "es": "Los pacientes y los médicos hablan a través de mí.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通して",
+     "r": "とおして",
+     "g": "g:wo-tooshite"
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-tooshite"
+   ],
+   "build": {
+    "chunks": [
+     "かんじゃさんと先生は",
+     "わたしを通して",
+     "話すんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-06",
+   "jp": "かんじゃさんに対するきもちが、かおに出ないように、気をつけているんだ。",
+   "es": "Me cuido de que lo que siento hacia el paciente no se me note en la cara.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "対する",
+     "r": "たいする",
+     "v": "v:対する"
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "出ない",
+     "r": "でない",
+     "v": "v:出る"
+    },
+    {
+     "t": "ように",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気をつけて",
+     "r": "きをつけて",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-07",
+   "jp": "ゆきさん、セーターの内側と外側が反対になっているよ。",
+   "es": "Yuki, tenés el suéter al revés.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "セーター",
+     "v": "v:セーター"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "内側",
+     "r": "うちがわ",
+     "v": "v:内側"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "外側",
+     "r": "そとがわ",
+     "v": "v:外側"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "反対",
+     "r": "はんたい",
+     "v": "v:反対"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-08",
+   "jp": "こわいとおもいながらも、先生に、あのときのつうやくの誤りを話したんだ。",
+   "es": "Aunque tenía miedo, le conté al médico el error de mi interpretación de aquella vez.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "こわい",
+     "v": "v:こわい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもう"
+    },
+    {
+     "t": "ながらも",
+     "g": "g:nagara-adversative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "誤り",
+     "r": "あやまり",
+     "v": "v:誤り"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "話した",
+     "r": "はなした",
+     "v": "v:話す"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara-adversative"
+   ]
+  },
+  {
+   "id": "s:u82-09",
+   "jp": "あのときのことは、はんせいしているというより、くやしいんだ。",
+   "es": "Lo de aquella vez, más que arrepentimiento, me da bronca.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はんせいして",
+     "v": "v:はんせい"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "というより",
+     "g": "g:to-iu-yori"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くやしい",
+     "v": "v:くやしい"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-yori"
+   ]
+  },
+  {
+   "id": "s:u82-10",
+   "jp": "世界の反対側のケイコさんと、画面を通して対話したよ。",
+   "es": "Hablé con Keiko, que está del otro lado del mundo, a través de la pantalla.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "世界",
+     "r": "せかい",
+     "v": "v:世界"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "反対",
+     "r": "はんたい",
+     "v": "v:反対"
+    },
+    {
+     "t": "側",
+     "r": "がわ",
+     "v": "v:側"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "画面",
+     "r": "がめん",
+     "v": "v:画面"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通して",
+     "r": "とおして",
+     "g": "g:wo-tooshite"
+    },
+    {
+     "t": "対話",
+     "r": "たいわ",
+     "v": "v:対話"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-tooshite"
+   ],
+   "build": {
+    "chunks": [
+     "世界の反対側の",
+     "ケイコさんと",
+     "画面を通して",
+     "対話したよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-11",
+   "jp": "きょりがあって対面では話せないけど、ケイコさんのことばは、ちゃんと伝わったよ。",
+   "es": "Estamos lejos y no podemos hablar cara a cara, pero las palabras de Keiko me llegaron bien.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "きょり",
+     "v": "v:きょり"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あって",
+     "v": "v:ある"
+    },
+    {
+     "t": "対面",
+     "r": "たいめん",
+     "v": "v:対面"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "話せない",
+     "r": "はなせない",
+     "v": "v:話す"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちゃんと",
+     "v": "v:ちゃんと"
+    },
+    {
+     "t": "伝わった",
+     "r": "つたわった",
+     "v": "v:伝わる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-12",
+   "jp": "中立は、つめたいというより、正確なんだよ。",
+   "es": "Más que ser fría, la neutralidad es ser exacta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つめたい",
+     "v": "v:つめたい"
+    },
+    {
+     "t": "というより",
+     "g": "g:to-iu-yori"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "正確",
+     "r": "せいかく",
+     "v": "v:正確"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-yori"
+   ],
+   "build": {
+    "chunks": [
+     "中立は",
+     "つめたいというより",
+     "正確なんだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-13",
+   "jp": "ケイコさんが、中立はつめたいという誤解を、解いてくれたんだ。",
+   "es": "Keiko me aclaró el malentendido de que ser neutral es ser frío.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "つめたい",
+     "v": "v:つめたい"
+    },
+    {
+     "t": "という"
+    },
+    {
+     "t": "誤解",
+     "r": "ごかい",
+     "v": "v:誤解"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "解いて",
+     "r": "といて",
+     "v": "v:解く"
+    },
+    {
+     "t": "くれた"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ケイコさんが",
+     "中立はつめたいという",
+     "誤解を",
+     "解いてくれたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-14",
+   "jp": "つうやくは、問題を解決する人じゃなくて、両側のことばを結ぶ人なんだって。",
+   "es": "Dicen que un intérprete no es quien resuelve los problemas, sino quien une las palabras de ambos lados.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "問題",
+     "r": "もんだい",
+     "v": "v:問題"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "解決する",
+     "r": "かいけつする",
+     "v": "v:解決"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "じゃなくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "両側",
+     "r": "りょうがわ",
+     "v": "v:両側"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "結ぶ",
+     "r": "むすぶ",
+     "v": "v:結ぶ"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "んだって"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-15",
+   "jp": "寄りそうことと、中立でいることは、両立できると、ケイコさんは言ったよ。",
+   "es": "Keiko dijo que acompañar de cerca y ser neutral pueden ir juntos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "寄りそう",
+     "r": "よりそう",
+     "v": "v:寄りそう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "両立",
+     "r": "りょうりつ",
+     "v": "v:両立"
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-16",
+   "jp": "ケイコさんは、はんのうがはやくて、やさしいというより頼もしいんだ。",
+   "es": "Keiko reacciona rápido: más que dulce, es alguien que da seguridad.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はんのう",
+     "v": "v:はんのう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "はやくて",
+     "v": "v:はやい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やさしい",
+     "v": "v:やさしい"
+    },
+    {
+     "t": "というより",
+     "g": "g:to-iu-yori"
+    },
+    {
+     "t": "頼もしい",
+     "r": "たのもしい",
+     "v": "v:頼もしい"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-yori"
+   ]
+  },
+  {
+   "id": "s:u82-17",
+   "jp": "ケイコさんを信頼しているから、つい頼ってしまうんだ。",
+   "es": "Como confío en Keiko, termino recurriendo a ella sin darme cuenta.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ケイコさん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "信頼して",
+     "r": "しんらいして",
+     "v": "v:信頼"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つい",
+     "v": "v:つい"
+    },
+    {
+     "t": "頼って",
+     "r": "たよって",
+     "v": "v:頼る"
+    },
+    {
+     "t": "しまう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ケイコさんを",
+     "信頼しているから",
+     "つい",
+     "頼ってしまうんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-18",
+   "jp": "あたまでは理解していながら、きもちは正反対のことを言っているんだ。",
+   "es": "Aunque lo entiendo con la cabeza, mis sentimientos dicen justo lo contrario.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あたま",
+     "v": "v:あたま"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "理解して",
+     "r": "りかいして",
+     "v": "v:理解"
+    },
+    {
+     "t": "いながら",
+     "g": "g:nagara-adversative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "正反対",
+     "r": "せいはんたい",
+     "v": "v:正反対"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara-adversative"
+   ]
+  },
+  {
+   "id": "s:u82-19",
+   "jp": "小さいながらも、この店は、いつも休める場所だよ。",
+   "es": "Aunque chico, este local es un lugar donde siempre se puede descansar.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "v": "v:小さい"
+    },
+    {
+     "t": "ながらも",
+     "g": "g:nagara-adversative"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "休める",
+     "r": "やすめる",
+     "v": "v:休む"
+    },
+    {
+     "t": "場所",
+     "r": "ばしょ",
+     "v": "v:場所"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nagara-adversative"
+   ],
+   "build": {
+    "chunks": [
+     "小さいながらも",
+     "この店は",
+     "いつも",
+     "休める場所だよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u82-20",
+   "jp": "そつろんのために読む論文でも、つうやくの中立は、よく議論されているんだ。",
+   "es": "También en los trabajos que leo para mi tesis de grado se discute mucho la neutralidad del intérprete.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "そつろん",
+     "v": "v:そつろん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ために",
+     "p": true
+    },
+    {
+     "t": "読む",
+     "r": "よむ",
+     "v": "v:読む"
+    },
+    {
+     "t": "論文",
+     "r": "ろんぶん",
+     "v": "v:論文"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "議論されて",
+     "r": "ぎろんされて",
+     "v": "v:議論"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u82-21",
+   "jp": "この一年を通して、ことばのおもさをしったよ。",
+   "es": "A lo largo de este año aprendí lo que pesan las palabras.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一年",
+     "r": "いちねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通して",
+     "r": "とおして",
+     "g": "g:wo-tooshite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おもさ",
+     "v": "v:おもい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しった",
+     "v": "v:しる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-tooshite"
+   ]
+  },
+  {
+   "id": "s:u82-22",
+   "jp": "結論から言うと、院試はごうかくだったよ。",
+   "es": "Para ir a la conclusión: aprobé el examen de posgrado.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "結論",
+     "r": "けつろん",
+     "v": "v:結論"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "院試",
+     "r": "いんし",
+     "v": "v:院試"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ごうかく",
+     "v": "v:ごうかく"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Neutral no es frío",
+  "lines": [
+   {
+    "narr": "Fines de septiembre, el primer fresco de la noche. Yuki pidió dos onigiri y no probó ninguno: tiene la página de la universidad abierta en el celular, lo agarra con las dos manos y la recarga cada cinco minutos."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u82-01"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-02"
+   },
+   {
+    "narr": "Le contó al médico lo que había suavizado, y en la cita siguiente tradujo palabra por palabra; el señor Ramos ya empezó la diálisis. Pero hoy, en el pasillo del hospital, la esposa le pidió que le dijera al marido algo que ella no se anima a decirle. Yuki se negó, y no te cuenta qué era: eso se queda en el hospital. Después habló por video con Keiko."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-10"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-12"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u82-19"
+   },
+   {
+    "narr": "Pasa la medianoche. El celular le vibra en las manos y la página, por fin, cambia."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u82-22"
+   },
+   {
+    "narr": "Le decís «felicitaciones». Yuki suelta el aire, destapa por fin el primer onigiri y le da un mordisco."
+   }
+  ],
+  "recap": "La última vez, Yuki no podía dormir: al interpretar el diagnóstico del señor Ramos, el que trabaja de noche en la fábrica de bentos, había suavizado una frase dura del médico. Como intérprete tenía que decirlo todo, aunque fuera duro, y lo que sentía por él no le daba derecho a cambiar ni una palabra. Pronto tenía otra cita con él.",
+  "hook": "Yuki aprobó y en abril empieza el posgrado; antes tiene que entregar la tesis de grado. ¿Qué va a escribir, si lo que más aprendió este año fue lo que no puede decir?",
+  "questions": [
+   {
+    "q": "¿Por dónde se publican los resultados del examen de posgrado?",
+    "options": [
+     "Por la página de la universidad, a medianoche",
+     "Por una carta que llega al día siguiente",
+     "Por una llamada del hospital a las cinco"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dijo Keiko a Yuki sobre ser neutral?",
+    "options": [
+     "Que no es ser fría, sino ser exacta",
+     "Que a veces conviene suavizar lo duro",
+     "Que conviene tomar partido por el paciente"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo terminó el examen de Yuki?",
+    "options": [
+     "Aprobó el examen de posgrado",
+     "Todavía no se sabe el resultado",
+     "Desaprobó y lo va a rendir de nuevo"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

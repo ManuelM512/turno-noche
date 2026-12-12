@@ -2,7 +2,7 @@
 
 Nombre del juego: **Turno Noche**. El local se llama **ヨルマート (YoruMart)**. La carpeta del proyecto sigue siendo `konbini/`.
 
-Juego web de un jugador que enseña japonés a un adulto hispanohablante (rioplatense), de cero (kana) a JLPT N4.
+Juego web de un jugador que enseña japonés a un adulto hispanohablante (rioplatense), de cero (kana) a JLPT N3.
 Tres objetivos, en este orden cuando choquen: **que enseñe bien, que dé ganas de volver, que sea entretenido**.
 
 ## 1. Fantasía y bucles
@@ -73,7 +73,7 @@ Un ítem se define **una sola vez**, en la unidad donde se enseña.
 ### data/units/uNN.json
 ```jsonc
 {
-  "id":"u07", "n":7, "level":"kana|N5|N4",
+  "id":"u07", "n":7, "level":"kana|N5|N4|N3",
   "title":"Título corto", "theme":"tema", "character":"c:yuki",
   "intro":"1–2 frases que sitúan la escena en el local.",
   "kana":["k:あ"],                        // solo unidades que enseñan kana

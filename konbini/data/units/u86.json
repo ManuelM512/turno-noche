@@ -1,0 +1,2229 @@
+{
+ "id": "u86",
+ "n": 86,
+ "level": "N3",
+ "title": "No puedo con todo",
+ "theme": "Decir que no: 〜きる／〜きれない, 〜もの／〜もん, 〜ばいいのに, 〜において",
+ "character": "c:mio",
+ "intro": "Noviembre, semana de elecciones: en la vereda, los carteles con las caras de los candidatos; en la tele, el conteo de votos. Junto a la caja, una pila de folletos de tortas de Navidad y una planilla con los nombres del personal y una cuota al lado de cada uno.",
+ "vocab": [
+  {
+   "id": "v:選手",
+   "jp": "選手",
+   "kana": "せんしゅ",
+   "es": [
+    "jugador (deportista que compite)"
+   ],
+   "pos": "n",
+   "note": "Atleta o jugador de un equipo o torneo: サッカー選手. No sirve para 'jugar' en general."
+  },
+  {
+   "id": "v:当選",
+   "jp": "当選",
+   "kana": "とうせん",
+   "es": [
+    "resultar elegido (en elecciones o sorteo)"
+   ],
+   "pos": "vs",
+   "note": "Se dice 当選する; su contrario es 落選. Vale también para un premio sorteado."
+  },
+  {
+   "id": "v:政治",
+   "jp": "政治",
+   "kana": "せいじ",
+   "es": [
+    "política (el gobierno de un país)"
+   ],
+   "pos": "n",
+   "note": "Es la política como actividad de gobierno, no 'política' en sentido de táctica personal."
+  },
+  {
+   "id": "v:政治家",
+   "jp": "政治家",
+   "kana": "せいじか",
+   "es": [
+    "político (el que se dedica a la política)"
+   ],
+   "pos": "n",
+   "note": "Cualquiera que se dedica a la política: legisladores, ministros, intendentes."
+  },
+  {
+   "id": "v:行政",
+   "jp": "行政",
+   "kana": "ぎょうせい",
+   "es": [
+    "administración pública (el aparato del Estado)"
+   ],
+   "pos": "n",
+   "note": "Oficinas y trámites del Estado: 行政サービス, 行政手続き."
+  },
+  {
+   "id": "v:投げる",
+   "jp": "投げる",
+   "kana": "なげる",
+   "es": [
+    "lanzar (arrojar)"
+   ],
+   "pos": "v1",
+   "note": "Transitivo: ボールを投げる. 投げ出す es el compuesto de abandonar."
+  },
+  {
+   "id": "v:投げ出す",
+   "jp": "投げ出す",
+   "kana": "なげだす",
+   "es": [
+    "abandonar a medio hacer (largar todo)"
+   ],
+   "pos": "v5",
+   "note": "Verbo godan (投げ出さない). También: tirar algo lejos, o estirar las piernas (足を投げ出す)."
+  },
+  {
+   "id": "v:権利",
+   "jp": "権利",
+   "kana": "けんり",
+   "es": [
+    "derecho (facultad que uno tiene)"
+   ],
+   "pos": "n",
+   "note": "Lo que uno puede exigir o hacer: 権利がある. Su contrario es 義務 (obligación)."
+  },
+  {
+   "id": "v:人権",
+   "jp": "人権",
+   "kana": "じんけん",
+   "es": [
+    "derechos humanos"
+   ],
+   "pos": "n",
+   "note": "En japonés es una sola palabra, sin plural: 人権を守る (defender los derechos humanos)."
+  },
+  {
+   "id": "v:利用",
+   "jp": "利用",
+   "kana": "りよう",
+   "es": [
+    "utilizar (sacar provecho de un servicio o cosa)"
+   ],
+   "pos": "vs",
+   "note": "Para servicios e instalaciones: 電車を利用する. 使う es el verbo más cotidiano; 利用 puede tener tinte de 'aprovecharse' si el objeto es una persona."
+  },
+  {
+   "id": "v:有利",
+   "jp": "有利",
+   "kana": "ゆうり",
+   "es": [
+    "ventajoso (que da ventaja)"
+   ],
+   "pos": "adj-na",
+   "note": "Se usa con に: 有利に働く. Contrario: 不利."
+  },
+  {
+   "id": "v:不利",
+   "jp": "不利",
+   "kana": "ふり",
+   "es": [
+    "desventajoso (en desventaja)"
+   ],
+   "pos": "adj-na",
+   "note": "Contrario de 有利: 不利な立場."
+  },
+  {
+   "id": "v:負ける",
+   "jp": "負ける",
+   "kana": "まける",
+   "es": [
+    "perder (ser vencido)"
+   ],
+   "pos": "v1",
+   "note": "Se pierde ante alguien: 試合に負ける, 誘惑に負ける. No sirve para perder un objeto (eso es なくす)."
+  },
+  {
+   "id": "v:勝負",
+   "jp": "勝負",
+   "kana": "しょうぶ",
+   "es": [
+    "pulseada (disputa en que se gana o se pierde)"
+   ],
+   "pos": "vs",
+   "note": "勝負する: competir; 勝負に出る: jugarse todo a una carta."
+  },
+  {
+   "id": "v:勝つ",
+   "jp": "勝つ",
+   "kana": "かつ",
+   "es": [
+    "ganar (vencer)"
+   ],
+   "pos": "v5",
+   "note": "Se gana a alguien (に勝つ), no a un premio. Contrario: 負ける."
+  },
+  {
+   "id": "v:勝手",
+   "jp": "勝手",
+   "kana": "かって",
+   "es": [
+    "a su antojo (sin pedir permiso)"
+   ],
+   "pos": "adj-na",
+   "note": "Casi siempre con tinte negativo: 勝手な人, 勝手にする."
+  },
+  {
+   "id": "v:約",
+   "jp": "約",
+   "kana": "やく",
+   "es": [
+    "aproximadamente (unos, alrededor de)"
+   ],
+   "pos": "adv",
+   "note": "Delante de cantidades, en registro de noticias o informes: 約三十分. En la charla se dice más 〜くらい. Suena igual que やく (asar)."
+  },
+  {
+   "id": "v:花束",
+   "jp": "花束",
+   "kana": "はなたば",
+   "es": [
+    "ramo de flores"
+   ],
+   "pos": "n",
+   "note": "Lectura con rendaku: はなたば (束 pasa a たば)."
+  },
+  {
+   "id": "v:束",
+   "jp": "束",
+   "kana": "たば",
+   "es": [
+    "manojo (atado de cosas finas)"
+   ],
+   "pos": "n",
+   "note": "Atado de flores, billetes, papeles o leña; también contador de manojos."
+  },
+  {
+   "id": "v:他人",
+   "jp": "他人",
+   "kana": "たにん",
+   "es": [
+    "extraño (persona ajena)"
+   ],
+   "pos": "n",
+   "note": "Quien no es de la familia ni cercano. 赤の他人: un perfecto extraño."
+  },
+  {
+   "id": "v:その他",
+   "jp": "その他",
+   "kana": "そのた",
+   "es": [
+    "otros (el resto de lo mencionado)"
+   ],
+   "pos": "exp",
+   "note": "Cierra una lista: 〜、その他. No confundir con 他の (otro, distinto)."
+  },
+  {
+   "id": "v:他人事",
+   "jp": "他人事",
+   "kana": "ひとごと",
+   "es": [
+    "asunto ajeno (algo que no me toca)"
+   ],
+   "pos": "n",
+   "note": "Se lee ひとごと (también たにんごと, más raro). Se usa en 他人事ではない: 'esto también me puede pasar a mí'."
+  },
+  {
+   "id": "v:限界",
+   "jp": "限界",
+   "kana": "げんかい",
+   "es": [
+    "límite (tope de lo que se aguanta)"
+   ],
+   "pos": "n",
+   "note": "Hasta dónde se puede: 限界に来ている, 体力の限界."
+  },
+  {
+   "id": "v:せんきょ",
+   "jp": "せんきょ",
+   "kana": "せんきょ",
+   "es": [
+    "elecciones (votación para elegir cargos)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 選挙. 選挙に出る: presentarse como candidato."
+  },
+  {
+   "id": "v:とうひょう",
+   "jp": "とうひょう",
+   "kana": "とうひょう",
+   "es": [
+    "votación (votar)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 投票. 投票する: votar; 投票所: lugar de votación."
+  },
+  {
+   "id": "v:ふたん",
+   "jp": "ふたん",
+   "kana": "ふたん",
+   "es": [
+    "carga (peso económico o de trabajo)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 負担. 負担になる: ser una carga; 負担する: hacerse cargo de un costo."
+  },
+  {
+   "id": "v:ノルマ",
+   "jp": "ノルマ",
+   "kana": "ノルマ",
+   "es": [
+    "cuota (meta obligatoria de trabajo)"
+   ],
+   "pos": "n",
+   "note": "Palabra de oficina, del ruso. 売り上げのノルマ: cuota de ventas."
+  },
+  {
+   "id": "v:あまえる",
+   "jp": "あまえる",
+   "kana": "あまえる",
+   "es": [
+    "apoyarse en el otro (aprovechar su bondad)"
+   ],
+   "pos": "v1",
+   "note": "Se escribe 甘える. No es solo 'ser mimoso': 好意に甘える es aceptar un favor sin vergüenza."
+  },
+  {
+   "id": "v:議員",
+   "jp": "議員",
+   "kana": "ぎいん",
+   "es": [
+    "legislador (miembro de una asamblea)"
+   ],
+   "pos": "n",
+   "note": "Diputado, concejal o senador: 国会議員, 市議会議員. Tiene un cargo electo."
+  },
+  {
+   "id": "v:引き受ける",
+   "jp": "引き受ける",
+   "kana": "ひきうける",
+   "es": [
+    "hacerse cargo (aceptar un encargo)"
+   ],
+   "pos": "v1",
+   "note": "Se acepta una tarea o responsabilidad: 仕事を引き受ける. Contrario implícito: 断る."
+  },
+  {
+   "id": "v:弱音",
+   "jp": "弱音",
+   "kana": "よわね",
+   "es": [
+    "queja de debilidad (decir que no se puede)"
+   ],
+   "pos": "n",
+   "note": "Lo más común es 弱音をはく (はく de «escupir», no el de los zapatos); en la charla también 弱音を言う. Se lee よわね, no じゃくおん."
+  },
+  {
+   "id": "v:抱え込む",
+   "jp": "抱え込む",
+   "kana": "かかえこむ",
+   "es": [
+    "cargar solo (con un problema)"
+   ],
+   "pos": "v5",
+   "note": "Verbo godan (抱え込まない). Figurado: no pedir ayuda: 一人で抱え込む."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:選",
+   "ch": "選",
+   "es": [
+    "elegir"
+   ],
+   "on": [
+    "セン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "選",
+     "es": "un camino (辶) abajo y a la izquierda, y arriba a la derecha figuras alineadas entre las que escoger"
+    }
+   ],
+   "mn": "Hay que andar por el camino (辶) mirando las figuras alineadas para quedarte con una: elegir. Se lee セン en 選手, せんきょ (選挙) y 当選.",
+   "words": [
+    "v:選手",
+    "v:当選"
+   ]
+  },
+  {
+   "id": "j:政",
+   "ch": "政",
+   "es": [
+    "gobierno",
+    "política"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "正",
+     "es": "correcto"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    }
+   ],
+   "mn": "Una mano con una vara (攵) que corrige para que todo quede correcto (正): gobernar, la política. Se lee セイ en 政治, 政治家 y 行政.",
+   "words": [
+    "v:政治",
+    "v:政治家",
+    "v:行政"
+   ],
+   "confuse": [
+    "j:正"
+   ]
+  },
+  {
+   "id": "j:投",
+   "ch": "投",
+   "es": [
+    "lanzar"
+   ],
+   "on": [],
+   "kun": [
+    "な"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "殳",
+     "es": "una mano que blande un palo"
+    }
+   ],
+   "mn": "Una mano (扌) y otra que blande un palo (殳): el brazo que se mueve para lanzar. Se lee な en 投げる y 投げ出す (y es el とう de とうひょう, 投票).",
+   "words": [
+    "v:投げる",
+    "v:投げ出す"
+   ]
+  },
+  {
+   "id": "j:権",
+   "ch": "権",
+   "es": [
+    "derecho",
+    "poder"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "権",
+     "es": "un tronco (木) a la izquierda y, a la derecha, una figura compleja que lo sostiene"
+    }
+   ],
+   "mn": "Un tronco firme (木) con algo apoyado en él: lo que podés exigir porque tenés de dónde agarrarte, el derecho. Se lee ケン en 権利 y 人権.",
+   "words": [
+    "v:権利",
+    "v:人権"
+   ]
+  },
+  {
+   "id": "j:利",
+   "ch": "利",
+   "es": [
+    "provecho",
+    "ventaja"
+   ],
+   "on": [
+    "リ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "刂",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刂) que corta la espiga (禾): la cosecha, el provecho que se saca. Se lee リ en 権利, 利用, 有利 y 不利.",
+   "words": [
+    "v:権利",
+    "v:利用",
+    "v:有利",
+    "v:不利"
+   ]
+  },
+  {
+   "id": "j:負",
+   "ch": "負",
+   "es": [
+    "perder",
+    "cargar"
+   ],
+   "on": [
+    "ブ"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "ク",
+     "es": "una persona que se inclina"
+    },
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    }
+   ],
+   "mn": "Una persona inclinada (ク) bajo el peso de la plata (貝): cargar con algo, o quedar en deuda: perder. Se lee ま en 負ける, y ブ en 勝負.",
+   "words": [
+    "v:負ける",
+    "v:勝負"
+   ],
+   "confuse": [
+    "j:員"
+   ]
+  },
+  {
+   "id": "j:勝",
+   "ch": "勝",
+   "es": [
+    "ganar"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "勝",
+     "es": "a la izquierda un trozo de carne (月), a la derecha algo que se levanta con las dos manos y, debajo, la fuerza (力)"
+    }
+   ],
+   "mn": "Un cuerpo (月) que levanta algo con las dos manos y pone toda la fuerza (力) abajo: con fuerza se sale adelante, se gana. Se lee か en 勝つ, ショウ en 勝負, y かっ en 勝手 (かって).",
+   "words": [
+    "v:勝つ",
+    "v:勝負",
+    "v:勝手"
+   ]
+  },
+  {
+   "id": "j:約",
+   "ch": "約",
+   "es": [
+    "aproximadamente",
+    "promesa"
+   ],
+   "on": [
+    "ヤク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "勺",
+     "es": "una cucharita con algo adentro"
+    }
+   ],
+   "mn": "Un hilo (糸) con que se ata una medida (勺): se acuerda una cantidad, más o menos, y también una promesa. Se lee ヤク en 約, delante de una cantidad.",
+   "words": [
+    "v:約"
+   ]
+  },
+  {
+   "id": "j:束",
+   "ch": "束",
+   "es": [
+    "manojo",
+    "atado"
+   ],
+   "on": [],
+   "kun": [
+    "たば"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "束",
+     "es": "un tronco (木) con una atadura (口) en el medio"
+    }
+   ],
+   "mn": "Un tronco (木) con una atadura (口) en el medio: ramas juntadas en un manojo. Se lee たば en 花束 y 束. No lo confundas con 東, que tiene el sol 日 en el medio.",
+   "words": [
+    "v:花束",
+    "v:束"
+   ],
+   "confuse": [
+    "j:東"
+   ]
+  },
+  {
+   "id": "j:他",
+   "ch": "他",
+   "es": [
+    "otro",
+    "ajeno"
+   ],
+   "on": [
+    "タ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "也",
+     "es": "una serpiente que se arrastra"
+    }
+   ],
+   "mn": "Una persona (亻) y, al lado, una serpiente que se arrastra (也): alguien que no sos vos, otra gente, lo ajeno. Se lee タ en 他人 y その他 (そのた), y también aparece en 他人事 (ひとごと).",
+   "words": [
+    "v:他人",
+    "v:その他",
+    "v:他人事"
+   ],
+   "confuse": [
+    "j:池",
+    "j:地"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:kiru",
+   "title": "〜きる／〜きれない — hasta el final; no dar abasto",
+   "pattern": "[raíz del verbo] きる／きれない",
+   "explain": "〜きる agrega «hasta el final, del todo»: 使いきる es gastar todo lo que había, 読みきる es leerlo hasta la última página. La forma que más vas a oír es 〜きれない: «no llego a terminarlo, no me da el cuerpo» (食べきれない, 引き受けきれない). Se arma con la raíz del verbo. El error típico es traducirlo como «no puedo» a secas: 〜きれない habla de cantidad o de aguante, no de habilidad.",
+   "contrast": "〜おわる (u63) solo marca que algo terminó: 読みおわった = lo terminé. 〜きる dice que se hizo entero y con todo: 読みきった suena a «me lo leí de punta a punta», y 〜きれない, a que se acabaron las fuerzas o el tiempo antes del final. Con 〜られない (potencial) no podés hacerlo; con 〜きれない lo hacés, pero no entero."
+  },
+  {
+   "id": "g:mon",
+   "title": "〜もの／〜もん — es que… (excusa, casual)",
+   "pattern": "[forma simple] もの／もん (だって … もん)",
+   "explain": "〜もん (más escrito, 〜もの) cierra una excusa y suena a «es que…»: だって、ねむいんだもん. Casi siempre arranca con だって y suena infantil o de mucha confianza; en una oficina, con un superior, queda fuera de lugar. Va detrás de la forma simple, muchas veces con 〜んだ (いないんだもん); con sustantivos y adjetivos な, 〜だもん o 〜なんだもん. Si a alguien que siempre te habla con です se le escapa un もん, es que el cansancio y la defensiva le ganaron: eso también se escucha.",
+   "contrast": "ものだ (u74) es otra cosa: «así son las cosas, es normal» (人は弱いものだ), tono de reflexión adulta. 〜もん es una excusa personal y casual. から／ので (u25, u37) dan la causa con calma y sirven en cualquier registro; 〜もん ya trae el enojo o el berrinche adentro."
+  },
+  {
+   "id": "g:ba-ii-noni",
+   "title": "〜ばいいのに／〜たらいいのに — deberías…; ojalá…",
+   "pattern": "[verbo ば／たら] いいのに",
+   "explain": "〜ばいいのに dice «ojalá…» o «bastaría con…», con un dejo de queja: lo que dice la frase no está pasando y vos lo lamentás. Sirve para un deseo (時間があればいいのに) y para señalarle al otro lo que podría hacer (ことわればいいのに). Se arma con la forma ば o たら y いいのに. El error típico es usarlo como consejo directo: con la persona delante suena a reproche; mejor tragártelo o suavizarlo.",
+   "contrast": "〜ばよかった (u49) es arrepentimiento por algo que hiciste: あのとき、ことわればよかった. 〜ばいいのに mira el presente o el futuro, y puede ser sobre otro. 〜ばいい (u77) simplemente aconseja o indica qué hacer; el のに agrega la queja de que no se hace."
+  },
+  {
+   "id": "g:ni-oite",
+   "title": "〜において／〜における — en (formal: noticias, documentos)",
+   "pattern": "[sust] に おいて／に おける [sust]",
+   "explain": "〜において es «en» con tono formal: lo vas a leer en noticias, avisos y documentos (今回のせんきょにおいて, 行政におけるてつづき). Va con lugares, ocasiones y ámbitos, no con personas. Delante de un sustantivo se vuelve 〜における. En la charla de todos los días suena a locutor: entre nosotros alcanza con で o に. Ojo: 机においてある no es este patrón, es おく («poner») con 〜てある.",
+   "contrast": "で (u19) dice el lugar donde se hace algo, en la charla de todos los días; 〜において dice lo mismo pero sube de registro, y también cubre ámbitos que で no cubre bien (人生における、仕事における). Para «sobre, acerca de» no es に関して (u75) ni について (u70): ahí hablás del tema, no del lugar o el ámbito."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u86-01",
+   "jp": "今回のせんきょにおいて、とうひょうした人は約二万人ふえました。",
+   "es": "En estas elecciones votaron unas veinte mil personas más.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今回",
+     "r": "こんかい",
+     "v": "v:今回"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せんきょ",
+     "v": "v:せんきょ"
+    },
+    {
+     "t": "において",
+     "p": true,
+     "g": "g:ni-oite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とうひょう",
+     "v": "v:とうひょう"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "約",
+     "r": "やく",
+     "v": "v:約"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "万",
+     "r": "まん",
+     "v": "v:万"
+    },
+    {
+     "t": "人",
+     "r": "にん",
+     "v": "v:〜人"
+    },
+    {
+     "t": "ふえました",
+     "v": "v:ふえる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-oite"
+   ]
+  },
+  {
+   "id": "s:u86-02",
+   "jp": "サッカーの選手だった人が、議員に当選して、花束をもらっています。",
+   "es": "Un ex jugador de fútbol salió elegido legislador y le están dando un ramo de flores.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "サッカー",
+     "v": "v:サッカー"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "選手",
+     "r": "せんしゅ",
+     "v": "v:選手"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "議員",
+     "r": "ぎいん",
+     "v": "v:議員"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "当選して",
+     "r": "とうせんして",
+     "v": "v:当選"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "花束",
+     "r": "はなたば",
+     "v": "v:花束"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらって",
+     "v": "v:もらう"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "サッカーの選手だった人が",
+     "議員に当選して",
+     "花束をもらっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u86-03",
+   "jp": "行政におけるてつづきの窓口は、平日の昼間しか利用できません。",
+   "es": "Las ventanillas de trámites de la administración pública solo atienden los días hábiles, de día.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "行政",
+     "r": "ぎょうせい",
+     "v": "v:行政"
+    },
+    {
+     "t": "における",
+     "p": true,
+     "g": "g:ni-oite"
+    },
+    {
+     "t": "てつづき",
+     "v": "v:てつづき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "平日",
+     "r": "へいじつ",
+     "v": "v:平日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "昼間",
+     "r": "ひるま",
+     "v": "v:昼間"
+    },
+    {
+     "t": "しか",
+     "p": true
+    },
+    {
+     "t": "利用",
+     "r": "りよう",
+     "v": "v:利用"
+    },
+    {
+     "t": "できません",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-oite"
+   ]
+  },
+  {
+   "id": "s:u86-04",
+   "jp": "一人で抱え込むのは、わたしにとっても他人事じゃないよ。",
+   "es": "Eso de cargar con todo sin pedir ayuda a mí tampoco me es ajeno.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "抱え込む",
+     "r": "かかえこむ",
+     "v": "v:抱え込む"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "にとって"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "他人事",
+     "r": "ひとごと",
+     "v": "v:他人事"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "一人で抱え込むのは",
+     "わたしにとっても",
+     "他人事じゃないよ"
+    ],
+    "alts": [
+     [
+      "わたしにとっても",
+      "一人で抱え込むのは",
+      "他人事じゃないよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u86-05",
+   "jp": "ケーキ、その他のよやくにおいて、ノルマは一人五こです。",
+   "es": "En las reservas de tortas y otros productos, la cuota es de cinco por persona.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ケーキ",
+     "v": "v:ケーキ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "その他",
+     "r": "そのた",
+     "v": "v:その他"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よやく",
+     "v": "v:よやく"
+    },
+    {
+     "t": "において",
+     "p": true,
+     "g": "g:ni-oite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ノルマ",
+     "v": "v:ノルマ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "こ",
+     "v": "v:〜こ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-oite"
+   ]
+  },
+  {
+   "id": "s:u86-06",
+   "jp": "せんきょにおいては、名前がしられている政治家が有利だと言われています。",
+   "es": "Se dice que en las elecciones tienen ventaja los políticos cuyo nombre ya es conocido.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "せんきょ",
+     "v": "v:せんきょ"
+    },
+    {
+     "t": "において",
+     "p": true,
+     "g": "g:ni-oite"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しられて",
+     "v": "v:しる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "政治家",
+     "r": "せいじか",
+     "v": "v:政治家"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "有利",
+     "r": "ゆうり",
+     "v": "v:有利"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われて",
+     "r": "いわれて",
+     "v": "v:言う"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-oite"
+   ]
+  },
+  {
+   "id": "s:u86-07",
+   "jp": "ぜんぶ引き受けたけど、もう一人では抱えきれません。",
+   "es": "Dije que sí a todo, pero ya no puedo con todo yo sola.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "引き受けた",
+     "r": "ひきうけた",
+     "v": "v:引き受ける"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "抱え",
+     "r": "かかえ",
+     "v": "v:抱える"
+    },
+    {
+     "t": "きれません",
+     "g": "g:kiru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiru"
+   ],
+   "build": {
+    "chunks": [
+     "ぜんぶ引き受けたけど",
+     "もう",
+     "一人では",
+     "抱えきれません"
+    ],
+    "alts": [
+     [
+      "ぜんぶ引き受けたけど",
+      "一人では",
+      "もう",
+      "抱えきれません"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u86-08",
+   "jp": "限界まで力をつかいきる前に、休んでいいんだよ。",
+   "es": "Antes de gastar todas tus fuerzas hasta el límite, está bien descansar.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "限界",
+     "r": "げんかい",
+     "v": "v:限界"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "力",
+     "r": "ちから",
+     "v": "v:力"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかい",
+     "v": "v:つかう"
+    },
+    {
+     "t": "きる",
+     "g": "g:kiru"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "休んで",
+     "r": "やすんで",
+     "v": "v:休む"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiru"
+   ]
+  },
+  {
+   "id": "s:u86-09",
+   "jp": "ケーキを五こも売りきるのは、むりです。",
+   "es": "Vender las cinco tortas, todas, es imposible.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ケーキ",
+     "v": "v:ケーキ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "こ",
+     "v": "v:〜こ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "売り",
+     "r": "うり",
+     "v": "v:売る"
+    },
+    {
+     "t": "きる",
+     "g": "g:kiru"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiru"
+   ],
+   "build": {
+    "chunks": [
+     "ケーキを",
+     "五こも",
+     "売りきるのは",
+     "むりです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u86-10",
+   "jp": "読みきれないしょるいが、束になって、レジの下にたまっています。",
+   "es": "Los papeles que no llego a leer se juntan en un atado debajo de la caja.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "読み",
+     "r": "よみ",
+     "v": "v:読む"
+    },
+    {
+     "t": "きれない",
+     "g": "g:kiru"
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "束",
+     "r": "たば",
+     "v": "v:束"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "v": "v:下"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "たまって",
+     "v": "v:たまる"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kiru"
+   ],
+   "build": {
+    "chunks": [
+     "読みきれない",
+     "しょるいが",
+     "束になって",
+     "レジの下に",
+     "たまっています"
+    ],
+    "alts": [
+     [
+      "読みきれない",
+      "しょるいが",
+      "レジの下に",
+      "束になって",
+      "たまっています"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u86-11",
+   "jp": "だって、ほかにだれもいないんだもん。",
+   "es": "Es que no hay nadie más.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "だって",
+     "g": "g:mon"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "もん",
+     "p": true,
+     "g": "g:mon"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mon"
+   ]
+  },
+  {
+   "id": "s:u86-12",
+   "jp": "だって、勝手に休んだら、みんながこまるもん。",
+   "es": "Es que si me tomo el día por mi cuenta, todos quedan en apuros.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "だって",
+     "g": "g:mon"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "勝手",
+     "r": "かって",
+     "v": "v:勝手"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "休んだら",
+     "r": "やすんだら",
+     "v": "v:休む"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こまる",
+     "v": "v:こまる"
+    },
+    {
+     "t": "もん",
+     "p": true,
+     "g": "g:mon"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mon"
+   ]
+  },
+  {
+   "id": "s:u86-13",
+   "jp": "だって、ことわったら、わたしだけ不利になるもん。",
+   "es": "Es que si digo que no, la única que sale perjudicada soy yo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "だって",
+     "g": "g:mon"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ことわったら",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "不利",
+     "r": "ふり",
+     "v": "v:不利"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "もん",
+     "p": true,
+     "g": "g:mon"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mon"
+   ],
+   "build": {
+    "chunks": [
+     "だって",
+     "ことわったら",
+     "わたしだけ",
+     "不利になるもん"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u86-14",
+   "jp": "だって、あまえたら、他人のふたんになっちゃうもん。",
+   "es": "Es que, si me apoyo en alguien, termino siendo una carga para otros.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "だって",
+     "g": "g:mon"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あまえたら",
+     "v": "v:あまえる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "他人",
+     "r": "たにん",
+     "v": "v:他人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ふたん",
+     "v": "v:ふたん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なっちゃう",
+     "v": "v:なる"
+    },
+    {
+     "t": "もん",
+     "p": true,
+     "g": "g:mon"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mon"
+   ]
+  },
+  {
+   "id": "s:u86-15",
+   "jp": "もっと時間があればいいのに。",
+   "es": "Ojalá tuviera más tiempo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある"
+    },
+    {
+     "t": "いいのに",
+     "g": "g:ba-ii-noni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii-noni"
+   ]
+  },
+  {
+   "id": "s:u86-16",
+   "jp": "ことわればいいのに、とおもうけど、むずかしいよね。",
+   "es": "Pienso que bastaría con decir que no, pero es difícil, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ことわれば",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "いいのに",
+     "g": "g:ba-ii-noni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもう",
+     "v": "v:おもう"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むずかしい",
+     "v": "v:むずかしい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii-noni"
+   ]
+  },
+  {
+   "id": "s:u86-17",
+   "jp": "本部が、ノルマを変更してくれればいいのに。",
+   "es": "Ojalá la central cambiara la cuota.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ノルマ",
+     "v": "v:ノルマ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "変更",
+     "r": "へんこう",
+     "v": "v:変更"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "くれれば",
+     "v": "v:くれる"
+    },
+    {
+     "t": "いいのに",
+     "g": "g:ba-ii-noni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii-noni"
+   ],
+   "build": {
+    "chunks": [
+     "本部が",
+     "ノルマを",
+     "変更してくれればいいのに"
+    ],
+    "alts": [
+     [
+      "ノルマを",
+      "本部が",
+      "変更してくれればいいのに"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u86-18",
+   "jp": "政治はよく分かりませんけど、窓口がよるも開いていればいいのに。",
+   "es": "De política no entiendo mucho, pero ojalá las ventanillas abrieran también de noche.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "政治",
+     "r": "せいじ",
+     "v": "v:政治"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "開いて",
+     "r": "あいて",
+     "v": "v:開く"
+    },
+    {
+     "t": "いれば",
+     "v": "v:いる"
+    },
+    {
+     "t": "いいのに",
+     "g": "g:ba-ii-noni"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-ii-noni"
+   ]
+  },
+  {
+   "id": "s:u86-19",
+   "jp": "ことわる権利は、だれにでもあるし、休むのは人権だよ。",
+   "es": "Todos tienen derecho a decir que no, y descansar es un derecho humano.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ことわる",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "権利",
+     "r": "けんり",
+     "v": "v:権利"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "にでも",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "休む",
+     "r": "やすむ",
+     "v": "v:休む"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "人権",
+     "r": "じんけん",
+     "v": "v:人権"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u86-20",
+   "jp": "これは勝負じゃないから、勝たなくても、負けてもいいんだよ。",
+   "es": "Esto no es una pulseada: no hace falta ganar, y si perdés, no pasa nada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "勝負",
+     "r": "しょうぶ",
+     "v": "v:勝負"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "勝たなくて",
+     "r": "かたなくて",
+     "v": "v:勝つ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "負けて",
+     "r": "まけて",
+     "v": "v:負ける"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u86-21",
+   "jp": "弱音を言うのは、ぜんぶ投げ出すことだとおもってたんだ。",
+   "es": "Creía que quejarme de que no puedo era largar todo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "弱音",
+     "r": "よわね",
+     "v": "v:弱音"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "投げ出す",
+     "r": "なげだす",
+     "v": "v:投げ出す"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもってた",
+     "v": "v:おもう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u86-22",
+   "jp": "みおさんにしかできないことだけ、のこそう。",
+   "es": "Quedémonos solo con lo que únicamente vos podés hacer.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "みお"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しか",
+     "p": true
+    },
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のこそう",
+     "v": "v:のこす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "みおさんにしか",
+     "できないことだけ",
+     "のこそう"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "No puedo con todo",
+  "lines": [
+   {
+    "narr": "Noviembre, semana de elecciones. En la tele, sin volumen, el conteo de votos y un candidato recién elegido con un ramo de flores en los brazos. Junto a la caja, la pila de folletos de tortas de Navidad y la planilla que dejó a la tarde la supervisora de la cadena: los nombres del personal y una cuota al lado de cada uno. Mio la lee en voz alta, con voz de locutora:"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u86-05"
+   },
+   {
+    "narr": "Al lado de su nombre, un cero. Estira el brazo para agarrar la birome y la carpeta transparente se le resbala: turnos del hospital, formularios del distrito, una carta de una empresa, todo por el piso. Se arrodilla y no junta nada."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u86-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u86-16"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u86-11"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u86-21"
+   },
+   {
+    "narr": "Lo dice casi riéndose, sin el です de siempre. Juntás los papeles en un atado y los dejás sobre el mostrador. Arriba de todo, su lista: la cuota de tortas, un turno extra, acompañar a Satō-san, los trámites de su mamá, una entrevista de trabajo que no se animó a cancelar. Estirás la mano para agarrar la mitad. A medio camino, la bajás."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u86-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u86-22"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u86-17"
+   },
+   {
+    "narr": "Lo murmura, seca, y tacha ella misma la cuota: mañana se lo va a decir a la supervisora. La entrevista queda. Al cerrar la carpeta, ves asomar la tarjeta de la trabajadora social del hospital, con el borde gastado de tanto sacarla y no llamar."
+   }
+  ],
+  "recap": "La última vez, la fiebre te dejó en la trastienda y Mio sostuvo sola la noche del tifón sin llamarte ni una vez. A las cinco te despertó con un té y el informe de la noche escrito en el dorso de un turno de hospital.",
+  "hook": "Mio guarda en la carpeta una tarjeta de la trabajadora social del hospital que nunca llamó. ¿La va a llamar ella, o vas a tener que contenerte otra vez para no llamarla vos?",
+  "questions": [
+   {
+    "q": "¿Qué te dice Mio con los papeles en el piso?",
+    "options": [
+     "Que aceptó todo y ya no puede con todo sola",
+     "Que quiere vender más tortas",
+     "Que mañana va a renunciar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué creía Mio que era quejarse de que no puede?",
+    "options": [
+     "Algo que hace todo el mundo",
+     "Algo que le enseñó su mamá",
+     "Largar todo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué le proponés a Mio?",
+    "options": [
+     "Quedarte vos con la mitad de su lista",
+     "Quedarse solo con lo que únicamente ella puede hacer",
+     "Llamar ya a la supervisora"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,2723 @@
+{
+ "id": "u98",
+ "n": 98,
+ "level": "N3",
+ "title": "La pregunta de Mio",
+ "theme": "Mostrar y esconder: 〜てみせる, 〜ふりをする, 〜かとおもったら",
+ "character": "c:mio",
+ "intro": "Fines de marzo, los cerezos de la calle a punto de abrir. A las cuatro de la mañana, con la caja ya contada, Mio pone sobre el mostrador su carpeta transparente: adentro hay solo un horario de turnos y una carta con el logo de una empresa.",
+ "vocab": [
+  {
+   "id": "v:辞退",
+   "jp": "辞退",
+   "kana": "じたい",
+   "es": [
+    "declinar (rechazar una oferta)"
+   ],
+   "pos": "vs",
+   "note": "Rechazar un cargo, premio u oferta con cortesía: 内定を辞退する."
+  },
+  {
+   "id": "v:原因",
+   "jp": "原因",
+   "kana": "げんいん",
+   "es": [
+    "causa (por qué ocurrió algo)"
+   ],
+   "pos": "n",
+   "note": "Origen de un problema: 事故の原因. Opuesto: 結果."
+  },
+  {
+   "id": "v:要因",
+   "jp": "要因",
+   "kana": "よういん",
+   "es": [
+    "factor (elemento determinante)"
+   ],
+   "pos": "n",
+   "note": "Una de las causas principales; más técnico que 原因."
+  },
+  {
+   "id": "v:美容師",
+   "jp": "美容師",
+   "kana": "びようし",
+   "es": [
+    "peluquero (profesional de la peluquería)"
+   ],
+   "pos": "n",
+   "note": "Persona con título; la peluquería es 美容院."
+  },
+  {
+   "id": "v:美人",
+   "jp": "美人",
+   "kana": "びじん",
+   "es": [
+    "mujer bonita (belleza)"
+   ],
+   "pos": "n",
+   "note": "Se refiere a una mujer; para hombres, イケメン."
+  },
+  {
+   "id": "v:美術館",
+   "jp": "美術館",
+   "kana": "びじゅつかん",
+   "es": [
+    "museo de arte"
+   ],
+   "pos": "n",
+   "note": "Museo de pintura y artes; el museo en general es 博物館."
+  },
+  {
+   "id": "v:食欲",
+   "jp": "食欲",
+   "kana": "しょくよく",
+   "es": [
+    "apetito"
+   ],
+   "pos": "n",
+   "note": "Ganas de comer: 食欲がない."
+  },
+  {
+   "id": "v:意欲",
+   "jp": "意欲",
+   "kana": "いよく",
+   "es": [
+    "ganas (de hacer algo, iniciativa)"
+   ],
+   "pos": "n",
+   "note": "Impulso para lograr algo: 学習意欲. No es 'apetito'."
+  },
+  {
+   "id": "v:勝敗",
+   "jp": "勝敗",
+   "kana": "しょうはい",
+   "es": [
+    "resultado (quién ganó y quién perdió)"
+   ],
+   "pos": "n",
+   "note": "勝敗を決める."
+  },
+  {
+   "id": "v:お供",
+   "jp": "お供",
+   "kana": "おとも",
+   "es": [
+    "acompañar (ir como compañía)"
+   ],
+   "pos": "vs",
+   "note": "Seguir a un superior: 〜のお供をする. También 'el que acompaña'."
+  },
+  {
+   "id": "v:掛け持ち",
+   "jp": "掛け持ち",
+   "kana": "かけもち",
+   "es": [
+    "tener dos trabajos a la vez"
+   ],
+   "pos": "vs",
+   "note": "Hacer dos tareas o empleos en paralelo: アルバイトを掛け持ちする."
+  },
+  {
+   "id": "v:掛け声",
+   "jp": "掛け声",
+   "kana": "かけごえ",
+   "es": [
+    "grito de ánimo"
+   ],
+   "pos": "n",
+   "note": "Voz para dar ritmo o ánimo: 「よいしょ」という掛け声."
+  },
+  {
+   "id": "v:腹",
+   "jp": "腹",
+   "kana": "はら",
+   "es": [
+    "panza (vientre)"
+   ],
+   "pos": "n",
+   "note": "Palabra llana y algo brusca: 腹がへった. Lo común y más suave es おなか."
+  },
+  {
+   "id": "v:腹が立つ",
+   "jp": "腹が立つ",
+   "kana": "はらがたつ",
+   "es": [
+    "enojarse (de bronca)"
+   ],
+   "pos": "exp",
+   "note": "Bronca que se siente por dentro: 彼の態度に腹が立つ. Se dice también 腹を立てる (enojarse con alguien)."
+  },
+  {
+   "id": "v:満腹",
+   "jp": "満腹",
+   "kana": "まんぷく",
+   "es": [
+    "panza llena"
+   ],
+   "pos": "vs",
+   "note": "Estar lleno después de comer: もう満腹です. Opuesto: 空腹."
+  },
+  {
+   "id": "v:空腹",
+   "jp": "空腹",
+   "kana": "くうふく",
+   "es": [
+    "hambre (estómago vacío)"
+   ],
+   "pos": "n",
+   "note": "Más formal que お腹がすく; opuesto de 満腹."
+  },
+  {
+   "id": "v:はらぺこ",
+   "jp": "はらぺこ",
+   "kana": "はらぺこ",
+   "es": [
+    "muerto de hambre"
+   ],
+   "pos": "adj-na",
+   "note": "Coloquial, infantil: おなかがぺこぺこ. Se escribe 腹ぺこ."
+  },
+  {
+   "id": "v:忙しさ",
+   "jp": "忙しさ",
+   "kana": "いそがしさ",
+   "es": [
+    "ajetreo (cuánto se está ocupado)"
+   ],
+   "pos": "n",
+   "note": "El grado de ocupación: 忙しさのあまり."
+  },
+  {
+   "id": "v:多忙",
+   "jp": "多忙",
+   "kana": "たぼう",
+   "es": [
+    "muy ocupado (agenda llena)"
+   ],
+   "pos": "adj-na",
+   "note": "Formal: ご多忙のところ. Se usa en cartas."
+  },
+  {
+   "id": "v:貧しい",
+   "jp": "貧しい",
+   "kana": "まずしい",
+   "es": [
+    "pobre (de escasos recursos)"
+   ],
+   "pos": "adj-i",
+   "note": "Falta de dinero; también 'pobre' en sentido de poco rico: 貧しい食事."
+  },
+  {
+   "id": "v:内定",
+   "jp": "内定",
+   "kana": "ないてい",
+   "es": [
+    "promesa de contratación (oferta de empleo)"
+   ],
+   "pos": "vs",
+   "note": "Promesa de contratación antes de empezar: 内定をもらう."
+  },
+  {
+   "id": "v:さいよう",
+   "jp": "さいよう",
+   "kana": "さいよう",
+   "es": [
+    "contratación (tomar a alguien)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 採用; empresa que contrata. Opuesto: 不採用."
+  },
+  {
+   "id": "v:転職",
+   "jp": "転職",
+   "kana": "てんしょく",
+   "es": [
+    "cambiar de trabajo"
+   ],
+   "pos": "vs",
+   "note": "Pasar a otra empresa u oficio: 転職する."
+  },
+  {
+   "id": "v:見抜く",
+   "jp": "見抜く",
+   "kana": "みぬく",
+   "es": [
+    "calar (ver a través de alguien)"
+   ],
+   "pos": "v5",
+   "note": "Descubrir lo que otro esconde: うそを見抜く."
+  },
+  {
+   "id": "v:気づかう",
+   "jp": "気づかう",
+   "kana": "きづかう",
+   "es": [
+    "preocuparse por (cuidar los sentimientos de alguien)"
+   ],
+   "pos": "v5",
+   "note": "Delicadeza con el otro: 母を気づかう. Escrito también 気遣う."
+  },
+  {
+   "id": "v:おんがえし",
+   "jp": "おんがえし",
+   "kana": "おんがえし",
+   "es": [
+    "devolver un favor"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 恩返し; agradecer con hechos."
+  },
+  {
+   "id": "v:給料日",
+   "jp": "給料日",
+   "kana": "きゅうりょうび",
+   "es": [
+    "día de cobro (de sueldo)"
+   ],
+   "pos": "n",
+   "note": "Fecha de pago mensual."
+  },
+  {
+   "id": "v:母子家庭",
+   "jp": "母子家庭",
+   "kana": "ぼしかてい",
+   "es": [
+    "familia monoparental (madre e hijos)"
+   ],
+   "pos": "n",
+   "note": "Hogar con madre e hijos; padre ausente."
+  },
+  {
+   "id": "v:こうかい",
+   "jp": "こうかい",
+   "kana": "こうかい",
+   "es": [
+    "arrepentirse"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 後悔; lamentar lo hecho. Homófono de 公開, 航海."
+  },
+  {
+   "id": "v:遠回り",
+   "jp": "遠回り",
+   "kana": "とおまわり",
+   "es": [
+    "dar un rodeo"
+   ],
+   "pos": "vs",
+   "note": "Camino más largo: 遠回りして帰る. También en sentido figurado."
+  },
+  {
+   "id": "v:とりえ",
+   "jp": "とりえ",
+   "kana": "とりえ",
+   "es": [
+    "virtud (lo bueno de alguien)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 取り柄; 'lo único que sé hacer bien'."
+  },
+  {
+   "id": "v:ぶきよう",
+   "jp": "ぶきよう",
+   "kana": "ぶきよう",
+   "es": [
+    "torpe (con las manos o con la gente)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe 不器用; falta de maña. Opuesto: 器用."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:辞",
+   "ch": "辞",
+   "es": [
+    "renunciar",
+    "despedirse"
+   ],
+   "on": [
+    "ジ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "舌",
+     "es": "lengua"
+    },
+    {
+     "p": "辛",
+     "es": "lo duro de aguantar"
+    }
+   ],
+   "mn": "La lengua (舌) junto a lo duro de aguantar (辛): las palabras con que se rechaza una oferta o se deja un puesto. Se lee ジ en 辞退.",
+   "words": [
+    "v:辞退"
+   ]
+  },
+  {
+   "id": "j:因",
+   "ch": "因",
+   "es": [
+    "causa",
+    "motivo"
+   ],
+   "on": [
+    "イン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "囗",
+     "es": "un recinto"
+    },
+    {
+     "p": "大",
+     "es": "una persona con los brazos y las piernas bien abiertos"
+    }
+   ],
+   "mn": "Una persona (大) con los brazos abiertos dentro de un recinto (囗): está ahí por algo; de ahí, la causa. Se lee イン en 原因 y 要因.",
+   "words": [
+    "v:原因",
+    "v:要因"
+   ]
+  },
+  {
+   "id": "j:美",
+   "ch": "美",
+   "es": [
+    "bello"
+   ],
+   "on": [
+    "ビ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "羊",
+     "es": "oveja (arriba, sin la cola)"
+    },
+    {
+     "p": "大",
+     "es": "grande"
+    }
+   ],
+   "mn": "Una oveja (羊) grande (大): en la China antigua, un animal gordo y sano era hermoso. Se lee ビ en 美人, 美容師 y 美術館.",
+   "words": [
+    "v:美人",
+    "v:美容師",
+    "v:美術館"
+   ]
+  },
+  {
+   "id": "j:欲",
+   "ch": "欲",
+   "es": [
+    "deseo",
+    "ganas"
+   ],
+   "on": [
+    "ヨク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "谷",
+     "es": "un valle hondo"
+    },
+    {
+     "p": "欠",
+     "es": "una persona con la boca bien abierta"
+    }
+   ],
+   "mn": "Un valle hondo y vacío (谷) y alguien con la boca abierta (欠): el hueco que pide llenarse, el deseo. Se lee ヨク en 食欲 y 意欲.",
+   "words": [
+    "v:食欲",
+    "v:意欲"
+   ]
+  },
+  {
+   "id": "j:敗",
+   "ch": "敗",
+   "es": [
+    "perder",
+    "fracasar"
+   ],
+   "on": [
+    "ハイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    }
+   ],
+   "mn": "Una mano con una vara (攵) golpea las conchas, el dinero (貝): se pierde todo, se fracasa. Se lee ハイ en 勝敗.",
+   "words": [
+    "v:勝敗"
+   ]
+  },
+  {
+   "id": "j:供",
+   "ch": "供",
+   "es": [
+    "acompañar",
+    "ofrecer"
+   ],
+   "on": [],
+   "kun": [
+    "とも"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "共",
+     "es": "una pieza con dos manos que levantan algo entre las dos"
+    }
+   ],
+   "mn": "Una persona (亻) con otros que levantan algo juntos (共): quien va a acompañar. Se lee とも en お供.",
+   "words": [
+    "v:お供"
+   ]
+  },
+  {
+   "id": "j:掛",
+   "ch": "掛",
+   "es": [
+    "colgar",
+    "apoyar"
+   ],
+   "on": [],
+   "kun": [
+    "か"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "卦",
+     "es": "una señal de adivino"
+    }
+   ],
+   "mn": "Una mano (扌) que cuelga una señal (卦) de un gancho: colgar, y de ahí «apoyar en»: 掛け持ち, 掛け声. Se lee か.",
+   "words": [
+    "v:掛け持ち",
+    "v:掛け声"
+   ]
+  },
+  {
+   "id": "j:腹",
+   "ch": "腹",
+   "es": [
+    "panza",
+    "vientre"
+   ],
+   "on": [
+    "フク"
+   ],
+   "kun": [
+    "はら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    },
+    {
+     "p": "复",
+     "es": "ir y volver"
+    }
+   ],
+   "mn": "Carne del cuerpo (月) que va y viene (复) con cada comida: la panza. Se lee はら en 腹 y 腹が立つ, y フク en 満腹 y 空腹.",
+   "words": [
+    "v:腹",
+    "v:腹が立つ",
+    "v:満腹",
+    "v:空腹"
+   ]
+  },
+  {
+   "id": "j:忙",
+   "ch": "忙",
+   "es": [
+    "ocupado"
+   ],
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "いそが"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "忄",
+     "es": "corazón (a la izquierda)"
+    },
+    {
+     "p": "亡",
+     "es": "lo que se perdió"
+    }
+   ],
+   "mn": "El corazón (忄) que se pierde (亡) de tanto trajín: estar ocupado. Se lee いそが en 忙しさ y ボウ en 多忙.",
+   "words": [
+    "v:忙しさ",
+    "v:多忙"
+   ]
+  },
+  {
+   "id": "j:貧",
+   "ch": "貧",
+   "es": [
+    "pobre"
+   ],
+   "on": [
+    "ヒン"
+   ],
+   "kun": [
+    "まず"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "分",
+     "es": "dividir"
+    },
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    }
+   ],
+   "mn": "El dinero (貝) se reparte (分) hasta que casi no queda: pobreza. Se lee まず en 貧しい.",
+   "words": [
+    "v:貧しい"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-miseru",
+   "title": "〜てみせる — te voy a mostrar que… (decisión)",
+   "pattern": "[verbo て] みせる",
+   "explain": "〜てみせる tiene dos usos. Con uno, hacés algo delante de alguien para que vea cómo se hace: 一度やってみせる es una demostración. Con el otro, es un «te lo voy a demostrar»: 勝ってみせる, やってみせます, una decisión firme que dice que lo vas a lograr. Se arma con la forma て del verbo y みせる. El error típico es confundirlo con 〜てみる: ahí probás algo para ver qué pasa; en 〜てみせる hay alguien que mira.",
+   "contrast": "〜てみる (u43) es «probar a hacerlo»: nadie es el espectador y el resultado es una incógnita. 〜てみせる pone a otro como testigo, ya sea de una demostración o de una promesa que tenés que cumplir."
+  },
+  {
+   "id": "g:furi",
+   "title": "〜ふりをする — hacerse el que…",
+   "pattern": "[forma simple; sust の; adj な な] ふりを する",
+   "explain": "〜ふりをする es fingir a propósito: 見なかったふりをする (hacer como que no viste), 元気なふり, ねているふり. Se pega a la forma simple del verbo, a un sustantivo con の (学生のふり) y a un adjetivo な con な. Lo que lo define es que es deliberado y que se hace para que el otro lo crea. El error típico es usarlo como un simple «parece que».",
+   "contrast": "〜ようだ／みたい (u58, u54) dicen «parece» sin que nadie finja nada. 〜たつもり (u89) es creer o actuar «como si»: no hay engaño a otro. En 〜ふりをする el que lo hace sabe la verdad y la esconde."
+  },
+  {
+   "id": "g:ka-to-omottara",
+   "title": "〜かとおもったら — cuando pensaba que…, resulta que…",
+   "pattern": "[forma simple] かと おもったら",
+   "explain": "〜かとおもったら dice «cuando pensaba que…, resulta que…»: la suposición de antes (できないとおもわれているかとおもったら) se da vuelta, o un hecho es seguido enseguida por otro que no se esperaba (来たかとおもったら、もう帰った). Va detrás de la forma simple (con sustantivo y adjetivo な sin だ) y se cuenta siempre desde alguien que lo vivió. Lo que sigue es algo que pasa o que ves, no algo que decidís hacer vos. El error típico es usarlo para algo que todavía no pasó o para dos hechos sin sorpresa entre ellos.",
+   "contrast": "〜たとたん (u79) también dice «en el instante en que…», pero cuenta solo el hecho. 〜かとおもったら agrega la sorpresa: lo que uno esperaba o creía no era así, o el cambio fue demasiado rápido."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u98-01",
+   "jp": "せんぱい、転職したいとおもっていた会社から、五月からさいようするというてがみが来ました。",
+   "es": "Senpai, me llegó una carta de la empresa en la que quería entrar al cambiar de trabajo: me contratan desde mayo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "転職",
+     "r": "てんしょく",
+     "v": "v:転職"
+    },
+    {
+     "t": "したい"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いた"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "v": "v:五"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "さいよう",
+     "v": "v:さいよう"
+    },
+    {
+     "t": "する"
+    },
+    {
+     "t": "という"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-02",
+   "jp": "みおさんが来たかとおもったら、もう一年になるんだね。",
+   "es": "Parece que recién llegaste, y ya se cumple un año.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "かとおもったら",
+     "g": "g:ka-to-omottara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-to-omottara"
+   ]
+  },
+  {
+   "id": "s:u98-03",
+   "jp": "どうして、タオさんに言わないで、かばってくれたんですか。",
+   "es": "¿Por qué no se lo dijiste a Tao y me cubriste?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "どうして",
+     "v": "v:どうして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言わないで",
+     "r": "いわないで",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かばって",
+     "v": "v:かばう"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "んですか"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-04",
+   "jp": "あのよるのミスは、見なかったふりをして、タオさんには言わなかったんだ。",
+   "es": "El error de esa noche, hice como que no lo había visto y no se lo dije a Tao.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ミス",
+     "v": "v:ミス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "見なかった",
+     "r": "みなかった",
+     "v": "v:見る"
+    },
+    {
+     "t": "ふり",
+     "g": "g:furi"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "言わなかった",
+     "r": "いわなかった",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:furi"
+   ],
+   "build": {
+    "chunks": [
+     "あのよるのミスは",
+     "見なかったふりをして",
+     "タオさんには",
+     "言わなかったんだ"
+    ],
+    "alts": [
+     [
+      "あのよるのミスは",
+      "タオさんには",
+      "見なかったふりをして",
+      "言わなかったんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u98-05",
+   "jp": "一度やってみせて、それからはまかせればよかったのに、何か月もわたしがやってしまったね。",
+   "es": "Tendría que haberte mostrado una vez cómo se hace y después dejártelo a vos; en cambio, durante meses lo hice yo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "やって",
+     "v": "v:やる"
+    },
+    {
+     "t": "みせて",
+     "g": "g:te-miseru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "それから",
+     "v": "v:それから"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まかせれば",
+     "v": "v:まかせる"
+    },
+    {
+     "t": "よかった"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "か月",
+     "r": "かげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "やって",
+     "v": "v:やる"
+    },
+    {
+     "t": "しまった"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-miseru"
+   ]
+  },
+  {
+   "id": "s:u98-06",
+   "jp": "できないとおもわれているかとおもったら、せんぱいは、わたしがやめるのがこわかったんですね。",
+   "es": "Creía que pensabas que yo no podía, y resulta que tenías miedo de que me fuera, ¿no?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもわれて",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "かとおもったら",
+     "g": "g:ka-to-omottara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "やめる",
+     "v": "v:やめる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こわかった",
+     "v": "v:こわい"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-to-omottara"
+   ]
+  },
+  {
+   "id": "s:u98-07",
+   "jp": "うん。みおさんに、やめてほしくなかったんだ。",
+   "es": "Sí. No quería que te fueras.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "うん",
+     "v": "v:うん"
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やめて",
+     "v": "v:やめる"
+    },
+    {
+     "t": "ほしくなかった"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-08",
+   "jp": "平気なふりをしていましたが、あのよるは、うっかりした自分にも、かばわれたことにも、腹が立ちました。",
+   "es": "Hacía como que no me importaba, pero esa noche me dio bronca conmigo misma por el descuido, y también que me cubrieras.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "平気",
+     "r": "へいき",
+     "v": "v:平気"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "ふり",
+     "g": "g:furi"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いました"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うっかり",
+     "v": "v:うっかり"
+    },
+    {
+     "t": "した"
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かばわれた",
+     "v": "v:かばう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "腹が立ちました",
+     "r": "はらがたちました",
+     "v": "v:腹が立つ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:furi"
+   ]
+  },
+  {
+   "id": "s:u98-09",
+   "jp": "つかれていないふりをしても、わたしはすぐ見抜いたし、ずっと気づかっていたんだよ。",
+   "es": "Aunque hicieras como que no estabas cansada, yo lo notaba enseguida y me preocupaba por vos todo el tiempo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "つかれて",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "いない"
+    },
+    {
+     "t": "ふり",
+     "g": "g:furi"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "見抜いた",
+     "r": "みぬいた",
+     "v": "v:見抜く"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "気づかって",
+     "r": "きづかって",
+     "v": "v:気づかう"
+    },
+    {
+     "t": "いた"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:furi"
+   ]
+  },
+  {
+   "id": "s:u98-10",
+   "jp": "あのよるから、せんぱいに勝ってみせるとおもって、勝敗ばかり気にしていました。",
+   "es": "Desde esa noche pensaba \"te voy a ganar\" y solo me importaba quién ganaba y quién perdía.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "勝って",
+     "r": "かって",
+     "v": "v:勝つ"
+    },
+    {
+     "t": "みせる",
+     "g": "g:te-miseru"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "勝敗",
+     "r": "しょうはい",
+     "v": "v:勝敗"
+    },
+    {
+     "t": "ばかり"
+    },
+    {
+     "t": "気にして",
+     "r": "きにして",
+     "v": "v:気にする"
+    },
+    {
+     "t": "いました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-miseru"
+   ],
+   "build": {
+    "chunks": [
+     "あのよるから",
+     "せんぱいに",
+     "勝ってみせると",
+     "おもって",
+     "勝敗ばかり",
+     "気にしていました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u98-11",
+   "jp": "ミスの原因は疲れでしたが、大きな要因は、人にあまえるのがぶきようなことでした。",
+   "es": "La causa del error fue el cansancio, pero el factor más grande era que me cuesta apoyarme en los demás.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ミス",
+     "v": "v:ミス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "原因",
+     "r": "げんいん",
+     "v": "v:原因"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "疲れ",
+     "r": "つかれ",
+     "v": "v:疲れ"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大きな",
+     "r": "おおきな",
+     "v": "v:大きな"
+    },
+    {
+     "t": "要因",
+     "r": "よういん",
+     "v": "v:要因"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あまえる",
+     "v": "v:あまえる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ぶきよう",
+     "v": "v:ぶきよう"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-12",
+   "jp": "母子家庭で貧しいときもありましたが、母のおかげで、はらぺこになったことは一度もありません。",
+   "es": "Éramos una familia de madre e hija y hubo épocas de poca plata, pero gracias a mi mamá nunca pasé un día con el estómago vacío.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母子家庭",
+     "r": "ぼしかてい",
+     "v": "v:母子家庭"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "貧しい",
+     "r": "まずしい",
+     "v": "v:貧しい"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ありました"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おかげで"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はらぺこ",
+     "v": "v:はらぺこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "母子家庭で",
+     "貧しいときも",
+     "ありましたが",
+     "母のおかげで",
+     "はらぺこになったことは",
+     "一度もありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u98-13",
+   "jp": "母は、あるけるようになったかとおもったら、もうお店にもどりたいと言うので、わたしの忙しさも、少しずつへります。",
+   "es": "Mi mamá: apenas volvió a caminar, ya dice que quiere volver a la peluquería, así que de a poco voy a estar menos ocupada.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あるける",
+     "v": "v:あるく"
+    },
+    {
+     "t": "ようになった",
+     "v": "v:なる"
+    },
+    {
+     "t": "かとおもったら",
+     "g": "g:ka-to-omottara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "お店",
+     "r": "おみせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "もどりたい",
+     "v": "v:もどる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "忙しさ",
+     "r": "いそがしさ",
+     "v": "v:忙しさ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "へります",
+     "v": "v:へる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-to-omottara"
+   ]
+  },
+  {
+   "id": "s:u98-14",
+   "jp": "一年前は、母のお供でびょういんに通うために、この会社の内定を辞退して、しごとへの意欲もありませんでした。",
+   "es": "Hace un año, para acompañar a mi mamá al hospital, rechacé la oferta de esta misma empresa, y ni ganas de trabajar tenía.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お供",
+     "r": "おとも",
+     "v": "v:お供"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "通う",
+     "r": "かよう",
+     "v": "v:通う"
+    },
+    {
+     "t": "ために"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "内定",
+     "r": "ないてい",
+     "v": "v:内定"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "辞退",
+     "r": "じたい",
+     "v": "v:辞退"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "意欲",
+     "r": "いよく",
+     "v": "v:意欲"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-15",
+   "jp": "さいしょの給料日には、せんぱいにおんがえしをします。",
+   "es": "En mi primer día de cobro te voy a devolver el favor.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "給料日",
+     "r": "きゅうりょうび",
+     "v": "v:給料日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おんがえし",
+     "v": "v:おんがえし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-16",
+   "jp": "母は、食欲がないかとおもったら、おにぎりを二つも食べて、もう満腹だと言いました。",
+   "es": "Pensé que mi mamá no tenía apetito, y se comió dos onigiri enteros y dijo que ya estaba llena.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "食欲",
+     "r": "しょくよく",
+     "v": "v:食欲"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "かとおもったら",
+     "g": "g:ka-to-omottara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "二つ",
+     "r": "ふたつ",
+     "v": "v:二つ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "v": "v:食べる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "満腹",
+     "r": "まんぷく",
+     "v": "v:満腹"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言いました",
+     "r": "いいました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ka-to-omottara"
+   ],
+   "build": {
+    "chunks": [
+     "母は",
+     "食欲がないかとおもったら",
+     "おにぎりを",
+     "二つも食べて",
+     "もう満腹だと言いました"
+    ],
+    "alts": [
+     [
+      "食欲がないかとおもったら",
+      "母は",
+      "おにぎりを",
+      "二つも食べて",
+      "もう満腹だと言いました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u98-17",
+   "jp": "店に入る前は、いつもげんきなふりをして、心の中で「よし」と掛け声を出していたんです。",
+   "es": "Antes de entrar al local, siempre hacía como que estaba bien, y por dentro me daba ánimo con un «¡vamos!».",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入る",
+     "r": "はいる",
+     "v": "v:入る"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "げんき",
+     "v": "v:げんき"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "ふり",
+     "g": "g:furi"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "よし"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "掛け声",
+     "r": "かけごえ",
+     "v": "v:掛け声"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出して",
+     "r": "だして",
+     "v": "v:出す"
+    },
+    {
+     "t": "いた"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:furi"
+   ]
+  },
+  {
+   "id": "s:u98-18",
+   "jp": "この一年は遠回りでしたが、ここに来たことは、こうかいしていません。",
+   "es": "Este año fue un rodeo, pero no me arrepiento de haber venido acá.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "遠回り",
+     "r": "とおまわり",
+     "v": "v:遠回り"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こうかい",
+     "v": "v:こうかい"
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "いません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u98-19",
+   "jp": "美人で人気の美容師の母がしごとにもどったら、二人で美術館に行くつもりです。",
+   "es": "Cuando mi mamá, que es una peluquera linda y muy pedida, vuelva a trabajar, pensamos ir juntas a un museo de arte.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "美人",
+     "r": "びじん",
+     "v": "v:美人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "人気",
+     "r": "にんき",
+     "v": "v:人気"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "美容師",
+     "r": "びようし",
+     "v": "v:美容師"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "もどったら",
+     "v": "v:もどる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "美術館",
+     "r": "びじゅつかん",
+     "v": "v:美術館"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "美人で人気の美容師の母が",
+     "しごとにもどったら",
+     "二人で",
+     "美術館に",
+     "行くつもりです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u98-20",
+   "jp": "昼間のしごとと掛け持ちでも、タオさんのように、一週間に一度のよるはやってみせます。",
+   "es": "Aunque lo combine con el trabajo de día, mi noche de cada semana, como Tao, la voy a sacar adelante: ya vas a ver.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "昼間",
+     "r": "ひるま",
+     "v": "v:昼間"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "掛け持ち",
+     "r": "かけもち",
+     "v": "v:掛け持ち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一週間",
+     "r": "いっしゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やって",
+     "v": "v:やる"
+    },
+    {
+     "t": "みせます",
+     "g": "g:te-miseru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-miseru"
+   ]
+  },
+  {
+   "id": "s:u98-21",
+   "jp": "四月のさいしょの土曜日の前のよる、店をみおさん一人にまかせてもいいかな。",
+   "es": "La noche antes del primer sábado de abril, ¿te puedo dejar el local a vos sola?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "まかせて",
+     "v": "v:まかせる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "かな",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "四月のさいしょの土曜日の前のよる",
+     "店を",
+     "みおさん一人に",
+     "まかせてもいいかな"
+    ],
+    "alts": [
+     [
+      "四月のさいしょの土曜日の前のよる",
+      "みおさん一人に",
+      "店を",
+      "まかせてもいいかな"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u98-22",
+   "jp": "そのよるは、せんぱいがいなくても、一人でやってみせます。",
+   "es": "Esa noche, aunque no estés, la voy a sostener yo sola: te lo voy a demostrar.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いなくても",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "やって",
+     "v": "v:やる"
+    },
+    {
+     "t": "みせます",
+     "g": "g:te-miseru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-miseru"
+   ],
+   "build": {
+    "chunks": [
+     "そのよるは",
+     "せんぱいが",
+     "いなくても",
+     "一人で",
+     "やってみせます"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Lo que quedó sin contestar",
+  "lines": [
+   {
+    "narr": "Fines de marzo, las cuatro de la mañana, la caja ya contada. Mio pone la carpeta transparente sobre el mostrador: adentro solo quedan un horario de turnos y una carta con el logo de la empresa de la entrevista de febrero. La toman de programadora, de día, lo que estudió en la escuela técnica. Su mamá vuelve a la peluquería en abril, medio día."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-01"
+   },
+   {
+    "narr": "Antes de que la felicites, Mio cierra la carpeta. Casi un año atrás, en su primera noche, te hizo una pregunta y a las cinco se fue sin respuesta. Ahora la repite con las mismas palabras. Esta vez no la esquivás."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u98-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u98-05"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u98-07"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-08"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-20"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u98-21"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u98-22"
+   }
+  ],
+  "recap": "La noche de la gran nevada, tu tren quedó varado y Mio sostuvo sola el local: repartió té, cargó celulares y paleó la vereda. Cuando llegaste, te dio un vaso de té y te dijo que antes de la primavera tenía que preguntarte algo que nunca te había preguntado.",
+  "hook": "Le pediste a Mio la noche que termina al amanecer del primer sábado de abril: Mori quiere que a esa hora estés con él en el terraplén. Mio dijo que sí sin pestañear. ¿Le vas a dar tu llave?",
+  "questions": [
+   {
+    "q": "¿Qué quiere saber Mio?",
+    "options": [
+     "Por qué vos no le dijiste a Tao que ella se había equivocado",
+     "Por qué Tao se fue del turno noche",
+     "Cuánto se paga en la empresa que le escribió"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le contestás sobre aquella noche?",
+    "options": [
+     "Que Tao ya lo sabía",
+     "Que hiciste como que no habías visto el error",
+     "Que te olvidaste de contárselo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Mio que va a hacer la noche que le pidas?",
+    "options": [
+     "Va a pedirte que te quedes con ella",
+     "Va a cerrar el local",
+     "La va a sostener ella sola y te lo va a demostrar"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -1120,7 +1120,7 @@
   },
   {
    "id": "s:u73-07",
-   "jp": "タオさんも知っているように、医師も教師も、プロとしてみだしなみに気をつけます。",
+   "jp": "タオさんもしっているように、医師も教師も、プロとしてみだしなみに気をつけます。",
    "es": "Como vos también sabés, tanto los médicos como los docentes cuidan su aspecto, como profesionales.",
    "who": "c:you",
    "tokens": [
@@ -1135,8 +1135,7 @@
      "p": true
     },
     {
-     "t": "知って",
-     "r": "しって",
+     "t": "しって",
      "v": "v:しる"
     },
     {

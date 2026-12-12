@@ -1,0 +1,2244 @@
+{
+ "id": "u80",
+ "n": 80,
+ "level": "N3",
+ "title": "Un día de reexamen",
+ "theme": "Cosas a medio hacer: 〜かける, 〜ついでに, 〜っぱなし",
+ "character": "c:tencho",
+ "intro": "Principios de septiembre, el calor afloja de noche. En la trastienda, el escritorio de Mori está cubierto de planillas: horarios a medio llenar, pedidos, un informe de inventario. Huele a tierra mojada: alguien dejó una pala apoyada en la puerta del callejón.",
+ "vocab": [
+  {
+   "id": "v:果たす",
+   "jp": "果たす",
+   "kana": "はたす",
+   "es": [
+    "cumplir (un deber, una tarea hasta el final)",
+    "lograr"
+   ],
+   "pos": "v5",
+   "note": "役目を果たす, 約束を果たす: llevar a cabo lo que se debía; 守る sería «respetar». Ojo: 果たして (adv., «¿será que…?») es otra cosa."
+  },
+  {
+   "id": "v:成果",
+   "jp": "成果",
+   "kana": "せいか",
+   "es": [
+    "fruto (resultado de un esfuerzo)",
+    "logro"
+   ],
+   "pos": "n",
+   "note": "Se usa para resultados buenos de un trabajo: 成果をあげる."
+  },
+  {
+   "id": "v:作成",
+   "jp": "作成",
+   "kana": "さくせい",
+   "es": [
+    "elaborar (un documento, una planilla)",
+    "redactar"
+   ],
+   "pos": "vs",
+   "note": "Para papeles, informes, planillas; para cosas materiales se usa 作る."
+  },
+  {
+   "id": "v:成人",
+   "jp": "成人",
+   "kana": "せいじん",
+   "es": [
+    "mayor de edad (adulto legal)"
+   ],
+   "pos": "n",
+   "note": "Término legal/formal: 成人式, 成人の日 (segundo lunes de enero). 大人 es «adulto» en el habla cotidiana."
+  },
+  {
+   "id": "v:表",
+   "jp": "表",
+   "kana": "ひょう",
+   "es": [
+    "tabla (cuadro de datos)",
+    "planilla"
+   ],
+   "pos": "n",
+   "note": "Lectura ひょう. Con la lectura おもて significa «el frente, la cara de una cosa»."
+  },
+  {
+   "id": "v:シフト表",
+   "jp": "シフト表",
+   "kana": "シフトひょう",
+   "es": [
+    "cuadro de turnos"
+   ],
+   "pos": "n",
+   "note": "Se lee ひょう aquí; sinónimo cotidiano: シフト."
+  },
+  {
+   "id": "v:発表",
+   "jp": "発表",
+   "kana": "はっぴょう",
+   "es": [
+    "anunciar (dar a conocer en público)",
+    "presentar (una ponencia)"
+   ],
+   "pos": "vs",
+   "note": "発表会: presentación; se usa también para resultados: 結果を発表する."
+  },
+  {
+   "id": "v:代表",
+   "jp": "代表",
+   "kana": "だいひょう",
+   "es": [
+    "representante",
+    "representar"
+   ],
+   "pos": "vs",
+   "note": "Puede ser la persona o la acción: クラスの代表."
+  },
+  {
+   "id": "v:表情",
+   "jp": "表情",
+   "kana": "ひょうじょう",
+   "es": [
+    "expresión del rostro (gesto)"
+   ],
+   "pos": "n",
+   "note": "表情が暗い: cara de preocupación."
+  },
+  {
+   "id": "v:表す",
+   "jp": "表す",
+   "kana": "あらわす",
+   "es": [
+    "expresar (manifestar con palabras o gestos)",
+    "indicar"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; el intransitivo es 表れる (あらわれる). No confundir con 現す／現れる (aparecer)."
+  },
+  {
+   "id": "v:主任",
+   "jp": "主任",
+   "kana": "しゅにん",
+   "es": [
+    "encargado de sección (jefe de equipo)"
+   ],
+   "pos": "n",
+   "note": "Rango intermedio, por debajo de 課長."
+  },
+  {
+   "id": "v:責任者",
+   "jp": "責任者",
+   "kana": "せきにんしゃ",
+   "es": [
+    "responsable (la persona a cargo)"
+   ],
+   "pos": "n",
+   "note": "Se dice «責任者を呼んでください» al reclamar."
+  },
+  {
+   "id": "v:責める",
+   "jp": "責める",
+   "kana": "せめる",
+   "es": [
+    "reprochar (echar la culpa)",
+    "culpar"
+   ],
+   "pos": "v1",
+   "note": "責める = culpar a otro o a sí mismo; 攻める (atacar) suena igual."
+  },
+  {
+   "id": "v:残り",
+   "jp": "残り",
+   "kana": "のこり",
+   "es": [
+    "lo que queda (el resto)",
+    "sobrante"
+   ],
+   "pos": "n",
+   "note": "Verbo: 残る (quedar, intransitivo) y 残す (dejar, transitivo)."
+  },
+  {
+   "id": "v:内容",
+   "jp": "内容",
+   "kana": "ないよう",
+   "es": [
+    "contenido (de un texto, una charla)"
+   ],
+   "pos": "n",
+   "note": "No se usa para el contenido físico de un envase (中身)."
+  },
+  {
+   "id": "v:以内",
+   "jp": "以内",
+   "kana": "いない",
+   "es": [
+    "dentro de (un límite, incluido)"
+   ],
+   "pos": "n",
+   "note": "Incluye el número: 三日以内 = hasta tres días."
+  },
+  {
+   "id": "v:内科",
+   "jp": "内科",
+   "kana": "ないか",
+   "es": [
+    "medicina interna (clínica médica)"
+   ],
+   "pos": "n",
+   "note": "Es el consultorio general para dolencias del estómago, resfríos, etc."
+  },
+  {
+   "id": "v:国内",
+   "jp": "国内",
+   "kana": "こくない",
+   "es": [
+    "dentro del país (nacional)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 海外 o 国外. Se usa como 国内旅行."
+  },
+  {
+   "id": "v:過ごす",
+   "jp": "過ごす",
+   "kana": "すごす",
+   "es": [
+    "pasar (un período: las vacaciones, la noche)"
+   ],
+   "pos": "v5",
+   "note": "Transitivo: 休日を過ごす. Aparte existe 過ぎる (pasar, transcurrir). Acaba en す, no en る."
+  },
+  {
+   "id": "v:過ぎる",
+   "jp": "過ぎる",
+   "kana": "すぎる",
+   "es": [
+    "pasar (de largo, un momento o un límite)",
+    "excederse"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; como sufijo: 食べすぎる (comer de más)."
+  },
+  {
+   "id": "v:通過",
+   "jp": "通過",
+   "kana": "つうか",
+   "es": [
+    "pasar por (un lugar sin detenerse)",
+    "aprobar (un trámite)"
+   ],
+   "pos": "vs",
+   "note": "Típico de trenes: 快速は通過します. También 審査を通過する."
+  },
+  {
+   "id": "v:処理",
+   "jp": "処理",
+   "kana": "しょり",
+   "es": [
+    "tramitar (resolver un asunto o datos)",
+    "procesar"
+   ],
+   "pos": "vs",
+   "note": "Se aplica a papeles, datos y problemas: 事務処理."
+  },
+  {
+   "id": "v:処分",
+   "jp": "処分",
+   "kana": "しょぶん",
+   "es": [
+    "deshacerse de (tirar o vender lo que sobra)",
+    "sancionar"
+   ],
+   "pos": "vs",
+   "note": "Dos usos: 在庫を処分する y 処分を受ける (recibir una sanción)."
+  },
+  {
+   "id": "v:ざいこ",
+   "jp": "ざいこ",
+   "kana": "ざいこ",
+   "es": [
+    "existencias (stock, mercadería en depósito)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 在庫; en kana en esta noche."
+  },
+  {
+   "id": "v:さいけんさ",
+   "jp": "さいけんさ",
+   "kana": "さいけんさ",
+   "es": [
+    "nuevo examen (de control)",
+    "reexamen"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 再検査."
+  },
+  {
+   "id": "v:いカメラ",
+   "jp": "いカメラ",
+   "kana": "いカメラ",
+   "es": [
+    "gastrocámara (endoscopía)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 胃カメラ; en el habla corriente designa la endoscopía digestiva."
+  },
+  {
+   "id": "v:表示",
+   "jp": "表示",
+   "kana": "ひょうじ",
+   "es": [
+    "mostrar (en pantalla o cartel)",
+    "indicación"
+   ],
+   "pos": "vs",
+   "note": "Para datos visibles: 価格を表示する. Distinto de 表す, que es expresar."
+  },
+  {
+   "id": "v:過労",
+   "jp": "過労",
+   "kana": "かろう",
+   "es": [
+    "agotamiento (por exceso de trabajo)"
+   ],
+   "pos": "n",
+   "note": "過労死: muerte por exceso de trabajo."
+  },
+  {
+   "id": "v:残高",
+   "jp": "残高",
+   "kana": "ざんだか",
+   "es": [
+    "saldo (de una cuenta)"
+   ],
+   "pos": "n",
+   "note": "預金残高: saldo bancario."
+  },
+  {
+   "id": "v:発注",
+   "jp": "発注",
+   "kana": "はっちゅう",
+   "es": [
+    "hacer un pedido (a un proveedor)"
+   ],
+   "pos": "vs",
+   "note": "Opuesto: 受注 (recibir un pedido). 注文 es pedido en general (cliente)."
+  },
+  {
+   "id": "v:ぎっしり",
+   "jp": "ぎっしり",
+   "kana": "ぎっしり",
+   "es": [
+    "repleto (apretado, sin un hueco)"
+   ],
+   "pos": "adv",
+   "note": "予定がぎっしり: agenda llena."
+  },
+  {
+   "id": "v:くたくた",
+   "jp": "くたくた",
+   "kana": "くたくた",
+   "es": [
+    "molido (agotado de cansancio)"
+   ],
+   "pos": "adj-na",
+   "note": "Se dice くたくただ; también es «gastado» de la ropa."
+  },
+  {
+   "id": "v:種まき",
+   "jp": "種まき",
+   "kana": "たねまき",
+   "es": [
+    "siembra (echar semillas)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe también 種蒔き."
+  },
+  {
+   "id": "v:土手",
+   "jp": "土手",
+   "kana": "どて",
+   "es": [
+    "terraplén (del río)"
+   ],
+   "pos": "n",
+   "note": "Lectura mixta: 土 se lee ど (no つち). El terraplén del río frente al local."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:果",
+   "ch": "果",
+   "es": [
+    "fruto",
+    "resultado",
+    "cumplir"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "は"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "田",
+     "es": "un campo (acá, el fruto redondo)"
+    },
+    {
+     "p": "木",
+     "es": "un árbol"
+    }
+   ],
+   "mn": "Un fruto (田) en lo alto de un árbol (木): lo que da el esfuerzo de todo el año. Se lee カ en 成果 y は en 果たす.",
+   "words": [
+    "v:果たす",
+    "v:成果"
+   ]
+  },
+  {
+   "id": "j:成",
+   "ch": "成",
+   "es": [
+    "lograr",
+    "volverse"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "成",
+     "es": "un trazo cerrado con un gancho, como un hacha que remata la obra"
+    }
+   ],
+   "mn": "Un último golpe que cierra el trazo y un gancho que lo remata: la obra queda lograda. Se lee セイ en 成果, 作成 y 成人.",
+   "words": [
+    "v:成果",
+    "v:作成",
+    "v:成人"
+   ]
+  },
+  {
+   "id": "j:表",
+   "ch": "表",
+   "es": [
+    "superficie",
+    "tabla",
+    "expresar"
+   ],
+   "on": [
+    "ヒョウ"
+   ],
+   "kun": [
+    "あらわ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "表",
+     "es": "un abrigo (衣) con el lado de afuera a la vista"
+    }
+   ],
+   "mn": "Un abrigo con su lado de afuera bien a la vista: lo que se muestra. De ahí la tabla que se muestra y lo que se expresa. Se lee ヒョウ en 表, シフト表 y 発表, y あらわ en 表す.",
+   "words": [
+    "v:表",
+    "v:シフト表",
+    "v:発表",
+    "v:代表",
+    "v:表情",
+    "v:表す",
+    "v:表示"
+   ]
+  },
+  {
+   "id": "j:任",
+   "ch": "任",
+   "es": [
+    "encargo",
+    "cargo"
+   ],
+   "on": [
+    "ニン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "una persona"
+    },
+    {
+     "p": "壬",
+     "es": "alguien parado firme sobre su base"
+    }
+   ],
+   "mn": "Una persona (亻) a la que se le confía algo y que lo carga bien parada (壬): el cargo que se le encomienda. Se lee ニン en 主任 y 責任者.",
+   "words": [
+    "v:主任",
+    "v:責任者"
+   ]
+  },
+  {
+   "id": "j:責",
+   "ch": "責",
+   "es": [
+    "culpa",
+    "reprochar"
+   ],
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "せ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "主",
+     "es": "un clavo o espina arriba"
+    },
+    {
+     "p": "貝",
+     "es": "una concha (antiguo dinero)"
+    }
+   ],
+   "mn": "Una espina que se clava sobre una concha (貝), el dinero de antes: el reclamo de una deuda, y de ahí la culpa. Se lee セキ en 責任者 y せ en 責める.",
+   "words": [
+    "v:責任者",
+    "v:責める"
+   ]
+  },
+  {
+   "id": "j:残",
+   "ch": "残",
+   "es": [
+    "quedar",
+    "sobrar"
+   ],
+   "on": [
+    "ザン"
+   ],
+   "kun": [
+    "のこ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "歹",
+     "es": "huesos"
+    },
+    {
+     "p": "戔",
+     "es": "dos lanzas"
+    }
+   ],
+   "mn": "Huesos (歹) y dos lanzas (戔): lo que queda después de la batalla. Se lee のこ en 残り y ザン en 残高.",
+   "words": [
+    "v:残り",
+    "v:残高"
+   ]
+  },
+  {
+   "id": "j:内",
+   "ch": "内",
+   "es": [
+    "adentro",
+    "interior"
+   ],
+   "on": [
+    "ナイ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "冂",
+     "es": "un marco"
+    },
+    {
+     "p": "人",
+     "es": "una persona"
+    }
+   ],
+   "mn": "Una persona (人) bajo un marco (冂): ahí adentro. Se lee ナイ en 内容, 以内, 内科 y también en 国内 (こくない).",
+   "words": [
+    "v:内容",
+    "v:以内",
+    "v:内科",
+    "v:国内"
+   ],
+   "confuse": [
+    "j:同"
+   ]
+  },
+  {
+   "id": "j:容",
+   "ch": "容",
+   "es": [
+    "contenido",
+    "caber"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "un techo"
+    },
+    {
+     "p": "谷",
+     "es": "un valle hondo"
+    }
+   ],
+   "mn": "Un techo (宀) sobre un valle hondo (谷): todo lo que cabe adentro. Se lee ヨウ en 内容.",
+   "words": [
+    "v:内容"
+   ],
+   "confuse": [
+    "j:客"
+   ]
+  },
+  {
+   "id": "j:過",
+   "ch": "過",
+   "es": [
+    "pasar",
+    "exceso"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "す"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "el camino que se recorre"
+    },
+    {
+     "p": "咼",
+     "es": "una boca torcida con huesos adentro"
+    }
+   ],
+   "mn": "Un camino (辶) que seguís más allá de la boca torcida (咼): pasaste de largo, te pasaste. Se lee す en 過ごす y 過ぎる, y カ en 通過 y 過労.",
+   "words": [
+    "v:過ごす",
+    "v:過ぎる",
+    "v:通過",
+    "v:過労"
+   ],
+   "confuse": [
+    "j:通"
+   ]
+  },
+  {
+   "id": "j:処",
+   "ch": "処",
+   "es": [
+    "lugar",
+    "tratar"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "夂",
+     "es": "unos pies que caminan despacio"
+    },
+    {
+     "p": "几",
+     "es": "un banquito"
+    }
+   ],
+   "mn": "Unos pies (夂) que llegan a un banquito (几) y se quedan a resolver lo que toca: tratar un asunto en el lugar. Se lee ショ en 処理 y 処分.",
+   "words": [
+    "v:処理",
+    "v:処分"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:kakeru",
+   "title": "〜かける／〜かけの — empezar a… y dejarlo a medias",
+   "pattern": "[raíz del verbo] かける／かけの [sust]",
+   "explain": "Con la raíz del verbo más かける decís que algo se empezó y quedó a la mitad: 書きかけのシフト表 es \"el cuadro de turnos a medio escribir\" y 言いかけてやめる es \"empezar a decir y dejarlo\". Con かけの delante de un sustantivo describís la cosa que quedó así (読みかけの本). El error típico es usarlo como \"empezar\" a secas: acá siempre hay una interrupción, y la cosa sigue sin terminar. Con verbos instantáneos como 死ぬ significa \"casi\"; solo conviene reconocerlo.",
+   "contrast": "〜はじめる (u63) empieza y sigue: 読みはじめました es \"me puse a leer\". 〜かける deja la acción en el medio: 読みかけです es \"lo dejé a medias\". 〜そうになる (u70) es \"casi\" algo que no llegó a pasar."
+  },
+  {
+   "id": "g:tsuide-ni",
+   "title": "〜ついでに — de paso, aprovechando que…",
+   "pattern": "[verbo dic.／た; sust の] ついでに",
+   "explain": "〜ついでに junta dos cosas: una principal que ya tenés que hacer, y otra chica que hacés de paso porque estás ahí. びょういんに行ったついでに、帰りに土手で種まきをしてきました: ir al hospital era lo importante y la siembra se aprovechó. Va con verbo en diccionario o た, o con sustantivo + の. El error típico es usarlo para sumar cosas de igual peso o para algo que no es una ocasión: la segunda acción tiene que ser más liviana y estar al alcance.",
+   "contrast": "〜ながら (u46) hace dos acciones a la vez; 〜に加えて (u79) suma otra cosa sin idea de oportunidad. 〜ついでに sigue siendo una acción después de la otra, pero aprovechando el mismo viaje o la misma ocasión."
+  },
+  {
+   "id": "g:ppanashi",
+   "title": "〜っぱなし — dejar… (y no ocuparse más)",
+   "pattern": "[raíz del verbo] っぱなし",
+   "explain": "〜っぱなし describe algo que se dejó en un estado y nadie lo cambió: 出しっぱなし (sacado y sin guardar), つけっぱなし (prendido), あけっぱなし (abierto). También sirve para una acción que no se corta: 立ちっぱなし es \"todo el tiempo de pie\". Casi siempre lleva un reproche o un cansancio: no se usa para algo que dejaste así a propósito. El error típico es usarlo como un \"quedó\" neutro.",
+   "contrast": "〜まま (u57) también dice \"tal como está\", pero es neutro: くつをはいたまま. 〜っぱなし añade \"y no debería\": descuido, pereza o desgaste. 〜てある (u57) es dejarlo hecho a propósito."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u80-01",
+   "jp": "つくえの上には、書きかけのシフト表と、ぎっしり書いたメモが、出しっぱなしです。",
+   "es": "Sobre el escritorio están, tirados, el cuadro de turnos a medio escribir y una nota escrita apretadísima.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "つくえ",
+     "v": "v:つくえ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "v": "v:上"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "かけの",
+     "g": "g:kakeru"
+    },
+    {
+     "t": "シフト表",
+     "r": "しふとひょう",
+     "v": "v:シフト表"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぎっしり",
+     "v": "v:ぎっしり"
+    },
+    {
+     "t": "書いた",
+     "r": "かいた",
+     "v": "v:書く"
+    },
+    {
+     "t": "メモ",
+     "v": "v:メモ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出し",
+     "r": "だし",
+     "v": "v:出す"
+    },
+    {
+     "t": "っぱなし",
+     "g": "g:ppanashi"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kakeru",
+    "g:ppanashi"
+   ]
+  },
+  {
+   "id": "s:u80-02",
+   "jp": "書きかけのシフト表は、わたしが作成してもいいですか。",
+   "es": "El cuadro de turnos que quedó a medio escribir, ¿puedo elaborarlo yo?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "かけの",
+     "g": "g:kakeru"
+    },
+    {
+     "t": "シフト表",
+     "r": "しふとひょう",
+     "v": "v:シフト表"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "作成",
+     "r": "さくせい",
+     "v": "v:作成"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kakeru"
+   ],
+   "build": {
+    "chunks": [
+     "書きかけのシフト表は",
+     "わたしが",
+     "作成しても",
+     "いいですか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u80-03",
+   "jp": "さっき言いかけてやめましたが、木曜日に、いカメラを飲むことになりました。",
+   "es": "Hace un rato empecé a decirlo y lo dejé, pero el jueves me toca tragar la cámara para la endoscopía.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "言い",
+     "r": "いい",
+     "v": "v:言う"
+    },
+    {
+     "t": "かけて",
+     "g": "g:kakeru"
+    },
+    {
+     "t": "やめました",
+     "v": "v:やめる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いカメラ",
+     "v": "v:いカメラ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲む",
+     "r": "のむ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kakeru"
+   ]
+  },
+  {
+   "id": "s:u80-04",
+   "jp": "読みかけの本をもって、内科の前で、ずいぶんまちました。",
+   "es": "Con un libro a medio leer en la mano, esperé bastante frente al consultorio de medicina interna.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "読み",
+     "r": "よみ",
+     "v": "v:読む"
+    },
+    {
+     "t": "かけの",
+     "g": "g:kakeru"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "内科",
+     "r": "ないか",
+     "v": "v:内科"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "まちました",
+     "v": "v:まつ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kakeru"
+   ],
+   "build": {
+    "chunks": [
+     "読みかけの本を",
+     "もって",
+     "内科の前で",
+     "ずいぶん",
+     "まちました"
+    ],
+    "alts": [
+     [
+      "内科の前で",
+      "読みかけの本を",
+      "もって",
+      "ずいぶん",
+      "まちました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u80-05",
+   "jp": "びょういんに行ったついでに、帰りに土手で種まきをしてきました。",
+   "es": "Ya que fui al hospital, a la vuelta aproveché y sembré en el terraplén.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "ついでに",
+     "g": "g:tsuide-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "帰り",
+     "r": "かえり",
+     "v": "v:帰り"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "土手",
+     "r": "どて",
+     "v": "v:土手"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "種まき",
+     "r": "たねまき",
+     "v": "v:種まき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "きました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsuide-ni"
+   ],
+   "build": {
+    "chunks": [
+     "びょういんに行ったついでに",
+     "帰りに",
+     "土手で",
+     "種まきを",
+     "してきました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u80-06",
+   "jp": "ごみを出すついでに、土手を見てきます。",
+   "es": "Ya que voy a sacar la basura, de paso me asomo al terraplén.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ごみ",
+     "v": "v:ごみ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出す",
+     "r": "だす",
+     "v": "v:出す"
+    },
+    {
+     "t": "ついでに",
+     "g": "g:tsuide-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "土手",
+     "r": "どて",
+     "v": "v:土手"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "きます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsuide-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ごみを",
+     "出すついでに",
+     "土手を",
+     "見てきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u80-07",
+   "jp": "発注のついでに、ざいこの残りもかくにんしてください。",
+   "es": "Ya que hacés el pedido, revisá también de paso lo que queda de existencias.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "発注",
+     "r": "はっちゅう",
+     "v": "v:発注"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ついでに",
+     "g": "g:tsuide-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ざいこ",
+     "v": "v:ざいこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "残り",
+     "r": "のこり",
+     "v": "v:残り"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かくにんして",
+     "v": "v:かくにん"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsuide-ni"
+   ],
+   "build": {
+    "chunks": [
+     "発注のついでに",
+     "ざいこの残りも",
+     "かくにんしてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u80-08",
+   "jp": "ざいこをかくにんするついでに、処分するものも表にしておきます。",
+   "es": "Mientras reviso las existencias, de paso voy a armar una tabla con lo que hay que descartar.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ざいこ",
+     "v": "v:ざいこ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かくにんする",
+     "v": "v:かくにん"
+    },
+    {
+     "t": "ついでに",
+     "g": "g:tsuide-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "処分",
+     "r": "しょぶん",
+     "v": "v:処分"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "もの"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "表",
+     "r": "ひょう",
+     "v": "v:表"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しておきます",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tsuide-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ざいこを",
+     "かくにんするついでに",
+     "処分するものも",
+     "表にしておきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u80-09",
+   "jp": "しょるいを、ずっと出しっぱなしにしてしまいました。",
+   "es": "Dejé los papeles tirados todo este tiempo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "出し",
+     "r": "だし",
+     "v": "v:出す"
+    },
+    {
+     "t": "っぱなし",
+     "g": "g:ppanashi"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppanashi"
+   ]
+  },
+  {
+   "id": "s:u80-10",
+   "jp": "今週は、立ちっぱなしで、くたくたでした。",
+   "es": "Esta semana estuve todo el tiempo de pie y quedé molido.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "今週",
+     "r": "こんしゅう",
+     "v": "v:今週"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "立ち",
+     "r": "たち",
+     "v": "v:立つ"
+    },
+    {
+     "t": "っぱなし",
+     "g": "g:ppanashi"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "くたくた",
+     "v": "v:くたくた"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppanashi"
+   ]
+  },
+  {
+   "id": "s:u80-11",
+   "jp": "出しっぱなしのしょるいは、木曜日にわたしが処理します。",
+   "es": "Los papeles que quedaron tirados los tramito yo el jueves.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "出し",
+     "r": "だし",
+     "v": "v:出す"
+    },
+    {
+     "t": "っぱなし",
+     "g": "g:ppanashi"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "処理",
+     "r": "しょり",
+     "v": "v:処理"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppanashi"
+   ],
+   "build": {
+    "chunks": [
+     "出しっぱなしのしょるいは",
+     "木曜日に",
+     "わたしが",
+     "処理します"
+    ],
+    "alts": [
+     [
+      "出しっぱなしのしょるいは",
+      "わたしが",
+      "木曜日に",
+      "処理します"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u80-12",
+   "jp": "内科は、家から十分以内で行けるのに、ずっと行きませんでした。",
+   "es": "El consultorio de medicina interna queda a diez minutos o menos de casa, y aun así no fui en todo este tiempo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "内科",
+     "r": "ないか",
+     "v": "v:内科"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅっ",
+     "v": "v:十"
+    },
+    {
+     "t": "分",
+     "r": "ぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "以内",
+     "r": "いない",
+     "v": "v:以内"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "行ける",
+     "r": "いける",
+     "v": "v:行く"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "行きませんでした",
+     "r": "いきませんでした",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-13",
+   "jp": "内科で、さいけんさをうけるように言われました。",
+   "es": "En medicina interna me dijeron que me haga un nuevo control.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "内科",
+     "r": "ないか",
+     "v": "v:内科"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいけんさ",
+     "v": "v:さいけんさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "うける",
+     "v": "v:うける"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "内科で",
+     "さいけんさを",
+     "うけるように",
+     "言われました"
+    ],
+    "alts": [
+     [
+      "さいけんさを",
+      "内科で",
+      "うけるように",
+      "言われました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u80-14",
+   "jp": "たぶん、なんでもないとおもいます。",
+   "es": "Probablemente no sea nada.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たぶん",
+     "v": "v:たぶん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なんでもない",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-15",
+   "jp": "なんでもないと言っても、表情がかたいですよ。",
+   "es": "Aunque digas que no es nada, se te nota la cara tensa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "なんでもない",
+     "v": "v:なんでも"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言っても",
+     "r": "いっても",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "表情",
+     "r": "ひょうじょう",
+     "v": "v:表情"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かたい",
+     "v": "v:かたい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-16",
+   "jp": "今まで行かなかったことで、自分を責めないでください。",
+   "es": "No te culpes por no haber ido hasta ahora.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "行かなかった",
+     "r": "いかなかった",
+     "v": "v:行く"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "責めないで",
+     "r": "せめないで",
+     "v": "v:責める"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-17",
+   "jp": "行くやくそくを、やっと果たしました。",
+   "es": "Por fin cumplí la promesa de ir.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "やくそく",
+     "v": "v:やくそく"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やっと",
+     "v": "v:やっと"
+    },
+    {
+     "t": "果たしました",
+     "r": "はたしました",
+     "v": "v:果たす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-18",
+   "jp": "木曜日は、責任者として、作成したシフト表の内容を主任に報告してください。",
+   "es": "El jueves, como responsable, informá al jefe de sección del contenido del cuadro de turnos que hayas elaborado.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "木曜日",
+     "r": "もくようび",
+     "v": "v:木曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "責任者",
+     "r": "せきにんしゃ",
+     "v": "v:責任者"
+    },
+    {
+     "t": "として",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "作成",
+     "r": "さくせい",
+     "v": "v:作成"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "シフト表",
+     "r": "しふとひょう",
+     "v": "v:シフト表"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "内容",
+     "r": "ないよう",
+     "v": "v:内容"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "主任",
+     "r": "しゅにん",
+     "v": "v:主任"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "報告",
+     "r": "ほうこく",
+     "v": "v:報告"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-19",
+   "jp": "種まきの成果は、はるにならなければ分かりません。",
+   "es": "El fruto de la siembra no se sabrá hasta que llegue la primavera.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "種まき",
+     "r": "たねまき",
+     "v": "v:種まき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "成果",
+     "r": "せいか",
+     "v": "v:成果"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はる",
+     "v": "v:はる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならなければ",
+     "v": "v:なる"
+    },
+    {
+     "t": "分かりません",
+     "r": "わかりません",
+     "v": "v:分かる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-20",
+   "jp": "休みも、ほとんどここで過ごしています。",
+   "es": "Hasta en mis días libres paso casi todo el tiempo acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "休み",
+     "r": "やすみ",
+     "v": "v:休み"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほとんど",
+     "v": "v:ほとんど"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "過ごして",
+     "r": "すごして",
+     "v": "v:過ごす"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-21",
+   "jp": "十二時を過ぎて、しごとをしていると、過労になりますよ。",
+   "es": "Si seguís trabajando pasadas las doce, te vas a agotar por exceso de trabajo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "過ぎて",
+     "r": "すぎて",
+     "v": "v:過ぎる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "過労",
+     "r": "かろう",
+     "v": "v:過労"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u80-22",
+   "jp": "たいふうが国内を通過するまえに、種まきがおわって、よかったです。",
+   "es": "Qué bueno que terminé de sembrar antes de que el tifón pase por el país.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たいふう",
+     "v": "v:たいふう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "国内",
+     "r": "こくない",
+     "v": "v:国内"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "通過する",
+     "r": "つうかする",
+     "v": "v:通過"
+    },
+    {
+     "t": "まえ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "種まき",
+     "r": "たねまき",
+     "v": "v:種まき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おわって",
+     "v": "v:おわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Un día de reexamen",
+  "lines": [
+   {
+    "narr": "Principios de septiembre; de noche el calor afloja. En la trastienda, el escritorio de Mori está cubierto de planillas, y una pala quedó apoyada en la puerta del callejón. Mori te cuenta, como quien da una noticia del barrio, que lo llamaron del hospital."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-13"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-03"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-14"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u80-15"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u80-02"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-18"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u80-11"
+   },
+   {
+    "narr": "Mori sonríe, aliviado, y toma la pala de la puerta como si fuera a pasar la noche entera en el terraplén."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u80-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u80-06"
+   },
+   {
+    "narr": "Del otro lado de la calle, el terraplén es solo una franja de tierra removida, sin nada verde todavía."
+   }
+  ],
+  "recap": "La última vez, Mori te mostró dos sobres: la cadena le ofrecía jubilarse en marzo o formar encargados desde abril, y el otro era el aviso del control médico anual, que posterga hace dos años. Dijo que no podía dejar el local sin nadie y que no es que no quisiera enseñar. Dejó el sobre cerrado en el cajón de la caja, debajo de los recibos.",
+  "hook": "El jueves tenés los papeles de Mori y además tu turno. ¿Vas a poder con todo sin pedirle nada a Mio?",
+  "questions": [
+   {
+    "q": "¿Qué le van a hacer a Mori el jueves?",
+    "options": [
+     "Una endoscopía",
+     "Una operación",
+     "Una radiografía de la mano"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué papel dejó Mori a medio escribir?",
+    "options": [
+     "El horario de turnos",
+     "La carta a Lucía",
+     "El informe de la caja"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hizo Mori a la vuelta del hospital, de paso?",
+    "options": [
+     "Sembró semillas en el terraplén",
+     "Compró remedios en la farmacia",
+     "Fue a pagar impuestos"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

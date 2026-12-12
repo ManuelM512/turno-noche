@@ -1,7 +1,7 @@
 # Turno Noche · ヨルマート
 
-Juego para aprender japonés desde cero hasta N4 trabajando el turno noche de un konbini de Tokio.
-Turnos de unos 5 minutos, repaso espaciado (FSRS), historia por episodios, 64 noches.
+Juego para aprender japonés desde cero hasta N3 trabajando el turno noche de un konbini de Tokio.
+Turnos de unos 5 minutos, repaso espaciado (FSRS), historia por episodios, 99 noches en tres temporadas (kana y N5, N4, N3).
 
 ## Jugar
 
@@ -16,7 +16,7 @@ La partida se guarda en el navegador. En Ajustes se puede exportar e importar.
 
 ```
 node --test                       # 319 pruebas del motor y del contenido
-node tools/validate.mjs --summary # valida las 64 noches
+node tools/validate.mjs --summary # valida las 99 noches
 ```
 
 Autotest en navegador (usa una partida aparte): `http://localhost:8140/index.html?selftest=2&unit=u30&ep=1&due=30`
@@ -25,7 +25,7 @@ Autotest en navegador (usa una partida aparte): `http://localhost:8140/index.htm
 
 | Carpeta | Qué hay |
 |---|---|
-| `data/` | El curso: kana, 64 noches (`units/`), personajes, carteles reales |
+| `data/` | El curso: kana, 99 noches (`units/`), personajes, carteles reales |
 | `js/core/` | Lógica pura con pruebas: motor del turno, repaso espaciado, dosificación, economía |
 | `js/ui/`, `js/ex/`, `js/descanso/` | Pantallas, los 13 tipos de ejercicio, los minijuegos |
 | `img/` | Ilustraciones propias (ver `docs/ART-DIRECTION.md`) |

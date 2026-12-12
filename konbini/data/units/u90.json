@@ -1,0 +1,2317 @@
+{
+ "id": "u90",
+ "n": 90,
+ "level": "N3",
+ "title": "Fin de año",
+ "theme": "Firmeza amable: ご遠慮ください, 〜てはいられない, 〜に向かって／〜に向けて",
+ "character": "c:mio",
+ "intro": "31 de diciembre, poco antes de medianoche. Desde el templo llegan las campanadas de fin de año; el local está lleno de gente que vuelve del santuario. Junto a la caja hay una caja de amuletos de papel y un cartel nuevo que dice «店内での飲酒はごえんりょください».",
+ "vocab": [
+  {
+   "id": "v:警備",
+   "jp": "警備",
+   "kana": "けいび",
+   "es": [
+    "vigilancia (seguridad de un lugar)"
+   ],
+   "pos": "vs",
+   "note": "Lo que hace un guardia en un edificio o evento."
+  },
+  {
+   "id": "v:警告",
+   "jp": "警告",
+   "kana": "けいこく",
+   "es": [
+    "advertencia (aviso de peligro)"
+   ],
+   "pos": "vs",
+   "note": "Más serio que 注意; se da antes de una sanción o un peligro."
+  },
+  {
+   "id": "v:警官",
+   "jp": "警官",
+   "kana": "けいかん",
+   "es": [
+    "policía (agente)"
+   ],
+   "pos": "n",
+   "note": "Forma común de decir «agente de policía»; en cartas y noticias también 警察官."
+  },
+  {
+   "id": "v:警備員",
+   "jp": "警備員",
+   "kana": "けいびいん",
+   "es": [
+    "guardia de seguridad"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:備える",
+   "jp": "備える",
+   "kana": "そなえる",
+   "es": [
+    "prepararse (para algo que puede pasar)"
+   ],
+   "pos": "v1",
+   "note": "Se usa con に: 地震に備える. Distinto de 準備する, que es preparar algo concreto."
+  },
+  {
+   "id": "v:除く",
+   "jp": "除く",
+   "kana": "のぞく",
+   "es": [
+    "excluir (dejar fuera)"
+   ],
+   "pos": "v5",
+   "note": "Ojo: 覗く (のぞく, espiar) suena igual. Típico: 〜を除いて, «salvo»."
+  },
+  {
+   "id": "v:除夜",
+   "jp": "除夜",
+   "kana": "じょや",
+   "es": [
+    "noche de fin de año (la de las campanadas)"
+   ],
+   "pos": "n",
+   "note": "Se dice sobre todo en 除夜の鐘: las 108 campanadas del templo."
+  },
+  {
+   "id": "v:交通",
+   "jp": "交通",
+   "kana": "こうつう",
+   "es": [
+    "tránsito (transporte y circulación)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 交通事故, 交通費."
+  },
+  {
+   "id": "v:交差点",
+   "jp": "交差点",
+   "kana": "こうさてん",
+   "es": [
+    "intersección (cruce de calles)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:時刻",
+   "jp": "時刻",
+   "kana": "じこく",
+   "es": [
+    "hora (momento exacto del día)"
+   ],
+   "pos": "n",
+   "note": "Más formal y preciso que 時間 (duración); lo que marca un reloj o un horario."
+  },
+  {
+   "id": "v:深刻",
+   "jp": "深刻",
+   "kana": "しんこく",
+   "es": [
+    "grave (de peso serio)"
+   ],
+   "pos": "adj-na",
+   "note": "Una situación seria, no solo molesta. Suena igual que 申告 (u79)."
+  },
+  {
+   "id": "v:打つ",
+   "jp": "打つ",
+   "kana": "うつ",
+   "es": [
+    "golpear (dar un golpe)",
+    "teclear (en la caja)"
+   ],
+   "pos": "v5",
+   "note": "También teclear: レジを打つ (cobrar en la caja), キーを打つ; poner una inyección, escribir un mensaje. No confundir con 撃つ (disparar) ni 討つ."
+  },
+  {
+   "id": "v:打ち合わせ",
+   "jp": "打ち合わせ",
+   "kana": "うちあわせ",
+   "es": [
+    "reunión previa (para coordinar)"
+   ],
+   "pos": "vs",
+   "note": "Una charla de trabajo para acordar los detalles; más informal que 会議."
+  },
+  {
+   "id": "v:逃す",
+   "jp": "逃す",
+   "kana": "のがす",
+   "es": [
+    "dejar escapar"
+   ],
+   "pos": "v5",
+   "note": "Una oportunidad o un tren que se pierde por poco; transitivo (intransitivo: 逃げる; 逃がす es «dejar escapar a propósito»)."
+  },
+  {
+   "id": "v:見逃す",
+   "jp": "見逃す",
+   "kana": "みのがす",
+   "es": [
+    "pasar por alto (no ver o dejar pasar)"
+   ],
+   "pos": "v5",
+   "note": "Ver algo y no actuar, o no notarlo; también «perderse un programa»."
+  },
+  {
+   "id": "v:恐怖",
+   "jp": "恐怖",
+   "kana": "きょうふ",
+   "es": [
+    "terror (miedo profundo)"
+   ],
+   "pos": "n",
+   "note": "Es el miedo como sentimiento, más fuerte que 不安."
+  },
+  {
+   "id": "v:恐ろしい",
+   "jp": "恐ろしい",
+   "kana": "おそろしい",
+   "es": [
+    "espantoso (que da miedo)"
+   ],
+   "pos": "adj-i",
+   "note": "Más fuerte y más escrito que 怖い."
+  },
+  {
+   "id": "v:怖がる",
+   "jp": "怖がる",
+   "kana": "こわがる",
+   "es": [
+    "asustarse (mostrar miedo)"
+   ],
+   "pos": "v5",
+   "note": "Se usa para terceros: 子どもが犬を怖がる. Para uno mismo se dice 怖い."
+  },
+  {
+   "id": "v:よっぱらい",
+   "jp": "よっぱらい",
+   "kana": "よっぱらい",
+   "es": [
+    "borracho (persona ebria)"
+   ],
+   "pos": "n",
+   "note": "Normalmente en kana; se escribe también 酔っ払い."
+  },
+  {
+   "id": "v:年越し",
+   "jp": "年越し",
+   "kana": "としこし",
+   "es": [
+    "despedida del año (pasar a año nuevo)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 年越しそば, el soba de Nochevieja."
+  },
+  {
+   "id": "v:大みそか",
+   "jp": "大みそか",
+   "kana": "おおみそか",
+   "es": [
+    "Nochevieja (31 de diciembre)"
+   ],
+   "pos": "n",
+   "note": "Se escribe también 大晦日. Se lee おおみそか, no おおつごもり."
+  },
+  {
+   "id": "v:めいわく",
+   "jp": "めいわく",
+   "kana": "めいわく",
+   "es": [
+    "molestia (que se causa a otros)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 迷惑. Típico: 迷惑をかける, ご迷惑をおかけしました. Es lo que provoca el borracho."
+  },
+  {
+   "id": "v:からむ",
+   "jp": "からむ",
+   "kana": "からむ",
+   "es": [
+    "provocar (molestar a alguien, típico del borracho)"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 絡む. Con に: 客にからむ. Literalmente «enredarse», y también «tener que ver con»."
+  },
+  {
+   "id": "v:交流",
+   "jp": "交流",
+   "kana": "こうりゅう",
+   "es": [
+    "intercambio (contacto entre personas o grupos)"
+   ],
+   "pos": "vs",
+   "note": "Ej.: 国際交流. Distinto de 交換 (cambiar objetos)."
+  },
+  {
+   "id": "v:打ち明ける",
+   "jp": "打ち明ける",
+   "kana": "うちあける",
+   "es": [
+    "confesar (contar un secreto)"
+   ],
+   "pos": "v1",
+   "note": "Contar algo íntimo a alguien de confianza."
+  },
+  {
+   "id": "v:はらはら",
+   "jp": "はらはら",
+   "kana": "はらはら",
+   "es": [
+    "con el corazón en la boca (mirando algo arriesgado)"
+   ],
+   "pos": "adv",
+   "note": "Onomatopeya: ansiedad al ver algo que puede salir mal. Con する: はらはらする."
+  },
+  {
+   "id": "v:通報",
+   "jp": "通報",
+   "kana": "つうほう",
+   "es": [
+    "aviso a las autoridades (dar parte)"
+   ],
+   "pos": "vs",
+   "note": "Llamar para informar de un hecho: 警察に通報する."
+  },
+  {
+   "id": "v:年明け",
+   "jp": "年明け",
+   "kana": "としあけ",
+   "es": [
+    "comienzo del año (justo después de pasar a año nuevo)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 年明けに会いましょう, «nos vemos pasado el Año Nuevo»."
+  },
+  {
+   "id": "v:初もうで",
+   "jp": "初もうで",
+   "kana": "はつもうで",
+   "es": [
+    "primera visita al templo del año"
+   ],
+   "pos": "n",
+   "note": "Se escribe 初詣."
+  },
+  {
+   "id": "v:おみくじ",
+   "jp": "おみくじ",
+   "kana": "おみくじ",
+   "es": [
+    "papelito de la suerte (del templo)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 御神籤 o お神籤; se compra en el templo."
+  },
+  {
+   "id": "v:恐らく",
+   "jp": "恐らく",
+   "kana": "おそらく",
+   "es": [
+    "probablemente (con cierta preocupación)"
+   ],
+   "pos": "adv",
+   "note": "Suele ir con でしょう, だろう o と思う. Más formal que たぶん."
+  },
+  {
+   "id": "v:時刻表",
+   "jp": "時刻表",
+   "kana": "じこくひょう",
+   "es": [
+    "horario de trenes (tabla de horarios)"
+   ],
+   "pos": "n"
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:警",
+   "ch": "警",
+   "es": [
+    "avisar",
+    "vigilar"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "敬",
+     "es": "respeto"
+    },
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    }
+   ],
+   "mn": "Palabras (言) que imponen respeto (敬): quien advierte y vigila. Se lee ケイ en 警備, 警備員, 警告 y 警官.",
+   "words": [
+    "v:警備",
+    "v:警備員",
+    "v:警告",
+    "v:警官"
+   ]
+  },
+  {
+   "id": "j:備",
+   "ch": "備",
+   "es": [
+    "preparar",
+    "estar listo"
+   ],
+   "on": [
+    "ビ"
+   ],
+   "kun": [
+    "そな"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "備",
+     "es": "una persona (亻) que junta lo necesario y lo deja listo, a mano"
+    }
+   ],
+   "mn": "Una persona (亻) que junta lo que hace falta y lo deja listo, a mano. Se lee ビ en 警備 y 警備員, y そな en 備える.",
+   "words": [
+    "v:備える",
+    "v:警備",
+    "v:警備員"
+   ]
+  },
+  {
+   "id": "j:官",
+   "ch": "官",
+   "es": [
+    "funcionario",
+    "agente"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "官",
+     "es": "un techo (宀) sobre un montículo, como una loma"
+    }
+   ],
+   "mn": "Un techo (宀) sobre un montículo: una oficina pública, y quien trabaja en ella. Se lee カン en 警官.",
+   "words": [
+    "v:警官"
+   ]
+  },
+  {
+   "id": "j:除",
+   "ch": "除",
+   "es": [
+    "quitar",
+    "excluir"
+   ],
+   "on": [
+    "ジョ"
+   ],
+   "kun": [
+    "のぞ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "余",
+     "es": "lo que sobra"
+    }
+   ],
+   "mn": "Una colina (阝) y lo que sobra (余): se despeja el terreno quitando lo de más. Se lee ジョ en 除夜 y のぞ en 除く.",
+   "words": [
+    "v:除く",
+    "v:除夜"
+   ]
+  },
+  {
+   "id": "j:交",
+   "ch": "交",
+   "es": [
+    "cruzar",
+    "intercambiar"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "交",
+     "es": "una persona de pie con las piernas cruzadas"
+    }
+   ],
+   "mn": "Una persona de pie con las piernas cruzadas: líneas que se cruzan y se encuentran. Se lee コウ en 交通, 交差点 y 交流.",
+   "words": [
+    "v:交通",
+    "v:交差点",
+    "v:交流"
+   ]
+  },
+  {
+   "id": "j:刻",
+   "ch": "刻",
+   "es": [
+    "grabar",
+    "momento"
+   ],
+   "on": [
+    "コク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亥",
+     "es": "el cerdo del zodíaco"
+    },
+    {
+     "p": "刂",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刂) que graba marcas junto al cerdo del zodíaco (亥): se marca el momento exacto. Se lee コク en 時刻, 時刻表 y 深刻.",
+   "words": [
+    "v:時刻",
+    "v:時刻表",
+    "v:深刻"
+   ]
+  },
+  {
+   "id": "j:打",
+   "ch": "打",
+   "es": [
+    "golpear",
+    "teclear"
+   ],
+   "on": [],
+   "kun": [
+    "う"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "丁",
+     "es": "un clavo"
+    }
+   ],
+   "mn": "Una mano (扌) con un clavo (丁): golpear. Se lee う(つ) en 打つ, 打ち合わせ y 打ち明ける.",
+   "words": [
+    "v:打つ",
+    "v:打ち合わせ",
+    "v:打ち明ける"
+   ]
+  },
+  {
+   "id": "j:逃",
+   "ch": "逃",
+   "es": [
+    "escapar",
+    "dejar escapar"
+   ],
+   "on": [],
+   "kun": [
+    "のが"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "兆",
+     "es": "algo que se abre en dos lados"
+    }
+   ],
+   "mn": "Un camino (辶) y algo que se parte en dos (兆): salir corriendo por otro lado, escaparse. Se lee のが en 逃す y 見逃す.",
+   "words": [
+    "v:逃す",
+    "v:見逃す"
+   ]
+  },
+  {
+   "id": "j:恐",
+   "ch": "恐",
+   "es": [
+    "temer",
+    "miedo"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "おそ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "巩",
+     "es": "el bloque de arriba: una herramienta (工) con un trazo que la envuelve"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Un bloque que aprieta (巩) arriba de un corazón (心): el miedo te oprime el pecho. Se lee キョウ en 恐怖, y おそ en 恐ろしい y 恐らく.",
+   "words": [
+    "v:恐怖",
+    "v:恐ろしい",
+    "v:恐らく"
+   ]
+  },
+  {
+   "id": "j:怖",
+   "ch": "怖",
+   "es": [
+    "miedo",
+    "asustar"
+   ],
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "こわ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "忄",
+     "es": "corazón"
+    },
+    {
+     "p": "布",
+     "es": "tela"
+    }
+   ],
+   "mn": "Un corazón (忄) que se arruga como una tela (布): da miedo. Se lee こわ en 怖がる y フ en 恐怖.",
+   "words": [
+    "v:怖がる",
+    "v:恐怖"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:goenryo",
+   "title": "ご遠慮ください／ご遠慮いただけますか — pedirle al cliente que no…",
+   "pattern": "[sust] は ごえんりょ ください／ごえんりょ いただけますか",
+   "explain": "Es la forma cortés de pedir que no se haga algo, sin decir \"no\": 店の中でのおさけは、ごえんりょください, \"le pedimos que se abstenga de tomar alcohol en el local\". Va después de un sustantivo (おさけ, たばこ, 大きな声) con は, y lo ves en carteles y lo decís en voz alta. Con いただけますか suena todavía más como pedido. El error típico del hispanohablante es traducirlo como una prohibición seca (〜てはいけません) y decirle eso a un cliente: suena a reto.",
+   "contrast": "〜てはいけません (u26) es la regla dicha a un chico o escrita en un reglamento; 〜ないでください (u31) es un pedido directo, correcto entre compañeros; 〜な (u62) es una orden brusca. ごえんりょください pide con distancia y respeto: es lo que se le dice al cliente, y por eso lo ves en los carteles."
+  },
+  {
+   "id": "g:te-wa-irarenai",
+   "title": "〜てはいられない — no me puedo quedar…",
+   "pattern": "[verbo て] は いられない",
+   "explain": "Dice que no podés quedarte en un estado o seguir con una acción, porque la urgencia, la preocupación o lo que sentís no te lo permiten: 見てはいられなかった, \"no podía quedarme mirando\"; のんびりしてはいられない, \"no me puedo dar el lujo de tomarlo con calma\". Se arma con la forma て + は + いられない (いる, \"quedarse, estar\"). El error típico es leerlo como una prohibición de otro, cuando la fuerza viene de adentro.",
+   "contrast": "〜てはいけません (u26) es una prohibición que viene de afuera. 〜わけにはいかない (u74) es un deber o una razón de posición (\"no puedo faltar\"); 〜てはいられない es una presión de la situación o de las emociones: no aguanto quedarme así."
+  },
+  {
+   "id": "g:ni-mukatte",
+   "title": "〜に向かって／〜に向けて — hacia; de cara a",
+   "pattern": "[sust] に むかって／に むけて",
+   "explain": "〜にむかって indica la dirección hacia la que algo se mueve o se habla: 駅にむかって行く, \"ir rumbo a la estación\"; おきゃくさまにむかって言う, \"decirle de frente al cliente\". 〜にむけて apunta a una meta, una fecha o un destinatario: 年越しにむけて, \"de cara al cambio de año\". El error típico es usar に solo: 駅に行く dice que llegás; 駅にむかって dice que vas en esa dirección.",
+   "contrast": "に／へ (u17) marcan el destino. 〜にむかって pone el acento en el rumbo o en el trayecto, y con personas en el \"de frente\". 〜に対して (u72) también va hacia alguien, pero habla de una actitud o de un contraste; むかって es físico o dicho en voz alta."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u90-01",
+   "jp": "じんじゃからかえる人で、店の中がこんでいますね、せんぱい。",
+   "es": "Con la gente que vuelve del santuario, el local está lleno, senpai.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "じんじゃ",
+     "v": "v:じんじゃ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "こんで",
+     "v": "v:こむ"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-02",
+   "jp": "今は深刻な問題はありませんが、年越しの時刻にむけて、おきゃくさまがふえていますね。",
+   "es": "Por ahora no hay ningún problema grave, pero de cara a la hora del cambio de año, cada vez hay más clientes.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "深刻",
+     "r": "しんこく",
+     "v": "v:深刻"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "問題",
+     "r": "もんだい",
+     "v": "v:問題"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "年越し",
+     "r": "としこし",
+     "v": "v:年越し"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "時刻",
+     "r": "じこく",
+     "v": "v:時刻"
+    },
+    {
+     "t": "にむけて",
+     "g": "g:ni-mukatte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふえて",
+     "v": "v:ふえる"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-mukatte"
+   ],
+   "build": {
+    "chunks": [
+     "今は",
+     "深刻な問題は",
+     "ありませんが",
+     "年越しの時刻にむけて",
+     "おきゃくさまが",
+     "ふえていますね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u90-03",
+   "jp": "大みそかは、交通の警備のために、交差点に警官と警備員が立っているよ。",
+   "es": "En Nochevieja hay policías y guardias de seguridad parados en el cruce para vigilar el tránsito.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "大みそか",
+     "r": "おおみそか",
+     "v": "v:大みそか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "交通",
+     "r": "こうつう",
+     "v": "v:交通"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "警備",
+     "r": "けいび",
+     "v": "v:警備"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ために"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "交差点",
+     "r": "こうさてん",
+     "v": "v:交差点"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "警官",
+     "r": "けいかん",
+     "v": "v:警官"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "警備員",
+     "r": "けいびいん",
+     "v": "v:警備員"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "立って",
+     "r": "たって",
+     "v": "v:立つ"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-04",
+   "jp": "初もうでに備えて、おみくじとおまもりを入れておいたんだ。",
+   "es": "Pensando en la primera visita del año al templo, dejé listos los papelitos de la suerte y los amuletos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "初もうで",
+     "v": "v:初もうで",
+     "r": "はつもうで"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "備えて",
+     "r": "そなえて",
+     "v": "v:備える"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おみくじ",
+     "v": "v:おみくじ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おまもり",
+     "v": "v:おまもり"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "入れて",
+     "r": "いれて",
+     "v": "v:入れる"
+    },
+    {
+     "t": "おいた"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "初もうでに備えて",
+     "おみくじとおまもりを",
+     "入れておいたんだ"
+    ],
+    "alts": [
+     [
+      "おみくじとおまもりを",
+      "初もうでに備えて",
+      "入れておいたんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u90-05",
+   "jp": "おきゃくさま、ほかのおきゃくさまのごめいわくになりますので、店の中でのおさけは、ごえんりょいただけますか。",
+   "es": "Señor, como molesta a los demás clientes, ¿podría abstenerse de tomar alcohol dentro del local?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "めいわく",
+     "v": "v:めいわく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おさけ",
+     "v": "v:おさけ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "えんりょ",
+     "v": "v:えんりょ",
+     "g": "g:goenryo"
+    },
+    {
+     "t": "いただけます",
+     "v": "v:いただく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goenryo"
+   ],
+   "build": {
+    "chunks": [
+     "おきゃくさま",
+     "ほかのおきゃくさまのごめいわくになりますので",
+     "店の中での",
+     "おさけは",
+     "ごえんりょいただけますか"
+    ],
+    "alts": [
+     [
+      "おきゃくさま",
+      "店の中での",
+      "おさけは",
+      "ほかのおきゃくさまのごめいわくになりますので",
+      "ごえんりょいただけますか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u90-06",
+   "jp": "店の中でのおさけは、ごえんりょください。",
+   "es": "Cartel: «Se ruega no beber alcohol dentro del local».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おさけ",
+     "v": "v:おさけ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "えんりょ",
+     "v": "v:えんりょ",
+     "g": "g:goenryo"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goenryo"
+   ],
+   "build": {
+    "chunks": [
+     "店の中での",
+     "おさけは",
+     "ごえんりょください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u90-07",
+   "jp": "あの人が入ってきたのを、見逃すところだったよ。",
+   "es": "Por poco no me doy cuenta de que ese hombre había entrado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "v": "v:入る"
+    },
+    {
+     "t": "きた"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "見逃す",
+     "r": "みのがす",
+     "v": "v:見逃す"
+    },
+    {
+     "t": "ところ",
+     "g": "g:tokoro-datta"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tokoro-datta"
+   ]
+  },
+  {
+   "id": "s:u90-08",
+   "jp": "警官に通報する前に、まず、わたしが警告します。",
+   "es": "Antes de avisar a un agente, primero lo voy a advertir yo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "警官",
+     "r": "けいかん",
+     "v": "v:警官"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "通報",
+     "r": "つうほう",
+     "v": "v:通報"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まず",
+     "v": "v:まず"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "警告",
+     "r": "けいこく",
+     "v": "v:警告"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-09",
+   "jp": "よっぱらいが女の人にからむのを、見てはいられなかったよ。",
+   "es": "Que un borracho se pusiera a molestar a una mujer: no podía quedarme mirando.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "よっぱらい",
+     "v": "v:よっぱらい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "女の人",
+     "r": "おんなのひと",
+     "v": "v:女の人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "からむ",
+     "v": "v:からむ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "ては",
+     "g": "g:te-wa-irarenai"
+    },
+    {
+     "t": "いられなかった",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-irarenai"
+   ],
+   "build": {
+    "chunks": [
+     "よっぱらいが",
+     "女の人に",
+     "からむのを",
+     "見ては",
+     "いられなかったよ"
+    ],
+    "alts": [
+     [
+      "女の人に",
+      "よっぱらいが",
+      "からむのを",
+      "見ては",
+      "いられなかったよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u90-10",
+   "jp": "あの女の人が怖がっていて、はらはらして、すわってはいられなかったんだ。",
+   "es": "Esa mujer estaba asustada y, con el corazón en la boca, no podía quedarme en el asiento.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "女の人",
+     "r": "おんなのひと",
+     "v": "v:女の人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "怖がって",
+     "r": "こわがって",
+     "v": "v:怖がる"
+    },
+    {
+     "t": "いて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はらはら",
+     "v": "v:はらはら"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すわっ",
+     "v": "v:すわる"
+    },
+    {
+     "t": "ては",
+     "g": "g:te-wa-irarenai"
+    },
+    {
+     "t": "いられなかった",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-irarenai"
+   ]
+  },
+  {
+   "id": "s:u90-11",
+   "jp": "おきゃくさま、しゅうでんを逃さないように、時刻表をおみせしましょうか。",
+   "es": "Señor, para que no pierda el último tren, ¿le muestro el horario?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゅうでん",
+     "v": "v:しゅうでん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "逃さない",
+     "r": "のがさない",
+     "v": "v:逃す"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "時刻表",
+     "r": "じこくひょう",
+     "v": "v:時刻表"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "みせ",
+     "v": "v:みせる"
+    },
+    {
+     "t": "しましょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "おきゃくさま",
+     "しゅうでんを逃さないように",
+     "時刻表を",
+     "おみせしましょうか"
+    ],
+    "alts": [
+     [
+      "おきゃくさま",
+      "時刻表を",
+      "しゅうでんを逃さないように",
+      "おみせしましょうか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u90-12",
+   "jp": "おきゃくさまにむかって、大声を出さずに、はっきり言うようにしています。",
+   "es": "Procuro hablarle al cliente de frente y con claridad, sin levantar la voz.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "にむかって",
+     "g": "g:ni-mukatte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大声",
+     "r": "おおごえ",
+     "v": "v:大声"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出さ",
+     "r": "ださ",
+     "v": "v:出す"
+    },
+    {
+     "t": "ずに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はっきり",
+     "v": "v:はっきり"
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-mukatte"
+   ]
+  },
+  {
+   "id": "s:u90-13",
+   "jp": "おきゃくさまは駅にむかって行きましたよ、せんぱい。",
+   "es": "El cliente se fue hacia la estación, senpai.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "v": "v:駅"
+    },
+    {
+     "t": "にむかって",
+     "g": "g:ni-mukatte"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "v": "v:行く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-mukatte"
+   ],
+   "build": {
+    "chunks": [
+     "おきゃくさまは",
+     "駅にむかって",
+     "行きましたよ",
+     "せんぱい"
+    ],
+    "alts": [
+     [
+      "せんぱい",
+      "おきゃくさまは",
+      "駅にむかって",
+      "行きましたよ"
+     ],
+     [
+      "駅にむかって",
+      "おきゃくさまは",
+      "行きましたよ",
+      "せんぱい"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u90-14",
+   "jp": "よっぱらいにむかって話すのは、恐ろしかったです。",
+   "es": "Hablarle a un borracho fue espantoso.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "よっぱらい",
+     "v": "v:よっぱらい"
+    },
+    {
+     "t": "にむかって",
+     "g": "g:ni-mukatte"
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "恐ろしかった",
+     "r": "おそろしかった",
+     "v": "v:恐ろしい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-mukatte"
+   ]
+  },
+  {
+   "id": "s:u90-15",
+   "jp": "おわったとたんに、恐怖で手がふるえてきました。",
+   "es": "En cuanto terminó, el terror me hizo temblar las manos.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おわった",
+     "v": "v:おわる"
+    },
+    {
+     "t": "とたんに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "恐怖",
+     "r": "きょうふ",
+     "v": "v:恐怖"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふるえて",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "きました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-16",
+   "jp": "手がふるえているなら、レジはわたしが打つよ。",
+   "es": "Si te tiemblan las manos, la caja la cobro yo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふるえて",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "いる"
+    },
+    {
+     "t": "なら"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "打つ",
+     "r": "うつ",
+     "v": "v:打つ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-17",
+   "jp": "手がふるえていても、おきゃくさまをまたせてはいられません。",
+   "es": "Aunque me tiemblen las manos, no puedo hacer esperar a los clientes.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "手",
+     "r": "て",
+     "v": "v:手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふるえて",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "いて"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "またせ",
+     "v": "v:まつ"
+    },
+    {
+     "t": "ては",
+     "g": "g:te-wa-irarenai"
+    },
+    {
+     "t": "いられません",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-irarenai"
+   ],
+   "build": {
+    "chunks": [
+     "手が",
+     "ふるえていても",
+     "おきゃくさまを",
+     "またせては",
+     "いられません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u90-18",
+   "jp": "年明けまで、ゆっくりしてはいられないから、打ち合わせは、後回しにしよう。",
+   "es": "Hasta que arranque el año no podemos ponernos a descansar, así que la reunión previa la dejamos para después.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "年明け",
+     "r": "としあけ",
+     "v": "v:年明け"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ては",
+     "g": "g:te-wa-irarenai"
+    },
+    {
+     "t": "いられない",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "打ち合わせ",
+     "r": "うちあわせ",
+     "v": "v:打ち合わせ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "後回し",
+     "r": "あとまわし",
+     "v": "v:後回し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しよう",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-wa-irarenai"
+   ]
+  },
+  {
+   "id": "s:u90-19",
+   "jp": "あのおきゃくさまは、恐らく、一人で年越しをするのが、さびしかったのでしょう。",
+   "es": "Seguramente a ese cliente le daba tristeza pasar solo el fin de año.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "恐らく",
+     "r": "おそらく",
+     "v": "v:恐らく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "年越し",
+     "r": "としこし",
+     "v": "v:年越し"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さびしかった",
+     "v": "v:さびしい"
+    },
+    {
+     "t": "のでしょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-20",
+   "jp": "せんぱいにだけ打ち明けますが、足もふるえていました。",
+   "es": "Solo a vos, senpai, te lo confieso: también me temblaban las piernas.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "打ち明けます",
+     "r": "うちあけます",
+     "v": "v:打ち明ける"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ふるえて",
+     "v": "v:ふるえる"
+    },
+    {
+     "t": "いました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u90-21",
+   "jp": "おきゃくさま、大きなこえは、ごえんりょいただけますか。",
+   "es": "Señor, ¿podría abstenerse de hablar a los gritos?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大きな",
+     "r": "おおきな",
+     "v": "v:大きな"
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "えんりょ",
+     "v": "v:えんりょ",
+     "g": "g:goenryo"
+    },
+    {
+     "t": "いただけます",
+     "v": "v:いただく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goenryo"
+   ]
+  },
+  {
+   "id": "s:u90-22",
+   "jp": "店の前でのたばこは、ごえんりょください。",
+   "es": "Cartel: «Se ruega no fumar frente al local».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "たばこ",
+     "v": "v:たばこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "えんりょ",
+     "v": "v:えんりょ",
+     "g": "g:goenryo"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:goenryo"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Fin de año",
+  "lines": [
+   {
+    "who": "c:mio",
+    "s": "s:u90-01"
+   },
+   {
+    "narr": "Vos estás contando la caja. En la barra de la ventana se sienta un hombre con una botella abierta y empieza a molestar a una chica que está sola. No parece malo: parece alguien que no quiere pasar solo esta noche. Mio deja la escoba y se adelanta."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-05"
+   },
+   {
+    "narr": "El hombre levanta la voz: dice que es fin de año, que qué le cuesta a nadie. Mio no. Vos das un paso, pero ella, sin darse vuelta, levanta la mano para frenarte."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-11"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-13"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u90-09"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-15"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u90-16"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-17"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-20"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u90-19"
+   }
+  ],
+  "recap": "Mio había dicho que sí a todo (la cuota de tortas, un turno extra, los trámites de su mamá y una entrevista de trabajo) hasta que se le cayó la carpeta. La ayudaste a elegir qué dejar: la entrevista sigue; la cuota, no.",
+  "hook": "En el año nuevo, Mio dice que en febrero tiene la entrevista de la empresa y que su mamá vuelve a la peluquería en abril. ¿Qué va a pasar con la noche si ella se va?",
+  "questions": [
+   {
+    "q": "¿Qué le pide Mio al hombre de la ventana?",
+    "options": [
+     "Que no tome alcohol dentro del local",
+     "Que se vaya del local ahora mismo",
+     "Que pague la botella"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hace Mio cuando el hombre levanta la voz?",
+    "options": [
+     "Le sigue hablando sin levantar la voz y le ofrece el horario del último tren",
+     "Te pide a vos que llames a la policía",
+     "Le grita para que se calle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuándo le tiemblan las manos a Mio?",
+    "options": [
+     "Cuando el hombre ya se fue hacia la estación",
+     "Mientras le habla al hombre",
+     "Antes de que el hombre entre"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,2783 @@
+{
+ "id": "u92",
+ "n": 92,
+ "level": "N3",
+ "title": "Primera nevada",
+ "theme": "Entre amigos: 〜合う, なんか／なんて, 〜だって",
+ "character": "c:ken",
+ "intro": "Fines de enero, la noticia de la semana: la primera nevada del año. A las diez y media de la noche la vereda ya está blanca y entran dos chicos con gorro, sacudiéndose los copos en el felpudo.",
+ "vocab": [
+  {
+   "id": "v:大雪",
+   "jp": "大雪",
+   "kana": "おおゆき",
+   "es": [
+    "gran nevada (nieve abundante)"
+   ],
+   "pos": "n",
+   "note": "También se lee たいせつ (el período del calendario)."
+  },
+  {
+   "id": "v:初雪",
+   "jp": "初雪",
+   "kana": "はつゆき",
+   "es": [
+    "primera nevada (de la temporada)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:雪だるま",
+   "jp": "雪だるま",
+   "kana": "ゆきだるま",
+   "es": [
+    "muñeco de nieve"
+   ],
+   "pos": "n",
+   "note": "Se escribe también 雪達磨."
+  },
+  {
+   "id": "v:雪合戦",
+   "jp": "雪合戦",
+   "kana": "ゆきがっせん",
+   "es": [
+    "guerra de bolas de nieve"
+   ],
+   "pos": "n",
+   "note": "Con rendaku: かっせん → がっせん."
+  },
+  {
+   "id": "v:晴れる",
+   "jp": "晴れる",
+   "kana": "はれる",
+   "es": [
+    "despejarse (el cielo)"
+   ],
+   "pos": "v1",
+   "note": "También «aclararse» un ánimo o una duda (気が晴れる)."
+  },
+  {
+   "id": "v:すばらしい",
+   "jp": "すばらしい",
+   "kana": "すばらしい",
+   "es": [
+    "maravilloso (digno de admiración)"
+   ],
+   "pos": "adj-i",
+   "note": "Se escribe 素晴らしい. Más fuerte que いい."
+  },
+  {
+   "id": "v:見晴らし",
+   "jp": "見晴らし",
+   "kana": "みはらし",
+   "es": [
+    "vista panorámica (lugar con buena vista)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 見晴らしがいい."
+  },
+  {
+   "id": "v:気晴らし",
+   "jp": "気晴らし",
+   "kana": "きばらし",
+   "es": [
+    "distracción (algo para despejarse)"
+   ],
+   "pos": "n",
+   "note": "Algo que se hace para olvidarse de las preocupaciones."
+  },
+  {
+   "id": "v:野球",
+   "jp": "野球",
+   "kana": "やきゅう",
+   "es": [
+    "béisbol"
+   ],
+   "pos": "n",
+   "note": "Lectura especial: 野 + 球 = やきゅう (no のきゅう)."
+  },
+  {
+   "id": "v:地球",
+   "jp": "地球",
+   "kana": "ちきゅう",
+   "es": [
+    "la Tierra (el planeta)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:電球",
+   "jp": "電球",
+   "kana": "でんきゅう",
+   "es": [
+    "lamparita (foco eléctrico)"
+   ],
+   "pos": "n",
+   "note": "En España y otros países: bombilla."
+  },
+  {
+   "id": "v:似顔絵",
+   "jp": "似顔絵",
+   "kana": "にがおえ",
+   "es": [
+    "retrato dibujado (de la cara de alguien)"
+   ],
+   "pos": "n",
+   "note": "Dibujo de la cara de una persona, no una caricatura exagerada."
+  },
+  {
+   "id": "v:笑い",
+   "jp": "笑い",
+   "kana": "わらい",
+   "es": [
+    "risa (el acto de reír)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 笑う."
+  },
+  {
+   "id": "v:苦笑い",
+   "jp": "苦笑い",
+   "kana": "にがわらい",
+   "es": [
+    "sonrisa forzada (risa amarga)"
+   ],
+   "pos": "vs",
+   "note": "Reír sin ganas, por vergüenza o resignación. Par: 笑い."
+  },
+  {
+   "id": "v:笑い声",
+   "jp": "笑い声",
+   "kana": "わらいごえ",
+   "es": [
+    "risas (el sonido de reír)"
+   ],
+   "pos": "n",
+   "note": "Es la voz que se oye, no el gesto."
+  },
+  {
+   "id": "v:猫背",
+   "jp": "猫背",
+   "kana": "ねこぜ",
+   "es": [
+    "espalda encorvada (postura jorobada)"
+   ],
+   "pos": "n",
+   "note": "Literalmente «espalda de gato»; lectura ぜ, no せ."
+  },
+  {
+   "id": "v:野良猫",
+   "jp": "野良猫",
+   "kana": "のらねこ",
+   "es": [
+    "gato callejero (sin dueño)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:良い",
+   "jp": "良い",
+   "kana": "よい",
+   "es": [
+    "bueno (forma escrita de いい)"
+   ],
+   "pos": "adj-i",
+   "note": "La forma conjugable de いい; en lo oral se dice いい."
+  },
+  {
+   "id": "v:良さ",
+   "jp": "良さ",
+   "kana": "よさ",
+   "es": [
+    "lo bueno (virtud de algo)"
+   ],
+   "pos": "n",
+   "note": "De 良い + さ: lo que hace buena a una cosa."
+  },
+  {
+   "id": "v:なかよく",
+   "jp": "なかよく",
+   "kana": "なかよく",
+   "es": [
+    "amistosamente (llevándose bien)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 仲良く. Ej.: 仲良くする."
+  },
+  {
+   "id": "v:散らかる",
+   "jp": "散らかる",
+   "kana": "ちらかる",
+   "es": [
+    "desordenarse (quedar tirado todo por todos lados)"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo; el transitivo es 散らかす."
+  },
+  {
+   "id": "v:散らかす",
+   "jp": "散らかす",
+   "kana": "ちらかす",
+   "es": [
+    "desparramar (dejar todo tirado)"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; el intransitivo es 散らかる."
+  },
+  {
+   "id": "v:浮く",
+   "jp": "浮く",
+   "kana": "うく",
+   "es": [
+    "flotar (estar sobre la superficie)"
+   ],
+   "pos": "v5",
+   "note": "Quedarse en la superficie; 浮かぶ es «aparecer flotando» o «venirse a la mente»."
+  },
+  {
+   "id": "v:浮かぶ",
+   "jp": "浮かぶ",
+   "kana": "うかぶ",
+   "es": [
+    "salir a flote (o venirse a la mente)"
+   ],
+   "pos": "v5",
+   "note": "También: アイデアが浮かぶ. Par: 浮く."
+  },
+  {
+   "id": "v:作戦",
+   "jp": "作戦",
+   "kana": "さくせん",
+   "es": [
+    "estrategia (plan de acción)"
+   ],
+   "pos": "n",
+   "note": "Ej.: 作戦を立てる."
+  },
+  {
+   "id": "v:戦う",
+   "jp": "戦う",
+   "kana": "たたかう",
+   "es": [
+    "luchar (combatir)"
+   ],
+   "pos": "v5",
+   "note": "También se escribe 闘う."
+  },
+  {
+   "id": "v:ふわふわ",
+   "jp": "ふわふわ",
+   "kana": "ふわふわ",
+   "es": [
+    "mullido (suave y liviano)"
+   ],
+   "pos": "adv",
+   "note": "Onomatopeya; también flotar ligero. Con する o と."
+  },
+  {
+   "id": "v:ぎゅっと",
+   "jp": "ぎゅっと",
+   "kana": "ぎゅっと",
+   "es": [
+    "con fuerza (apretando)"
+   ],
+   "pos": "adv",
+   "note": "Onomatopeya: abrazar, agarrar o cerrar algo con fuerza."
+  },
+  {
+   "id": "v:冷え込む",
+   "jp": "冷え込む",
+   "kana": "ひえこむ",
+   "es": [
+    "bajar mucho la temperatura (hacer frío)"
+   ],
+   "pos": "v5",
+   "note": "Típico del pronóstico: 今夜は冷え込む."
+  },
+  {
+   "id": "v:雪かき",
+   "jp": "雪かき",
+   "kana": "ゆきかき",
+   "es": [
+    "palear nieve (quitar la nieve)"
+   ],
+   "pos": "vs",
+   "note": "Despejar la nieve con una pala."
+  },
+  {
+   "id": "v:そわそわ",
+   "jp": "そわそわ",
+   "kana": "そわそわ",
+   "es": [
+    "inquieto (sin poder quedarse quieto)"
+   ],
+   "pos": "adv",
+   "note": "Onomatopeya, con する: estar nervioso o ansioso por algo."
+  },
+  {
+   "id": "v:待ち合わせ",
+   "jp": "待ち合わせ",
+   "kana": "まちあわせ",
+   "es": [
+    "encuentro pactado (quedar en verse)"
+   ],
+   "pos": "vs",
+   "note": "Quedar para verse en un lugar y hora; no es una cita romántica (デート)."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:雪",
+   "ch": "雪",
+   "es": [
+    "nieve"
+   ],
+   "on": [],
+   "kun": [
+    "ゆき"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "雨",
+     "es": "lluvia (una raya de cielo, una ventana y gotas adentro)"
+    },
+    {
+     "p": "彐",
+     "es": "una escobita"
+    }
+   ],
+   "mn": "La lluvia (雨) que cae blanda y que después hay que barrer con la escobita (彐): la nieve. Se lee ゆき en ゆきだるま, 雪かき y 雪合戦 (con rendaku), y ゆき sola va en kana en este curso.",
+   "words": [
+    "v:大雪",
+    "v:初雪",
+    "v:雪だるま",
+    "v:雪合戦",
+    "v:雪かき"
+   ],
+   "confuse": [
+    "j:雨"
+   ]
+  },
+  {
+   "id": "j:晴",
+   "ch": "晴",
+   "es": [
+    "despejado",
+    "despejarse"
+   ],
+   "on": [],
+   "kun": [
+    "は"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "日",
+     "es": "sol"
+    },
+    {
+     "p": "青",
+     "es": "azul"
+    }
+   ],
+   "mn": "El sol (日) y un cielo azul (青): el día despejado. Se lee は en 晴れる, 見晴らし y 気晴らし.",
+   "words": [
+    "v:晴れる",
+    "v:見晴らし",
+    "v:気晴らし"
+   ],
+   "confuse": [
+    "j:情",
+    "j:静",
+    "j:精"
+   ]
+  },
+  {
+   "id": "j:球",
+   "ch": "球",
+   "es": [
+    "bola",
+    "esfera"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "王",
+     "es": "jade"
+    },
+    {
+     "p": "求",
+     "es": "pedir"
+    }
+   ],
+   "mn": "Una piedra de jade (王) pulida que todos piden (求) para jugar: una bola redonda. Se lee キュウ en 野球, 地球 y 電球.",
+   "words": [
+    "v:野球",
+    "v:地球",
+    "v:電球"
+   ]
+  },
+  {
+   "id": "j:似",
+   "ch": "似",
+   "es": [
+    "parecerse"
+   ],
+   "on": [],
+   "kun": [
+    "に"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "以",
+     "es": "un gancho que arranca desde un lugar, con una persona"
+    }
+   ],
+   "mn": "Una persona (亻) al lado de otra figura (以) que arranca de ella: dos que se parecen. En 似顔絵 se lee に (にがお); el にる que ya conocés va en kana.",
+   "words": [
+    "v:似顔絵"
+   ],
+   "confuse": [
+    "j:以"
+   ]
+  },
+  {
+   "id": "j:笑",
+   "ch": "笑",
+   "es": [
+    "reír",
+    "risa"
+   ],
+   "on": [],
+   "kun": [
+    "わら"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "⺮",
+     "es": "bambú (arriba se escribe achatado)"
+    },
+    {
+     "p": "夭",
+     "es": "una persona que se dobla"
+    }
+   ],
+   "mn": "El bambú (⺮) que se dobla y cruje sobre una persona que se dobla de risa (夭): reír. Se lee わら en 笑い, 苦笑い y 笑い声; わらう va en kana en este curso.",
+   "words": [
+    "v:笑い",
+    "v:苦笑い",
+    "v:笑い声"
+   ]
+  },
+  {
+   "id": "j:猫",
+   "ch": "猫",
+   "es": [
+    "gato"
+   ],
+   "on": [],
+   "kun": [
+    "ねこ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "犭",
+     "es": "un animalito de cuatro patas"
+    },
+    {
+     "p": "苗",
+     "es": "plantitas de un campo"
+    }
+   ],
+   "mn": "Un animalito (犭) que anda entre las plantitas de un campo (苗): el gato. Se lee ねこ en 猫背 (ねこぜ) y ねこ en 野良猫 (のらねこ); la palabra ねこ sola va en kana en este curso.",
+   "words": [
+    "v:猫背",
+    "v:野良猫"
+   ]
+  },
+  {
+   "id": "j:良",
+   "ch": "良",
+   "es": [
+    "bueno"
+   ],
+   "on": [],
+   "kun": [
+    "よ",
+    "ら"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "良",
+     "es": "un puntito arriba y, abajo, una pieza firme y pareja"
+    }
+   ],
+   "mn": "Un puntito arriba y abajo una pieza firme y pareja, todo en su lugar: lo que quedó bien. Se lee よ en 良い y 良さ; es la forma escrita de いい. En 野良猫 (のらねこ) se lee ら, una lectura que se aprende con la palabra.",
+   "words": [
+    "v:良い",
+    "v:良さ",
+    "v:野良猫"
+   ],
+   "confuse": [
+    "j:食"
+   ]
+  },
+  {
+   "id": "j:散",
+   "ch": "散",
+   "es": [
+    "esparcirse",
+    "desparramar"
+   ],
+   "on": [],
+   "kun": [
+    "ち"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "散",
+     "es": "a la izquierda, algo cortado en trozos sobre una luna; a la derecha, una mano con una vara (攵)"
+    }
+   ],
+   "mn": "Una mano con una vara (攵) golpea algo hasta que sus pedazos se esparcen por todos lados: desparramar. Se lee ち en 散らかる y 散らかす.",
+   "words": [
+    "v:散らかる",
+    "v:散らかす"
+   ],
+   "confuse": [
+    "j:教"
+   ]
+  },
+  {
+   "id": "j:浮",
+   "ch": "浮",
+   "es": [
+    "flotar"
+   ],
+   "on": [],
+   "kun": [
+    "う"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "孚",
+     "es": "una mano sobre un niño"
+    }
+   ],
+   "mn": "Agua (氵) y, encima, una mano que sostiene a un niño (孚): se queda en la superficie y flota. Se lee う en 浮く y 浮かぶ.",
+   "words": [
+    "v:浮く",
+    "v:浮かぶ"
+   ]
+  },
+  {
+   "id": "j:戦",
+   "ch": "戦",
+   "es": [
+    "batalla",
+    "luchar"
+   ],
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "たたか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "単",
+     "es": "solo, simple"
+    },
+    {
+     "p": "戈",
+     "es": "una lanza"
+    }
+   ],
+   "mn": "Uno solo (単) con una lanza (戈): a pelear. Se lee セン en 作戦 y 雪合戦 (がっせん, con rendaku) y たたか en 戦う.",
+   "words": [
+    "v:作戦",
+    "v:戦う",
+    "v:雪合戦"
+   ],
+   "confuse": [
+    "j:識",
+    "j:職"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:au",
+   "title": "〜合う — hacerlo mutuamente, entre todos",
+   "pattern": "[raíz del verbo] あう",
+   "explain": "Pegado a la raíz del verbo, 合う dice que la acción va y viene entre dos o más: ゆきを投げ合う es \"tirarse nieve el uno al otro\", 話し合う \"hablarlo entre todos\", 助け合う \"ayudarse\", 教え合う \"enseñarse\". Lo que se comparte va con を (ゆきを投げ合う) y no hace falta decir \"mutuamente\". El error típico es usar el verbo simple cuando la acción es de ida y vuelta, o creer que 話し合う es solo \"hablar\": acá hay acuerdo, intercambio.",
+   "contrast": "〜てあげる／〜てもらう (u48) van en una sola dirección: alguien le da algo a otro. 〜合う va en las dos. Con と (u19) decís con quién hacés algo (友だちと話す); 話し合う dice que los dos aportan."
+  },
+  {
+   "id": "g:nanka-nante",
+   "title": "なんか／なんて — (quitarle importancia; sorpresa o desprecio)",
+   "pattern": "[sust] なんか／[forma simple] なんて",
+   "explain": "Muy oral. [sust]なんか baja el valor de algo (学校なんか, べんきょうなんか: \"eso de la escuela\", \"estudiar y esas cosas\"). [forma simple]なんて marca sorpresa ante un hecho: あんなに笑えるなんて、おもわなかった, \"nunca pensé que me podía reír así\"; con un sustantivo o un adjetivo な lleva だ: 夏だなんて. Los chicos usan なんか a cada rato, incluso suelto al empezar la frase (なんか、さむくない？, como \"che, ¿no hace frío?\"). Nunca con clientes ni con un superior: queda desubicado.",
+   "contrast": "など (u21, en 〜や〜など) es el \"etcétera\" neutro; なんか lleva además una actitud (poco aprecio, modestia o sorpresa). 〜と (u34) solo cita; 〜なんて agrega lo que uno siente de lo citado."
+  },
+  {
+   "id": "g:datte",
+   "title": "〜だって — hasta…, incluso (casual)",
+   "pattern": "[sust] だって",
+   "explain": "Pegado a un sustantivo, だって es \"hasta…, incluso…\": 先生だってまちがえる, \"hasta el profesor se equivoca\"; ぼくだって, \"yo también, aunque no lo parezca\". Al empezar la frase (だって、…んだもん) es la excusa de los chicos: \"es que…\". Los dos usos son muy del habla oral; el error típico es traducir siempre \"pero\" o \"porque\" y no ver que el primero suma un caso inesperado.",
+   "contrast": "も (u13) es un simple \"también\"; 〜だって agrega \"incluso\", un caso que sorprende. さえ (u73) es el \"hasta\" más formal y escrito. でも (u8) es \"pero\"; だって inicial es \"es que\", una excusa, no una oposición."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u92-01",
+   "jp": "そうた君の気晴らしになればいいとおもって、待ち合わせをして、初雪を見に来たんだ。",
+   "es": "Pensé que le podía servir de distracción a Sōta, así que quedamos en vernos y vinimos a ver la primera nevada.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "気晴らし",
+     "r": "きばらし",
+     "v": "v:気晴らし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なれば",
+     "v": "v:なる"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "待ち合わせ",
+     "r": "まちあわせ",
+     "v": "v:待ち合わせ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "初雪",
+     "r": "はつゆき",
+     "v": "v:初雪"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来た",
+     "r": "きた",
+     "v": "v:来る"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u92-02",
+   "jp": "そうた君は、猫背でドアのちかくに立って、野良猫を見ていたよ。",
+   "es": "Sōta estaba cerca de la puerta, encorvado, mirando a un gato callejero.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "猫背",
+     "r": "ねこぜ",
+     "v": "v:猫背"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ドア",
+     "v": "v:ドア"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ちかく",
+     "v": "v:ちかく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "立って",
+     "r": "たって",
+     "v": "v:立つ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "野良猫",
+     "r": "のらねこ",
+     "v": "v:野良猫"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u92-03",
+   "jp": "今夜は冷え込むし、あしたは晴れて、大雪にはならないらしいよ。",
+   "es": "Esta noche va a bajar mucho la temperatura, pero parece que mañana despeja y no va a haber una gran nevada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "冷え込む",
+     "r": "ひえこむ",
+     "v": "v:冷え込む"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "晴れて",
+     "r": "はれて",
+     "v": "v:晴れる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大雪",
+     "r": "おおゆき",
+     "v": "v:大雪"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ならない",
+     "v": "v:なる"
+    },
+    {
+     "t": "らしい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u92-04",
+   "jp": "雪合戦のいい作戦が、あたまに浮かんだから、二人で話し合ったんだ。",
+   "es": "Se me ocurrió una buena estrategia para la guerra de nieve, así que la hablamos entre los dos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "雪合戦",
+     "r": "ゆきがっせん",
+     "v": "v:雪合戦"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "作戦",
+     "r": "さくせん",
+     "v": "v:作戦"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたま",
+     "v": "v:あたま"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "浮かんだ",
+     "r": "うかんだ",
+     "v": "v:浮かぶ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "話し",
+     "r": "はなし",
+     "v": "v:話す"
+    },
+    {
+     "t": "合った",
+     "r": "あった",
+     "g": "g:au"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:au"
+   ],
+   "build": {
+    "chunks": [
+     "雪合戦のいい作戦が",
+     "あたまに浮かんだから",
+     "二人で",
+     "話し合ったんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u92-05",
+   "jp": "ふわふわのゆきを、ぎゅっとにぎって、そうた君と、さいごまで戦ったんだ。",
+   "es": "Agarré con fuerza la nieve mullida y peleamos con Sōta hasta el final.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ふわふわ",
+     "v": "v:ふわふわ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぎゅっと",
+     "v": "v:ぎゅっと"
+    },
+    {
+     "t": "にぎって",
+     "v": "v:にぎる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいご",
+     "v": "v:さいご"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "戦った",
+     "r": "たたかった",
+     "v": "v:戦う"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ふわふわのゆきを",
+     "ぎゅっとにぎって",
+     "そうた君と",
+     "さいごまで",
+     "戦ったんだ"
+    ],
+    "alts": [
+     [
+      "そうた君と",
+      "ふわふわのゆきを",
+      "ぎゅっとにぎって",
+      "さいごまで",
+      "戦ったんだ"
+     ],
+     [
+      "ふわふわのゆきを",
+      "ぎゅっとにぎって",
+      "さいごまで",
+      "そうた君と",
+      "戦ったんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u92-06",
+   "jp": "ゆきを投げ合ったら、そうた君の笑い声がして、ぼくも笑いが止まらなくなったよ。",
+   "es": "Cuando nos tiramos nieve, se oyó la risa de Sōta y yo también empecé a reírme sin poder parar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "投げ",
+     "r": "なげ",
+     "v": "v:投げる"
+    },
+    {
+     "t": "合ったら",
+     "r": "あったら",
+     "g": "g:au"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "笑い声",
+     "r": "わらいごえ",
+     "v": "v:笑い声"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "笑い",
+     "r": "わらい",
+     "v": "v:笑い"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "止まらなく",
+     "r": "とまらなく",
+     "v": "v:止まる"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:au"
+   ]
+  },
+  {
+   "id": "s:u92-07",
+   "jp": "つい学校の話を言いかけたけど、そうた君が苦笑いしたから、やめたんだ。",
+   "es": "Sin querer empecé a hablar de la escuela, pero Sōta puso una sonrisa forzada y lo dejé.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "つい",
+     "v": "v:つい"
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言いかけた",
+     "r": "いいかけた",
+     "v": "v:言う"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "苦笑い",
+     "r": "にがわらい",
+     "v": "v:苦笑い"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "やめた",
+     "v": "v:やめる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u92-08",
+   "jp": "「学校なんか、もう気にしてないよ」と、そうた君が小さなこえで言ったんだ。",
+   "es": "Sōta me dijo bajito: «Lo de la escuela ya no me importa».",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "なんか",
+     "g": "g:nanka-nante"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "気にして",
+     "r": "きにして",
+     "v": "v:気にする"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さな"
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nanka-nante"
+   ]
+  },
+  {
+   "id": "s:u92-09",
+   "jp": "「ぼくだって、こわくて、一回、学校を休んだことがあるよ」と言ったんだ。",
+   "es": "Le dije: «Yo también, por miedo, falté una vez a la escuela».",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "だって",
+     "g": "g:datte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こわくて",
+     "v": "v:こわい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一回",
+     "r": "いっかい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "休んだ",
+     "r": "やすんだ",
+     "v": "v:休む"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:datte"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくだって",
+     "こわくて",
+     "一回",
+     "学校を",
+     "休んだことがあるよ",
+     "と言ったんだ"
+    ],
+    "alts": [
+     [
+      "ぼくだって",
+      "こわくて",
+      "学校を",
+      "一回",
+      "休んだことがあるよ",
+      "と言ったんだ"
+     ],
+     [
+      "ぼくだって",
+      "一回",
+      "こわくて",
+      "学校を",
+      "休んだことがあるよ",
+      "と言ったんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u92-10",
+   "jp": "ゆきの中で、あんなにわらえるなんて、おもわなかったよ。",
+   "es": "Nunca pensé que me iba a poder reír así en la nieve.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あんなに",
+     "v": "v:あんなに"
+    },
+    {
+     "t": "わらえる",
+     "v": "v:わらう"
+    },
+    {
+     "t": "なんて",
+     "g": "g:nanka-nante"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもわなかった",
+     "v": "v:おもう"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nanka-nante"
+   ]
+  },
+  {
+   "id": "s:u92-11",
+   "jp": "べんきょうなんか、きらいだけど、ねこの本なら、ずっと読めるよ。",
+   "es": "Estudiar y esas cosas no me gustan, pero con los libros de gatos podría pasarme leyendo todo el tiempo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "なんか",
+     "g": "g:nanka-nante"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きらい",
+     "v": "v:きらい"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "v": "v:本"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずっと",
+     "v": "v:ずっと"
+    },
+    {
+     "t": "読める",
+     "r": "よめる",
+     "v": "v:読む"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nanka-nante"
+   ]
+  },
+  {
+   "id": "s:u92-12",
+   "jp": "なんか、地球の反対側は、今なつだなんて、ふしぎだよね。",
+   "es": "Che, qué raro que del otro lado de la Tierra ahora sea verano.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "なんか",
+     "g": "g:nanka-nante"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "地球",
+     "r": "ちきゅう",
+     "v": "v:地球"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "反対",
+     "r": "はんたい",
+     "v": "v:反対"
+    },
+    {
+     "t": "側",
+     "r": "がわ",
+     "v": "v:側"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "なつ",
+     "v": "v:なつ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "なんて",
+     "g": "g:nanka-nante"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふしぎ",
+     "v": "v:ふしぎ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nanka-nante"
+   ]
+  },
+  {
+   "id": "s:u92-13",
+   "jp": "だって、そうた君は、ぼくに会いたくないんだとおもっていたんだよ。",
+   "es": "Es que pensaba que Sōta no quería verme.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "だって",
+     "g": "g:datte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "会いたく",
+     "r": "あいたく",
+     "v": "v:会う"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:datte"
+   ]
+  },
+  {
+   "id": "s:u92-14",
+   "jp": "先生だって、ゆきがふると、そわそわして、まどのむこうばかり見ているんだよ。",
+   "es": "Hasta los profesores se ponen inquietos cuando nieva y se quedan mirando por la ventana.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "だって",
+     "g": "g:datte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふる",
+     "v": "v:ふる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そわそわ",
+     "v": "v:そわそわ"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まど",
+     "v": "v:まど"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "むこう",
+     "v": "v:むこう"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:datte"
+   ],
+   "build": {
+    "chunks": [
+     "先生だって",
+     "ゆきがふると",
+     "そわそわして",
+     "まどのむこうばかり",
+     "見ているんだよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u92-15",
+   "jp": "野球ばかりしているともだちだって、ゆきがふると、雪だるまをつくって、雪合戦をするんだ。",
+   "es": "Hasta los amigos que no hacen más que jugar al béisbol hacen muñecos de nieve y juegan a la guerra de nieve cuando nieva.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "野球",
+     "r": "やきゅう",
+     "v": "v:野球"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ともだち",
+     "v": "v:ともだち"
+    },
+    {
+     "t": "だって",
+     "g": "g:datte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふる",
+     "v": "v:ふる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雪だるま",
+     "r": "ゆきだるま",
+     "v": "v:雪だるま"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つくって",
+     "v": "v:つくる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雪合戦",
+     "r": "ゆきがっせん",
+     "v": "v:雪合戦"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:datte"
+   ]
+  },
+  {
+   "id": "s:u92-16",
+   "jp": "店の前を散らかしたのは、ぼくたちだから、散らかったゆきは、ぼくが雪かきするよ。",
+   "es": "Los que dejamos hecho un desastre el frente del local fuimos nosotros, así que la nieve que quedó tirada la palea yo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "散らかした",
+     "r": "ちらかした",
+     "v": "v:散らかす"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "たち",
+     "v": "v:〜たち"
+    },
+    {
+     "t": "だから",
+     "v": "v:だから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "散らかった",
+     "r": "ちらかった",
+     "v": "v:散らかる"
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "雪かき",
+     "r": "ゆきかき",
+     "v": "v:雪かき"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "店の前を",
+     "散らかしたのは",
+     "ぼくたちだから",
+     "散らかったゆきは",
+     "ぼくが",
+     "雪かきするよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u92-17",
+   "jp": "店の電球の光で、ゆきが浮いているみたいで、土手の見晴らしが、すばらしいね。",
+   "es": "Con la luz de las lamparitas del local, la nieve parece flotar, y la vista desde el terraplén es maravillosa.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電球",
+     "r": "でんきゅう",
+     "v": "v:電球"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "光",
+     "r": "ひかり",
+     "v": "v:光"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "浮いて",
+     "r": "ういて",
+     "v": "v:浮く"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "みたい",
+     "g": "g:mitai"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "土手",
+     "r": "どて",
+     "v": "v:土手"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "見晴らし",
+     "r": "みはらし",
+     "v": "v:見晴らし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すばらしい",
+     "v": "v:すばらしい"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mitai"
+   ]
+  },
+  {
+   "id": "s:u92-18",
+   "jp": "ゆきの良さは、みんなが家から出て、わらい合えることだとおもうんだ。",
+   "es": "Lo bueno de la nieve es que todos salen de casa y pueden reírse juntos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "良さ",
+     "r": "よさ",
+     "v": "v:良さ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "v": "v:家"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わらい",
+     "v": "v:わらう"
+    },
+    {
+     "t": "合える",
+     "r": "あえる",
+     "g": "g:au"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもう",
+     "v": "v:おもう"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:au"
+   ]
+  },
+  {
+   "id": "s:u92-19",
+   "jp": "ぼくとそうた君は、ねこのそだて方をおしえ合って、なかよくしていたんだ。",
+   "es": "Sōta y yo nos llevábamos bien enseñándonos cómo criar gatos.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "そだて",
+     "v": "v:そだてる"
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "g": "g:kata"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえ",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "合って",
+     "r": "あって",
+     "g": "g:au"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なかよく",
+     "v": "v:なかよく"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:au",
+    "g:kata"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくとそうた君は",
+     "ねこのそだて方を",
+     "おしえ合って",
+     "なかよくしていたんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u92-20",
+   "jp": "そうた君の似顔絵は、ぼくのかおにそっくりすぎて、わらってしまうんだ。",
+   "es": "Los retratos que dibuja Sōta se parecen tanto a mí que me dan risa.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "似顔絵",
+     "r": "にがおえ",
+     "v": "v:似顔絵"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "そっくりすぎて",
+     "g": "g:sugiru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わらって",
+     "v": "v:わらう"
+    },
+    {
+     "t": "しまう",
+     "v": "v:しまう"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sugiru"
+   ]
+  },
+  {
+   "id": "s:u92-21",
+   "jp": "四月から、そうた君は、学校の特別な教室に、一日に二時間だけ行ってみるんだ。",
+   "es": "Desde abril, Sōta va a probar ir a un aula especial de la escuela, solo dos horas por día.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "特別",
+     "r": "とくべつ",
+     "v": "v:特別"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "教室",
+     "r": "きょうしつ",
+     "v": "v:教室"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "日",
+     "r": "にち",
+     "v": "v:〜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "v": "v:時間"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "みる"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-miru"
+   ],
+   "build": {
+    "chunks": [
+     "四月から",
+     "そうた君は",
+     "学校の特別な教室に",
+     "一日に二時間だけ",
+     "行ってみるんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u92-22",
+   "jp": "ゆきでころばないように、気をつけてかえってね。おやすみなさい。",
+   "es": "Para no resbalar con la nieve, cuidado al volver. Buenas noches.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ゆき",
+     "v": "v:ゆき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ころばない",
+     "v": "v:ころぶ"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気をつけて",
+     "r": "きをつけて",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    },
+    {
+     "t": "おやすみなさい",
+     "v": "v:おやすみなさい"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-purpose"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Primera nevada",
+  "lines": [
+   {
+    "narr": "Ken sacude los copos en el felpudo y hace pasar a un chico de su edad. Es Sōta. Se queda cerca de la puerta, callado, con la capucha puesta: es la primera vez en meses que sale de noche. Ken no le pregunta nada de la escuela; se acerca al mostrador y te habla bajito."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-01"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u92-03"
+   },
+   {
+    "narr": "Ken compra dos cafés con leche, los cobrás, y los dos salen al estacionamiento. Desde el mostrador los ves tirarse nieve, y después oís las risas pegadas al vidrio. Vuelven con las mejillas rojas; Sōta se queda mirando las revistas y Ken vuelve a hablarte bajito."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-06"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-07"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-08"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-09"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u92-21"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u92-22"
+   },
+   {
+    "narr": "Sōta hace una reverencia chiquita. Se va con la capucha baja y un dibujo de Mochi asomando del bolsillo."
+   }
+  ],
+  "recap": "La última vez, Sōta pasó una hora por el festival de la escuela, solo para ver el dibujo del gatito que Ken le había dejado en el buzón. Ken no lo siguió. Después habló de verdad con su mamá, y cuando ella preguntó quién era Sōta, Ken le dijo solo que era su amigo y que estaba pasando un mal momento.",
+  "hook": "Sōta se va con la capucha baja y un dibujo de Mochi en el bolsillo. ¿Va a cumplir lo de abril, ahora que nadie lo empuja?",
+  "questions": [
+   {
+    "q": "¿Qué hicieron Ken y Sōta afuera, en el estacionamiento?",
+    "options": [
+     "Se tiraron nieve",
+     "Hicieron un muñeco de nieve",
+     "Esperaron el tren"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dijo Sōta de la escuela?",
+    "options": [
+     "Que ya no le importa",
+     "Que mañana vuelve",
+     "Que la extraña"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué va a probar Sōta desde abril?",
+    "options": [
+     "Ir a un aula especial dos horas por día",
+     "Ir a otra escuela",
+     "Dejar la escuela"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

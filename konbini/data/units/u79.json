@@ -1,0 +1,2407 @@
+{
+ "id": "u79",
+ "n": 79,
+ "level": "N3",
+ "title": "La postal de Inmigración",
+ "theme": "Resultados: 〜たところ, 〜たとたん, 〜に加えて, 〜こそ",
+ "character": "c:lucia",
+ "intro": "Fines de agosto, las cigarras ya cansadas. Lucía entra con una postal en la mano y la levanta como un boleto ganador; atrás, Mori con dos vasos de té frío del puesto.",
+ "vocab": [
+  {
+   "id": "v:薬局",
+   "jp": "薬局",
+   "kana": "やっきょく",
+   "es": [
+    "farmacia (con recetas y preparados)",
+    "botica"
+   ],
+   "pos": "n",
+   "note": "Lugar que prepara y vende medicamentos; 薬 + 局 con っ."
+  },
+  {
+   "id": "v:局",
+   "jp": "局",
+   "kana": "きょく",
+   "es": [
+    "oficina (organismo grande)",
+    "emisora"
+   ],
+   "pos": "n",
+   "note": "Oficina u organismo; también la emisora de TV o radio y 郵便局."
+  },
+  {
+   "id": "v:税金",
+   "jp": "税金",
+   "kana": "ぜいきん",
+   "es": [
+    "impuesto (lo que se paga al Estado)",
+    "tributo"
+   ],
+   "pos": "n",
+   "note": "El dinero que se paga: 税金を払う."
+  },
+  {
+   "id": "v:消費税",
+   "jp": "消費税",
+   "kana": "しょうひぜい",
+   "es": [
+    "impuesto al consumo (sobre las compras)",
+    "IVA japonés"
+   ],
+   "pos": "n",
+   "note": "Impuesto sobre las compras; aparece en el recibo."
+  },
+  {
+   "id": "v:申告",
+   "jp": "申告",
+   "kana": "しんこく",
+   "es": [
+    "declarar (ante la autoridad)",
+    "declaración oficial"
+   ],
+   "pos": "vs",
+   "note": "Informar a la oficina: 税金を申告する. Más de trámite que 報告."
+  },
+  {
+   "id": "v:確定申告",
+   "jp": "確定申告",
+   "kana": "かくていしんこく",
+   "es": [
+    "declaración anual de impuestos",
+    "declaración jurada de ingresos"
+   ],
+   "pos": "n",
+   "note": "Informar los ingresos del año para fijar el impuesto; se hace en marzo."
+  },
+  {
+   "id": "v:報告",
+   "jp": "報告",
+   "kana": "ほうこく",
+   "es": [
+    "informar (dar el parte)",
+    "rendir cuentas"
+   ],
+   "pos": "vs",
+   "note": "Dar cuenta de algo a un superior: 上司に報告する."
+  },
+  {
+   "id": "v:広告",
+   "jp": "広告",
+   "kana": "こうこく",
+   "es": [
+    "publicidad (anuncio)",
+    "aviso publicitario"
+   ],
+   "pos": "n",
+   "note": "Anuncios de TV, diario o web: 広告を出す."
+  },
+  {
+   "id": "v:加える",
+   "jp": "加える",
+   "kana": "くわえる",
+   "es": [
+    "agregar (sumar a lo que hay)",
+    "añadir"
+   ],
+   "pos": "v1",
+   "note": "Transitivo, par de 加わる: 砂糖を加える. Más formal que たす."
+  },
+  {
+   "id": "v:加入",
+   "jp": "加入",
+   "kana": "かにゅう",
+   "es": [
+    "afiliarse (entrar a un seguro o grupo)",
+    "inscribirse"
+   ],
+   "pos": "vs",
+   "note": "保険に加入する."
+  },
+  {
+   "id": "v:追加",
+   "jp": "追加",
+   "kana": "ついか",
+   "es": [
+    "añadir después (sumar más)",
+    "pedir otro más"
+   ],
+   "pos": "vs",
+   "note": "Agregar algo luego del pedido original: 追加注文. Subraya el «además, después»."
+  },
+  {
+   "id": "v:喜び",
+   "jp": "喜び",
+   "kana": "よろこび",
+   "es": [
+    "alegría (gozo)",
+    "dicha"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 喜ぶ: contento por algo bueno."
+  },
+  {
+   "id": "v:幸い",
+   "jp": "幸い",
+   "kana": "さいわい",
+   "es": [
+    "por suerte (afortunadamente)",
+    "felizmente"
+   ],
+   "pos": "adj-na",
+   "note": "幸いなことに o 幸いにも. Registro formal."
+  },
+  {
+   "id": "v:不幸",
+   "jp": "不幸",
+   "kana": "ふこう",
+   "es": [
+    "desgracia (infortunio)",
+    "desdichado"
+   ],
+   "pos": "adj-na",
+   "note": "不幸な出来事. También «luto» en una familia (不幸があった)."
+  },
+  {
+   "id": "v:幸福",
+   "jp": "幸福",
+   "kana": "こうふく",
+   "es": [
+    "felicidad (estado duradero)",
+    "dicha plena"
+   ],
+   "pos": "adj-na",
+   "note": "Plenitud y bienestar; más solemne que しあわせ (u63)."
+  },
+  {
+   "id": "v:国民",
+   "jp": "国民",
+   "kana": "こくみん",
+   "es": [
+    "ciudadanos (el pueblo de un país)",
+    "nacionales"
+   ],
+   "pos": "n",
+   "note": "Quienes pertenecen a un país: 日本国民. Se usa en leyes y seguros."
+  },
+  {
+   "id": "v:住民",
+   "jp": "住民",
+   "kana": "じゅうみん",
+   "es": [
+    "vecinos (residentes de un lugar)",
+    "habitantes"
+   ],
+   "pos": "n",
+   "note": "Quienes viven en una zona; 住民票 es el registro de residencia."
+  },
+  {
+   "id": "v:市民",
+   "jp": "市民",
+   "kana": "しみん",
+   "es": [
+    "ciudadano (de una ciudad)",
+    "vecino de la ciudad"
+   ],
+   "pos": "n",
+   "note": "Habitantes de una ciudad con matiz cívico: 市民センター."
+  },
+  {
+   "id": "v:国民健康保険",
+   "jp": "国民健康保険",
+   "kana": "こくみんけんこうほけん",
+   "es": [
+    "seguro de salud nacional",
+    "seguro médico público"
+   ],
+   "pos": "n",
+   "note": "El seguro público para quienes no tienen el de una empresa; se abrevia 国保."
+  },
+  {
+   "id": "v:消費",
+   "jp": "消費",
+   "kana": "しょうひ",
+   "es": [
+    "consumo (gasto de bienes)",
+    "gastar"
+   ],
+   "pos": "vs",
+   "note": "Gastar o usar bienes: 消費者, 電力を消費する."
+  },
+  {
+   "id": "v:情報",
+   "jp": "情報",
+   "kana": "じょうほう",
+   "es": [
+    "información (datos)",
+    "datos"
+   ],
+   "pos": "n",
+   "note": "Datos útiles: 個人情報. Es incontable; no es «noticia» (ニュース)."
+  },
+  {
+   "id": "v:予報",
+   "jp": "予報",
+   "kana": "よほう",
+   "es": [
+    "pronóstico (anticipo)",
+    "predecir"
+   ],
+   "pos": "vs",
+   "note": "天気予報: informar de antemano lo que se espera."
+  },
+  {
+   "id": "v:通知",
+   "jp": "通知",
+   "kana": "つうち",
+   "es": [
+    "notificación (aviso oficial)",
+    "aviso"
+   ],
+   "pos": "vs",
+   "note": "Comunicar algo formalmente; también las notificaciones del celular."
+  },
+  {
+   "id": "v:開業",
+   "jp": "開業",
+   "kana": "かいぎょう",
+   "es": [
+    "abrir un negocio (iniciar actividad)",
+    "poner en marcha"
+   ],
+   "pos": "vs",
+   "note": "Comenzar un negocio o consultorio; 開業届 es el aviso de apertura."
+  },
+  {
+   "id": "v:定住者",
+   "jp": "定住者",
+   "kana": "ていじゅうしゃ",
+   "es": [
+    "residente de largo plazo (estatus de visa)",
+    "residente de larga estadía"
+   ],
+   "pos": "n",
+   "note": "Estatus de residencia en Japón; también «quien se radica»."
+  },
+  {
+   "id": "v:こじん",
+   "jp": "こじん",
+   "kana": "こじん",
+   "es": [
+    "particular (persona individual)",
+    "individuo"
+   ],
+   "pos": "n",
+   "note": "Escrito 個人; opuesto de 会社: 個人情報, 個人事業."
+  },
+  {
+   "id": "v:住民税",
+   "jp": "住民税",
+   "kana": "じゅうみんぜい",
+   "es": [
+    "impuesto municipal (de los vecinos)",
+    "impuesto de residencia"
+   ],
+   "pos": "n",
+   "note": "Impuesto local que se paga donde se vive."
+  },
+  {
+   "id": "v:とどけで",
+   "jp": "とどけで",
+   "kana": "とどけで",
+   "es": [
+    "aviso (declaración a la oficina)",
+    "trámite de aviso"
+   ],
+   "pos": "n",
+   "note": "Escrito 届け出; avisar oficialmente. Distinto de 申請 (pedir permiso)."
+  },
+  {
+   "id": "v:手数料",
+   "jp": "手数料",
+   "kana": "てすうりょう",
+   "es": [
+    "comisión (cargo por el trámite)",
+    "tasa de gestión"
+   ],
+   "pos": "n",
+   "note": "Cargo por hacer un trámite o servicio: 手数料がかかる."
+  },
+  {
+   "id": "v:一安心",
+   "jp": "一安心",
+   "kana": "ひとあんしん",
+   "es": [
+    "respirar tranquilo (primer alivio)",
+    "quedarse algo más tranquilo"
+   ],
+   "pos": "vs",
+   "note": "一安心する: alivio parcial, todavía no del todo."
+  },
+  {
+   "id": "v:さっそく",
+   "jp": "さっそく",
+   "kana": "さっそく",
+   "es": [
+    "enseguida (sin demora)",
+    "de inmediato"
+   ],
+   "pos": "adv",
+   "note": "Escrito 早速; hacer algo apenas se puede, con ganas: さっそく試す."
+  },
+  {
+   "id": "v:いよいよ",
+   "jp": "いよいよ",
+   "kana": "いよいよ",
+   "es": [
+    "por fin (ya llegó el momento)",
+    "ahora sí"
+   ],
+   "pos": "adv",
+   "note": "Momento esperado que por fin llega; también «cada vez más» (いよいよひどい)."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:局",
+   "ch": "局",
+   "es": [
+    "oficina",
+    "emisora"
+   ],
+   "on": [
+    "キョク"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "尸",
+     "es": "un techo que cubre desde arriba"
+    },
+    {
+     "p": "句",
+     "es": "una frase escrita"
+    }
+   ],
+   "mn": "Bajo un techo (尸) se atienden frases y papeles (句): una oficina o una emisora. Se lee キョク en 局 y, con っ, en 薬局.",
+   "words": [
+    "v:薬局",
+    "v:局"
+   ]
+  },
+  {
+   "id": "j:税",
+   "ch": "税",
+   "es": [
+    "impuesto"
+   ],
+   "on": [
+    "ゼイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de arroz"
+    },
+    {
+     "p": "兌",
+     "es": "un hermano mayor (兄) con dos cuernitos arriba"
+    }
+   ],
+   "mn": "Una espiga de arroz (禾) y un hermano mayor con cuernitos (兌): el que entrega su arroz a la oficina. Antes el impuesto se pagaba en arroz. Se lee ゼイ en 税金, 消費税 y 住民税.",
+   "words": [
+    "v:税金",
+    "v:消費税",
+    "v:住民税"
+   ],
+   "confuse": [
+    "j:説",
+    "j:私"
+   ]
+  },
+  {
+   "id": "j:告",
+   "ch": "告",
+   "es": [
+    "avisar",
+    "informar"
+   ],
+   "on": [
+    "コク"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "牛",
+     "es": "algo parecido a una vaca"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Arriba algo parecido a una vaca (牛) y abajo una boca (口): la vaca que muge para avisar. Se lee コク en 申告, 報告 y 広告.",
+   "words": [
+    "v:申告",
+    "v:確定申告",
+    "v:報告",
+    "v:広告"
+   ],
+   "confuse": [
+    "j:先"
+   ]
+  },
+  {
+   "id": "j:加",
+   "ch": "加",
+   "es": [
+    "sumar",
+    "agregar"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "くわ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "力",
+     "es": "fuerza"
+    },
+    {
+     "p": "口",
+     "es": "una boca"
+    }
+   ],
+   "mn": "Fuerza (力) y una boca (口): sumás tu fuerza y tu voz a las de los demás, y así se agrega. Se lee カ en 加入 y 追加, y くわ en 加える.",
+   "words": [
+    "v:加える",
+    "v:加入",
+    "v:追加"
+   ]
+  },
+  {
+   "id": "j:喜",
+   "ch": "喜",
+   "es": [
+    "alegría",
+    "alegrarse"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "よろこ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "喜",
+     "es": "arriba un tambor con adornos; abajo una boca (口)"
+    }
+   ],
+   "mn": "Un tambor arriba y una boca (口) abajo: música y canto de fiesta, pura alegría. Se lee よろこ en 喜び.",
+   "words": [
+    "v:喜び"
+   ],
+   "confuse": [
+    "j:楽"
+   ]
+  },
+  {
+   "id": "j:幸",
+   "ch": "幸",
+   "es": [
+    "suerte",
+    "felicidad"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "さいわ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "幸",
+     "es": "una cruz arriba y otra más abajo, apiladas con una raya en el medio"
+    }
+   ],
+   "mn": "Dos cruces apiladas, como dos tréboles de la suerte: tener suerte y ser feliz. Se lee さいわ en 幸い y コウ en 不幸 y 幸福.",
+   "words": [
+    "v:幸い",
+    "v:不幸",
+    "v:幸福"
+   ]
+  },
+  {
+   "id": "j:福",
+   "ch": "福",
+   "es": [
+    "fortuna",
+    "dicha"
+   ],
+   "on": [
+    "フク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "礻",
+     "es": "altar"
+    },
+    {
+     "p": "畐",
+     "es": "una vasija panzuda y llena"
+    }
+   ],
+   "mn": "Un altar (礻) y a su lado una vasija bien llena (畐): la ofrenda abundante trae fortuna. Se lee フク en 幸福.",
+   "words": [
+    "v:幸福"
+   ],
+   "confuse": [
+    "j:社"
+   ]
+  },
+  {
+   "id": "j:民",
+   "ch": "民",
+   "es": [
+    "pueblo",
+    "gente"
+   ],
+   "on": [
+    "ミン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "民",
+     "es": "una figura encogida con un gancho al costado"
+    }
+   ],
+   "mn": "Una figura chiquita y encogida, como la gente común que va a pie: el pueblo. Se lee ミン en 国民, 住民 y 市民.",
+   "words": [
+    "v:国民",
+    "v:住民",
+    "v:市民"
+   ],
+   "confuse": [
+    "j:眠"
+   ]
+  },
+  {
+   "id": "j:消",
+   "ch": "消",
+   "es": [
+    "apagar",
+    "borrar",
+    "gastar"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "小",
+     "es": "algo chiquito"
+    },
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    }
+   ],
+   "mn": "Agua (氵) junto a un trozo de carne (月) que se va achicando (小): se apaga, se borra, se gasta. Se lee ショウ en 消費 y 消費税.",
+   "words": [
+    "v:消費",
+    "v:消費税"
+   ]
+  },
+  {
+   "id": "j:報",
+   "ch": "報",
+   "es": [
+    "noticia",
+    "informar"
+   ],
+   "on": [
+    "ホウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "幸",
+     "es": "la doble cruz de 幸 (suerte)"
+    },
+    {
+     "p": "又",
+     "es": "una mano que sujeta a una persona arrodillada"
+    }
+   ],
+   "mn": "A la izquierda 幸, a la derecha una mano sobre una persona arrodillada: se lleva la novedad en mano y se informa. Se lee ホウ en 報告, 予報 y 情報.",
+   "words": [
+    "v:報告",
+    "v:予報",
+    "v:情報"
+   ],
+   "confuse": [
+    "j:服"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ta-tokoro-result",
+   "title": "〜たところ — (lo hice) y resultó que… (nuevo uso de ところ)",
+   "pattern": "[verbo た] ところ、[resultado]",
+   "explain": "Con 〜たところ contás lo que descubriste después de hacer algo: 行ってみたところ、きょかが出ていました es \"fui y resultó que el permiso había salido\". Casi siempre va con 〜てみた, y lo que sigue es un hecho ya ocurrido, muchas veces una sorpresa; nunca un pedido ni un plan tuyo. El error típico es leerlo como 〜たところです: ahí la frase termina y significa \"acabo de\"; acá hay una coma y la oración sigue.",
+   "contrast": "〜たところです (u61) es \"recién\" y cierra la oración. 〜たら (u43) sirve para cualquier \"cuando\" o \"si\", también en planes (着いたら電話します); 〜たところ solo cuenta un resultado que ya pasó y que descubriste al hacerlo."
+  },
+  {
+   "id": "g:totan",
+   "title": "〜たとたん — en el instante en que…",
+   "pattern": "[verbo た] とたん(に)",
+   "explain": "〜たとたん junta dos hechos pegados, sin tiempo en el medio y casi siempre sin que nadie lo esperara: カードを見たとたん、なきだしました. Lo que sigue va en pasado y es algo que no decidiste: una reacción, un cambio, algo que pasó. El error típico es usarlo con tus propios planes: \"apenas llegue, te llamo\" no se dice con とたん.",
+   "contrast": "〜たら (u43) y 〜てから (u28) valen para planes y órdenes; 〜と (u45) es la consecuencia automática de siempre. 〜たとたん es un solo golpe, ya pasado, con el aire de \"y de repente\"."
+  },
+  {
+   "id": "g:ni-kuwaete",
+   "title": "〜に加えて — además de",
+   "pattern": "[sust] に くわえて",
+   "explain": "〜に加えて suma algo a lo que ya hay: 国民健康保険に加えて、年金にも入ります es \"además del seguro, también la pensión\". Lleva sustantivo delante, y lo que se suma suele llevar も. Es el tono de quien explica trámites o condiciones. El error típico es ponerle un verbo delante tal cual: hay que volverlo sustantivo con こと o の (おくれたことに加えて…).",
+   "contrast": "〜だけでなく (u67) también suma, pero acepta verbos y adjetivos y se oye en cualquier charla. 〜に加えて toma sustantivos (o verbos vueltos sustantivo con こと／の) y suena a papeles y explicaciones; además enumera cosas del mismo tipo (seguro y pensión, impuestos y comisiones)."
+  },
+  {
+   "id": "g:koso",
+   "title": "〜こそ／〜からこそ — justamente…; precisamente porque…",
+   "pattern": "[sust] こそ／[forma simple] から こそ",
+   "explain": "こそ marca lo que va antes como el elegido: este y no otro. こまったときこそ es \"justo cuando uno está en apuros\" y こちらこそ \"el gusto es mío\", que ya conocés. Con からこそ la razón se vuelve la verdadera: しょるいがあるからこそ、のこれます es \"es justamente porque hay papeles que puede quedarse\". El error típico es traducirlo como \"solo\": no deja a los demás afuera, los pone en segundo plano.",
+   "contrast": "〜だけ (u35) limita: \"solo esto\". 〜こそ resalta: \"justamente esto\". 〜から (u25) da una razón neutra; 〜からこそ la presenta como la razón que cuenta, a menudo donde se esperaría lo contrario."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u79-01",
+   "jp": "通知のはがきがとどいたので、さっそく窓口に行ってみたところ、きょかが出ていました。",
+   "es": "Como llegó el aviso por postal, fui enseguida a la ventanilla y resultó que el permiso estaba otorgado.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "通知",
+     "r": "つうち",
+     "v": "v:通知"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "とどいた",
+     "v": "v:とどく"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さっそく",
+     "v": "v:さっそく"
+    },
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "みた"
+    },
+    {
+     "t": "ところ",
+     "g": "g:ta-tokoro-result"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きょか",
+     "v": "v:きょか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-tokoro-result"
+   ],
+   "build": {
+    "chunks": [
+     "通知のはがきがとどいたので",
+     "さっそく",
+     "窓口に",
+     "行ってみたところ",
+     "きょかが",
+     "出ていました"
+    ],
+    "alts": [
+     [
+      "通知のはがきがとどいたので",
+      "窓口に",
+      "さっそく",
+      "行ってみたところ",
+      "きょかが",
+      "出ていました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-02",
+   "jp": "在留カードを見たとたん、なきだしてしまいました。",
+   "es": "En cuanto vi la tarjeta de residencia, me largué a llorar.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "在留",
+     "r": "ざいりゅう",
+     "v": "v:在留"
+    },
+    {
+     "t": "カード",
+     "v": "v:カード"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見た",
+     "r": "みた",
+     "v": "v:見る"
+    },
+    {
+     "t": "とたん",
+     "g": "g:totan"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なきだして",
+     "v": "v:なく"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:totan"
+   ],
+   "build": {
+    "chunks": [
+     "在留カードを",
+     "見たとたん",
+     "なきだして",
+     "しまいました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u79-03",
+   "jp": "在留カードを見たとたん、なきだしたんですか。",
+   "es": "¿Te pusiste a llorar apenas viste la tarjeta de residencia?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "在留",
+     "r": "ざいりゅう",
+     "v": "v:在留"
+    },
+    {
+     "t": "カード",
+     "v": "v:カード"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見た",
+     "r": "みた",
+     "v": "v:見る"
+    },
+    {
+     "t": "とたん",
+     "g": "g:totan"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なきだした",
+     "v": "v:なく"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:totan"
+   ]
+  },
+  {
+   "id": "s:u79-04",
+   "jp": "テレビ局の天気予報は、はれでしたが、雨がふりだしたとたん、おきゃくさんがかえってしまいました。",
+   "es": "El pronóstico del canal de televisión decía sol, pero apenas empezó a llover, los clientes se fueron.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "テレビ",
+     "v": "v:テレビ"
+    },
+    {
+     "t": "局",
+     "r": "きょく",
+     "v": "v:局"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "v": "v:天気"
+    },
+    {
+     "t": "予報",
+     "r": "よほう",
+     "v": "v:予報"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はれ",
+     "v": "v:はれ"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "v": "v:雨"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふりだした",
+     "v": "v:ふる"
+    },
+    {
+     "t": "とたん",
+     "g": "g:totan"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "しまいました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:totan"
+   ],
+   "build": {
+    "chunks": [
+     "テレビ局の天気予報は",
+     "はれでしたが",
+     "雨がふりだしたとたん",
+     "おきゃくさんが",
+     "かえってしまいました"
+    ],
+    "alts": [
+     [
+      "テレビ局の天気予報は",
+      "はれでしたが",
+      "おきゃくさんが",
+      "雨がふりだしたとたん",
+      "かえってしまいました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-05",
+   "jp": "ルシアさんは、はがきを読んだとたん、わたしに報告の電話をくれました。",
+   "es": "En cuanto leyó la postal, Lucía me llamó para informarme.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ルシアさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "読んだ",
+     "r": "よんだ",
+     "v": "v:読む"
+    },
+    {
+     "t": "とたん",
+     "g": "g:totan"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "報告",
+     "r": "ほうこく",
+     "v": "v:報告"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:totan"
+   ]
+  },
+  {
+   "id": "s:u79-06",
+   "jp": "住民税と消費税のことを窓口でそうだんしてみたところ、とてもていねいに説明してもらいました。",
+   "es": "Consulté en la ventanilla por el impuesto municipal y el impuesto al consumo, y resultó que me lo explicaron con mucha amabilidad.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "住民税",
+     "r": "じゅうみんぜい",
+     "v": "v:住民税"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "消費税",
+     "r": "しょうひぜい",
+     "v": "v:消費税"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "そうだんして",
+     "v": "v:そうだん"
+    },
+    {
+     "t": "みた"
+    },
+    {
+     "t": "ところ",
+     "g": "g:ta-tokoro-result"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とても",
+     "v": "v:とても"
+    },
+    {
+     "t": "ていねいに",
+     "v": "v:ていねい"
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-tokoro-result"
+   ]
+  },
+  {
+   "id": "s:u79-07",
+   "jp": "小さな広告を出してみたところ、市民の人がおちゃを飲みに来てくれました。",
+   "es": "Puse un avisito publicitario y resultó que vinieron a tomar té vecinos de la ciudad.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "小さな",
+     "r": "ちいさな",
+     "v": "v:小さい"
+    },
+    {
+     "t": "広告",
+     "r": "こうこく",
+     "v": "v:広告"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出して",
+     "r": "だして",
+     "v": "v:出す"
+    },
+    {
+     "t": "みた"
+    },
+    {
+     "t": "ところ",
+     "g": "g:ta-tokoro-result"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "市民",
+     "r": "しみん",
+     "v": "v:市民"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲み",
+     "r": "のみ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-tokoro-result"
+   ],
+   "build": {
+    "chunks": [
+     "小さな広告を",
+     "出してみたところ",
+     "市民の人が",
+     "おちゃを",
+     "飲みに来てくれました"
+    ],
+    "alts": [
+     [
+      "小さな広告を",
+      "出してみたところ",
+      "おちゃを",
+      "市民の人が",
+      "飲みに来てくれました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-08",
+   "jp": "ためしにさとうを加えてみたところ、ハナさんの味がしなくなりました。",
+   "es": "Probé agregarle azúcar y resultó que ya no tenía el sabor de Hana.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ためしに",
+     "v": "v:ためす"
+    },
+    {
+     "t": "さとう",
+     "v": "v:さとう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "加えて",
+     "r": "くわえて",
+     "v": "v:加える"
+    },
+    {
+     "t": "みた"
+    },
+    {
+     "t": "ところ",
+     "g": "g:ta-tokoro-result"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "味",
+     "r": "あじ",
+     "v": "v:味"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しなくなりました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ta-tokoro-result"
+   ],
+   "build": {
+    "chunks": [
+     "ためしに",
+     "さとうを",
+     "加えてみたところ",
+     "ハナさんの味が",
+     "しなくなりました"
+    ],
+    "alts": [
+     [
+      "さとうを",
+      "ためしに",
+      "加えてみたところ",
+      "ハナさんの味が",
+      "しなくなりました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-09",
+   "jp": "国民健康保険に加えて、年金にも加入しなければなりません。",
+   "es": "Además del seguro de salud nacional, tiene que afiliarse también a la pensión.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "国民健康保険",
+     "r": "こくみんけんこうほけん",
+     "v": "v:国民健康保険"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "加えて",
+     "r": "くわえて",
+     "v": "v:加える",
+     "g": "g:ni-kuwaete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "年金",
+     "r": "ねんきん",
+     "v": "v:年金"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "加入",
+     "r": "かにゅう",
+     "v": "v:加入"
+    },
+    {
+     "t": "しなければなりません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kuwaete"
+   ]
+  },
+  {
+   "id": "s:u79-10",
+   "jp": "こじんで開業するなら、とどけでに加えて、三月の確定申告もしなければなりません。",
+   "es": "Si va a abrir un negocio como particular, además del aviso de apertura tiene que hacer en marzo la declaración anual de impuestos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こじん",
+     "v": "v:こじん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "開業",
+     "r": "かいぎょう",
+     "v": "v:開業"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とどけで",
+     "v": "v:とどけで"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "加えて",
+     "r": "くわえて",
+     "v": "v:加える",
+     "g": "g:ni-kuwaete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "確定申告",
+     "r": "かくていしんこく",
+     "v": "v:確定申告"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "しなければなりません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kuwaete"
+   ]
+  },
+  {
+   "id": "s:u79-11",
+   "jp": "税金に加えて、ぎんこうの手数料のことも考えなければなりません。",
+   "es": "Además de los impuestos, también tengo que pensar en la comisión del banco.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "税金",
+     "r": "ぜいきん",
+     "v": "v:税金"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "加えて",
+     "r": "くわえて",
+     "v": "v:加える",
+     "g": "g:ni-kuwaete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぎんこう",
+     "v": "v:ぎんこう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "手数料",
+     "r": "てすうりょう",
+     "v": "v:手数料"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "考えなければ",
+     "r": "かんがえなければ",
+     "v": "v:考える"
+    },
+    {
+     "t": "なりません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kuwaete"
+   ]
+  },
+  {
+   "id": "s:u79-12",
+   "jp": "びょういんに加えて、薬局でも、保険証をみせます。",
+   "es": "Además de en el hospital, en la farmacia también se muestra la tarjeta del seguro médico.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "加えて",
+     "r": "くわえて",
+     "v": "v:加える",
+     "g": "g:ni-kuwaete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "薬局",
+     "r": "やっきょく",
+     "v": "v:薬局"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "保険証",
+     "r": "ほけんしょう",
+     "v": "v:保険証"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "みせます",
+     "v": "v:みせる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kuwaete"
+   ],
+   "build": {
+    "chunks": [
+     "びょういんに加えて",
+     "薬局でも",
+     "保険証を",
+     "みせます"
+    ],
+    "alts": [
+     [
+      "びょういんに加えて",
+      "保険証を",
+      "薬局でも",
+      "みせます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-13",
+   "jp": "しょるいに、もう少し情報を追加してもいいですか。",
+   "es": "¿Puedo agregar un poco más de información a los papeles?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "情報",
+     "r": "じょうほう",
+     "v": "v:情報"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "追加",
+     "r": "ついか",
+     "v": "v:追加"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u79-14",
+   "jp": "しょるいがあるからこそ、ハナさんのおちゃは、ここにのこれます。",
+   "es": "Justamente porque están los papeles, el té de Hana puede quedarse acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "こそ",
+     "g": "g:koso"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のこれます",
+     "v": "v:のこる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koso"
+   ],
+   "build": {
+    "chunks": [
+     "しょるいがあるからこそ",
+     "ハナさんのおちゃは",
+     "ここに",
+     "のこれます"
+    ],
+    "alts": [
+     [
+      "ハナさんのおちゃは",
+      "しょるいがあるからこそ",
+      "ここに",
+      "のこれます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u79-15",
+   "jp": "ハナさんのおちゃだからこそ、収入もきちんと申告したいんです。",
+   "es": "Precisamente porque es el té de Hana, quiero declarar también mis ingresos como corresponde.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "こそ",
+     "g": "g:koso"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "収入",
+     "r": "しゅうにゅう",
+     "v": "v:収入"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "きちんと",
+     "v": "v:きちんと"
+    },
+    {
+     "t": "申告",
+     "r": "しんこく",
+     "v": "v:申告"
+    },
+    {
+     "t": "したい",
+     "v": "v:する"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koso"
+   ]
+  },
+  {
+   "id": "s:u79-16",
+   "jp": "こまったときこそ、一人で考えないで、聞いてください。",
+   "es": "Justamente cuando esté en apuros, no lo piense sola: pregunte.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こまった",
+     "v": "v:こまる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "こそ",
+     "g": "g:koso"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "考えないで",
+     "r": "かんがえないで",
+     "v": "v:考える"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koso"
+   ],
+   "build": {
+    "chunks": [
+     "こまったときこそ",
+     "一人で",
+     "考えないで",
+     "聞いてください"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u79-17",
+   "jp": "こちらこそ、保証人になってくださって、ありがとうございました。",
+   "es": "Más bien soy yo quien lo agradece: gracias por haber sido mi garante.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "こそ",
+     "g": "g:koso"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "保証人",
+     "r": "ほしょうにん",
+     "v": "v:保証人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "くださって",
+     "v": "v:くださる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ありがとうございました",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koso"
+   ]
+  },
+  {
+   "id": "s:u79-18",
+   "jp": "幸いなことに、きょかが出ていたので、一安心しました。",
+   "es": "Por suerte el permiso ya estaba otorgado, y respiré un poco más tranquila.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "幸い",
+     "r": "さいわい",
+     "v": "v:幸い"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きょか",
+     "v": "v:きょか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一安心",
+     "r": "ひとあんしん",
+     "v": "v:一安心"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u79-19",
+   "jp": "日本国民ではありませんが、定住者として、一年ここにいられて、幸福です。",
+   "es": "No soy ciudadana de Japón, pero como residente de largo plazo puedo quedarme acá un año, y soy feliz.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "国民",
+     "r": "こくみん",
+     "v": "v:国民"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "定住者",
+     "r": "ていじゅうしゃ",
+     "v": "v:定住者"
+    },
+    {
+     "t": "として",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "年",
+     "r": "ねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いられて",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "幸福",
+     "r": "こうふく",
+     "v": "v:幸福"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u79-20",
+   "jp": "不幸なことにならなくて、ほんとうによかったです。",
+   "es": "Qué bueno que no pasó nada desgraciado, de verdad.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "不幸",
+     "r": "ふこう",
+     "v": "v:不幸"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ならなくて",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u79-21",
+   "jp": "ルシアさんの喜びは、わたしの喜びでもあります。",
+   "es": "La alegría de Lucía es también la mía.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ルシアさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "喜び",
+     "r": "よろこび",
+     "v": "v:喜び"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "喜び",
+     "r": "よろこび",
+     "v": "v:喜び"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u79-22",
+   "jp": "いよいよ、ルシアさんもこのまちの住民ですね。",
+   "es": "Ahora sí, Lucía también es vecina de este barrio.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いよいよ",
+     "v": "v:いよいよ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ルシアさん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "まち",
+     "v": "v:まち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "住民",
+     "r": "じゅうみん",
+     "v": "v:住民"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "La postal de Inmigración",
+  "lines": [
+   {
+    "narr": "Fines de agosto, las cigarras ya cansadas. Lucía entra con la postal en alto, como un boleto ganador; detrás, Mori con dos vasos de té frío del puesto. La postal llegó el 15 de agosto y ella ya pasó por la ventanilla."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u79-01"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u79-02"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u79-03"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u79-19"
+   },
+   {
+    "narr": "Mori deja los vasos sobre el mostrador. Le dieron un año como residente de largo plazo; ahora el puesto はな tiene que ser un negocio de verdad, con papeles de verdad."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u79-09"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u79-10"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u79-15"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u79-14"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u79-21"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u79-17"
+   },
+   {
+    "narr": "Lucía levanta el vaso. Afuera, el puesto sin cartel, con su cortina de tela, espera el sábado."
+   }
+  ],
+  "recap": "La última vez, Lucía había pedido el cambio de visa antes del vencimiento y Mori firmó como su garante. Su tarjeta tenía un sello de «en trámite» que le permitía quedarse hasta el 20 de agosto, y Tao, que también renovaba su visa, comparaba con ella cuántos papeles pide cada trámite.",
+  "hook": "Lucía tiene un año y un puesto que ahora paga impuestos. ¿Le alcanza lo que vende los fines de semana para quedarse, o el té va a volver a ser solo un recuerdo?",
+  "questions": [
+   {
+    "q": "¿Qué descubrió Lucía cuando fue a la ventanilla?",
+    "options": [
+     "Que el permiso ya estaba otorgado",
+     "Que faltaba un papel más",
+     "Que tenía que volver en un mes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Además del aviso de apertura, ¿qué tiene que hacer Lucía en marzo si abre el negocio como particular?",
+    "options": [
+     "Cerrar el puesto",
+     "La declaración anual de impuestos",
+     "Pedir otra visa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Según Mori, ¿por qué el té de Hana puede quedarse acá?",
+    "options": [
+     "Porque hay papeles en regla",
+     "Porque Lucía vende mucho",
+     "Porque ya no llueve"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}
