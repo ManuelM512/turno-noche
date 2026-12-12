@@ -325,6 +325,46 @@
    ],
    "pos": "v1",
    "note": "身につける; adquirir un conocimiento o también «ponerse» una prenda."
+  },
+  {
+   "id": "v:明らか",
+   "jp": "明らか",
+   "kana": "あきらか",
+   "es": [
+    "evidente (que no deja dudas)"
+   ],
+   "pos": "adj-na",
+   "note": "明らかに = claramente, sin duda: 明らかに違う. 明確 es preciso; 明らか es obvio."
+  },
+  {
+   "id": "v:〜学",
+   "jp": "〜学",
+   "kana": "がく",
+   "es": [
+    "ciencia de… (disciplina)"
+   ],
+   "pos": "ctr",
+   "note": "Sufijo de disciplinas: 医学 = medicina, 化学 = química."
+  },
+  {
+   "id": "v:青年",
+   "jp": "青年",
+   "kana": "せいねん",
+   "es": [
+    "joven adulto (tiende a varón, estilo escrito)"
+   ],
+   "pos": "n",
+   "note": "若者 es joven en general; 青年 es más literario: 好青年 = buen muchacho."
+  },
+  {
+   "id": "v:真っ赤",
+   "jp": "真っ赤",
+   "kana": "まっか",
+   "es": [
+    "rojísimo (rojo intenso)"
+   ],
+   "pos": "adj-na",
+   "note": "Con っ: 真っ赤な顔 = cara colorada. 真っ赤な嘘 = mentira descarada."
   }
  ],
  "kanji": [

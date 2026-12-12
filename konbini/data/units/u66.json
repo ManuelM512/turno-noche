@@ -336,6 +336,47 @@
    ],
    "pos": "adv",
    "note": "Disfrutar sin presión: のんびりする. Tono positivo."
+  },
+  {
+   "id": "v:売れる",
+   "jp": "売れる",
+   "kana": "うれる",
+   "es": [
+    "venderse (tener salida)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; el transitivo es 売る (vender): この本はよく売れる = este libro se vende mucho."
+  },
+  {
+   "id": "v:期待",
+   "jp": "期待",
+   "kana": "きたい",
+   "es": [
+    "esperar algo bueno (tener expectativas)",
+    "expectativa"
+   ],
+   "pos": "vs",
+   "note": "No es esperar en una fila (待つ): es confiar en que algo saldrá bien. 期待する, 期待している."
+  },
+  {
+   "id": "v:少年",
+   "jp": "少年",
+   "kana": "しょうねん",
+   "es": [
+    "muchacho (de niño a adolescente)"
+   ],
+   "pos": "n",
+   "note": "Par de 少女. En la charla se dice 男の子; 少年 suena a noticia o literatura (少年野球)."
+  },
+  {
+   "id": "v:一人一人",
+   "jp": "一人一人",
+   "kana": "ひとりひとり",
+   "es": [
+    "cada uno (de a uno, por separado)"
+   ],
+   "pos": "n",
+   "note": "Lectura irregular: 一人 = ひとり, repetido. Se usa como adverbio: 一人一人に話す = hablar con cada uno."
   }
  ],
  "kanji": [

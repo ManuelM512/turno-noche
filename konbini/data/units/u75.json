@@ -356,6 +356,47 @@
    ],
    "pos": "n",
    "note": "Día señalado para pagar o entregar: 期日までに. 期限 (u66) es el plazo; 期日 es la fecha puntual."
+  },
+  {
+   "id": "v:一種",
+   "jp": "一種",
+   "kana": "いっしゅ",
+   "es": [
+    "una especie de… (cierto tipo)"
+   ],
+   "pos": "n",
+   "note": "Casi siempre 一種の + sustantivo: 一種の病気 = una especie de enfermedad. Con っ: いっしゅ."
+  },
+  {
+   "id": "v:学習",
+   "jp": "学習",
+   "kana": "がくしゅう",
+   "es": [
+    "aprendizaje (estudio y práctica)"
+   ],
+   "pos": "vs",
+   "note": "Más técnico que 勉強: 学習する, 学習塾 = academia de apoyo."
+  },
+  {
+   "id": "v:大会",
+   "jp": "大会",
+   "kana": "たいかい",
+   "es": [
+    "torneo (competencia grande, certamen)",
+    "congreso"
+   ],
+   "pos": "n",
+   "note": "スポーツ大会, 全国大会. También una reunión grande de una organización."
+  },
+  {
+   "id": "v:万一",
+   "jp": "万一",
+   "kana": "まんいち",
+   "es": [
+    "si llegara a pasar (caso improbable)"
+   ],
+   "pos": "adv",
+   "note": "Se lee まんいち, no ばんいち. 万一のために = por si acaso; 万一〜たら = si por casualidad…"
   }
  ],
  "kanji": [

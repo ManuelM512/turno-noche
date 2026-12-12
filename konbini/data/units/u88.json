@@ -326,6 +326,36 @@
    ],
    "pos": "n",
    "note": "Servicio diurno para personas mayores, con comida, baño y actividades. En japonés el nombre es el inglés."
+  },
+  {
+   "id": "v:一家",
+   "jp": "一家",
+   "kana": "いっか",
+   "es": [
+    "familia entera (todos los de una casa)"
+   ],
+   "pos": "n",
+   "note": "一家全員 = toda la familia; 田中一家 = la familia Tanaka. Con っ: いっか."
+  },
+  {
+   "id": "v:こっきょう",
+   "jp": "こっきょう",
+   "kana": "こっきょう",
+   "es": [
+    "frontera (entre países)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 国境. 国境を越える = cruzar la frontera."
+  },
+  {
+   "id": "v:同一",
+   "jp": "同一",
+   "kana": "どういつ",
+   "es": [
+    "idéntico (exactamente el mismo)"
+   ],
+   "pos": "adj-na",
+   "note": "Formal: 同一人物 = la misma persona. En lo cotidiano se dice 同じ."
   }
  ],
  "kanji": [

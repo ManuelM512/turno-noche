@@ -331,6 +331,37 @@
    ],
    "pos": "n",
    "note": "Sitio donde uno se siente aceptado; también 'paradero' (居場所がわからない)."
+  },
+  {
+   "id": "v:いっぱん",
+   "jp": "いっぱん",
+   "kana": "いっぱん",
+   "es": [
+    "general (lo común, lo corriente)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 一般. 一般の人 = la gente común; 一般的に = en general. Más amplio que 普通; opuesto a 特別."
+  },
+  {
+   "id": "v:しゅうかく",
+   "jp": "しゅうかく",
+   "kana": "しゅうかく",
+   "es": [
+    "cosecha (recoger los frutos)",
+    "logro"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 収穫. 秋の収穫. En sentido figurado: 大きな収穫だった = fue un gran logro."
+  },
+  {
+   "id": "v:はくぶつかん",
+   "jp": "はくぶつかん",
+   "kana": "はくぶつかん",
+   "es": [
+    "museo (de ciencia, historia o naturaleza)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 博物館. Un museo de arte es 美術館."
   }
  ],
  "kanji": [

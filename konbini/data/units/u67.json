@@ -337,6 +337,47 @@
    ],
    "pos": "n",
    "note": "後輩; en kana por 輩. Par: 先輩."
+  },
+  {
+   "id": "v:お昼",
+   "jp": "お昼",
+   "kana": "おひる",
+   "es": [
+    "mediodía (hora del almuerzo)",
+    "almuerzo"
+   ],
+   "pos": "n",
+   "note": "Más amable que 昼. También es la comida: お昼を食べる."
+  },
+  {
+   "id": "v:食品",
+   "jp": "食品",
+   "kana": "しょくひん",
+   "es": [
+    "producto alimenticio (alimento que se vende)"
+   ],
+   "pos": "n",
+   "note": "食べ物 es lo que se come en general; 食品 es lo que se elabora o se vende: 食品売り場 = sección de alimentos."
+  },
+  {
+   "id": "v:大部分",
+   "jp": "大部分",
+   "kana": "だいぶぶん",
+   "es": [
+    "la mayor parte (casi todo)"
+   ],
+   "pos": "n",
+   "note": "大部分の人, 大部分は〜. Más fuerte que 大半 (que es la mayoría, más de la mitad)."
+  },
+  {
+   "id": "v:〜品",
+   "jp": "〜品",
+   "kana": "ひん",
+   "es": [
+    "artículos de… (productos de un tipo)"
+   ],
+   "pos": "ctr",
+   "note": "Sufijo que se pega a una palabra: 食料品, 日用品, 輸入品. Solo, 品 se lee しな (u93)."
   }
  ],
  "kanji": [

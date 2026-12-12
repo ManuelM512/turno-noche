@@ -336,6 +336,48 @@
    ],
    "pos": "adv",
    "note": "取りあえず. Hacer lo mínimo urgente y dejar lo demás para después."
+  },
+  {
+   "id": "v:会計",
+   "jp": "会計",
+   "kana": "かいけい",
+   "es": [
+    "la cuenta (lo que se paga al irse de un local)",
+    "contabilidad"
+   ],
+   "pos": "n",
+   "note": "En restaurantes: お会計お願いします = ¿me trae la cuenta? / quiero pagar."
+  },
+  {
+   "id": "v:資本",
+   "jp": "資本",
+   "kana": "しほん",
+   "es": [
+    "capital (dinero para invertir)"
+   ],
+   "pos": "n",
+   "note": "El dinero con que se monta un negocio; 資本金 = capital de una empresa."
+  },
+  {
+   "id": "v:書物",
+   "jp": "書物",
+   "kana": "しょもつ",
+   "es": [
+    "obra escrita (libros, en estilo formal)"
+   ],
+   "pos": "n",
+   "note": "本 es lo cotidiano; 書物 suena culto o antiguo."
+  },
+  {
+   "id": "v:分",
+   "jp": "分",
+   "kana": "ぶん",
+   "es": [
+    "porción (la parte que le toca a alguien)",
+    "cantidad, ración"
+   ],
+   "pos": "n",
+   "note": "No es el minuto (ふん). 私の分 = lo que me toca; 二人分 = para dos personas; 来月の分 = lo del mes que viene."
   }
  ],
  "kanji": [

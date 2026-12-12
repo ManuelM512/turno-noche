@@ -324,6 +324,36 @@
     "horario de trenes (tabla de horarios)"
    ],
    "pos": "n"
+  },
+  {
+   "id": "v:外交",
+   "jp": "外交",
+   "kana": "がいこう",
+   "es": [
+    "diplomacia (relaciones exteriores)"
+   ],
+   "pos": "n",
+   "note": "外交官 = diplomático; 外交政策 = política exterior."
+  },
+  {
+   "id": "v:作品",
+   "jp": "作品",
+   "kana": "さくひん",
+   "es": [
+    "obra (de un artista o escritor)"
+   ],
+   "pos": "n",
+   "note": "Una pintura, una novela, una película: すばらしい作品."
+  },
+  {
+   "id": "v:読書",
+   "jp": "読書",
+   "kana": "どくしょ",
+   "es": [
+    "lectura (de libros, como afición)"
+   ],
+   "pos": "vs",
+   "note": "趣味は読書です. 読む es leer en general; 読書 es el hábito de leer libros."
   }
  ],
  "kanji": [

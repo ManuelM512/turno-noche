@@ -369,6 +369,49 @@
    ],
    "pos": "n",
    "note": "Soledad con matiz triste: ひとりぼっちになる. Más afectivo que 一人."
+  },
+  {
+   "id": "v:きおく",
+   "jp": "きおく",
+   "kana": "きおく",
+   "es": [
+    "memoria (lo que se retiene)",
+    "recuerdo"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 記憶. 記憶がある = me acuerdo; 記憶する = memorizar."
+  },
+  {
+   "id": "v:大半",
+   "jp": "大半",
+   "kana": "たいはん",
+   "es": [
+    "la mayoría (más de la mitad)"
+   ],
+   "pos": "n",
+   "note": "Más suave que 大部分: 大半の人, 大半は〜. También se usa como adverbio."
+  },
+  {
+   "id": "v:取れる",
+   "jp": "取れる",
+   "kana": "とれる",
+   "es": [
+    "desprenderse (soltarse, salirse)",
+    "poder conseguirse (休みが取れる)",
+    "quitarse (mancha, dolor)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; el transitivo es 取る (sacar, tomar). ボタンが取れた = se cayó el botón; 休みが取れた = pude tomarme días libres."
+  },
+  {
+   "id": "v:みりょく",
+   "jp": "みりょく",
+   "kana": "みりょく",
+   "es": [
+    "encanto (atractivo que atrae)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 魅力. 魅力的な = atractivo; 魅力がある = tiene encanto."
   }
  ],
  "kanji": [

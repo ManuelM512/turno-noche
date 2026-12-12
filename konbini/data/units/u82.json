@@ -341,6 +341,46 @@
    ],
    "pos": "vs",
    "note": "Más serio que 会話."
+  },
+  {
+   "id": "v:議会",
+   "jp": "議会",
+   "kana": "ぎかい",
+   "es": [
+    "asamblea (cuerpo que debate y vota)"
+   ],
+   "pos": "n",
+   "note": "市議会 = concejo municipal; 国会 es el Congreso nacional."
+  },
+  {
+   "id": "v:強力",
+   "jp": "強力",
+   "kana": "きょうりょく",
+   "es": [
+    "potente (de gran fuerza)"
+   ],
+   "pos": "adj-na",
+   "note": "強力な薬 = remedio potente. Suena igual que 協力 (colaborar)."
+  },
+  {
+   "id": "v:通学",
+   "jp": "通学",
+   "kana": "つうがく",
+   "es": [
+    "ir a clase (el trayecto diario a la escuela)"
+   ],
+   "pos": "vs",
+   "note": "通学路 = camino a la escuela; 電車で通学する. Equivale a 通勤 pero para estudiar."
+  },
+  {
+   "id": "v:ゆしゅつ",
+   "jp": "ゆしゅつ",
+   "kana": "ゆしゅつ",
+   "es": [
+    "exportar"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 輸出. Opuesto: 輸入."
   }
  ],
  "kanji": [

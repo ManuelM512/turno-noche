@@ -357,6 +357,48 @@
    ],
    "pos": "vs",
    "note": "Escrito 子ども扱い; 子どもあつかいする/される. Reproche de quien siente que no lo toman en serio."
+  },
+  {
+   "id": "v:学問",
+   "jp": "学問",
+   "kana": "がくもん",
+   "es": [
+    "saber académico (ciencia, erudición)"
+   ],
+   "pos": "n",
+   "note": "Más amplio y serio que 勉強: 学問の自由 = libertad académica."
+  },
+  {
+   "id": "v:記者",
+   "jp": "記者",
+   "kana": "きしゃ",
+   "es": [
+    "periodista (reportero)"
+   ],
+   "pos": "n",
+   "note": "新聞記者; 記者会見 = conferencia de prensa."
+  },
+  {
+   "id": "v:たいした",
+   "jp": "たいした",
+   "kana": "たいした",
+   "es": [
+    "notable (de peso)",
+    "gran (de admiración)"
+   ],
+   "pos": "pn",
+   "note": "También se escribe 大した. Solo va ante sustantivo y casi siempre con negativo: 大したことない = no es nada del otro mundo."
+  },
+  {
+   "id": "v:味方",
+   "jp": "味方",
+   "kana": "みかた",
+   "es": [
+    "aliado (el que está de nuestro lado)",
+    "apoyar (ponerse del lado de alguien)"
+   ],
+   "pos": "vs",
+   "note": "味方になる = ponerse de su lado. Opuesto: 敵. Lectura irregular: 味 se lee み acá."
   }
  ],
  "kanji": [

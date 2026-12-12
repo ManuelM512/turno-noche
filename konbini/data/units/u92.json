@@ -323,6 +323,38 @@
    ],
    "pos": "vs",
    "note": "Quedar para verse en un lugar y hora; no es una cita romántica (デート)."
+  },
+  {
+   "id": "v:一体",
+   "jp": "一体",
+   "kana": "いったい",
+   "es": [
+    "pero qué… (refuerza una pregunta de asombro)"
+   ],
+   "pos": "adv",
+   "note": "一体何ですか = ¿pero qué es esto?; 一体どうして = pero ¿por qué? También significa una unidad: 一体になる."
+  },
+  {
+   "id": "v:しげき",
+   "jp": "しげき",
+   "kana": "しげき",
+   "es": [
+    "estímulo (lo que despierta una reacción)",
+    "estimular"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 刺激. 刺激的な = excitante; 刺激が強い = muy fuerte (comida picante, olor)."
+  },
+  {
+   "id": "v:土地",
+   "jp": "土地",
+   "kana": "とち",
+   "es": [
+    "terreno (parcela de tierra)",
+    "zona (el lugar donde uno vive)"
+   ],
+   "pos": "n",
+   "note": "土地を買う = comprar un terreno; この土地の人 = gente de acá."
   }
  ],
  "kanji": [

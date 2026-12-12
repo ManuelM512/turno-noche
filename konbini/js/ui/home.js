@@ -4,6 +4,7 @@
 import { dueCount, nextEpisode, unitStatus } from '../core/engine.js';
 import { streakView, rankFor } from '../core/progress.js';
 import { dayKey } from '../core/dates.js';
+import { pendingReading } from '../core/reading.js';
 import { h, avatar, charName, sayLine, fmt } from './dom.js';
 import { facadeFor } from './art.js';
 import { descansoEntry } from '../descanso/entry.js';
@@ -115,6 +116,16 @@ export const homeScreen = {
 
     // 店長 + the break-room row
     main.append(sayLine('c:tencho', h('p.say-text', greeting(app, sv, turn)), { size: 'sm', cls: 'home-say' }), descansoEntry(app));
+
+    // a finished night's long reading still unread: one compact card next to the break room
+    const pr = pendingReading(st, c);
+    if (pr) {
+      const title = pr.title.jp || pr.title.es;
+      main.append(h('a.dg-entry.rd-pending', { href: `#/lectura?noche=${pr.n}`, dataset: { act: 'reading' }, 'aria-label': `Lectura pendiente, noche ${pr.n}: ${pr.title.es || title}` },
+        h('span.dg-entry__icon', { 'aria-hidden': 'true' }, '📰'),
+        h('span.dg-entry__main', h('span.dg-entry__title', `Lectura pendiente · noche ${pr.n}`),
+          title ? h('span.dg-entry__sub', { lang: pr.title.jp ? 'ja' : null }, `«${title}»`) : null)));
+    }
 
     // rank (secondary) + the other doors of the local
     const rk = rankFor(st, c);

@@ -336,6 +336,46 @@
    ],
    "pos": "vs",
    "note": "Decir algo con seguridad total; con ない, 断言はできない = «no puedo asegurarlo»."
+  },
+  {
+   "id": "v:外出",
+   "jp": "外出",
+   "kana": "がいしゅつ",
+   "es": [
+    "salida (de casa, en tono formal)"
+   ],
+   "pos": "vs",
+   "note": "Más formal que 出かける: 外出禁止, 外出中 = no está, salió."
+  },
+  {
+   "id": "v:すこしも",
+   "jp": "すこしも",
+   "kana": "すこしも",
+   "es": [
+    "(no) ni un poco"
+   ],
+   "pos": "adv",
+   "note": "Se escribe también 少しも. Siempre con negativo: 少しも分からない = no entiendo nada. Parecido a ちっとも, algo más neutro."
+  },
+  {
+   "id": "v:分野",
+   "jp": "分野",
+   "kana": "ぶんや",
+   "es": [
+    "campo (área de estudio o de trabajo)"
+   ],
+   "pos": "n",
+   "note": "医学の分野 = el campo de la medicina."
+  },
+  {
+   "id": "v:明確",
+   "jp": "明確",
+   "kana": "めいかく",
+   "es": [
+    "preciso (bien definido, sin ambigüedad)"
+   ],
+   "pos": "adj-na",
+   "note": "明確な答え = una respuesta clara y precisa. はっきり es más hablado."
   }
  ],
  "kanji": [

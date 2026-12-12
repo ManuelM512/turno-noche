@@ -191,6 +191,15 @@ function furiganaFor(ctx, vocabId, { silent = false } = {}) {
   return false;
 }
 
+/**
+ * Furigana rule of §7 outside a turn (episode re-reads, long readings): same decision as inside the
+ * turn, silent (no `furigana-off` event, nothing written). Pure.
+ */
+export function furiganaShown(state, vocabId) {
+  const s = state || {};
+  return furiganaFor({ settings: s.settings || {}, s: { cards: s.cards || {} } }, vocabId, { silent: true });
+}
+
 /** Token view for the UI. opts.blank: token index replaced by a gap. */
 function sentenceView(ctx, s, opts = {}) {
   const tokens = s.tokens.map((tk, i) => {

@@ -1,0 +1,1529 @@
+[
+ {
+  "unit": "u11",
+  "level": "N5",
+  "kind": "presentación",
+  "writer": "Mori (cartel con las presentaciones del personal, junto a la caja)",
+  "register": "desu-masu",
+  "topic": "Cartel escrito a mano por Mori que presenta a la gente del local a los clientes: él (店長) y vos (el nombre bordado en el delantal, みせの ひと, がくせいじゃありません…). Frases de una línea con は／です／か／じゃありません. Solo hiragana y kanji enseñados: no hay katakana todavía (escribir この みせ, no ヨルマート).",
+  "length": 120,
+  "questions": [
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No decir de quién es el local ni nada de la casa de té; no marcar el género del jugador."
+ },
+ {
+  "unit": "u13",
+  "level": "N5",
+  "kind": "aviso",
+  "writer": "vos (cartel de objetos perdidos en la caja)",
+  "register": "desu-masu",
+  "topic": "Cartel de objetos perdidos con números en kanji (一〜十): これは かさです。この かぎも おとしものです。だれの ですか… y una línea para preguntar en la caja. Katakana solo ア〜ソ, ン, ー.",
+  "length": 130,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "Ninguna pertenencia de Ken ni sus monedas; no nombrar a los dueños."
+ },
+ {
+  "unit": "u15",
+  "level": "N5",
+  "kind": "lista",
+  "writer": "Satō-san (lista de compras con una nota, olvidada en el mostrador)",
+  "register": "desu-masu",
+  "topic": "Lista de compras de Satō-san con cantidades y precios (おにぎり ひとつ、百二十円…、きって を ください) y una nota al pie para el cajero en です. Info práctica para preguntas de cuentas. Katakana solo hasta la fila タ〜ド.",
+  "length": 140,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)"
+  ],
+  "words": [],
+  "avoid": "No decir a quién escribe ni a qué país; ninguna mención de Haruto ni de México."
+ },
+ {
+  "unit": "u17",
+  "level": "N5",
+  "kind": "horario",
+  "writer": "la estación (cartel de los últimos trenes)",
+  "register": "desu-masu",
+  "topic": "Cartel de la estación con los últimos trenes de la noche por destino y día (平日／どようび), con frases en ます: さいごの でんしゃは 十二時十五分です。 La pregunta de aplicación pide elegir el tren para un caso. Katakana solo hasta ハ〜ポ (nada con ラ行／ヤ行).",
+  "length": 150,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle"
+  ],
+  "words": [],
+  "avoid": "Ningún destino Osaka ni mención de Mika o Tanaka."
+ },
+ {
+  "unit": "u19",
+  "level": "N5",
+  "kind": "diario",
+  "writer": "Yuki",
+  "register": "desu-masu",
+  "topic": "Una semana del diario de Yuki en ます／ました: facultad de lunes a viernes, biblioteca, trabajo en un きっさてん los sábados de 〜から〜まで, con quién estudió (と), dónde (で), y que el viernes que viene tiene しけん. Katakana hasta ヤ〜ヲ: カフェ no se puede escribir (フェ es de u20).",
+  "length": 170,
+  "questions": [
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No decir que el examen es para irse a Buenos Aires ni que practicará con vos; nada del resultado."
+ },
+ {
+  "unit": "u21",
+  "level": "N5",
+  "kind": "cuaderno del turno",
+  "writer": "vos (una página del cuaderno del turno)",
+  "register": "desu-masu",
+  "topic": "Tu anotación de la noche: qué compran los clientes y con qué frecuencia (いつも・よく・ときどき・あまり〜ません), qué se calienta y qué no, y que Mori hace té en la trastienda. Tono de aprendiz que anota para no olvidarse.",
+  "length": 180,
+  "questions": [
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No copiar la receta de la primera página ni decir quién la escribió (se lee en u24)."
+ },
+ {
+  "unit": "u22",
+  "level": "N5",
+  "kind": "aviso",
+  "writer": "la cadena ヨルマート (cartel de góndolas reorganizadas)",
+  "register": "desu-masu",
+  "topic": "Aviso para clientes: cambió el lugar de los productos. Dónde hay qué (の上・の下・の となり・の 前), con una frase para preguntar en la caja. Pregunta de aplicación: dónde busca alguien la comida para mascotas.",
+  "length": 190,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle"
+  ],
+  "words": [],
+  "avoid": "Nada de precios de la comida de gato ni de Ken."
+ },
+ {
+  "unit": "u23",
+  "level": "N5",
+  "kind": "catálogo",
+  "writer": "una tienda de regalos del barrio (folleto de cajas de regalo)",
+  "register": "desu-masu",
+  "topic": "Folleto con tres o cuatro cajas de regalo: grande/chica, cara/barata, linda/sencilla, con adjetivos い y な en presente y negativo, y una recomendación con が y よ. Pregunta: cuál conviene a alguien que quiere una caja chica y barata.",
+  "length": 190,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No mencionar hebillas, cumpleaños de una hija ni a Tanaka."
+ },
+ {
+  "unit": "u24",
+  "level": "N5",
+  "kind": "instrucciones",
+  "writer": "Mori (hoja de instrucciones para pedidos grandes, pegada bajo el mostrador)",
+  "register": "desu-masu",
+  "topic": "Mori deja por escrito, en forma て, los pasos cuando llega un pedido grande: まって ください、見せて ください、ここに 書いて ください… y una invitación con 〜ませんか al final (tomar algo después del turno).",
+  "length": 200,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "No hablar de la primera página del cuaderno, de Hana ni de la receta."
+ },
+ {
+  "unit": "u25",
+  "level": "N5",
+  "kind": "cuaderno del turno",
+  "writer": "vos (anotación de la noche del tifón)",
+  "register": "desu-masu",
+  "topic": "Lo que fue la noche del tifón en el local: el viento, la lluvia, lo que se vendió (velas, pilas), que el correo no pasó, con pasado de adjetivos, でしょう para mañana y から para las razones.",
+  "length": 200,
+  "questions": [
+   "razón (なぜ／どうして)",
+   "detalle"
+  ],
+  "words": [],
+  "avoid": "No decir qué carta espera Satō-san ni de quién; ella puede aparecer solo como clienta que compró velas."
+ },
+ {
+  "unit": "u26",
+  "level": "N5",
+  "kind": "reglamento",
+  "writer": "la facultad de Yuki (reglas del examen oral)",
+  "register": "desu-masu",
+  "topic": "Reglas del examen oral de idiomas: qué se puede (〜てもいいです) y qué no (〜てはいけません): diccionario, celular, llegar tarde, hablar en japonés. Texto impersonal de información.",
+  "length": 210,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle"
+  ],
+  "words": [],
+  "avoid": "No nombrar a Yuki ni el intercambio; ningún resultado."
+ },
+ {
+  "unit": "u27",
+  "level": "N5",
+  "kind": "ensayo",
+  "writer": "una lectora de una revista para mayores (página de lectores)",
+  "register": "desu-masu",
+  "topic": "Una abuela de otra ciudad cuenta la foto de su familia: quién vive dónde, quién trabaja en qué (〜ています), cómo es cada uno (〜くて／〜で). Termina con lo que siente al mirar la foto. Eco del tema de la noche, sin ser Satō-san.",
+  "length": 210,
+  "questions": [
+   "detalle",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "Que no sea Satō-san ni se parezca demasiado (ningún nieto cocinero en el extranjero)."
+ },
+ {
+  "unit": "u28",
+  "level": "N5",
+  "kind": "mail",
+  "writer": "el jefe de Tanaka (mail a su sección)",
+  "register": "desu-masu",
+  "topic": "Mail de trabajo del jefe: la semana que viene hay reunión, primero leer los documentos y después (〜てから) mandar la opinión; qué ya se hizo (もう) y qué todavía no (まだ〜ていません). Info: días y horas.",
+  "length": 220,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle"
+  ],
+  "words": [],
+  "avoid": "No mencionar el cumpleaños de Mika ni el pedido de día libre de Tanaka."
+ },
+ {
+  "unit": "u29",
+  "level": "N5",
+  "kind": "mensaje",
+  "writer": "Yuki (mensaje al celular, la madrugada en que te pidió el número)",
+  "register": "desu-masu",
+  "topic": "Primer mensaje de Yuki: te agradece, cuenta cómo volvió (で: taxi, a pie), cuánto tardó (ぐらい), a qué hora llegó (ごろ), y que el jueves va a ir al local a estudiar (〜に行きます).",
+  "length": 220,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)"
+  ],
+  "words": [],
+  "avoid": "Nada del resultado del examen; ninguna confesión: es un mensaje práctico y tímido."
+ },
+ {
+  "unit": "u30",
+  "level": "N5",
+  "kind": "diario",
+  "writer": "Ken (diario de la escuela, en casual)",
+  "register": "plain (casual, だ)",
+  "topic": "Diario de Ken en forma de diccionario: lo que sabe hacer (泳ぐ ことが できる, 走る…), lo que no, el gato blanco que duerme en la caja que él le armó, y un けど al final.",
+  "length": 230,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No decir que quiere tener el gato ni lo que diga su mamá (la respuesta llega en u34)."
+ },
+ {
+  "unit": "u31",
+  "level": "N5",
+  "kind": "prospecto",
+  "writer": "la farmacia (instrucciones del remedio para el resfrío)",
+  "register": "desu-masu",
+  "topic": "Prospecto de un remedio: cuántas veces tomarlo, qué no hacer (〜ないでください: alcohol, manejar), qué hay que hacer (〜なければなりません: ir al hospital si la fiebre sigue). Texto de información.",
+  "length": 240,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "Sin personajes."
+ },
+ {
+  "unit": "u32",
+  "level": "N5",
+  "kind": "blog",
+  "writer": "Yuki (entrada de su blog)",
+  "register": "desu-masu (con alguna frase casual al principio)",
+  "topic": "Yuki cuenta el día del resultado: abrió el sobre, aprobó, en abril se va seis meses a Buenos Aires; nunca fue al extranjero (〜たことがない); enumera lo que quiere hacer allá (〜たり〜たり).",
+  "length": 240,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "Nada de la vida en Buenos Aires ni de la persona que conocerá."
+ },
+ {
+  "unit": "u33",
+  "level": "N5",
+  "kind": "artículo",
+  "writer": "una revista para extranjeros (sección de preguntas)",
+  "register": "desu-masu",
+  "topic": "Una lectora pregunta por qué no encuentra una dirección y la revista explica con 〜んです cómo son las direcciones japonesas (barrios y números, no calles), y qué hacer si no encontrás nada (なにも〜ない): preguntar en el puesto de policía.",
+  "length": 250,
+  "questions": [
+   "razón (なぜ／どうして)",
+   "detalle",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "Nada de la foto de Lucía, la casa de té ni ヨルマート."
+ },
+ {
+  "unit": "u34",
+  "level": "N5",
+  "kind": "folleto",
+  "writer": "la veterinaria del barrio",
+  "register": "desu-masu",
+  "topic": "Folleto 「ねこを かいたい 人へ」: qué hay que tener (comida, plato, cama), qué quiere el gato (〜たい／ほしい con sujeto humano), y lo que dice el veterinario (〜と 言っています).",
+  "length": 250,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "Nada de Ken ni de su mamá."
+ },
+ {
+  "unit": "u35",
+  "level": "N5",
+  "kind": "cuaderno del turno",
+  "writer": "vos (anotación de la noche)",
+  "register": "desu-masu",
+  "topic": "Esa noche volvió la turista argentina con la foto; tu anotación compara el barrio de la foto y el de hoy (より／のほうが／いちばん): el río, el árbol más grande del barrio; solo una cosa es distinta (だけ).",
+  "length": 260,
+  "questions": [
+   "detalle",
+   "cuál coincide con el texto",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "No decir que la casa de té estaba donde está ヨルマート (u37) ni nada de Mori."
+ },
+ {
+  "unit": "u36",
+  "level": "N5",
+  "kind": "diario",
+  "writer": "Satō-san",
+  "register": "plain",
+  "topic": "El diario de Satō-san el día que llegó la carta de Haruto: qué le dio el local (くれました), qué recibió (もらいました: la foto de la boda y la flor seca), qué le regaló ella a vos.",
+  "length": 260,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "Solo lo que se lee en voz alta en u36: nada de bebé ni de invitación a México (u44)."
+ },
+ {
+  "unit": "u37",
+  "level": "N5",
+  "kind": "boletín",
+  "writer": "el distrito (página de historia local)",
+  "register": "desu-masu",
+  "topic": "Página de historia del barrio a partir de un plano antiguo: al norte del río había casas de té y negocios, al sur campos; hoy hay otras cosas (と思います, ので). Puntos cardinales como información.",
+  "length": 270,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No nombrar a Hana ni decir que Mori trabajó ahí; la casa de té no se identifica con ヨルマート."
+ },
+ {
+  "unit": "u38",
+  "level": "N5",
+  "kind": "lista",
+  "writer": "Tanaka-san (memo de planes en el dorso de un ticket)",
+  "register": "desu-masu",
+  "topic": "Lo que Tanaka piensa hacer antes y después de viajar (〜前に／〜後で／〜つもりです): cortarse el pelo, comprar estampillas, el primer tren de la mañana, el regalo que compró (oración de relativo).",
+  "length": 270,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "No contar el texto de la tarjeta ni qué pasa en Osaka."
+ },
+ {
+  "unit": "u39",
+  "level": "N5",
+  "kind": "aviso",
+  "writer": "Mori (aviso para los clientes, pegado en el vidrio de la entrada)",
+  "register": "desu-masu",
+  "topic": "Aviso con los cambios de primavera: Mori pasa al turno de día, la noche queda a cargo de otra persona del local, los horarios siguen iguales; よく／きれいに como adverbios, 〜になります, y un agradecimiento.",
+  "length": 280,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No contar que Mori fue aprendiz de Hana ni lo del cuaderno; no nombrar a Tao ni a la persona nueva."
+ },
+ {
+  "unit": "u40",
+  "level": "N4",
+  "kind": "manual",
+  "writer": "la cadena ヨルマート («ヨルマート スタッフの てびき», página para personal nuevo)",
+  "register": "desu-masu",
+  "topic": "Página del manual de la cadena para personal nuevo: qué hacer cuando un cliente habla rápido o no se entiende (〜とき), qué conviene (〜たほうがいい) y qué no hace falta (〜なくてもいい). Tono impersonal de manual.",
+  "length": 300,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "Sin Tao ni vos; nada de la escuela de hotelería."
+ },
+ {
+  "unit": "u41",
+  "level": "N4",
+  "kind": "cuaderno del turno",
+  "writer": "vos",
+  "register": "desu-masu",
+  "topic": "Tu anotación de la última noche de Yuki en Tokio: lo que eligió llevar (〜に しました: el diccionario viejo en vez del abrigo), lo que le gusta (話すのが すき), y lo que te pidió (fotos del local).",
+  "length": 310,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "Nada de lo que vivirá en Buenos Aires."
+ },
+ {
+  "unit": "u42",
+  "level": "N4",
+  "kind": "redacción",
+  "writer": "Ken (redacción de la escuela, 六年生)",
+  "register": "plain",
+  "topic": "La redacción que le valió cien puntos: el gato del callejón, qué puede y no puede hacer ahora (potencial), cómo se ve (〜そう), y las razones de que es el mejor gato (〜し).",
+  "length": 320,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No decir que es gata, ni que está preñada, ni por qué engorda (la nena de al lado, u48)."
+ },
+ {
+  "unit": "u43",
+  "level": "N4",
+  "kind": "lista",
+  "writer": "Tanaka-san (lista en el dorso de un ticket)",
+  "register": "desu-masu (notas sueltas)",
+  "topic": "La lista de ideas de Tanaka para la visita de agosto: lugares, horarios de universidades abiertas, comidas (〜たら, 〜てみる, 〜でも), con tachaduras y preguntas para sí mismo.",
+  "length": 320,
+  "questions": [
+   "detalle",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No decir adónde van finalmente ni qué carrera elige Mika."
+ },
+ {
+  "unit": "u44",
+  "level": "N4",
+  "kind": "carta",
+  "writer": "Haruto (carta desde México a Satō-san)",
+  "register": "desu-masu",
+  "topic": "La invitación: Sofía espera un bebé para noviembre (〜よていです), Haruto piensa que la abuela podría venir (〜ようと思います, かもしれません), y le explica cómo es el viaje.",
+  "length": 330,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No decir si Satō-san va; no revelar el nombre del bebé ni su sexo."
+ },
+ {
+  "unit": "u45",
+  "level": "N4",
+  "kind": "apuntes",
+  "writer": "Tao (una página de su libreta)",
+  "register": "desu-masu (notas)",
+  "topic": "Las frases del mostrador anotadas por Tao con su uso (お〜ください／お〜します), lo que hay que dejar preparado antes del primer tren (〜ておく) y la regla de la máquina de café (ボタンを押すと止まる).",
+  "length": 340,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "No mostrar la frase tapada de la libreta ni decir para qué estudia keigo (u51)."
+ },
+ {
+  "unit": "u46",
+  "level": "N4",
+  "kind": "folleto",
+  "writer": "una organización de intercambio (folleto sobre la visa working holiday)",
+  "register": "desu-masu",
+  "topic": "Explica qué es la working holiday: viajar y trabajar a la vez (〜ながら), cuánto dura, qué es fácil o difícil (〜やすい／〜にくい), y un error frecuente (〜てしまう: dejar vencer el plazo).",
+  "length": 350,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "Nada de Lucía ni del té de Hana."
+ },
+ {
+  "unit": "u47",
+  "level": "N4",
+  "kind": "postal",
+  "writer": "Yuki (postal a todos en ヨルマート)",
+  "register": "desu-masu",
+  "topic": "Postal desde Buenos Aires: en junio hace frío, la familia come nada más que asado (ばかり), le enseñaron una bebida llamada mate (〜という), y su español va mejorando (〜ていく).",
+  "length": 350,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "No mencionar a la persona que conoció ni a Keiko."
+ },
+ {
+  "unit": "u48",
+  "level": "N4",
+  "kind": "carta",
+  "writer": "Ken (carta de agradecimiento a Satō-san)",
+  "register": "desu-masu",
+  "topic": "Ken agradece la frazada vieja (〜てくれました) y cuenta quién hizo cada parte de la casita: la mamá la armó, él le enseñó a la nena de al lado a acariciar al gato (〜てあげました).",
+  "length": 360,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No contar que la nena le da comida a escondidas ni que el gato está preñado."
+ },
+ {
+  "unit": "u49",
+  "level": "N4",
+  "kind": "consultorio",
+  "writer": "un diario (sección de consultas: carta de un lector y respuesta)",
+  "register": "desu-masu",
+  "topic": "Un padre separado escribe que vio a su hija adolescente después de años y no supo qué decirle (〜ばよかった); el consejero responde qué podría hacer (〜ば, 〜てほしい).",
+  "length": 370,
+  "questions": [
+   "razón (なぜ／どうして)",
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "Que no sea Tanaka (otra ciudad, otros detalles); nada del piercing ni del acuario."
+ },
+ {
+  "unit": "u50",
+  "level": "N4",
+  "kind": "diario",
+  "writer": "Satō-san",
+  "register": "plain",
+  "topic": "Diario de Satō-san con su rutina de preparación: camina hasta el río cada mañana para poder aguantar el viaje (〜ように), ya puede decir algunas frases en español (〜ようになった), procura dormir temprano (〜ようにしている).",
+  "length": 380,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "No decir cuál es la frase que tacha (u63) ni lo que lleva envuelto en la valija."
+ },
+ {
+  "unit": "u51",
+  "level": "N4",
+  "kind": "guía",
+  "writer": "un hotel (guía de servicios en la habitación)",
+  "register": "desu-masu (keigo)",
+  "topic": "La guía de la habitación de un hotel: horarios del desayuno, cómo pedir servicios, el check-out, con 尊敬語／謙譲語 de recepción (いらっしゃる, ご〜いただけます, お申し付けください). Información para aplicar a casos.",
+  "length": 380,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [],
+  "avoid": "Sin Tao ni la escuela de hotelería."
+ },
+ {
+  "unit": "u52",
+  "level": "N4",
+  "kind": "cartel",
+  "writer": "Ken (con vos), volante de gato perdido",
+  "register": "desu-masu",
+  "topic": "El volante que pegan esa noche: descripción del gato blanco, cuándo y dónde se perdió, a quién llamar. En una nota casual de Ken al pie, las contracciones (いなくなっちゃった, さがしてる) y 〜かな.",
+  "length": 390,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [],
+  "avoid": "No decir que es hembra ni dónde aparecerá; no indicar el sexo del animal."
+ },
+ {
+  "unit": "u53",
+  "level": "N4",
+  "kind": "boletín",
+  "writer": "la asociación de la calle comercial («しょうてんがいだより»)",
+  "register": "desu-masu",
+  "topic": "Aviso de la fiesta del hanami: quién puede poner un puesto, si hace falta ser socio, qué papeles, dónde y hasta cuándo (preguntas incrustadas, 〜かどうか, 〜なら).",
+  "length": 400,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No nombrar a Lucía ni el puesto はな; no decir si se lo dan."
+ },
+ {
+  "unit": "u54",
+  "level": "N4",
+  "kind": "artículo",
+  "writer": "un diario (nota sobre intérpretes médicos)",
+  "register": "desu-masu",
+  "topic": "Según una encuesta (〜によると), en los hospitales de Tokio faltan intérpretes de español y portugués; dicen que (〜そうだ) los pacientes esperan; parece (らしい／みたい) que pocos estudian para eso.",
+  "length": 410,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No nombrar a Yuki ni a Keiko."
+ },
+ {
+  "unit": "u55",
+  "level": "N4",
+  "kind": "diario",
+  "writer": "Tanaka-san",
+  "register": "plain",
+  "topic": "Diario de un mal día: el jefe lo retó delante de todos (pasiva), lo agarró la lluvia, le pisaron el pie; pero llamó a la madre de Mika y hablaron (〜て de causa), y no estaba tan cansado como creía (〜ほど〜ない).",
+  "length": 410,
+  "questions": [
+   "detalle",
+   "razón (なぜ／どうして)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "Solo lo de u55: Mika viene en febrero; nada del examen ni del resultado."
+ },
+ {
+  "unit": "u56",
+  "level": "N4",
+  "kind": "redacción",
+  "writer": "Tao (redacción para la solicitud de la escuela de hotelería)",
+  "register": "desu-masu",
+  "topic": "Por qué quiere trabajar en un hotel: sus padres la hicieron estudiar japonés (causativo), en el konbini le dejan hacer cosas nuevas (〜させてくれる), y junta dinero para la escuela (〜ために). Escrita y pasada en limpio por ella misma; japonés de manual, correcto.",
+  "length": 420,
+  "questions": [
+   "razón (なぜ／どうして)",
+   "detalle",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No decir si entra ni la pregunta de la entrevista (u64); no mencionar a Tanaka."
+ },
+ {
+  "unit": "u57",
+  "level": "N4",
+  "kind": "mensaje",
+  "writer": "Satō-san (nota para Ken, junto a la llave de su casa)",
+  "register": "desu-masu",
+  "topic": "Instrucciones para regar las plantas: dónde está la regadera (〜てある), qué dejar como está (〜まま: las cortinas), qué cerrar y abrir (pares transitivo/intransitivo).",
+  "length": 430,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [],
+  "avoid": "No mencionar lo envuelto en la valija."
+ },
+ {
+  "unit": "u58",
+  "level": "N4",
+  "kind": "folleto",
+  "writer": "una asociación de protección animal",
+  "register": "desu-masu",
+  "topic": "Qué hacer si encontrás gatitos: la madre parece estar cerca (〜ようだ), no le gusta que los toquen (〜がる), mantenerlos calientes (〜くする), cuándo llevarlos al veterinario.",
+  "length": 440,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "razón (なぜ／どうして)"
+  ],
+  "words": [],
+  "avoid": "Sin Ken, Mochi ni el destino de los gatitos."
+ },
+ {
+  "unit": "u59",
+  "level": "N4",
+  "kind": "presentación",
+  "writer": "Yuki (autopresentación en el boletín del hospital del barrio)",
+  "register": "desu-masu",
+  "topic": "Yuki se presenta como practicante de intérprete: decidió especializarse (〜ことにしました), la facultad la mandó al hospital (〜ことになりました), y cuenta algo de Buenos Aires con 〜のに.",
+  "length": 440,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No mencionar a Keiko como pareja ni casos de pacientes."
+ },
+ {
+  "unit": "u60",
+  "level": "N4",
+  "kind": "aviso",
+  "writer": "la compañía de trenes (aviso por la nevada)",
+  "register": "desu-masu",
+  "topic": "Aviso en la estación: por la nieve los trenes van con retraso, una línea está parada, qué transporte alternativo hay; debería normalizarse (〜はずです), aunque (〜ても)… y solo funciona tal línea (しか〜ない).",
+  "length": 450,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No mencionar exámenes ni que la universidad atrasó el examen (eso se cuenta después)."
+ },
+ {
+  "unit": "u61",
+  "level": "N4",
+  "kind": "receta",
+  "writer": "Lucía (tarjeta de receta para el futuro puesto, escrita por ella y corregida por Mori)",
+  "register": "desu-masu",
+  "topic": "La receta del té como Lucía la entiende esa noche: sin azúcar (〜ないで), el agua apenas va a hervir (〜ところ) y se deja enfriar, el aroma que se siente (〜がする). Está dicho que Mori corrigió el japonés.",
+  "length": 460,
+  "questions": [
+   "detalle",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "razón (なぜ／どうして)"
+  ],
+  "words": [],
+  "avoid": "No anticipar el nombre del puesto ni el hanami; nada de por qué Mori trabaja ahí."
+ },
+ {
+  "unit": "u62",
+  "level": "N4",
+  "kind": "cuaderno del turno",
+  "writer": "vos",
+  "register": "desu-masu",
+  "topic": "La víspera de la entrevista de Tao: lo que le hicieron repetir en la escuela (〜させられた), lo que le dijo su papá (〜ように言った, がんばれ), sus puntos fuertes y débiles, y que la mandaste a dormir a las cinco.",
+  "length": 470,
+  "questions": [
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [],
+  "avoid": "No decir el resultado de la entrevista."
+ },
+ {
+  "unit": "u63",
+  "level": "N4",
+  "kind": "ensayo",
+  "writer": "Satō-san (rincón de lectores de «しょうてんがいだより»)",
+  "register": "desu-masu",
+  "topic": "Satō-san cuenta su viaje: el calor (暑さ), el tamaño de la plaza (大きさ), que alzó a su bisnieto y empezó a llorar (〜だした), y que a veces sueña en español (〜ことがある).",
+  "length": 470,
+  "questions": [
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [],
+  "avoid": "No dar el nombre del bisnieto (u96)."
+ },
+ {
+  "unit": "u64",
+  "level": "N4",
+  "kind": "folleto",
+  "writer": "la asociación de la calle comercial (programa de la fiesta del hanami)",
+  "register": "desu-masu",
+  "topic": "Programa de la fiesta: horarios, puestos, reglas (basura, música), con agradecimientos (〜てくださってありがとうございます), 〜てよかった en la voz de un comerciante y 〜ますように al final.",
+  "length": 480,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto"
+  ],
+  "words": [],
+  "avoid": "No revelar destinos de los gatitos, la entrada de Tao ni la línea de la última página."
+ },
+ {
+  "unit": "u65",
+  "level": "N3",
+  "kind": "ensayo",
+  "writer": "Tao (columna para el boletín de su escuela de hotelería)",
+  "register": "desu-masu",
+  "topic": "Tao escribe sobre enseñarle la caja a alguien nuevo: el 明かり del konbini de noche, cómo se veía a sí misma de 少女 en Hanói, y el 一言 que más la ayudó cuando empezó. Que enseñar a otro también la hace ver lo que no sabe (〜わけではない).",
+  "length": 480,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "明かり: la luz del konbini que se ve de lejos en la calle oscura",
+   "うまい: うまく説明できない, lo que no sabe explicar bien",
+   "少女: ella de chica en Hanói, mirando las luces de las tiendas",
+   "一言: el 一言 de quien la entrenó"
+  ],
+  "avoid": "No contar el error de Mio ni que vos lo tapaste; no nombrar a Mio."
+ },
+ {
+  "unit": "u66",
+  "level": "N3",
+  "kind": "reglamento",
+  "writer": "Tanaka-san (reglamento de la casa, impreso, con un prólogo)",
+  "register": "mixed (prólogo plain, artículos desu-masu)",
+  "topic": "El reglamento que Tanaka le armó a Mika, con un prólogo serio y algo torpe: hora de volver (〜ことになっている), el estudio primero (〜べきだ), las llaves, la comida. Se nota que cuida y que controla de más.",
+  "length": 490,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "razón (なぜ／どうして)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "期待: el prólogo dice lo que el padre espera (期待している)",
+   "一人一人: cada uno lava lo suyo",
+   "少年: «cuando yo era 少年, mi padre…»",
+   "売れる: la leche barata del súper se vende (売れてしまう) temprano"
+  ],
+  "avoid": "No decir que Mika va a trabajar ni su reacción; nada del izakaya ni de la casa compartida."
+ },
+ {
+  "unit": "u67",
+  "level": "N3",
+  "kind": "aviso",
+  "writer": "la secundaria de Ken (aviso para alumnos de primer año)",
+  "register": "desu-masu",
+  "topic": "Información para los nuevos: inscripción a clubes (fechas, la mayoría de los alumnos se anota), el almuerzo (no hay comedor: se trae comida; reglas sobre comida comprada), útiles y objetos perdidos.",
+  "length": 490,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "cuál coincide con el texto",
+   "razón (なぜ／どうして)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "お昼: la お昼 se come en el aula, con comida de casa",
+   "食品: qué 食品 se pueden traer / no se venden",
+   "大部分: el 大部分 de los alumnos entra a un club",
+   "〜品: 学用品, 忘れ物の品 (objetos perdidos)"
+  ],
+  "avoid": "Nada de Sōta ni de Ken."
+ },
+ {
+  "unit": "u68",
+  "level": "N3",
+  "kind": "ensayo",
+  "writer": "Mori (columna en la revista interna de la cadena)",
+  "register": "desu-masu",
+  "topic": "Un encargado veterano reflexiona sobre el keigo del mostrador: las frases del manual que suenan corteses y no lo son, y por qué las palabras colchón valen más. Escribe en su casa, de noche.",
+  "length": 500,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "sentido de una expresión subrayada en contexto",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "しょさい: escribe en el pequeño しょさい de su casa",
+   "ふたたび: que el cliente quiera venir ふたたび",
+   "部分: el 部分 de la frase que sobra (〜のほう)",
+   "会: un 勉強会 de encargados donde lo discutieron"
+  ],
+  "avoid": "No hablar de la oferta de la cadena (u74), de Hana ni de por qué trabaja ahí; no nombrar a Mio."
+ },
+ {
+  "unit": "u69",
+  "level": "N3",
+  "kind": "folleto",
+  "writer": "el centro internacional del distrito (folleto «quedarse en Japón»)",
+  "register": "desu-masu",
+  "topic": "Explica en general qué visas existen para quedarse después de una working holiday: la de negocios exige capital y papeles contables; la de descendientes de japoneses exige probar la familia con el registro familiar. Depende de cada caso (〜によって) y no siempre se da (〜とは限らない).",
+  "length": 510,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "razón (なぜ／どうして)",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "会計: los papeles de 会計 de un negocio",
+   "資本: el 資本 mínimo para la visa de negocios",
+   "書物: registros familiares que se guardan como 書物 antiguos en el distrito",
+   "分: hay que presentar también los papeles 分 de padres y abuelos (家族の分)"
+  ],
+  "avoid": "No nombrar a Lucía ni decir si le darán la visa."
+ },
+ {
+  "unit": "u70",
+  "level": "N3",
+  "kind": "boletín",
+  "writer": "la asociación de la calle comercial («しょうてんがいだより»)",
+  "register": "desu-masu",
+  "topic": "Número de fin de mayo con tres noticias: una reunión decidió poner una baranda en el escalón de la vereda tras varias caídas; el banco ofrece ayuda para registrar la tarjeta digital del seguro; mercado de la mañana.",
+  "length": 510,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "会合: el 会合 de comerciantes que decidió la baranda",
+   "支店: el 支店 del banco con mostrador de ayuda",
+   "しんせん: verdura しんせん del mercado de la mañana",
+   "ぶんせき: la ぶんせき de los bomberos sobre dónde se cae la gente"
+  ],
+  "avoid": "No nombrar a Satō-san ni a Yuki."
+ },
+ {
+  "unit": "u71",
+  "level": "N3",
+  "kind": "guion",
+  "writer": "vos (guion escrito para que Mio practique la llamada al hospital)",
+  "register": "desu-masu",
+  "topic": "El guion que le escribís a Mio: cómo presentarse como apoderada, qué pedir, qué datos tener a mano, cómo tomar un mensaje (〜とのことです) y una nota al margen con humor.",
+  "length": 520,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "開始: la hora de 開始 de la atención telefónica",
+   "しんちょう: tener anotados しんちょう y peso por si los piden",
+   "長期: el formulario es para 長期 de rehabilitación",
+   "文明: chiste al margen: «el teléfono es un invento del 文明, pero da miedo igual»"
+  ],
+  "avoid": "No decir que al final hacés vos la llamada; no detallar la enfermedad más allá de lo que dice la noche."
+ },
+ {
+  "unit": "u72",
+  "level": "N3",
+  "kind": "apuntes",
+  "writer": "Yuki (apuntes en su glosario de intérprete)",
+  "register": "plain (notas)",
+  "topic": "Las reglas del intérprete médico que Yuki copió y comentó en su glosario: decir todo, exacto, sin agregar ni sacar; qué hacer cuando una frase es dura. Sus comentarios muestran que hoy algo le pesa.",
+  "length": 530,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "すこしも: no cambiar すこしも lo que dice el médico",
+   "明確: traducir de forma 明確",
+   "分野: el 分野 de la interpretación médica",
+   "外出: ejemplo de vocabulario: el 外出 del paciente internado"
+  ],
+  "avoid": "No confesar lo que suavizó ni nombrar al señor Ramos; ninguna decisión (u82)."
+ },
+ {
+  "unit": "u73",
+  "level": "N3",
+  "kind": "diario",
+  "writer": "Tao",
+  "register": "plain",
+  "topic": "Diario privado de Tao: las reverencias de quince, treinta y cuarenta y cinco grados, todo como se lo enseñaron (〜とおりに), y la frase del compañero que le quedó (〜にしては). Pocas certezas.",
+  "length": 530,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "razón (なぜ／どうして)"
+  ],
+  "words": [
+   "真っ赤: se puso 真っ赤 al oír la frase",
+   "青年: el compañero, un 青年 amable",
+   "明らか: era 明らか que lo dijo como elogio",
+   "〜学: en clase de 経営学／言語学 de la escuela"
+  ],
+  "avoid": "No resolver el sentimiento de impostora; nada de la evaluación ni del examen práctico."
+ },
+ {
+  "unit": "u74",
+  "level": "N3",
+  "kind": "artículo",
+  "writer": "un médico (columna de salud de un diario)",
+  "register": "plain",
+  "topic": "Por qué los adultos de sesenta y pico postergan el control médico: «no puedo faltar al trabajo», «así es la edad». La columna discute esas excusas y recomienda no dejarlas ganar.",
+  "length": 540,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "あくま: la あくま que dice «el año que viene»",
+   "学者: lo que dicen los 学者 que estudian la salud",
+   "せいひん: no confiar en せいひん «para la salud» en vez del control",
+   "学ぶ: lo que se puede 学ぶ de los que fueron a tiempo"
+  ],
+  "avoid": "No nombrar a Mori ni dar ningún resultado."
+ },
+ {
+  "unit": "u75",
+  "level": "N3",
+  "kind": "carta",
+  "writer": "Lucía (carta de agradecimiento a Mori, escrita por ella y corregida por Tao)",
+  "register": "desu-masu",
+  "topic": "Lucía le agradece a Mori ser su garante y cuenta el trámite: el sello de «en trámite», el plazo, cuántos papeles hacen falta para pedir un papel. Se dice que Tao le corrigió el japonés.",
+  "length": 540,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "一種: «el garante es 一種 de familia»",
+   "学習: su 学習 de japonés gracias al local",
+   "大会: la escribe la noche del 花火大会",
+   "万一: si 万一 hay un problema, le van a escribir a él"
+  ],
+  "avoid": "No decir que la visa se aprueba (u79)."
+ },
+ {
+  "unit": "u76",
+  "level": "N3",
+  "kind": "ensayo",
+  "writer": "un periodista (columna de un diario durante la ola de calor)",
+  "register": "plain",
+  "topic": "Un periodista cuenta cómo, por orgullo, siguió trabajando con calor hasta marearse; reflexiona sobre la gente que tiende a hacerlo todo sola (〜がち) y sobre aceptar ayuda (〜おかげで).",
+  "length": 550,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "記者: el que escribe es 記者",
+   "たいした: «no es たいした cosa», pensaba",
+   "味方: el agua y los compañeros son 味方",
+   "学問: el 学問 de la medicina dice otra cosa"
+  ],
+  "avoid": "No nombrar a Mio ni contar el episodio."
+ },
+ {
+  "unit": "u77",
+  "level": "N3",
+  "kind": "mensaje",
+  "writer": "Ken (nota para Sōta que deja con las hojas de la escuela)",
+  "register": "plain (casual)",
+  "topic": "Una de las notas que Ken deja en el buzón con las hojas: qué hubo en clase, quién preguntó por él, una broma sobre el gatito. Sin preguntas difíciles: se nota que no sabe qué decir.",
+  "length": 560,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "大半: el 大半 de la clase no hizo la tarea",
+   "取れる: se le 取れた un botón al uniforme",
+   "きおく: una きおく de cuando se llevó el gatito",
+   "みりょく: la みりょく del nuevo club"
+  ],
+  "avoid": "No contar por qué Sōta no va a la escuela, ni el dibujo (u85), ni ninguna respuesta de Sōta."
+ },
+ {
+  "unit": "u78",
+  "level": "N3",
+  "kind": "anuncio",
+  "writer": "un izakaya cerca de la estación (anuncio de empleo pegado en la puerta)",
+  "register": "desu-masu",
+  "topic": "Busca personal para la noche: horario hasta medianoche, comida para el personal, pago, estudiantes bienvenidos, qué se pide. Información para casos con un estudiante que quiere trabajar ahí.",
+  "length": 560,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "飯: まかない飯 incluida",
+   "多少: no importa si tenés 多少 poca experiencia",
+   "気に入る: si te 気に入る el lugar, quedate mucho",
+   "収める: los momentos alegres que el dueño 収める en fotos de la pared"
+  ],
+  "avoid": "No nombrar a Mika."
+ },
+ {
+  "unit": "u79",
+  "level": "N3",
+  "kind": "blog",
+  "writer": "Lucía (entrada del blog del puesto はな, escrita por ella y corregida por Yuki)",
+  "register": "desu-masu",
+  "topic": "Lucía cuenta el día de la postal: lo que pasó al ir a la oficina (〜たところ), lo que sintió (〜たとたん), y que ahora el puesto es un negocio de verdad (〜に加えて). Se dice que Yuki corrigió el texto.",
+  "length": 570,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "明ける: terminó la temporada de lluvias (梅雨が明けて)",
+   "きほん: la きほん del té de Hana sigue igual",
+   "男子: unos 男子 de secundaria fueron los primeros clientes del día",
+   "木曜: el puesto abre también los 木曜"
+  ],
+  "avoid": "No hablar de impuestos más allá de que los habrá; nada de la decisión de quedarse (u95)."
+ },
+ {
+  "unit": "u80",
+  "level": "N3",
+  "kind": "artículo",
+  "writer": "una revista de jardinería (artículo sobre la colza)",
+  "register": "plain",
+  "topic": "Cómo sembrar colza en septiembre para que florezca en primavera, por qué es fácil en terraplenes y orillas de ríos, y qué paisajes deja. Texto explicativo con una opinión del autor al final.",
+  "length": 580,
+  "questions": [
+   "razón (なぜ／どうして)",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "集まり: un 集まり de vecinos que siembra colza",
+   "きゅうげき: soporta el frío aunque baje きゅうげき",
+   "ちへいせん: campos amarillos hasta la ちへいせん",
+   "ゆいいつ: lo ゆいいつ que pide es sol"
+  ],
+  "avoid": "No mencionar a Mori ni su razón para sembrar (u99)."
+ },
+ {
+  "unit": "u81",
+  "level": "N3",
+  "kind": "mensaje",
+  "writer": "Mio (nota de relevo que te deja a la mañana)",
+  "register": "desu-masu",
+  "topic": "Mio informa en orden lo que pasó la noche del tifón mientras vos estabas con fiebre: los chicos que perdieron el tren, la gotera, el corte de luz, lo que se vendió. Seca, eficiente, con una línea final que revela algo de cuidado.",
+  "length": 580,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "detalle",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "夕べ: 夕べ pasó lo que cuenta",
+   "新た: una gotera 新た en la trastienda",
+   "きょうりょく: gracias a la きょうりょく de los clientes",
+   "昼食: «tu 昼食 está en la heladera»"
+  ],
+  "avoid": "No adelantar su vida fuera del local ni la carpeta; ninguna respuesta a sus preguntas pendientes."
+ },
+ {
+  "unit": "u82",
+  "level": "N3",
+  "kind": "blog",
+  "writer": "Yuki (entrada de su blog)",
+  "register": "plain (casual)",
+  "topic": "La noche del resultado del posgrado: Yuki escribe sobre ser neutral sin ser fría, más que sobre el resultado (〜というより). Habla del trabajo en general, sin pacientes con nombre.",
+  "length": 590,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "sentido de una expresión subrayada en contexto",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "議会: el 議会 del distrito discute el presupuesto para intérpretes",
+   "強力: una amiga intérprete es su apoyo más 強力",
+   "通学: dos años de 通学 trabajando",
+   "ゆしゅつ: «Japón ゆしゅつ autos; las palabras también cruzan el mar»"
+  ],
+  "avoid": "No nombrar a los Ramos ni contar lo que pidió la esposa."
+ },
+ {
+  "unit": "u83",
+  "level": "N3",
+  "kind": "acta",
+  "writer": "la asociación de vecinos (acta de la reunión de octubre)",
+  "register": "desu-masu",
+  "topic": "Acta de la reunión de vecinos: el simulacro de evacuación, una charla del distrito sobre ayuda a domicilio y evaluaciones, un evento para mayores; quién habló y qué se decidió.",
+  "length": 600,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "議長: el 議長 abre y cierra la reunión",
+   "くんれん: el くんれん de evacuación de noviembre",
+   "出会い: un evento de 出会い para vecinos mayores",
+   "ゆにゅう: el precio de la fruta de ゆにゅう en el mercado"
+  ],
+  "avoid": "No nombrar a Satō-san ni el resultado de su evaluación."
+ },
+ {
+  "unit": "u84",
+  "level": "N3",
+  "kind": "redacción",
+  "writer": "Tao (redacción para la escuela, antes de la práctica)",
+  "register": "desu-masu",
+  "topic": "Qué aprendió del trabajo de noche sobre los reclamos: el cliente enojado no está enojado con ella; escuchar primero, ofrecer una solución. Más allá del idioma, lo importante es leer a la persona.",
+  "length": 600,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "あらゆる: あらゆる clientes",
+   "語学: el 語学 no alcanza",
+   "出会う: a quién uno puede 出会う de noche",
+   "読み: la 読み del estado de ánimo del cliente"
+  ],
+  "avoid": "No adelantar cómo le va en la práctica de noviembre (u93)."
+ },
+ {
+  "unit": "u85",
+  "level": "N3",
+  "kind": "programa",
+  "writer": "la secundaria de Ken (programa del festival de la escuela)",
+  "register": "desu-masu",
+  "topic": "Programa del festival: horarios, aulas, actividades de clubes y clases, bazar a beneficio, reglas para visitantes. Información para casos.",
+  "length": 610,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "化学: experimentos del club de 化学",
+   "国語: poemas de la clase de 国語 en el aula 2",
+   "手品: espectáculo de 手品 a las 14",
+   "りえき: la りえき del bazar se dona"
+  ],
+  "avoid": "Nada de Sōta, Ken ni su mamá."
+ },
+ {
+  "unit": "u86",
+  "level": "N3",
+  "kind": "consultorio",
+  "writer": "una revista (consulta de una lectora y respuesta de un filósofo)",
+  "register": "mixed (carta desu-masu, respuesta plain)",
+  "topic": "Una joven que no sabe decir que no escribe que no da abasto; un profesor de filosofía le responde que elegir qué dejar no es fracasar, y le da una manera de repartir las tareas.",
+  "length": 620,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "てつがく: quien contesta enseña てつがく",
+   "利口: decir que sí a todo no es 利口",
+   "分ける: 分ける las tareas en tres",
+   "国家: «ni un 国家 hace todo solo»"
+  ],
+  "avoid": "Que no sea Mio; nada de la cuota de tortas ni de su entrevista."
+ },
+ {
+  "unit": "u87",
+  "level": "N3",
+  "kind": "artículo",
+  "writer": "un diario (nota sobre el voto joven)",
+  "register": "plain",
+  "topic": "Nota del día después de las elecciones: los jóvenes que votaron por primera vez, una participación inesperada, el conteo de la noche, opiniones de dos estudiantes.",
+  "length": 620,
+  "questions": [
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "意外: una participación 意外 alta",
+   "国会: elecciones al 国会",
+   "てつや: el conteo duró てつや"
+  ],
+  "avoid": "No nombrar a Mika ni la casa compartida."
+ },
+ {
+  "unit": "u88",
+  "level": "N3",
+  "kind": "carta",
+  "writer": "Satō-san (carta para el verdulero, junto con el repasador bordado)",
+  "register": "desu-masu",
+  "topic": "Satō-san le agradece al verdulero sesenta años de mandarinas y descuentos (〜たびに), le cuenta que en México habló de él, y que en vez de despedirse prefiere decirle gracias (〜かわりに).",
+  "length": 630,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "一家: la 一家 del verdulero tuvo el negocio sesenta años",
+   "こっきょう: cruzó la こっきょう por primera vez y contó de él allá",
+   "同一: en el 同一 lugar durante sesenta años"
+  ],
+  "avoid": "No dar el nombre del bisnieto (u96)."
+ },
+ {
+  "unit": "u89",
+  "level": "N3",
+  "kind": "mensaje",
+  "writer": "Mori (nota al personal de la noche, en la trastienda)",
+  "register": "desu-masu",
+  "topic": "Mori les avisa a la noche su decisión: desde abril forma encargados en el centro de capacitación y deja el local; agradece y pide que no se preocupen por su salud (el pólipo ya sacado).",
+  "length": 640,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "いっしゅん: dudó solo いっしゅん",
+   "今後: qué hará 今後",
+   "都会: cuarenta años en una tienda chica de un 都会 grande"
+  ],
+  "avoid": "No contar por qué pidió trabajar en ese lugar ni la colza (u99)."
+ },
+ {
+  "unit": "u90",
+  "level": "N3",
+  "kind": "aviso",
+  "writer": "la biblioteca del distrito (aviso de fin de año)",
+  "register": "desu-masu",
+  "topic": "Horario de fin de año y año nuevo, préstamo especial de más libros, una lista de recomendados y una regla de devolución. Información para aplicar a casos.",
+  "length": 640,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "読書: 読書 de fin de año",
+   "作品: los 作品 recomendados",
+   "外交: las memorias de un diplomático (外交)"
+  ],
+  "avoid": "Sin personajes."
+ },
+ {
+  "unit": "u91",
+  "level": "N3",
+  "kind": "resumen",
+  "writer": "Yuki (resumen de su tesis)",
+  "register": "plain (だ; sin である, que no se enseñó)",
+  "topic": "Resumen de la tesis sobre la neutralidad del intérprete médico: el problema, cómo lo estudió (〜をもとに), y la conclusión de que neutral no quiere decir frío. Con palabras con 不・無・非・未 y 〜的・〜性・〜化.",
+  "length": 650,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "sentido de una expresión subrayada en contexto",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "左右: la decisión del paciente puede verse 左右 por el intérprete",
+   "いっそう: en los hospitales chicos es いっそう importante",
+   "図書: los 図書 que usó"
+  ],
+  "avoid": "Sin nombres de pacientes."
+ },
+ {
+  "unit": "u92",
+  "level": "N3",
+  "kind": "redacción",
+  "writer": "Ken (redacción de la escuela sobre la primera nevada)",
+  "register": "plain",
+  "topic": "La redacción de Ken: la primera nevada, la guerra de nieve con un amigo (〜合う), por qué a veces las cosas «no importan» y otras sí. El amigo no tiene nombre en la redacción.",
+  "length": 650,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "一体: «¿一体 cuántos años sin nieve así?»",
+   "しげき: el frío como una しげき",
+   "土地: la nieve en una 土地 donde casi no nieva"
+  ],
+  "avoid": "No decir qué decidió Sōta para abril ni nombrarlo."
+ },
+ {
+  "unit": "u93",
+  "level": "N3",
+  "kind": "apuntes",
+  "writer": "Tao (página de la libreta, víspera del examen práctico)",
+  "register": "plain (notas)",
+  "topic": "Lo que Tao anota antes de dormir: horario, qué llevar, lo que salió bien en la práctica, y su conclusión del día (つまり…). Tiene una línea sobre lo que Mio hizo bien.",
+  "length": 660,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "いっち: cuando las palabras y la cara いっち",
+   "品: los 品 que llevar",
+   "半ば: a 半ば del examen"
+  ],
+  "avoid": "No decir el resultado del examen (se cuenta en u99)."
+ },
+ {
+  "unit": "u94",
+  "level": "N3",
+  "kind": "aviso",
+  "writer": "el distrito (aviso de emergencia por la gran nevada)",
+  "register": "desu-masu",
+  "topic": "Aviso del distrito: nevará de la noche a la mañana (〜から〜にかけて), riesgo de que se paren los trenes (〜おそれがある), qué hacer si no se puede volver a casa, lugares abiertos.",
+  "length": 670,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "急速: un frente que se desarrolla 急速",
+   "週: el resto de la 週",
+   "入場: 入場 limitado en la estación"
+  ],
+  "avoid": "Sin Mio ni vos."
+ },
+ {
+  "unit": "u95",
+  "level": "N3",
+  "kind": "informe",
+  "writer": "Tanaka-san (memo de cuentas para la declaración de impuestos de Lucía)",
+  "register": "desu-masu",
+  "topic": "Tanaka ordena las cuentas del puesto: ingresos, gastos, lo que falta, y una conclusión práctica (それに／ところが／それでも). Cierra con una línea personal.",
+  "length": 670,
+  "questions": [
+   "detalle",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)"
+  ],
+  "words": [
+   "いっぱん: gastos いっぱん",
+   "しゅうかく: la しゅうかく del té y el precio",
+   "はくぶつかん: la venta en el evento del はくぶつかん"
+  ],
+  "avoid": "No decir que Lucía decide quedarse."
+ },
+ {
+  "unit": "u96",
+  "level": "N3",
+  "kind": "carta",
+  "writer": "Satō-san (carta a León, para cuando sepa leer)",
+  "register": "desu-masu",
+  "topic": "Satō-san le escribe a su bisnieto: cómo es el río, qué quiere mostrarle en verano (〜といい), cómo es su vida ahora (bastón, centro de día).",
+  "length": 680,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "detalle",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "一方: allá es verano; 一方, acá todavía hace frío",
+   "しゅうだん: canta en しゅうだん en el centro de día",
+   "はげしい: una noche de lluvia はげしい"
+  ],
+  "avoid": "No anticipar el verano."
+ },
+ {
+  "unit": "u97",
+  "level": "N3",
+  "kind": "postal",
+  "writer": "Tanaka-san (postal a la mamá de Mika)",
+  "register": "desu-masu",
+  "topic": "Tanaka felicita a la madre de Mika por su casamiento y le cuenta, sin quejarse, cómo está Mika (〜はもちろん). Pegada con la última estampilla vieja.",
+  "length": 690,
+  "questions": [
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "referencia de una palabra subrayada (「それ」「この〜」: ¿a qué se refiere?)",
+   "sentido de una expresión subrayada en contexto",
+   "lo que el autor más quiere decir"
+  ],
+  "words": [
+   "いまに: «いまに Mika va a cocinar mejor que los dos»",
+   "集中: Mika estudia con 集中",
+   "外す: Mika no se 外す la hebilla roja"
+  ],
+  "avoid": "Nada de la mudanza fuera de lo que dice la noche."
+ },
+ {
+  "unit": "u98",
+  "level": "N3",
+  "kind": "ensayo",
+  "writer": "una programadora (columna de una revista de tecnología)",
+  "register": "plain",
+  "topic": "Una programadora cuenta cómo volvió al trabajo después de cuidar a su padre: que un programa es un pequeño invento, que lo que aprendió cuidando le sirve, y que nadie tiene que hacerlo todo solo.",
+  "length": 690,
+  "questions": [
+   "lo que el autor más quiere decir",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)",
+   "razón (なぜ／どうして)",
+   "sentido de una expresión subrayada en contexto"
+  ],
+  "words": [
+   "いまにも: una mañana en que いまにも llovía",
+   "使用: la computadora que 使用",
+   "発明: cada programa es un pequeño 発明"
+  ],
+  "avoid": "Que no sea Mio; nada de su respuesta."
+ },
+ {
+  "unit": "u99",
+  "level": "N3",
+  "kind": "folleto",
+  "writer": "Lucía (volante del puesto はな para el hanami, corregido por Yuki)",
+  "register": "desu-masu",
+  "topic": "Volante del puesto はな: horario, qué se vende, a quién agradece, y una frase que invita a la gente a venir. Se dice que Yuki revisó el japonés.",
+  "length": 700,
+  "questions": [
+   "aplicar la información a un caso (「Aさんは…。どれ／何時に…」)",
+   "detalle",
+   "cuál coincide con el texto",
+   "inferencia: qué piensa o siente el que escribe (no está dicho)"
+  ],
+  "words": [
+   "いわゆる: no es いわゆる té de turista",
+   "正午: abre al 正午",
+   "はんばい: la はんばい del té"
+  ],
+  "avoid": "No contar por qué Mori trabajó ahí."
+ }
+]

@@ -174,14 +174,16 @@ export function renderSentence(sentence, opts = {}) {
       node = h('span.tk.tk--x', tk.t);
     } else {
       const inner = tk.r ? rubyNodes(tk.t, tk.r) : [stripWaveDeco(tk.t)];
-      const canTap = tappable && (tk.v || tk.g || (tk.r && tk.furigana === false));
+      const note = tk.n != null; // lectura larga: a （注） word, glossed with its note
+      const canTap = tappable && (tk.v || tk.g || note || (tk.r && (tk.furigana === false || opts.tapReadings)));
       const furiOff = tk.r && tk.furigana === false;
+      const extra = (note ? 'tk--note ' : '') + (tk.u ? 'tk--u ' : '');
       if (canTap) {
-        node = h('button.w.tk', { class: (furiOff ? 'furi-off ' : '') + (tk.p ? 'tk--p ' : '') + (!tk.v && !tk.g ? 'w--plain' : ''),
+        node = h('button.w.tk', { class: extra + (furiOff ? 'furi-off ' : '') + (tk.p ? 'tk--p ' : '') + (!tk.v && !tk.g && !note ? 'w--plain' : ''),
           dataset: { v: tk.v, g: tk.g, i }, 'aria-label': tk.t }, inner);
         node.addEventListener('click', (e) => { e.stopPropagation(); toggleGloss(node, tk); });
       } else {
-        node = h('span.tk', { class: (furiOff ? 'furi-off ' : '') + (tk.p ? 'tk--p' : '') }, inner);
+        node = h('span.tk', { class: extra + (furiOff ? 'furi-off ' : '') + (tk.p ? 'tk--p' : '') }, inner);
       }
     }
     if (i === 0) node.classList.add('tk--first');
@@ -213,6 +215,7 @@ export function glossFor(tk) {
     const it = items[tk.v];
     return { jp: stripWave(it.jp || it.form), rd: it.kana && it.kana !== it.jp ? stripWave(it.kana) : (tk.r || null), es: (it.es || [it.meaning]).slice(0, 3).join(', ') };
   }
+  if (tk.n != null) return { jp: tk.t, rd: tk.r || null, es: String(tk.n) };
   if (tk.g && items[tk.g]) return { jp: tk.t, rd: null, es: items[tk.g].title };
   if (tk.v) return { jp: tk.t, rd: tk.r || null, es: tk.gloss || '' };
   if (tk.r) return { jp: tk.t, rd: tk.r, es: '' };

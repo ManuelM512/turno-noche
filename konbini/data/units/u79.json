@@ -358,6 +358,49 @@
    ],
    "pos": "adv",
    "note": "Momento esperado que por fin llega; también «cada vez más» (いよいよひどい)."
+  },
+  {
+   "id": "v:明ける",
+   "jp": "明ける",
+   "kana": "あける",
+   "es": [
+    "amanecer (llegar el día)",
+    "empezar (un año nuevo)",
+    "terminar (un período)"
+   ],
+   "pos": "v1",
+   "note": "夜が明ける, 年が明ける, 休み明け. No es 開ける (abrir), que también se lee あける."
+  },
+  {
+   "id": "v:きほん",
+   "jp": "きほん",
+   "kana": "きほん",
+   "es": [
+    "fundamento (lo básico)",
+    "base"
+   ],
+   "pos": "n",
+   "note": "Se escribe 基本. 基本的に = básicamente; 基本を学ぶ."
+  },
+  {
+   "id": "v:男子",
+   "jp": "男子",
+   "kana": "だんし",
+   "es": [
+    "varón (en deportes y escuelas)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 女子. 男子学生, 男子トイレ. Para un adulto en general se dice 男性."
+  },
+  {
+   "id": "v:木曜",
+   "jp": "木曜",
+   "kana": "もくよう",
+   "es": [
+    "jueves (forma corta)"
+   ],
+   "pos": "n",
+   "note": "Forma corta de 木曜日: 木曜に会おう. Lectura: 木 = もく."
   }
  ],
  "kanji": [

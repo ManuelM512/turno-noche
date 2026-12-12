@@ -148,7 +148,7 @@ export function createCounter(app, view, { header, main, onPause }) {
     if (e.key === 'Escape') { if (onPause) { e.preventDefault(); onPause(); } return; }
     if (e.key === 'Enter') {
       if (inField && !continueFn) return; // the input handles its own Enter
-      if (e.target && e.target.closest && e.target.closest('.navbar, .gloss, .ep-what')) return;
+      if (e.target && e.target.closest && e.target.closest('.navbar, .gloss, .ep-what, .rd button')) return;
       e.preventDefault();
       if (continueFn) { continueFn(); return; }
       if (primary && !primary.btn.disabled) primary.run();
@@ -204,7 +204,7 @@ export function createCounter(app, view, { header, main, onPause }) {
     scene.show(task.who || 'c:tencho');
     const arriving = task.who && task.who !== memo.lastWho;
     memo.lastWho = task.who;
-    if (arriving && task.kind !== 'dialogue') {
+    if (arriving && task.kind !== 'dialogue' && task.kind !== 'reading') {
       scene.slot.append(h('p.arrival', { 'aria-live': 'polite' }, h('span.arrival__bell', { 'aria-hidden': 'true' }, '🔔'),
         STAFF.includes(task.who) ? `${charName(task.who, { short: true })} se acerca al mostrador` : `Entró ${charName(task.who, { short: true }) || 'un cliente'}`));
       try { app.audio.sfx('chime'); } catch { /* ignore */ }

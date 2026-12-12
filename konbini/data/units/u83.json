@@ -329,6 +329,47 @@
    ],
    "pos": "adv",
    "note": "Se escribe 渋々."
+  },
+  {
+   "id": "v:議長",
+   "jp": "議長",
+   "kana": "ぎちょう",
+   "es": [
+    "presidente de la sesión (el que dirige una asamblea)"
+   ],
+   "pos": "n",
+   "note": "Dirige el debate de un 議会 o una reunión. No es el presidente de una empresa ni del país."
+  },
+  {
+   "id": "v:くんれん",
+   "jp": "くんれん",
+   "kana": "くんれん",
+   "es": [
+    "entrenamiento (práctica disciplinada)",
+    "simulacro"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 訓練. 避難訓練 = simulacro de evacuación. En deportes se dice más 練習."
+  },
+  {
+   "id": "v:出会い",
+   "jp": "出会い",
+   "kana": "であい",
+   "es": [
+    "encuentro fortuito (conocer a alguien)"
+   ],
+   "pos": "n",
+   "note": "Del verbo 出会う: el momento en que alguien se cruza en tu vida. 運命の出会い."
+  },
+  {
+   "id": "v:ゆにゅう",
+   "jp": "ゆにゅう",
+   "kana": "ゆにゅう",
+   "es": [
+    "importar"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 輸入. Opuesto: 輸出."
   }
  ],
  "kanji": [

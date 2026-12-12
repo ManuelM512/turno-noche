@@ -24,7 +24,7 @@ const PUNCT_ONLY = /^[\p{P}\p{S}\s]+$/u;
 const PUNCT_ALL = /[\p{P}\p{S}\s]/gu;
 
 const KEYS = {
-  unit: ['id', 'n', 'level', 'title', 'theme', 'character', 'intro', 'kana', 'vocab', 'kanji', 'grammar', 'sentences', 'dialogue', '__file'],
+  unit: ['id', 'n', 'level', 'title', 'theme', 'character', 'intro', 'kana', 'vocab', 'kanji', 'grammar', 'sentences', 'dialogue', 'reading', '__file'],
   vocab: ['id', 'jp', 'kana', 'es', 'pos', 'note'],
   kanji: ['id', 'ch', 'es', 'on', 'kun', 'layout', 'parts', 'mn', 'words', 'confuse'],
   grammar: ['id', 'title', 'pattern', 'explain', 'contrast'],
@@ -32,7 +32,31 @@ const KEYS = {
   token: ['t', 'r', 'v', 'p', 'g', 'x'],
   build: ['chunks', 'alts'],
   dialogue: ['title', 'lines', 'questions', 'recap', 'hook'],
+  // lectura larga (optional): lines are {jp, es, tokens}; tokens add n (note) and u (underlined)
+  reading: ['kind', 'title', 'intro', 'paras', 'questions'],
+  readingLine: ['jp', 'es', 'tokens'],
+  readingQuestion: ['q', 'options', 'answer', 'why'],
+  readingToken: ['t', 'r', 'v', 'p', 'g', 'x', 'n', 'u'],
 };
+
+// Lectura larga bands per level: passage characters (no punctuation/whitespace) and question count.
+export const READING_CHARS = { N5: [100, 320], N4: [280, 520], N3: [450, 750] };
+export const READING_QUESTIONS = { N5: [2, 3], N4: [3, 4], N3: [4, 4] };
+export const READING_MAX_NOTES = 5;
+
+/** Every {jp, es, tokens} line of a reading: title, passage sentences, questions and options. */
+function readingLines(r) {
+  const out = [];
+  if (!isObj(r)) return out;
+  out.push(r.title);
+  for (const p of Array.isArray(r.paras) ? r.paras : []) for (const s of Array.isArray(p) ? p : []) out.push(s);
+  for (const q of Array.isArray(r.questions) ? r.questions : []) {
+    if (!isObj(q)) continue;
+    out.push(q.q);
+    for (const o of Array.isArray(q.options) ? q.options : []) out.push(o);
+  }
+  return out.filter(isObj);
+}
 
 const isStr = (x) => typeof x === 'string';
 const nonEmpty = (x) => isStr(x) && x.trim() !== '';
@@ -134,6 +158,10 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
       for (const g of arr(s.g)) if (isStr(g)) noteGrammar(g, s.id);
       for (const t of arr(s.tokens)) if (isObj(t) && isStr(t.g)) noteGrammar(t.g, s.id);
     }
+    // words read in the night's long reading count as used too (note tokens are not taught words)
+    for (const line of readingLines(u.reading)) {
+      for (const t of arr(line.tokens)) if (isObj(t) && isStr(t.v) && t.n === undefined) vocabUse[idx].add(t.v);
+    }
   });
 
   const firstEpisodeOf = new Map(); // character -> first unit idx
@@ -190,6 +218,59 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
       return [...new Set(bad)];
     };
     const kanjiMsg = (bad, where) => `kanji ${bad.join(' ')} in ${where} not taught in ${uid} or earlier (teach it in a "kanji" entry, or write it in kana)`;
+
+    // grammar reference taught by this unit or earlier
+    const gOkFor = (id, gid, where) => {
+      if (!grammarDef.has(gid)) err(id, 'grammar-ref', `${where} ${show(gid)} is not defined as grammar anywhere in the course`);
+      else if (grammarDef.get(gid) > idx) err(id, 'grammar-ref', `${where} ${gid} is taught later (${fileOf(list[grammarDef.get(gid)])}); sentences may only use grammar from ${uid} or earlier`);
+    };
+
+    /**
+     * Token rules shared by unit sentences and reading lines. sentG: the sentence's "g" array (or
+     * undefined). reading: allows note tokens (n, exempt from the taught-vocabulary rule) and u.
+     */
+    const checkTokens = (id, tokens, jp, sentG, { reading = false } = {}) => {
+      if (!Array.isArray(tokens) || tokens.length === 0) { err(id, 'tokens', '"tokens" must be a non-empty array'); return; }
+      let concat = '';
+      tokens.forEach((t, ti) => {
+        if (!isObj(t) || !isStr(t.t) || t.t === '') return err(id, 'tokens', `tokens[${ti}] must be an object with a non-empty "t"`);
+        concat += t.t;
+        const tid = `${id} token ${ti} ${show(t.t)}`;
+        unknownKeys(warn, t, reading ? KEYS.readingToken : KEYS.token, `token ${ti}`, id);
+        const note = reading && t.n !== undefined;
+        const marks = ['v', 'p', 'x'].filter((m) => t[m] !== undefined && t[m] !== false);
+        if (marks.length > 1) err(id, 'token-marks', `token ${ti} ${show(t.t)} is marked as ${marks.join(' and ')}; it must be exactly one of v (content word), p (particle), x (punctuation) or unmarked`);
+        if (t.p !== undefined && t.p !== true && t.p !== false) err(id, 'token-marks', `token ${ti} "p" must be true when present, got ${show(t.p)}`);
+        if (t.x !== undefined && t.x !== true && t.x !== false) err(id, 'token-marks', `token ${ti} "x" must be true when present, got ${show(t.x)}`);
+        if (reading && t.u !== undefined && t.u !== true && t.u !== false) err(id, 'token-marks', `token ${ti} "u" (underlined) must be true when present, got ${show(t.u)}`);
+        if (note) {
+          if (!nonEmpty(t.n)) err(id, 'reading-note', `${tid}: note "n" must be a non-empty Spanish gloss (shown as （注）)`);
+          if (t.v !== undefined) err(id, 'reading-note', `${tid} is a note token (n): it glosses a word the course does not teach, so it cannot also have "v"`);
+          if (t.x === true || t.p === true) err(id, 'reading-note', `${tid} is a note token (n): it cannot be punctuation or a particle`);
+        } else if (t.v !== undefined) {
+          if (!isStr(t.v) || !vocabDef.has(t.v)) err(id, 'token-vocab', `${tid}: v ${show(t.v)} is not a vocab id defined in the course`);
+          else if (vocabDef.get(t.v).idx > idx) err(id, 'token-vocab', `${tid}: v ${t.v} is taught later (${fileOf(list[vocabDef.get(t.v).idx])}); the i+1 rule allows only vocabulary from ${uid} or earlier`);
+        }
+        if (t.x === true && !PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is marked x (punctuation) but contains letters`);
+        if (t.x !== true && PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is punctuation and must be marked "x":true`);
+        if (t.p === true && hasKanji(t.t)) err(id, 'token-marks', `${tid} is marked as particle but contains kanji`);
+        if (t.g !== undefined) {
+          if (!isStr(t.g)) err(id, 'grammar-ref', `${tid}: "g" must be a grammar id`);
+          else {
+            gOkFor(id, t.g, `token ${ti} g`);
+            if (Array.isArray(sentG) && !sentG.includes(t.g)) warn(id, 'token-g-not-in-sentence', `${tid}: g ${t.g} is not listed in the sentence's "g" array`);
+          }
+        }
+        if (hasKanji(t.t)) {
+          if (!isStr(t.r) || t.r === '') {
+            if (note) err(id, 'reading-note', `${tid} is a note token with kanji, so "r" (its reading, always shown as furigana) is required`);
+            else err(id, 'token-reading', `${tid} has kanji, so "r" (reading in hiragana) is required`);
+          } else if (!chars(t.r).every(isHiragana)) err(id, 'token-reading', `${tid}: "r" ${show(t.r)} must be pure hiragana`);
+        } else if (t.r !== undefined) warn(id, 'token-reading', `${tid} has no kanji; "r" is unnecessary`);
+      });
+      if (isStr(jp) && concat !== jp) err(id, 'tokens-concat', `tokens concatenate to ${show(concat)} but jp is ${show(jp)} (they must be identical)`);
+    };
+    const checkReading = (r) => checkReadingFor({ uid, err, warn, checkTokens, kanjiProblems, kanjiMsg, kanaProblems, level: u.level }, r);
 
     // vocab
     const esSeen = new Map();
@@ -314,48 +395,11 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
         }
       }
       // grammar refs
-      const gOk = (gid, where) => {
-        if (!grammarDef.has(gid)) err(id, 'grammar-ref', `${where} ${show(gid)} is not defined as grammar anywhere in the course`);
-        else if (grammarDef.get(gid) > idx) err(id, 'grammar-ref', `${where} ${gid} is taught later (${fileOf(list[grammarDef.get(gid)])}); sentences may only use grammar from ${uid} or earlier`);
-      };
       if (s.g !== undefined && !Array.isArray(s.g)) err(id, 'sentence-g', '"g" must be an array of grammar ids');
-      for (const gid of arr(s.g)) gOk(gid, 'g');
+      for (const gid of arr(s.g)) gOkFor(id, gid, 'g');
 
       // tokens
-      if (!Array.isArray(s.tokens) || s.tokens.length === 0) {
-        err(id, 'tokens', '"tokens" must be a non-empty array');
-      } else {
-        let concat = '';
-        s.tokens.forEach((t, ti) => {
-          if (!isObj(t) || !isStr(t.t) || t.t === '') return err(id, 'tokens', `tokens[${ti}] must be an object with a non-empty "t"`);
-          concat += t.t;
-          const tid = `${id} token ${ti} ${show(t.t)}`;
-          unknownKeys(warn, t, KEYS.token, `token ${ti}`, id);
-          const marks = ['v', 'p', 'x'].filter((m) => t[m] !== undefined && t[m] !== false);
-          if (marks.length > 1) err(id, 'token-marks', `token ${ti} ${show(t.t)} is marked as ${marks.join(' and ')}; it must be exactly one of v (content word), p (particle), x (punctuation) or unmarked`);
-          if (t.p !== undefined && t.p !== true && t.p !== false) err(id, 'token-marks', `token ${ti} "p" must be true when present, got ${show(t.p)}`);
-          if (t.x !== undefined && t.x !== true && t.x !== false) err(id, 'token-marks', `token ${ti} "x" must be true when present, got ${show(t.x)}`);
-          if (t.v !== undefined) {
-            if (!isStr(t.v) || !vocabDef.has(t.v)) err(id, 'token-vocab', `${tid}: v ${show(t.v)} is not a vocab id defined in the course`);
-            else if (vocabDef.get(t.v).idx > idx) err(id, 'token-vocab', `${tid}: v ${t.v} is taught later (${fileOf(list[vocabDef.get(t.v).idx])}); the i+1 rule allows only vocabulary from ${uid} or earlier`);
-          }
-          if (t.x === true && !PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is marked x (punctuation) but contains letters`);
-          if (t.x !== true && PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is punctuation and must be marked "x":true`);
-          if (t.p === true && hasKanji(t.t)) err(id, 'token-marks', `${tid} is marked as particle but contains kanji`);
-          if (t.g !== undefined) {
-            if (!isStr(t.g)) err(id, 'grammar-ref', `${tid}: "g" must be a grammar id`);
-            else {
-              gOk(t.g, `token ${ti} g`);
-              if (Array.isArray(s.g) && !s.g.includes(t.g)) warn(id, 'token-g-not-in-sentence', `${tid}: g ${t.g} is not listed in the sentence's "g" array`);
-            }
-          }
-          if (hasKanji(t.t)) {
-            if (!isStr(t.r) || t.r === '') err(id, 'token-reading', `${tid} has kanji, so "r" (reading in hiragana) is required`);
-            else if (!chars(t.r).every(isHiragana)) err(id, 'token-reading', `${tid}: "r" ${show(t.r)} must be pure hiragana`);
-          } else if (t.r !== undefined) warn(id, 'token-reading', `${tid} has no kanji; "r" is unnecessary`);
-        });
-        if (isStr(s.jp) && concat !== s.jp) err(id, 'tokens-concat', `tokens concatenate to ${show(concat)} but jp is ${show(s.jp)} (they must be identical)`);
-      }
+      checkTokens(id, s.tokens, s.jp, s.g);
 
       // build
       if (s.build !== undefined) {
@@ -429,7 +473,79 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
       if (!nonEmpty(d.recap) && !first) warn(uid, 'dialogue-recap', `dialogue has no "recap" (only a character's first episode may omit it; ${u.character} appeared before)`);
       if (!nonEmpty(d.hook)) warn(uid, 'dialogue-hook', 'dialogue has no "hook" (the open thread for the next episode)');
     }
+
+    // lectura larga (optional)
+    if (u.reading !== undefined) checkReading(u.reading);
   });
+
+  // ---- lectura larga checks (called per unit above; uses that unit's closures through `ctx`)
+  function checkReadingFor(ctx, r) {
+    const { uid, err, warn, checkTokens, kanjiProblems, kanjiMsg, kanaProblems, level } = ctx;
+    const RID = 'reading';
+    if (!isObj(r)) { err(RID, 'reading-shape', '"reading" must be an object {kind, title, intro, paras, questions}'); return; }
+    unknownKeys(warn, r, KEYS.reading, 'reading', RID);
+    if (!nonEmpty(r.kind)) err(RID, 'reading-shape', '"kind" must be a non-empty Spanish label (carta, aviso, ensayo, diario…)');
+    if (!nonEmpty(r.intro)) err(RID, 'reading-shape', '"intro" must be a non-empty Spanish line (what this text is and who wrote it)');
+    const notes = [];
+    const line = (where, l) => {
+      const id = `${RID} ${where}`;
+      if (!isObj(l)) { err(id, 'reading-shape', `${where} must be an object {jp, es, tokens}`); return; }
+      unknownKeys(warn, l, KEYS.readingLine, where, id);
+      if (!nonEmpty(l.jp)) err(id, 'reading-shape', `${where}.jp must be a non-empty string`);
+      else if (/[ 　]/.test(l.jp)) err(id, 'sentence-space', `${where}.jp must not contain spaces (ASCII or full-width)`);
+      if (!nonEmpty(l.es)) warn(id, 'reading-es', `${where} has no Spanish "es" (the player sees it at the end, or with "ver en español")`);
+      checkTokens(id, l.tokens, l.jp, undefined, { reading: true });
+      // taught kanji/kana: everything but the note tokens (a kanji inside a note token is exempt)
+      const toks = arr(l.tokens).filter((t) => isObj(t) && isStr(t.t));
+      const plain = toks.filter((t) => t.n === undefined).map((t) => t.t).join('');
+      const badK = kanjiProblems(plain);
+      if (badK.length) err(id, 'kanji-untaught', kanjiMsg(badK, `${where} (gloss it as a note token "n" or write it in kana)`));
+      const badKana = kanaProblems(plain);
+      if (badKana.length) err(id, 'kana-untaught', `kana ${badKana.join(' ')} used in ${where} but not taught by ${uid} or earlier`);
+      for (const t of toks) if (t.n !== undefined && !notes.includes(t.t)) notes.push(t.t);
+    };
+    if (r.title === undefined) err(RID, 'reading-shape', '"title" is required ({jp, es, tokens})');
+    else line('title', r.title);
+    let passage = 0;
+    if (!Array.isArray(r.paras) || r.paras.length === 0) err(RID, 'reading-shape', '"paras" must be a non-empty array of paragraphs (each an array of {jp, es, tokens})');
+    else {
+      r.paras.forEach((p, pi) => {
+        if (!Array.isArray(p) || p.length === 0) { err(RID, 'reading-shape', `paras[${pi}] must be a non-empty array of sentences {jp, es, tokens}`); return; }
+        p.forEach((s, si) => {
+          line(`paras[${pi}][${si}]`, s);
+          if (isObj(s) && isStr(s.jp)) passage += chars(s.jp.replace(PUNCT_ALL, '')).length;
+        });
+      });
+    }
+    const qs = r.questions;
+    if (!Array.isArray(qs)) err(RID, 'reading-questions', '"questions" must be an array');
+    else {
+      if (qs.length < 2) err(RID, 'reading-questions', `a reading needs at least 2 questions, found ${qs.length}`);
+      qs.forEach((q, qi) => {
+        const where = `questions[${qi}]`;
+        const id = `${RID} ${where}`;
+        if (!isObj(q)) { err(id, 'reading-questions', `${where} must be an object {q, options, answer, why}`); return; }
+        unknownKeys(warn, q, KEYS.readingQuestion, where, id);
+        if (q.q === undefined) err(id, 'reading-questions', `${where} needs "q" ({jp, es, tokens}, the question in Japanese)`);
+        else line(`${where}.q`, q.q);
+        if (!Array.isArray(q.options) || q.options.length !== 4) err(id, 'reading-options', `${where}.options must have exactly 4 options, found ${Array.isArray(q.options) ? q.options.length : show(q.options)}`);
+        arr(q.options).forEach((o, oi) => line(`${where}.options[${oi}]`, o));
+        const jps = arr(q.options).map((o) => (isObj(o) && isStr(o.jp) ? o.jp : null)).filter((x) => x !== null);
+        if (new Set(jps).size !== jps.length) err(id, 'reading-options', `${where} has two identical options`);
+        const n = arr(q.options).length;
+        if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= n) err(id, 'reading-answer', `${where}.answer ${show(q.answer)} is out of range (expected 0..${Math.max(0, n - 1)})`);
+        if (!nonEmpty(q.why)) err(id, 'reading-why', `${where}.why must be a non-empty Spanish line (why that is the answer, pointing at the passage)`);
+      });
+      const answers = qs.filter(isObj).map((q) => q.answer);
+      if (answers.length >= 2 && answers.every((a) => a === answers[0])) warn(RID, 'reading-answers-same', `every right answer is option ${show(answers[0])}; vary the position`);
+      const qb = READING_QUESTIONS[level];
+      if (qb && (qs.length < qb[0] || qs.length > qb[1])) warn(RID, 'reading-question-count', `${level} readings have ${qb[0] === qb[1] ? qb[0] : `${qb[0]}–${qb[1]}`} questions, found ${qs.length}`);
+    }
+    if (notes.length > READING_MAX_NOTES) err(RID, 'reading-notes', `${notes.length} distinct note tokens (${notes.join(' ')}); at most ${READING_MAX_NOTES} per reading`);
+    const cb = READING_CHARS[level];
+    if (cb && Array.isArray(r.paras) && (passage < cb[0] || passage > cb[1])) warn(RID, 'reading-length', `passage has ${passage} characters; ${level} readings run ${cb[0]}–${cb[1]} (punctuation not counted)`);
+    return passage;
+  }
 
   // ---- results
   const keep = (i) => !only || only.has(i.file.replace(/\.json$/, ''));
@@ -437,16 +553,17 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
   const errors = kept.filter((i) => i.severity === 'error');
   const warnings = kept.filter((i) => i.severity === 'warning');
 
-  const stats = { units: 0, levels: {}, totals: { kana: 0, vocab: 0, kanji: 0, grammar: 0, sentences: 0 } };
+  const stats = { units: 0, levels: {}, totals: { kana: 0, vocab: 0, kanji: 0, grammar: 0, sentences: 0, readings: 0 } };
   for (const u of list) {
     if (only && !only.has(isStr(u.id) ? u.id : '')) continue;
     stats.units++;
-    const lv = (stats.levels[u.level] ??= { units: 0, kana: 0, vocab: 0, kanji: 0, grammar: 0, sentences: 0 });
+    const lv = (stats.levels[u.level] ??= { units: 0, kana: 0, vocab: 0, kanji: 0, grammar: 0, sentences: 0, readings: 0 });
     lv.units++;
     for (const f of ['kana', 'vocab', 'kanji', 'grammar', 'sentences']) {
       const c = arr(u[f]).length;
       lv[f] += c; stats.totals[f] += c;
     }
+    if (isObj(u.reading)) { lv.readings++; stats.totals.readings++; }
   }
   stats.errors = errors.length;
   stats.warnings = warnings.length;
@@ -510,8 +627,8 @@ function cli(argv) {
   printGroup('warn ', warnings);
 
   if (flags.includes('--summary')) {
-    console.log('\nLevel    units  kana  vocab  kanji  grammar  sentences');
-    const row = (n, o) => console.log(`${n.padEnd(8)} ${String(o.units ?? '').padStart(5)} ${String(o.kana).padStart(5)} ${String(o.vocab).padStart(6)} ${String(o.kanji).padStart(6)} ${String(o.grammar).padStart(8)} ${String(o.sentences).padStart(10)}`);
+    console.log('\nLevel    units  kana  vocab  kanji  grammar  sentences  readings');
+    const row = (n, o) => console.log(`${n.padEnd(8)} ${String(o.units ?? '').padStart(5)} ${String(o.kana).padStart(5)} ${String(o.vocab).padStart(6)} ${String(o.kanji).padStart(6)} ${String(o.grammar).padStart(8)} ${String(o.sentences).padStart(10)} ${String(o.readings ?? 0).padStart(9)}`);
     for (const lv of LEVELS) if (stats.levels[lv]) row(lv, stats.levels[lv]);
     row('total', { units: stats.units, ...stats.totals });
   }

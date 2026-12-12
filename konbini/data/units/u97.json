@@ -326,6 +326,37 @@
    ],
    "pos": "adv",
    "note": "Escrito 改めて; volver a hacerlo o sentirlo con más consciencia: 改めてお礼を言う."
+  },
+  {
+   "id": "v:いまに",
+   "jp": "いまに",
+   "kana": "いまに",
+   "es": [
+    "tarde o temprano (se prevé que va a pasar)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 今に. Predicción, a veces advertencia: 今に雨が降るよ = ya va a llover; 今に見ていろ = ya vas a ver. 今にも es en cualquier momento."
+  },
+  {
+   "id": "v:集中",
+   "jp": "集中",
+   "kana": "しゅうちゅう",
+   "es": [
+    "concentrarse (poner toda la atención en algo)"
+   ],
+   "pos": "vs",
+   "note": "勉強に集中する; 集中力 = capacidad de concentración."
+  },
+  {
+   "id": "v:外す",
+   "jp": "外す",
+   "kana": "はずす",
+   "es": [
+    "sacar (soltar lo que estaba puesto o enganchado)",
+    "apartarse"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; el intransitivo es 外れる (soltarse, errar). めがねを外す = sacarse los anteojos; 席を外す = ausentarse un momento."
   }
  ],
  "kanji": [

@@ -319,6 +319,38 @@
    ],
    "pos": "n",
    "note": "Se escribe 誇り. Ojo: 埃 (ほこり) es polvo, igual en sonido."
+  },
+  {
+   "id": "v:いっち",
+   "jp": "いっち",
+   "kana": "いっち",
+   "es": [
+    "coincidir (concordar)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 一致. 意見が一致する = las opiniones coinciden; 全員一致 = por unanimidad."
+  },
+  {
+   "id": "v:品",
+   "jp": "品",
+   "kana": "しな",
+   "es": [
+    "artículo (cosa que se vende)",
+    "calidad"
+   ],
+   "pos": "n",
+   "note": "品物 es lo mismo y se oye más. Como sufijo 〜品 se lee ひん (食品). 品が良い = es de buena calidad."
+  },
+  {
+   "id": "v:半ば",
+   "jp": "半ば",
+   "kana": "なかば",
+   "es": [
+    "a mediados de (la mitad de un período)",
+    "a medias"
+   ],
+   "pos": "n",
+   "note": "Lectura irregular: 半 = なか. 今月の半ば = a mediados de este mes. 半分 es la mitad en cantidad."
   }
  ],
  "kanji": [

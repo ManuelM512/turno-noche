@@ -51,7 +51,7 @@ konbini/
   css/        base.css, components.css, screens.css
   js/main.js  (arranque + router por hash)
   js/core/    rng.js dates.js kana.js conjugate.js srs.js grading.js content.js store.js
-              scheduler.js engine.js progress.js economy.js quests.js audio.js
+              scheduler.js engine.js progress.js economy.js quests.js audio.js reading.js
   js/ex/      un módulo por tipo de ejercicio (ver §7)
   js/ui/      home.js session.js results.js path.js libreta.js stats.js ajustes.js
               onboarding.js placement.js tienda.js descanso/*.js
@@ -98,13 +98,20 @@ Un ítem se define **una sola vez**, en la unidad donde se enseña.
   "dialogue":{ "title":"…", "lines":[{"narr":"Narración breve en español (acción, gesto)."},{"who":"c:tanaka","s":"s:u07-05"}],
                "questions":[{"q":"pregunta en español","options":["a","b","c"],"answer":0}],
                "recap":"1 línea en español: qué pasó en el episodio anterior de este habitual",
-               "hook":"1 línea en español: el gancho que queda abierto para su próximo episodio" }
+               "hook":"1 línea en español: el gancho que queda abierto para su próximo episodio" },
+  "reading":{ "kind":"carta",            // opcional (desde N5): la lectura larga de la noche (§11); etiqueta corta en español
+              "title":{ "jp":"…","es":"…","tokens":[…] },
+              "intro":"1 línea en español: qué es el texto y quién lo escribió",
+              "paras":[ [ { "jp":"…","es":"…","tokens":[…] } ] ],     // párrafos → oraciones
+              "questions":[{ "q":{ "jp","es","tokens" }, "options":[{ "jp","es","tokens" } ×4],
+                             "answer":0, "why":"en español: por qué, señalando el texto" }] }
 }
 ```
 Reglas de tokens: `t` superficie; `r` lectura en hiragana si `t` tiene kanji; `v` id del lema si es palabra de contenido; `p:true` partícula; `g` id de gramática si ese token **es** el punto gramatical (candidato a hueco); `x:true` puntuación. La concatenación de todos los `t` debe ser exactamente `jp`.
 **Regla i+1:** cada oración usa solo vocabulario, kanji y gramática de su unidad o anteriores. Un kanji aún no enseñado se escribe en kana.
 Líneas de diálogo: `{who, s}` (una oración de la unidad dicha por un personaje; el jugador es `c:you`) o `{narr}` (narración en español; lleva la historia cuando el japonés disponible todavía no alcanza). **Regla de kana:** ninguna palabra u oración usa un kana que todavía no fue enseñado (el katakana se enseña intercalado con las primeras noches de N5).
 `build` solo en oraciones con un orden natural claro (3–7 trozos); `alts` lista otros órdenes igual de correctos.
+**Lectura (`reading`).** Cada línea `{jp, es, tokens}` (título, oraciones, pregunta, opciones) sigue las reglas de tokens de arriba y la regla i+1 (solo lo enseñado en esta noche o antes), con dos agregados válidos solo acá: **token nota** `{"t":"筆者","r":"ひっしゃ","n":"quien escribe el texto"}` — una palabra no enseñada, glosada como los （注） del examen: queda fuera de la regla i+1 (sus kanji también), siempre muestra furigana, lleva `r` si tiene kanji y `n` no vacío, no lleva `v`; máximo 5 notas distintas (misma `t`) por lectura — y **subrayado** `"u":true` en los tokens del 下線部 por el que pregunta una pregunta. Preguntas: al menos 2, exactamente 4 opciones distintas, `answer` en rango, `why` no vacío. Avisos del validador: largo del texto (caracteres japoneses de los párrafos, sin puntuación ni espacios) fuera de N5 100–320 · N4 280–520 · N3 450–750; preguntas fuera de N5 2–3 · N4 3–4 · N3 4; todas las respuestas en la misma posición; una línea sin `es`. Las palabras de una lectura cuentan para la cobertura de vocabulario.
 
 ### data/index.json
 `{ "units":[{"id","n","level","title","theme","character","counts":{kana,vocab,kanji,grammar,sentences}}] }` — lo genera `tools/validate.mjs --write-index`.
@@ -219,6 +226,7 @@ state = {
   seen:    { [itemId]: ts },                 // ítems ya presentados
   units:   { [unitId]: { episodeDone, testedOut, completedAt } },
   medians: { [exerciseKind]: { n, median } },
+  readings:{ [unitId]: { right, of, best, tries, ms, at } },   // lectura larga (§11); falta en guardados viejos = {}
   turn:    null | Turn,                      // turno en curso (sobrevive a recargar)
   meta: {
     streak:  { count, best, lastDay /* gameDay */, francos, brokenAt, brokenCount },
@@ -261,3 +269,18 @@ Eventos (lista abierta, cada uno `{ type, ... }`): `furigana-off`, `leech`, `uni
 - **Noche piloto:** mientras no haya ninguna noche terminada, la noche 1 se completa en dos turnos (≈8 ítems + el resto con el episodio), sin que el tope diario la frene.
 - Una noche está **completa** cuando todos sus ítems fueron presentados y su episodio fue leído. La siguiente se habilita cuando la anterior está completa o salteada por prueba.
 - Tarjetas por tipo: kana `|r` ver→leer, `|p` sonido/romaji→elegir o escribir el kana; vocabulario `|r` japonés→significado, `|p` significado→escribir; kanji `|r` kanji→significado, `|p` lectura en palabra / partes; gramática `|r` hueco con opciones, `|p` hueco escrito / ordenar / conjugar.
+
+## 11. Lectura larga (`reading`)
+
+Al terminar una noche (desde N5), su **lectura larga**: un texto de varios párrafos (carta, aviso, diario, artículo…) escrito solo con lo enseñado hasta esa noche, seguido de preguntas de comprensión **en japonés**, como la sección de lectura del JLPT. Es práctica fuera del turno: no toca tarjetas ni el motor, no frena la noche siguiente y se puede repetir.
+
+- **Dónde:** `#/lectura?noche=N` (`js/ui/lectura.js`, ejercicio `js/ex/reading.js`, núcleo `js/core/reading.js`). En el cuaderno, la página de la noche muestra "Lectura larga" (cerrada / nueva / leída X de Y) junto a "Releer el episodio", y la lista marca "lectura ✓" en las noches con la lectura hecha. En el local, si hay una noche hecha con la lectura nunca leída, una tarjeta compacta "Lectura pendiente · noche N — «título»" junto a la sala de descanso.
+- **Cómo:** encabezado (`Lectura · noche N · tipo`, título tocable, la línea de intro, "≈ 550 caracteres · en el examen, unos 6 minutos": 1 minuto cada 100 caracteres, redondeado, mínimo 2), el texto entero por párrafos con glosa al tocar y furigana con la regla de §7, botón **Modo examen** (oculta todo el furigana salvo el de las notas; dura la sesión), los （注） debajo del texto. Después, las preguntas de a una debajo del texto (se puede volver a leer): "問い 1 / 4", la pregunta y 4 opciones en japonés (tocar una palabra glosa; elegir es con el botón numerado de la opción o las teclas 1–4); al elegir: correcta/incorrecta, el `why` y "ver en español". Al final: "Entendiste X de Y", tiempo contra el tiempo sugerido, palabras buscadas, traducción por párrafo (oculta hasta el final), los yenes de la primera vez, "Volver al cuaderno" y, si X < Y, "Leerla otra vez".
+- **Premio:** la primera vez que se completa la lectura de una noche, ¥25 (lo mismo que el encargo de leer un episodio); las repeticiones solo actualizan el registro (`readings[unitId]`: último resultado, mejor, intentos, tiempo, fecha).
+
+Criterios de aceptación:
+- Una noche sin `reading` no muestra nada; con `reading` y sin terminar, la entrada aparece cerrada y `#/lectura?noche=N` vuelve al cuaderno.
+- La lectura se completa solo con teclado (Tab/Enter, 1–4) y con el pulgar a 360 px sin scroll horizontal; respeta movimiento reducido.
+- Completarla guarda el registro y paga una sola vez; repetirla nunca vuelve a pagar ni toca tarjetas, turno, racha ni el avance de la noche.
+- Un guardado sin `readings` carga igual; exportar/importar lo conserva.
+- `node tools/validate.mjs` valida las lecturas (reglas de §4) y `--summary` cuenta `readings` por nivel.

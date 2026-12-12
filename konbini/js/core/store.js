@@ -27,9 +27,29 @@ export function defaultState(now = Date.now()) {
     seen: {},
     units: {},
     medians: {},
+    readings: {},
     turn: null,
     meta: defaultMeta(now),
   };
+}
+
+/** Lectura larga records: { [unitId]: { right, of, best, tries, ms, at } }; anything else is dropped. */
+function cleanReadings(raw) {
+  const out = {};
+  if (!isObj(raw)) return out;
+  for (const [id, r] of Object.entries(raw)) {
+    if (!isObj(r) || !/^u\d+$/.test(id)) continue;
+    const of = Math.max(0, Math.floor(num(r.of)));
+    const right = Math.max(0, Math.min(of, Math.floor(num(r.right))));
+    out[id] = {
+      right, of,
+      best: Math.max(right, Math.min(of, Math.floor(num(r.best)))),
+      tries: Math.max(1, Math.floor(num(r.tries, 1))),
+      ms: Math.max(0, num(r.ms)),
+      at: num(r.at, null),
+    };
+  }
+  return out;
 }
 
 function fillMeta(meta, now) {
@@ -117,6 +137,7 @@ export function migrate(raw, now = Date.now()) {
       if (isObj(m) && num(m.n) > 0 && num(m.median) > 0) st.medians[k] = { n: m.n, median: m.median };
     }
   }
+  st.readings = cleanReadings(raw.readings);
   st.turn = cleanTurn(raw.turn);
   st.meta = fillMeta(raw.meta, st.createdAt);
   st.v = VERSION;

@@ -337,6 +337,46 @@
    ],
    "pos": "vs",
    "note": "Se escribe 言い訳."
+  },
+  {
+   "id": "v:あらゆる",
+   "jp": "あらゆる",
+   "kana": "あらゆる",
+   "es": [
+    "todo tipo de… (sin excepción)"
+   ],
+   "pos": "pn",
+   "note": "Solo va ante sustantivo: あらゆる方法 = todos los métodos posibles. Se escribe también 有らゆる, raro."
+  },
+  {
+   "id": "v:語学",
+   "jp": "語学",
+   "kana": "ごがく",
+   "es": [
+    "estudio de idiomas (lenguas extranjeras)"
+   ],
+   "pos": "n",
+   "note": "語学留学 = viajar a estudiar un idioma; 語学力 = nivel de idioma."
+  },
+  {
+   "id": "v:出会う",
+   "jp": "出会う",
+   "kana": "であう",
+   "es": [
+    "toparse (con alguien o algo, o conocerlo por azar)"
+   ],
+   "pos": "v5",
+   "note": "会う es encontrarse con alguien a propósito; 出会う es dar con alguien por casualidad o conocerlo por primera vez: 友達と出会った."
+  },
+  {
+   "id": "v:読み",
+   "jp": "読み",
+   "kana": "よみ",
+   "es": [
+    "lectura (cómo se lee una palabra escrita)"
+   ],
+   "pos": "n",
+   "note": "漢字の読み = la lectura de un kanji. También 読み方. A veces es una previsión: 相手の読み."
   }
  ],
  "kanji": [

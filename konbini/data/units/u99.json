@@ -339,6 +339,36 @@
    ],
    "pos": "n",
    "note": "El tubo de humo."
+  },
+  {
+   "id": "v:いわゆる",
+   "jp": "いわゆる",
+   "kana": "いわゆる",
+   "es": [
+    "el llamado (lo que se dice comúnmente)"
+   ],
+   "pos": "pn",
+   "note": "Solo va ante sustantivo: いわゆる天才 = el así llamado genio. Se escribe 所謂, raro; se ve casi siempre en kana."
+  },
+  {
+   "id": "v:正午",
+   "jp": "正午",
+   "kana": "しょうご",
+   "es": [
+    "las doce del mediodía (en punto)"
+   ],
+   "pos": "n",
+   "note": "Hora exacta: 正午に始まる. 昼 es un período del día; 正午 es el momento de las 12."
+  },
+  {
+   "id": "v:はんばい",
+   "jp": "はんばい",
+   "kana": "はんばい",
+   "es": [
+    "vender (ofrecer al público, comercial)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 販売. 売る es lo cotidiano; 販売 se ve en avisos: 販売中 = a la venta."
   }
  ],
  "kanji": [

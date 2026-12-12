@@ -434,3 +434,133 @@ test('buildIndex follows the SPEC format', () => {
     counts: { kana: 0, vocab: 2, kanji: 1, grammar: 1, sentences: 8 },
   });
 });
+
+// ---- lectura larga (optional "reading")
+const RL = (toks, es = 'x') => ({ jp: toks.map((t) => t.t).join(''), es, tokens: toks });
+const MIZU = () => ({ t: '水', r: 'みず', v: 'v:水' });
+const WO = () => ({ t: 'を', p: true, g: 'g:wo-objeto' });
+const KUD = () => ({ t: 'ください', v: 'v:ください' });
+const MARU = () => ({ t: '。', x: true });
+const NOTE = (t = '筆者', r = 'ひっしゃ', n = 'quien escribe el texto') => ({ t, r, n });
+const rsent = () => RL([MIZU(), WO(), KUD(), MARU()], 'Agua, por favor.');
+const rq = (answer) => ({
+  q: RL([MIZU(), WO(), { t: '？', x: true }], '¿Agua?'),
+  options: [RL([MIZU()], 'agua'), RL([KUD()], 'por favor'), RL([MIZU(), WO()], 'agua (objeto)'), RL([MIZU(), WO(), KUD()], 'agua, por favor')],
+  answer, why: 'Lo dice el primer párrafo.',
+});
+// 4 paragraphs x 5 sentences x 6 characters = 120: inside the N5 band (100–320)
+function readingFx() {
+  return {
+    kind: 'carta', title: RL([MIZU(), NOTE()], 'El agua de quien escribe'), intro: 'Una carta de un cliente.',
+    paras: [0, 1, 2, 3].map(() => [0, 1, 2, 3, 4].map(() => rsent())),
+    questions: [rq(1), rq(2)],
+  };
+}
+const withReading = (fn) => Object.assign((c) => { U(c).reading = readingFx(); fn(U(c).reading, c); }, { raw: !!fn.raw });
+
+test('reading: a clean reading adds no issues and is counted in the stats', () => {
+  const r = run(withReading(() => {}));
+  assert.deepEqual(r.errors.map(formatIssue), []);
+  assert.deepEqual(r.warnings.map(formatIssue), []);
+  assert.equal(r.stats.levels.N5.readings, 1);
+  assert.equal(r.stats.levels.kana.readings, 0);
+  assert.equal(r.stats.totals.readings, 1);
+  // note tokens are exempt from the taught rules, kanji included (火 and 封 are not taught)
+  const n = run(withReading((rd) => { rd.paras[0][0] = RL([NOTE('火事', 'かじ', 'incendio'), { t: 'を', p: true }, KUD(), MARU()]); }));
+  assert.deepEqual(n.errors.map(formatIssue), []);
+});
+
+test('reading: shape errors', () => {
+  expectError((c) => { U(c).reading = 'x'; }, 'reading-shape', 'must be an object');
+  expectError(withReading((rd) => { rd.paras = []; }), 'reading-shape', 'paras');
+  expectError(withReading((rd) => { rd.paras[1] = []; }), 'reading-shape', 'paras[1]');
+  expectError(withReading((rd) => { delete rd.kind; }), 'reading-shape', 'kind');
+  expectError(withReading((rd) => { rd.intro = ''; }), 'reading-shape', 'intro');
+  expectError(withReading((rd) => { delete rd.title; }), 'reading-shape', 'title');
+  expectError(withReading((rd) => { rd.paras[0][0] = 'hola'; }), 'reading-shape', 'paras[0][0]');
+  expectError(withReading((rd) => { rd.paras[0][0].jp = '水を ください。'; rd.paras[0][0].tokens[2].t = ' ください'; }), 'sentence-space');
+});
+
+test('reading: token rules are the unit-sentence rules', () => {
+  expectError(withReading((rd) => { rd.paras[0][0].jp = '水をちょうだい。'; }), 'tokens-concat', 'paras[0][0]');
+  expectError(withReading((rd) => { delete rd.paras[2][1].tokens[0].r; }), 'token-reading', 'has kanji');
+  expectError(withReading((rd) => { delete rd.paras[0][0].tokens[3].x; }), 'token-marks', 'must be marked "x"');
+  expectError(withReading((rd) => { rd.questions[0].options[1].tokens[0].p = true; }), 'token-marks', 'marked as v and p');
+  expectError(withReading((rd) => { rd.paras[0][0].tokens[0].u = 'sí'; }), 'token-marks', '"u"');
+  expectError(withReading((rd) => { rd.paras[0][0].tokens[2].v = 'v:nada'; }), 'token-vocab', 'not a vocab id');
+  expectError(withReading((rd) => { rd.title.tokens[0].g = 'g:nada'; }), 'grammar-ref', 'not defined');
+  // the underline mark and note fields are only known inside readings
+  const ok = run(withReading((rd) => { rd.paras[0][0].tokens[0].u = true; }));
+  assert.equal(ok.errors.length + ok.warnings.length, 0);
+});
+
+test('reading: only what this night or earlier taught (vocab, grammar, kanji); notes exempt', () => {
+  // the reading sits in u01 but uses 水 (word, kanji) and を (grammar) taught in u02
+  const { errors } = run((c) => { c.units[0].reading = readingFx(); });
+  assert.ok(has(errors, 'token-vocab', 'taught later'), errors.map(formatIssue).join('\n'));
+  assert.ok(has(errors, 'grammar-ref', 'taught later'));
+  assert.ok(has(errors, 'kanji-untaught', 'not taught in u01'));
+  assert.ok(errors.every((e) => !formatIssue(e).includes('筆者')), 'the note token 筆者 is exempt');
+  expectError(withReading((rd) => { rd.paras[0][0].tokens.splice(0, 1, { t: '火', r: 'ひ' }); rd.paras[0][0].jp = '火をください。'; }), 'kanji-untaught', '火');
+});
+
+test('reading: note tokens', () => {
+  expectError(withReading((rd) => { delete rd.title.tokens[1].r; }), 'reading-note', 'note token with kanji');
+  expectError(withReading((rd) => { rd.title.tokens[1].n = ''; }), 'reading-note', 'non-empty Spanish gloss');
+  expectError(withReading((rd) => { rd.title.tokens[1].v = 'v:水'; }), 'reading-note', 'cannot also have "v"');
+  // a kana-only note needs no reading
+  const kanaNote = run(withReading((rd) => { rd.paras[0][0] = RL([{ t: 'あい', n: 'amor (nota)' }, MARU()]); }));
+  assert.deepEqual(kanaNote.errors.map(formatIssue), []);
+  // at most 5 distinct notes (the same note twice counts once)
+  const notes = (k) => withReading((rd) => {
+    const words = [['一', 'いち'], ['二', 'に'], ['三', 'さん'], ['四', 'よん'], ['五', 'ご'], ['六', 'ろく']].slice(0, k);
+    rd.paras[3][4] = RL([...words.map(([t, r]) => NOTE(t, r, 'número')), NOTE(), MARU()]);
+  });
+  expectError(notes(5), 'reading-notes', 'at most 5');
+  assert.equal(run(notes(4)).errors.length, 0, '4 new + 筆者 = 5 distinct notes is fine');
+});
+
+test('reading: questions', () => {
+  expectError(withReading((rd) => { rd.questions = [rq(0)]; }), 'reading-questions', 'at least 2');
+  expectError(withReading((rd) => { rd.questions = 'x'; }), 'reading-questions', 'must be an array');
+  expectError(withReading((rd) => { rd.questions[0].options.pop(); }), 'reading-options', 'exactly 4');
+  expectError(withReading((rd) => { rd.questions[1].options.push(RL([KUD(), MARU()])); }), 'reading-options', 'found 5');
+  expectError(withReading((rd) => { rd.questions[0].answer = 4; }), 'reading-answer', 'out of range');
+  expectError(withReading((rd) => { rd.questions[0].answer = '1'; }), 'reading-answer');
+  expectError(withReading((rd) => { rd.questions[1].why = ' '; }), 'reading-why');
+  expectError(withReading((rd) => { delete rd.questions[1].why; }), 'reading-why');
+  expectError(withReading((rd) => { rd.questions[0].options[3] = RL([MIZU()]); }), 'reading-options', 'identical');
+  expectError(withReading((rd) => { delete rd.questions[0].q; }), 'reading-questions', '"q"');
+});
+
+test('reading: warnings (length band, question count, same answer index, missing Spanish)', () => {
+  expectWarning(withReading((rd) => { rd.paras = [[rsent()]]; }), 'reading-length', 'passage has 6 characters; N5 readings run 100–320');
+  expectWarning(withReading((rd) => { rd.paras = Array.from({ length: 11 }, () => [0, 1, 2, 3, 4].map(() => rsent())); }), 'reading-length', '330');
+  expectWarning(withReading((rd) => { rd.questions = [rq(0), rq(1), rq(2), rq(3)]; }), 'reading-question-count', 'N5 readings have 2–3 questions, found 4');
+  expectWarning(withReading((rd) => { rd.questions = [rq(2), rq(2)]; }), 'reading-answers-same', 'option 2');
+  expectWarning(withReading((rd) => { delete rd.paras[1][2].es; }), 'reading-es', 'paras[1][2]');
+  expectWarning(withReading((rd) => { rd.questions[0].options[2].es = ''; }), 'reading-es', 'questions[0].options[2]');
+  expectWarning(withReading((rd) => { rd.title.extra = 1; }), 'unknown-field', 'extra');
+  // N4 band: 280–520 characters and 3–4 questions
+  const n4 = run(withReading((rd, c) => { U(c).level = 'N4'; }));
+  assert.ok(has(n4.warnings, 'reading-length', 'N4 readings run 280–520'));
+  assert.ok(has(n4.warnings, 'reading-question-count', 'N4 readings have 3–4'));
+});
+
+test('reading: words used only in a reading count for vocab coverage', () => {
+  const extra = (c) => { U(c).vocab.push({ id: 'v:いい', jp: 'いい', kana: 'いい', es: ['bueno'], pos: 'adj-i' }); };
+  expectWarning(extra, 'vocab-coverage', 'v:いい');
+  const used = run(withReading((rd, c) => { extra(c); rd.questions[0].options[0] = RL([{ t: 'いい', v: 'v:いい' }], 'bueno'); }));
+  assert.ok(!has(used.warnings, 'vocab-coverage'), used.warnings.map(formatIssue).join('\n'));
+  // a later unit's reading (within two nights) counts too
+  const later = run((c) => {
+    extra(c);
+    const u3 = clone(c.units[1]);
+    Object.assign(u3, { id: 'u03', n: 3, vocab: [], kanji: [], grammar: [], sentences: u3.sentences.map((s, i) => ({ ...s, id: `s:u03-0${i + 1}` })) });
+    u3.dialogue = { ...u3.dialogue, lines: u3.dialogue.lines.map((l, i) => ({ ...l, s: `s:u03-0${i + 1}` })) };
+    u3.reading = readingFx();
+    u3.reading.paras[0][0] = RL([{ t: 'いい', v: 'v:いい' }, MARU()]);
+    c.units.push(u3);
+  });
+  assert.ok(!has(later.warnings, 'vocab-coverage', 'v:いい'), later.warnings.map(formatIssue).join('\n'));
+});

@@ -328,6 +328,46 @@
    ],
    "pos": "n",
    "note": "Pena por algo que no se pudo hacer o decir. 心残りだ / 心残りがある. Se lee こころのこり, con の."
+  },
+  {
+   "id": "v:化学",
+   "jp": "化学",
+   "kana": "かがく",
+   "es": [
+    "química"
+   ],
+   "pos": "n",
+   "note": "Se escribe 化学. Suena igual que 科学 (ciencia); a veces se dice ばけがく para distinguirlas."
+  },
+  {
+   "id": "v:国語",
+   "jp": "国語",
+   "kana": "こくご",
+   "es": [
+    "lengua nacional (el japonés como materia escolar)"
+   ],
+   "pos": "n",
+   "note": "En una escuela japonesa es la materia «Lengua». Para extranjeros se dice 日本語."
+  },
+  {
+   "id": "v:手品",
+   "jp": "手品",
+   "kana": "てじな",
+   "es": [
+    "truco de magia (con las manos)"
+   ],
+   "pos": "n",
+   "note": "Lectura irregular: 品 = じな. 手品をする, 手品を見せる."
+  },
+  {
+   "id": "v:りえき",
+   "jp": "りえき",
+   "kana": "りえき",
+   "es": [
+    "ganancia (lo que deja un negocio)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 利益. 利益を上げる = obtener ganancias. Opuesto: 損 (pérdida)."
   }
  ],
  "kanji": [

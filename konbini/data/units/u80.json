@@ -361,6 +361,46 @@
    ],
    "pos": "n",
    "note": "Lectura mixta: 土 se lee ど (no つち). El terraplén del río frente al local."
+  },
+  {
+   "id": "v:集まり",
+   "jp": "集まり",
+   "kana": "あつまり",
+   "es": [
+    "juntada (reunión informal de gente)"
+   ],
+   "pos": "n",
+   "note": "Del verbo 集まる. 会合 es más formal; 友達の集まり."
+  },
+  {
+   "id": "v:きゅうげき",
+   "jp": "きゅうげき",
+   "kana": "きゅうげき",
+   "es": [
+    "abrupto (cambio repentino y fuerte)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe 急激. 急激な変化 / 急激に増える. 急速 es veloz y sostenido; 急に es de repente."
+  },
+  {
+   "id": "v:ちへいせん",
+   "jp": "ちへいせん",
+   "kana": "ちへいせん",
+   "es": [
+    "horizonte (el que se ve en tierra)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 地平線. El horizonte del mar es 水平線."
+  },
+  {
+   "id": "v:ゆいいつ",
+   "jp": "ゆいいつ",
+   "kana": "ゆいいつ",
+   "es": [
+    "único (uno solo de su clase)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 唯一. 唯一の方法 = el único método. Es más enfático que 一つだけ."
   }
  ],
  "kanji": [

@@ -335,6 +335,46 @@
    ],
    "pos": "adv",
    "note": "Con と o する: caminar sin firmeza por debilidad o edad."
+  },
+  {
+   "id": "v:会合",
+   "jp": "会合",
+   "kana": "かいごう",
+   "es": [
+    "junta (reunión de miembros o interesados)"
+   ],
+   "pos": "vs",
+   "note": "会議 es la reunión de trabajo para decidir; 会合 reúne a gente de un grupo (vecinos, club); 集まり es más informal."
+  },
+  {
+   "id": "v:支店",
+   "jp": "支店",
+   "kana": "してん",
+   "es": [
+    "sucursal"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 本店 (casa central)."
+  },
+  {
+   "id": "v:しんせん",
+   "jp": "しんせん",
+   "kana": "しんせん",
+   "es": [
+    "fresco (comida, aire)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe 新鮮. 新しい no se dice de la comida: 新鮮な魚, 新鮮な空気."
+  },
+  {
+   "id": "v:ぶんせき",
+   "jp": "ぶんせき",
+   "kana": "ぶんせき",
+   "es": [
+    "analizar (descomponer para entender)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 分析. データを分析する."
   }
  ],
  "kanji": [

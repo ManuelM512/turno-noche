@@ -324,6 +324,37 @@
    ],
    "pos": "exp",
    "note": "Solo antes de un sustantivo: 単なるうわさ. No se usa solo."
+  },
+  {
+   "id": "v:いっそう",
+   "jp": "いっそう",
+   "kana": "いっそう",
+   "es": [
+    "más (con mayor intensidad que antes)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 一層. Algo que ya es así se acentúa: 一層努力する. Más formal que もっと; casi igual que 一段と."
+  },
+  {
+   "id": "v:左右",
+   "jp": "左右",
+   "kana": "さゆう",
+   "es": [
+    "izquierda y derecha (ambos lados)",
+    "influir (decidir el rumbo de)"
+   ],
+   "pos": "vs",
+   "note": "Como verbo: 天気に左右される = depender del clima; 運命を左右する."
+  },
+  {
+   "id": "v:図書",
+   "jp": "図書",
+   "kana": "としょ",
+   "es": [
+    "libros (de una biblioteca, formal)"
+   ],
+   "pos": "n",
+   "note": "Aparece en 図書館 y 図書室; 図書券 = vale para libros."
   }
  ],
  "kanji": [

@@ -336,6 +336,48 @@
    ],
    "pos": "n",
    "note": "Quien tiene más edad."
+  },
+  {
+   "id": "v:あくま",
+   "jp": "あくま",
+   "kana": "あくま",
+   "es": [
+    "demonio (diablo)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 悪魔."
+  },
+  {
+   "id": "v:学者",
+   "jp": "学者",
+   "kana": "がくしゃ",
+   "es": [
+    "académico (persona dedicada al saber)",
+    "erudito"
+   ],
+   "pos": "n",
+   "note": "Se dice de quien se dedica al estudio como profesión: 言語学者 = lingüista. No es 学生 (estudiante)."
+  },
+  {
+   "id": "v:せいひん",
+   "jp": "せいひん",
+   "kana": "せいひん",
+   "es": [
+    "producto manufacturado (de una fábrica)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 製品. 商品 es lo que se vende; 製品 es lo que se fabrica: 電気製品 = electrodomésticos."
+  },
+  {
+   "id": "v:学ぶ",
+   "jp": "学ぶ",
+   "kana": "まなぶ",
+   "es": [
+    "aprender (adquirir saber, más formal)",
+    "estudiar"
+   ],
+   "pos": "v5",
+   "note": "習う = aprender de un maestro una destreza; 勉強する = estudiar. 学ぶ es más escrito y sirve para el saber y la experiencia: 経験から学ぶ."
   }
  ],
  "kanji": [

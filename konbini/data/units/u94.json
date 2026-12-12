@@ -318,6 +318,36 @@
    ],
    "pos": "adv",
    "note": "Se dice de la nieve que cae sin ruido."
+  },
+  {
+   "id": "v:急速",
+   "jp": "急速",
+   "kana": "きゅうそく",
+   "es": [
+    "acelerado (de avance muy rápido)"
+   ],
+   "pos": "adj-na",
+   "note": "急速な発展, 急速に進む. 急激 es brusco y fuerte; 急に es de repente. No se dice de la velocidad de una persona o un coche: ahí va 速い."
+  },
+  {
+   "id": "v:週",
+   "jp": "週",
+   "kana": "しゅう",
+   "es": [
+    "semana (como período del calendario)"
+   ],
+   "pos": "n",
+   "note": "今週, 来週, 週末. 〜週間 cuenta la duración (二週間)."
+  },
+  {
+   "id": "v:入場",
+   "jp": "入場",
+   "kana": "にゅうじょう",
+   "es": [
+    "entrada (ingreso a un recinto)"
+   ],
+   "pos": "vs",
+   "note": "入場券 = entrada; 入場料 = precio de entrada; 入場無料 = entrada libre. Opuesto: 退場."
   }
  ],
  "kanji": [

@@ -326,6 +326,36 @@
    ],
    "pos": "v5",
    "note": "Se escribe 譲る. Godan. Ceder un asiento, un lugar o un precio: 席をゆずる."
+  },
+  {
+   "id": "v:意外",
+   "jp": "意外",
+   "kana": "いがい",
+   "es": [
+    "inesperado (distinto de lo que se pensaba)"
+   ],
+   "pos": "adj-na",
+   "note": "意外な結果; 意外と／意外に = sorprendentemente: 意外と簡単だった."
+  },
+  {
+   "id": "v:国会",
+   "jp": "国会",
+   "kana": "こっかい",
+   "es": [
+    "Congreso (parlamento nacional)"
+   ],
+   "pos": "n",
+   "note": "El del país entero; 議会 es el de una ciudad o provincia. 国会議員 = legislador nacional."
+  },
+  {
+   "id": "v:てつや",
+   "jp": "てつや",
+   "kana": "てつや",
+   "es": [
+    "noche en vela (sin dormir por trabajo o estudio)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 徹夜. 徹夜で勉強する. 夜更かし es trasnochar por gusto; 徹夜 es toda la noche."
   }
  ],
  "kanji": [

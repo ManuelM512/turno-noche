@@ -1,0 +1,1145 @@
+[
+ {
+  "jp": "明かり",
+  "kana": "あかり",
+  "type": "Noun",
+  "spell": "明かり",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 65
+ },
+ {
+  "jp": "上手い",
+  "kana": "うまい",
+  "type": "Adjective, い-adjective",
+  "spell": "うまい",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 65
+ },
+ {
+  "jp": "少女",
+  "kana": "しょうじょ",
+  "type": "Noun",
+  "spell": "少女",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 65
+ },
+ {
+  "jp": "一言",
+  "kana": "ひとこと",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "一言",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 65
+ },
+ {
+  "jp": "売れる",
+  "kana": "うれる",
+  "type": "Verb, Ichidan verb, Intransitive verb",
+  "spell": "売れる",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 66
+ },
+ {
+  "jp": "期待",
+  "kana": "きたい",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "期待",
+  "untaught": "",
+  "earliest": 66,
+  "unit": 66
+ },
+ {
+  "jp": "少年",
+  "kana": "しょうねん",
+  "type": "Noun",
+  "spell": "少年",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 66
+ },
+ {
+  "jp": "一人一人",
+  "kana": "ひとりひとり",
+  "type": "Noun, Suffix",
+  "spell": "一人一人",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 66
+ },
+ {
+  "jp": "お昼",
+  "kana": "おひる",
+  "type": "Noun",
+  "spell": "お昼",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 67
+ },
+ {
+  "jp": "食品",
+  "kana": "しょくひん",
+  "type": "Noun",
+  "spell": "食品",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 67
+ },
+ {
+  "jp": "大部分",
+  "kana": "だいぶぶん",
+  "type": "Noun",
+  "spell": "大部分",
+  "untaught": "",
+  "earliest": 67,
+  "unit": 67
+ },
+ {
+  "jp": "品",
+  "kana": "ひん",
+  "type": "Noun",
+  "spell": "〜品",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 67
+ },
+ {
+  "jp": "会",
+  "kana": "かい",
+  "type": "Noun, Suffix",
+  "spell": "会",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 68
+ },
+ {
+  "jp": "書斎",
+  "kana": "しょさい",
+  "type": "Noun",
+  "spell": "しょさい",
+  "untaught": "斎",
+  "earliest": 65,
+  "unit": 68
+ },
+ {
+  "jp": "再び",
+  "kana": "ふたたび",
+  "type": "Adverb",
+  "spell": "ふたたび",
+  "untaught": "再",
+  "earliest": 65,
+  "unit": 68
+ },
+ {
+  "jp": "部分",
+  "kana": "ぶぶん",
+  "type": "Noun",
+  "spell": "部分",
+  "untaught": "",
+  "earliest": 67,
+  "unit": 68
+ },
+ {
+  "jp": "会計",
+  "kana": "かいけい",
+  "type": "Noun",
+  "spell": "会計",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 69
+ },
+ {
+  "jp": "資本",
+  "kana": "しほん",
+  "type": "Noun",
+  "spell": "資本",
+  "untaught": "",
+  "earliest": 69,
+  "unit": 69
+ },
+ {
+  "jp": "書物",
+  "kana": "しょもつ",
+  "type": "Noun",
+  "spell": "書物",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 69
+ },
+ {
+  "jp": "分",
+  "kana": "ぶん",
+  "type": "Noun, Suffix",
+  "spell": "分",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 69
+ },
+ {
+  "jp": "会合",
+  "kana": "かいごう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "会合",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 70
+ },
+ {
+  "jp": "支店",
+  "kana": "してん",
+  "type": "Noun",
+  "spell": "支店",
+  "untaught": "",
+  "earliest": 66,
+  "unit": 70
+ },
+ {
+  "jp": "新鮮",
+  "kana": "しんせん",
+  "type": "Adjective, な-adjective",
+  "spell": "しんせん",
+  "untaught": "鮮",
+  "earliest": 65,
+  "unit": 70
+ },
+ {
+  "jp": "分析",
+  "kana": "ぶんせき",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "ぶんせき",
+  "untaught": "析",
+  "earliest": 65,
+  "unit": 70
+ },
+ {
+  "jp": "開始",
+  "kana": "かいし",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "開始",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 71
+ },
+ {
+  "jp": "身長",
+  "kana": "しんちょう",
+  "type": "Noun",
+  "spell": "しんちょう",
+  "untaught": "身",
+  "earliest": 65,
+  "unit": 71
+ },
+ {
+  "jp": "長期",
+  "kana": "ちょうき",
+  "type": "Noun",
+  "spell": "長期",
+  "untaught": "",
+  "earliest": 66,
+  "unit": 71
+ },
+ {
+  "jp": "文明",
+  "kana": "ぶんめい",
+  "type": "Noun",
+  "spell": "文明",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 71
+ },
+ {
+  "jp": "外出",
+  "kana": "がいしゅつ",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "外出",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 72
+ },
+ {
+  "jp": "少しも",
+  "kana": "すこしも",
+  "type": "Adverb",
+  "spell": "すこしも",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 72
+ },
+ {
+  "jp": "分野",
+  "kana": "ぶんや",
+  "type": "Noun",
+  "spell": "分野",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 72
+ },
+ {
+  "jp": "明確",
+  "kana": "めいかく",
+  "type": "Adjective, な-adjective",
+  "spell": "明確",
+  "untaught": "",
+  "earliest": 72,
+  "unit": 72
+ },
+ {
+  "jp": "明らか",
+  "kana": "あきらか",
+  "type": "Adjective, な-adjective",
+  "spell": "明らか",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 73
+ },
+ {
+  "jp": "学",
+  "kana": "がく",
+  "type": "Noun, Suffix",
+  "spell": "〜学",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 73
+ },
+ {
+  "jp": "青年",
+  "kana": "せいねん",
+  "type": "Noun",
+  "spell": "青年",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 73
+ },
+ {
+  "jp": "真っ赤",
+  "kana": "まっか",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "真っ赤",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 73
+ },
+ {
+  "jp": "悪魔",
+  "kana": "あくま",
+  "type": "Noun",
+  "spell": "あくま",
+  "untaught": "魔",
+  "earliest": 65,
+  "unit": 74
+ },
+ {
+  "jp": "学者",
+  "kana": "がくしゃ",
+  "type": "Noun",
+  "spell": "学者",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 74
+ },
+ {
+  "jp": "製品",
+  "kana": "せいひん",
+  "type": "Noun",
+  "spell": "せいひん",
+  "untaught": "製",
+  "earliest": 65,
+  "unit": 74
+ },
+ {
+  "jp": "学ぶ",
+  "kana": "まなぶ",
+  "type": "Verb, Godan verb, Transitive verb",
+  "spell": "学ぶ",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 74
+ },
+ {
+  "jp": "一種",
+  "kana": "いっしゅ",
+  "type": "Noun, Adverb",
+  "spell": "一種",
+  "untaught": "",
+  "earliest": 75,
+  "unit": 75
+ },
+ {
+  "jp": "学習",
+  "kana": "がくしゅう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "学習",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 75
+ },
+ {
+  "jp": "大会",
+  "kana": "たいかい",
+  "type": "Noun",
+  "spell": "大会",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 75
+ },
+ {
+  "jp": "万一",
+  "kana": "まんいち",
+  "type": "Noun, Adverb",
+  "spell": "万一",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 75
+ },
+ {
+  "jp": "学問",
+  "kana": "がくもん",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "学問",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 76
+ },
+ {
+  "jp": "記者",
+  "kana": "きしゃ",
+  "type": "Noun",
+  "spell": "記者",
+  "untaught": "",
+  "earliest": 75,
+  "unit": 76
+ },
+ {
+  "jp": "大した",
+  "kana": "たいした",
+  "type": "Pre-noun adjectival",
+  "spell": "たいした",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 76
+ },
+ {
+  "jp": "味方",
+  "kana": "みかた",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "味方",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 76
+ },
+ {
+  "jp": "記憶",
+  "kana": "きおく",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "きおく",
+  "untaught": "憶",
+  "earliest": 65,
+  "unit": 77
+ },
+ {
+  "jp": "大半",
+  "kana": "たいはん",
+  "type": "Noun, Adverbial Noun",
+  "spell": "大半",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 77
+ },
+ {
+  "jp": "取れる",
+  "kana": "とれる",
+  "type": "Verb, Ichidan verb, Intransitive verb, Transitive verb",
+  "spell": "取れる",
+  "untaught": "",
+  "earliest": 77,
+  "unit": 77
+ },
+ {
+  "jp": "魅力",
+  "kana": "みりょく",
+  "type": "Noun",
+  "spell": "みりょく",
+  "untaught": "魅",
+  "earliest": 65,
+  "unit": 77
+ },
+ {
+  "jp": "収める",
+  "kana": "おさめる",
+  "type": "Verb, Ichidan verb, Transitive verb",
+  "spell": "収める",
+  "untaught": "",
+  "earliest": 78,
+  "unit": 78
+ },
+ {
+  "jp": "気に入る",
+  "kana": "きにいる",
+  "type": "Verb, Godan verb, Expression",
+  "spell": "気に入る",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 78
+ },
+ {
+  "jp": "多少",
+  "kana": "たしょう",
+  "type": "Noun, Adverb",
+  "spell": "多少",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 78
+ },
+ {
+  "jp": "飯",
+  "kana": "めし",
+  "type": "Noun",
+  "spell": "飯",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 78
+ },
+ {
+  "jp": "明ける",
+  "kana": "あける",
+  "type": "Verb, Ichidan verb, Transitive verb",
+  "spell": "明ける",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 79
+ },
+ {
+  "jp": "基本",
+  "kana": "きほん",
+  "type": "Noun",
+  "spell": "きほん",
+  "untaught": "基",
+  "earliest": 65,
+  "unit": 79
+ },
+ {
+  "jp": "男子",
+  "kana": "だんし",
+  "type": "Noun",
+  "spell": "男子",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 79
+ },
+ {
+  "jp": "木曜",
+  "kana": "もくよう",
+  "type": "Noun, Adverbial Noun",
+  "spell": "木曜",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 79
+ },
+ {
+  "jp": "集まり",
+  "kana": "あつまり",
+  "type": "Noun",
+  "spell": "集まり",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 80
+ },
+ {
+  "jp": "急激",
+  "kana": "きゅうげき",
+  "type": "Adjective, な-adjective",
+  "spell": "きゅうげき",
+  "untaught": "激",
+  "earliest": 65,
+  "unit": 80
+ },
+ {
+  "jp": "地平線",
+  "kana": "ちへいせん",
+  "type": "Noun",
+  "spell": "ちへいせん",
+  "untaught": "線",
+  "earliest": 65,
+  "unit": 80
+ },
+ {
+  "jp": "唯一",
+  "kana": "ゆいいつ",
+  "type": "Noun, Adverbial Noun",
+  "spell": "ゆいいつ",
+  "untaught": "唯",
+  "earliest": 65,
+  "unit": 80
+ },
+ {
+  "jp": "新た",
+  "kana": "あらた",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "新た",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 81
+ },
+ {
+  "jp": "協力",
+  "kana": "きょうりょく",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "きょうりょく",
+  "untaught": "協",
+  "earliest": 65,
+  "unit": 81
+ },
+ {
+  "jp": "昼食",
+  "kana": "ちゅうしょく",
+  "type": "Noun",
+  "spell": "昼食",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 81
+ },
+ {
+  "jp": "夕べ",
+  "kana": "ゆうべ",
+  "type": "Noun, Adverbial Noun",
+  "spell": "夕べ",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 81
+ },
+ {
+  "jp": "議会",
+  "kana": "ぎかい",
+  "type": "Noun",
+  "spell": "議会",
+  "untaught": "",
+  "earliest": 82,
+  "unit": 82
+ },
+ {
+  "jp": "強力",
+  "kana": "きょうりょく",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "強力",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 82
+ },
+ {
+  "jp": "通学",
+  "kana": "つうがく",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "通学",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 82
+ },
+ {
+  "jp": "輸出",
+  "kana": "ゆしゅつ",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "ゆしゅつ",
+  "untaught": "輸",
+  "earliest": 65,
+  "unit": 82
+ },
+ {
+  "jp": "議長",
+  "kana": "ぎちょう",
+  "type": "Noun",
+  "spell": "議長",
+  "untaught": "",
+  "earliest": 82,
+  "unit": 83
+ },
+ {
+  "jp": "訓練",
+  "kana": "くんれん",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "くんれん",
+  "untaught": "訓練",
+  "earliest": 65,
+  "unit": 83
+ },
+ {
+  "jp": "出会い",
+  "kana": "であい",
+  "type": "Noun",
+  "spell": "出会い",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 83
+ },
+ {
+  "jp": "輸入",
+  "kana": "ゆにゅう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "ゆにゅう",
+  "untaught": "輸",
+  "earliest": 65,
+  "unit": 83
+ },
+ {
+  "jp": "有らゆる",
+  "kana": "あらゆる",
+  "type": "Pre-noun adjectival",
+  "spell": "あらゆる",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 84
+ },
+ {
+  "jp": "語学",
+  "kana": "ごがく",
+  "type": "Noun",
+  "spell": "語学",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 84
+ },
+ {
+  "jp": "出会う",
+  "kana": "であう",
+  "type": "Verb",
+  "spell": "出会う",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 84
+ },
+ {
+  "jp": "読み",
+  "kana": "よみ",
+  "type": "Noun",
+  "spell": "読み",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 84
+ },
+ {
+  "jp": "化学",
+  "kana": "かがく",
+  "type": "Noun",
+  "spell": "化学",
+  "untaught": "",
+  "earliest": 85,
+  "unit": 85
+ },
+ {
+  "jp": "国語",
+  "kana": "こくご",
+  "type": "Noun",
+  "spell": "国語",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 85
+ },
+ {
+  "jp": "手品",
+  "kana": "てじな",
+  "type": "Noun",
+  "spell": "手品",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 85
+ },
+ {
+  "jp": "利益",
+  "kana": "りえき",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "りえき",
+  "untaught": "益",
+  "earliest": 65,
+  "unit": 85
+ },
+ {
+  "jp": "国家",
+  "kana": "こっか",
+  "type": "Noun",
+  "spell": "国家",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 86
+ },
+ {
+  "jp": "哲学",
+  "kana": "てつがく",
+  "type": "Noun",
+  "spell": "てつがく",
+  "untaught": "哲",
+  "earliest": 65,
+  "unit": 86
+ },
+ {
+  "jp": "利口",
+  "kana": "りこう",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "利口",
+  "untaught": "",
+  "earliest": 86,
+  "unit": 86
+ },
+ {
+  "jp": "分ける",
+  "kana": "わける",
+  "type": "Verb, Ichidan verb, Transitive verb",
+  "spell": "分ける",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 86
+ },
+ {
+  "jp": "意外",
+  "kana": "いがい",
+  "type": "Adjective, な-adjective, Adverb",
+  "spell": "意外",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 87
+ },
+ {
+  "jp": "国会",
+  "kana": "こっかい",
+  "type": "Noun",
+  "spell": "国会",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 87
+ },
+ {
+  "jp": "徹夜",
+  "kana": "てつや",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "てつや",
+  "untaught": "徹",
+  "earliest": 65,
+  "unit": 87
+ },
+ {
+  "jp": "一家",
+  "kana": "いっか",
+  "type": "Noun",
+  "spell": "一家",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 88
+ },
+ {
+  "jp": "国境",
+  "kana": "こっきょう",
+  "type": "Noun",
+  "spell": "こっきょう",
+  "untaught": "境",
+  "earliest": 65,
+  "unit": 88
+ },
+ {
+  "jp": "同一",
+  "kana": "どういつ",
+  "type": "Adjective, な-adjective",
+  "spell": "同一",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 88
+ },
+ {
+  "jp": "一瞬",
+  "kana": "いっしゅん",
+  "type": "Noun",
+  "spell": "いっしゅん",
+  "untaught": "瞬",
+  "earliest": 65,
+  "unit": 89
+ },
+ {
+  "jp": "今後",
+  "kana": "こんご",
+  "type": "Noun, Adverbial Noun",
+  "spell": "今後",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 89
+ },
+ {
+  "jp": "都会",
+  "kana": "とかい",
+  "type": "Noun",
+  "spell": "都会",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 89
+ },
+ {
+  "jp": "外交",
+  "kana": "がいこう",
+  "type": "Noun",
+  "spell": "外交",
+  "untaught": "",
+  "earliest": 90,
+  "unit": 90
+ },
+ {
+  "jp": "作品",
+  "kana": "さくひん",
+  "type": "Noun",
+  "spell": "作品",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 90
+ },
+ {
+  "jp": "読書",
+  "kana": "どくしょ",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "読書",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 90
+ },
+ {
+  "jp": "一層",
+  "kana": "いっそう",
+  "type": "Noun, Adverb",
+  "spell": "いっそう",
+  "untaught": "層",
+  "earliest": 65,
+  "unit": 91
+ },
+ {
+  "jp": "左右",
+  "kana": "さゆう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "左右",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 91
+ },
+ {
+  "jp": "図書",
+  "kana": "としょ",
+  "type": "Noun",
+  "spell": "図書",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 91
+ },
+ {
+  "jp": "一体",
+  "kana": "いったい",
+  "type": "Noun, Adverb",
+  "spell": "一体",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 92
+ },
+ {
+  "jp": "刺激",
+  "kana": "しげき",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "しげき",
+  "untaught": "刺激",
+  "earliest": 65,
+  "unit": 92
+ },
+ {
+  "jp": "土地",
+  "kana": "とち",
+  "type": "Noun",
+  "spell": "土地",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 92
+ },
+ {
+  "jp": "一致",
+  "kana": "いっち",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "いっち",
+  "untaught": "致",
+  "earliest": 65,
+  "unit": 93
+ },
+ {
+  "jp": "品",
+  "kana": "しな",
+  "type": "Noun",
+  "spell": "品",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 93
+ },
+ {
+  "jp": "半ば",
+  "kana": "なかば",
+  "type": "Noun, Adverbial Noun, Suffix, Adverbial noun",
+  "spell": "半ば",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 93
+ },
+ {
+  "jp": "急速",
+  "kana": "きゅうそく",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "急速",
+  "untaught": "",
+  "earliest": 94,
+  "unit": 94
+ },
+ {
+  "jp": "週",
+  "kana": "しゅう",
+  "type": "Noun, Suffix",
+  "spell": "週",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 94
+ },
+ {
+  "jp": "入場",
+  "kana": "にゅうじょう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "入場",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 94
+ },
+ {
+  "jp": "一般",
+  "kana": "いっぱん",
+  "type": "Noun, Adjective, な-adjective",
+  "spell": "いっぱん",
+  "untaught": "般",
+  "earliest": 65,
+  "unit": 95
+ },
+ {
+  "jp": "収穫",
+  "kana": "しゅうかく",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "しゅうかく",
+  "untaught": "穫",
+  "earliest": 65,
+  "unit": 95
+ },
+ {
+  "jp": "博物館",
+  "kana": "はくぶつかん",
+  "type": "Noun",
+  "spell": "はくぶつかん",
+  "untaught": "博",
+  "earliest": 65,
+  "unit": 95
+ },
+ {
+  "jp": "一方",
+  "kana": "いっぽう",
+  "type": "Noun",
+  "spell": "一方",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 96
+ },
+ {
+  "jp": "集団",
+  "kana": "しゅうだん",
+  "type": "Noun",
+  "spell": "しゅうだん",
+  "untaught": "団",
+  "earliest": 65,
+  "unit": 96
+ },
+ {
+  "jp": "激しい",
+  "kana": "はげしい",
+  "type": "Adjective, い-adjective",
+  "spell": "はげしい",
+  "untaught": "激",
+  "earliest": 65,
+  "unit": 96
+ },
+ {
+  "jp": "今に",
+  "kana": "いまに",
+  "type": "Adverb",
+  "spell": "いまに",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 97
+ },
+ {
+  "jp": "集中",
+  "kana": "しゅうちゅう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "集中",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 97
+ },
+ {
+  "jp": "外す",
+  "kana": "はずす",
+  "type": "Verb, Godan verb, Transitive verb",
+  "spell": "外す",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 97
+ },
+ {
+  "jp": "今にも",
+  "kana": "いまにも",
+  "type": "Adverb",
+  "spell": "いまにも",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 98
+ },
+ {
+  "jp": "使用",
+  "kana": "しよう",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "使用",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 98
+ },
+ {
+  "jp": "発明",
+  "kana": "はつめい",
+  "type": "Noun, Adjective, な-adjective, Verb, Suru verb",
+  "spell": "発明",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 98
+ },
+ {
+  "jp": "所謂",
+  "kana": "いわゆる",
+  "type": "Pre-noun adjectival",
+  "spell": "いわゆる",
+  "untaught": "謂",
+  "earliest": 65,
+  "unit": 99
+ },
+ {
+  "jp": "正午",
+  "kana": "しょうご",
+  "type": "Noun, Adverbial Noun",
+  "spell": "正午",
+  "untaught": "",
+  "earliest": 65,
+  "unit": 99
+ },
+ {
+  "jp": "販売",
+  "kana": "はんばい",
+  "type": "Noun, Verb, Suru verb",
+  "spell": "はんばい",
+  "untaught": "販",
+  "earliest": 65,
+  "unit": 99
+ }
+]

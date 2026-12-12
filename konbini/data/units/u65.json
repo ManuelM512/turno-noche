@@ -356,6 +356,48 @@
    ],
    "pos": "n",
    "note": "Funda plástica plana para guardar hojas sueltas."
+  },
+  {
+   "id": "v:明かり",
+   "jp": "明かり",
+   "kana": "あかり",
+   "es": [
+    "luz encendida (de una lámpara o ventana)",
+    "claridad"
+   ],
+   "pos": "n",
+   "note": "電気 es la luz del cuarto o la electricidad y 光 el brillo; 明かりをつける = prender la luz, 窓の明かり = la luz de la ventana."
+  },
+  {
+   "id": "v:うまい",
+   "jp": "うまい",
+   "kana": "うまい",
+   "es": [
+    "muy bueno (haciendo algo)",
+    "rico (sabroso; coloquial)"
+   ],
+   "pos": "adj-i",
+   "note": "Se escribe 上手い o 旨い. Para habilidad, 上手 (じょうず) es más neutro; うまい es más coloquial. Con comida suena informal: en trato cortés se dice おいしい."
+  },
+  {
+   "id": "v:少女",
+   "jp": "少女",
+   "kana": "しょうじょ",
+   "es": [
+    "muchacha (de niña a adolescente)"
+   ],
+   "pos": "n",
+   "note": "Par de 少年. En la charla se dice 女の子; 少女 suena a literatura o noticia."
+  },
+  {
+   "id": "v:一言",
+   "jp": "一言",
+   "kana": "ひとこと",
+   "es": [
+    "una palabra (una sola frase corta)"
+   ],
+   "pos": "n",
+   "note": "一言だけ言う = decir apenas unas palabras; 一言も〜ない = ni una palabra."
   }
  ],
  "kanji": [

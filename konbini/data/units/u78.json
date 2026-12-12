@@ -358,6 +358,49 @@
    ],
    "pos": "v5",
    "note": "Intransitivo: ストレスがたまる. El transitivo es ためる."
+  },
+  {
+   "id": "v:収める",
+   "jp": "収める",
+   "kana": "おさめる",
+   "es": [
+    "obtener (un resultado: 成功を収める)",
+    "guardar (dejar dentro de algo)"
+   ],
+   "pos": "v1",
+   "note": "成功を収める = tener éxito. Intransitivo: 収まる (quedar guardado, calmarse). No es 納める (pagar, entregar)."
+  },
+  {
+   "id": "v:気に入る",
+   "jp": "気に入る",
+   "kana": "きにいる",
+   "es": [
+    "agradarle (a uno, lo que ve o prueba)"
+   ],
+   "pos": "exp",
+   "note": "Conjuga como el godan 入る (気に入った, 気に入ります). この服が気に入りました = me gustó este vestido."
+  },
+  {
+   "id": "v:多少",
+   "jp": "多少",
+   "kana": "たしょう",
+   "es": [
+    "algo (en cierta medida)",
+    "poco o mucho (cantidad)"
+   ],
+   "pos": "adv",
+   "note": "多少は分かる = entiendo algo. También 多少の + sustantivo: 多少の違い = una diferencia leve."
+  },
+  {
+   "id": "v:飯",
+   "jp": "飯",
+   "kana": "めし",
+   "es": [
+    "comida (rudo, de varón)",
+    "arroz"
+   ],
+   "pos": "n",
+   "note": "Habla brusca y de varón: 飯を食う. En trato cortés se dice ごはん; sonaría mal con un cliente o un superior."
   }
  ],
  "kanji": [

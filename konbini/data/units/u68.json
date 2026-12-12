@@ -337,6 +337,47 @@
    ],
    "pos": "n",
    "note": "Falso amigo del inglés «claim»: en japonés es una queja, no un derecho."
+  },
+  {
+   "id": "v:会",
+   "jp": "会",
+   "kana": "かい",
+   "es": [
+    "encuentro (reunión social organizada)",
+    "asociación (club)"
+   ],
+   "pos": "n",
+   "note": "Se pega a otra palabra: 歓迎会 = fiesta de bienvenida. 会合 es una junta formal; 集まり, una juntada informal."
+  },
+  {
+   "id": "v:しょさい",
+   "jp": "しょさい",
+   "kana": "しょさい",
+   "es": [
+    "despacho (cuarto de estudio en casa)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 書斎. Es el cuarto donde alguien lee y escribe en su casa."
+  },
+  {
+   "id": "v:ふたたび",
+   "jp": "ふたたび",
+   "kana": "ふたたび",
+   "es": [
+    "de nuevo (más escrito que また)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 再び. また es lo cotidiano; ふたたび suena más escrito o solemne: ふたたび会う."
+  },
+  {
+   "id": "v:部分",
+   "jp": "部分",
+   "kana": "ぶぶん",
+   "es": [
+    "parte (de un todo)"
+   ],
+   "pos": "n",
+   "note": "Un trozo de algo que forma un conjunto: 大事な部分. No es 分 (ぶん), que es la porción que le toca a alguien."
   }
  ],
  "kanji": [

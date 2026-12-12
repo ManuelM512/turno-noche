@@ -326,6 +326,36 @@
    ],
    "pos": "adv",
    "note": "Se escribe 次第に. Con un cambio sostenido y sin acción deliberada: 次第に暗くなる."
+  },
+  {
+   "id": "v:いっしゅん",
+   "jp": "いっしゅん",
+   "kana": "いっしゅん",
+   "es": [
+    "un instante (un abrir y cerrar de ojos)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 一瞬. 一瞬で = en un instante; 一瞬の出来事."
+  },
+  {
+   "id": "v:今後",
+   "jp": "今後",
+   "kana": "こんご",
+   "es": [
+    "de acá en más (en adelante, formal)"
+   ],
+   "pos": "n",
+   "note": "今後は気をつけます = de ahora en más tendré cuidado. これから es más hablado. 今後ともよろしく = fórmula de cortesía."
+  },
+  {
+   "id": "v:都会",
+   "jp": "都会",
+   "kana": "とかい",
+   "es": [
+    "gran ciudad (lo urbano, frente al campo)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 田舎 (campo). Es la ciudad grande con sus comodidades, no un pueblo chico."
   }
  ],
  "kanji": [

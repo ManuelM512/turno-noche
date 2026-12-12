@@ -9,6 +9,7 @@ import { placeholder } from './placeholder.js';
 import cuaderno from './cuaderno.js';
 import episodio from './episodio.js';
 import prueba from './prueba.js';
+import lectura from './lectura.js';
 import libreta from './libreta.js';
 import tienda from './tienda.js';
 import ajustes from './ajustes.js';
@@ -22,6 +23,7 @@ export function registerAll() {
   registerScreen(cuaderno);
   registerScreen(episodio);
   registerScreen(prueba);
+  registerScreen(lectura);
   registerScreen(libreta);
   registerScreen(tienda);
   registerScreen(ajustes);

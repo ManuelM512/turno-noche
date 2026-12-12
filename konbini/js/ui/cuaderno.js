@@ -2,6 +2,7 @@
 // and one page per night (what it teaches, the grammar reference, progress, the episode to re-read).
 import { unitStatus } from '../core/engine.js';
 import { rankFor } from '../core/progress.js';
+import { readingStatus } from '../core/reading.js';
 import { h, storefront, avatar, charName, fmt, rubyNodes, renderSentence, stripWave, closeGloss } from './dom.js';
 import { cartelCard } from './carteles.js';
 import { agendaLink } from './install.js';
@@ -27,7 +28,11 @@ function nightRow(app, u, st) {
   const pct = st.total ? st.introduced / st.total : 0;
   let end;
   if (u.stub) end = h('span.night__state', h('span', 'próximamente'));
-  else if (st.status === 'done') end = h('span.night__state', h('span.night__done', { 'aria-label': 'Hecha' }, '済'), rec.testedOut && !rec.completedAt ? h('span', 'rendida') : null);
+  else if (st.status === 'done') {
+    const readDone = !!(u.reading && app.state.readings && app.state.readings[u.id]);
+    end = h('span.night__state', h('span.night__done', { 'aria-label': 'Hecha' }, '済'), rec.testedOut && !rec.completedAt ? h('span', 'rendida') : null,
+      readDone ? h('span.night__rd', { title: 'Lectura larga leída' }, 'lectura ✓') : null);
+  }
   else if (st.status === 'progress') end = h('span.night__state', h('span.night__go', 'Seguir'), h('span', `${st.introduced} / ${st.total}`));
   else if (st.status === 'available') end = h('span.night__state', h('span.night__go', 'Empezar'));
   else end = h('span.night__state', h('span', { 'aria-hidden': 'true' }, '🔒'));
@@ -35,7 +40,7 @@ function nightRow(app, u, st) {
     ? h('div.segbar.segbar--slim', { role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(st.total), 'aria-valuenow': String(st.introduced), 'aria-label': 'Avance de la noche' },
       Array.from({ length: 10 }, (_, i) => h('i', { class: i < Math.round(pct * 10) ? 'is-done' : '' })))
     : null;
-  const label = `Noche ${u.n}: ${u.title}. ${STATE_TEXT[key]}.`;
+  const label = `Noche ${u.n}: ${u.title}. ${STATE_TEXT[key]}.${st.status === 'done' && u.reading && app.state.readings && app.state.readings[u.id] ? ' Lectura larga leída.' : ''}`;
   return h('a.night', {
     href: `#/cuaderno?noche=${u.n}`, class: `night--${st.status === 'done' ? 'done' : st.status}${u.stub ? ' night--stub' : ''}${frontier ? ' is-frontier' : ''}`,
     'aria-label': label, dataset: { n: u.n },
@@ -97,6 +102,18 @@ function grammarCard(app, g, unit) {
     sids.length ? h('div.gram__ex', h('p.gram__ex-label', 'Así suena en el local'), sids.map((id) => sentenceFor(app, app.content.sentences[id]))) : null);
 }
 
+/** The night's long reading: locked until the night is done / nueva / leída X de Y (best result). */
+function readingEntry(u, rd) {
+  const kind = u.reading && u.reading.kind ? ` · ${u.reading.kind}` : '';
+  if (!rd.open) {
+    return h('p.btn.btn--secondary.btn--block.rd-entry.is-locked', { 'aria-disabled': 'true', dataset: { act: 'reading' } },
+      h('span', { 'aria-hidden': 'true' }, '🔒 '), 'Lectura larga', h('span.rd-entry__state', ' · se abre al terminar la noche'));
+  }
+  const state = rd.done ? `leída ${rd.best} de ${rd.of}` : 'nueva';
+  return h('a.btn.btn--moon.btn--block.rd-entry', { href: `#/lectura?noche=${u.n}`, dataset: { act: 'reading' }, 'aria-label': `Lectura larga${kind}: ${state}` },
+    h('span', { 'aria-hidden': 'true' }, '📰 '), 'Lectura larga', h('span.rd-entry__state', { class: rd.done ? '' : 'is-new' }, ` · ${state}`));
+}
+
 function mountNight(view, app, n) {
   const c = app.content;
   const u = c.unitByN[n] || c.units.find((x) => x.n === n);
@@ -151,6 +168,9 @@ function mountNight(view, app, n) {
       h('a.btn.btn--secondary.btn--block', { href: `#/prueba?noche=${u.n}`, dataset: { act: 'testout' } }, 'Rendir la noche'),
       h('p.small.soft', 'Rendirla es una prueba de unas diez preguntas: con 85 % o más de aciertos, la noche queda hecha y lo que traía pasa a repasarse de a poco.'));
   }
+  // the long reading (lectura larga): opens with the night, like the episode re-read
+  const rd = readingStatus(app.state, c, u.id);
+  if (rd.has) actions.append(readingEntry(u, rd));
   main.append(h('section.nb-progress',
     h('h2.section-title', 'Tu avance'),
     h('div.nb-progress__row', h('div.segbar.segbar--slim', { role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(total), 'aria-valuenow': String(intro) },

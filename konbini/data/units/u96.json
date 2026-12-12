@@ -327,6 +327,37 @@
    ],
    "pos": "n",
    "note": "Con total entrega: 命がけで守る. Se usa con で o の."
+  },
+  {
+   "id": "v:一方",
+   "jp": "一方",
+   "kana": "いっぽう",
+   "es": [
+    "por otro lado (en contraste)",
+    "un lado (de dos)"
+   ],
+   "pos": "conj",
+   "note": "一方で〜 = por otro lado, mientras que. 増える一方 = no para de aumentar. 一方通行 = mano única."
+  },
+  {
+   "id": "v:しゅうだん",
+   "jp": "しゅうだん",
+   "kana": "しゅうだん",
+   "es": [
+    "grupo (conjunto organizado de personas)"
+   ],
+   "pos": "n",
+   "note": "Se escribe 集団. 集団で行動する = actuar en grupo. Opuesto: 個人 (individuo)."
+  },
+  {
+   "id": "v:はげしい",
+   "jp": "はげしい",
+   "kana": "はげしい",
+   "es": [
+    "intenso (violento, muy fuerte)"
+   ],
+   "pos": "adj-i",
+   "note": "Se escribe 激しい. 激しい雨 = lluvia torrencial; 激しい競争 = competencia feroz. Implica violencia o intensidad, no solo fuerza."
   }
  ],
  "kanji": [

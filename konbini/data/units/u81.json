@@ -344,6 +344,47 @@
    ],
    "pos": "adv",
    "note": "Lectura ひとばん, no いちばん."
+  },
+  {
+   "id": "v:新た",
+   "jp": "新た",
+   "kana": "あらた",
+   "es": [
+    "renovado (que empieza de nuevo)"
+   ],
+   "pos": "adj-na",
+   "note": "新たな問題 / 新たに始める = empezar de nuevo. 新しい describe algo nuevo; 新た subraya el recomienzo."
+  },
+  {
+   "id": "v:きょうりょく",
+   "jp": "きょうりょく",
+   "kana": "きょうりょく",
+   "es": [
+    "colaborar (trabajar juntos con un fin)"
+   ],
+   "pos": "vs",
+   "note": "Se escribe 協力. Suena igual que 強力 (potente, u82). ご協力ありがとうございます."
+  },
+  {
+   "id": "v:昼食",
+   "jp": "昼食",
+   "kana": "ちゅうしょく",
+   "es": [
+    "almuerzo (formal)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 昼ご飯: se ve en menús y avisos. 昼食をとる."
+  },
+  {
+   "id": "v:夕べ",
+   "jp": "夕べ",
+   "kana": "ゆうべ",
+   "es": [
+    "anoche",
+    "atardecer (literario)"
+   ],
+   "pos": "n",
+   "note": "夕べ = la noche pasada; lectura irregular. Más formal: 昨夜 (さくや). Como atardecer es literario (音楽の夕べ)."
   }
  ],
  "kanji": [

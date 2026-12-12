@@ -339,6 +339,46 @@
    ],
    "pos": "n",
    "note": "«Antes del mediodía»; también adverbial: 午前中に来てください."
+  },
+  {
+   "id": "v:開始",
+   "jp": "開始",
+   "kana": "かいし",
+   "es": [
+    "inicio (arranque oficial de algo)"
+   ],
+   "pos": "vs",
+   "note": "Aparece en anuncios y reglamentos: 試合開始, 営業開始. 始める y 始まる son lo cotidiano."
+  },
+  {
+   "id": "v:しんちょう",
+   "jp": "しんちょう",
+   "kana": "しんちょう",
+   "es": [
+    "estatura"
+   ],
+   "pos": "n",
+   "note": "Se escribe 身長. Es la altura de una persona: 身長が高い／低い."
+  },
+  {
+   "id": "v:長期",
+   "jp": "長期",
+   "kana": "ちょうき",
+   "es": [
+    "largo plazo (período largo)"
+   ],
+   "pos": "n",
+   "note": "Opuesto: 短期. 長期の休み = vacaciones largas."
+  },
+  {
+   "id": "v:文明",
+   "jp": "文明",
+   "kana": "ぶんめい",
+   "es": [
+    "civilización"
+   ],
+   "pos": "n",
+   "note": "No es 文化 (cultura). Se dice de sociedades con desarrollo material: 古代文明."
   }
  ],
  "kanji": [

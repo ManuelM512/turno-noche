@@ -326,6 +326,48 @@
    ],
    "pos": "v5",
    "note": "Verbo godan (抱え込まない). Figurado: no pedir ayuda: 一人で抱え込む."
+  },
+  {
+   "id": "v:国家",
+   "jp": "国家",
+   "kana": "こっか",
+   "es": [
+    "Estado (la nación como organización política)"
+   ],
+   "pos": "n",
+   "note": "国家試験 = examen estatal. 国 es el país en general; 国家 es el país como Estado. Con っ: こっか."
+  },
+  {
+   "id": "v:てつがく",
+   "jp": "てつがく",
+   "kana": "てつがく",
+   "es": [
+    "filosofía"
+   ],
+   "pos": "n",
+   "note": "Se escribe 哲学."
+  },
+  {
+   "id": "v:利口",
+   "jp": "利口",
+   "kana": "りこう",
+   "es": [
+    "vivo (de mente ágil)",
+    "juicioso (que se porta bien)"
+   ],
+   "pos": "adj-na",
+   "note": "Se dice sobre todo de chicos y animales: 利口な子. Dicho de un adulto suena condescendiente: para elogiar se dice 頭がいい."
+  },
+  {
+   "id": "v:分ける",
+   "jp": "分ける",
+   "kana": "わける",
+   "es": [
+    "dividir (en partes o grupos)",
+    "repartir"
+   ],
+   "pos": "v1",
+   "note": "Transitivo; el intransitivo es 分かれる (dividirse). No es 分かる (entender): 二つに分ける."
   }
  ],
  "kanji": [

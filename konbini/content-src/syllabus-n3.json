@@ -323,6 +323,48 @@
      ],
      "pos": "n",
      "note": "Funda plástica plana para guardar hojas sueltas."
+    },
+    {
+     "jp": "明かり",
+     "kana": "あかり",
+     "es": [
+      "luz encendida (de una lámpara o ventana)",
+      "claridad"
+     ],
+     "pos": "n",
+     "note": "電気 es la luz del cuarto o la electricidad y 光 el brillo; 明かりをつける = prender la luz, 窓の明かり = la luz de la ventana.",
+     "lectura": true
+    },
+    {
+     "jp": "うまい",
+     "kana": "うまい",
+     "es": [
+      "muy bueno (haciendo algo)",
+      "rico (sabroso; coloquial)"
+     ],
+     "pos": "adj-i",
+     "note": "Se escribe 上手い o 旨い. Para habilidad, 上手 (じょうず) es más neutro; うまい es más coloquial. Con comida suena informal: en trato cortés se dice おいしい.",
+     "lectura": true
+    },
+    {
+     "jp": "少女",
+     "kana": "しょうじょ",
+     "es": [
+      "muchacha (de niña a adolescente)"
+     ],
+     "pos": "n",
+     "note": "Par de 少年. En la charla se dice 女の子; 少女 suena a literatura o noticia.",
+     "lectura": true
+    },
+    {
+     "jp": "一言",
+     "kana": "ひとこと",
+     "es": [
+      "una palabra (una sola frase corta)"
+     ],
+     "pos": "n",
+     "note": "一言だけ言う = decir apenas unas palabras; 一言も〜ない = ni una palabra.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -671,6 +713,47 @@
      ],
      "pos": "adv",
      "note": "Disfrutar sin presión: のんびりする. Tono positivo."
+    },
+    {
+     "jp": "売れる",
+     "kana": "うれる",
+     "es": [
+      "venderse (tener salida)"
+     ],
+     "pos": "v1",
+     "note": "Intransitivo; el transitivo es 売る (vender): この本はよく売れる = este libro se vende mucho.",
+     "lectura": true
+    },
+    {
+     "jp": "期待",
+     "kana": "きたい",
+     "es": [
+      "esperar algo bueno (tener expectativas)",
+      "expectativa"
+     ],
+     "pos": "vs",
+     "note": "No es esperar en una fila (待つ): es confiar en que algo saldrá bien. 期待する, 期待している.",
+     "lectura": true
+    },
+    {
+     "jp": "少年",
+     "kana": "しょうねん",
+     "es": [
+      "muchacho (de niño a adolescente)"
+     ],
+     "pos": "n",
+     "note": "Par de 少女. En la charla se dice 男の子; 少年 suena a noticia o literatura (少年野球).",
+     "lectura": true
+    },
+    {
+     "jp": "一人一人",
+     "kana": "ひとりひとり",
+     "es": [
+      "cada uno (de a uno, por separado)"
+     ],
+     "pos": "n",
+     "note": "Lectura irregular: 一人 = ひとり, repetido. Se usa como adverbio: 一人一人に話す = hablar con cada uno.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -1020,6 +1103,47 @@
      ],
      "pos": "n",
      "note": "後輩; en kana por 後輩. Par: 先輩."
+    },
+    {
+     "jp": "お昼",
+     "kana": "おひる",
+     "es": [
+      "mediodía (hora del almuerzo)",
+      "almuerzo"
+     ],
+     "pos": "n",
+     "note": "Más amable que 昼. También es la comida: お昼を食べる.",
+     "lectura": true
+    },
+    {
+     "jp": "食品",
+     "kana": "しょくひん",
+     "es": [
+      "producto alimenticio (alimento que se vende)"
+     ],
+     "pos": "n",
+     "note": "食べ物 es lo que se come en general; 食品 es lo que se elabora o se vende: 食品売り場 = sección de alimentos.",
+     "lectura": true
+    },
+    {
+     "jp": "大部分",
+     "kana": "だいぶぶん",
+     "es": [
+      "la mayor parte (casi todo)"
+     ],
+     "pos": "n",
+     "note": "大部分の人, 大部分は〜. Más fuerte que 大半 (que es la mayoría, más de la mitad).",
+     "lectura": true
+    },
+    {
+     "jp": "〜品",
+     "kana": "ひん",
+     "es": [
+      "artículos de… (productos de un tipo)"
+     ],
+     "pos": "ctr",
+     "note": "Sufijo que se pega a una palabra: 食料品, 日用品, 輸入品. Solo, 品 se lee しな (u93).",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -1369,6 +1493,47 @@
      ],
      "pos": "n",
      "note": "Falso amigo del inglés «claim»: en japonés es una queja, no un derecho."
+    },
+    {
+     "jp": "会",
+     "kana": "かい",
+     "es": [
+      "encuentro (reunión social organizada)",
+      "asociación (club)"
+     ],
+     "pos": "n",
+     "note": "Se pega a otra palabra: 歓迎会 = fiesta de bienvenida. 会合 es una junta formal; 集まり, una juntada informal.",
+     "lectura": true
+    },
+    {
+     "jp": "しょさい",
+     "kana": "しょさい",
+     "es": [
+      "despacho (cuarto de estudio en casa)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 書斎. Es el cuarto donde alguien lee y escribe en su casa.",
+     "lectura": true
+    },
+    {
+     "jp": "ふたたび",
+     "kana": "ふたたび",
+     "es": [
+      "de nuevo (más escrito que また)"
+     ],
+     "pos": "adv",
+     "note": "Se escribe 再び. また es lo cotidiano; ふたたび suena más escrito o solemne: ふたたび会う.",
+     "lectura": true
+    },
+    {
+     "jp": "部分",
+     "kana": "ぶぶん",
+     "es": [
+      "parte (de un todo)"
+     ],
+     "pos": "n",
+     "note": "Un trozo de algo que forma un conjunto: 大事な部分. No es 分 (ぶん), que es la porción que le toca a alguien.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -1717,6 +1882,48 @@
      ],
      "pos": "adv",
      "note": "取りあえず. Hacer lo mínimo urgente y dejar lo demás para después."
+    },
+    {
+     "jp": "会計",
+     "kana": "かいけい",
+     "es": [
+      "la cuenta (lo que se paga al irse de un local)",
+      "contabilidad"
+     ],
+     "pos": "n",
+     "note": "En restaurantes: お会計お願いします = ¿me trae la cuenta? / quiero pagar.",
+     "lectura": true
+    },
+    {
+     "jp": "資本",
+     "kana": "しほん",
+     "es": [
+      "capital (dinero para invertir)"
+     ],
+     "pos": "n",
+     "note": "El dinero con que se monta un negocio; 資本金 = capital de una empresa.",
+     "lectura": true
+    },
+    {
+     "jp": "書物",
+     "kana": "しょもつ",
+     "es": [
+      "obra escrita (libros, en estilo formal)"
+     ],
+     "pos": "n",
+     "note": "本 es lo cotidiano; 書物 suena culto o antiguo.",
+     "lectura": true
+    },
+    {
+     "jp": "分",
+     "kana": "ぶん",
+     "es": [
+      "porción (la parte que le toca a alguien)",
+      "cantidad, ración"
+     ],
+     "pos": "n",
+     "note": "No es el minuto (ふん). 私の分 = lo que me toca; 二人分 = para dos personas; 来月の分 = lo del mes que viene.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -2064,6 +2271,46 @@
      ],
      "pos": "adv",
      "note": "Con と o する: caminar sin firmeza por debilidad o edad."
+    },
+    {
+     "jp": "会合",
+     "kana": "かいごう",
+     "es": [
+      "junta (reunión de miembros o interesados)"
+     ],
+     "pos": "vs",
+     "note": "会議 es la reunión de trabajo para decidir; 会合 reúne a gente de un grupo (vecinos, club); 集まり es más informal.",
+     "lectura": true
+    },
+    {
+     "jp": "支店",
+     "kana": "してん",
+     "es": [
+      "sucursal"
+     ],
+     "pos": "n",
+     "note": "Opuesto: 本店 (casa central).",
+     "lectura": true
+    },
+    {
+     "jp": "しんせん",
+     "kana": "しんせん",
+     "es": [
+      "fresco (comida, aire)"
+     ],
+     "pos": "adj-na",
+     "note": "Se escribe 新鮮. 新しい no se dice de la comida: 新鮮な魚, 新鮮な空気.",
+     "lectura": true
+    },
+    {
+     "jp": "ぶんせき",
+     "kana": "ぶんせき",
+     "es": [
+      "analizar (descomponer para entender)"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 分析. データを分析する.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -2414,6 +2661,46 @@
      ],
      "pos": "n",
      "note": "«Antes del mediodía»; también adverbial: 午前中に来てください."
+    },
+    {
+     "jp": "開始",
+     "kana": "かいし",
+     "es": [
+      "inicio (arranque oficial de algo)"
+     ],
+     "pos": "vs",
+     "note": "Aparece en anuncios y reglamentos: 試合開始, 営業開始. 始める y 始まる son lo cotidiano.",
+     "lectura": true
+    },
+    {
+     "jp": "しんちょう",
+     "kana": "しんちょう",
+     "es": [
+      "estatura"
+     ],
+     "pos": "n",
+     "note": "Se escribe 身長. Es la altura de una persona: 身長が高い／低い.",
+     "lectura": true
+    },
+    {
+     "jp": "長期",
+     "kana": "ちょうき",
+     "es": [
+      "largo plazo (período largo)"
+     ],
+     "pos": "n",
+     "note": "Opuesto: 短期. 長期の休み = vacaciones largas.",
+     "lectura": true
+    },
+    {
+     "jp": "文明",
+     "kana": "ぶんめい",
+     "es": [
+      "civilización"
+     ],
+     "pos": "n",
+     "note": "No es 文化 (cultura). Se dice de sociedades con desarrollo material: 古代文明.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -2762,6 +3049,46 @@
      ],
      "pos": "vs",
      "note": "Decir algo con seguridad total; con ない, 断言はできない = «no puedo asegurarlo»."
+    },
+    {
+     "jp": "外出",
+     "kana": "がいしゅつ",
+     "es": [
+      "salida (de casa, en tono formal)"
+     ],
+     "pos": "vs",
+     "note": "Más formal que 出かける: 外出禁止, 外出中 = no está, salió.",
+     "lectura": true
+    },
+    {
+     "jp": "すこしも",
+     "kana": "すこしも",
+     "es": [
+      "(no) ni un poco"
+     ],
+     "pos": "adv",
+     "note": "Se escribe también 少しも. Siempre con negativo: 少しも分からない = no entiendo nada. Parecido a ちっとも, algo más neutro.",
+     "lectura": true
+    },
+    {
+     "jp": "分野",
+     "kana": "ぶんや",
+     "es": [
+      "campo (área de estudio o de trabajo)"
+     ],
+     "pos": "n",
+     "note": "医学の分野 = el campo de la medicina.",
+     "lectura": true
+    },
+    {
+     "jp": "明確",
+     "kana": "めいかく",
+     "es": [
+      "preciso (bien definido, sin ambigüedad)"
+     ],
+     "pos": "adj-na",
+     "note": "明確な答え = una respuesta clara y precisa. はっきり es más hablado.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -3095,6 +3422,46 @@
      ],
      "pos": "v1",
      "note": "身につける; adquirir un conocimiento o también «ponerse» una prenda."
+    },
+    {
+     "jp": "明らか",
+     "kana": "あきらか",
+     "es": [
+      "evidente (que no deja dudas)"
+     ],
+     "pos": "adj-na",
+     "note": "明らかに = claramente, sin duda: 明らかに違う. 明確 es preciso; 明らか es obvio.",
+     "lectura": true
+    },
+    {
+     "jp": "〜学",
+     "kana": "がく",
+     "es": [
+      "ciencia de… (disciplina)"
+     ],
+     "pos": "ctr",
+     "note": "Sufijo de disciplinas: 医学 = medicina, 化学 = química.",
+     "lectura": true
+    },
+    {
+     "jp": "青年",
+     "kana": "せいねん",
+     "es": [
+      "joven adulto (tiende a varón, estilo escrito)"
+     ],
+     "pos": "n",
+     "note": "若者 es joven en general; 青年 es más literario: 好青年 = buen muchacho.",
+     "lectura": true
+    },
+    {
+     "jp": "真っ赤",
+     "kana": "まっか",
+     "es": [
+      "rojísimo (rojo intenso)"
+     ],
+     "pos": "adj-na",
+     "note": "Con っ: 真っ赤な顔 = cara colorada. 真っ赤な嘘 = mentira descarada.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -3443,6 +3810,48 @@
      ],
      "pos": "n",
      "note": "Quien tiene más edad."
+    },
+    {
+     "jp": "あくま",
+     "kana": "あくま",
+     "es": [
+      "demonio (diablo)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 悪魔.",
+     "lectura": true
+    },
+    {
+     "jp": "学者",
+     "kana": "がくしゃ",
+     "es": [
+      "académico (persona dedicada al saber)",
+      "erudito"
+     ],
+     "pos": "n",
+     "note": "Se dice de quien se dedica al estudio como profesión: 言語学者 = lingüista. No es 学生 (estudiante).",
+     "lectura": true
+    },
+    {
+     "jp": "せいひん",
+     "kana": "せいひん",
+     "es": [
+      "producto manufacturado (de una fábrica)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 製品. 商品 es lo que se vende; 製品 es lo que se fabrica: 電気製品 = electrodomésticos.",
+     "lectura": true
+    },
+    {
+     "jp": "学ぶ",
+     "kana": "まなぶ",
+     "es": [
+      "aprender (adquirir saber, más formal)",
+      "estudiar"
+     ],
+     "pos": "v5",
+     "note": "習う = aprender de un maestro una destreza; 勉強する = estudiar. 学ぶ es más escrito y sirve para el saber y la experiencia: 経験から学ぶ.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -3807,6 +4216,47 @@
      ],
      "pos": "n",
      "note": "Día señalado para pagar o entregar: 期日までに. 期限 (u66) es el plazo; 期日 es la fecha puntual."
+    },
+    {
+     "jp": "一種",
+     "kana": "いっしゅ",
+     "es": [
+      "una especie de… (cierto tipo)"
+     ],
+     "pos": "n",
+     "note": "Casi siempre 一種の + sustantivo: 一種の病気 = una especie de enfermedad. Con っ: いっしゅ.",
+     "lectura": true
+    },
+    {
+     "jp": "学習",
+     "kana": "がくしゅう",
+     "es": [
+      "aprendizaje (estudio y práctica)"
+     ],
+     "pos": "vs",
+     "note": "Más técnico que 勉強: 学習する, 学習塾 = academia de apoyo.",
+     "lectura": true
+    },
+    {
+     "jp": "大会",
+     "kana": "たいかい",
+     "es": [
+      "torneo (competencia grande, certamen)",
+      "congreso"
+     ],
+     "pos": "n",
+     "note": "スポーツ大会, 全国大会. También una reunión grande de una organización.",
+     "lectura": true
+    },
+    {
+     "jp": "万一",
+     "kana": "まんいち",
+     "es": [
+      "si llegara a pasar (caso improbable)"
+     ],
+     "pos": "adv",
+     "note": "Se lee まんいち, no ばんいち. 万一のために = por si acaso; 万一〜たら = si por casualidad…",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -4177,6 +4627,48 @@
      ],
      "pos": "vs",
      "note": "Escrito 子ども扱い; 子どもあつかいする/される. Reproche de quien siente que no lo toman en serio."
+    },
+    {
+     "jp": "学問",
+     "kana": "がくもん",
+     "es": [
+      "saber académico (ciencia, erudición)"
+     ],
+     "pos": "n",
+     "note": "Más amplio y serio que 勉強: 学問の自由 = libertad académica.",
+     "lectura": true
+    },
+    {
+     "jp": "記者",
+     "kana": "きしゃ",
+     "es": [
+      "periodista (reportero)"
+     ],
+     "pos": "n",
+     "note": "新聞記者; 記者会見 = conferencia de prensa.",
+     "lectura": true
+    },
+    {
+     "jp": "たいした",
+     "kana": "たいした",
+     "es": [
+      "notable (de peso)",
+      "gran (de admiración)"
+     ],
+     "pos": "pn",
+     "note": "También se escribe 大した. Solo va ante sustantivo y casi siempre con negativo: 大したことない = no es nada del otro mundo.",
+     "lectura": true
+    },
+    {
+     "jp": "味方",
+     "kana": "みかた",
+     "es": [
+      "aliado (el que está de nuestro lado)",
+      "apoyar (ponerse del lado de alguien)"
+     ],
+     "pos": "vs",
+     "note": "味方になる = ponerse de su lado. Opuesto: 敵. Lectura irregular: 味 se lee み acá.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -4558,6 +5050,49 @@
      ],
      "pos": "n",
      "note": "Soledad con matiz triste: ひとりぼっちになる. Más afectivo que 一人."
+    },
+    {
+     "jp": "きおく",
+     "kana": "きおく",
+     "es": [
+      "memoria (lo que se retiene)",
+      "recuerdo"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 記憶. 記憶がある = me acuerdo; 記憶する = memorizar.",
+     "lectura": true
+    },
+    {
+     "jp": "大半",
+     "kana": "たいはん",
+     "es": [
+      "la mayoría (más de la mitad)"
+     ],
+     "pos": "n",
+     "note": "Más suave que 大部分: 大半の人, 大半は〜. También se usa como adverbio.",
+     "lectura": true
+    },
+    {
+     "jp": "取れる",
+     "kana": "とれる",
+     "es": [
+      "desprenderse (soltarse, salirse)",
+      "poder conseguirse (休みが取れる)",
+      "quitarse (mancha, dolor)"
+     ],
+     "pos": "v1",
+     "note": "Intransitivo; el transitivo es 取る (sacar, tomar). ボタンが取れた = se cayó el botón; 休みが取れた = pude tomarme días libres.",
+     "lectura": true
+    },
+    {
+     "jp": "みりょく",
+     "kana": "みりょく",
+     "es": [
+      "encanto (atractivo que atrae)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 魅力. 魅力的な = atractivo; 魅力がある = tiene encanto.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -4929,6 +5464,49 @@
      ],
      "pos": "v5",
      "note": "Intransitivo: ストレスがたまる. El transitivo es ためる."
+    },
+    {
+     "jp": "収める",
+     "kana": "おさめる",
+     "es": [
+      "obtener (un resultado: 成功を収める)",
+      "guardar (dejar dentro de algo)"
+     ],
+     "pos": "v1",
+     "note": "成功を収める = tener éxito. Intransitivo: 収まる (quedar guardado, calmarse). No es 納める (pagar, entregar).",
+     "lectura": true
+    },
+    {
+     "jp": "気に入る",
+     "kana": "きにいる",
+     "es": [
+      "agradarle (a uno, lo que ve o prueba)"
+     ],
+     "pos": "exp",
+     "note": "Conjuga como el godan 入る (気に入った, 気に入ります). この服が気に入りました = me gustó este vestido.",
+     "lectura": true
+    },
+    {
+     "jp": "多少",
+     "kana": "たしょう",
+     "es": [
+      "algo (en cierta medida)",
+      "poco o mucho (cantidad)"
+     ],
+     "pos": "adv",
+     "note": "多少は分かる = entiendo algo. También 多少の + sustantivo: 多少の違い = una diferencia leve.",
+     "lectura": true
+    },
+    {
+     "jp": "飯",
+     "kana": "めし",
+     "es": [
+      "comida (rudo, de varón)",
+      "arroz"
+     ],
+     "pos": "n",
+     "note": "Habla brusca y de varón: 飯を食う. En trato cortés se dice ごはん; sonaría mal con un cliente o un superior.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -5300,6 +5878,49 @@
      ],
      "pos": "adv",
      "note": "Momento esperado que por fin llega; también «cada vez más» (いよいよひどい)."
+    },
+    {
+     "jp": "明ける",
+     "kana": "あける",
+     "es": [
+      "amanecer (llegar el día)",
+      "empezar (un año nuevo)",
+      "terminar (un período)"
+     ],
+     "pos": "v1",
+     "note": "夜が明ける, 年が明ける, 休み明け. No es 開ける (abrir), que también se lee あける.",
+     "lectura": true
+    },
+    {
+     "jp": "きほん",
+     "kana": "きほん",
+     "es": [
+      "fundamento (lo básico)",
+      "base"
+     ],
+     "pos": "n",
+     "note": "Se escribe 基本. 基本的に = básicamente; 基本を学ぶ.",
+     "lectura": true
+    },
+    {
+     "jp": "男子",
+     "kana": "だんし",
+     "es": [
+      "varón (en deportes y escuelas)"
+     ],
+     "pos": "n",
+     "note": "Opuesto: 女子. 男子学生, 男子トイレ. Para un adulto en general se dice 男性.",
+     "lectura": true
+    },
+    {
+     "jp": "木曜",
+     "kana": "もくよう",
+     "es": [
+      "jueves (forma corta)"
+     ],
+     "pos": "n",
+     "note": "Forma corta de 木曜日: 木曜に会おう. Lectura: 木 = もく.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -5672,6 +6293,46 @@
      ],
      "pos": "n",
      "note": "Lectura mixta: 土 se lee ど (no つち). El terraplén del río frente al local."
+    },
+    {
+     "jp": "集まり",
+     "kana": "あつまり",
+     "es": [
+      "juntada (reunión informal de gente)"
+     ],
+     "pos": "n",
+     "note": "Del verbo 集まる. 会合 es más formal; 友達の集まり.",
+     "lectura": true
+    },
+    {
+     "jp": "きゅうげき",
+     "kana": "きゅうげき",
+     "es": [
+      "abrupto (cambio repentino y fuerte)"
+     ],
+     "pos": "adj-na",
+     "note": "Se escribe 急激. 急激な変化 / 急激に増える. 急速 es veloz y sostenido; 急に es de repente.",
+     "lectura": true
+    },
+    {
+     "jp": "ちへいせん",
+     "kana": "ちへいせん",
+     "es": [
+      "horizonte (el que se ve en tierra)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 地平線. El horizonte del mar es 水平線.",
+     "lectura": true
+    },
+    {
+     "jp": "ゆいいつ",
+     "kana": "ゆいいつ",
+     "es": [
+      "único (uno solo de su clase)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 唯一. 唯一の方法 = el único método. Es más enfático que 一つだけ.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -6023,6 +6684,47 @@
      ],
      "pos": "adv",
      "note": "Lectura ひとばん, no いちばん."
+    },
+    {
+     "jp": "新た",
+     "kana": "あらた",
+     "es": [
+      "renovado (que empieza de nuevo)"
+     ],
+     "pos": "adj-na",
+     "note": "新たな問題 / 新たに始める = empezar de nuevo. 新しい describe algo nuevo; 新た subraya el recomienzo.",
+     "lectura": true
+    },
+    {
+     "jp": "きょうりょく",
+     "kana": "きょうりょく",
+     "es": [
+      "colaborar (trabajar juntos con un fin)"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 協力. Suena igual que 強力 (potente, u82). ご協力ありがとうございます.",
+     "lectura": true
+    },
+    {
+     "jp": "昼食",
+     "kana": "ちゅうしょく",
+     "es": [
+      "almuerzo (formal)"
+     ],
+     "pos": "n",
+     "note": "Más formal que 昼ご飯: se ve en menús y avisos. 昼食をとる.",
+     "lectura": true
+    },
+    {
+     "jp": "夕べ",
+     "kana": "ゆうべ",
+     "es": [
+      "anoche",
+      "atardecer (literario)"
+     ],
+     "pos": "n",
+     "note": "夕べ = la noche pasada; lectura irregular. Más formal: 昨夜 (さくや). Como atardecer es literario (音楽の夕べ).",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -6376,6 +7078,46 @@
      ],
      "pos": "vs",
      "note": "Más serio que 会話."
+    },
+    {
+     "jp": "議会",
+     "kana": "ぎかい",
+     "es": [
+      "asamblea (cuerpo que debate y vota)"
+     ],
+     "pos": "n",
+     "note": "市議会 = concejo municipal; 国会 es el Congreso nacional.",
+     "lectura": true
+    },
+    {
+     "jp": "強力",
+     "kana": "きょうりょく",
+     "es": [
+      "potente (de gran fuerza)"
+     ],
+     "pos": "adj-na",
+     "note": "強力な薬 = remedio potente. Suena igual que 協力 (colaborar).",
+     "lectura": true
+    },
+    {
+     "jp": "通学",
+     "kana": "つうがく",
+     "es": [
+      "ir a clase (el trayecto diario a la escuela)"
+     ],
+     "pos": "vs",
+     "note": "通学路 = camino a la escuela; 電車で通学する. Equivale a 通勤 pero para estudiar.",
+     "lectura": true
+    },
+    {
+     "jp": "ゆしゅつ",
+     "kana": "ゆしゅつ",
+     "es": [
+      "exportar"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 輸出. Opuesto: 輸入.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -6713,6 +7455,47 @@
      ],
      "pos": "adv",
      "note": "Se escribe 渋々."
+    },
+    {
+     "jp": "議長",
+     "kana": "ぎちょう",
+     "es": [
+      "presidente de la sesión (el que dirige una asamblea)"
+     ],
+     "pos": "n",
+     "note": "Dirige el debate de un 議会 o una reunión. No es el presidente de una empresa ni del país.",
+     "lectura": true
+    },
+    {
+     "jp": "くんれん",
+     "kana": "くんれん",
+     "es": [
+      "entrenamiento (práctica disciplinada)",
+      "simulacro"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 訓練. 避難訓練 = simulacro de evacuación. En deportes se dice más 練習.",
+     "lectura": true
+    },
+    {
+     "jp": "出会い",
+     "kana": "であい",
+     "es": [
+      "encuentro fortuito (conocer a alguien)"
+     ],
+     "pos": "n",
+     "note": "Del verbo 出会う: el momento en que alguien se cruza en tu vida. 運命の出会い.",
+     "lectura": true
+    },
+    {
+     "jp": "ゆにゅう",
+     "kana": "ゆにゅう",
+     "es": [
+      "importar"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 輸入. Opuesto: 輸出.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -7057,6 +7840,46 @@
      ],
      "pos": "vs",
      "note": "Se escribe 言い訳."
+    },
+    {
+     "jp": "あらゆる",
+     "kana": "あらゆる",
+     "es": [
+      "todo tipo de… (sin excepción)"
+     ],
+     "pos": "pn",
+     "note": "Solo va ante sustantivo: あらゆる方法 = todos los métodos posibles. Se escribe también 有らゆる, raro.",
+     "lectura": true
+    },
+    {
+     "jp": "語学",
+     "kana": "ごがく",
+     "es": [
+      "estudio de idiomas (lenguas extranjeras)"
+     ],
+     "pos": "n",
+     "note": "語学留学 = viajar a estudiar un idioma; 語学力 = nivel de idioma.",
+     "lectura": true
+    },
+    {
+     "jp": "出会う",
+     "kana": "であう",
+     "es": [
+      "toparse (con alguien o algo, o conocerlo por azar)"
+     ],
+     "pos": "v5",
+     "note": "会う es encontrarse con alguien a propósito; 出会う es dar con alguien por casualidad o conocerlo por primera vez: 友達と出会った.",
+     "lectura": true
+    },
+    {
+     "jp": "読み",
+     "kana": "よみ",
+     "es": [
+      "lectura (cómo se lee una palabra escrita)"
+     ],
+     "pos": "n",
+     "note": "漢字の読み = la lectura de un kanji. También 読み方. A veces es una previsión: 相手の読み.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -7398,6 +8221,46 @@
      ],
      "pos": "n",
      "note": "Pena por algo que no se pudo hacer o decir. 心残りだ / 心残りがある. Se lee こころのこり, con の."
+    },
+    {
+     "jp": "化学",
+     "kana": "かがく",
+     "es": [
+      "química"
+     ],
+     "pos": "n",
+     "note": "Se escribe 化学. Suena igual que 科学 (ciencia); a veces se dice ばけがく para distinguirlas.",
+     "lectura": true
+    },
+    {
+     "jp": "国語",
+     "kana": "こくご",
+     "es": [
+      "lengua nacional (el japonés como materia escolar)"
+     ],
+     "pos": "n",
+     "note": "En una escuela japonesa es la materia «Lengua». Para extranjeros se dice 日本語.",
+     "lectura": true
+    },
+    {
+     "jp": "手品",
+     "kana": "てじな",
+     "es": [
+      "truco de magia (con las manos)"
+     ],
+     "pos": "n",
+     "note": "Lectura irregular: 品 = じな. 手品をする, 手品を見せる.",
+     "lectura": true
+    },
+    {
+     "jp": "りえき",
+     "kana": "りえき",
+     "es": [
+      "ganancia (lo que deja un negocio)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 利益. 利益を上げる = obtener ganancias. Opuesto: 損 (pérdida).",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -7732,6 +8595,48 @@
      ],
      "pos": "v5",
      "note": "Verbo godan (抱え込まない). Figurado: no pedir ayuda: 一人で抱え込む."
+    },
+    {
+     "jp": "国家",
+     "kana": "こっか",
+     "es": [
+      "Estado (la nación como organización política)"
+     ],
+     "pos": "n",
+     "note": "国家試験 = examen estatal. 国 es el país en general; 国家 es el país como Estado. Con っ: こっか.",
+     "lectura": true
+    },
+    {
+     "jp": "てつがく",
+     "kana": "てつがく",
+     "es": [
+      "filosofía"
+     ],
+     "pos": "n",
+     "note": "Se escribe 哲学.",
+     "lectura": true
+    },
+    {
+     "jp": "利口",
+     "kana": "りこう",
+     "es": [
+      "vivo (de mente ágil)",
+      "juicioso (que se porta bien)"
+     ],
+     "pos": "adj-na",
+     "note": "Se dice sobre todo de chicos y animales: 利口な子. Dicho de un adulto suena condescendiente: para elogiar se dice 頭がいい.",
+     "lectura": true
+    },
+    {
+     "jp": "分ける",
+     "kana": "わける",
+     "es": [
+      "dividir (en partes o grupos)",
+      "repartir"
+     ],
+     "pos": "v1",
+     "note": "Transitivo; el intransitivo es 分かれる (dividirse). No es 分かる (entender): 二つに分ける.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -8071,6 +8976,36 @@
      ],
      "pos": "v5",
      "note": "Se escribe 譲る. Godan. Ceder un asiento, un lugar o un precio: 席をゆずる."
+    },
+    {
+     "jp": "意外",
+     "kana": "いがい",
+     "es": [
+      "inesperado (distinto de lo que se pensaba)"
+     ],
+     "pos": "adj-na",
+     "note": "意外な結果; 意外と／意外に = sorprendentemente: 意外と簡単だった.",
+     "lectura": true
+    },
+    {
+     "jp": "国会",
+     "kana": "こっかい",
+     "es": [
+      "Congreso (parlamento nacional)"
+     ],
+     "pos": "n",
+     "note": "El del país entero; 議会 es el de una ciudad o provincia. 国会議員 = legislador nacional.",
+     "lectura": true
+    },
+    {
+     "jp": "てつや",
+     "kana": "てつや",
+     "es": [
+      "noche en vela (sin dormir por trabajo o estudio)"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 徹夜. 徹夜で勉強する. 夜更かし es trasnochar por gusto; 徹夜 es toda la noche.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -8410,6 +9345,36 @@
      ],
      "pos": "n",
      "note": "Servicio diurno para personas mayores, con comida, baño y actividades. En japonés el nombre es el inglés."
+    },
+    {
+     "jp": "一家",
+     "kana": "いっか",
+     "es": [
+      "familia entera (todos los de una casa)"
+     ],
+     "pos": "n",
+     "note": "一家全員 = toda la familia; 田中一家 = la familia Tanaka. Con っ: いっか.",
+     "lectura": true
+    },
+    {
+     "jp": "こっきょう",
+     "kana": "こっきょう",
+     "es": [
+      "frontera (entre países)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 国境. 国境を越える = cruzar la frontera.",
+     "lectura": true
+    },
+    {
+     "jp": "同一",
+     "kana": "どういつ",
+     "es": [
+      "idéntico (exactamente el mismo)"
+     ],
+     "pos": "adj-na",
+     "note": "Formal: 同一人物 = la misma persona. En lo cotidiano se dice 同じ.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -8744,6 +9709,36 @@
      ],
      "pos": "adv",
      "note": "Se escribe 次第に. Con un cambio sostenido y sin acción deliberada: 次第に暗くなる."
+    },
+    {
+     "jp": "いっしゅん",
+     "kana": "いっしゅん",
+     "es": [
+      "un instante (un abrir y cerrar de ojos)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 一瞬. 一瞬で = en un instante; 一瞬の出来事.",
+     "lectura": true
+    },
+    {
+     "jp": "今後",
+     "kana": "こんご",
+     "es": [
+      "de acá en más (en adelante, formal)"
+     ],
+     "pos": "n",
+     "note": "今後は気をつけます = de ahora en más tendré cuidado. これから es más hablado. 今後ともよろしく = fórmula de cortesía.",
+     "lectura": true
+    },
+    {
+     "jp": "都会",
+     "kana": "とかい",
+     "es": [
+      "gran ciudad (lo urbano, frente al campo)"
+     ],
+     "pos": "n",
+     "note": "Opuesto: 田舎 (campo). Es la ciudad grande con sus comodidades, no un pueblo chico.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -9075,6 +10070,36 @@
       "horario de trenes (tabla de horarios)"
      ],
      "pos": "n"
+    },
+    {
+     "jp": "外交",
+     "kana": "がいこう",
+     "es": [
+      "diplomacia (relaciones exteriores)"
+     ],
+     "pos": "n",
+     "note": "外交官 = diplomático; 外交政策 = política exterior.",
+     "lectura": true
+    },
+    {
+     "jp": "作品",
+     "kana": "さくひん",
+     "es": [
+      "obra (de un artista o escritor)"
+     ],
+     "pos": "n",
+     "note": "Una pintura, una novela, una película: すばらしい作品.",
+     "lectura": true
+    },
+    {
+     "jp": "読書",
+     "kana": "どくしょ",
+     "es": [
+      "lectura (de libros, como afición)"
+     ],
+     "pos": "vs",
+     "note": "趣味は読書です. 読む es leer en general; 読書 es el hábito de leer libros.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -9407,6 +10432,37 @@
      ],
      "pos": "exp",
      "note": "Solo antes de un sustantivo: 単なるうわさ. No se usa solo."
+    },
+    {
+     "jp": "いっそう",
+     "kana": "いっそう",
+     "es": [
+      "más (con mayor intensidad que antes)"
+     ],
+     "pos": "adv",
+     "note": "Se escribe 一層. Algo que ya es así se acentúa: 一層努力する. Más formal que もっと; casi igual que 一段と.",
+     "lectura": true
+    },
+    {
+     "jp": "左右",
+     "kana": "さゆう",
+     "es": [
+      "izquierda y derecha (ambos lados)",
+      "influir (decidir el rumbo de)"
+     ],
+     "pos": "vs",
+     "note": "Como verbo: 天気に左右される = depender del clima; 運命を左右する.",
+     "lectura": true
+    },
+    {
+     "jp": "図書",
+     "kana": "としょ",
+     "es": [
+      "libros (de una biblioteca, formal)"
+     ],
+     "pos": "n",
+     "note": "Aparece en 図書館 y 図書室; 図書券 = vale para libros.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -9743,6 +10799,38 @@
      ],
      "pos": "vs",
      "note": "Quedar para verse en un lugar y hora; no es una cita romántica (デート)."
+    },
+    {
+     "jp": "一体",
+     "kana": "いったい",
+     "es": [
+      "pero qué… (refuerza una pregunta de asombro)"
+     ],
+     "pos": "adv",
+     "note": "一体何ですか = ¿pero qué es esto?; 一体どうして = pero ¿por qué? También significa una unidad: 一体になる.",
+     "lectura": true
+    },
+    {
+     "jp": "しげき",
+     "kana": "しげき",
+     "es": [
+      "estímulo (lo que despierta una reacción)",
+      "estimular"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 刺激. 刺激的な = excitante; 刺激が強い = muy fuerte (comida picante, olor).",
+     "lectura": true
+    },
+    {
+     "jp": "土地",
+     "kana": "とち",
+     "es": [
+      "terreno (parcela de tierra)",
+      "zona (el lugar donde uno vive)"
+     ],
+     "pos": "n",
+     "note": "土地を買う = comprar un terreno; この土地の人 = gente de acá.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -10070,6 +11158,38 @@
      ],
      "pos": "n",
      "note": "Se escribe 誇り. Ojo: 埃 (ほこり) es polvo, igual en sonido."
+    },
+    {
+     "jp": "いっち",
+     "kana": "いっち",
+     "es": [
+      "coincidir (concordar)"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 一致. 意見が一致する = las opiniones coinciden; 全員一致 = por unanimidad.",
+     "lectura": true
+    },
+    {
+     "jp": "品",
+     "kana": "しな",
+     "es": [
+      "artículo (cosa que se vende)",
+      "calidad"
+     ],
+     "pos": "n",
+     "note": "品物 es lo mismo y se oye más. Como sufijo 〜品 se lee ひん (食品). 品が良い = es de buena calidad.",
+     "lectura": true
+    },
+    {
+     "jp": "半ば",
+     "kana": "なかば",
+     "es": [
+      "a mediados de (la mitad de un período)",
+      "a medias"
+     ],
+     "pos": "n",
+     "note": "Lectura irregular: 半 = なか. 今月の半ば = a mediados de este mes. 半分 es la mitad en cantidad.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -10395,6 +11515,36 @@
      ],
      "pos": "adv",
      "note": "Se dice de la nieve que cae sin ruido."
+    },
+    {
+     "jp": "急速",
+     "kana": "きゅうそく",
+     "es": [
+      "acelerado (de avance muy rápido)"
+     ],
+     "pos": "adj-na",
+     "note": "急速な発展, 急速に進む. 急激 es brusco y fuerte; 急に es de repente. No se dice de la velocidad de una persona o un coche: ahí va 速い.",
+     "lectura": true
+    },
+    {
+     "jp": "週",
+     "kana": "しゅう",
+     "es": [
+      "semana (como período del calendario)"
+     ],
+     "pos": "n",
+     "note": "今週, 来週, 週末. 〜週間 cuenta la duración (二週間).",
+     "lectura": true
+    },
+    {
+     "jp": "入場",
+     "kana": "にゅうじょう",
+     "es": [
+      "entrada (ingreso a un recinto)"
+     ],
+     "pos": "vs",
+     "note": "入場券 = entrada; 入場料 = precio de entrada; 入場無料 = entrada libre. Opuesto: 退場.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -10739,6 +11889,37 @@
      ],
      "pos": "n",
      "note": "Sitio donde uno se siente aceptado; también 'paradero' (居場所がわからない)."
+    },
+    {
+     "jp": "いっぱん",
+     "kana": "いっぱん",
+     "es": [
+      "general (lo común, lo corriente)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 一般. 一般の人 = la gente común; 一般的に = en general. Más amplio que 普通; opuesto a 特別.",
+     "lectura": true
+    },
+    {
+     "jp": "しゅうかく",
+     "kana": "しゅうかく",
+     "es": [
+      "cosecha (recoger los frutos)",
+      "logro"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 収穫. 秋の収穫. En sentido figurado: 大きな収穫だった = fue un gran logro.",
+     "lectura": true
+    },
+    {
+     "jp": "はくぶつかん",
+     "kana": "はくぶつかん",
+     "es": [
+      "museo (de ciencia, historia o naturaleza)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 博物館. Un museo de arte es 美術館.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -11079,6 +12260,37 @@
      ],
      "pos": "n",
      "note": "Con total entrega: 命がけで守る. Se usa con で o の."
+    },
+    {
+     "jp": "一方",
+     "kana": "いっぽう",
+     "es": [
+      "por otro lado (en contraste)",
+      "un lado (de dos)"
+     ],
+     "pos": "conj",
+     "note": "一方で〜 = por otro lado, mientras que. 増える一方 = no para de aumentar. 一方通行 = mano única.",
+     "lectura": true
+    },
+    {
+     "jp": "しゅうだん",
+     "kana": "しゅうだん",
+     "es": [
+      "grupo (conjunto organizado de personas)"
+     ],
+     "pos": "n",
+     "note": "Se escribe 集団. 集団で行動する = actuar en grupo. Opuesto: 個人 (individuo).",
+     "lectura": true
+    },
+    {
+     "jp": "はげしい",
+     "kana": "はげしい",
+     "es": [
+      "intenso (violento, muy fuerte)"
+     ],
+     "pos": "adj-i",
+     "note": "Se escribe 激しい. 激しい雨 = lluvia torrencial; 激しい競争 = competencia feroz. Implica violencia o intensidad, no solo fuerza.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -11413,6 +12625,37 @@
      ],
      "pos": "adv",
      "note": "Escrito 改めて; volver a hacerlo o sentirlo con más consciencia: 改めてお礼を言う."
+    },
+    {
+     "jp": "いまに",
+     "kana": "いまに",
+     "es": [
+      "tarde o temprano (se prevé que va a pasar)"
+     ],
+     "pos": "adv",
+     "note": "Se escribe 今に. Predicción, a veces advertencia: 今に雨が降るよ = ya va a llover; 今に見ていろ = ya vas a ver. 今にも es en cualquier momento.",
+     "lectura": true
+    },
+    {
+     "jp": "集中",
+     "kana": "しゅうちゅう",
+     "es": [
+      "concentrarse (poner toda la atención en algo)"
+     ],
+     "pos": "vs",
+     "note": "勉強に集中する; 集中力 = capacidad de concentración.",
+     "lectura": true
+    },
+    {
+     "jp": "外す",
+     "kana": "はずす",
+     "es": [
+      "sacar (soltar lo que estaba puesto o enganchado)",
+      "apartarse"
+     ],
+     "pos": "v5",
+     "note": "Transitivo; el intransitivo es 外れる (soltarse, errar). めがねを外す = sacarse los anteojos; 席を外す = ausentarse un momento.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -11747,6 +12990,37 @@
      ],
      "pos": "adj-na",
      "note": "Se escribe 不器用; falta de maña. Opuesto: 器用."
+    },
+    {
+     "jp": "いまにも",
+     "kana": "いまにも",
+     "es": [
+      "a punto de (en cualquier momento)"
+     ],
+     "pos": "adv",
+     "note": "Se escribe 今にも. Va con 〜そう: 今にも雨が降りそうだ = parece que va a llover ya. No es 今に (tarde o temprano).",
+     "lectura": true
+    },
+    {
+     "jp": "使用",
+     "kana": "しよう",
+     "es": [
+      "uso (de algo, en estilo formal)"
+     ],
+     "pos": "vs",
+     "note": "使用中 = en uso, ocupado; 使用禁止. 使う es lo cotidiano.",
+     "lectura": true
+    },
+    {
+     "jp": "発明",
+     "kana": "はつめい",
+     "es": [
+      "inventar (crear algo que no existía)",
+      "invento"
+     ],
+     "pos": "vs",
+     "note": "電話を発明する. No sirve para inventar una excusa o una historia: ahí se usa 作る.",
+     "lectura": true
     }
    ],
    "kanji": [
@@ -12090,6 +13364,36 @@
      ],
      "pos": "n",
      "note": "El tubo de humo."
+    },
+    {
+     "jp": "いわゆる",
+     "kana": "いわゆる",
+     "es": [
+      "el llamado (lo que se dice comúnmente)"
+     ],
+     "pos": "pn",
+     "note": "Solo va ante sustantivo: いわゆる天才 = el así llamado genio. Se escribe 所謂, raro; se ve casi siempre en kana.",
+     "lectura": true
+    },
+    {
+     "jp": "正午",
+     "kana": "しょうご",
+     "es": [
+      "las doce del mediodía (en punto)"
+     ],
+     "pos": "n",
+     "note": "Hora exacta: 正午に始まる. 昼 es un período del día; 正午 es el momento de las 12.",
+     "lectura": true
+    },
+    {
+     "jp": "はんばい",
+     "kana": "はんばい",
+     "es": [
+      "vender (ofrecer al público, comercial)"
+     ],
+     "pos": "vs",
+     "note": "Se escribe 販売. 売る es lo cotidiano; 販売 se ve en avisos: 販売中 = a la venta.",
+     "lectura": true
     }
    ],
    "kanji": [

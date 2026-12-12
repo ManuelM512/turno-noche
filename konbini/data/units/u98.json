@@ -326,6 +326,37 @@
    ],
    "pos": "adj-na",
    "note": "Se escribe 不器用; falta de maña. Opuesto: 器用."
+  },
+  {
+   "id": "v:いまにも",
+   "jp": "いまにも",
+   "kana": "いまにも",
+   "es": [
+    "a punto de (en cualquier momento)"
+   ],
+   "pos": "adv",
+   "note": "Se escribe 今にも. Va con 〜そう: 今にも雨が降りそうだ = parece que va a llover ya. No es 今に (tarde o temprano)."
+  },
+  {
+   "id": "v:使用",
+   "jp": "使用",
+   "kana": "しよう",
+   "es": [
+    "uso (de algo, en estilo formal)"
+   ],
+   "pos": "vs",
+   "note": "使用中 = en uso, ocupado; 使用禁止. 使う es lo cotidiano."
+  },
+  {
+   "id": "v:発明",
+   "jp": "発明",
+   "kana": "はつめい",
+   "es": [
+    "inventar (crear algo que no existía)",
+    "invento"
+   ],
+   "pos": "vs",
+   "note": "電話を発明する. No sirve para inventar una excusa o una historia: ahí se usa 作る."
   }
  ],
  "kanji": [
