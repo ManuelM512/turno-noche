@@ -1333,9 +1333,13 @@
      ]
     },
     {
-     "jp": "ねこはすきです。",
-     "es": "Me gustan los gatos.",
+     "jp": "「ねこはすきですか。」",
+     "es": "«¿Le gustan los gatos?»",
      "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
       {
        "t": "ねこ",
        "v": "v:ねこ"
@@ -1343,6 +1347,40 @@
       {
        "t": "は",
        "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "ええ、すきです。",
+     "es": "Sí, me gustan.",
+     "tokens": [
+      {
+       "t": "ええ",
+       "v": "v:ええ"
+      },
+      {
+       "t": "、",
+       "x": true
       },
       {
        "t": "すき",
@@ -1570,9 +1608,13 @@
      ]
     },
     {
-     "jp": "おにぎりはすきです。",
-     "es": "Le gustan los onigiris.",
+     "jp": "「おにぎりはすきですか。」",
+     "es": "«¿Le gustan los onigiris?»",
      "tokens": [
+      {
+       "t": "「",
+       "x": true
+      },
       {
        "t": "おにぎり",
        "v": "v:おにぎり"
@@ -1580,6 +1622,40 @@
       {
        "t": "は",
        "p": true
+      },
+      {
+       "t": "すき",
+       "v": "v:すき"
+      },
+      {
+       "t": "です",
+       "g": "g:desu"
+      },
+      {
+       "t": "か",
+       "p": true
+      },
+      {
+       "t": "。",
+       "x": true
+      },
+      {
+       "t": "」",
+       "x": true
+      }
+     ]
+    },
+    {
+     "jp": "ええ、すきです。",
+     "es": "Sí, le gustan.",
+     "tokens": [
+      {
+       "t": "ええ",
+       "v": "v:ええ"
+      },
+      {
+       "t": "、",
+       "x": true
       },
       {
        "t": "すき",
@@ -1747,8 +1823,8 @@
    },
    {
     "q": {
-     "jp": "「ねこはすきです。」これはどなたですか。",
-     "es": "«Me gustan los gatos.» ¿Quién es?",
+     "jp": "「ねこはすきです。」これはだれですか。",
+     "es": "«Le gustan los gatos.» ¿Quién es?",
      "tokens": [
       {
        "t": "「",
@@ -1787,8 +1863,8 @@
        "p": true
       },
       {
-       "t": "どなた",
-       "v": "v:どなた"
+       "t": "だれ",
+       "v": "v:だれ"
       },
       {
        "t": "です",
@@ -1882,7 +1958,7 @@
      }
     ],
     "answer": 3,
-    "why": "«ねこはすきです» está en el primer párrafo, donde habla Mori (わたしはもりです). De la persona nueva el cartel dice otra cosa: «おにぎりはすきです»."
+    "why": "La pregunta por los gatos está en el primer párrafo, donde habla Mori (わたしはもりです), y él contesta «ええ、すきです». De la persona nueva el cartel dice otra cosa: le gustan Japón y los onigiris."
    }
   ]
  }

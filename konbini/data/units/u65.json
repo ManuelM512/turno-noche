@@ -2452,8 +2452,8 @@
   "paras": [
    [
     {
-     "jp": "わたしは一年前から、小さい店で、よるの時間にはたらいています。",
-     "es": "Desde hace un año trabajo de noche en una tienda chica.",
+     "jp": "わたしは一年前から、小さい店の、よるのシフトではたらいています。",
+     "es": "Desde hace un año trabajo en el turno noche de una tienda chica.",
      "tokens": [
       {
        "t": "わたし",
@@ -2497,7 +2497,7 @@
        "v": "v:店"
       },
       {
-       "t": "で",
+       "t": "の",
        "p": true
       },
       {
@@ -2513,12 +2513,11 @@
        "p": true
       },
       {
-       "t": "時間",
-       "r": "じかん",
-       "v": "v:時間"
+       "t": "シフト",
+       "v": "v:シフト"
       },
       {
-       "t": "に",
+       "t": "で",
        "p": true
       },
       {
@@ -3481,7 +3480,7 @@
      ]
     },
     {
-     "jp": "少女のわたしが見ていた明かりの中の人も、きっと少しずつ教わりながらはたらいていたのでしょう。",
+     "jp": "少女だったわたしが見ていた明かりの中の人も、きっと少しずつ教わりながらはたらいていたのでしょう。",
      "es": "Seguro que la gente dentro de la luz que yo miraba de chica también trabajaba aprendiendo de a poco.",
      "tokens": [
       {
@@ -3490,8 +3489,7 @@
        "v": "v:少女"
       },
       {
-       "t": "の",
-       "p": true
+       "t": "だった"
       },
       {
        "t": "わたし",
@@ -3638,7 +3636,7 @@
      ]
     },
     {
-     "jp": "「ぜんぶ分からなくてもいいですよ。わたしも、まだぜんぶ分かるわけではありませんから。」",
+     "jp": "「ぜんぶ分からなくてもいいですよ。わたしも、まだぜんぶ分かっているわけではありませんから。」",
      "es": "«No hace falta que entiendas todo. Yo tampoco es que entienda todo todavía».",
      "tokens": [
       {
@@ -3694,9 +3692,13 @@
        "v": "v:ぜんぶ"
       },
       {
-       "t": "分かる",
-       "r": "わかる",
+       "t": "分かって",
+       "r": "わかって",
        "v": "v:分かる"
+      },
+      {
+       "t": "いる",
+       "v": "v:いる"
       },
       {
        "t": "わけ",

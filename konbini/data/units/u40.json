@@ -1885,31 +1885,9 @@
      ]
     },
     {
-     "jp": "日本人も外国人も、新人のときはみんなこまります。",
+     "jp": "新人のときは、日本人も外国人もみんなこまります。",
      "es": "Al principio les cuesta a todos, sean japoneses o extranjeros.",
      "tokens": [
-      {
-       "t": "日本人",
-       "r": "にほんじん",
-       "v": "v:日本人"
-      },
-      {
-       "t": "も",
-       "p": true
-      },
-      {
-       "t": "外国人",
-       "r": "がいこくじん",
-       "v": "v:外国人"
-      },
-      {
-       "t": "も",
-       "p": true
-      },
-      {
-       "t": "、",
-       "x": true
-      },
       {
        "t": "新人",
        "r": "しんじん",
@@ -1926,6 +1904,28 @@
       },
       {
        "t": "は",
+       "p": true
+      },
+      {
+       "t": "、",
+       "x": true
+      },
+      {
+       "t": "日本人",
+       "r": "にほんじん",
+       "v": "v:日本人"
+      },
+      {
+       "t": "も",
+       "p": true
+      },
+      {
+       "t": "外国人",
+       "r": "がいこくじん",
+       "v": "v:外国人"
+      },
+      {
+       "t": "も",
        "p": true
       },
       {
@@ -2002,8 +2002,8 @@
      ]
     },
     {
-     "jp": "分かったかおでこたえないほうがいいです。",
-     "es": "Es mejor no responder con cara de haber entendido.",
+     "jp": "分かったかおをしないほうがいいです。",
+     "es": "Es mejor no poner cara de haber entendido.",
      "tokens": [
       {
        "t": "分かった",
@@ -2015,12 +2015,12 @@
        "v": "v:かお"
       },
       {
-       "t": "で",
+       "t": "を",
        "p": true
       },
       {
-       "t": "こたえない",
-       "v": "v:こたえる"
+       "t": "しない",
+       "v": "v:する"
       },
       {
        "t": "ほう",
@@ -2773,7 +2773,7 @@
      }
     ],
     "answer": 2,
-    "why": "El segundo párrafo lo dice: si después de pedir que repitan todavía no se entiende, se le puede dar papel y lapicera para que lo escriba. Responder con cara de haber entendido es justo lo que el manual desaconseja."
+    "why": "El segundo párrafo lo dice: si después de pedir que repitan todavía no se entiende, se le puede dar papel y lapicera para que lo escriba. Responder con cara de haber entendido es justo lo que el manual desaconseja («分かったかおをしないほうがいいです»)."
    },
    {
     "q": {
@@ -3189,7 +3189,7 @@
       ]
      },
      {
-      "jp": "一人で分からないときは、ほかのてんいんに聞いてもいいです。",
+      "jp": "一人では分からないときは、ほかのてんいんに聞いてもいいです。",
       "es": "Si uno no entiende solo, puede preguntarle a otro empleado.",
       "tokens": [
        {
@@ -3199,6 +3199,10 @@
        },
        {
         "t": "で",
+        "p": true
+       },
+       {
+        "t": "は",
         "p": true
        },
        {
