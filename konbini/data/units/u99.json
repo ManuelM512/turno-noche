@@ -1,0 +1,2444 @@
+{
+ "id": "u99",
+ "n": 99,
+ "level": "N3",
+ "title": "La llave de la noche",
+ "theme": "Dejar el lugar: 〜にかわって, 〜をこめて, 〜ことだ",
+ "character": "c:tencho",
+ "intro": "Primer sábado de abril, cinco de la mañana. Esta vez no estás detrás del mostrador porque lo decidiste vos: Mio tiene tu llave y la noche está a su cargo. En el terraplén del río, frente a ヨルマート, la colza que sembró Mori está en flor y Lucía sirve té de un termo.",
+ "vocab": [
+  {
+   "id": "v:船便",
+   "jp": "船便",
+   "kana": "ふなびん",
+   "es": [
+    "correo marítimo (envío por barco)"
+   ],
+   "pos": "n",
+   "note": "Paquetes por vía marítima; el avión es 航空便."
+  },
+  {
+   "id": "v:船旅",
+   "jp": "船旅",
+   "kana": "ふなたび",
+   "es": [
+    "viaje en barco"
+   ],
+   "pos": "n",
+   "note": "Travesía en barco por placer o por época."
+  },
+  {
+   "id": "v:港",
+   "jp": "港",
+   "kana": "みなと",
+   "es": [
+    "puerto"
+   ],
+   "pos": "n",
+   "note": "Lugar donde atracan barcos."
+  },
+  {
+   "id": "v:港町",
+   "jp": "港町",
+   "kana": "みなとまち",
+   "es": [
+    "ciudad portuaria"
+   ],
+   "pos": "n",
+   "note": "Pueblo que vive del puerto."
+  },
+  {
+   "id": "v:馬",
+   "jp": "馬",
+   "kana": "うま",
+   "es": [
+    "caballo"
+   ],
+   "pos": "n",
+   "note": "Animal; para cabalgar, 馬に乗る."
+  },
+  {
+   "id": "v:馬車",
+   "jp": "馬車",
+   "kana": "ばしゃ",
+   "es": [
+    "carruaje (tirado por caballos)"
+   ],
+   "pos": "n",
+   "note": "Coche de caballos."
+  },
+  {
+   "id": "v:水泳",
+   "jp": "水泳",
+   "kana": "すいえい",
+   "es": [
+    "natación"
+   ],
+   "pos": "n",
+   "note": "Deporte o clase: 水泳を習う."
+  },
+  {
+   "id": "v:泳ぎ",
+   "jp": "泳ぎ",
+   "kana": "およぎ",
+   "es": [
+    "nado (manera de nadar)"
+   ],
+   "pos": "n",
+   "note": "La acción o la manera de nadar de alguien: 泳ぎをおしえる, 泳ぎがうまい. El verbo es およぐ."
+  },
+  {
+   "id": "v:煙",
+   "jp": "煙",
+   "kana": "けむり",
+   "es": [
+    "humo"
+   ],
+   "pos": "n",
+   "note": "Lo que sale del fuego o de la chimenea; el vapor del té es ゆげ. En compuestos puede leerse えん (煙突)."
+  },
+  {
+   "id": "v:煙い",
+   "jp": "煙い",
+   "kana": "けむい",
+   "es": [
+    "lleno de humo (que irrita)"
+   ],
+   "pos": "adj-i",
+   "note": "Coloquial; también けむたい. Se dice del aire: この部屋は煙い."
+  },
+  {
+   "id": "v:石",
+   "jp": "石",
+   "kana": "いし",
+   "es": [
+    "piedra"
+   ],
+   "pos": "n",
+   "note": "Se lee igual que 医師 (médico, u73)."
+  },
+  {
+   "id": "v:小石",
+   "jp": "小石",
+   "kana": "こいし",
+   "es": [
+    "piedrita"
+   ],
+   "pos": "n",
+   "note": "Piedra chica del camino."
+  },
+  {
+   "id": "v:石段",
+   "jp": "石段",
+   "kana": "いしだん",
+   "es": [
+    "escalinata de piedra"
+   ],
+   "pos": "n",
+   "note": "Escalera de piedra, típica de templos."
+  },
+  {
+   "id": "v:途絶える",
+   "jp": "途絶える",
+   "kana": "とだえる",
+   "es": [
+    "interrumpirse (cortarse del todo)"
+   ],
+   "pos": "v1",
+   "note": "Cortarse algo que fluía: 連絡が途絶える. Distinto de 途切れる (se corta y puede seguir)."
+  },
+  {
+   "id": "v:途切れる",
+   "jp": "途切れる",
+   "kana": "とぎれる",
+   "es": [
+    "cortarse (quedar a medias)"
+   ],
+   "pos": "v1",
+   "note": "Interrupción a mitad: 話が途切れる. Puede retomarse."
+  },
+  {
+   "id": "v:絶える",
+   "jp": "絶える",
+   "kana": "たえる",
+   "es": [
+    "cesar (acabarse del todo)",
+    "extinguirse"
+   ],
+   "pos": "v1",
+   "note": "Cesar del todo: 息が絶える; en negativo, 絶えない es «no para nunca». Distinto de 耐える (aguantar)."
+  },
+  {
+   "id": "v:得る",
+   "jp": "得る",
+   "kana": "える",
+   "es": [
+    "obtener (formal)"
+   ],
+   "pos": "v1",
+   "note": "Escrito y formal; también うる (ありうる). 経験を得る."
+  },
+  {
+   "id": "v:心得",
+   "jp": "心得",
+   "kana": "こころえ",
+   "es": [
+    "regla del oficio (lo que hay que tener presente)"
+   ],
+   "pos": "n",
+   "note": "Reglas básicas de un oficio: 接客の心得. No confundir con el verbo 心得る."
+  },
+  {
+   "id": "v:富",
+   "jp": "富",
+   "kana": "とみ",
+   "es": [
+    "riqueza (fortuna)"
+   ],
+   "pos": "n",
+   "note": "Bienes acumulados; también nombre propio. Se lee ふ en 富士山."
+  },
+  {
+   "id": "v:夜明け",
+   "jp": "夜明け",
+   "kana": "よあけ",
+   "es": [
+    "amanecer (el momento del alba)"
+   ],
+   "pos": "n",
+   "note": "Cuando empieza a aclarar."
+  },
+  {
+   "id": "v:明け方",
+   "jp": "明け方",
+   "kana": "あけがた",
+   "es": [
+    "madrugada (antes de la salida del sol)"
+   ],
+   "pos": "n",
+   "note": "Hora previa al sol; más amplia que 夜明け."
+  },
+  {
+   "id": "v:一面",
+   "jp": "一面",
+   "kana": "いちめん",
+   "es": [
+    "toda la superficie (todo cubierto)"
+   ],
+   "pos": "n",
+   "note": "Un campo cubierto: 一面の雪. También 'una cara' de algo."
+  },
+  {
+   "id": "v:さく",
+   "jp": "さく",
+   "kana": "さく",
+   "es": [
+    "florecer"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 咲く; la flor abre: 桜が咲く."
+  },
+  {
+   "id": "v:みとどける",
+   "jp": "みとどける",
+   "kana": "みとどける",
+   "es": [
+    "ver hasta el final (comprobar)"
+   ],
+   "pos": "v1",
+   "note": "Se escribe 見届ける; presenciar hasta que algo termine."
+  },
+  {
+   "id": "v:うけつぐ",
+   "jp": "うけつぐ",
+   "kana": "うけつぐ",
+   "es": [
+    "heredar (tomar la posta)"
+   ],
+   "pos": "v5",
+   "note": "Se escribe 受け継ぐ; recibir tradición o cargo."
+  },
+  {
+   "id": "v:川原",
+   "jp": "川原",
+   "kana": "かわら",
+   "es": [
+    "orilla pedregosa del río"
+   ],
+   "pos": "n",
+   "note": "Playa de piedras del río; también 河原. Se lee igual que 瓦 (teja)."
+  },
+  {
+   "id": "v:旅立つ",
+   "jp": "旅立つ",
+   "kana": "たびだつ",
+   "es": [
+    "partir (emprender el viaje)"
+   ],
+   "pos": "v5",
+   "note": "Salir de viaje o dejar el hogar: 故郷を旅立つ. Godan: 旅立った."
+  },
+  {
+   "id": "v:生まれ育つ",
+   "jp": "生まれ育つ",
+   "kana": "うまれそだつ",
+   "es": [
+    "nacer y crecer"
+   ],
+   "pos": "v5",
+   "note": "Crecer en el mismo lugar donde se nació: この町で生まれ育った."
+  },
+  {
+   "id": "v:ふるさと",
+   "jp": "ふるさと",
+   "kana": "ふるさと",
+   "es": [
+    "tierra natal"
+   ],
+   "pos": "n",
+   "note": "Se escribe 故郷 o 古里; lugar de origen sentimental."
+  },
+  {
+   "id": "v:おだやか",
+   "jp": "おだやか",
+   "kana": "おだやか",
+   "es": [
+    "sereno (apacible)"
+   ],
+   "pos": "adj-na",
+   "note": "Se escribe 穏やか; mar, clima o carácter sin turbulencia."
+  },
+  {
+   "id": "v:ゆったり",
+   "jp": "ゆったり",
+   "kana": "ゆったり",
+   "es": [
+    "relajado (con calma y espacio)",
+    "con holgura"
+   ],
+   "pos": "adv",
+   "note": "Sin apuro y con espacio: ゆったりした服."
+  },
+  {
+   "id": "v:船出",
+   "jp": "船出",
+   "kana": "ふなで",
+   "es": [
+    "salida del barco (un nuevo comienzo)",
+    "zarpar"
+   ],
+   "pos": "vs",
+   "note": "La partida de un barco; también, el comienzo de una vida nueva: 人生の船出."
+  },
+  {
+   "id": "v:煙突",
+   "jp": "煙突",
+   "kana": "えんとつ",
+   "es": [
+    "chimenea"
+   ],
+   "pos": "n",
+   "note": "El tubo de humo."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:船",
+   "ch": "船",
+   "es": [
+    "barco"
+   ],
+   "on": [],
+   "kun": [
+    "ふな"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "舟",
+     "es": "un bote"
+    },
+    {
+     "p": "㕣",
+     "es": "dos trazos abiertos sobre una boca"
+    }
+   ],
+   "mn": "Un bote (舟) con gente que habla (la boca, 口) debajo de la vela: un barco grande, con pasajeros. En compuestos se lee ふな: 船便, 船旅, 船出 (el barco solo es ふね).",
+   "words": [
+    "v:船便",
+    "v:船旅",
+    "v:船出"
+   ]
+  },
+  {
+   "id": "j:港",
+   "ch": "港",
+   "es": [
+    "puerto"
+   ],
+   "on": [],
+   "kun": [
+    "みなと"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "共",
+     "es": "una pieza con dos manos que levantan algo entre las dos"
+    },
+    {
+     "p": "巳",
+     "es": "una serpiente enroscada"
+    }
+   ],
+   "mn": "Agua (氵) y, al lado, manos que levantan la carga entre todos (共) sobre una serpiente enroscada como un cabo (巳): el muelle donde se carga el barco. Se lee みなと en 港 y 港町.",
+   "words": [
+    "v:港",
+    "v:港町"
+   ]
+  },
+  {
+   "id": "j:馬",
+   "ch": "馬",
+   "es": [
+    "caballo"
+   ],
+   "on": [
+    "バ"
+   ],
+   "kun": [
+    "うま"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "馬",
+     "es": "un caballo de perfil: la cabeza y la crin arriba, las cuatro patas (los cuatro puntos) abajo"
+    }
+   ],
+   "mn": "Mirá el dibujo de costado: crin al viento arriba y cuatro patas que galopan abajo. Se lee うま; en 馬車, バ. Ya lo viste a la izquierda de 験.",
+   "words": [
+    "v:馬",
+    "v:馬車"
+   ],
+   "confuse": [
+    "j:験"
+   ]
+  },
+  {
+   "id": "j:泳",
+   "ch": "泳",
+   "es": [
+    "nadar"
+   ],
+   "on": [
+    "エイ"
+   ],
+   "kun": [
+    "およ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "永",
+     "es": "un río largo que se abre en brazos: lo que dura mucho"
+    }
+   ],
+   "mn": "Agua (氵) y un río largo (永): avanzar por el agua un buen rato, nadar. Se lee およ en 泳ぎ y エイ en 水泳.",
+   "words": [
+    "v:水泳",
+    "v:泳ぎ"
+   ]
+  },
+  {
+   "id": "j:煙",
+   "ch": "煙",
+   "es": [
+    "humo"
+   ],
+   "on": [
+    "エン"
+   ],
+   "kun": [
+    "けむり",
+    "けむ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "火",
+     "es": "fuego"
+    },
+    {
+     "p": "西",
+     "es": "un tapón, una tapa con forma de 西"
+    },
+    {
+     "p": "土",
+     "es": "tierra"
+    }
+   ],
+   "mn": "Fuego (火) tapado (la tapa, 西) sobre la tierra (土): lo que se escapa por arriba es humo. Se lee けむり; けむ en 煙い y エン en 煙突.",
+   "words": [
+    "v:煙",
+    "v:煙い",
+    "v:煙突"
+   ]
+  },
+  {
+   "id": "j:石",
+   "ch": "石",
+   "es": [
+    "piedra"
+   ],
+   "on": [],
+   "kun": [
+    "いし"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "石",
+     "es": "un peñasco (厂) con una piedra (口) caída al pie"
+    }
+   ],
+   "mn": "Una ladera (厂) y, al pie, una piedra redonda (口) que se desprendió. Ojo con 右: en 石 la raya de arriba es plana y la diagonal sale de debajo; en 右 la diagonal asoma por encima. Se lee いし en 石, 小石 y 石段.",
+   "words": [
+    "v:石",
+    "v:小石",
+    "v:石段"
+   ],
+   "confuse": [
+    "j:右"
+   ]
+  },
+  {
+   "id": "j:途",
+   "ch": "途",
+   "es": [
+    "camino",
+    "en medio de"
+   ],
+   "on": [
+    "ト"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "余",
+     "es": "lo que sobra"
+    }
+   ],
+   "mn": "El camino (辶) que todavía sobra (余) por recorrer: estás a mitad de camino. Se lee と en 途絶える y 途切れる: algo que se corta a mitad.",
+   "words": [
+    "v:途絶える",
+    "v:途切れる"
+   ],
+   "confuse": [
+    "j:余",
+    "j:除"
+   ]
+  },
+  {
+   "id": "j:絶",
+   "ch": "絶",
+   "es": [
+    "cortar",
+    "acabar del todo"
+   ],
+   "on": [],
+   "kun": [
+    "た"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo"
+    },
+    {
+     "p": "色",
+     "es": "color"
+    }
+   ],
+   "mn": "Un hilo (糸) cortado justo donde cambia el color (色): ahí se termina y no sigue. Se lee た en 絶える y 途絶える.",
+   "words": [
+    "v:絶える",
+    "v:途絶える"
+   ],
+   "confuse": [
+    "j:給"
+   ]
+  },
+  {
+   "id": "j:得",
+   "ch": "得",
+   "es": [
+    "obtener",
+    "ganar"
+   ],
+   "on": [],
+   "kun": [
+    "え"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "un paso en el camino"
+    },
+    {
+     "p": "旦",
+     "es": "el sol sobre el horizonte"
+    },
+    {
+     "p": "寸",
+     "es": "una mano que mide un poquito"
+    }
+   ],
+   "mn": "Salís al camino (彳) con el primer sol (旦) y volvés con algo en la mano (寸): lo obtuviste. Se lee え en 得る y en 心得.",
+   "words": [
+    "v:得る",
+    "v:心得"
+   ],
+   "confuse": [
+    "j:待"
+   ]
+  },
+  {
+   "id": "j:富",
+   "ch": "富",
+   "es": [
+    "riqueza"
+   ],
+   "on": [],
+   "kun": [
+    "とみ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "畐",
+     "es": "una vasija panzuda y llena"
+    }
+   ],
+   "mn": "Bajo el techo (宀), una vasija bien llena (畐): una casa con riqueza. Se lee とみ (en el nombre 富士山, ふ).",
+   "words": [
+    "v:富"
+   ],
+   "confuse": [
+    "j:福"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ni-kawatte",
+   "title": "〜にかわって／〜にかわり — en lugar de (alguien)",
+   "pattern": "[persona] に かわって",
+   "explain": "〜にかわって dice que alguien ocupa el lugar de otra persona y hace lo que le tocaba a ella, o habla en su nombre: せんぱいにかわって、わたしが店長です. Va detrás de una persona, o de algo que hace de persona (un cargo, un grupo), siempre con に; en anuncios y textos formales aparece 〜にかわり. El error típico es usarlo para un cambio puntual de una cosa por otra («en vez de café, té»): ahí va かわりに.",
+   "contrast": "〜かわりに (u88) es más amplio: va con sustantivo + の o con un verbo (コーヒーのかわりに, 家にいるかわりに) y también puede ser «a cambio de». 〜にかわって pone a alguien a ocupar el lugar que tenía otro: ハナさんにかわって、ルシアさんが来た."
+  },
+  {
+   "id": "g:wo-komete",
+   "title": "〜をこめて — con (poniendo el sentimiento)",
+   "pattern": "[sust] を こめて",
+   "explain": "〜をこめて es hacer algo cargándole un sentimiento adentro: 心を込めて (con todo el corazón), 愛を込めて, かんしゃを込めて. Delante va siempre un sentimiento o un deseo, y detrás algo que se hace o se da a otro: servir té, mandar un paquete, una reverencia. El error típico del hispanohablante es traducir «con amor» por 愛で: で dice el medio, y el sentimiento no queda puesto en la cosa.",
+   "contrast": "で de medio (u29) dice con qué o por dónde se hace algo: 船便で送る. 込める (u71) es el verbo «poner, cargar»; 〜を込めて es su forma fija para cualquier gesto. En 愛を込めて、船便で送った están las dos: el sentimiento con を込めて y el medio con で."
+  },
+  {
+   "id": "g:koto-da",
+   "title": "〜ことだ — lo que hay que hacer es… (consejo)",
+   "pattern": "[verbo dic.／ない] ことだ",
+   "explain": "〜ことだ es el consejo de alguien con experiencia: «lo que tenés que hacer es…». Va con el verbo en forma de diccionario o en ない (休むことだ, はしらないことだ) y suena a regla aprendida con los años, así que lo dice el mayor al menor o el que sabe del tema; con よ se suaviza (ことだよ, ことよ, ことですよ). El error típico es usarlo hacia arriba: a un jefe o a un cliente no se le dice 〜ことです; ahí va 〜たほうがいいと思います.",
+   "contrast": "No es el こと que convierte un verbo en sustantivo (およぐことがすき), ni ことにする／ことになる (decidir, quedar decidido): en 〜ことだ la frase termina en こと + だ y le aconseja algo a alguien. 〜べきだ (u66) es un deber moral, tajante; 〜ものだ (u74) dice cómo son las cosas en general, sin hablarle a nadie en particular. Y es lo contrario de 〜ことはない (u77), «no hace falta»."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u99-01",
+   "jp": "今夜だけは、せんぱいにかわって、わたしが店長です。",
+   "es": "Solo por esta noche, en tu lugar, la encargada soy yo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "にかわって",
+     "g": "g:ni-kawatte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kawatte"
+   ],
+   "build": {
+    "chunks": [
+     "今夜だけは",
+     "せんぱいにかわって",
+     "わたしが",
+     "店長です"
+    ],
+    "alts": [
+     [
+      "今夜だけは",
+      "わたしが",
+      "せんぱいにかわって",
+      "店長です"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u99-02",
+   "jp": "しけんでは、心を込めておじぎをして、ごうかくしました。",
+   "es": "En el examen hice la reverencia con todo el corazón, y aprobé.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "込めて",
+     "r": "こめて",
+     "v": "v:込める",
+     "g": "g:wo-komete"
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ごうかく",
+     "v": "v:ごうかく"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-komete"
+   ]
+  },
+  {
+   "id": "s:u99-03",
+   "jp": "レオに、愛を込めて、船便でおもちゃを送ったのよ。",
+   "es": "A Leo le mandé juguetes por barco, con todo mi amor.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "レオ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "愛",
+     "r": "あい",
+     "v": "v:愛"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "込めて",
+     "r": "こめて",
+     "v": "v:込める",
+     "g": "g:wo-komete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "船便",
+     "r": "ふなびん",
+     "v": "v:船便"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "おもちゃ",
+     "v": "v:おもちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "送った",
+     "r": "おくった",
+     "v": "v:送る"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-komete"
+   ],
+   "build": {
+    "chunks": [
+     "レオに",
+     "愛を込めて",
+     "船便で",
+     "おもちゃを",
+     "送ったのよ"
+    ],
+    "alts": [
+     [
+      "愛を込めて",
+      "レオに",
+      "船便で",
+      "おもちゃを",
+      "送ったのよ"
+     ],
+     [
+      "レオに",
+      "愛を込めて",
+      "おもちゃを",
+      "船便で",
+      "送ったのよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u99-04",
+   "jp": "そうた君にかわって言うけど、来週から学校に行ってみるって。",
+   "es": "Te lo digo yo en lugar de Sōta: que desde la semana que viene va a probar ir a la escuela.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "にかわって",
+     "g": "g:ni-kawatte"
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "みる"
+    },
+    {
+     "t": "って",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kawatte"
+   ]
+  },
+  {
+   "id": "s:u99-05",
+   "jp": "ミカとの話が途切れても、もう、気まずくありません。",
+   "es": "Aunque la charla con Mika se corte, ya no me siento incómodo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "途切れて",
+     "r": "とぎれて",
+     "v": "v:途切れる"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "気まずく",
+     "r": "きまずく",
+     "v": "v:気まずい"
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-06",
+   "jp": "店長は、どうして、この店ではたらかせてほしいとたのんだんですか。",
+   "es": "Mori, ¿por qué pediste trabajar en este local?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どうして",
+     "v": "v:どうして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "はたらかせて",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "ほしい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "たのんだ",
+     "v": "v:たのむ"
+    },
+    {
+     "t": "んですか"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-07",
+   "jp": "ハナさんとのれんらくは途絶えましたが、ハナさんはこの住所をしっていました。",
+   "es": "Con Hana se cortó todo contacto, pero ella conocía esta dirección.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "れんらく",
+     "v": "v:れんらく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "途絶えました",
+     "r": "とだえました",
+     "v": "v:途絶える"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "v": "v:住所"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しって",
+     "v": "v:しる"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ハナさんとのれんらくは",
+     "途絶えましたが",
+     "ハナさんは",
+     "この住所を",
+     "しっていました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u99-08",
+   "jp": "いつかてがみが来たら、だれかがここにいなければならない、とおもったんです。",
+   "es": "Pensé que, si algún día llegaba una carta, alguien tenía que estar acá.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いつか",
+     "v": "v:いつか"
+    },
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来たら",
+     "r": "きたら",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "い",
+     "v": "v:いる"
+    },
+    {
+     "t": "なければならない"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもった",
+     "v": "v:おもう"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-09",
+   "jp": "てがみは来ませんでしたが、ハナさんにかわって、ルシアさんが来てくれました。",
+   "es": "La carta no llegó, pero en lugar de Hana vino Lucía.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "てがみ",
+     "v": "v:てがみ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来ませんでした",
+     "r": "きませんでした",
+     "v": "v:来る"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "にかわって",
+     "g": "g:ni-kawatte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ルシアさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "くれました",
+     "v": "v:くれる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kawatte"
+   ],
+   "build": {
+    "chunks": [
+     "てがみは",
+     "来ませんでしたが",
+     "ハナさんにかわって",
+     "ルシアさんが",
+     "来てくれました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u99-10",
+   "jp": "ハナさんからうけついだおちゃを、心を込めてつぎました。",
+   "es": "Serví con todo el corazón el té que heredé de Hana.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "うけついだ",
+     "v": "v:うけつぐ"
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "込めて",
+     "r": "こめて",
+     "v": "v:込める",
+     "g": "g:wo-komete"
+    },
+    {
+     "t": "つぎました",
+     "v": "v:つぐ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-komete"
+   ]
+  },
+  {
+   "id": "s:u99-11",
+   "jp": "ここで得た、たった一つの心得は、「人にまかせることだ」です。",
+   "es": "La única regla de oro que saqué de acá es: «Lo que hay que hacer es dejar las cosas en manos de otros».",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "得た",
+     "r": "えた",
+     "v": "v:得る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たった",
+     "v": "v:たった"
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "心得",
+     "r": "こころえ",
+     "v": "v:心得"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "まかせる",
+     "v": "v:まかせる"
+    },
+    {
+     "t": "ことだ",
+     "g": "g:koto-da"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-da"
+   ]
+  },
+  {
+   "id": "s:u99-12",
+   "jp": "みおさんのわらうかお、だれかさんにそっくりになったね。",
+   "es": "La cara de Mio cuando se ríe se volvió igualita a la de cierta persona, ¿no?",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "わらう",
+     "v": "v:わらう"
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "そっくり",
+     "v": "v:そっくり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-13",
+   "jp": "月曜日からは、わたしにかわって、新しい店長がこの店に来ます。",
+   "es": "Desde el lunes, en mi lugar, viene a este local un encargado nuevo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "v": "v:月曜日"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "にかわって",
+     "g": "g:ni-kawatte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "店長",
+     "r": "てんちょう",
+     "v": "v:店長"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "v": "v:来る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kawatte"
+   ],
+   "build": {
+    "chunks": [
+     "月曜日からは",
+     "わたしにかわって",
+     "新しい店長が",
+     "この店に",
+     "来ます"
+    ],
+    "alts": [
+     [
+      "月曜日からは",
+      "新しい店長が",
+      "わたしにかわって",
+      "この店に",
+      "来ます"
+     ],
+     [
+      "わたしにかわって",
+      "月曜日からは",
+      "新しい店長が",
+      "この店に",
+      "来ます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u99-14",
+   "jp": "ミカの船出を、心を込めておうえんしています。",
+   "es": "Apoyo con todo el corazón este nuevo comienzo de Mika.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "船出",
+     "r": "ふなで",
+     "v": "v:船出"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "込めて",
+     "r": "こめて",
+     "v": "v:込める",
+     "g": "g:wo-komete"
+    },
+    {
+     "t": "おうえん",
+     "v": "v:おうえん"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wo-komete"
+   ]
+  },
+  {
+   "id": "s:u99-15",
+   "jp": "ケン君、石段も川原の石もすべるから、はしらないことよ。",
+   "es": "Ken, la escalinata y las piedras de la orilla resbalan: lo que tenés que hacer es no correr.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "石段",
+     "r": "いしだん",
+     "v": "v:石段"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "川原",
+     "r": "かわら",
+     "v": "v:川原"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "石",
+     "r": "いし",
+     "v": "v:石"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "すべる",
+     "v": "v:すべる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はしらない",
+     "v": "v:はしる"
+    },
+    {
+     "t": "こと",
+     "g": "g:koto-da"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-da"
+   ]
+  },
+  {
+   "id": "s:u99-16",
+   "jp": "そうた君に泳ぎをおしえるなら、さいごは一人でおよがせることだよ。",
+   "es": "Si le enseñás a nadar a Sōta, al final lo que hay que hacer es dejarlo nadar solo.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "泳ぎ",
+     "r": "およぎ",
+     "v": "v:泳ぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえる",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいご",
+     "v": "v:さいご"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "およがせる",
+     "v": "v:およぐ"
+    },
+    {
+     "t": "ことだ",
+     "g": "g:koto-da"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-da"
+   ]
+  },
+  {
+   "id": "s:u99-17",
+   "jp": "夜明けまで、ゆったりすわって、みおさんのよるを、ここからみとどけることです。",
+   "es": "Hasta que amanezca, lo que tenés que hacer es sentarte con calma y ver desde acá la noche de Mio hasta el final.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "夜明け",
+     "r": "よあけ",
+     "v": "v:夜明け"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆったり",
+     "v": "v:ゆったり"
+    },
+    {
+     "t": "すわって",
+     "v": "v:すわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みおさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "みとどける",
+     "v": "v:みとどける"
+    },
+    {
+     "t": "ことです",
+     "g": "g:koto-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-da"
+   ],
+   "build": {
+    "chunks": [
+     "夜明けまで",
+     "ゆったりすわって",
+     "みおさんのよるを",
+     "ここから",
+     "みとどけることです"
+    ],
+    "alts": [
+     [
+      "夜明けまで",
+      "ゆったりすわって",
+      "ここから",
+      "みおさんのよるを",
+      "みとどけることです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u99-18",
+   "jp": "間に合わないとおもっていましたが、菜の花が土手一面にさきました。",
+   "es": "Pensaba que no iba a llegar a tiempo, pero la colza floreció por todo el terraplén.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "間に合わない",
+     "r": "まにあわない",
+     "v": "v:間に合う"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもって",
+     "v": "v:おもう"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "菜の花",
+     "r": "なのはな",
+     "v": "v:菜の花"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "土手",
+     "r": "どて",
+     "v": "v:土手"
+    },
+    {
+     "t": "一面",
+     "r": "いちめん",
+     "v": "v:一面"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "さきました",
+     "v": "v:さく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-19",
+   "jp": "明け方の川はおだやかですが、店のおきゃくさんは絶えませんね。",
+   "es": "De madrugada el río está sereno, pero al local no paran de llegar clientes, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "明け方",
+     "r": "あけがた",
+     "v": "v:明け方"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "川",
+     "r": "かわ",
+     "v": "v:川"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "おだやか",
+     "v": "v:おだやか"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おきゃくさん",
+     "v": "v:おきゃくさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "絶えません",
+     "r": "たえません",
+     "v": "v:絶える"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-20",
+   "jp": "川原で小石を投げていたら、むこうの煙突の煙が流れてきて、煙かったよ。",
+   "es": "Estábamos tirando piedritas en la orilla, nos llegó el humo de la chimenea de enfrente y estaba todo lleno de humo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "川原",
+     "r": "かわら",
+     "v": "v:川原"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "小石",
+     "r": "こいし",
+     "v": "v:小石"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "投げて",
+     "r": "なげて",
+     "v": "v:投げる"
+    },
+    {
+     "t": "いたら"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むこう",
+     "v": "v:むこう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "煙突",
+     "r": "えんとつ",
+     "v": "v:煙突"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "煙",
+     "r": "けむり",
+     "v": "v:煙"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "流れて",
+     "r": "ながれて",
+     "v": "v:流れる"
+    },
+    {
+     "t": "きて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "煙かった",
+     "r": "けむかった",
+     "v": "v:煙い"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u99-21",
+   "jp": "祖母とハナさんは、港から旅立って、長い船旅をしたそうです。",
+   "es": "Dicen que mi abuela y Hana partieron del puerto e hicieron un largo viaje en barco.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "祖母",
+     "r": "そぼ",
+     "v": "v:祖母"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "港",
+     "r": "みなと",
+     "v": "v:港"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "旅立って",
+     "r": "たびだって",
+     "v": "v:旅立つ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "長い",
+     "r": "ながい",
+     "v": "v:長い"
+    },
+    {
+     "t": "船旅",
+     "r": "ふなたび",
+     "v": "v:船旅"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "祖母とハナさんは",
+     "港から",
+     "旅立って",
+     "長い船旅を",
+     "したそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u99-22",
+   "jp": "港町で生まれ育ちましたが、ここは、二つ目のふるさとです。",
+   "es": "Nací y crecí en una ciudad portuaria, pero esto es mi segunda tierra natal.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "港町",
+     "r": "みなとまち",
+     "v": "v:港町"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "生まれ育ちました",
+     "r": "うまれそだちました",
+     "v": "v:生まれ育つ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "二つ",
+     "r": "ふたつ",
+     "v": "v:二つ"
+    },
+    {
+     "t": "目",
+     "r": "め",
+     "v": "v:〜目"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ふるさと",
+     "v": "v:ふるさと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Alguien tenía que estar acá",
+  "recap": "La última vez, en diciembre, Mori contó que el pólipo era chico y ya se lo habían sacado, que desde abril iba a formar encargados nuevos y dejaba el local, y que las plantitas del terraplén no parecían llegar al hanami, aunque las iba a seguir cuidando.",
+  "lines": [
+   {
+    "narr": "Las diez de la noche. Le ponés a Mio en la mano tu llave, la que te dio Mori. Ella la mira un segundo y la guarda en el bolsillo del delantal."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u99-01"
+   },
+   {
+    "narr": "Las cinco de la mañana. En el terraplén, del otro lado de la calle, la colza que sembró Mori, la que en diciembre no parecía llegar, está en flor. Bajo el árbol grande ya cuelga la cortina はな del segundo hanami, con el cartel que Mori le escribió a Lucía, y Lucía cruza con un termo y vasos de papel. Van llegando: Satō-san con el bastón de la cinta, Ken con Sōta, Tanaka-san con Mika, que se muda hoy mismo, Yuki recién salida de la guardia. La última es Tao, en bicicleta."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u99-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u99-03"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u99-04"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u99-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u99-06"
+   },
+   {
+    "narr": "Mori mira el río un rato. Hana, cuenta, se fue en barco desde el puerto, con su hija."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u99-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u99-08"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u99-09"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u99-10"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u99-11"
+   },
+   {
+    "narr": "Desde el lunes, dice, eso es lo que les va a enseñar a los encargados nuevos. Levantan los vasos. Del otro lado de la calle, detrás del vidrio iluminado de ヨルマート, Mio atiende al primer cliente del día."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u99-12"
+   },
+   {
+    "narr": "Mio no mira hacia afuera. Tu llave sigue en el bolsillo de su delantal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué te dice Mio cuando le das la llave?",
+    "options": [
+     "Que esa noche la encargada es ella, en tu lugar",
+     "Que prefiere que te quedes a ayudarla",
+     "Que va a cerrar el local temprano"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué pidió Mori trabajar en ese local?",
+    "options": [
+     "Porque la cadena lo mandó ahí",
+     "Porque Hana conocía esa dirección y, si llegaba una carta, alguien tenía que estar ahí",
+     "Porque quedaba cerca de su casa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuál es la regla de oro que Mori sacó del local?",
+    "options": [
+     "No faltar nunca al turno",
+     "Hacer todo uno mismo",
+     "Dejar las cosas en manos de otros"
+    ],
+    "answer": 2
+   }
+  ],
+  "hook": "Mori te pregunta qué vas a escribir esta vez, ahora que el cuaderno del turno está lleno. Mirás hacia el local: Mio le entrega el turno al relevo de la mañana, sin vos. No escribís nada."
+ }
+}

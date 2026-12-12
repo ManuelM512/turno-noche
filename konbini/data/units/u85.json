@@ -2536,7 +2536,7 @@
   "title": "La mamá de Ken",
   "lines": [
    {
-    "narr": "Principios de noviembre, viernes del festival de la escuela. A las once llega Ken con la cara de gato pintada a medias y un póster enrollado; detrás entra una mujer cansada, con uniforme de trabajo. Es su mamá: salió temprano del trabajo para ir al festival y todavía no pasaron por casa. Mientras Ken habla, ella mira sin entusiasmo el pollo frito de la vitrina."
+    "narr": "Principios de noviembre, viernes del festival de la escuela. A las once llega Ken con la cara de gato pintada a medias y un póster enrollado; detrás entra una mujer cansada, con uniforme de trabajo. Es su mamá: salió temprano del trabajo para ir al festival y todavía no pasaron por casa. Mientras Ken habla, ella mira sin entusiasmo el pollo frito junto a la caja."
    },
    {
     "who": "c:ken",
@@ -2582,7 +2582,7 @@
     "s": "s:u85-22"
    }
   ],
-  "recap": "La última vez, Ken te contó que Sōta no va a la escuela desde junio: le lleva las hojas todos los días, toca el timbre y nadie abre. Le dijiste, sin sermón, que a veces alcanza con estar. Ken decidió dejar las hojas en el buzón, sin tocar el timbre, con un dibujo de su gatito arriba.",
+  "recap": "La última vez, Ken te contó que Sōta no va a la escuela desde abril: le lleva las hojas todos los días, toca el timbre y nadie abre. Le dijiste, sin sermón, que a veces alcanza con estar. Ken decidió dejar las hojas en el buzón, sin tocar el timbre, con un dibujo de su gatito arriba.",
   "hook": "La mamá de Ken quiere saber quién es ese Sōta, y Ken no sabe qué contestar sin contar lo que Sōta no quiere que se sepa. ¿Dónde termina contar y empieza traicionar?",
   "questions": [
    {

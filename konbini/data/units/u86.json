@@ -5,7 +5,7 @@
  "title": "No puedo con todo",
  "theme": "Decir que no: 〜きる／〜きれない, 〜もの／〜もん, 〜ばいいのに, 〜において",
  "character": "c:mio",
- "intro": "Noviembre, semana de elecciones: en la vereda, los carteles con las caras de los candidatos; en la tele, el conteo de votos. Junto a la caja, una pila de folletos de tortas de Navidad y una planilla con los nombres del personal y una cuota al lado de cada uno.",
+ "intro": "Noviembre, semana de elecciones: en la vereda, los carteles con las caras de los candidatos; en la tele, los discursos de los candidatos. Junto a la caja, una pila de folletos de tortas de Navidad y una planilla con los nombres del personal y una cuota al lado de cada uno.",
  "vocab": [
   {
    "id": "v:選手",
@@ -2150,7 +2150,7 @@
   "title": "No puedo con todo",
   "lines": [
    {
-    "narr": "Noviembre, semana de elecciones. En la tele, sin volumen, el conteo de votos y un candidato recién elegido con un ramo de flores en los brazos. Junto a la caja, la pila de folletos de tortas de Navidad y la planilla que dejó a la tarde la supervisora de la cadena: los nombres del personal y una cuota al lado de cada uno. Mio la lee en voz alta, con voz de locutora:"
+    "narr": "Noviembre, semana de elecciones. En la tele, sin volumen, un candidato saluda a la gente en una plaza, con un ramo de flores en los brazos. Junto a la caja, la pila de folletos de tortas de Navidad y la planilla que dejó a la tarde la supervisora de la cadena: los nombres del personal y una cuota al lado de cada uno. Mio la lee en voz alta, con voz de locutora:"
    },
    {
     "who": "c:mio",

@@ -2240,7 +2240,7 @@
     "s": "s:u90-01"
    },
    {
-    "narr": "Vos estás contando la caja. En la barra de la ventana se sienta un hombre con una botella abierta y empieza a molestar a una chica que está sola. No parece malo: parece alguien que no quiere pasar solo esta noche. Mio deja la escoba y se adelanta."
+    "narr": "Vos estás reponiendo las bebidas de la heladera. En la barra de la ventana se sienta un hombre con una botella abierta y empieza a molestar a una chica que está sola. No parece malo: parece alguien que no quiere pasar solo esta noche. Mio deja la escoba y se adelanta."
    },
    {
     "who": "c:mio",
@@ -2282,8 +2282,8 @@
     "s": "s:u90-19"
    }
   ],
-  "recap": "Mio había dicho que sí a todo (la cuota de tortas, un turno extra, los trámites de su mamá y una entrevista de trabajo) hasta que se le cayó la carpeta. La ayudaste a elegir qué dejar: la entrevista sigue; la cuota, no.",
-  "hook": "En el año nuevo, Mio dice que en febrero tiene la entrevista de la empresa y que su mamá vuelve a la peluquería en abril. ¿Qué va a pasar con la noche si ella se va?",
+  "recap": "Mio había dicho que sí a todo (la cuota de tortas, un turno extra, los trámites de su mamá y una entrevista de trabajo) hasta que se le cayó la carpeta. La ayudaste a elegir qué dejar: la entrevista sigue; la cuota, no. Esa misma semana, además, marcó por fin el número de la tarjeta de la trabajadora social del hospital.",
+  "hook": "Mio vuelve a la caja con las manos ya quietas. En febrero tiene la entrevista de la empresa y en abril su mamá vuelve a la peluquería. ¿Qué va a pasar con la noche si ella se va?",
   "questions": [
    {
     "q": "¿Qué le pide Mio al hombre de la ventana?",

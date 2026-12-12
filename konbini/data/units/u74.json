@@ -5,7 +5,7 @@
  "title": "Dos sobres",
  "theme": "Lo que se debe y lo que se posterga: 〜わけにはいかない, 〜ものだ, 〜ないこともない",
  "character": "c:tencho",
- "intro": "Principios de julio. Mori pasa a las once, en camisa de manga corta, a dejar las planillas del día. Debajo de las planillas asoman dos sobres de la casa central de la cadena, uno abierto y otro no.",
+ "intro": "Principios de julio. Mori pasa a las once, en camisa de manga corta, a dejar las planillas del día. Debajo de las planillas asoman dos sobres, uno abierto, de la casa central de la cadena, y otro sin abrir.",
  "vocab": [
   {
    "id": "v:二十歳",
@@ -2309,7 +2309,7 @@
   "title": "Dos sobres",
   "lines": [
    {
-    "narr": "Las once de la noche, principios de julio. Mori pasa en camisa de manga corta a dejar las planillas del día. Debajo asoman dos sobres de la casa central de la cadena: uno abierto y otro todavía cerrado."
+    "narr": "Las once de la noche, principios de julio. Mori pasa en camisa de manga corta a dejar las planillas del día. Debajo asoman dos sobres: uno abierto, de la casa central de la cadena, y otro todavía cerrado."
    },
    {
     "who": "c:tencho",

@@ -279,7 +279,7 @@ Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami d
 | 74 | principios de julio | Mori | Dos sobres: jubilarse o formar encargados; el control médico postergado. |
 | 75 | julio | Lucía (+Tao) | Pidió el cambio de visa; Mori es su garante; plazo especial hasta el 20 de agosto. |
 | 76 | fines de julio (ola de calor) | Mio | Se marea; la mandás a su casa; se enoja: «no soy una nena». |
-| 77 | principios de agosto (vacaciones) | Ken | Sōta no va a la escuela desde junio; la puerta que no se abre. |
+| 77 | principios de agosto (vacaciones) | Ken | Sōta no va a la escuela desde fines de abril (u67); la puerta que no se abre. |
 | 78 | agosto (Obon) | Tanaka | Mika trabaja en un izakaya; discuten por el alquiler; «siendo estudiante». |
 | 79 | fines de agosto | Lucía | La postal del 15 de agosto: aprobada, residente de largo plazo por un año; ahora, impuestos. |
 | 80 | principios de septiembre | Mori | Reexamen (endoscopía); te deja los papeles de la cadena; sembró colza en el terraplén. |
@@ -289,7 +289,7 @@ Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami d
 | 84 | octubre (noticia: la cadena sube 400 precios) | Tao (+Mio) | Una queja; ensayan con Mio de huésped enojado; práctica en un hotel en noviembre. |
 | 85 | principios de noviembre (festival de la escuela) | Ken | Sōta viene una hora; Ken y su mamá hablan de la tormenta. |
 | 86 | noviembre (noticia: elecciones) | Mio | La cuota de tortas de Navidad; «no llego»; la ayudás a elegir qué dejar. |
-| 87 | noviembre (domingo de elecciones) | Tanaka | Mika vota por primera vez; se muda en abril a una casa compartida; las estampillas viejas. |
+| 87 | noviembre (lunes, la noche después de las elecciones) | Tanaka | Mika vota por primera vez; se muda en abril a una casa compartida; las estampillas viejas. |
 | 88 | diciembre (primera helada; noticia del barrio: cierra la verdulería) | Satō | El verdulero cierra el 28; Satō-san va los jueves a un centro de día. |
 | 89 | mediados de diciembre | Mori | El pólipo, ya sacado; acepta formar encargados desde abril y deja el local. |
 | 90 | 31 de diciembre | Mio | Un borracho; Mio lo resuelve sola con keigo firme; vos no intervenís. |
@@ -314,7 +314,7 @@ Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami d
 - **Cómo te llama**: せんぱい (enseñada en u11), nunca あなた; a los clientes, 〜さん／お客様. Con vos y con los clientes habla en です／ます, rápido y seco; la ため口 se le escapa solo donde la noche trata de eso y alguien la corrige. No usa 〜っす ni マジ (no están enseñadas).
 Veintidós años. Estudió informática en una escuela técnica y trabajó un año de programadora de día en una empresa chica; renunció en el invierno anterior a la temporada, cuando operaron de la columna a su mamá (hernia; operación en marzo, alta en abril, rehabilitación los martes y viernes). Viven las dos solas, cerca del local; el papá no está (母子家庭). La mamá es **peluquera** y no puede trabajar hasta abril del año siguiente. Mio hace la noche porque de día acompaña a su mamá y hace los trámites del hospital y del distrito.
 - Esconde el cansancio crónico y la culpa de no dar abasto; le cuesta poner límites y decir que no puede.
-- Habla rápido, seco, con humor; se le escapa la ため口 con mayores y proveedores y el 〜っす de las bajas (そうっす, マジっすか). Con el jugador debería usar です／ます; el jugador le habla en casual amable y corrige su keigo sin humillarla. En español, vos y Mio se tratan de vos.
+- Habla rápido, seco, con humor; se le escapa la ため口 con mayores y proveedores (sin 〜っす ni マジ: no están enseñadas). Con el jugador debería usar です／ます; el jugador le habla en casual amable y corrige su keigo sin humillarla. En español, vos y Mio se tratan de vos.
 - **Su objeto: la carpeta transparente** (クリアファイル) bajo el mostrador, llena de turnos del hospital, formularios y recibos. Se vacía a lo largo de la temporada; en u98 solo tiene un horario de turnos y la carta de una empresa. En español, siempre «la carpeta de Mio» o «la carpeta transparente» (nunca «la libreta», que es de Tao, ni «el cuaderno»).
 - Es la persona nueva que Mori anunció en u64. Tao la entrenó la primera hora y sigue viniendo su noche semanal.
 - Noches: 65, 68, 71, 76, 81, 86, 90, 94, 98 (y aparece en 73, 83, 84, 99).
@@ -322,7 +322,7 @@ Veintidós años. Estudió informática en una escuela técnica y trabajó un a�
 ## Nombres y lugares nuevos
 
 - **El terraplén del río** (土手): frente a ヨルマート, del otro lado de la calle. Mori siembra colza ahí en septiembre (u80) y florece en u99.
-- **Sōta** (そうた君: el nombre en kana y, desde u67, el sufijo con el kanji 君, igual que ケン君): compañero de banco de Ken en la primaria, el que se llevó un gatito de Mochi (u64); deja de ir a la escuela en junio. No está en el reparto: no habla en escena, aparece por narración o en boca de Ken.
+- **Sōta** (そうた君: el nombre en kana y, desde u67, el sufijo con el kanji 君, igual que ケン君): compañero de banco de Ken en la primaria, el que se llevó un gatito de Mochi (u64); deja de ir a la escuela a fines de abril (u67). No está en el reparto: no habla en escena, aparece por narración o en boca de Ken.
 - **El señor Ramos** y su esposa Rosa: peruanos; él trabaja de noche en la fábrica de bentos que abastece a ヨルマート y empieza diálisis. Solo hablan español, en narración.
 - **La mamá de Ken**: aparece en persona en u85 (narración y líneas citadas).
 - **El verdulero** de la calle comercial (八百屋さん): ochenta y un años, sin quien siga el negocio; cierra el 28 de diciembre. Es el que pidió una segunda taza (u61).
@@ -338,7 +338,7 @@ Veintidós años. Estudió informática en una escuela técnica y trabajó un a�
 ## Hilos, noche por noche
 
 - **Mio**: 65 primera noche, error tapado; 68 se duerme, choca con el repartidor, keigo; 71 la llamada al hospital, la hacés vos; 76 la mandás a casa y se enoja; 81 tifón y fiebre: hace la noche sola; 86 la cuota, admite que no llega, eligen qué dejar; 90 resuelve sola al borracho de fin de año; 94 sostiene sola la noche de la nevada; 98 contesta y pregunta: se va de día en mayo y se queda una noche por semana.
-- **Tanaka y Mika**: 66 dos llaves y un reglamento; 78 el izakaya, «siendo estudiante», Obon en Osaka; 87 Mika vota, se muda en abril, la primera estampilla vieja (la usa Mika para escribirle a su mamá); 97 el recital del martes con entradas de adulto, la segunda estampilla (postal de Tanaka a la mamá de Mika, que se casa otra vez en mayo); le da la llave de casa para que la guarde. (Además, segundo en u95.)
+- **Tanaka y Mika**: 66 dos llaves y un reglamento; 78 el izakaya, «siendo estudiante», Obon en Osaka; 87 Mika vota, se muda en abril, la primera estampilla vieja (la usa Mika para escribirle a su mamá); 97 el recital del martes con entradas de adulto, la segunda estampilla (postal de Tanaka a la mamá de Mika, que se casa otra vez en mayo); Mika quiere devolver la llave de casa y él le cierra la mano sobre ella. (Además, segundo en u95.)
 - **Satō-san**: 70 la caída, el seguro digital, el bastón (con Yuki); 83 acepta la evaluación si está Mio; 88 cierra la verdulería, ayudante los lunes, centro de día los jueves; 96 León, videollamada, vienen en verano.
 - **Yuki**: 72 suaviza un diagnóstico; 82 se lo cuenta al médico, se niega a mentir por la esposa, Keiko, aprueba el posgrado; 91 entrega la tesis sobre neutralidad, los Ramos le agradecen; (70: ayuda a Satō-san; 99: sale de la guardia).
 - **Ken**: 67 primero de secundaria, Sōta falta; 77 la puerta de Sōta, aprender a acompañar; 85 Sōta en el festival, reconciliación con la mamá; 92 primera nevada con Sōta, que decide solo.
@@ -348,7 +348,7 @@ Veintidós años. Estudió informática en una escuela técnica y trabajó un a�
 
 ## Estado de los hilos al final de la noche 99
 
-- **Vos**: seguís a cargo de la noche. Por primera vez en un año pasás una noche afuera; Mio tiene tu llave por esa noche. No escribís nada: el cuaderno del turno sigue lleno bajo el mostrador, es de Lucía, y no se empieza otro.
+- **Vos**: seguís a cargo de la noche. Pasás la noche afuera porque lo decidiste vos (no por fiebre, como en u81, ni por la capacitación, como en u94); Mio tiene tu llave por esa noche. No escribís nada: el cuaderno del turno sigue lleno bajo el mostrador, es de Lucía, y no se empieza otro.
 - **Mio**: de mayo en adelante trabaja de día de programadora y hace una noche por semana en ヨルマート, como Tao. Su mamá vuelve a la peluquería en abril, medio día. La carpeta transparente ya no tiene papeles de hospital. Aprendió a decir que no y a pedir ayuda (la trabajadora social del hospital, u86).
 - **Mori**: 65 años; pólipo sacado en diciembre, control una vez por año. Desde abril forma encargados en el centro de capacitación dos días por semana y deja ヨルマート; llega un encargado nuevo de día. Contó por qué pidió trabajar acá: Hana se fue en barco; él perdió la dirección de ella, pero ella sabía esta; si alguna vez escribía, alguien tenía que estar en esta dirección. La carta nunca llegó; llegó Lucía. Sembró la colza en el terraplén porque el camino a la casa de té olía así (u61). Sigue con su gatito de manchas negras.
 - **Lucía**: residente de largo plazo por un año desde agosto (renueva en verano). El puesto はな es un negocio registrado, abre los fines de semana y hace su segundo hanami; tiene una agencia que le pide té para turistas. Presentó la declaración de impuestos en marzo. Decidió quedarse.

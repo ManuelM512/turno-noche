@@ -5,7 +5,7 @@
  "title": "Las estampillas viejas",
  "theme": "Juzgar y aceptar: 〜わりに, 〜直す, 〜といえば, 〜うえに",
  "character": "c:tanaka",
- "intro": "Noviembre, el domingo de las elecciones, ya de madrugada. Tanaka-san llega con un sobre en la mano y una estampilla vieja, un poco amarillenta, sobre el mostrador.",
+ "intro": "Noviembre, la noche del lunes, un día después de las elecciones, ya de madrugada. Tanaka-san llega con un sobre en la mano y una estampilla vieja, un poco amarillenta, sobre el mostrador.",
  "vocab": [
   {
    "id": "v:不便",
@@ -2535,7 +2535,7 @@
   "title": "Las estampillas viejas",
   "lines": [
    {
-    "narr": "Pasada la medianoche del domingo de elecciones, Tanaka-san llega con un sobre en la mano y apoya sobre el mostrador una estampilla vieja, un poco amarillenta."
+    "narr": "Pasada la medianoche del lunes, un día después de las elecciones, Tanaka-san llega con un sobre en la mano y apoya sobre el mostrador una estampilla vieja, un poco amarillenta."
    },
    {
     "who": "c:tanaka",
