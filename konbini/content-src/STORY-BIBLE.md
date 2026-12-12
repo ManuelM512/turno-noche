@@ -300,7 +300,7 @@ Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami d
 | 94 | febrero (gran nevada) | Mio | Estás en la capacitación de la cadena; Mio sostiene sola la noche de la nieve; la mirás desde afuera. |
 | 95 | principios de marzo | Lucía (+Tanaka) | La declaración de impuestos (vence el 15); decide quedarse. |
 | 96 | marzo | Satō | El bisnieto se llama León (Leo); vienen en verano. |
-| 97 | marzo, un martes | Tanaka | El recital del martes, con dos entradas de adulto; la postal a la mamá de Mika, que se casa otra vez. |
+| 97 | marzo, un martes | Tanaka | El recital del martes, con dos entradas de adulto; la postal a la mamá de Mika, que se casa otra vez; Mika se muda el primer sábado de abril (el día de u99), no «este sábado». |
 | 98 | fines de marzo | Mio | La pregunta de la primera noche; trabajo de programadora desde mayo; una noche por semana. |
 | 99 | primer sábado de abril, amanecer (colza y cerezos) | Mori / todos | Le das la llave a Mio; Mori cuenta por qué pidió trabajar acá. |
 
