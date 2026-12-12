@@ -564,3 +564,12 @@ test('reading: words used only in a reading count for vocab coverage', () => {
   });
   assert.ok(!has(later.warnings, 'vocab-coverage', 'v:いい'), later.warnings.map(formatIssue).join('\n'));
 });
+
+test('reading: "br" (line break after a sentence) is allowed on passage sentences only, and must be true', () => {
+  const ok = run(withReading((rd) => { rd.paras[0][0].br = true; }));
+  assert.deepEqual(ok.errors.map(formatIssue), []);
+  assert.deepEqual(ok.warnings.map(formatIssue), []);
+  expectError(withReading((rd) => { rd.paras[0][0].br = 'si'; }), 'reading-shape', 'br');
+  expectError(withReading((rd) => { rd.title.br = true; }), 'reading-shape', 'br');
+  expectError(withReading((rd) => { rd.questions[0].q.br = true; }), 'reading-shape', 'br');
+});

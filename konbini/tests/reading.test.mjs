@@ -177,3 +177,14 @@ test('saves: no readings loads as {}, readings survive save/export/import, junk 
   assert.deepEqual(junk.readings, { u02: { right: 0, of: 3, best: 3, tries: 1, ms: 0, at: null } });
   assert.deepEqual(migrate({ ...raw, readings: [1, 2] }, NOW).readings, {});
 });
+
+test('readingData keeps the line break ("br") of a passage sentence, and only when it is true', () => {
+  const c = course();
+  const u = structuredClone(c.unitById.u01);
+  u.reading.paras[1][0].br = true;
+  u.reading.paras[1][1].br = 'x';
+  const d = readingData(c, u, defaultState(NOW));
+  assert.equal(d.paras[1][0].br, true);
+  assert.equal('br' in d.paras[1][1], false);
+  assert.equal('br' in d.paras[0][0], false);
+});

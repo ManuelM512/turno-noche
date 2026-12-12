@@ -34,7 +34,7 @@ const KEYS = {
   dialogue: ['title', 'lines', 'questions', 'recap', 'hook'],
   // lectura larga (optional): lines are {jp, es, tokens}; tokens add n (note) and u (underlined)
   reading: ['kind', 'title', 'intro', 'paras', 'questions'],
-  readingLine: ['jp', 'es', 'tokens'],
+  readingLine: ['jp', 'es', 'tokens', 'br'],
   readingQuestion: ['q', 'options', 'answer', 'why'],
   readingToken: ['t', 'r', 'v', 'p', 'g', 'x', 'n', 'u'],
 };
@@ -493,6 +493,7 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
       unknownKeys(warn, l, KEYS.readingLine, where, id);
       if (!nonEmpty(l.jp)) err(id, 'reading-shape', `${where}.jp must be a non-empty string`);
       else if (/[ 　]/.test(l.jp)) err(id, 'sentence-space', `${where}.jp must not contain spaces (ASCII or full-width)`);
+      if (l.br !== undefined && (l.br !== true || !/^paras\[/.test(where))) err(id, 'reading-shape', `${where}.br (line break after the sentence) must be true, and only on a sentence of the passage`);
       if (!nonEmpty(l.es)) warn(id, 'reading-es', `${where} has no Spanish "es" (the player sees it at the end, or with "ver en español")`);
       checkTokens(id, l.tokens, l.jp, undefined, { reading: true });
       // taught kanji/kana: everything but the note tokens (a kanji inside a note token is exempt)
