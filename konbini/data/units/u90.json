@@ -3642,7 +3642,7 @@
      "br": true
     },
     {
-     "jp": "・『長い道』は、長い間外交のしごとをして来た人が、世界の国で見たことを書いた思い出の本です。",
+     "jp": "・『長い道』は、長い間外交のしごとをしてきた人が、世界の国で見たことを書いた思い出の本です。",
      "es": "«El largo camino» es un libro de recuerdos de una persona que trabajó mucho tiempo en la diplomacia, sobre lo que vio en países del mundo.",
      "tokens": [
       {
@@ -3707,10 +3707,8 @@
        "v": "v:する"
       },
       {
-       "t": "来た",
-       "g": "g:te-iku-kuru",
-       "r": "きた",
-       "v": "v:来る"
+       "t": "きた",
+       "g": "g:te-iku-kuru"
       },
       {
        "t": "人",

@@ -1,6 +1,6 @@
 // Turno Noche — offline support. Network first (so a new version is never hidden by an old cache),
 // falling back to the last copy seen when there is no connection. Same-origin GET requests only.
-const CACHE = 'turno-noche-v8';
+const CACHE = 'turno-noche-v9';
 
 // Art is fetched lazily by the game (a scene only when that customer walks in), so it is warmed here:
 // one request each, failures ignored (an illustration that does not exist yet is simply skipped).

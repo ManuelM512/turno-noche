@@ -2085,7 +2085,8 @@
      "es": "Es un plato que se llama «asado».",
      "tokens": [
       {
-       "t": "アサード"
+       "t": "アサード",
+       "n": "asado, carne a la parrilla (comida típica de Argentina)"
       },
       {
        "t": "という",

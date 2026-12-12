@@ -2,6 +2,7 @@
 
 Juego para aprender japonés desde cero hasta N3 trabajando el turno noche de un konbini de Tokio.
 Turnos de unos 5 minutos, repaso espaciado (FSRS), historia por episodios, 99 noches en tres temporadas (kana y N5, N4, N3).
+Al terminar cada noche de N5, N4 y N3 se abre una lectura larga con preguntas, como la sección de lectura del examen (84 en total).
 
 ## Jugar
 
@@ -15,7 +16,7 @@ La partida se guarda en el navegador. En Ajustes se puede exportar e importar.
 ## Verificar
 
 ```
-node --test                       # 319 pruebas del motor y del contenido
+node --test                       # 337 pruebas del motor y del contenido
 node tools/validate.mjs --summary # valida las 99 noches
 ```
 

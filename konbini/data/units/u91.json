@@ -3065,7 +3065,7 @@
      ]
     },
     {
-     "jp": "だから、つうやくをする人は、感情てきにならず、何も言わないほうがいいと考えられて来た。",
+     "jp": "だから、つうやくをする人は、感情てきにならず、何も言わないほうがいいと考えられてきた。",
      "es": "Por eso se vino pensando que quien interpreta debe evitar las emociones y es mejor que no diga nada.",
      "tokens": [
       {
@@ -3154,10 +3154,8 @@
        "v": "v:考える"
       },
       {
-       "t": "来た",
-       "g": "g:te-iku-kuru",
-       "r": "きた",
-       "v": "v:来る"
+       "t": "きた",
+       "g": "g:te-iku-kuru"
       },
       {
        "t": "。",
@@ -5525,7 +5523,7 @@
    },
    {
     "q": {
-     "jp": "「何も言わないほうがいい」と考えられて来たとありますが、これを書いた人はそれをどうおもっていると考えられますか。",
+     "jp": "「何も言わないほうがいい」と考えられてきたとありますが、これを書いた人はそれをどうおもっていると考えられますか。",
      "es": "Dice que se vino pensando que «es mejor no decir nada»; ¿qué piensa de eso quien escribe, se puede inferir?",
      "tokens": [
       {
@@ -5572,10 +5570,8 @@
        "v": "v:考える"
       },
       {
-       "t": "来た",
-       "g": "g:te-iku-kuru",
-       "r": "きた",
-       "v": "v:来る"
+       "t": "きた",
+       "g": "g:te-iku-kuru"
       },
       {
        "t": "と",

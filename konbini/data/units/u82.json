@@ -2495,7 +2495,7 @@
      ]
     },
     {
-     "jp": "ほっとしているけど、今日書きたいのは、けっかというより、そこに来るまで考えて来たことだ。",
+     "jp": "ほっとしているけど、今日書きたいのは、けっかというより、そこに来るまで考えてきたことだ。",
      "es": "Estoy aliviada, pero lo que quiero escribir hoy es, más que el resultado, lo que fui pensando hasta llegar ahí.",
      "tokens": [
       {
@@ -2575,9 +2575,8 @@
        "v": "v:考える"
       },
       {
-       "t": "来た",
-       "r": "きた",
-       "v": "v:来る"
+       "t": "きた",
+       "g": "g:te-iku-kuru"
       },
       {
        "t": "こと",
@@ -3447,7 +3446,7 @@
    ],
    [
     {
-     "jp": "この一年、大学のべんきょうとびょういんでのべんきょうを両立して来た。",
+     "jp": "この一年、大学のべんきょうとびょういんでのべんきょうを両立してきた。",
      "es": "Este último año combiné el estudio en la universidad con el estudio en el hospital.",
      "tokens": [
       {
@@ -3515,9 +3514,8 @@
        "v": "v:する"
       },
       {
-       "t": "来た",
-       "r": "きた",
-       "v": "v:来る"
+       "t": "きた",
+       "g": "g:te-iku-kuru"
       },
       {
        "t": "。",
@@ -4429,7 +4427,7 @@
     },
     "options": [
      {
-      "jp": "ごうかくしてほっとしているが、けっかより考えて来たことのほうが大切だとおもっている。",
+      "jp": "ごうかくしてほっとしているが、けっかより考えてきたことのほうが大切だとおもっている。",
       "es": "Se siente aliviada por haber aprobado, pero cree que lo pensado en el camino importa más que el resultado.",
       "tokens": [
        {
@@ -4474,9 +4472,8 @@
         "v": "v:考える"
        },
        {
-        "t": "来た",
-        "r": "きた",
-        "v": "v:来る"
+        "t": "きた",
+        "g": "g:te-iku-kuru"
        },
        {
         "t": "こと"
