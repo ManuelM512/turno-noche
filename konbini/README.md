@@ -7,6 +7,7 @@ Turnos de unos 5 minutos, repaso espaciado (FSRS), historia por episodios, 64 no
 
 - **En esta computadora:** doble clic en `jugar.cmd` y se abre `http://localhost:8140/`.
 - **En el celular (misma wifi):** doble clic en `jugar-en-el-celular.cmd` y escribir en el celular la dirección que aparece en la ventana.
+- **Con voz japonesa sin instalar nada:** `jugar-en-edge.cmd` (Edge trae voces japonesas en línea).
 - Hace falta Python 3 instalado (solo para servir los archivos). El juego en sí no tiene dependencias ni paso de compilación.
 
 La partida se guarda en el navegador. En Ajustes se puede exportar e importar.
@@ -14,7 +15,7 @@ La partida se guarda en el navegador. En Ajustes se puede exportar e importar.
 ## Verificar
 
 ```
-node --test                       # 310 pruebas del motor y del contenido
+node --test                       # 319 pruebas del motor y del contenido
 node tools/validate.mjs --summary # valida las 64 noches
 ```
 
@@ -35,3 +36,7 @@ Autotest en navegador (usa una partida aparte): `http://localhost:8140/index.htm
 ## Publicar
 
 Es un sitio estático con rutas relativas: sirve cualquier hosting de archivos con https (por ejemplo GitHub Pages), copiando esta carpeta tal cual. Con https se puede instalar como app y jugar sin conexión.
+
+## Créditos
+
+Trazos de kana y kanji: [KanjiVG](https://kanjivg.tagaini.net) © 2009-2013 Ulrich Apel, licencia CC BY-SA 3.0 (`data/strokes.json` es una obra derivada bajo la misma licencia; ver `data/strokes.LICENSE.md`).

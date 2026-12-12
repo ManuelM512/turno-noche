@@ -3,6 +3,7 @@
 // the mora rhythm (one pulse per mora) with the morae lighting up. Not scored.
 import { h, clear, sayLine, renderSentence, rubyNodes, romajiCrib, posLabel, stripWave } from './common.js';
 import { moraPattern, playMoraRhythm } from '../core/audio.js';
+import { strokeButton } from '../ui/trazos.js';
 
 export const id = 'intro';
 export const canRun = () => true;
@@ -98,6 +99,9 @@ export function render(el, task, api) {
       bubble.textContent = pre || `Te pego ${words} en la heladera. Miralo bien y guardalo en el delantal.`;
       clear(fridge).append(stickerFor(task, api));
       const a = audioRow(task, api);
+      // kana and kanji: how it is written by hand (a sheet; practice only, outside the turn's flow)
+      const tz = (d.type === 'kana' || d.type === 'kanji') ? strokeButton(api.app, d.ch, { label: d.type === 'kanji' ? (d.es || []).join(', ') : d.romaji }) : null;
+      if (tz) { if (a.el) a.el.append(tz); else fridge.append(h('div.sound-row', tz)); }
       if (a.el) fridge.append(a.el);
       fridge.classList.add('is-in');
       api.bar({ label: 'Guardar en el delantal', submit: () => resolve({ correct: true, ms: api.elapsed(), hintUsed: false, firstTry: true, sfx: 'stamp' }), enabled: true });

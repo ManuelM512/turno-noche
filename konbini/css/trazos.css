@@ -1,0 +1,68 @@
+/* Cartel a mano: stroke order and tracing sheet (js/ui/trazos.js). Practice only. */
+
+.tz { --tz-pad: min(100%, clamp(240px, calc(100dvh - 390px), 320px)); display: flex; flex-direction: column; gap: var(--sp-2); }
+.tz-title__ch { font-family: var(--font-jp); color: var(--vermilion-900); }
+
+.tz-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.tz-head .seg { flex: 0 1 auto; }
+.tz-charbtn { font-family: var(--font-jp); font-size: var(--fs-lg); }
+
+.tz-capline { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-3); min-height: 20px; }
+.tz-cap { font-size: var(--fs-sm); color: var(--ink-soft); min-width: 0; overflow-wrap: anywhere; }
+.tz-prog { flex: none; font: 700 var(--fs-xs)/1.2 var(--font-mono); color: var(--ink-mute); letter-spacing: .04em; }
+
+/* the sign: ivory paper, faint cross, ink */
+.tz-pad { position: relative; width: var(--tz-pad); aspect-ratio: 1; margin: 0 auto; border-radius: var(--r-md); box-shadow: var(--sh-2); }
+.tz-svg { display: block; width: 100%; height: 100%; border-radius: var(--r-md); user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.tz-svg--draw { touch-action: none; cursor: crosshair; }
+.tz-paper { fill: var(--paper-ivory); stroke: var(--fluo-400); stroke-width: 1.5; }
+.tz-cross { fill: none; stroke: var(--fluo-400); stroke-width: .7; stroke-dasharray: 2.5 3.5; opacity: .75; }
+
+.tz-stroke { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; vector-effect: none; }
+.tz-ink { stroke: var(--ink); stroke-width: 5.4; }
+.tz-guide { stroke: var(--fluo-400); stroke-width: 5.4; opacity: .55; }
+.tz-demo { stroke: var(--vermilion); stroke-width: 5.6; }
+.tz-user { fill: none; stroke: var(--indigo-700, #3b3f8f); stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; opacity: .85; transition: opacity 300ms ease; }
+.tz-user.is-fading { opacity: 0; }
+.tz-dot { fill: var(--vermilion); stroke: var(--paper-ivory); stroke-width: 1.2; }
+.tz-dot-ring { fill: none; stroke: var(--vermilion); stroke-width: 1; opacity: .5; animation: tz-pulse 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.tz-num { font: 700 7.5px/1 var(--font-mono); fill: var(--vermilion-700); paint-order: stroke; stroke: var(--paper-ivory); stroke-width: 2.2px; stroke-linejoin: round; }
+@keyframes tz-pulse { 0%, 100% { transform: scale(.85); opacity: .55; } 50% { transform: scale(1.25); opacity: .15; } }
+
+.tz-stamp { position: absolute; right: 6px; bottom: 6px; width: 76px; height: 76px; z-index: 1; }
+
+.tz-say { display: flex; align-items: flex-start; gap: var(--sp-2); min-height: 40px; }
+.tz-say__who { flex: none; margin-top: 1px; padding: 1px 7px; border: 1.5px solid var(--vermilion); border-radius: var(--r-sm); color: var(--vermilion-900); font: 800 var(--fs-xs)/1.5 var(--font-jp); }
+.tz-msg { flex: 1; min-width: 0; font-size: var(--fs-sm); line-height: 1.35; color: var(--ink); }
+.tz-msg[data-kind="miss"] { color: var(--amber-ink, var(--ink)); }
+.tz-msg[data-kind="demo"] { color: var(--vermilion-900); }
+
+.tz-ctrl { display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; }
+.tz-ctrl .btn { flex: 1 1 auto; }
+
+.tz-status { padding: var(--sp-5) 0; text-align: center; color: var(--ink-soft); }
+
+.tz-open { gap: 6px; }
+.tz-ico { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.lb-det__trazos { margin-top: var(--sp-3); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tz-dot-ring { animation: none; }
+  .tz-user { transition: none; }
+}
+.rm .tz-dot-ring { animation: none; }
+.rm .tz-user { transition: none; }
+
+/* break room: "Cartel a mano" card with the letters already met */
+.dg-card.tz-card::before { background: var(--vermilion, #c8411f); }
+.tz-card__icon { display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: rgb(200 65 31 / .1); color: var(--vermilion, #c8411f); }
+.tz-card__icon svg { width: 24px; height: 24px; }
+.tz-card__label { margin: var(--sp-3) 0 var(--sp-2); font-size: var(--fs-xs); letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+.tz-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tz-chip { min-width: 44px; height: 44px; padding: 0 8px; border-radius: 10px; border: 1.5px solid #e2d0aa; background: #fffaf0; color: inherit; font: inherit; font-size: 1.35rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 0 #e2d0aa; }
+.tz-chip:hover { border-color: var(--vermilion, #c8411f); }
+.tz-chip:active { transform: translateY(2px); box-shadow: none; }
+.tz-chip:focus-visible { outline: 3px solid var(--indigo, #2a3a7a); outline-offset: 2px; }
+.tz-all { margin-top: var(--sp-3); }
+.tz-all > summary { cursor: pointer; padding: 8px 0; font-weight: 700; }
+.tz-all > .tz-chips { margin-top: var(--sp-2); max-height: 260px; overflow-y: auto; padding: 2px 2px 6px; }

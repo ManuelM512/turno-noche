@@ -110,7 +110,8 @@ export const ajustesScreen = {
       voiceBox.append(h('div.cluster', test, !has ? h('button.btn.btn--ghost.btn--sm', { on: { click: () => { drawVoice(); app.toast('Volví a buscar voces.', { icon: '🔎', soft: true }); } } }, 'Volver a buscar') : null));
       if (!has) {
         voiceBox.append(h('p.small.soft', 'Cómo instalar una (los nombres de los menús cambian según la versión; si no coincide, buscá «voces» o «texto a voz» en los ajustes):'),
-          guide('Windows 10 y 11', ['Abrí Configuración → Hora e idioma → Idioma y región.', 'Elegí «Agregar un idioma», buscá 日本語 (Japonés) e instalalo con la opción «Texto a voz» tildada.', 'Cerrá y volvé a abrir el navegador. En Edge también suelen aparecer voces japonesas «en línea» si tenés internet.']),
+          guide('Windows: lo más rápido, sin instalar nada', ['Abrí el juego en Microsoft Edge: trae voces japonesas «en línea» (hace falta internet).', 'Para llevarte la partida: acá abajo «Exportar a un archivo», y en Edge «Importar».']),
+          guide('Windows 10 y 11: instalar una voz', ['Abrí Configuración → Hora e idioma → Idioma y región.', 'Elegí «Agregar un idioma», buscá 日本語 (Japonés) e instalalo con la opción «Texto a voz» tildada (podés destildar «Establecer como idioma de Windows»).', 'Esperá a que termine la descarga, cerrá del todo el navegador y volvé a abrirlo.']),
           guide('Android', ['Abrí Ajustes → Sistema (o Administración general) → Idioma y entrada → Salida de texto a voz.', 'Entrá al motor «Servicios de voz de Google» → Instalar datos de voz → Japonés.', 'Volvé acá y tocá «Volver a buscar».']),
           guide('iPhone y iPad', ['Abrí Ajustes → Accesibilidad → Contenido leído → Voces.', 'Elegí Japonés y descargá una voz (Kyoko u O-ren; las «mejoradas» suenan mejor).', 'Reiniciá el navegador y tocá «Volver a buscar».']),
           h('p.small.soft', 'No puedo comprobar desde acá qué voces trae tu dispositivo; por eso el botón de prueba: si suena, ya está.'));
@@ -203,6 +204,7 @@ export const ajustesScreen = {
       h('h3.aj-label', 'Cómo funcionan los repasos'),
       h('p', 'Cada cosa que aprendés vuelve a aparecer justo antes de que se te olvide: primero a los pocos días, después a las semanas, después a los meses. Si la acertás, el próximo repaso se aleja; si la errás, vuelve más pronto, y esa misma noche te la ponemos otra vez.'),
       h('p', 'Esos repasos son los productos al ', h('span', { lang: 'ja' }, '半額'), ' de la góndola. Un turno mezcla lo que está por vencerse con un poco de material nuevo, y nunca te castiga: lo que sale fácil se espacia solo, y lo que cuesta vuelve más seguido con un post-it de 店長.'),
+      h('p.small.soft', 'Trazos: KanjiVG © Ulrich Apel, licencia CC BY-SA 3.0.'),
       h('p.small.soft', 'La memoria de cada cosa se estima con un modelo de repaso espaciado (FSRS) que guarda tu partida en este dispositivo; nada sale de acá.')));
     return () => { alive = false; };
   },

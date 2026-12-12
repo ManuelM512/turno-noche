@@ -100,6 +100,11 @@ async function boot() {
   const app = createApp({ content, storage, rootEl, now: () => Date.now() + offset, selftest: !!SELFTEST, caps: { voice: false, keyboard: true } });
   const st = app.state;
   app.caps.voice = (SELFTEST ? params.get('voice') === '1' : !!st.settings.voice && audio.hasJapaneseVoice());
+  // voices that arrive late (Edge loads its online voices after the page is up) still count:
+  // the next turn already uses them
+  if (!SELFTEST && window.speechSynthesis && typeof window.speechSynthesis.addEventListener === 'function') {
+    window.speechSynthesis.addEventListener('voiceschanged', () => { app.caps.voice = !!app.state.settings.voice && audio.hasJapaneseVoice(); });
+  }
   audio.setSfxEnabled(!SELFTEST && st.settings.sfx !== false);
   if (st.settings.reducedMotion) document.documentElement.classList.add('rm');
   window.__app = app;

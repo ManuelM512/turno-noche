@@ -9,6 +9,7 @@ import { toHiragana, kanaToRomaji } from '../core/kana.js';
 import { dayKey, gameDay, DAY_MS } from '../core/dates.js';
 import { h, clear, storefront, avatar, charName, fmt, rubyNodes, renderSentence, stripWave, closeGloss } from './dom.js';
 import { posLabel } from '../ex/common.js';
+import { strokeButton } from './trazos.js';
 import { hashQuery, setHashQuery, fmtDate, plural, put } from './meta-util.js';
 
 const TABS = [
@@ -96,6 +97,7 @@ function openItem(app, it, now) {
       h('p.lb-det__readings', { lang: 'ja' }, it.on && it.on.length ? h('span', h('small', 'on '), it.on.join('・'), '  ') : null, it.kun && it.kun.length ? h('span', h('small', 'kun '), it.kun.join('・')) : null),
       it.mn ? h('aside.postit', h('p.postit__from', { lang: 'ja' }, '店長より'), h('p.postit__body', it.mn)) : null,
       (it.parts || []).length > 1 ? h('p.lb-det__meta', 'Partes: ', it.parts.map((p, i) => h('span', i ? ' + ' : '', h('span', { lang: 'ja' }, p.p), ` (${p.es})`))) : null,
+      h('div.lb-det__trazos', strokeButton(app, it.ch, { label: (it.es || []).join(', ') })),
       strengthBlock(app, it, now),
       words.length ? h('div', h('p.lb-det__label', 'También aparece en'),
         h('ul.nb-words', words.slice(0, 12).map((w) => h('li.nb-word', h('span.nb-word__jp', { lang: 'ja' }, rubyNodes(stripWave(w.jp), stripWave(w.kana))), h('span.nb-word__es', w.es))))) : null);

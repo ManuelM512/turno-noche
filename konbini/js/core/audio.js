@@ -87,7 +87,7 @@ export function speak(text, { rate = 0.9, voiceName } = {}) {
       const u = new U(str);
       u.lang = 'ja-JP';
       u.rate = rate;
-      const v = (voiceName && voices.find((x) => x.name === voiceName)) || voices.find((x) => x.localService) || voices[0];
+      const v = (voiceName && voices.find((x) => x.name === voiceName)) || voices.find((x) => x.localService) || voices.find((x) => /natural/i.test(x.name)) || voices[0];
       if (v) { u.voice = v; u.lang = v.lang || 'ja-JP'; }
       u.onend = () => finish(true);
       u.onerror = () => finish(false);

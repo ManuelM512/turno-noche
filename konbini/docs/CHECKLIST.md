@@ -1,7 +1,7 @@
 # Turno Noche — checklist verificado (11-dic-2026)
 
 Cómo jugar: doble clic en `jugar.cmd` (o `python tools/serve.py` en esta carpeta) y abrir `http://localhost:8140/`. Desde el celular en la misma wifi: `jugar-en-el-celular.cmd` (la dirección aparece en la ventana).
-Cómo re-verificar: `node --test` (310 pruebas), `node tools/validate.mjs --summary` (64 noches, 0 errores), `http://localhost:8140/index.html?selftest=2&unit=u30&ep=1&due=30` (autotest en navegador).
+Cómo re-verificar: `node --test` (319 pruebas), `node tools/validate.mjs --summary` (64 noches, 0 errores), `http://localhost:8140/index.html?selftest=2&unit=u30&ep=1&due=30` (autotest en navegador).
 
 Leyenda: ✅ verificado con evidencia · 🟡 hecho, verificación parcial · ⬜ pendiente / necesita tu decisión.
 
@@ -18,9 +18,11 @@ Leyenda: ✅ verificado con evidencia · 🟡 hecho, verificación parcial · �
 | ✅ | Se lee una palabra real desde el primer minuto: prólogo すし y orden "letras → palabras que ya se pueden leer" | Probado a mano en navegador; orden noche 1: あ い う → いい → え お → あおい いいえ → … |
 | ✅ | En las noches de kana nada pide leer lo que todavía no se enseñó: la tarjeta de una palabra nueva no muestra notas ni ejemplos con letras desconocidas, y una oración solo se pregunta si la palabra practicada está escrita con letras ya vistas | Lo encontré jugando (al minuto 2 preguntaba «よかったですね！»); 3 pruebas nuevas en `tests/pilot.test.mjs` |
 | ✅ | Una oración muy corta nunca compite con otra de la misma palabra (antes: «いい。» con opciones «Bien.» / «¡Qué bueno!» / «No, gracias (estoy bien)») | Prueba en `tests/pilot.test.mjs` |
+| ✅ | **Cartel a mano**: orden de trazos animado y trazado con el dedo o el mouse de los 435 caracteres del curso (156 kana + 279 kanji), con corrección amable (al revés, fuera de lugar, muy corto), demostración tras dos fallos y segunda ronda sin guía. Es práctica: no puntúa ni toca el repaso. Se abre desde la tarjeta de cada letra o kanji nuevo, la Libreta y la sala de descanso | Datos de KanjiVG (CC BY-SA 3.0, con crédito en Ajustes y `data/strokes.LICENSE.md`); 9 pruebas del juez de trazos sobre los 2.641 trazos reales; probado en Chrome con el mouse (trazo al revés → aviso, trazo correcto → queda en tinta). No probado con dedo en un teléfono real |
 | ✅ | La furigana se apaga sola al dominar la palabra y el ticket lo festeja | `furigana-off` en el motor y en el ticket |
 | ✅ | Prueba de nivel y "rendir la noche" para no repetir lo sabido | Probado por el agente de pantallas en navegador (aprobar y no aprobar) |
-| 🟡 | Audio: funciona con voz japonesa del sistema; **esta PC no tiene una**, así que hoy suena un pulso rítmico de reemplazo | Ajustes → guía para instalar la voz (decisión tuya, ver sección D) |
+| ✅ | Audio con voz japonesa real en Microsoft Edge, sin instalar nada: Edge trae dos voces naturales en línea (七海 y 圭太) y el juego las detecta aunque carguen tarde | Probado en Edge: el juego marcó la voz como disponible y «いらっしゃいませ» se pronunció hasta el final. `jugar-en-edge.cmd` abre el juego ahí |
+| 🟡 | En Chrome de esta PC sigue sin haber voz japonesa: al 12-dic Windows solo tiene registradas voces en-US (ni en SAPI ni en OneCore, y la lista de idiomas es en-US, es-UY), así que la instalación no quedó hecha o no terminó. Sin voz, el juego reemplaza los ejercicios de escuchar por lectura y marca el ritmo con pulsos | Revisado en el registro de Windows y en `speechSynthesis.getVoices()` de Chrome |
 | 🟡 | Retención medida solo en simulación (93–94 % alumno aplicado, ~80 % alumno irregular); falta gente real | `tests/helpers/pacing.mjs` |
 
 ## B. Es entretenido
@@ -54,7 +56,7 @@ Leyenda: ✅ verificado con evidencia · 🟡 hecho, verificación parcial · �
 
 | | Ítem | Evidencia |
 |---|---|---|
-| ✅ | 310 pruebas en verde (motor, FSRS, contenido, economía, minijuegos, dosificación) | `node --test` (una prueba de rendimiento es sensible a la carga de la PC) |
+| ✅ | 319 pruebas en verde (motor, FSRS, contenido, economía, minijuegos, dosificación) | `node --test` (una prueba de rendimiento es sensible a la carga de la PC) |
 | ✅ | Recorrido completo de jugador nuevo en Chrome: bienvenida → prólogo → primer turno (22 pasos, 8 cosas nuevas) → ticket → local, sin errores de consola; autotest con los 13 tipos de ejercicio en 0 errores después de los últimos cambios | Hecho el 11-dic con las ilustraciones nuevas ya integradas |
 | ✅ | Actualizar el juego no deja archivos viejos mezclados: el servidor propio (`tools/serve.py`, solo biblioteca estándar) obliga a revalidar | Lo detecté en la prueba: con `python -m http.server` Chrome seguía usando CSS y motor viejos tras un cambio |
 | ✅ | Cero dependencias, sin build, sin URLs externas, sin `innerHTML`, sin diálogos bloqueantes | Búsqueda en el código sin resultados |
@@ -69,6 +71,6 @@ Leyenda: ✅ verificado con evidencia · 🟡 hecho, verificación parcial · �
 |---|---|---|
 | ✅ | **Git** | Guardado en el repositorio que ya existía en `japones/`, en la rama `feat/konbini-turno-noche` (sin tocar `main`, sin subir a ningún servidor: el repositorio no tiene remoto). |
 | ✅ | **Jugar desde el celular sin publicar** | `jugar-en-el-celular.cmd`: sirve el juego en tu wifi y muestra la dirección. Limitación: por esa vía no se instala como app ni funciona sin conexión (eso exige https). |
-| ⬜ | **Publicarlo en internet** (para instalarlo como app en el celular) | Lo puedo hacer yo con tu sesión de GitHub ya abierta en esta PC, pero queda **público** bajo tu usuario: necesito tu sí. El juego no tiene datos personales y usa solo rutas relativas, así que funciona tal cual en GitHub Pages. |
-| ⬜ | **Voz japonesa** | Te toca a vos (es un cambio del sistema y mi consola no tiene permisos de administrador): Configuración de Windows → Hora e idioma → Voz → Administrar voces → Agregar voces → Japonés. Después, reiniciar el navegador. Chrome en esta PC hoy solo tiene 4 voces en inglés. |
-| ⬜ | **Trazos de kanji** | Requiere descargar KanjiVG (licencia CC BY-SA 3.0, un archivo de decenas de MB). Lo puedo hacer yo si me lo confirmás; no lo hice porque es una descarga. |
+| ⏸ | **Publicarlo en internet** (para instalarlo como app en el celular) | Decidido el 12-dic: **queda como paso a futuro, no se publica ahora.** Cuando quieras: es un sitio estático con rutas relativas, sirve cualquier hosting con https (por ejemplo GitHub Pages) copiando la carpeta `konbini/` tal cual. |
+| 🟡 | **Voz japonesa** | Resuelto por otra vía: jugá en Edge (`jugar-en-edge.cmd`) y hay voz ya mismo. Si preferís Chrome, falta que Windows tenga la voz: Configuración → Hora e idioma → Idioma y región → Agregar un idioma → 日本語 con «Texto a voz» tildado, esperar la descarga y reiniciar el navegador. La partida se pasa de un navegador a otro con Ajustes → Exportar / Importar. |
+| ✅ | **Trazos de kanji** | Hecho el 12-dic: descargué `kanjivg-20260714.xml.gz` (3,6 MB, del repositorio oficial de KanjiVG) a una carpeta temporal y generé `data/strokes.json` (234 KB, solo los caracteres del curso) con `tools/build-strokes.py`. |

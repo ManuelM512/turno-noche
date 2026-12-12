@@ -1,6 +1,6 @@
 // Turno Noche — offline support. Network first (so a new version is never hidden by an old cache),
 // falling back to the last copy seen when there is no connection. Same-origin GET requests only.
-const CACHE = 'turno-noche-v4';
+const CACHE = 'turno-noche-v5';
 
 // Art is fetched lazily by the game (a scene only when that customer walks in), so it is warmed here:
 // one request each, failures ignored (an illustration that does not exist yet is simply skipped).
@@ -12,6 +12,8 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
+    // stroke data for the "Cartel a mano" sheet: fetched lazily by the game, warmed here so it works offline
+    try { const res = await fetch('./data/strokes.json'); if (res.ok) await cache.put('./data/strokes.json', res); } catch { /* skip */ }
     await Promise.all(ART.map(async (url) => {
       try { const res = await fetch(url); if (res.ok) await cache.put(url, res); } catch { /* offline or missing: skip */ }
     }));
