@@ -11,6 +11,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isKana, isHiragana, isKanji, hasKanji, toHiragana } from '../js/core/kana.js';
+import { mayBeMarkedParticle } from './particles.mjs';
 
 export const POS = ['n', 'v1', 'v5', 'vs', 'vk', 'adj-i', 'adj-na', 'adv', 'prt', 'exp', 'ctr', 'num', 'pn', 'conj', 'int'];
 export const LEVELS = ['kana', 'N5', 'N4', 'N3'];
@@ -254,6 +255,7 @@ export function validateCourse({ units, kana, characters }, opts = {}) {
         if (t.x === true && !PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is marked x (punctuation) but contains letters`);
         if (t.x !== true && PUNCT_ONLY.test(t.t)) err(id, 'token-marks', `${tid} is punctuation and must be marked "x":true`);
         if (t.p === true && hasKanji(t.t)) err(id, 'token-marks', `${tid} is marked as particle but contains kanji`);
+        else if (t.p === true && !mayBeMarkedParticle(t.t)) err(id, 'token-particle', `${tid} is marked as particle ("p") but is not one: a content word needs its "v" id, an ending or auxiliary stays unmarked (tools/particles.mjs lists what counts as a particle)`);
         if (t.g !== undefined) {
           if (!isStr(t.g)) err(id, 'grammar-ref', `${tid}: "g" must be a grammar id`);
           else {

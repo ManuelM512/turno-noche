@@ -8,6 +8,7 @@ Fuente de verdad para los episodios. Si un episodio la contradice, manda la bibl
 - Noche 1: fin del verano (todavía hace calor; Tanaka llega transpirado). Noche 5: la primera noche fría del otoño. Noche 25: tifón de otoño (el verano ya pasó: por eso la carta "de cada verano" no llegó). Desde la noche 28, invierno. Noche 39: **última noche del invierno** (~20 de marzo).
 - Examen oral de Yuki: **viernes 3 de marzo**. Resultado: mediados de marzo (noche 32). Yuki vuela en **abril**.
 - Temporada 2 (u40–u64): de la primavera siguiente al hanami del año siguiente ("un año de turnos" = un año desde que Mori te dio la llave).
+- **Días de la semana.** El año no se nombra nunca, pero «viernes 3 de marzo» fija el almanaque: la temporada 1 va del fin del verano de 2022 a marzo de 2023; la temporada 2, de marzo de 2023 al hanami de 2024; la temporada 3 (u65–u99), de abril de 2024 a abril de 2025. Un texto que dé fecha y día de la semana (un aviso, un acta, un diario) tiene que coincidir con ese almanaque; si no hace falta, mejor no dar el día.
 
 ## El turno y el lugar
 

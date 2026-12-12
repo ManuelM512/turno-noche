@@ -34,6 +34,7 @@
 //   bare text           a particle (は, を, に, の…) or punctuation (、。「」？！…（）・); one token per chunk
 //   ^ before a token    underlines it (the part a question asks about): ^{それ|=}
 import { readFileSync, writeFileSync } from 'node:fs';
+import { isParticleText, isCopulaText } from '../../tools/particles.mjs';
 
 const [unitId, draftPath] = process.argv.slice(2);
 if (!/^u\d\d$/.test(unitId || '') || !draftPath) { console.error('usage: node content-src/lecturas/build.mjs uNN draft.txt [--write]'); process.exit(2); }
@@ -79,8 +80,14 @@ function parseLine(src) {
       }
     } else {
       const t = m[4];
-      tk = PUNCT.test(t) ? { t, x: true } : { t, p: true };
-      if (hasKanji(t)) err(`bare text "${t}" has kanji: every word goes in braces`);
+      if (PUNCT.test(t)) tk = { t, x: true };
+      else if (isParticleText(t)) tk = { t, p: true };
+      else if (isCopulaText(t)) tk = { t };
+      else {
+        tk = { t };
+        if (hasKanji(t)) err(`bare text "${t}" has kanji: every word goes in braces`);
+        else err(`bare text "${t}" is not a particle: put it in braces — {${t}|id} if it is a form of a taught word (look it up: find.mjs ${unitId} <word>), {${t}} only if it is an ending or auxiliary with no entry of its own`);
+      }
     }
     if (u) tk.u = true;
     tokens.push(tk);

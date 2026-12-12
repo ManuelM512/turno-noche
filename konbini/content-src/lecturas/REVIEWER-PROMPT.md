@@ -24,6 +24,7 @@
 - **Question stems with untaught words**: もの, 合う (never taught), 正しい (u49), 内容 (u80), 考える (u44), 筆者 (never; これを書いた人).
 - **Spelling that departs from the entry** (a kanji where the entry is in kana, or the reverse) and **proper names** in kana not yet taught.
 - **Notices and lists glued into one block**: a draft line with only `/` puts a line break after the previous sentence.
+- **Content words written bare** (outside braces) in the draft: only real particles and copula forms may be bare (`tools/particles.mjs`). `build.mjs` and `validate.mjs` now reject the rest (`token-particle`); brace each one with its taught entry — `{して|する}`, `{この|=}` — and if the word turns out not to be taught by that night, replace it.
 - **A second defensible answer**: an option that is also true according to the passage, or true in general. Answer blind and distrust any question you solved by elimination.
 - **A translation that drifted** after the Japanese was edited.
 
