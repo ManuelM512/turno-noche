@@ -1,0 +1,2368 @@
+{
+ "id": "u76",
+ "n": 76,
+ "level": "N3",
+ "title": "Ola de calor",
+ "theme": "Culpas y gracias: 〜せいで, 〜おかげで, 〜がち, 〜気味",
+ "character": "c:mio",
+ "intro": "Fines de julio, la noticia de la semana es la ola de calor: a medianoche todavía hace treinta grados y la tele repite alertas. Sobre el mostrador, una bolsa de hielo derritiéndose y la carpeta de Mio, húmeda en las puntas.",
+ "vocab": [
+  {
+   "id": "v:熱中",
+   "jp": "熱中",
+   "kana": "ねっちゅう",
+   "es": [
+    "absorberse (entregarse de lleno)",
+    "estar absorto en algo"
+   ],
+   "pos": "vs",
+   "note": "Apasionarse y no pensar en otra cosa: ゲームに熱中する. Está dentro de ねっちゅうしょう (熱中症), pero ahí el sentido es otro (golpe de calor)."
+  },
+  {
+   "id": "v:熱心",
+   "jp": "熱心",
+   "kana": "ねっしん",
+   "es": [
+    "aplicado (con entusiasmo sostenido)",
+    "dedicado"
+   ],
+   "pos": "adj-na",
+   "note": "Persona que se esfuerza con ganas: 熱心な生徒. 熱中 es estar absorto; 熱心 es ser dedicado."
+  },
+  {
+   "id": "v:太陽",
+   "jp": "太陽",
+   "kana": "たいよう",
+   "es": [
+    "sol (la estrella)",
+    "astro rey"
+   ],
+   "pos": "n",
+   "note": "El astro; más científico o poético que 日."
+  },
+  {
+   "id": "v:陽気",
+   "jp": "陽気",
+   "kana": "ようき",
+   "es": [
+    "jovial (alegre y animado)",
+    "clima templado"
+   ],
+   "pos": "adj-na",
+   "note": "Dos usos: el carácter alegre y el buen tiempo de la estación (春の陽気)."
+  },
+  {
+   "id": "v:疲れ",
+   "jp": "疲れ",
+   "kana": "つかれ",
+   "es": [
+    "cansancio (acumulado)",
+    "fatiga"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de つかれる: 疲れがたまる, 疲れをとる."
+  },
+  {
+   "id": "v:疲労",
+   "jp": "疲労",
+   "kana": "ひろう",
+   "es": [
+    "fatiga (término técnico)",
+    "agotamiento físico"
+   ],
+   "pos": "vs",
+   "note": "Formal o médico: 疲労回復. Suena igual que ひろう (u48, levantar del suelo)."
+  },
+  {
+   "id": "v:苦労",
+   "jp": "苦労",
+   "kana": "くろう",
+   "es": [
+    "pasar penurias (esforzarse y sufrir)",
+    "penurias"
+   ],
+   "pos": "vs",
+   "note": "Trabajo que costó sudor: 苦労する, ご苦労さま. Habla de penalidades, no solo de cansancio."
+  },
+  {
+   "id": "v:労働",
+   "jp": "労働",
+   "kana": "ろうどう",
+   "es": [
+    "labor (trabajo como actividad laboral)",
+    "trabajo asalariado"
+   ],
+   "pos": "vs",
+   "note": "Término general y jurídico: 労働時間, 労働者. No es el lugar de trabajo ni la tarea (仕事)."
+  },
+  {
+   "id": "v:苦しい",
+   "jp": "苦しい",
+   "kana": "くるしい",
+   "es": [
+    "agobiante (que oprime y duele)",
+    "penoso"
+   ],
+   "pos": "adj-i",
+   "note": "Dolor o aprieto sostenido: 息が苦しい, 生活が苦しい. つらい es más emocional."
+  },
+  {
+   "id": "v:息",
+   "jp": "息",
+   "kana": "いき",
+   "es": [
+    "aliento (el aire que se respira)",
+    "respiración"
+   ],
+   "pos": "n",
+   "note": "息をする, 息が切れる, 息をのむ."
+  },
+  {
+   "id": "v:ため息",
+   "jp": "ため息",
+   "kana": "ためいき",
+   "es": [
+    "suspiro (de cansancio o fastidio)"
+   ],
+   "pos": "n",
+   "note": "ため息をつく: suspirar de pena, cansancio o fastidio, no de alivio."
+  },
+  {
+   "id": "v:休息",
+   "jp": "休息",
+   "kana": "きゅうそく",
+   "es": [
+    "reposo (descanso para recuperarse)",
+    "pausa"
+   ],
+   "pos": "vs",
+   "note": "Más formal que 休み; 休息をとる."
+  },
+  {
+   "id": "v:呼吸",
+   "jp": "呼吸",
+   "kana": "こきゅう",
+   "es": [
+    "respiración (inhalar y exhalar)",
+    "respirar"
+   ],
+   "pos": "vs",
+   "note": "Cuerpo y medicina: 深呼吸. Figurado: 呼吸が合う = «hay sintonía»."
+  },
+  {
+   "id": "v:眠り",
+   "jp": "眠り",
+   "kana": "ねむり",
+   "es": [
+    "sueño (el dormir)",
+    "el dormir"
+   ],
+   "pos": "n",
+   "note": "El estado de dormir, no el deseo de dormir (眠気) ni lo soñado (夢): 深い眠り; 眠りにつく: quedarse dormido."
+  },
+  {
+   "id": "v:居眠り",
+   "jp": "居眠り",
+   "kana": "いねむり",
+   "es": [
+    "cabecear (dormirse sentado)",
+    "dormitar"
+   ],
+   "pos": "vs",
+   "note": "Dormirse en la silla o en clase; 居眠り運転 = manejar dormido."
+  },
+  {
+   "id": "v:居間",
+   "jp": "居間",
+   "kana": "いま",
+   "es": [
+    "living (sala de estar)",
+    "sala de la casa"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 今 (ahora) y se distingue por contexto; es la sala familiar."
+  },
+  {
+   "id": "v:怒り",
+   "jp": "怒り",
+   "kana": "いかり",
+   "es": [
+    "enojo (rabia)",
+    "ira"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de いかる/おこる; más hondo que el verbo 怒る. 怒りをおぼえる."
+  },
+  {
+   "id": "v:ねっちゅうしょう",
+   "jp": "ねっちゅうしょう",
+   "kana": "ねっちゅうしょう",
+   "es": [
+    "golpe de calor",
+    "insolación"
+   ],
+   "pos": "n",
+   "note": "Escrito 熱中症. Hay alertas en verano; se previene con agua y sombra."
+  },
+  {
+   "id": "v:夏バテ",
+   "jp": "夏バテ",
+   "kana": "なつバテ",
+   "es": [
+    "agotamiento de verano (por el calor)",
+    "bajón del verano"
+   ],
+   "pos": "vs",
+   "note": "Cansancio y falta de apetito por el calor; 夏バテ気味 = «medio con el calor encima»."
+  },
+  {
+   "id": "v:ふらふら",
+   "jp": "ふらふら",
+   "kana": "ふらふら",
+   "es": [
+    "tambaleante (mareado y sin fuerzas)",
+    "con la cabeza dando vueltas"
+   ],
+   "pos": "adv",
+   "note": "ふらふらする: tambalearse de mareo o cansancio; también andar sin rumbo."
+  },
+  {
+   "id": "v:だるい",
+   "jp": "だるい",
+   "kana": "だるい",
+   "es": [
+    "pesado (cuerpo flojo y sin ganas)",
+    "sin fuerzas"
+   ],
+   "pos": "adj-i",
+   "note": "Cuerpo sin ganas por cansancio o gripe: 体がだるい. Más físico que めんどくさい."
+  },
+  {
+   "id": "v:ぐったり",
+   "jp": "ぐったり",
+   "kana": "ぐったり",
+   "es": [
+    "desplomado (sin una gota de fuerza)",
+    "hecho un trapo"
+   ],
+   "pos": "adv",
+   "note": "ぐったりする: quedar exhausto y caído. Más extremo que つかれた."
+  },
+  {
+   "id": "v:むりやり",
+   "jp": "むりやり",
+   "kana": "むりやり",
+   "es": [
+    "a la fuerza (contra la voluntad)",
+    "por la fuerza"
+   ],
+   "pos": "adv",
+   "note": "Escrito 無理やり: hacer o hacer hacer algo sin consentimiento: むりやり食べさせる."
+  },
+  {
+   "id": "v:水分",
+   "jp": "水分",
+   "kana": "すいぶん",
+   "es": [
+    "líquido (agua que se toma o contiene)",
+    "hidratación"
+   ],
+   "pos": "n",
+   "note": "水分をとる = tomar líquido (por el calor); también el agua que contiene un alimento."
+  },
+  {
+   "id": "v:日かげ",
+   "jp": "日かげ",
+   "kana": "ひかげ",
+   "es": [
+    "sombra (lugar donde no da el sol)",
+    "reparo del sol"
+   ],
+   "pos": "n",
+   "note": "Escrito 日陰: 日かげで休む. Distinto de 影 (かげ, silueta)."
+  },
+  {
+   "id": "v:きおん",
+   "jp": "きおん",
+   "kana": "きおん",
+   "es": [
+    "temperatura ambiente (del aire)",
+    "temperatura del aire"
+   ],
+   "pos": "n",
+   "note": "Escrito 気温; temperatura del tiempo, no del cuerpo (体温)."
+  },
+  {
+   "id": "v:もうしょ",
+   "jp": "もうしょ",
+   "kana": "もうしょ",
+   "es": [
+    "calor abrasador (extremo)",
+    "calor agobiante"
+   ],
+   "pos": "n",
+   "note": "Escrito 猛暑; 猛暑日 es un día de 35 °C o más."
+  },
+  {
+   "id": "v:真夏日",
+   "jp": "真夏日",
+   "kana": "まなつび",
+   "es": [
+    "día de más de 30 grados",
+    "día de pleno verano"
+   ],
+   "pos": "n",
+   "note": "Término meteorológico: máxima de 30 °C o más. Rendaku: ひ → び."
+  },
+  {
+   "id": "v:れいぼう",
+   "jp": "れいぼう",
+   "kana": "れいぼう",
+   "es": [
+    "aire frío (refrigeración)",
+    "modo frío del aire"
+   ],
+   "pos": "n",
+   "note": "Escrito 冷房; la calefacción es 暖房. 冷房をつける."
+  },
+  {
+   "id": "v:せつでん",
+   "jp": "せつでん",
+   "kana": "せつでん",
+   "es": [
+    "ahorro de electricidad",
+    "ahorrar luz"
+   ],
+   "pos": "vs",
+   "note": "Escrito 節電; típico en verano por el aire acondicionado."
+  },
+  {
+   "id": "v:意地",
+   "jp": "意地",
+   "kana": "いじ",
+   "es": [
+    "terquedad (orgullo que no cede)",
+    "obstinación"
+   ],
+   "pos": "n",
+   "note": "意地を張る: aferrarse por orgullo, como Mio al irse. No confundir con 意地悪 (maldad)."
+  },
+  {
+   "id": "v:子どもあつかい",
+   "jp": "子どもあつかい",
+   "kana": "こどもあつかい",
+   "es": [
+    "tratar como a un niño",
+    "trato de criatura"
+   ],
+   "pos": "vs",
+   "note": "Escrito 子ども扱い; 子どもあつかいする/される. Reproche de quien siente que no lo toman en serio."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:熱",
+   "ch": "熱",
+   "es": [
+    "calor",
+    "fiebre"
+   ],
+   "on": [
+    "ネツ"
+   ],
+   "kun": [
+    "あつ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "埶",
+     "es": "alguien que trabaja la tierra con las manos"
+    },
+    {
+     "p": "灬",
+     "es": "cuatro llamitas (fuego)"
+    }
+   ],
+   "mn": "Cuatro llamitas (灬) debajo de alguien que trabaja la tierra con las manos a pleno sol: el calor, la fiebre. Se lee ネツ en 熱中 y 熱心.",
+   "words": [
+    "v:熱中",
+    "v:熱心"
+   ]
+  },
+  {
+   "id": "j:陽",
+   "ch": "陽",
+   "es": [
+    "sol",
+    "lado soleado"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "昜",
+     "es": "sol que sube sobre el suelo"
+    }
+   ],
+   "mn": "Una colina (阝) con el sol (昜) subiendo sobre el suelo: el lado donde da la luz. Se lee ヨウ en 太陽 y 陽気.",
+   "words": [
+    "v:太陽",
+    "v:陽気"
+   ],
+   "confuse": [
+    "j:場"
+   ]
+  },
+  {
+   "id": "j:疲",
+   "ch": "疲",
+   "es": [
+    "cansarse",
+    "cansancio"
+   ],
+   "on": [
+    "ヒ"
+   ],
+   "kun": [
+    "つか"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "疒",
+     "es": "una persona acostada en la cama"
+    },
+    {
+     "p": "皮",
+     "es": "la piel"
+    }
+   ],
+   "mn": "Una persona acostada en la cama (疒) con la piel (皮) ya sin fuerzas: cansancio. Se lee つか en 疲れ y ヒ en 疲労.",
+   "words": [
+    "v:疲れ",
+    "v:疲労"
+   ],
+   "confuse": [
+    "j:病",
+    "j:痛"
+   ]
+  },
+  {
+   "id": "j:労",
+   "ch": "労",
+   "es": [
+    "trabajar",
+    "esfuerzo"
+   ],
+   "on": [
+    "ロウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "⺍",
+     "es": "tres rayitas (luces)"
+    },
+    {
+     "p": "冖",
+     "es": "un techo"
+    },
+    {
+     "p": "力",
+     "es": "un brazo doblado que muestra el músculo"
+    }
+   ],
+   "mn": "Bajo un techo (冖) con las luces prendidas hasta tarde (⺍), el brazo (力) sigue trabajando: esfuerzo, labor. Se lee ロウ en 疲労, 苦労 y 労働.",
+   "words": [
+    "v:疲労",
+    "v:苦労",
+    "v:労働"
+   ]
+  },
+  {
+   "id": "j:苦",
+   "ch": "苦",
+   "es": [
+    "amargo",
+    "sufrir"
+   ],
+   "on": [
+    "ク"
+   ],
+   "kun": [
+    "くる",
+    "にが"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas, una planta"
+    },
+    {
+     "p": "古",
+     "es": "viejo"
+    }
+   ],
+   "mn": "Una hierba (艹) vieja (古): amarga, dura de tragar, y de ahí las penas. Se lee ク en 苦労 y くる en 苦しい.",
+   "words": [
+    "v:苦労",
+    "v:苦しい"
+   ],
+   "confuse": [
+    "j:若",
+    "j:古"
+   ]
+  },
+  {
+   "id": "j:息",
+   "ch": "息",
+   "es": [
+    "aliento",
+    "respiración"
+   ],
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "いき"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "自",
+     "es": "una nariz vista de frente"
+    },
+    {
+     "p": "心",
+     "es": "un corazón"
+    }
+   ],
+   "mn": "La nariz (自) sobre el corazón (心): lo que sale del pecho por la nariz, el aliento. Se lee いき en 息 y ため息; ソク en 休息.",
+   "words": [
+    "v:息",
+    "v:ため息",
+    "v:休息"
+   ],
+   "confuse": [
+    "j:思"
+   ]
+  },
+  {
+   "id": "j:吸",
+   "ch": "吸",
+   "es": [
+    "aspirar",
+    "inhalar"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "す"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "口",
+     "es": "una boca abierta, cuadrada"
+    },
+    {
+     "p": "及",
+     "es": "alcanzar"
+    }
+   ],
+   "mn": "Una boca (口) que alcanza (及) el aire: aspirar. Se lee キュウ en 呼吸.",
+   "words": [
+    "v:呼吸"
+   ]
+  },
+  {
+   "id": "j:眠",
+   "ch": "眠",
+   "es": [
+    "dormir",
+    "sueño"
+   ],
+   "on": [
+    "ミン"
+   ],
+   "kun": [
+    "ねむ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "目",
+     "es": "un ojo girado de costado"
+    },
+    {
+     "p": "民",
+     "es": "la gente"
+    }
+   ],
+   "mn": "El ojo (目) de la gente (民) que se cierra al terminar el día: dormir. Se lee ねむ en 眠り y en 居眠り.",
+   "words": [
+    "v:眠り",
+    "v:居眠り"
+   ]
+  },
+  {
+   "id": "j:居",
+   "ch": "居",
+   "es": [
+    "estar",
+    "vivir (en un lugar)"
+   ],
+   "on": [
+    "キョ"
+   ],
+   "kun": [
+    "い"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "尸",
+     "es": "un techo que cubre desde arriba"
+    },
+    {
+     "p": "古",
+     "es": "viejo"
+    }
+   ],
+   "mn": "Un techo (尸) sobre algo viejo y firme (古): el lugar donde uno se queda. Se lee い en 居間 y en 居眠り.",
+   "words": [
+    "v:居眠り",
+    "v:居間"
+   ],
+   "confuse": [
+    "j:屋"
+   ]
+  },
+  {
+   "id": "j:怒",
+   "ch": "怒",
+   "es": [
+    "enojarse",
+    "ira"
+   ],
+   "on": [
+    "ド"
+   ],
+   "kun": [
+    "いか",
+    "おこ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "奴",
+     "es": "un sirviente: una mujer (女) con una mano (又)"
+    },
+    {
+     "p": "心",
+     "es": "un corazón"
+    }
+   ],
+   "mn": "El sirviente (奴) que le hace hervir el corazón (心) a su patrón: el enojo. Se lee いか en 怒り.",
+   "words": [
+    "v:怒り"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:sei-de",
+   "title": "〜せいで／〜せいか — por culpa de; tal vez por…",
+   "pattern": "[forma simple; sust の; adj な な] せいで",
+   "explain": "〜せいで señala la causa de algo malo y le echa la culpa: 暑さのせいで、何も食べていません es «por culpa del calor no comí nada». Va detrás de la forma simple, de un sustantivo con の o de un adjetivo な con な. Con 〜せいか decís «tal vez por…»: no estás segura de la causa (疲労のせいか、ふらふらする). El error típico es usarlo para una causa buena o neutra: ahí va おかげで, o simplemente ので.",
+   "contrast": "ので／から (u37, u25) dan la causa sin juicio: 暑いので、食べませんでした es neutro. せいで le suma reproche, a veces hacia uno mismo (わたしのせいで…). Es el espejo de おかげで: mismo molde, pero con la culpa en lugar del mérito."
+  },
+  {
+   "id": "g:okage-de",
+   "title": "〜おかげで — gracias a",
+   "pattern": "[forma simple; sust の; adj な な] おかげで",
+   "explain": "〜おかげで es «gracias a»: la causa trajo un buen resultado, y agradecés o reconocés el mérito (あなたのおかげで、助かりました). Se arma igual que せいで: forma simple, sustantivo con の o adjetivo な con な. Ojo con el tono: dicho seco y con la cara larga, puede decir lo contrario, «gracias a vos pasó lo que pasó». El error típico es usarlo para una causa mala sin querer ser irónica.",
+   "contrast": "せいで = culpa, おかげで = mérito, ので／から (u37, u25) = causa neutra. Si querés agradecer de verdad, あなたのおかげです suena sincero con una sonrisa; dicho con la mandíbula apretada, no."
+  },
+  {
+   "id": "g:gachi",
+   "title": "〜がち — tender a… (algo que no conviene)",
+   "pattern": "[raíz del verbo／sust] がち",
+   "explain": "〜がち dice que algo pasa seguido, casi sin querer, y que no conviene: 休みがち (faltar seguido), わすれがち (olvidarse seguido), 一人でがんばりがち (esforzarse sola de más). Se pega a la raíz del verbo o a un sustantivo (病気がち). Sirve para señalar una tendencia que vos o el otro tienen; no se usa con cosas buenas. El error típico es creer que es un «a veces» neutro.",
+   "contrast": "〜ことがある (u63) cuenta que algo pasa de vez en cuando, sin juicio. 〜やすい (u46) habla de lo fácil que es que algo ocurra por su naturaleza (わすれやすい). 〜がち agrega reproche suave y hábito: pasa seguido y conviene corregirlo."
+  },
+  {
+   "id": "g:gimi",
+   "title": "〜気味 — medio…, con algo de…",
+   "pattern": "[raíz del verbo／sust] ぎみ",
+   "explain": "〜気味 (ぎみ) es «medio…, con algo de…»: ya hay un poco de ese estado, casi siempre malo y todavía leve. かぜ気味, つかれ気味, 夏バテ気味. Se pega a la raíz del verbo o a un sustantivo y se lee ぎみ, no きみ. El error típico es confundirlo con 気持ち (el sentimiento) o usarlo para estados buenos o fuertes.",
+   "contrast": "〜そう (u42) adivina por lo que se ve («parece que va a…»); 〜っぽい (u67) es «con aire de» (子どもっぽい); 〜すぎる (u39) ya es exceso. 気味 dice que el estado ya empezó y se siente un poco, sin llegar a más."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u76-01",
+   "jp": "もうしょのせいで、よるになっても、きおんが三十どもあるね。",
+   "es": "Por culpa del calor abrasador, hasta de noche hay treinta grados.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もうしょ",
+     "v": "v:もうしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せいで",
+     "p": true,
+     "g": "g:sei-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なっても",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きおん",
+     "v": "v:きおん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "ど",
+     "v": "v:〜ど"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あるね",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sei-de"
+   ]
+  },
+  {
+   "id": "s:u76-02",
+   "jp": "今日も真夏日で、ねっちゅうしょうの人が多いそうだよ。",
+   "es": "Hoy también es día de más de treinta grados, y dicen que hay mucha gente con golpe de calor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "真夏日",
+     "r": "まなつび",
+     "v": "v:真夏日"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねっちゅうしょう",
+     "v": "v:ねっちゅうしょう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "そうだよ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u76-03",
+   "jp": "せつでんのせいか、れいぼうがちょっとよわいですね。",
+   "es": "Será por el ahorro de luz, pero el aire frío está un poco flojo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せつでん",
+     "v": "v:せつでん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せいか",
+     "p": true,
+     "g": "g:sei-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れいぼう",
+     "v": "v:れいぼう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "よわい",
+     "v": "v:よわい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sei-de"
+   ],
+   "build": {
+    "chunks": [
+     "せつでんのせいか",
+     "れいぼうが",
+     "ちょっとよわいですね"
+    ],
+    "alts": [
+     [
+      "れいぼうが",
+      "せつでんのせいか",
+      "ちょっとよわいですね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u76-04",
+   "jp": "でも、れいぼうのおかげで、ここはまだすずしいよ。",
+   "es": "Pero gracias al aire frío, acá todavía se está fresco.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "でも",
+     "v": "v:でも"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れいぼう",
+     "v": "v:れいぼう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おかげで",
+     "p": true,
+     "g": "g:okage-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "すずしい",
+     "v": "v:すずしい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:okage-de"
+   ]
+  },
+  {
+   "id": "s:u76-05",
+   "jp": "あれ、疲れのせいか、足がふらふらします。",
+   "es": "Uy, será por el cansancio, pero me tambalean las piernas.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あれ",
+     "v": "v:あれ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "疲れ",
+     "r": "つかれ",
+     "v": "v:疲れ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せいか",
+     "p": true,
+     "g": "g:sei-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "足",
+     "r": "あし",
+     "v": "v:足"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ふらふら",
+     "v": "v:ふらふら"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sei-de"
+   ]
+  },
+  {
+   "id": "s:u76-06",
+   "jp": "この陽気だから、日かげにすわって、ゆっくり呼吸して、水分をとってね。",
+   "es": "Con este clima, sentate a la sombra, respirá despacio y tomá líquido.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "陽気",
+     "r": "ようき",
+     "v": "v:陽気"
+    },
+    {
+     "t": "だから"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日かげ",
+     "r": "ひかげ",
+     "v": "v:日かげ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "すわって",
+     "v": "v:すわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "呼吸",
+     "r": "こきゅう",
+     "v": "v:呼吸"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "水分",
+     "r": "すいぶん",
+     "v": "v:水分"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とって",
+     "v": "v:とる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u76-07",
+   "jp": "ぐったりしているから、夏バテ気味じゃない？",
+   "es": "Estás hecha un trapo. ¿No será que andás medio con el bajón del verano?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ぐったり",
+     "v": "v:ぐったり"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "夏バテ",
+     "r": "なつばて",
+     "v": "v:夏バテ"
+    },
+    {
+     "t": "気味",
+     "r": "ぎみ",
+     "g": "g:gimi"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "？",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gimi"
+   ]
+  },
+  {
+   "id": "s:u76-08",
+   "jp": "暑さのせいで、きのうから何も食べていないんです。",
+   "es": "Por culpa del calor, desde ayer que no como nada.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "暑さ",
+     "r": "あつさ",
+     "v": "v:暑さ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せいで",
+     "p": true,
+     "g": "g:sei-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "v": "v:何"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "v": "v:食べる"
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sei-de"
+   ],
+   "build": {
+    "chunks": [
+     "暑さのせいで",
+     "きのうから",
+     "何も",
+     "食べていないんです"
+    ],
+    "alts": [
+     [
+      "きのうから",
+      "暑さのせいで",
+      "何も",
+      "食べていないんです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u76-09",
+   "jp": "息が苦しいわけじゃなくて、ちょっと疲れ気味で、からだもだるいだけだよ。",
+   "es": "No es que me cueste respirar; solo ando un poco cansada y con el cuerpo pesado.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "息",
+     "r": "いき",
+     "v": "v:息"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "苦しい",
+     "r": "くるしい",
+     "v": "v:苦しい"
+    },
+    {
+     "t": "わけじゃ"
+    },
+    {
+     "t": "なくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "疲れ",
+     "r": "つかれ",
+     "v": "v:疲れ"
+    },
+    {
+     "t": "気味",
+     "r": "ぎみ",
+     "g": "g:gimi"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "からだ",
+     "v": "v:からだ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "だるい",
+     "v": "v:だるい"
+    },
+    {
+     "t": "だけ"
+    },
+    {
+     "t": "だよ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gimi"
+   ]
+  },
+  {
+   "id": "s:u76-10",
+   "jp": "しごとに熱中すると、水分をとるのをわすれがちなんだ。",
+   "es": "Cuando me absorbo en el trabajo, tiendo a olvidarme de tomar líquido.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "熱中",
+     "r": "ねっちゅう",
+     "v": "v:熱中"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "水分",
+     "r": "すいぶん",
+     "v": "v:水分"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とる",
+     "v": "v:とる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "わすれ",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "がち",
+     "g": "g:gachi"
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gachi"
+   ],
+   "build": {
+    "chunks": [
+     "しごとに熱中すると",
+     "水分を",
+     "とるのを",
+     "わすれがちなんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u76-11",
+   "jp": "てつづきがおくれ気味で、太陽が出ているあいだに、何回もやくしょへ行ったんだ。",
+   "es": "El trámite va atrasado, y mientras hubo sol fui varias veces a la municipalidad.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "てつづき",
+     "v": "v:てつづき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おくれ",
+     "v": "v:おくれる"
+    },
+    {
+     "t": "気味",
+     "r": "ぎみ",
+     "g": "g:gimi"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "太陽",
+     "r": "たいよう",
+     "v": "v:太陽"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "あいだ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "回",
+     "r": "かい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "やくしょ",
+     "v": "v:やくしょ"
+    },
+    {
+     "t": "へ",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gimi"
+   ]
+  },
+  {
+   "id": "s:u76-12",
+   "jp": "むりやりかえらせるつもりはないけど、ここはわたしがするから、かえったほうがいいよ。",
+   "es": "No pienso mandarte a casa a la fuerza, pero ya me ocupo yo de acá, así que mejor andate.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "むりやり",
+     "v": "v:むりやり"
+    },
+    {
+     "t": "かえらせる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "けど"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かえった",
+     "v": "v:かえる"
+    },
+    {
+     "t": "ほうがいい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u76-13",
+   "jp": "大人なのに、子どもあつかいされると、怒りをかんじるんだ。",
+   "es": "Aunque soy adulta, cuando me tratan como a una nena siento enojo.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "大人",
+     "r": "おとな",
+     "v": "v:大人"
+    },
+    {
+     "t": "なのに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "子どもあつかい",
+     "r": "こどもあつかい",
+     "v": "v:子どもあつかい"
+    },
+    {
+     "t": "される",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "怒り",
+     "r": "いかり",
+     "v": "v:怒り"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かんじる",
+     "v": "v:かんじる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u76-14",
+   "jp": "意地になっているわけじゃなくて、ほかにだれもいないから、一人でがんばりがちなんだ。",
+   "es": "No es que me ponga terca: como no hay nadie más, tiendo a esforzarme sola.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "意地",
+     "r": "いじ",
+     "v": "v:意地"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "わけじゃ"
+    },
+    {
+     "t": "なくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "がんばり",
+     "v": "v:がんばる"
+    },
+    {
+     "t": "がち",
+     "g": "g:gachi"
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gachi"
+   ]
+  },
+  {
+   "id": "s:u76-15",
+   "jp": "うちにはエアコンがないし、母も居間でまっているんだ。",
+   "es": "En casa no hay aire acondicionado, y además mi mamá me está esperando en el living.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "エアコン",
+     "v": "v:エアコン"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "居間",
+     "r": "いま",
+     "v": "v:居間"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "まって",
+     "v": "v:まつ"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "うちには",
+     "エアコンが",
+     "ないし",
+     "母も",
+     "居間で",
+     "まっているんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u76-16",
+   "jp": "母がリハビリに熱心なおかげで、少しずつよくなっているんだ。",
+   "es": "Gracias a que mi mamá se aplica en la rehabilitación, va mejorando de a poco.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "リハビリ",
+     "v": "v:リハビリ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "熱心",
+     "r": "ねっしん",
+     "v": "v:熱心"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "おかげで",
+     "p": true,
+     "g": "g:okage-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "よく",
+     "v": "v:いい"
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:okage-de"
+   ],
+   "build": {
+    "chunks": [
+     "母が",
+     "リハビリに",
+     "熱心なおかげで",
+     "少しずつ",
+     "よくなっているんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u76-17",
+   "jp": "疲労がひどいと、休息を後回しにしがちだよ。",
+   "es": "Cuando el agotamiento es fuerte, uno tiende a dejar el descanso para después.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "疲労",
+     "r": "ひろう",
+     "v": "v:疲労"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひどい",
+     "v": "v:ひどい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "休息",
+     "r": "きゅうそく",
+     "v": "v:休息"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "後回し",
+     "r": "あとまわし",
+     "v": "v:後回し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "がち",
+     "g": "g:gachi"
+    },
+    {
+     "t": "だよ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gachi"
+   ]
+  },
+  {
+   "id": "s:u76-18",
+   "jp": "あついよるは、しごとのあいだも居眠りしがちだよ。",
+   "es": "En las noches de calor uno tiende a cabecear hasta mientras trabaja.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あつい",
+     "v": "v:あつい"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あいだ"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "居眠り",
+     "r": "いねむり",
+     "v": "v:居眠り"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "がち",
+     "g": "g:gachi"
+    },
+    {
+     "t": "だよ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gachi"
+   ]
+  },
+  {
+   "id": "s:u76-19",
+   "jp": "一人で苦労ばかりして、さいきんはやせ気味だね。",
+   "es": "Te la pasás penando sola, y últimamente andás medio flaca.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "苦労",
+     "r": "くろう",
+     "v": "v:苦労"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいきん",
+     "v": "v:さいきん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "やせ",
+     "v": "v:やせる"
+    },
+    {
+     "t": "気味",
+     "r": "ぎみ",
+     "g": "g:gimi"
+    },
+    {
+     "t": "だね"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:gimi"
+   ]
+  },
+  {
+   "id": "s:u76-20",
+   "jp": "水を飲んだおかげで、ふらふらしなくなったよ。",
+   "es": "Gracias al agua que tomé, ya no estoy tambaleando.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "水",
+     "r": "みず",
+     "v": "v:水"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "飲んだ",
+     "r": "のんだ",
+     "v": "v:飲む"
+    },
+    {
+     "t": "おかげで",
+     "p": true,
+     "g": "g:okage-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふらふら",
+     "v": "v:ふらふら"
+    },
+    {
+     "t": "しなく",
+     "v": "v:する"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:okage-de"
+   ],
+   "build": {
+    "chunks": [
+     "水を",
+     "飲んだおかげで",
+     "ふらふらしなくなったよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u76-21",
+   "jp": "毎日、労働ばかりで、ため息をつくひまもないんだ。",
+   "es": "Todos los días es puro laburo; no tengo ni tiempo de suspirar.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "労働",
+     "r": "ろうどう",
+     "v": "v:労働"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ため息",
+     "r": "ためいき",
+     "v": "v:ため息"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つく"
+    },
+    {
+     "t": "ひま",
+     "v": "v:ひま"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u76-22",
+   "jp": "せんぱいのおかげで、今夜はいい眠りにつけそうだよ。",
+   "es": "Gracias a vos, esta noche voy a poder dormirme bien.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おかげで",
+     "p": true,
+     "g": "g:okage-de"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "眠り",
+     "r": "ねむり",
+     "v": "v:眠り"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "つけ"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "だよ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:okage-de"
+   ],
+   "build": {
+    "chunks": [
+     "せんぱいのおかげで",
+     "今夜は",
+     "いい眠りに",
+     "つけそうだよ"
+    ],
+    "alts": [
+     [
+      "今夜は",
+      "せんぱいのおかげで",
+      "いい眠りに",
+      "つけそうだよ"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La carpeta mojada",
+  "lines": [
+   {
+    "narr": "Fines de julio. A medianoche todavía hay treinta grados y la tele repite alertas de golpe de calor. Sobre el mostrador, una bolsa de hielo derritiéndose y la carpeta de Mio, húmeda en las puntas. Ella repone el hielo con una sola mano."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-03"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-05"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u76-07"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-08"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u76-12"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-13"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-14"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-15"
+   },
+   {
+    "narr": "Agarra la mochila y la carpeta mojada, y se va igual, con la mandíbula apretada. Desde la puerta, sin darse vuelta:"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u76-22"
+   }
+  ],
+  "recap": "La última vez, Mio te pidió que le enseñaras a llamar al hospital para pedir un certificado, y cuando se trabó hiciste vos la llamada de ensayo entera. Ella te preguntó, seca: «¿Y mañana también vas a llamar vos?». Al final la llamada de verdad la hizo sola, y le salió bien.",
+  "hook": "Mio se fue enojada, y mañana no le toca turno. ¿Va a volver el lunes, o va a mandar un mensaje diciendo que renuncia?",
+  "questions": [
+   {
+    "q": "¿Por qué dice Mio que no comió nada desde ayer?",
+    "options": [
+     "Por el calor",
+     "Porque no tiene plata",
+     "Porque se quedó dormida"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le decís vos a Mio?",
+    "options": [
+     "Que se quede a descansar en la trastienda",
+     "Que se vaya a su casa y que vos te ocupás del resto del turno",
+     "Que llame a su mamá"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Mio de su casa?",
+    "options": [
+     "Que en su casa no hay aire acondicionado y que su mamá la espera",
+     "Que está demasiado lejos",
+     "Que no tiene a nadie esperándola"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

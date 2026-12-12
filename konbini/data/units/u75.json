@@ -1,0 +1,2370 @@
+{
+ "id": "u75",
+ "n": 75,
+ "level": "N3",
+ "title": "Fotos de cuatro por tres",
+ "theme": "Papeles y más papeles: 〜に関して, 〜ということだ, 〜ば〜ほど, 〜のに (para)",
+ "character": "c:lucia",
+ "intro": "Julio, la lluvia ya cortó. Sobre la barra de la ventana hay dos pilas de papeles, dos tarjetas de residencia y un sobre de fotos carnet: Lucía y Tao comparan trámites a las tres de la mañana.",
+ "vocab": [
+  {
+   "id": "v:許可証",
+   "jp": "許可証",
+   "kana": "きょかしょう",
+   "es": [
+    "permiso (el documento que lo acredita)",
+    "autorización escrita"
+   ],
+   "pos": "n",
+   "note": "El papel o tarjeta que prueba el permiso; el permiso en sí es 許可."
+  },
+  {
+   "id": "v:不許可",
+   "jp": "不許可",
+   "kana": "ふきょか",
+   "es": [
+    "denegación (permiso no concedido)",
+    "no autorizado"
+   ],
+   "pos": "n",
+   "note": "Resultado de una solicitud: «no se concedió». Opuesto de 許可."
+  },
+  {
+   "id": "v:可能",
+   "jp": "可能",
+   "kana": "かのう",
+   "es": [
+    "posible (factible)",
+    "viable"
+   ],
+   "pos": "adj-na",
+   "note": "Registro formal y de papeles: 可能です. Más rígido que できる."
+  },
+  {
+   "id": "v:不可能",
+   "jp": "不可能",
+   "kana": "ふかのう",
+   "es": [
+    "imposible (no factible)"
+   ],
+   "pos": "adj-na",
+   "note": "Prefijo 不 «no»; vuelve en u91."
+  },
+  {
+   "id": "v:種類",
+   "jp": "種類",
+   "kana": "しゅるい",
+   "es": [
+    "tipo (clase, variedad)",
+    "clase"
+   ],
+   "pos": "n",
+   "note": "Cuenta variedades: 三種類. No confundir con 種 (たね, semilla)."
+  },
+  {
+   "id": "v:種",
+   "jp": "種",
+   "kana": "たね",
+   "es": [
+    "semilla (de planta)",
+    "simiente"
+   ],
+   "pos": "n",
+   "note": "Solo, se lee たね; en compuestos es しゅ (種類). También «motivo» o «truco» (心配の種)."
+  },
+  {
+   "id": "v:親類",
+   "jp": "親類",
+   "kana": "しんるい",
+   "es": [
+    "pariente (familiar, aun lejano)",
+    "familiares"
+   ],
+   "pos": "n",
+   "note": "Casi igual que 親戚 (más usado al hablar); 親類 suena algo más escrito."
+  },
+  {
+   "id": "v:分類",
+   "jp": "分類",
+   "kana": "ぶんるい",
+   "es": [
+    "clasificar (ordenar por categorías)",
+    "clasificación"
+   ],
+   "pos": "vs",
+   "note": "Ordenar cosas en grupos según su clase: ごみを分類する."
+  },
+  {
+   "id": "v:国際",
+   "jp": "国際",
+   "kana": "こくさい",
+   "es": [
+    "internacional"
+   ],
+   "pos": "n",
+   "note": "Casi siempre en compuestos: 国際電話, 国際結婚."
+  },
+  {
+   "id": "v:窓際",
+   "jp": "窓際",
+   "kana": "まどぎわ",
+   "es": [
+    "junto a la ventana",
+    "lado de la ventana"
+   ],
+   "pos": "n",
+   "note": "際 con rendaku (ぎわ): «borde». 窓際の席 = asiento junto a la ventana."
+  },
+  {
+   "id": "v:窓口",
+   "jp": "窓口",
+   "kana": "まどぐち",
+   "es": [
+    "ventanilla (de atención al público)",
+    "mostrador de atención"
+   ],
+   "pos": "n",
+   "note": "Donde se atiende en oficinas y bancos. Rendaku: くち → ぐち."
+  },
+  {
+   "id": "v:記入",
+   "jp": "記入",
+   "kana": "きにゅう",
+   "es": [
+    "completar (rellenar un formulario)",
+    "anotar datos"
+   ],
+   "pos": "vs",
+   "note": "Escribir los datos en los casilleros de un papel: 名前を記入する."
+  },
+  {
+   "id": "v:記事",
+   "jp": "記事",
+   "kana": "きじ",
+   "es": [
+    "artículo (de diario o revista)",
+    "nota periodística"
+   ],
+   "pos": "n",
+   "note": "Una nota de prensa o de un sitio; no es «artículo» de gramática ni de tienda."
+  },
+  {
+   "id": "v:記号",
+   "jp": "記号",
+   "kana": "きごう",
+   "es": [
+    "símbolo (signo, marca)",
+    "signo"
+   ],
+   "pos": "n",
+   "note": "Marcas como ○, ×, ＠ o signos de puntuación."
+  },
+  {
+   "id": "v:暗記",
+   "jp": "暗記",
+   "kana": "あんき",
+   "es": [
+    "aprender de memoria",
+    "memorizar"
+   ],
+   "pos": "vs",
+   "note": "Memorizar sin necesariamente entender; 丸暗記 = «a pura memoria»."
+  },
+  {
+   "id": "v:原本",
+   "jp": "原本",
+   "kana": "げんぽん",
+   "es": [
+    "original (el documento, no la copia)",
+    "documento original"
+   ],
+   "pos": "n",
+   "note": "Opuesto a コピー o 写し: 原本を持ってきてください."
+  },
+  {
+   "id": "v:保証人",
+   "jp": "保証人",
+   "kana": "ほしょうにん",
+   "es": [
+    "garante (quien firma por otro)",
+    "fiador"
+   ],
+   "pos": "n",
+   "note": "Quien responde por la persona en un trámite o contrato; Mori firma como 保証人."
+  },
+  {
+   "id": "v:判断",
+   "jp": "判断",
+   "kana": "はんだん",
+   "es": [
+    "juzgar (decidir tras evaluar)",
+    "criterio"
+   ],
+   "pos": "vs",
+   "note": "Evaluar y concluir: 正しく判断する, 判断を誤る. Más racional que 決める."
+  },
+  {
+   "id": "v:必死",
+   "jp": "必死",
+   "kana": "ひっし",
+   "es": [
+    "desesperado (con todas las fuerzas)",
+    "a todo o nada"
+   ],
+   "pos": "adj-na",
+   "note": "必死に〜する: hacer algo como quien no puede fallar. No significa «morir»."
+  },
+  {
+   "id": "v:しんせい",
+   "jp": "しんせい",
+   "kana": "しんせい",
+   "es": [
+    "solicitar (pedir formalmente a la oficina)",
+    "solicitud"
+   ],
+   "pos": "vs",
+   "note": "Escrito 申請: ビザを申請する. Distinto de 申告 (declarar ante la autoridad)."
+  },
+  {
+   "id": "v:ていしゅつ",
+   "jp": "ていしゅつ",
+   "kana": "ていしゅつ",
+   "es": [
+    "presentar (entregar un papel a la oficina)",
+    "entregar a quien corresponde"
+   ],
+   "pos": "vs",
+   "note": "Escrito 提出: entregar documentos, tareas o informes."
+  },
+  {
+   "id": "v:際",
+   "jp": "際",
+   "kana": "さい",
+   "es": [
+    "ocasión (cuando llega el momento)",
+    "en caso de"
+   ],
+   "pos": "n",
+   "note": "Formal: 〜の際は, 〜する際に = «al momento de, cuando». Más de papeles que とき."
+  },
+  {
+   "id": "v:証明写真",
+   "jp": "証明写真",
+   "kana": "しょうめいしゃしん",
+   "es": [
+    "foto carnet (para documentos)",
+    "foto de documento"
+   ],
+   "pos": "n",
+   "note": "Foto de frente y fondo liso para trámites; el fotomatón es 証明写真機."
+  },
+  {
+   "id": "v:しんさ",
+   "jp": "しんさ",
+   "kana": "しんさ",
+   "es": [
+    "evaluar (examinar un pedido para decidir)",
+    "examen de un pedido"
+   ],
+   "pos": "vs",
+   "note": "Escrito 審査. La oficina examina la solicitud para decidir si la aprueba."
+  },
+  {
+   "id": "v:必着",
+   "jp": "必着",
+   "kana": "ひっちゃく",
+   "es": [
+    "debe llegar para (la fecha)",
+    "llegada obligatoria"
+   ],
+   "pos": "n",
+   "note": "Aviso de plazos: 10日必着 = tiene que haber llegado el 10, no basta con haberlo enviado ese día."
+  },
+  {
+   "id": "v:ややこしい",
+   "jp": "ややこしい",
+   "kana": "ややこしい",
+   "es": [
+    "enredado (complicado y confuso)",
+    "embrollado"
+   ],
+   "pos": "adj-i",
+   "note": "Complicado por estar entreverado (trámites, relaciones), no por exigente."
+  },
+  {
+   "id": "v:そろえる",
+   "jp": "そろえる",
+   "kana": "そろえる",
+   "es": [
+    "reunir (juntar todo lo necesario)",
+    "completar un juego"
+   ],
+   "pos": "v1",
+   "note": "Transitivo; intransitivo: そろう. 書類をそろえる. También «alinear»."
+  },
+  {
+   "id": "v:そろう",
+   "jp": "そろう",
+   "kana": "そろう",
+   "es": [
+    "estar completo (todo reunido)",
+    "estar todo junto"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo, par de そろえる: 書類がそろう, みんなそろう. Godan (そろわない)."
+  },
+  {
+   "id": "v:不足",
+   "jp": "不足",
+   "kana": "ふそく",
+   "es": [
+    "faltar (no alcanzar)",
+    "escasez"
+   ],
+   "pos": "vs",
+   "note": "Falta de algo necesario: 書類が不足している. Más formal que たりない."
+  },
+  {
+   "id": "v:ひやひや",
+   "jp": "ひやひや",
+   "kana": "ひやひや",
+   "es": [
+    "con el alma en un hilo",
+    "pasar nervios"
+   ],
+   "pos": "adv",
+   "note": "ひやひやする: temor a que salga mal algo. No es «frío»."
+  },
+  {
+   "id": "v:すっきり",
+   "jp": "すっきり",
+   "kana": "すっきり",
+   "es": [
+    "despejado (sin peso encima)",
+    "prolijo y liviano"
+   ],
+   "pos": "adv",
+   "note": "Alivio al resolver algo o al ordenar; すっきりする."
+  },
+  {
+   "id": "v:期日",
+   "jp": "期日",
+   "kana": "きじつ",
+   "es": [
+    "fecha fijada (día señalado)",
+    "día establecido"
+   ],
+   "pos": "n",
+   "note": "Día señalado para pagar o entregar: 期日までに. 期限 (u66) es el plazo; 期日 es la fecha puntual."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:許",
+   "ch": "許",
+   "es": [
+    "permitir",
+    "permiso"
+   ],
+   "on": [
+    "キョ"
+   ],
+   "kun": [
+    "ゆる"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "午",
+     "es": "un palo clavado en el medio"
+    }
+   ],
+   "mn": "La palabra (言) y un palo clavado (午): cuando alguien da su palabra y la clava firme, queda permitido. Se lee キョ en 許可証 y 不許可.",
+   "words": [
+    "v:許可証",
+    "v:不許可"
+   ],
+   "confuse": [
+    "j:計"
+   ]
+  },
+  {
+   "id": "j:可",
+   "ch": "可",
+   "es": [
+    "posible",
+    "se puede"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "可",
+     "es": "una boca (口) con una raya y un gancho arriba que la dejan pasar"
+    }
+   ],
+   "mn": "Una boca (口) bajo una raya con gancho que la deja pasar: lo que se puede, se puede. Se lee カ en 許可証, 不許可, 可能 y 不可能.",
+   "words": [
+    "v:許可証",
+    "v:不許可",
+    "v:可能",
+    "v:不可能"
+   ]
+  },
+  {
+   "id": "j:種",
+   "ch": "種",
+   "es": [
+    "semilla",
+    "especie"
+   ],
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "たね"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "重",
+     "es": "pesado"
+    }
+   ],
+   "mn": "Una espiga de cereal (禾) con el peso (重) de sus granos: la semilla, de la que salen todas las clases de plantas. Sola se lee たね; en 種類 es シュ.",
+   "words": [
+    "v:種類",
+    "v:種"
+   ]
+  },
+  {
+   "id": "j:類",
+   "ch": "類",
+   "es": [
+    "clase",
+    "categoría"
+   ],
+   "on": [
+    "ルイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "米",
+     "es": "arroz"
+    },
+    {
+     "p": "大",
+     "es": "una persona con los brazos abiertos"
+    },
+    {
+     "p": "頁",
+     "es": "una cabeza sobre su cuerpo"
+    }
+   ],
+   "mn": "Un puñado de arroz (米), una persona grande (大) y una cabeza (頁) que se pone a separarlo todo por grupos: las clases y categorías. Se lee ルイ en 種類, 親類 y 分類.",
+   "words": [
+    "v:種類",
+    "v:親類",
+    "v:分類"
+   ],
+   "confuse": [
+    "j:顔",
+    "j:頭"
+   ]
+  },
+  {
+   "id": "j:際",
+   "ch": "際",
+   "es": [
+    "borde",
+    "ocasión"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "きわ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "祭",
+     "es": "una fiesta (matsuri): una ofrenda sobre un altar"
+    }
+   ],
+   "mn": "Una colina (阝) y, pegada al borde, una fiesta (祭): el borde donde llega el momento justo, la ocasión. Se lee サイ en 国際 y 際; en 窓際 pasa a ぎわ, el borde de la ventana.",
+   "words": [
+    "v:国際",
+    "v:窓際",
+    "v:際"
+   ],
+   "confuse": [
+    "j:院"
+   ]
+  },
+  {
+   "id": "j:記",
+   "ch": "記",
+   "es": [
+    "anotar",
+    "registrar"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "己",
+     "es": "uno mismo"
+    }
+   ],
+   "mn": "Las palabras (言) de uno mismo (己) puestas por escrito: anotar, dejar registrado. Se lee キ en 記入, 記事, 記号 y 暗記.",
+   "words": [
+    "v:記入",
+    "v:記事",
+    "v:記号",
+    "v:暗記"
+   ],
+   "confuse": [
+    "j:起"
+   ]
+  },
+  {
+   "id": "j:原",
+   "ch": "原",
+   "es": [
+    "origen",
+    "campo llano"
+   ],
+   "on": [
+    "ゲン"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "厂",
+     "es": "un peñasco, una ladera"
+    },
+    {
+     "p": "白",
+     "es": "blanco"
+    },
+    {
+     "p": "小",
+     "es": "chico"
+    }
+   ],
+   "mn": "Al pie de un peñasco (厂) asoma un hilito blanco (白) y chiquito (小) de agua: la fuente, de donde todo nace. Se lee ゲン en 原本: el papel de origen, no la copia.",
+   "words": [
+    "v:原本"
+   ]
+  },
+  {
+   "id": "j:判",
+   "ch": "判",
+   "es": [
+    "juzgar",
+    "sello"
+   ],
+   "on": [
+    "ハン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "半",
+     "es": "mitad"
+    },
+    {
+     "p": "刂",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刂) que parte algo por la mitad (半): se corta y se decide de qué lado cae. Se lee ハン en 判断.",
+   "words": [
+    "v:判断"
+   ]
+  },
+  {
+   "id": "j:窓",
+   "ch": "窓",
+   "es": [
+    "ventana"
+   ],
+   "on": [
+    "ソウ"
+   ],
+   "kun": [
+    "まど"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "穴",
+     "es": "un agujero (una cueva)"
+    },
+    {
+     "p": "厶",
+     "es": "un nudito"
+    },
+    {
+     "p": "心",
+     "es": "un corazón"
+    }
+   ],
+   "mn": "Un agujero (穴) en la pared por donde se asoma el corazón (心) con ganas de mirar afuera: la ventana. Se lee まど en 窓口 y 窓際.",
+   "words": [
+    "v:窓際",
+    "v:窓口"
+   ],
+   "confuse": [
+    "j:空",
+    "j:究"
+   ]
+  },
+  {
+   "id": "j:必",
+   "ch": "必",
+   "es": [
+    "sí o sí",
+    "sin falta"
+   ],
+   "on": [
+    "ヒツ"
+   ],
+   "kun": [
+    "かなら"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "必",
+     "es": "un corazón (心) atravesado por una raya"
+    }
+   ],
+   "mn": "Una raya que atraviesa el corazón (心): una promesa clavada, sí o sí, sin falta. Se lee ヒツ en 必死 y 必着.",
+   "words": [
+    "v:必死",
+    "v:必着"
+   ],
+   "confuse": [
+    "j:心"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ni-kanshite",
+   "title": "〜に関して／〜に関する — en cuanto a, sobre (formal)",
+   "pattern": "[sust] に かんして／に かんする [sust]",
+   "explain": "〜に かんして dice «en cuanto a» o «acerca de» un tema, con tono de oficina y de papeles: ビザに かんして しつもんが あります. Delante de un sustantivo cambia a 〜に かんする (ビザに かんする記事). Es lo que vas a leer en formularios, carteles y avisos, y lo que se oye en una ventanilla. El error típico es usarlo para charlar de cualquier cosa, como si fuera un «sobre» a secas: entre amigos, contando la historia de la abuela, suena a comunicado.",
+   "contrast": "〜について (u70) también es «sobre», pero sirve en cualquier conversación; 〜に かんして dice lo mismo con más distancia y más aire de documento. Si lo podrías leer en un formulario, es に かんして; si se lo contás a un amigo, について."
+  },
+  {
+   "id": "g:to-iu-koto-da",
+   "title": "〜ということだ — o sea que…; según dicen…",
+   "pattern": "[forma simple] と いう ことだ",
+   "explain": "〜ということです junta lo que se dijo o se supo en una conclusión: «o sea que…» o «según lo que me informaron…». Va después de la forma simple (con sustantivo o adjetivo な, antes se pone だ: 学生だということです). Con 〜ということですね confirmás lo que entendiste: «¿o sea que…?». El error típico es creer que es solo «dicen que» y usarlo para chismes: lo propio de este patrón es que cierra una explicación.",
+   "contrast": "〜そうだ (u54) pasa un rumor o una noticia tal cual, sin sacar conclusión; 〜とのことです (u71) pasa el mensaje de una persona concreta y es más cortés; 〜わけだ (u65) es la conclusión que sacás vos, «con razón». 〜ということだ reformula lo que te dijeron y lo cierra: «lo que quiere decir es que…»."
+  },
+  {
+   "id": "g:ba-hodo",
+   "title": "〜ば〜ほど — cuanto más…, más…",
+   "pattern": "[verbo ば] [el mismo verbo dic.] ほど／[adj ければ] [adj] ほど",
+   "explain": "〜ば〜ほど es «cuanto más… más…»: repetís el mismo verbo, primero en forma ば y después en diccionario, y cerrás con ほど: 読めば読むほど. Con adjetivos い pasa igual: 早ければ早いほど, 多ければ多いほど. Lo que viene después cuenta cómo cambia el resultado (分からなくなります, いいです). Con adjetivos な se usa なら〜なほど (しずかなら しずかなほど), por ahora solo para reconocerlo. El error típico es leerlo como un «si…» común y olvidar repetir el verbo.",
+   "contrast": "〜ば (u49) pone una condición: «si leés, entendés». 〜ば〜ほど no condiciona nada: dice que dos cosas crecen juntas. Y no lo confundas con 〜ほど〜ない (u55), que compara: «no tan… como»."
+  },
+  {
+   "id": "g:noni-purpose",
+   "title": "〜のに — para (uso, costo, tiempo; nuevo uso de のに)",
+   "pattern": "[verbo dic.] のに [ひつよう／つかう／かかる…]",
+   "explain": "〜のに con el verbo en diccionario, seguido de ひつよう, つかう, かかる o いい, habla de para qué sirve algo, qué hace falta o cuánto cuesta: ビザをしんせいするのに しょるいが ひつようです, しょるいをそろえるのに 二か月かかりました. Es un «para» de utilidad y de medida (tiempo, plata, material), no de meta personal. El error típico es traducirlo siempre como «aunque», o ponerlo donde va ために: «para ir a Japón, ahorro» no se dice con のに.",
+   "contrast": "El のに de u59 es «aunque» y trae sorpresa o queja al final. ために (u56) cuenta la meta de alguien: 日本へ行くために、ためています. ように (u50) pide un resultado que no depende solo de uno. Este のに mide el costo: lo que hace falta, lo que se usa, lo que tarda."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u75-01",
+   "jp": "区の人によると、祖母はここにあったおちゃの店で生まれたということです。",
+   "es": "Según la gente del distrito, mi abuela nació en la tienda de té que había acá.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "によると"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "祖母",
+     "r": "そぼ",
+     "v": "v:祖母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "あった",
+     "v": "v:ある"
+    },
+    {
+     "t": "おちゃ",
+     "v": "v:おちゃ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "生まれた",
+     "r": "うまれた",
+     "v": "v:生まれる"
+    },
+    {
+     "t": "ということです",
+     "g": "g:to-iu-koto-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-koto-da"
+   ]
+  },
+  {
+   "id": "s:u75-02",
+   "jp": "窓口で、こせきは原本ならていしゅつが可能ですが、コピーでは不可能だと言われました。",
+   "es": "En la ventanilla me dijeron que el registro familiar se puede presentar en original, pero no en copia.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こせき",
+     "v": "v:こせき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "原本",
+     "r": "げんぽん",
+     "v": "v:原本"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "ていしゅつ",
+     "v": "v:ていしゅつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "可能",
+     "r": "かのう",
+     "v": "v:可能"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "コピー",
+     "v": "v:コピー"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "不可能",
+     "r": "ふかのう",
+     "v": "v:不可能"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u75-03",
+   "jp": "許可証はまだですが、八月二十日まではここにいられるということです。",
+   "es": "Todavía no tengo el permiso, pero según me dijeron puedo quedarme acá hasta el 20 de agosto.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "許可証",
+     "r": "きょかしょう",
+     "v": "v:許可証"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "八月",
+     "r": "はちがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "二十日",
+     "r": "はつか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いられる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ということです",
+     "g": "g:to-iu-koto-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-koto-da"
+   ]
+  },
+  {
+   "id": "s:u75-04",
+   "jp": "それは、しんさのけっかが出るまで、ここにいていいということですね。",
+   "es": "O sea que vos podés quedarte acá hasta que salga el resultado de la evaluación, ¿no?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しんさ",
+     "v": "v:しんさ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出る",
+     "r": "でる",
+     "v": "v:出る"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ここ",
+     "v": "v:ここ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "ということです",
+     "g": "g:to-iu-koto-da"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-koto-da"
+   ]
+  },
+  {
+   "id": "s:u75-05",
+   "jp": "保証人にかんしては、日本に親類がいないので、もりさんにたのみました。",
+   "es": "En cuanto al garante, como no tengo parientes en Japón, se lo pedí a Mori.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "保証人",
+     "r": "ほしょうにん",
+     "v": "v:保証人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かんして",
+     "g": "g:ni-kanshite"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "親類",
+     "r": "しんるい",
+     "v": "v:親類"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もりさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "たのみました",
+     "v": "v:たのむ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kanshite"
+   ]
+  },
+  {
+   "id": "s:u75-06",
+   "jp": "在留資格にかんする記事を、新聞で読みました。",
+   "es": "Leí en el diario una nota sobre el estatus de residencia.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "在留資格",
+     "r": "ざいりゅうしかく",
+     "v": "v:在留資格"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かんする",
+     "g": "g:ni-kanshite"
+    },
+    {
+     "t": "記事",
+     "r": "きじ",
+     "v": "v:記事"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "新聞",
+     "r": "しんぶん",
+     "v": "v:新聞"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "読みました",
+     "r": "よみました",
+     "v": "v:読む"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kanshite"
+   ],
+   "build": {
+    "chunks": [
+     "在留資格にかんする",
+     "記事を",
+     "新聞で",
+     "読みました"
+    ],
+    "alts": [
+     [
+      "新聞で",
+      "在留資格にかんする",
+      "記事を",
+      "読みました"
+     ],
+     [
+      "在留資格にかんする",
+      "新聞で",
+      "記事を",
+      "読みました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u75-07",
+   "jp": "ビザのことは、読めば読むほど、分からなくなります。",
+   "es": "Con lo de la visa, cuanto más leo, menos entiendo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "読めば",
+     "r": "よめば",
+     "v": "v:読む"
+    },
+    {
+     "t": "読む",
+     "r": "よむ",
+     "v": "v:読む"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:ba-hodo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "分からなく",
+     "r": "わからなく",
+     "v": "v:分かる"
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-hodo"
+   ]
+  },
+  {
+   "id": "s:u75-08",
+   "jp": "しょるいをもらうのにひつようなしょるいが、また三種類もありました。",
+   "es": "Para conseguir un papel hacían falta otros papeles, ¡y eran hasta tres tipos!",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni-purpose"
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "種類",
+     "r": "しゅるい",
+     "v": "v:種類"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ありました",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni-purpose"
+   ]
+  },
+  {
+   "id": "s:u75-09",
+   "jp": "在留資格の更新をしんせいするのに、しょるいが六種類ひつようでした。",
+   "es": "Para pedir la renovación del estatus de residencia hicieron falta seis tipos de papeles.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "在留資格",
+     "r": "ざいりゅうしかく",
+     "v": "v:在留資格"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "更新",
+     "r": "こうしん",
+     "v": "v:更新"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しんせい",
+     "v": "v:しんせい"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "v": "v:六"
+    },
+    {
+     "t": "種類",
+     "r": "しゅるい",
+     "v": "v:種類"
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "在留資格の更新を",
+     "しんせいするのに",
+     "しょるいが",
+     "六種類",
+     "ひつようでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u75-10",
+   "jp": "ビザにかんして、わたしにできることはありますか。",
+   "es": "Con lo de la visa, ¿hay algo que pueda hacer yo?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かんして",
+     "g": "g:ni-kanshite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kanshite"
+   ]
+  },
+  {
+   "id": "s:u75-11",
+   "jp": "しんせいにかんしては、国際電話でアルゼンチンのかぞくにも話しました。",
+   "es": "En cuanto a la solicitud, también hablé con mi familia de Argentina por llamada internacional.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しんせい",
+     "v": "v:しんせい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かんして",
+     "g": "g:ni-kanshite"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "国際",
+     "r": "こくさい",
+     "v": "v:国際"
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かぞく",
+     "v": "v:かぞく"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "話しました",
+     "r": "はなしました",
+     "v": "v:話す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kanshite"
+   ]
+  },
+  {
+   "id": "s:u75-12",
+   "jp": "必死にしょるいをそろえましたが、ぜんぶそろうのに二か月かかりました。",
+   "es": "Junté los papeles a toda costa, pero completar todo me llevó dos meses.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "必死",
+     "r": "ひっし",
+     "v": "v:必死"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "そろえました",
+     "v": "v:そろえる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "そろう",
+     "v": "v:そろう"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni-purpose"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "か月",
+     "r": "かげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "かかりました",
+     "v": "v:かかる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "必死にしょるいをそろえましたが",
+     "ぜんぶそろうのに",
+     "二か月",
+     "かかりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u75-13",
+   "jp": "名前と住所を記入するのに、三十分もかかりました。",
+   "es": "Completar el nombre y la dirección me llevó hasta treinta minutos.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "v": "v:住所"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "記入",
+     "r": "きにゅう",
+     "v": "v:記入"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "のに",
+     "p": true,
+     "g": "g:noni-purpose"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "三十分",
+     "r": "さんじゅっぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かかりました",
+     "v": "v:かかる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:noni-purpose"
+   ],
+   "build": {
+    "chunks": [
+     "名前と住所を",
+     "記入するのに",
+     "三十分も",
+     "かかりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u75-14",
+   "jp": "記号が多ければ多いほど、ややこしいので、暗記するしかありません。",
+   "es": "Cuantos más símbolos hay, más enredado es, así que no queda otra que memorizarlos.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "記号",
+     "r": "きごう",
+     "v": "v:記号"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多ければ",
+     "r": "おおければ",
+     "v": "v:多い"
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:ba-hodo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ややこしい",
+     "v": "v:ややこしい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "暗記",
+     "r": "あんき",
+     "v": "v:暗記"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "しか",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-hodo"
+   ]
+  },
+  {
+   "id": "s:u75-15",
+   "jp": "しんせいは、はやければはやいほどいいと言われました。",
+   "es": "Me dijeron que la solicitud, cuanto antes, mejor.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しんせい",
+     "v": "v:しんせい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はやければ",
+     "v": "v:はやい"
+    },
+    {
+     "t": "はやい",
+     "v": "v:はやい"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:ba-hodo"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-hodo"
+   ]
+  },
+  {
+   "id": "s:u75-16",
+   "jp": "不許可のことを考えれば考えるほど、ひやひやします。",
+   "es": "Cuanto más pienso en que me lo nieguen, más nervios paso.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "不許可",
+     "r": "ふきょか",
+     "v": "v:不許可"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "考えれば",
+     "r": "かんがえれば",
+     "v": "v:考える"
+    },
+    {
+     "t": "考える",
+     "r": "かんがえる",
+     "v": "v:考える"
+    },
+    {
+     "t": "ほど",
+     "p": true,
+     "g": "g:ba-hodo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひやひや",
+     "v": "v:ひやひや"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ba-hodo"
+   ],
+   "build": {
+    "chunks": [
+     "不許可のことを",
+     "考えれば考えるほど",
+     "ひやひやします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u75-17",
+   "jp": "しょるいが不足していたかどうかは、窓口の人が判断しました。",
+   "es": "Si faltaban papeles o no, lo decidió la persona de la ventanilla.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "不足",
+     "r": "ふそく",
+     "v": "v:不足"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "かどうか",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "窓口",
+     "r": "まどぐち",
+     "v": "v:窓口"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "判断",
+     "r": "はんだん",
+     "v": "v:判断"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "しょるいが",
+     "不足していたかどうかは",
+     "窓口の人が",
+     "判断しました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u75-18",
+   "jp": "しょるいを三種類に分類したら、すっきりしました。",
+   "es": "Cuando clasifiqué los papeles en tres tipos, me sentí despejada.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "種類",
+     "r": "しゅるい",
+     "v": "v:種類"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "分類",
+     "r": "ぶんるい",
+     "v": "v:分類"
+    },
+    {
+     "t": "したら",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すっきり",
+     "v": "v:すっきり"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u75-19",
+   "jp": "しんさのけっかは、はがきでとどくということです。",
+   "es": "Dicen que el resultado de la evaluación llega por postal.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しんさ",
+     "v": "v:しんさ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けっか",
+     "v": "v:けっか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はがき",
+     "v": "v:はがき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "とどく",
+     "v": "v:とどく"
+    },
+    {
+     "t": "ということです",
+     "g": "g:to-iu-koto-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-iu-koto-da"
+   ]
+  },
+  {
+   "id": "s:u75-20",
+   "jp": "しんせいの際にていしゅつした証明写真は、わたしじゃないみたいです。",
+   "es": "La foto carnet que presenté con la solicitud parece que no soy yo.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "しんせい",
+     "v": "v:しんせい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "際",
+     "r": "さい",
+     "v": "v:際"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ていしゅつ",
+     "v": "v:ていしゅつ"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "証明写真",
+     "r": "しょうめいしゃしん",
+     "v": "v:証明写真"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "みたい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u75-21",
+   "jp": "ていしゅつの期日は、九月十日必着と書いてあります。",
+   "es": "La fecha de entrega dice: «debe llegar el 10 de septiembre».",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ていしゅつ",
+     "v": "v:ていしゅつ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "期日",
+     "r": "きじつ",
+     "v": "v:期日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "九月",
+     "r": "くがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "十日",
+     "r": "とおか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "必着",
+     "r": "ひっちゃく",
+     "v": "v:必着"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u75-22",
+   "jp": "窓際の花の種は、国から送ってもらいました。",
+   "es": "Las semillas de las flores de la ventana me las mandaron de mi país.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "窓際",
+     "r": "まどぎわ",
+     "v": "v:窓際"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "花",
+     "r": "はな",
+     "v": "v:花"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "種",
+     "r": "たね",
+     "v": "v:種"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "国",
+     "r": "くに",
+     "v": "v:国"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "送って",
+     "r": "おくって",
+     "v": "v:送る"
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "窓際の花の種は",
+     "国から",
+     "送ってもらいました"
+    ],
+    "alts": [
+     [
+      "国から",
+      "窓際の花の種は",
+      "送ってもらいました"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Fotos de cuatro por tres",
+  "lines": [
+   {
+    "narr": "Tres de la mañana, julio, la lluvia ya cortó. Sobre la barra de la ventana hay dos pilas de papeles, dos tarjetas de residencia y un sobre de fotos carnet. En la de Lucía hay un sello nuevo, «en trámite»; el distrito, además, encontró el registro familiar de su abuela."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-01"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-03"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u75-04"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-19"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-05"
+   },
+   {
+    "narr": "Tao también renueva su visa de estudiante: dejó su pila de papeles junto a la de Lucía, y hace rato comparan cuántos papeles pide cada trámite."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-08"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u75-07"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-20"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u75-10"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u75-16"
+   }
+  ],
+  "recap": "La última vez, la visa de working holiday de Lucía vencía el 20 de junio y no se podía renovar. Mori recordó que la abuela de Lucía nació en Japón y que, con su registro familiar, quizás se podía pedir otra visa; Lucía abrió el cuaderno del turno en la primera página, con la dirección vieja de Hana.",
+  "hook": "Si para el 20 de agosto no llega la respuesta, Lucía tiene que irse. Cuanto más lo piensa, más le pesa: ¿qué va a decir la postal de Inmigración?",
+  "questions": [
+   {
+    "q": "Según la gente del distrito, ¿dónde nació la abuela de Lucía?",
+    "options": [
+     "En la tienda de té que estaba donde hoy está el local",
+     "En un pueblo de Argentina",
+     "En un hospital de Kioto"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Hasta cuándo puede quedarse Lucía mientras evalúan su pedido?",
+    "options": [
+     "Hasta el 20 de junio",
+     "Hasta el 20 de agosto",
+     "Hasta el 10 de septiembre"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Tao de los papeles de la visa?",
+    "options": [
+     "Que cuanto más lee, menos entiende",
+     "Que ya los entiende todos",
+     "Que prefiere no leerlos"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

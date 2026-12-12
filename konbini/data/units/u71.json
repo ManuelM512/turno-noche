@@ -1,0 +1,2326 @@
+{
+ "id": "u71",
+ "n": 71,
+ "level": "N3",
+ "title": "Llamar en nombre de otra",
+ "theme": "Hablar por teléfono en el trabajo: keigo telefónico, 〜れる／〜られる de respeto, 〜とのことです, 〜しだい",
+ "character": "c:mio",
+ "intro": "Junio, empezó la temporada de lluvias. Los paraguas gotean en el balde de la entrada. Sobre el mostrador, el celular de Mio boca abajo y un formulario del hospital con un casillero que dice «代理».",
+ "vocab": [
+  {
+   "id": "v:手術",
+   "jp": "手術",
+   "kana": "しゅじゅつ",
+   "es": [
+    "operación (cirugía)"
+   ],
+   "pos": "vs",
+   "note": "手術を受ける = operarse."
+  },
+  {
+   "id": "v:退院",
+   "jp": "退院",
+   "kana": "たいいん",
+   "es": [
+    "alta (salir del hospital)"
+   ],
+   "pos": "vs",
+   "note": "Par con 入院 (internarse)."
+  },
+  {
+   "id": "v:受け持つ",
+   "jp": "受け持つ",
+   "kana": "うけもつ",
+   "es": [
+    "estar a cargo (de un grupo o de pacientes)"
+   ],
+   "pos": "v5",
+   "note": "Docentes, enfermeros o encargados: 担任として受け持つ."
+  },
+  {
+   "id": "v:受診",
+   "jp": "受診",
+   "kana": "じゅしん",
+   "es": [
+    "ir a consulta (con el médico)"
+   ],
+   "pos": "vs",
+   "note": "受診する: asistir a la consulta en un hospital. No confundir con 受かる／うかる."
+  },
+  {
+   "id": "v:申込書",
+   "jp": "申込書",
+   "kana": "もうしこみしょ",
+   "es": [
+    "formulario de solicitud"
+   ],
+   "pos": "n",
+   "note": "Papel que se llena para inscribirse o pedir algo."
+  },
+  {
+   "id": "v:払い込む",
+   "jp": "払い込む",
+   "kana": "はらいこむ",
+   "es": [
+    "depositar (un pago)"
+   ],
+   "pos": "v5",
+   "note": "Pagar poniendo dinero en una cuenta o en el banco o conbini."
+  },
+  {
+   "id": "v:日付",
+   "jp": "日付",
+   "kana": "ひづけ",
+   "es": [
+    "fecha (la anotada en un papel)"
+   ],
+   "pos": "n",
+   "note": "La fecha escrita en un documento; la fecha en sí es 日にち."
+  },
+  {
+   "id": "v:付き合う",
+   "jp": "付き合う",
+   "kana": "つきあう",
+   "es": [
+    "acompañar (hacerle compañía a alguien)",
+    "salir (como pareja)"
+   ],
+   "pos": "v5",
+   "note": "付き合ってください = «acompañame»; 彼と付き合っている = «sale con él»."
+  },
+  {
+   "id": "v:気付く",
+   "jp": "気付く",
+   "kana": "きづく",
+   "es": [
+    "darse cuenta (notar algo)"
+   ],
+   "pos": "v5",
+   "note": "Percibir algo que antes pasaba inadvertido. Se lee きづく."
+  },
+  {
+   "id": "v:呼び出す",
+   "jp": "呼び出す",
+   "kana": "よびだす",
+   "es": [
+    "llamar (hacer venir a alguien)"
+   ],
+   "pos": "v5",
+   "note": "Convocar a alguien a venir: 先生に呼び出された."
+  },
+  {
+   "id": "v:呼び出し",
+   "jp": "呼び出し",
+   "kana": "よびだし",
+   "es": [
+    "convocatoria (aviso para que venga)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 呼び出す: 呼び出しのアナウンス."
+  },
+  {
+   "id": "v:示す",
+   "jp": "示す",
+   "kana": "しめす",
+   "es": [
+    "indicar (mostrar con claridad)"
+   ],
+   "pos": "v5",
+   "note": "Mostrar datos, una señal o una actitud."
+  },
+  {
+   "id": "v:求める",
+   "jp": "求める",
+   "kana": "もとめる",
+   "es": [
+    "solicitar (pedir con firmeza)",
+    "buscar"
+   ],
+   "pos": "v1",
+   "note": "説明を求める: pedir explicaciones; más formal que 頼む."
+  },
+  {
+   "id": "v:要求",
+   "jp": "要求",
+   "kana": "ようきゅう",
+   "es": [
+    "exigencia"
+   ],
+   "pos": "vs",
+   "note": "要求する: exigir algo que se considera un derecho."
+  },
+  {
+   "id": "v:〜号室",
+   "jp": "〜号室",
+   "kana": "ごうしつ",
+   "es": [
+    "habitación número 〜"
+   ],
+   "pos": "ctr",
+   "note": "Contador de habitaciones: 305号室 = «habitación 305»."
+  },
+  {
+   "id": "v:リハビリ",
+   "jp": "リハビリ",
+   "kana": "リハビリ",
+   "es": [
+    "rehabilitación"
+   ],
+   "pos": "vs",
+   "note": "リハビリテーション abreviado; リハビリをする."
+  },
+  {
+   "id": "v:ないせん",
+   "jp": "ないせん",
+   "kana": "ないせん",
+   "es": [
+    "interno (extensión telefónica)"
+   ],
+   "pos": "n",
+   "note": "内線; el número interno de un teléfono de empresa u hospital."
+  },
+  {
+   "id": "v:たんとう",
+   "jp": "たんとう",
+   "kana": "たんとう",
+   "es": [
+    "persona a cargo (de un área o trámite)",
+    "estar a cargo"
+   ],
+   "pos": "vs",
+   "note": "担当; 〜の担当の方 = «la persona a cargo de». Más de oficina que 受け持つ."
+  },
+  {
+   "id": "v:限度",
+   "jp": "限度",
+   "kana": "げんど",
+   "es": [
+    "tope (límite máximo)"
+   ],
+   "pos": "n",
+   "note": "El máximo que se puede cubrir o aguantar: 限度額 = monto máximo."
+  },
+  {
+   "id": "v:早退",
+   "jp": "早退",
+   "kana": "そうたい",
+   "es": [
+    "retirarse antes de hora (del trabajo o la escuela)"
+   ],
+   "pos": "vs",
+   "note": "Irse antes del horario habitual, con permiso."
+  },
+  {
+   "id": "v:たいくつ",
+   "jp": "たいくつ",
+   "kana": "たいくつ",
+   "es": [
+    "aburrido (por falta de estímulo)"
+   ],
+   "pos": "adj-na",
+   "note": "退屈; sobre todo el aburrimiento de quien espera o no tiene nada que hacer."
+  },
+  {
+   "id": "v:受かる",
+   "jp": "受かる",
+   "kana": "うかる",
+   "es": [
+    "aprobar (salir bien en un examen de ingreso)"
+   ],
+   "pos": "v5",
+   "note": "Pasar un examen de ingreso o de certificación. Termina en る pero es godan. No confundir con 受診."
+  },
+  {
+   "id": "v:遠回し",
+   "jp": "遠回し",
+   "kana": "とおまわし",
+   "es": [
+    "indirecto (que da rodeos)"
+   ],
+   "pos": "adj-na",
+   "note": "遠回しに言う: decir las cosas con vueltas. También sustantivo (un rodeo)."
+  },
+  {
+   "id": "v:はきはき",
+   "jp": "はきはき",
+   "kana": "はきはき",
+   "es": [
+    "con claridad y soltura"
+   ],
+   "pos": "adv",
+   "note": "Hablar o responder con voz clara y decisión; también はきはきする."
+  },
+  {
+   "id": "v:本人",
+   "jp": "本人",
+   "kana": "ほんにん",
+   "es": [
+    "la persona misma (el interesado)"
+   ],
+   "pos": "n",
+   "note": "El interesado en un trámite; par de formulario con 代理."
+  },
+  {
+   "id": "v:代理",
+   "jp": "代理",
+   "kana": "だいり",
+   "es": [
+    "representación (actuar en nombre de otro)"
+   ],
+   "pos": "vs",
+   "note": "代理人 = apoderado. 本人 y 代理 aparecen juntos en los formularios."
+  },
+  {
+   "id": "v:込める",
+   "jp": "込める",
+   "kana": "こめる",
+   "es": [
+    "poner (esmero, sentimiento)"
+   ],
+   "pos": "v1",
+   "note": "心を込める: hacerlo con el corazón; también «cargar» una bala."
+  },
+  {
+   "id": "v:付近",
+   "jp": "付近",
+   "kana": "ふきん",
+   "es": [
+    "alrededores (cercanías)"
+   ],
+   "pos": "n",
+   "note": "この付近 = «por esta zona»; más escrito que 近く."
+  },
+  {
+   "id": "v:求人",
+   "jp": "求人",
+   "kana": "きゅうじん",
+   "es": [
+    "oferta de empleo"
+   ],
+   "pos": "n",
+   "note": "La empresa busca personal: 求人広告."
+  },
+  {
+   "id": "v:退職",
+   "jp": "退職",
+   "kana": "たいしょく",
+   "es": [
+    "renunciar (dejar el empleo)"
+   ],
+   "pos": "vs",
+   "note": "Dejar el trabajo, por propia decisión o jubilación; más formal que やめる."
+  },
+  {
+   "id": "v:受け入れる",
+   "jp": "受け入れる",
+   "kana": "うけいれる",
+   "es": [
+    "aceptar (recibir)"
+   ],
+   "pos": "v1",
+   "note": "Recibir a alguien o aceptar una opinión o una condición."
+  },
+  {
+   "id": "v:用紙",
+   "jp": "用紙",
+   "kana": "ようし",
+   "es": [
+    "hoja de formulario"
+   ],
+   "pos": "n",
+   "note": "La hoja preparada para un fin: 記入用紙. Parecido a 申込書 pero más general."
+  },
+  {
+   "id": "v:午前中",
+   "jp": "午前中",
+   "kana": "ごぜんちゅう",
+   "es": [
+    "durante la mañana"
+   ],
+   "pos": "n",
+   "note": "«Antes del mediodía»; también adverbial: 午前中に来てください."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:術",
+   "ch": "術",
+   "es": [
+    "técnica",
+    "arte (de un oficio)"
+   ],
+   "on": [
+    "ジュツ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "paso corto, la mitad izquierda de una calle"
+    },
+    {
+     "p": "朮",
+     "es": "un brote con rayitas, en el medio"
+    },
+    {
+     "p": "亍",
+     "es": "la mitad derecha de la calle"
+    }
+   ],
+   "mn": "Las dos mitades de una calle (彳 y 亍) con algo que brota en el medio (朮): el que sabe moverse entre las calles tiene un oficio, una técnica. En 手術, la técnica de las manos, se lee ジュツ.",
+   "words": [
+    "v:手術"
+   ],
+   "confuse": [
+    "j:行"
+   ]
+  },
+  {
+   "id": "j:退",
+   "ch": "退",
+   "es": [
+    "retirarse",
+    "retroceder"
+   ],
+   "on": [
+    "タイ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "艮",
+     "es": "una mirada fija sobre un trazo"
+    }
+   ],
+   "mn": "En el camino (辶) uno se queda con la mirada clavada (艮) y da un paso atrás: se retira. Se lee タイ en 退院, 早退 y 退職.",
+   "words": [
+    "v:退院",
+    "v:早退",
+    "v:退職"
+   ],
+   "confuse": [
+    "j:近"
+   ]
+  },
+  {
+   "id": "j:受",
+   "ch": "受",
+   "es": [
+    "recibir",
+    "aprobar (un examen)"
+   ],
+   "on": [
+    "ジュ"
+   ],
+   "kun": [
+    "う"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "爫",
+     "es": "una mano que baja desde arriba"
+    },
+    {
+     "p": "冖",
+     "es": "un toldo"
+    },
+    {
+     "p": "又",
+     "es": "otra mano"
+    }
+   ],
+   "mn": "Una mano que baja desde arriba (爫) pasa algo por debajo de un toldo (冖) a otra mano (又): recibir. Se lee ジュ en 受診 y う en 受ける, 受け持つ, 受かる.",
+   "words": [
+    "v:受け持つ",
+    "v:受診",
+    "v:受かる",
+    "v:受け入れる"
+   ]
+  },
+  {
+   "id": "j:診",
+   "ch": "診",
+   "es": [
+    "examinar (el médico)",
+    "consultar"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabras, decir"
+    },
+    {
+     "p": "㐱",
+     "es": "una figura con tres rayitas de detalle"
+    }
+   ],
+   "mn": "Las palabras (言) con las que el médico pregunta y examina de cerca a una persona (㐱, una figura con rayitas de detalle): ver a un paciente. Se lee シン en 受診.",
+   "words": [
+    "v:受診"
+   ]
+  },
+  {
+   "id": "j:込",
+   "ch": "込",
+   "es": [
+    "meter",
+    "adentro"
+   ],
+   "on": [],
+   "kun": [
+    "こ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, avanzar"
+    },
+    {
+     "p": "入",
+     "es": "entrar"
+    }
+   ],
+   "mn": "Se avanza por el camino (辶) para entrar (入): meterse adentro, cargar algo adentro. Se lee こ en 申込書, 払い込む y 込める.",
+   "words": [
+    "v:申込書",
+    "v:払い込む",
+    "v:込める"
+   ]
+  },
+  {
+   "id": "j:付",
+   "ch": "付",
+   "es": [
+    "pegar",
+    "adjuntar"
+   ],
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "つ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "寸",
+     "es": "una mano que mide un poquito"
+    }
+   ],
+   "mn": "Una persona (亻) que apoya la mano (寸) para pegar algo: adjuntar, quedar pegado. 日付 es la fecha pegada al papel. Se lee つ en 付き合う, づ en 日付 y 気付く, y フ en 付近.",
+   "words": [
+    "v:日付",
+    "v:付き合う",
+    "v:気付く",
+    "v:付近"
+   ],
+   "confuse": [
+    "j:村"
+   ]
+  },
+  {
+   "id": "j:呼",
+   "ch": "呼",
+   "es": [
+    "llamar (a alguien)"
+   ],
+   "on": [],
+   "kun": [
+    "よ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "口",
+     "es": "boca"
+    },
+    {
+     "p": "乎",
+     "es": "un grito que se alarga hacia arriba"
+    }
+   ],
+   "mn": "Una boca (口) que lanza un grito largo (乎): llamar a alguien en voz alta para que venga. Se lee よ en 呼び出す y 呼び出し.",
+   "words": [
+    "v:呼び出す",
+    "v:呼び出し"
+   ]
+  },
+  {
+   "id": "j:示",
+   "ch": "示",
+   "es": [
+    "mostrar",
+    "indicar"
+   ],
+   "on": [],
+   "kun": [
+    "しめ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "二",
+     "es": "dos rayas: la tabla de un altar"
+    },
+    {
+     "p": "小",
+     "es": "las patitas del altar"
+    }
+   ],
+   "mn": "Un altar, con la tabla arriba (二) y las patitas abajo (小), donde se pone algo para mostrárselo a todos: indicar, hacer ver. Se lee しめ en 示す.",
+   "words": [
+    "v:示す"
+   ]
+  },
+  {
+   "id": "j:求",
+   "ch": "求",
+   "es": [
+    "pedir",
+    "buscar"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "もと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "求",
+     "es": "arriba un puntito y una raya; abajo, agua (水)"
+    }
+   ],
+   "mn": "Abajo hay agua (水) y arriba un puntito y una raya, como una mano que se estira hacia el agua que hace falta: pedir, buscar lo que se necesita. Se lee もと en 求める y キュウ en 要求 y 求人.",
+   "words": [
+    "v:求める",
+    "v:要求",
+    "v:求人"
+   ],
+   "confuse": [
+    "j:水"
+   ]
+  },
+  {
+   "id": "j:号",
+   "ch": "号",
+   "es": [
+    "número (de orden)"
+   ],
+   "on": [
+    "ゴウ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "口",
+     "es": "una boca"
+    },
+    {
+     "p": "丂",
+     "es": "un bastón torcido"
+    }
+   ],
+   "mn": "Una boca (口) que grita desde arriba de un bastón torcido (丂): el que canta el número en voz alta. Se lee ゴウ en 〜号室.",
+   "words": [
+    "v:〜号室"
+   ],
+   "confuse": [
+    "j:考"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:denwa-keigo",
+   "title": "Keigo por teléfono: 〜と申しますが／〜はいらっしゃいますか／おりかえし",
+   "pattern": "[nombre] と もうしますが、[persona] は いらっしゃいますか",
+   "explain": "Por teléfono se arma un guion. Primero te presentás bajándote vos: 「みおともうしますが」. Después preguntás por la otra persona subiéndola: 「たんとうの方はいらっしゃいますか」. Si no está, quien atiende promete 「折り返しお電話いたします」 y quien llama pide 「折り返しお電話いただけますか」. Tip para Mio: hacia afuera, tu lado va siempre en humilde (おります, いたします) y el lado del otro en respetuoso (いらっしゃいます, 方). El error típico de quien aprende es decirle a un cliente que 店長 «いらっしゃいません»: hacia afuera, tu propio jefe también se baja.",
+   "contrast": "En u51 aprendiste las palabras sueltas (いらっしゃる, もうす, いたす, いただく); acá van ordenadas como guion de llamada. Con 〜でございます (u68) y las palabras colchón (u68) forma la voz completa de la recepción. En persona decís お待ちください; por teléfono, además, nadie ve tu cara, así que la cortesía va toda en la voz y en las palabras."
+  },
+  {
+   "id": "g:sonkei-reru",
+   "title": "〜れる／〜られる de respeto (行かれる, 来られる)",
+   "pattern": "[forma pasiva] usada para elevar al otro",
+   "explain": "Para subir a otra persona sin buscar un verbo especial, usás la misma forma que la pasiva, pero acá nadie sufre nada: el sujeto es la persona respetada y es ella la que hace la acción. 先生が来られる, お母様が退院される (la mamá de otro; する pasa a される). Es un poco menos formal que お〜になる (u51), pero sirve con casi cualquier verbo y en el trabajo se oye todo el día. Dos cuidados: nunca para vos ni para tu gente (tu mamá, tus compañeros, cuando hablás con alguien de afuera), y nunca encima de una forma que ya es respetuosa (×いらっしゃられる, ×おっしゃられる), porque queda doble.",
+   "contrast": "Con la pasiva (u55) y la potencial (u42) la forma es igual: 来られる puede ser «puede venir» (potencial), «se me vino encima» (pasiva de molestia) o «viene» (respeto). Lo que decide es el contexto: si el sujeto es alguien a quien hay que elevar y es quien actúa (先生は何時に来られますか), es respeto; si hay un に que indica quién actuó sobre el sujeto (先生に呼び出された), es pasiva real."
+  },
+  {
+   "id": "g:to-no-koto",
+   "title": "〜とのことです — dice(n) que… (al pasar un mensaje)",
+   "pattern": "[forma simple] との ことです",
+   "explain": "Es lo que usás para pasar un mensaje que te dieron a vos: ponés la forma simple de lo que te dijeron y cerrás con とのことです. 「先生は明日来られるとのことです」 es «me dijeron que el doctor viene mañana». Suena a oficina y a ventanilla: neutro, sin opinión tuya, y deja claro que no lo decís vos. Antes de との va la forma simple (来るとのことです, no 来ますとのことです). En el pasado se dice とのことでした.",
+   "contrast": "〜そうです (u54) también cuenta algo oído, pero sirve para cualquier rumor o noticia, hablando con cualquiera. とのことです es más formal y se usa cuando alguien concreto te encargó o te dijo algo y vos lo trasmitís: por eso se oye tanto en recados."
+  },
+  {
+   "id": "g:shidai",
+   "title": "〜しだい — apenas…, en cuanto… (trabajo)",
+   "pattern": "[raíz del verbo] しだい、[acción]",
+   "explain": "Con la raíz del verbo (わかり, もどり, でき) más しだい prometés una acción tan pronto como se cumpla otra cosa: わかりしだい、れんらくします es «apenas lo sepa, le aviso». Es la manera de oficina de decir «en cuanto»: suena responsable, sin una hora exacta. Se usa con acciones futuras de tu lado (o del lado de quien habla), y lo que sigue tiene que ser una acción, no un estado, ni algo ya pasado. El error típico es agregar ます (×わかりますしだい) o decirlo de un hecho que ya ocurrió.",
+   "contrast": "〜たら (u43) y 〜てから (u28) sirven para cualquier orden de hechos; しだい es más pegado al momento y promete una acción rápida, propia del trabajo. Ojo: 天気しだい («depende del clima») es otro uso, no el de esta noche."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u71-01",
+   "jp": "母は三月に手術をして、四月に退院しました。",
+   "es": "Mi mamá se operó en marzo y salió del hospital en abril.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "三",
+     "r": "さん",
+     "v": "v:三"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "手術",
+     "r": "しゅじゅつ",
+     "v": "v:手術"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四",
+     "r": "し",
+     "v": "v:四"
+    },
+    {
+     "t": "月",
+     "r": "がつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "退院",
+     "r": "たいいん",
+     "v": "v:退院"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "母は",
+     "三月に",
+     "手術をして",
+     "四月に",
+     "退院しました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-02",
+   "jp": "母のために昼間のしごとを退職して、火曜日と金曜日のリハビリに付き合っています。",
+   "es": "Dejé mi trabajo de día por mi mamá y la acompaño a la rehabilitación de los martes y viernes.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ために",
+     "p": true
+    },
+    {
+     "t": "昼間",
+     "r": "ひるま",
+     "v": "v:昼間"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "退職",
+     "r": "たいしょく",
+     "v": "v:退職"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "火曜日",
+     "r": "かようび",
+     "v": "v:火曜日"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "金曜日",
+     "r": "きんようび",
+     "v": "v:金曜日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "リハビリ",
+     "v": "v:リハビリ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "付き合って",
+     "r": "つきあって",
+     "v": "v:付き合う"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-03",
+   "jp": "あした午前中に母の代理で電話するので、れんしゅうに付き合ってもらえませんか。",
+   "es": "Mañana a la mañana voy a llamar en nombre de mi mamá, así que ¿me acompañás a practicar?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "午前中",
+     "r": "ごぜんちゅう",
+     "v": "v:午前中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "代理",
+     "r": "だいり",
+     "v": "v:代理"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "付き合って",
+     "r": "つきあって",
+     "v": "v:付き合う"
+    },
+    {
+     "t": "もらえません",
+     "v": "v:もらう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-04",
+   "jp": "みおともうしますが、たんとうの方はいらっしゃいますか。",
+   "es": "Mi nombre es Mio. ¿Se encuentra la persona a cargo?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "みお"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "もうします",
+     "v": "v:もうす",
+     "g": "g:denwa-keigo"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たんとう",
+     "v": "v:たんとう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "v": "v:方"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いらっしゃいます",
+     "v": "v:いらっしゃる",
+     "g": "g:denwa-keigo"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:denwa-keigo"
+   ],
+   "build": {
+    "chunks": [
+     "みおともうしますが",
+     "たんとうの方は",
+     "いらっしゃいますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-05",
+   "jp": "先生は何時に来られますか。",
+   "es": "¿A qué hora viene el doctor?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "時",
+     "r": "じ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来られます",
+     "r": "こられます",
+     "v": "v:来る",
+     "g": "g:sonkei-reru"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkei-reru"
+   ],
+   "build": {
+    "chunks": [
+     "先生は",
+     "何時に",
+     "来られますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-06",
+   "jp": "母の代理で、限度がくの証明書について、お電話いたしました。",
+   "es": "Llamo en nombre de mi mamá por el certificado del tope de gastos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "代理",
+     "r": "だいり",
+     "v": "v:代理"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "限度",
+     "r": "げんど",
+     "v": "v:限度"
+    },
+    {
+     "t": "がく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "証明書",
+     "r": "しょうめいしょ",
+     "v": "v:証明書"
+    },
+    {
+     "t": "について"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お電話",
+     "r": "おでんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "いたしました",
+     "v": "v:いたす",
+     "g": "g:denwa-keigo"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:denwa-keigo"
+   ]
+  },
+  {
+   "id": "s:u71-07",
+   "jp": "たんとうの方がもどられましたら、折り返しお電話いただけますか。",
+   "es": "Cuando vuelva la persona a cargo, ¿podría devolverme la llamada?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たんとう",
+     "v": "v:たんとう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "方",
+     "r": "かた",
+     "v": "v:方"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もどられましたら",
+     "v": "v:もどる",
+     "g": "g:sonkei-reru"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "折り返し",
+     "r": "おりかえし",
+     "v": "v:折り返し",
+     "g": "g:denwa-keigo"
+    },
+    {
+     "t": "お電話",
+     "r": "おでんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "いただけます",
+     "v": "v:いただく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:denwa-keigo",
+    "g:sonkei-reru"
+   ],
+   "build": {
+    "chunks": [
+     "たんとうの方が",
+     "もどられましたら",
+     "折り返し",
+     "お電話いただけますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-08",
+   "jp": "電話で聞いたことは、「しょるいはできしだい送るとのことです」とつたえればいいよ。",
+   "es": "Lo que te digan por teléfono, lo pasás así: «Dicen que mandan los papeles apenas estén listos».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "聞いた",
+     "r": "きいた",
+     "v": "v:聞く"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "でき",
+     "v": "v:できる"
+    },
+    {
+     "t": "しだい",
+     "g": "g:shidai"
+    },
+    {
+     "t": "送る",
+     "r": "おくる",
+     "v": "v:送る"
+    },
+    {
+     "t": "とのことです",
+     "g": "g:to-no-koto"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "つたえれば",
+     "v": "v:つたえる"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-no-koto",
+    "g:shidai"
+   ]
+  },
+  {
+   "id": "s:u71-09",
+   "jp": "あしたも、せんぱいが電話するんですか。",
+   "es": "¿Y mañana también vas a llamar vos?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-10",
+   "jp": "母の受診がありますので、早退させていただけませんか。",
+   "es": "Mi mamá tiene una consulta médica, así que ¿podría retirarme antes de hora?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "受診",
+     "r": "じゅしん",
+     "v": "v:受診"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "早退",
+     "r": "そうたい",
+     "v": "v:早退"
+    },
+    {
+     "t": "させて",
+     "v": "v:する"
+    },
+    {
+     "t": "いただけません",
+     "v": "v:いただく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-11",
+   "jp": "たんとうがもどりしだい、折り返しお電話いたします。",
+   "es": "Apenas vuelva la persona a cargo, le devolvemos la llamada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たんとう",
+     "v": "v:たんとう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もどり",
+     "v": "v:もどる"
+    },
+    {
+     "t": "しだい",
+     "g": "g:shidai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "折り返し",
+     "r": "おりかえし",
+     "v": "v:折り返し",
+     "g": "g:denwa-keigo"
+    },
+    {
+     "t": "お電話",
+     "r": "おでんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "いたします",
+     "v": "v:いたす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shidai",
+    "g:denwa-keigo"
+   ],
+   "build": {
+    "chunks": [
+     "たんとうが",
+     "もどりしだい",
+     "折り返し",
+     "お電話いたします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-12",
+   "jp": "びょういんでは、本人でなくても、代理の人が申込書を出せるとのことです。",
+   "es": "Dicen que en el hospital, aunque no sea la persona misma, un apoderado puede presentar la solicitud.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本人",
+     "r": "ほんにん",
+     "v": "v:本人"
+    },
+    {
+     "t": "でなくても"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "代理",
+     "r": "だいり",
+     "v": "v:代理"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "申込書",
+     "r": "もうしこみしょ",
+     "v": "v:申込書"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出せる",
+     "r": "だせる",
+     "v": "v:出す"
+    },
+    {
+     "t": "とのことです",
+     "g": "g:to-no-koto"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-no-koto"
+   ]
+  },
+  {
+   "id": "s:u71-13",
+   "jp": "先生は、あしたの午前中に来られるとのことです。",
+   "es": "Me dijeron que el doctor viene mañana a la mañana.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あした",
+     "v": "v:あした"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "午前中",
+     "r": "ごぜんちゅう",
+     "v": "v:午前中"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来られる",
+     "r": "こられる",
+     "v": "v:来る",
+     "g": "g:sonkei-reru"
+    },
+    {
+     "t": "とのことです",
+     "g": "g:to-no-koto"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkei-reru",
+    "g:to-no-koto"
+   ],
+   "build": {
+    "chunks": [
+     "先生は",
+     "あしたの",
+     "午前中に",
+     "来られるとのことです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-14",
+   "jp": "代理のときは、本人の保険証を示すように求められることがあるよ。",
+   "es": "Cuando hacés un trámite en representación de otro, a veces te piden que muestres la tarjeta del seguro de la persona misma.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "代理",
+     "r": "だいり",
+     "v": "v:代理"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本人",
+     "r": "ほんにん",
+     "v": "v:本人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "保険証",
+     "r": "ほけんしょう",
+     "v": "v:保険証"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "示す",
+     "r": "しめす",
+     "v": "v:示す"
+    },
+    {
+     "t": "ように"
+    },
+    {
+     "t": "求められる",
+     "r": "もとめられる",
+     "v": "v:求める"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-15",
+   "jp": "早口になっていると気付いたら、ゆっくり、はきはき、心を込めて話してね。",
+   "es": "Si te das cuenta de que estás hablando rápido, hablá despacio, con claridad y poniéndole corazón.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "早口",
+     "r": "はやくち",
+     "v": "v:早口"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "気付いたら",
+     "r": "きづいたら",
+     "v": "v:気付く"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はきはき",
+     "v": "v:はきはき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "心",
+     "r": "こころ",
+     "v": "v:心"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "込めて",
+     "r": "こめて",
+     "v": "v:込める"
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "v": "v:話す"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-16",
+   "jp": "むりな要求を受け入れるより、遠回しにことわるほうがいいよ。",
+   "es": "Antes que aceptar una exigencia imposible, es mejor rechazarla con rodeos.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "要求",
+     "r": "ようきゅう",
+     "v": "v:要求"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "受け入れる",
+     "r": "うけいれる",
+     "v": "v:受け入れる"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "遠回し",
+     "r": "とおまわし",
+     "v": "v:遠回し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ことわる",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-17",
+   "jp": "母を受け持ってくださった先生に、おれいをつたえていただけませんか。",
+   "es": "¿Podría transmitirle mi agradecimiento al doctor que estuvo a cargo de mi mamá?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "受け持って",
+     "r": "うけもって",
+     "v": "v:受け持つ"
+    },
+    {
+     "t": "くださった",
+     "v": "v:くださる"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おれい",
+     "v": "v:おれい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つたえて",
+     "v": "v:つたえる"
+    },
+    {
+     "t": "いただけません",
+     "v": "v:いただく"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-18",
+   "jp": "びょういんで呼び出しをまつ間、母はいつもたいくつそうです。",
+   "es": "Mientras espera que la llamen en el hospital, mi mamá siempre parece aburrida.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "呼び出し",
+     "r": "よびだし",
+     "v": "v:呼び出し"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "まつ",
+     "v": "v:まつ"
+    },
+    {
+     "t": "間",
+     "r": "あいだ",
+     "v": "v:間"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "たいくつ",
+     "v": "v:たいくつ"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u71-19",
+   "jp": "用紙は、母が日付を書きしだい、すぐに送ります。",
+   "es": "El formulario lo mando enseguida, apenas mi mamá le escriba la fecha.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "用紙",
+     "r": "ようし",
+     "v": "v:用紙"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "母",
+     "r": "はは",
+     "v": "v:母"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "日付",
+     "r": "ひづけ",
+     "v": "v:日付"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書き",
+     "r": "かき",
+     "v": "v:書く"
+    },
+    {
+     "t": "しだい",
+     "g": "g:shidai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "送ります",
+     "r": "おくります",
+     "v": "v:送る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shidai"
+   ],
+   "build": {
+    "chunks": [
+     "用紙は",
+     "母が",
+     "日付を",
+     "書きしだい",
+     "すぐに",
+     "送ります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u71-20",
+   "jp": "受診のよていがきまりしだい、びょういんかられんらくするとのことです。",
+   "es": "Dicen que el hospital avisa apenas se fije la consulta.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "受診",
+     "r": "じゅしん",
+     "v": "v:受診"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よてい",
+     "v": "v:よてい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きまり",
+     "v": "v:きまる"
+    },
+    {
+     "t": "しだい",
+     "g": "g:shidai"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "れんらく",
+     "v": "v:れんらく"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "とのことです",
+     "g": "g:to-no-koto"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-no-koto",
+    "g:shidai"
+   ]
+  },
+  {
+   "id": "s:u71-21",
+   "jp": "お母様は、何号室に入院されていましたか。",
+   "es": "¿En qué habitación estuvo internada su mamá?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お母様",
+     "r": "おかあさま",
+     "v": "v:お母さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "号室",
+     "r": "ごうしつ",
+     "v": "v:〜号室"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入院",
+     "r": "にゅういん",
+     "v": "v:入院"
+    },
+    {
+     "t": "されて",
+     "v": "v:する",
+     "g": "g:sonkei-reru"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sonkei-reru"
+   ]
+  },
+  {
+   "id": "s:u71-22",
+   "jp": "たんとうを、ないせんで呼び出しますので、少しおまちください。",
+   "es": "Voy a llamar por el interno a la persona a cargo; espere un momento, por favor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たんとう",
+     "v": "v:たんとう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ないせん",
+     "v": "v:ないせん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "呼び出します",
+     "r": "よびだします",
+     "v": "v:呼び出す"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "おまち",
+     "v": "v:まつ"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "El teléfono de mentira",
+  "lines": [
+   {
+    "narr": "Llueve; los paraguas gotean en el balde. Mio dio vuelta el celular sobre el mostrador y alisa un formulario con un casillero que dice «代理». Por fin te cuenta lo que ya intuías."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u71-01"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u71-03"
+   },
+   {
+    "narr": "Le escribís en el dorso del formulario tres frases de llamada. Mio lee la primera en voz alta, muy seria."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u71-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u71-05"
+   },
+   {
+    "narr": "Mio abre la boca y le sale «来ますか». Prueba otra vez y se traba en el mismo lugar. Le sacás el teléfono imaginario y hacés la llamada entera, con tu voz y con la de la recepción."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u71-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u71-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u71-11"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u71-08"
+   },
+   {
+    "narr": "Mio te mira hasta el final, con la mandíbula quieta. Después se apoya en el mostrador."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u71-09"
+   }
+  ],
+  "recap": "La última vez, Mio se quedó dormida en la trastienda y le contestó en ため口 al repartidor del camión de las cinco, que se ofendió. Vos pediste disculpas por ella y después, a solas, le enseñaste 確認させていただきます; ella anotó en el dorso de un turno del hospital: «リハビリ 火・金 10時».",
+  "hook": "Mio te mira hacer la llamada de mentira hasta el final y dice, seca: «¿Y mañana también vas a llamar vos?». ¿Le vas a devolver el teléfono?",
+  "questions": [
+   {
+    "q": "¿Para qué tiene que llamar Mio mañana a la mañana?",
+    "options": [
+     "Para pedir el certificado del tope de gastos de su mamá",
+     "Para pedir un turno para ella misma",
+     "Para avisar que no va a trabajar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuándo salió del hospital la mamá de Mio?",
+    "options": [
+     "En marzo",
+     "En abril",
+     "Todavía está internada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "En la frase que le enseñás a Mio para pasar un mensaje, ¿qué pasa con los papeles?",
+    "options": [
+     "Que los papeles ya llegaron",
+     "Que los mandan apenas estén listos",
+     "Que tiene que ir a buscarlos"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

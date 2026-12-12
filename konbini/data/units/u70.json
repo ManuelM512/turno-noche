@@ -1,0 +1,2274 @@
+{
+ "id": "u70",
+ "n": 70,
+ "level": "N3",
+ "title": "Me caí un poquito",
+ "theme": "Casi, y por suerte no: 〜そうになる, 〜について, 〜てからでないと, 〜ないで済む",
+ "character": "c:sato",
+ "intro": "Fines de mayo. Satō-san entra más despacio que de costumbre, con la muñeca derecha vendada y un sobre del hospital del barrio en la bolsa de las compras.",
+ "vocab": [
+  {
+   "id": "v:保険証",
+   "jp": "保険証",
+   "kana": "ほけんしょう",
+   "es": [
+    "tarjeta del seguro médico"
+   ],
+   "pos": "n",
+   "note": "La que se muestra en el mostrador del hospital; hoy puede ser la tarjeta My Number registrada."
+  },
+  {
+   "id": "v:健康保険",
+   "jp": "健康保険",
+   "kana": "けんこうほけん",
+   "es": [
+    "seguro de salud (público)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:保険料",
+   "jp": "保険料",
+   "kana": "ほけんりょう",
+   "es": [
+    "cuota del seguro"
+   ],
+   "pos": "n",
+   "note": "Lo que se paga por el seguro (mensual o anual)."
+  },
+  {
+   "id": "v:保つ",
+   "jp": "保つ",
+   "kana": "たもつ",
+   "es": [
+    "mantener (un estado)"
+   ],
+   "pos": "v5",
+   "note": "Mantener algo en cierto estado: 健康を保つ, 冷静さを保つ. Termina en つ, no en る."
+  },
+  {
+   "id": "v:証明",
+   "jp": "証明",
+   "kana": "しょうめい",
+   "es": [
+    "comprobar (con pruebas)",
+    "demostrar"
+   ],
+   "pos": "vs",
+   "note": "Comprobar que algo es cierto; también el «certificado» en 〜証明."
+  },
+  {
+   "id": "v:証明書",
+   "jp": "証明書",
+   "kana": "しょうめいしょ",
+   "es": [
+    "certificado (papel que acredita)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:痛み",
+   "jp": "痛み",
+   "kana": "いたみ",
+   "es": [
+    "dolor (sensación)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 痛む: 痛みがある, ひどい痛み."
+  },
+  {
+   "id": "v:頭痛",
+   "jp": "頭痛",
+   "kana": "ずつう",
+   "es": [
+    "dolor de cabeza"
+   ],
+   "pos": "n",
+   "note": "Lectura ずつう (no とうつう); también あたまがいたい en la charla."
+  },
+  {
+   "id": "v:痛む",
+   "jp": "痛む",
+   "kana": "いたむ",
+   "es": [
+    "doler (algo que persiste)"
+   ],
+   "pos": "v5",
+   "note": "Se usa para una parte del cuerpo: 足が痛む. En la charla, 痛い es lo habitual."
+  },
+  {
+   "id": "v:折る",
+   "jp": "折る",
+   "kana": "おる",
+   "es": [
+    "quebrar (algo rígido)",
+    "doblar"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; par intransitivo 折れる. 骨を折る = romperse un hueso; 紙を折る = doblar papel."
+  },
+  {
+   "id": "v:折れる",
+   "jp": "折れる",
+   "kana": "おれる",
+   "es": [
+    "quebrarse (un hueso, una rama)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; par de 折る."
+  },
+  {
+   "id": "v:折り返し",
+   "jp": "折り返し",
+   "kana": "おりかえし",
+   "es": [
+    "devolución inmediata (de una llamada)"
+   ],
+   "pos": "n",
+   "note": "折り返し電話します: «te devuelvo la llamada apenas pueda». Tipo de frase de teléfono de oficina."
+  },
+  {
+   "id": "v:治る",
+   "jp": "治る",
+   "kana": "なおる",
+   "es": [
+    "curarse (una herida o enfermedad)"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo; par 治す. Suena igual que 直る／なおる (arreglarse, u45): par explícito."
+  },
+  {
+   "id": "v:治す",
+   "jp": "治す",
+   "kana": "なおす",
+   "es": [
+    "curar (a alguien o una enfermedad)"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; par 治る. Suena igual que 直す／なおす (arreglar, u45)."
+  },
+  {
+   "id": "v:倒れる",
+   "jp": "倒れる",
+   "kana": "たおれる",
+   "es": [
+    "caerse (desplomarse)"
+   ],
+   "pos": "v1",
+   "note": "Intransitivo; par 倒す. También «desmayarse» o «caer enfermo»: 過労で倒れる."
+  },
+  {
+   "id": "v:倒す",
+   "jp": "倒す",
+   "kana": "たおす",
+   "es": [
+    "derribar"
+   ],
+   "pos": "v5",
+   "note": "Transitivo; par 倒れる. También «vencer a un rival»."
+  },
+  {
+   "id": "v:老人",
+   "jp": "老人",
+   "kana": "ろうじん",
+   "es": [
+    "anciano (término general)"
+   ],
+   "pos": "n",
+   "note": "Neutro o algo duro; para hablar con respeto se prefiere おとしより."
+  },
+  {
+   "id": "v:老後",
+   "jp": "老後",
+   "kana": "ろうご",
+   "es": [
+    "vejez (los años de después de trabajar)"
+   ],
+   "pos": "n",
+   "note": "老後の生活／老後の心配: el período de la vida tras la jubilación."
+  },
+  {
+   "id": "v:手首",
+   "jp": "手首",
+   "kana": "てくび",
+   "es": [
+    "muñeca"
+   ],
+   "pos": "n",
+   "note": "Parte del cuerpo; el reloj de pulsera va en el 手首."
+  },
+  {
+   "id": "v:足首",
+   "jp": "足首",
+   "kana": "あしくび",
+   "es": [
+    "tobillo"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:ねんざ",
+   "jp": "ねんざ",
+   "kana": "ねんざ",
+   "es": [
+    "esguince"
+   ],
+   "pos": "vs",
+   "note": "足首をねんざする: torcerse el tobillo con lesión de ligamentos (捻挫)."
+  },
+  {
+   "id": "v:しっぷ",
+   "jp": "しっぷ",
+   "kana": "しっぷ",
+   "es": [
+    "parche analgésico (cataplasma)"
+   ],
+   "pos": "n",
+   "note": "Parche medicinal que se pega en la zona dolorida (湿布); en farmacias japonesas se vende por todos lados."
+  },
+  {
+   "id": "v:ほうたい",
+   "jp": "ほうたい",
+   "kana": "ほうたい",
+   "es": [
+    "venda"
+   ],
+   "pos": "n",
+   "note": "包帯; 〜を巻く = vendar."
+  },
+  {
+   "id": "v:ひねる",
+   "jp": "ひねる",
+   "kana": "ひねる",
+   "es": [
+    "torcer (girar con fuerza)"
+   ],
+   "pos": "v5",
+   "note": "足首をひねる = «me torcí el tobillo»; también girar una llave o un grifo."
+  },
+  {
+   "id": "v:こっせつ",
+   "jp": "こっせつ",
+   "kana": "こっせつ",
+   "es": [
+    "fractura"
+   ],
+   "pos": "vs",
+   "note": "骨折; 骨折する = fracturarse; también 骨を折る."
+  },
+  {
+   "id": "v:マイナンバーカード",
+   "jp": "マイナンバーカード",
+   "kana": "マイナンバーカード",
+   "es": [
+    "tarjeta My Number"
+   ],
+   "pos": "n",
+   "note": "Tarjeta de número personal japonés; sirve también como tarjeta del seguro médico una vez registrada."
+  },
+  {
+   "id": "v:おとしより",
+   "jp": "おとしより",
+   "kana": "おとしより",
+   "es": [
+    "persona mayor (trato respetuoso)"
+   ],
+   "pos": "n",
+   "note": "お年寄り: forma cortés de decir «anciano»; la que usan los carteles del transporte."
+  },
+  {
+   "id": "v:つえ",
+   "jp": "つえ",
+   "kana": "つえ",
+   "es": [
+    "bastón"
+   ],
+   "pos": "n",
+   "note": "杖; que sirve para apoyarse al caminar."
+  },
+  {
+   "id": "v:つまずく",
+   "jp": "つまずく",
+   "kana": "つまずく",
+   "es": [
+    "tropezar"
+   ],
+   "pos": "v5",
+   "note": "足がひっかかってころびそうになる; también sentido figurado: «tropezar» con una dificultad."
+  },
+  {
+   "id": "v:大げさ",
+   "jp": "大げさ",
+   "kana": "おおげさ",
+   "es": [
+    "exagerado"
+   ],
+   "pos": "adj-na",
+   "note": "大袈裟; para actitudes o palabras que inflan las cosas: 大げさに言う."
+  },
+  {
+   "id": "v:ひやっと",
+   "jp": "ひやっと",
+   "kana": "ひやっと",
+   "es": [
+    "con un sobresalto (de susto frío)"
+   ],
+   "pos": "adv",
+   "note": "Con する: ひやっとする = «me corrió un frío» por un susto o peligro evitado."
+  },
+  {
+   "id": "v:とうろく",
+   "jp": "とうろく",
+   "kana": "とうろく",
+   "es": [
+    "registrar (dar de alta en una lista)"
+   ],
+   "pos": "vs",
+   "note": "登録; inscribir datos o a una persona en un sistema o lista."
+  },
+  {
+   "id": "v:よろよろ",
+   "jp": "よろよろ",
+   "kana": "よろよろ",
+   "es": [
+    "tambaleándose (sin fuerzas)"
+   ],
+   "pos": "adv",
+   "note": "Con と o する: caminar sin firmeza por debilidad o edad."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:保",
+   "ch": "保",
+   "es": [
+    "cuidar",
+    "mantener"
+   ],
+   "on": [
+    "ホ"
+   ],
+   "kun": [
+    "たも"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "呆",
+     "es": "una boca (口) sobre un árbol (木): un chiquito cargado en brazos"
+    }
+   ],
+   "mn": "Una persona (亻) con un chiquito en brazos (呆): lo cuida y lo mantiene a salvo. Se lee ホ en 保険 y たも en 保つ.",
+   "words": [
+    "v:保険証",
+    "v:保険料",
+    "v:健康保険",
+    "v:保つ"
+   ]
+  },
+  {
+   "id": "j:健",
+   "ch": "健",
+   "es": [
+    "sano",
+    "fuerte"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "建",
+     "es": "construir"
+    }
+   ],
+   "mn": "Una persona (亻) bien construida (建): un cuerpo firme y sano. Se lee ケン en 健康保険.",
+   "words": [
+    "v:健康保険"
+   ],
+   "confuse": [
+    "j:建"
+   ]
+  },
+  {
+   "id": "j:康",
+   "ch": "康",
+   "es": [
+    "salud",
+    "tranquilidad"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "康",
+     "es": "arriba un techo (广); debajo, algo que se abre en gotitas, como quien descansa a gusto"
+    }
+   ],
+   "mn": "Bajo un techo (广) se descansa sin apuro: tranquilidad y salud. Se lee コウ en 健康.",
+   "words": [
+    "v:健康保険"
+   ]
+  },
+  {
+   "id": "j:険",
+   "ch": "険",
+   "es": [
+    "peligroso",
+    "empinado"
+   ],
+   "on": [
+    "ケン"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "険",
+     "es": "a la izquierda una colina con muros; a la derecha, varias personas apiñadas"
+    }
+   ],
+   "mn": "Una colina con muros y mucha gente apretada arriba: un lugar empinado y peligroso. Se lee ケン en 保険: lo que te cubre cuando hay peligro.",
+   "words": [
+    "v:保険証",
+    "v:保険料",
+    "v:健康保険"
+   ]
+  },
+  {
+   "id": "j:証",
+   "ch": "証",
+   "es": [
+    "prueba",
+    "certificar"
+   ],
+   "on": [
+    "ショウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    },
+    {
+     "p": "正",
+     "es": "correcto"
+    }
+   ],
+   "mn": "Palabras (言) correctas (正): lo que se dice y se puede comprobar, la prueba. Se lee ショウ en 保険証, 証明 y 証明書.",
+   "words": [
+    "v:保険証",
+    "v:証明",
+    "v:証明書"
+   ],
+   "confuse": [
+    "j:正"
+   ]
+  },
+  {
+   "id": "j:痛",
+   "ch": "痛",
+   "es": [
+    "dolor",
+    "doler"
+   ],
+   "on": [
+    "ツウ"
+   ],
+   "kun": [
+    "いた"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "疒",
+     "es": "una persona acostada en la cama"
+    },
+    {
+     "p": "甬",
+     "es": "un pasaje angosto (マ sobre 用)"
+    }
+   ],
+   "mn": "Una persona enferma en la cama (疒) y una punzada que la atraviesa por un pasaje angosto (甬): el dolor. Se lee ツウ en 頭痛 (ずつう) y いた en 痛み y 痛む.",
+   "words": [
+    "v:痛み",
+    "v:頭痛",
+    "v:痛む"
+   ]
+  },
+  {
+   "id": "j:折",
+   "ch": "折",
+   "es": [
+    "quebrar",
+    "doblar"
+   ],
+   "on": [
+    "セツ"
+   ],
+   "kun": [
+    "お"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "斤",
+     "es": "hacha"
+    }
+   ],
+   "mn": "Una mano (扌) con un hacha (斤): parte algo en dos. Se lee お en 折る, 折れる y 折り返し; el セツ aparece en こっせつ.",
+   "words": [
+    "v:折る",
+    "v:折れる",
+    "v:折り返し"
+   ]
+  },
+  {
+   "id": "j:治",
+   "ch": "治",
+   "es": [
+    "curar",
+    "curarse"
+   ],
+   "on": [
+    "ジ",
+    "チ"
+   ],
+   "kun": [
+    "なお"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "台",
+     "es": "una plataforma"
+    }
+   ],
+   "mn": "Agua fresca (氵) sobre una plataforma firme (台): se calma lo que dolía y se cura. Se lee なお en 治る y 治す.",
+   "words": [
+    "v:治る",
+    "v:治す"
+   ]
+  },
+  {
+   "id": "j:倒",
+   "ch": "倒",
+   "es": [
+    "caerse",
+    "derribar"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "たお"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "到",
+     "es": "llegar"
+    }
+   ],
+   "mn": "Una persona (亻) que llega (到) hasta el suelo: se cae o lo derriba. Se lee たお en 倒れる y 倒す.",
+   "words": [
+    "v:倒れる",
+    "v:倒す"
+   ]
+  },
+  {
+   "id": "j:老",
+   "ch": "老",
+   "es": [
+    "vejez",
+    "anciano"
+   ],
+   "on": [
+    "ロウ"
+   ],
+   "kun": [
+    "お"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "老",
+     "es": "arriba un anciano de pelo largo y encorvado (耂); abajo, su bastón"
+    }
+   ],
+   "mn": "Un anciano encorvado (耂) apoyado en su bastón: la vejez. Se lee ロウ en 老人 y 老後.",
+   "words": [
+    "v:老人",
+    "v:老後"
+   ],
+   "confuse": [
+    "j:考",
+    "j:者"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:sou-ni-naru",
+   "title": "〜そうになる — casi…, estuve a punto de… (nuevo uso de 〜そう)",
+   "pattern": "[raíz del verbo] そうに なる",
+   "explain": "〜そうになる cuenta que algo estuvo a punto de pasar y no pasó: ころびそうになった es «casi me caigo». Se arma con la raíz del verbo (ころび, 倒れ, なき) más そうになる, y casi siempre lo que casi pasó era algo que no querías, o una emoción que te ganó un instante (なきそうになった). El error típico es decir ころんだ, que cuenta que sí te caíste, o confundirlo con el そう de «parece».",
+   "contrast": "〜そうだ (u42) es «parece que va a…» y mira algo desde afuera (雨がふりそうです); 〜そうになる cuenta lo que casi te pasó (ころびそうになった) o lo que casi te pasa cada tanto (ころびそうになる). Y el そうだ de «dicen que» (u54) va con la forma simple, no con la raíz."
+  },
+  {
+   "id": "g:ni-tsuite",
+   "title": "〜について — sobre, acerca de",
+   "pattern": "[sust] に ついて／に ついての [sust]",
+   "explain": "〜について marca de qué se habla: «sobre, acerca de». Lo que va antes es el tema de lo que se pregunta, se piensa, se explica o se escribe: 保険証について聞く, 老後について考える. Para ponerlo delante de un sustantivo se dice についての: 保険証についての説明. Es el «sobre» más neutro y de todos los días. El error típico es traducirlo palabra por palabra o usar を (保険証を聞く).",
+   "contrast": "〜と言う (u34) y 〜と思う (u37) citan lo que alguien dice o piensa; 〜について solo nombra el tema. Con el tiempo vas a conocer otros «sobre» más formales: este es el que usás en el mostrador."
+  },
+  {
+   "id": "g:te-kara-de-nai-to",
+   "title": "〜てからでないと — hasta que no…, no se puede",
+   "pattern": "[verbo て] からで ないと、[negativo]",
+   "explain": "〜てからでないと dice «hasta que no hagas A, no se puede B»: A es un paso previo obligatorio y lo que viene después siempre es negativo o difícil (つかえません, もてない, あんしんできません). Se usa mucho para trámites y reglas: とうろくしてからでないと、きかいではつかえません. El error típico es dejar la segunda parte en afirmativo; acá siempre va una forma negativa.",
+   "contrast": "〜てから (u28) solo ordena dos cosas: 食べてから、のみます. 〜てからでないと pone una condición obligatoria: sin el primer paso, el segundo no existe. Y 〜たら (u43) no dice que el paso sea indispensable."
+  },
+  {
+   "id": "g:naide-sumu",
+   "title": "〜ないで済む／〜ずに済む — zafar de tener que…",
+   "pattern": "[verbo ない]で すむ／[verbo ない sin ない]ずに すむ (する → せずに)",
+   "explain": "〜ないで済む es «zafar de tener que…»: algo que temías o que pesaba no hizo falta. Se arma con la forma ない + で + すむ: 入院しないですんだ es «me salvé de quedar internada». La versión más escrita usa ず, y する pasa a せず: 入院せずにすんだ. Trae alivio. El error típico es usarlo como una simple negación («no hice») o confundir este すむ con すむ de «vivir»; acá es 済む y se escribe en kana.",
+   "contrast": "〜ないで (u61) es «sin hacer» y solo describe cómo se hizo algo; 〜ないで済む dice que no hizo falta hacerlo y se agradece. Y 〜なくてもいい (u40) da permiso de no hacerlo; すむ habla del resultado: no hizo falta hacerlo, y se agradece."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u70-01",
+   "jp": "手首にほうたいをしていらっしゃいますが、どうなさいましたか。",
+   "es": "Tiene una venda en la muñeca, ¿qué le pasó?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "手首",
+     "r": "てくび",
+     "v": "v:手首"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ほうたい",
+     "v": "v:ほうたい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いらっしゃいます",
+     "v": "v:いらっしゃる"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "なさいました",
+     "v": "v:なさる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u70-02",
+   "jp": "歩道のかいだんにつまずいて、あたまから倒れそうになったのよ。",
+   "es": "Me tropecé con el escalón de la vereda y casi me caigo de cabeza.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "歩道",
+     "r": "ほどう",
+     "v": "v:歩道"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かいだん",
+     "v": "v:かいだん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "つまずいて",
+     "v": "v:つまずく"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたま",
+     "v": "v:あたま"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "倒れ",
+     "r": "たおれ",
+     "v": "v:倒れる"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-naru"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-naru"
+   ],
+   "build": {
+    "chunks": [
+     "歩道のかいだんに",
+     "つまずいて",
+     "あたまから",
+     "倒れそうになったのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u70-03",
+   "jp": "ひやっとしましたが、手首をひねっただけで、入院しないですんだのよ。",
+   "es": "Me llevé un susto, pero solo me torcí la muñeca y me salvé de quedar internada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ひやっと",
+     "v": "v:ひやっと"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "手首",
+     "r": "てくび",
+     "v": "v:手首"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "ひねった",
+     "v": "v:ひねる"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "入院",
+     "r": "にゅういん",
+     "v": "v:入院"
+    },
+    {
+     "t": "し",
+     "v": "v:する"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-sumu"
+    },
+    {
+     "t": "すんだ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-sumu"
+   ],
+   "build": {
+    "chunks": [
+     "ひやっとしましたが",
+     "手首を",
+     "ひねっただけで",
+     "入院しないですんだのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u70-04",
+   "jp": "うけつけで、保険証について、説明したんだ。",
+   "es": "En la mesa de entradas le expliqué lo de la tarjeta del seguro.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "うけつけ",
+     "v": "v:うけつけ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "保険証",
+     "r": "ほけんしょう",
+     "v": "v:保険証"
+    },
+    {
+     "t": "について",
+     "p": true,
+     "g": "g:ni-tsuite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuite"
+   ]
+  },
+  {
+   "id": "s:u70-05",
+   "jp": "マイナンバーカードは、とうろくしてからでないと、きかいではつかえません。",
+   "es": "La tarjeta My Number no se puede usar en la máquina hasta que no esté registrada.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "マイナンバーカード",
+     "v": "v:マイナンバーカード"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とうろく",
+     "v": "v:とうろく"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "からでないと",
+     "g": "g:te-kara-de-nai-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きかい",
+     "v": "v:きかい"
+    },
+    {
+     "t": "では",
+     "p": true
+    },
+    {
+     "t": "つかえません",
+     "v": "v:つかう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara-de-nai-to"
+   ],
+   "build": {
+    "chunks": [
+     "マイナンバーカードは",
+     "とうろくしてからでないと",
+     "きかいでは",
+     "つかえません"
+    ],
+    "alts": [
+     [
+      "マイナンバーカードは",
+      "きかいでは",
+      "とうろくしてからでないと",
+      "つかえません"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u70-06",
+   "jp": "保険料は毎月はらっているのに、保険証がつかえなかったのよ。",
+   "es": "Pago la cuota del seguro todos los meses y aun así no pude usar la tarjeta.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "保険料",
+     "r": "ほけんりょう",
+     "v": "v:保険料"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "毎月",
+     "r": "まいつき",
+     "v": "v:毎月"
+    },
+    {
+     "t": "はらって",
+     "v": "v:はらう"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "保険証",
+     "r": "ほけんしょう",
+     "v": "v:保険証"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つかえなかった",
+     "v": "v:つかう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "保険料は",
+     "毎月",
+     "はらっているのに",
+     "保険証が",
+     "つかえなかったのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u70-07",
+   "jp": "ゆきさんは、マイナンバーカードについての説明を、ゆっくりしてくれたのよ。",
+   "es": "Yuki me dio con calma la explicación sobre la tarjeta My Number.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "マイナンバーカード",
+     "v": "v:マイナンバーカード"
+    },
+    {
+     "t": "についての",
+     "p": true,
+     "g": "g:ni-tsuite"
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ゆっくり",
+     "v": "v:ゆっくり"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuite"
+   ]
+  },
+  {
+   "id": "s:u70-08",
+   "jp": "手首の痛みについて、先生は何と言いましたか。",
+   "es": "¿Qué le dijo el doctor sobre el dolor de la muñeca?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "手首",
+     "r": "てくび",
+     "v": "v:手首"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "痛み",
+     "r": "いたみ",
+     "v": "v:痛み"
+    },
+    {
+     "t": "について",
+     "p": true,
+     "g": "g:ni-tsuite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言いました",
+     "r": "いいました",
+     "v": "v:言う"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuite"
+   ],
+   "build": {
+    "chunks": [
+     "手首の痛みについて",
+     "先生は",
+     "何と",
+     "言いましたか"
+    ],
+    "alts": [
+     [
+      "先生は",
+      "手首の痛みについて",
+      "何と",
+      "言いましたか"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u70-09",
+   "jp": "老後について考えるより、今のけんこうを保つほうが大事なのよ。",
+   "es": "Más que pensar en la vejez, lo que importa es mantener la salud de ahora.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "老後",
+     "r": "ろうご",
+     "v": "v:老後"
+    },
+    {
+     "t": "について",
+     "p": true,
+     "g": "g:ni-tsuite"
+    },
+    {
+     "t": "考える",
+     "r": "かんがえる",
+     "v": "v:考える"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "けんこう",
+     "v": "v:けんこう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "保つ",
+     "r": "たもつ",
+     "v": "v:保つ"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大事",
+     "r": "だいじ",
+     "v": "v:大事"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-tsuite"
+   ],
+   "build": {
+    "chunks": [
+     "老後について",
+     "考えるより",
+     "今のけんこうを",
+     "保つほうが",
+     "大事なのよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u70-10",
+   "jp": "手首が治ってからでないと、おもいにもつはもてないと言われたの。",
+   "es": "Me dijeron que hasta que no se me cure la muñeca no puedo cargar cosas pesadas.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "手首",
+     "r": "てくび",
+     "v": "v:手首"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "治って",
+     "r": "なおって",
+     "v": "v:治る"
+    },
+    {
+     "t": "からでないと",
+     "g": "g:te-kara-de-nai-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもい",
+     "v": "v:おもい"
+    },
+    {
+     "t": "にもつ",
+     "v": "v:にもつ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もてない",
+     "v": "v:もつ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われた",
+     "r": "いわれた",
+     "v": "v:言う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara-de-nai-to"
+   ],
+   "build": {
+    "chunks": [
+     "手首が",
+     "治ってからでないと",
+     "おもいにもつは",
+     "もてないと",
+     "言われたの"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u70-11",
+   "jp": "このしょるいは、名前と住所を書いてからでないと、出せません。",
+   "es": "Estos papeles no se pueden presentar hasta que no se escriban el nombre y la dirección.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "しょるい",
+     "v": "v:しょるい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "v": "v:住所"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "からでないと",
+     "g": "g:te-kara-de-nai-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出せません",
+     "r": "だせません",
+     "v": "v:出す"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara-de-nai-to"
+   ]
+  },
+  {
+   "id": "s:u70-12",
+   "jp": "先生にもう一度見てもらってからでないと、安心できませんよ。",
+   "es": "Hasta que el doctor no la revise otra vez, no voy a poder quedarme en paz.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "一度",
+     "r": "いちど",
+     "v": "v:一度"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "もらって",
+     "v": "v:もらう"
+    },
+    {
+     "t": "からでないと",
+     "g": "g:te-kara-de-nai-to"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安心",
+     "r": "あんしん",
+     "v": "v:安心"
+    },
+    {
+     "t": "できません",
+     "v": "v:できる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-kara-de-nai-to"
+   ]
+  },
+  {
+   "id": "s:u70-13",
+   "jp": "ゆきさんがいたので、一人でなやまずにすみました。",
+   "es": "Como estaba Yuki, me ahorré tener que darle vueltas sola.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ゆきさん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一人",
+     "r": "ひとり",
+     "v": "v:一人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "なやま",
+     "v": "v:なやむ"
+    },
+    {
+     "t": "ずに",
+     "g": "g:naide-sumu"
+    },
+    {
+     "t": "すみました"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-sumu"
+   ]
+  },
+  {
+   "id": "s:u70-14",
+   "jp": "入院せずにすんで、よかったですね。",
+   "es": "Menos mal que no tuvo que quedar internada.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "入院",
+     "r": "にゅういん",
+     "v": "v:入院"
+    },
+    {
+     "t": "せ",
+     "v": "v:する"
+    },
+    {
+     "t": "ずに",
+     "g": "g:naide-sumu"
+    },
+    {
+     "t": "すんで"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よかった",
+     "v": "v:よかった"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-sumu"
+   ]
+  },
+  {
+   "id": "s:u70-15",
+   "jp": "つえをつかえば、ころばないですむこともありますよ。",
+   "es": "Con el bastón, a veces uno se ahorra una caída.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "つえ",
+     "v": "v:つえ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかえば",
+     "v": "v:つかう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ころば",
+     "v": "v:ころぶ"
+    },
+    {
+     "t": "ないで",
+     "g": "g:naide-sumu"
+    },
+    {
+     "t": "すむ"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:naide-sumu"
+   ]
+  },
+  {
+   "id": "s:u70-16",
+   "jp": "きのうのよるから頭痛がして、さっき、うけつけでねそうになったよ。",
+   "es": "Desde anoche tengo dolor de cabeza y hace un rato casi me duermo en la mesa de entradas.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "頭痛",
+     "r": "ずつう",
+     "v": "v:頭痛"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うけつけ",
+     "v": "v:うけつけ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "v": "v:ねる"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-naru"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-naru"
+   ]
+  },
+  {
+   "id": "s:u70-17",
+   "jp": "つえがないと、また、ころびそうになるかもしれませんよ。",
+   "es": "Sin el bastón, puede que otra vez esté a punto de caerse.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つえ",
+     "v": "v:つえ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ないと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ころび",
+     "v": "v:ころぶ"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-naru"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-naru"
+   ]
+  },
+  {
+   "id": "s:u70-18",
+   "jp": "よろよろして、入口のかんばんを倒しそうになったのよ。",
+   "es": "Me tambaleé y casi tiro el cartel de la entrada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "よろよろ",
+     "v": "v:よろよろ"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "入口",
+     "r": "いりぐち",
+     "v": "v:入口"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かんばん",
+     "v": "v:かんばん"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "倒し",
+     "r": "たおし",
+     "v": "v:倒す"
+    },
+    {
+     "t": "そうに",
+     "g": "g:sou-ni-naru"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sou-ni-naru"
+   ]
+  },
+  {
+   "id": "s:u70-19",
+   "jp": "この証明書は、健康保険に入っていることを証明するので、折らないでくださいね。",
+   "es": "Este certificado prueba que usted está inscripta en el seguro de salud, así que por favor no lo doble.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "証明書",
+     "r": "しょうめいしょ",
+     "v": "v:証明書"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "健康保険",
+     "r": "けんこうほけん",
+     "v": "v:健康保険"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "v": "v:入る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "証明",
+     "r": "しょうめい",
+     "v": "v:証明"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "折らないで",
+     "r": "おらないで",
+     "v": "v:折る"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u70-20",
+   "jp": "折れたかとおもいましたが、ねんざで、こっせつではありませんでした。",
+   "es": "Pensé que se me había quebrado, pero era un esguince y no una fractura.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "折れた",
+     "r": "おれた",
+     "v": "v:折れる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいました",
+     "v": "v:おもう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねんざ",
+     "v": "v:ねんざ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こっせつ",
+     "v": "v:こっせつ"
+    },
+    {
+     "t": "では",
+     "p": true
+    },
+    {
+     "t": "ありませんでした",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u70-21",
+   "jp": "手首が痛むので、はやく治したくて、しっぷとほうたいをもらいました。",
+   "es": "Me duele la muñeca y quiero que se cure pronto, así que me dieron parches y una venda.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "手首",
+     "r": "てくび",
+     "v": "v:手首"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "痛む",
+     "r": "いたむ",
+     "v": "v:痛む"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はやく",
+     "v": "v:はやい"
+    },
+    {
+     "t": "治し",
+     "r": "なおし",
+     "v": "v:治す"
+    },
+    {
+     "t": "たくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しっぷ",
+     "v": "v:しっぷ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "ほうたい",
+     "v": "v:ほうたい"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらいました",
+     "v": "v:もらう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u70-22",
+   "jp": "ちょっとつまずいただけなのに、おとしよりだからって、みんな大げさなのよ。",
+   "es": "Fue solo un tropezón y, solo porque soy mayor, todos hacen un escándalo.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "つまずいた",
+     "v": "v:つまずく"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おとしより",
+     "v": "v:おとしより"
+    },
+    {
+     "t": "だから",
+     "v": "v:だから"
+    },
+    {
+     "t": "って",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "大げさ",
+     "r": "おおげさ",
+     "v": "v:大げさ"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Me caí un poquito",
+  "lines": [
+   {
+    "narr": "Fines de mayo. Satō-san entra más despacio que de costumbre, con la muñeca derecha vendada, un sobre del hospital del barrio en la bolsa de las compras y un bastón colgado del brazo, el que le prestaron en el hospital."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u70-01"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u70-02"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u70-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u70-14"
+   },
+   {
+    "narr": "Detrás de ella entra Yuki: estaba de guardia en el hospital, la ayudó con los papeles y la acompañó hasta acá. A vos te habla como siempre; a Satō-san, como en el hospital."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u70-04"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u70-05"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u70-06"
+   },
+   {
+    "who": "c:sato",
+    "s": "s:u70-22"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u70-17"
+   },
+   {
+    "narr": "Satō-san mira el bastón que le prestaron en el hospital, dice que no lo necesita y lo deja apoyado en el paragüero de la entrada."
+   }
+  ],
+  "recap": "La última vez, Satō-san volvió de México después de tres meses ayudando con su bisnieto. Te contó que lo envuelto en el fondo de la valija era el molde de onigiri de cuando Haruto era chico, y que por fin le dijo a Sofía la frase que tachaba: «gracias por cuidar a mi nieto».",
+  "hook": "Satō-san se niega a usar el bastón que le prestaron en el hospital y lo deja apoyado en el paragüero de ヨルマート. ¿Cuánto va a tardar en reconocer que lo necesita?",
+  "questions": [
+   {
+    "q": "¿Qué le pasó a Satō-san en la muñeca?",
+    "options": [
+     "Se la quebró y quedó internada",
+     "Se la torció y no tuvo que quedar internada",
+     "Se la lastimó con una puerta del hospital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué dice Yuki sobre la tarjeta My Number?",
+    "options": [
+     "Que ya se puede usar en cualquier lado",
+     "Que hay que devolverla al hospital",
+     "Que no se puede usar en la máquina hasta registrarla"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué le advierte Yuki sobre el bastón?",
+    "options": [
+     "Que sin bastón puede volver a casi caerse",
+     "Que el bastón es de otra persona",
+     "Que el bastón se rompe fácil"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

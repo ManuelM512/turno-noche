@@ -1,0 +1,2544 @@
+{
+ "id": "u73",
+ "n": 73,
+ "level": "N3",
+ "title": "Treinta grados de reverencia",
+ "theme": "Seguir el modelo: 〜とおりに, 〜ように (como), 〜にしては, 〜さえ",
+ "character": "c:tao",
+ "intro": "Fines de junio, noche pegajosa. Es la noche semanal de Tao: llegó antes de hora, de traje, con un transportador de geometría en el bolsillo y la libreta abierta en una página con dibujos de personas inclinadas.",
+ "vocab": [
+  {
+   "id": "v:正式",
+   "jp": "正式",
+   "kana": "せいしき",
+   "es": [
+    "oficial (en forma reglamentaria)"
+   ],
+   "pos": "adj-na",
+   "note": "正式な手続き; contrapuesto a «informal» y «provisorio»."
+  },
+  {
+   "id": "v:式",
+   "jp": "式",
+   "kana": "しき",
+   "es": [
+    "ceremonia"
+   ],
+   "pos": "n",
+   "note": "結婚式, 卒業式. También «fórmula» en matemática."
+  },
+  {
+   "id": "v:方式",
+   "jp": "方式",
+   "kana": "ほうしき",
+   "es": [
+    "sistema (modo establecido)"
+   ],
+   "pos": "n",
+   "note": "Un método ya fijado: 新しい方式."
+  },
+  {
+   "id": "v:形",
+   "jp": "形",
+   "kana": "かたち",
+   "es": [
+    "forma (figura exterior)"
+   ],
+   "pos": "n",
+   "note": "Se lee かたち; en 形式 se lee けい."
+  },
+  {
+   "id": "v:人形",
+   "jp": "人形",
+   "kana": "にんぎょう",
+   "es": [
+    "muñeco"
+   ],
+   "pos": "n",
+   "note": "人 + 形: aquí 形 se lee ぎょう, distinto de かたち y けい."
+  },
+  {
+   "id": "v:形式",
+   "jp": "形式",
+   "kana": "けいしき",
+   "es": [
+    "formalidad (apariencia sin sustancia)"
+   ],
+   "pos": "n",
+   "note": "形式的 = «de pura forma»; 形 se lee けい."
+  },
+  {
+   "id": "v:教師",
+   "jp": "教師",
+   "kana": "きょうし",
+   "es": [
+    "docente (la profesión)"
+   ],
+   "pos": "n",
+   "note": "Más formal que 先生; 教師 se usa para la profesión."
+  },
+  {
+   "id": "v:医師",
+   "jp": "医師",
+   "kana": "いし",
+   "es": [
+    "médico (en términos oficiales)"
+   ],
+   "pos": "n",
+   "note": "Más formal que いしゃ (医者, u39); se usa en documentos y leyes, mientras que en la charla se dice いしゃ."
+  },
+  {
+   "id": "v:宿",
+   "jp": "宿",
+   "kana": "やど",
+   "es": [
+    "alojamiento (donde se pasa la noche)"
+   ],
+   "pos": "n",
+   "note": "Posada o lugar donde se hospeda uno: 宿をとる."
+  },
+  {
+   "id": "v:下宿",
+   "jp": "下宿",
+   "kana": "げしゅく",
+   "es": [
+    "pensión (cuarto alquilado)"
+   ],
+   "pos": "vs",
+   "note": "Alquilar una pieza, a menudo con comidas, típico de estudiantes."
+  },
+  {
+   "id": "v:優先",
+   "jp": "優先",
+   "kana": "ゆうせん",
+   "es": [
+    "prioridad (ir primero)"
+   ],
+   "pos": "vs",
+   "note": "優先席 = asiento reservado."
+  },
+  {
+   "id": "v:女優",
+   "jp": "女優",
+   "kana": "じょゆう",
+   "es": [
+    "actriz"
+   ],
+   "pos": "n",
+   "note": "Par masculino 俳優."
+  },
+  {
+   "id": "v:正面",
+   "jp": "正面",
+   "kana": "しょうめん",
+   "es": [
+    "frente (el lado que da de cara)"
+   ],
+   "pos": "n",
+   "note": "正 se lee しょう; 正面から = «de frente»."
+  },
+  {
+   "id": "v:場面",
+   "jp": "場面",
+   "kana": "ばめん",
+   "es": [
+    "situación (escena concreta)"
+   ],
+   "pos": "n",
+   "note": "Un momento o situación: 場面が変わる."
+  },
+  {
+   "id": "v:画面",
+   "jp": "画面",
+   "kana": "がめん",
+   "es": [
+    "pantalla (lo que se ve)"
+   ],
+   "pos": "n",
+   "note": "La imagen de una pantalla; el aparato es テレビ, モニター."
+  },
+  {
+   "id": "v:面倒",
+   "jp": "面倒",
+   "kana": "めんどう",
+   "es": [
+    "trabajoso (engorroso)"
+   ],
+   "pos": "adj-na",
+   "note": "面倒だ = «qué fiaca»; 面倒をみる = «cuidar de alguien»."
+  },
+  {
+   "id": "v:天才",
+   "jp": "天才",
+   "kana": "てんさい",
+   "es": [
+    "genio (talento innato)"
+   ],
+   "pos": "n"
+  },
+  {
+   "id": "v:才能",
+   "jp": "才能",
+   "kana": "さいのう",
+   "es": [
+    "talento"
+   ],
+   "pos": "n",
+   "note": "Capacidad natural para algo."
+  },
+  {
+   "id": "v:能力",
+   "jp": "能力",
+   "kana": "のうりょく",
+   "es": [
+    "capacidad (poder hacer)"
+   ],
+   "pos": "n",
+   "note": "Más objetiva y medible que 才能."
+  },
+  {
+   "id": "v:演じる",
+   "jp": "演じる",
+   "kana": "えんじる",
+   "es": [
+    "interpretar (un papel)"
+   ],
+   "pos": "v1",
+   "note": "También se dice 演ずる."
+  },
+  {
+   "id": "v:出演",
+   "jp": "出演",
+   "kana": "しゅつえん",
+   "es": [
+    "actuar (aparecer en un programa u obra)"
+   ],
+   "pos": "vs",
+   "note": "テレビに出演する."
+  },
+  {
+   "id": "v:舞台",
+   "jp": "舞台",
+   "kana": "ぶたい",
+   "es": [
+    "escenario"
+   ],
+   "pos": "n",
+   "note": "También el «escenario» de los hechos."
+  },
+  {
+   "id": "v:おもてなし",
+   "jp": "おもてなし",
+   "kana": "おもてなし",
+   "es": [
+    "hospitalidad (trato esmerado al huésped)"
+   ],
+   "pos": "n",
+   "note": "Atención japonesa sin esperar nada a cambio."
+  },
+  {
+   "id": "v:みだしなみ",
+   "jp": "みだしなみ",
+   "kana": "みだしなみ",
+   "es": [
+    "aspecto cuidado (presentación personal)"
+   ],
+   "pos": "n",
+   "note": "身だしなみ; limpieza y prolijidad de la ropa y el cuerpo."
+  },
+  {
+   "id": "v:かくど",
+   "jp": "かくど",
+   "kana": "かくど",
+   "es": [
+    "ángulo (grados)"
+   ],
+   "pos": "n",
+   "note": "角度; la inclinación de una reverencia o de una cámara."
+  },
+  {
+   "id": "v:ぎこちない",
+   "jp": "ぎこちない",
+   "kana": "ぎこちない",
+   "es": [
+    "torpe (forzado, sin soltura)"
+   ],
+   "pos": "adj-i",
+   "note": "Movimientos o palabras poco naturales por nervios."
+  },
+  {
+   "id": "v:ばれる",
+   "jp": "ばれる",
+   "kana": "ばれる",
+   "es": [
+    "quedar al descubierto (un secreto)"
+   ],
+   "pos": "v1",
+   "note": "Se descubre algo escondido: 嘘がばれる. Coloquial."
+  },
+  {
+   "id": "v:にせもの",
+   "jp": "にせもの",
+   "kana": "にせもの",
+   "es": [
+    "falsificación (cosa falsa)"
+   ],
+   "pos": "n",
+   "note": "偽物; lo contrario de 本物."
+  },
+  {
+   "id": "v:ゆうしゅう",
+   "jp": "ゆうしゅう",
+   "kana": "ゆうしゅう",
+   "es": [
+    "sobresaliente (de alto nivel)"
+   ],
+   "pos": "adj-na",
+   "note": "優秀; 優秀な学生."
+  },
+  {
+   "id": "v:どうどうと",
+   "jp": "どうどうと",
+   "kana": "どうどうと",
+   "es": [
+    "con aplomo (sin esconderse)"
+   ],
+   "pos": "adv",
+   "note": "堂々と; actuar con confianza."
+  },
+  {
+   "id": "v:プロ",
+   "jp": "プロ",
+   "kana": "プロ",
+   "es": [
+    "profesional"
+   ],
+   "pos": "n",
+   "note": "Abreviación de プロフェッショナル; contrario de アマ(チュア)."
+  },
+  {
+   "id": "v:みにつける",
+   "jp": "みにつける",
+   "kana": "みにつける",
+   "es": [
+    "incorporar (hacer propia una habilidad)"
+   ],
+   "pos": "v1",
+   "note": "身につける; adquirir un conocimiento o también «ponerse» una prenda."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:式",
+   "ch": "式",
+   "es": [
+    "ceremonia",
+    "modelo (forma fija)"
+   ],
+   "on": [
+    "シキ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "弋",
+     "es": "una estaca"
+    },
+    {
+     "p": "工",
+     "es": "herramienta, trabajo"
+    }
+   ],
+   "mn": "Una estaca (弋) clavada con una herramienta (工): se hace siempre igual, con una forma fija, como en una ceremonia. Se lee シキ (しき) en 式, 正式, 方式 y 形式.",
+   "words": [
+    "v:式",
+    "v:正式",
+    "v:方式",
+    "v:形式"
+   ]
+  },
+  {
+   "id": "j:形",
+   "ch": "形",
+   "es": [
+    "forma",
+    "figura"
+   ],
+   "on": [
+    "ケイ",
+    "ギョウ"
+   ],
+   "kun": [
+    "かたち"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "开",
+     "es": "dos tablitas parejas"
+    },
+    {
+     "p": "彡",
+     "es": "tres pinceladas"
+    }
+   ],
+   "mn": "Dos tablitas parejas (开) y al lado tres pinceladas (彡): el contorno trazado, la forma de algo. Se lee かたち solo, ケイ en 形式 y ギョウ en 人形: tres lecturas, una por palabra.",
+   "words": [
+    "v:形",
+    "v:人形",
+    "v:形式"
+   ]
+  },
+  {
+   "id": "j:師",
+   "ch": "師",
+   "es": [
+    "maestro",
+    "profesional (de un oficio)"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "師",
+     "es": "a la izquierda un montículo, como una loma; a la derecha un paño con una rayita arriba"
+    }
+   ],
+   "mn": "Un montículo de gente y, a su lado, un paño que la reúne: quien guía a todo un grupo es el maestro. Se lee シ en 教師 y 医師, personas de una profesión. No lo confundas con 市 (ciudad): 師 lleva además el montículo a la izquierda.",
+   "words": [
+    "v:教師",
+    "v:医師"
+   ],
+   "confuse": [
+    "j:市"
+   ]
+  },
+  {
+   "id": "j:宿",
+   "ch": "宿",
+   "es": [
+    "posada",
+    "pasar la noche"
+   ],
+   "on": [
+    "シュク"
+   ],
+   "kun": [
+    "やど"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "百",
+     "es": "cien"
+    }
+   ],
+   "mn": "Bajo un techo (宀), una persona (亻) y cien (百) más: cien personas pasando la noche bajo el mismo techo, o sea, una posada. Se lee やど en 宿 y シュク en 下宿 (げしゅく).",
+   "words": [
+    "v:宿",
+    "v:下宿"
+   ]
+  },
+  {
+   "id": "j:優",
+   "ch": "優",
+   "es": [
+    "amable",
+    "destacado",
+    "actor"
+   ],
+   "on": [
+    "ユウ"
+   ],
+   "kun": [
+    "やさ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "憂",
+     "es": "preocuparse: una cabeza con un corazón y unos pies que se arrastran"
+    }
+   ],
+   "mn": "Una persona (亻) que se preocupa (憂) por los demás: amable y, por eso, destacada. Se lee ユウ en 優先 y en 女優, la mujer que se destaca en escena. Los pies de abajo se parecen a los de 夏 y 冬.",
+   "words": [
+    "v:優先",
+    "v:女優"
+   ]
+  },
+  {
+   "id": "j:面",
+   "ch": "面",
+   "es": [
+    "cara",
+    "superficie"
+   ],
+   "on": [
+    "メン"
+   ],
+   "kun": [
+    "おもて"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "面",
+     "es": "un marco de cara con los rasgos adentro, como una máscara"
+    }
+   ],
+   "mn": "Una máscara: el marco de la cara con sus rasgos adentro. Lo que da la cara hacia vos es la superficie que se ve: el frente (正面), la escena (場面), la pantalla (画面). Se lee メン (めん) en todas, también en 面倒.",
+   "words": [
+    "v:正面",
+    "v:場面",
+    "v:画面",
+    "v:面倒"
+   ]
+  },
+  {
+   "id": "j:才",
+   "ch": "才",
+   "es": [
+    "talento"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "才",
+     "es": "una rayita vertical con un gancho, cruzada por otra horizontal: un brotecito"
+    }
+   ],
+   "mn": "Un brotecito que recién asoma de la tierra: el talento con el que se nace, antes de crecer. Se lee サイ en 天才 (el brote que ya es genio) y en 才能.",
+   "words": [
+    "v:天才",
+    "v:才能"
+   ]
+  },
+  {
+   "id": "j:演",
+   "ch": "演",
+   "es": [
+    "representar",
+    "actuar"
+   ],
+   "on": [
+    "エン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "寅",
+     "es": "el tigre del zodíaco"
+    }
+   ],
+   "mn": "Agua (氵) y un tigre (寅): el tigre que se lanza a escena como si saltara del agua; el actor que representa un papel. Se lee エン en 出演 y 演じる (えんじる).",
+   "words": [
+    "v:演じる",
+    "v:出演"
+   ]
+  },
+  {
+   "id": "j:舞",
+   "ch": "舞",
+   "es": [
+    "bailar",
+    "danza"
+   ],
+   "on": [
+    "ブ"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "無",
+     "es": "arriba, una forma parecida a 無 (nada, sin)"
+    },
+    {
+     "p": "舛",
+     "es": "abajo, dos pies que se mueven"
+    }
+   ],
+   "mn": "Abajo, dos pies (舛) que no paran; arriba, algo parecido a 無 (nada): nada de quedarse quieto. En 舞台 se lee ブ: el lugar donde se baila y se actúa, el escenario.",
+   "words": [
+    "v:舞台"
+   ]
+  },
+  {
+   "id": "j:能",
+   "ch": "能",
+   "es": [
+    "capacidad",
+    "poder (hacer algo)"
+   ],
+   "on": [
+    "ノウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "厶",
+     "es": "un rulito"
+    },
+    {
+     "p": "月",
+     "es": "un trozo de carne"
+    },
+    {
+     "p": "匕匕",
+     "es": "dos personas que se inclinan"
+    }
+   ],
+   "mn": "A la izquierda un rulito (厶) sobre un trozo de carne (月): un cuerpo con músculo; a la derecha, dos personas que se inclinan (匕匕) con esfuerzo: lo que alguien es capaz de hacer. Se lee ノウ en 才能 y 能力.",
+   "words": [
+    "v:才能",
+    "v:能力"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:toori-ni",
+   "title": "〜とおりに／〜どおり — tal como…",
+   "pattern": "[verbo dic.／た; sust の] とおりに／[sust] どおり(に)",
+   "explain": "〜とおりに es \"tal como\": hacés algo igualando un modelo, lo que viste, lo que te dijeron o lo que está escrito. Con verbo va directo, casi siempre en た o en forma de diccionario (言われたとおりに, 見たとおりに); con sustantivo va の (いつものとおりに) o se vuelve どおり, sin の y con ど (マニュアルどおり, よていどおり). Si se lo explicara a Mio: no es \"la calle\", es \"del mismo modo que\"; el error típico es traducirlo como \"según\" y olvidarse de que lo que sigue es una acción que copia el modelo.",
+   "contrast": "〜まま (u57) deja algo igual a como estaba, sin tocarlo (くつをはいたまま: con los zapatos puestos); 〜とおりに hace algo nuevo copiando un modelo (教わったとおりに: repitiendo lo que te enseñaron). Uno conserva, el otro imita."
+  },
+  {
+   "id": "g:you-ni-as",
+   "title": "〜ように — como (ya dije, como usted sabe; nuevo uso de ように)",
+   "pattern": "[verbo simple; sust の] ように、…",
+   "explain": "Este ように no es una meta ni una apariencia: abre una frase para recordar algo que ya se dijo o que el otro ya sabe, y después seguís con tu idea. Equivale a \"como dije\", \"como bien sabés\": 前にも言ったように、…／知っているように、…. Va con el verbo en forma simple (o の + sustantivo) y se corta con una coma. El error típico es leerlo como el ように de \"para que\" y esperar un propósito: acá lo que sigue es la información nueva, no el objetivo.",
+   "contrast": "El ように de meta (u50: 聞こえるように話す, \"hablo para que se oiga\") pide un verbo en diccionario o ない y una intención; el ようだ de apariencia (u58) dice \"parece\". Truco: si podés reemplazarlo por \"como ya X\", es este. 〜と言う (u34) cita las palabras exactas; este ように solo remite a lo dicho."
+  },
+  {
+   "id": "g:ni-shite-wa",
+   "title": "〜にしては — para ser… (contra lo esperado)",
+   "pattern": "[sust／forma simple] に しては",
+   "explain": "〜にしては es \"para ser…\": lo que sigue no coincide con lo que se esperaría de esa categoría (安いにしては、おもてなしがよかった: para lo barata que era, la atención fue buena). Va con sustantivos o con la forma simple. Ojo con el matiz: quien dice 外国人にしては、上手だね compara con lo que esperaba de un extranjero, y aunque quiera elogiar, muchas veces hiere. Se lo diría a Mio así: elogiá a la persona, no a su categoría (上手ですね a secas).",
+   "contrast": "〜のに (u59) lamenta o se sorprende por un hecho concreto (れんしゅうしたのに、ぎこちない: practiqué y, sin embargo, sale torpe); 〜にしては mide el resultado contra lo normal de una categoría o situación. Con 〜ても (u60) se concede algo hipotético; にしては juzga algo que ya es un hecho."
+  },
+  {
+   "id": "g:sae",
+   "title": "〜さえ／〜さえ〜ば — hasta, incluso; con solo que…",
+   "pattern": "[sust] さえ／[sust] さえ [verbo ば]",
+   "explain": "さえ tiene dos usos. Con un sustantivo marca el extremo: 名前さえ言えなかった es \"ni siquiera pude decir mi nombre\" (si falla lo más fácil, imaginate lo demás). Con 〜さえ〜ば (さえあれば, 話せれば) dice \"con solo que…\": una única condición alcanzaría para que todo lo demás vaya bien. Suele ocupar el lugar de が o を (名前さえ, no 名前をさえ). El error típico es traducirlo como \"también\" o \"solo\".",
+   "contrast": "だけ (u35) limita: \"solo esto, nada más\". さえ sube a un extremo (\"hasta esto\") o elige una sola condición (\"con solo esto\"). も (u13) suma (\"esto también\") sin extremo ni condición: けいごさえ上手なら≠けいごも上手なら."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u73-01",
+   "jp": "先生に言われたとおりに、おじぎの形をれんしゅうしています。",
+   "es": "Practico la forma de la reverencia tal como me dijo la profesora.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言われた",
+     "r": "いわれた",
+     "v": "v:言う"
+    },
+    {
+     "t": "とおりに",
+     "g": "g:toori-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "形",
+     "r": "かたち",
+     "v": "v:形"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "れんしゅうして",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toori-ni"
+   ],
+   "build": {
+    "chunks": [
+     "先生に",
+     "言われたとおりに",
+     "おじぎの形を",
+     "れんしゅうしています"
+    ],
+    "alts": [
+     [
+      "おじぎの形を",
+      "先生に",
+      "言われたとおりに",
+      "れんしゅうしています"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u73-02",
+   "jp": "おきゃくさまのつもりで見ますから、いつものとおりにしてください。",
+   "es": "Voy a mirar como si fuera un cliente, así que hacelo como siempre.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "見ます",
+     "r": "みます",
+     "v": "v:見る"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とおりに",
+     "g": "g:toori-ni"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toori-ni"
+   ]
+  },
+  {
+   "id": "s:u73-03",
+   "jp": "教わったとおりにしているのに、わたしのおじぎは人形みたいにぎこちないです。",
+   "es": "Aunque lo hago tal como me enseñaron, mi reverencia me sale torpe, como la de un muñeco.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "教わった",
+     "r": "おそわった",
+     "v": "v:教わる"
+    },
+    {
+     "t": "とおりに",
+     "g": "g:toori-ni"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "人形",
+     "r": "にんぎょう",
+     "v": "v:人形"
+    },
+    {
+     "t": "みたい"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "ぎこちない",
+     "v": "v:ぎこちない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toori-ni"
+   ]
+  },
+  {
+   "id": "s:u73-04",
+   "jp": "かくどまでマニュアルどおりで、面倒そうだけど、すごいね。",
+   "es": "Hasta el ángulo, calcado del manual: parece un trabajazo, pero qué bárbaro.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "かくど",
+     "v": "v:かくど"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "マニュアル",
+     "v": "v:マニュアル"
+    },
+    {
+     "t": "どおり",
+     "g": "g:toori-ni"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "面倒",
+     "r": "めんどう",
+     "v": "v:面倒"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "すごい",
+     "v": "v:すごい"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:toori-ni"
+   ]
+  },
+  {
+   "id": "s:u73-05",
+   "jp": "先生がおっしゃったように、おじぎのかくどは、場面によってちがいます。",
+   "es": "Como dijo la profesora, el ángulo de la reverencia cambia según la situación.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おっしゃった",
+     "v": "v:おっしゃる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-as"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かくど",
+     "v": "v:かくど"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "場面",
+     "r": "ばめん",
+     "v": "v:場面"
+    },
+    {
+     "t": "によって",
+     "p": true
+    },
+    {
+     "t": "ちがいます",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-as"
+   ],
+   "build": {
+    "chunks": [
+     "先生が",
+     "おっしゃったように",
+     "おじぎのかくどは",
+     "場面によって",
+     "ちがいます"
+    ],
+    "alts": [
+     [
+      "おじぎのかくどは",
+      "先生が",
+      "おっしゃったように",
+      "場面によって",
+      "ちがいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u73-06",
+   "jp": "前にも言ったように、わたしは天才ではないので、毎日れんしゅうするしかありません。",
+   "es": "Como ya dije antes, no soy un genio, así que no me queda otra que practicar todos los días.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-as"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "天才",
+     "r": "てんさい",
+     "v": "v:天才"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "しか",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-as"
+   ]
+  },
+  {
+   "id": "s:u73-07",
+   "jp": "タオさんも知っているように、医師も教師も、プロとしてみだしなみに気をつけます。",
+   "es": "Como vos también sabés, tanto los médicos como los docentes cuidan su aspecto, como profesionales.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "知って",
+     "r": "しって",
+     "v": "v:しる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-as"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "医師",
+     "r": "いし",
+     "v": "v:医師"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "教師",
+     "r": "きょうし",
+     "v": "v:教師"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "プロ",
+     "v": "v:プロ"
+    },
+    {
+     "t": "として",
+     "p": true
+    },
+    {
+     "t": "みだしなみ",
+     "v": "v:みだしなみ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "気をつけます",
+     "r": "きをつけます",
+     "v": "v:気をつける"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-as"
+   ]
+  },
+  {
+   "id": "s:u73-08",
+   "jp": "先週も言ったように、タオさんのおじぎは、形式だけではありませんよ。",
+   "es": "Como te dije también la semana pasada, tu reverencia no es solo formalidad.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "v": "v:先週"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "ように",
+     "g": "g:you-ni-as"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "形式",
+     "r": "けいしき",
+     "v": "v:形式"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:you-ni-as"
+   ]
+  },
+  {
+   "id": "s:u73-09",
+   "jp": "先生は、むかし舞台に出演していた女優だと、入学式で聞きました。",
+   "es": "En la ceremonia de ingreso escuché que la profesora, hace mucho, era una actriz que actuaba en el escenario.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むかし",
+     "v": "v:むかし"
+    },
+    {
+     "t": "舞台",
+     "r": "ぶたい",
+     "v": "v:舞台"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "出演して",
+     "r": "しゅつえんして",
+     "v": "v:出演"
+    },
+    {
+     "t": "いた",
+     "v": "v:いる"
+    },
+    {
+     "t": "女優",
+     "r": "じょゆう",
+     "v": "v:女優"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "入学",
+     "r": "にゅうがく",
+     "v": "v:入学"
+    },
+    {
+     "t": "式",
+     "r": "しき",
+     "v": "v:式"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "聞きました",
+     "r": "ききました",
+     "v": "v:聞く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u73-10",
+   "jp": "ホテルは舞台だから、おもてなしは演じるのだと、先生は言います。",
+   "es": "La profesora dice que el hotel es un escenario, y que la hospitalidad se actúa.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "舞台",
+     "r": "ぶたい",
+     "v": "v:舞台"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもてなし",
+     "v": "v:おもてなし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "演じる",
+     "r": "えんじる",
+     "v": "v:演じる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "言います",
+     "r": "いいます",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u73-11",
+   "jp": "毎晩、下宿のへやで、スマホの画面を見ながらおじぎをれんしゅうします。",
+   "es": "Todas las noches, en mi cuarto de la pensión, practico la reverencia mirando la pantalla del celular.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "毎晩",
+     "r": "まいばん",
+     "v": "v:毎晩"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "下宿",
+     "r": "げしゅく",
+     "v": "v:下宿"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "へや",
+     "v": "v:へや"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "画面",
+     "r": "がめん",
+     "v": "v:画面"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見",
+     "r": "み",
+     "v": "v:見る"
+    },
+    {
+     "t": "ながら"
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u73-12",
+   "jp": "クラスの人に、「外国人にしては、けいごが上手だね」と言われました。",
+   "es": "En mi clase me dijeron: «Para ser extranjera, manejás muy bien el keigo».",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "クラス",
+     "v": "v:クラス"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "外国人",
+     "r": "がいこくじん",
+     "v": "v:外国人"
+    },
+    {
+     "t": "にしては",
+     "g": "g:ni-shite-wa"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいご",
+     "v": "v:けいご"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われました",
+     "r": "いわれました",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-wa"
+   ],
+   "build": {
+    "chunks": [
+     "クラスの人に",
+     "外国人にしては",
+     "けいごが上手だねと",
+     "言われました"
+    ],
+    "alts": [
+     [
+      "外国人にしては",
+      "けいごが上手だねと",
+      "クラスの人に",
+      "言われました"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u73-13",
+   "jp": "ほめるつもりでも、「外国人にしては」と言われると、いやなきもちになることがあります。",
+   "es": "Aunque quieran elogiar, a veces te hace sentir mal que te digan «para ser extranjera».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ほめる",
+     "v": "v:ほめる"
+    },
+    {
+     "t": "つもり"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "外国人",
+     "r": "がいこくじん",
+     "v": "v:外国人"
+    },
+    {
+     "t": "にしては",
+     "g": "g:ni-shite-wa"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われる",
+     "r": "いわれる",
+     "v": "v:言う"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いや",
+     "v": "v:いや"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-wa"
+   ]
+  },
+  {
+   "id": "s:u73-14",
+   "jp": "日本に来て、さいしょに行った宿は、安いにしては、おもてなしがとてもよかったです。",
+   "es": "La primera posada a la que fui al llegar a Japón, para lo barata que era, tenía muy buena atención.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "来て",
+     "r": "きて",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "宿",
+     "r": "やど",
+     "v": "v:宿"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安い",
+     "r": "やすい",
+     "v": "v:安い"
+    },
+    {
+     "t": "にしては",
+     "g": "g:ni-shite-wa"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おもてなし",
+     "v": "v:おもてなし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "とても",
+     "v": "v:とても"
+    },
+    {
+     "t": "よかった",
+     "v": "v:いい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-wa"
+   ]
+  },
+  {
+   "id": "s:u73-15",
+   "jp": "ゆうしゅうだと言われているにしては、わたしはまちがいが多いです。",
+   "es": "Para alguien de quien dicen que es sobresaliente, cometo muchos errores.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ゆうしゅう",
+     "v": "v:ゆうしゅう"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言われて",
+     "r": "いわれて",
+     "v": "v:言う"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "にしては",
+     "g": "g:ni-shite-wa"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "まちがい",
+     "v": "v:まちがい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-shite-wa"
+   ]
+  },
+  {
+   "id": "s:u73-16",
+   "jp": "さいしょのれんしゅうでは、きんちょうして、自分の名前さえ言えませんでした。",
+   "es": "En el primer ensayo, de los nervios, ni siquiera pude decir mi propio nombre.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きんちょうして",
+     "v": "v:きんちょう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "v": "v:名前"
+    },
+    {
+     "t": "さえ",
+     "g": "g:sae"
+    },
+    {
+     "t": "言えませんでした",
+     "r": "いえませんでした",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sae"
+   ],
+   "build": {
+    "chunks": [
+     "さいしょのれんしゅうでは",
+     "きんちょうして",
+     "自分の名前さえ",
+     "言えませんでした"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u73-17",
+   "jp": "けいごさえ上手に話せれば、自信をもって、どうどうとはたらけるのに。",
+   "es": "Si tan solo hablara bien el keigo, podría trabajar con seguridad y con aplomo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "けいご",
+     "v": "v:けいご"
+    },
+    {
+     "t": "さえ",
+     "g": "g:sae"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "v": "v:上手"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "話せれば",
+     "r": "はなせれば",
+     "v": "v:話す"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自信",
+     "r": "じしん",
+     "v": "v:自信"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もって",
+     "v": "v:もつ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どうどうと",
+     "v": "v:どうどうと"
+    },
+    {
+     "t": "はたらける",
+     "v": "v:はたらく"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sae"
+   ],
+   "build": {
+    "chunks": [
+     "けいごさえ",
+     "上手に話せれば",
+     "自信をもって",
+     "どうどうと",
+     "はたらけるのに"
+    ],
+    "alts": [
+     [
+      "けいごさえ",
+      "上手に話せれば",
+      "どうどうと",
+      "自信をもって",
+      "はたらけるのに"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u73-18",
+   "jp": "おきゃくさまを優先するきもちさえあれば、能力は少しずつでいいんですよ。",
+   "es": "Con que tengas la actitud de poner primero al cliente, la capacidad puede venir de a poco.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "優先",
+     "r": "ゆうせん",
+     "v": "v:優先"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "さえ",
+     "g": "g:sae"
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "能力",
+     "r": "のうりょく",
+     "v": "v:能力"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "少しずつ",
+     "r": "すこしずつ",
+     "v": "v:少しずつ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "ん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sae"
+   ],
+   "build": {
+    "chunks": [
+     "おきゃくさまを",
+     "優先するきもちさえ",
+     "あれば",
+     "能力は",
+     "少しずつでいいんですよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u73-19",
+   "jp": "才能さえあれば、何回もれんしゅうしなくてもいいのに。",
+   "es": "Si tan solo tuviera talento, no tendría que practicar una y otra vez.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "才能",
+     "r": "さいのう",
+     "v": "v:才能"
+    },
+    {
+     "t": "さえ",
+     "g": "g:sae"
+    },
+    {
+     "t": "あれば",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "v": "v:何"
+    },
+    {
+     "t": "回",
+     "r": "かい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "れんしゅう",
+     "v": "v:れんしゅう"
+    },
+    {
+     "t": "しなくても",
+     "v": "v:する"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sae"
+   ]
+  },
+  {
+   "id": "s:u73-20",
+   "jp": "おもてなしをみにつけるまでは、にせものだと、ばれるかもしれません。",
+   "es": "Hasta que no incorpore la hospitalidad, puede que se descubra que soy una falsa.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "おもてなし",
+     "v": "v:おもてなし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "みにつける",
+     "v": "v:みにつける"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "にせもの",
+     "v": "v:にせもの"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ばれる",
+     "v": "v:ばれる"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "おもてなしを",
+     "みにつけるまでは",
+     "にせものだと",
+     "ばれるかもしれません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u73-21",
+   "jp": "ホテルによって方式はちがいますが、正式なおじぎは、おきゃくさまの正面でします。",
+   "es": "El sistema cambia según el hotel, pero la reverencia oficial se hace de frente al cliente.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "によって",
+     "p": true
+    },
+    {
+     "t": "方式",
+     "r": "ほうしき",
+     "v": "v:方式"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ちがいます",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "正式",
+     "r": "せいしき",
+     "v": "v:正式"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "おじぎ",
+     "v": "v:おじぎ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "正面",
+     "r": "しょうめん",
+     "v": "v:正面"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ホテルによって",
+     "方式はちがいますが",
+     "正式なおじぎは",
+     "おきゃくさまの正面で",
+     "します"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u73-22",
+   "jp": "来月、ホテルの人の前で、はじめてのしけんがあります。",
+   "es": "El mes que viene tengo, por primera vez, un examen frente a gente de un hotel.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "来月",
+     "r": "らいげつ",
+     "v": "v:来月"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "はじめて",
+     "v": "v:はじめて"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しけん",
+     "v": "v:しけん"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "来月",
+     "ホテルの人の前で",
+     "はじめてのしけんが",
+     "あります"
+    ],
+    "alts": [
+     [
+      "ホテルの人の前で",
+      "来月",
+      "はじめてのしけんが",
+      "あります"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Treinta grados de reverencia",
+  "lines": [
+   {
+    "narr": "Tao llegó antes de hora, de traje, con un transportador en el bolsillo. En la libreta, una página llena de dibujos de personas inclinadas, cada una con su ángulo anotado."
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u73-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u73-02"
+   },
+   {
+    "narr": "Tao se inclina despacio, con la espalda recta, y apoya el transportador al costado: treinta grados justos. Desde la góndola, Mio la mira sin una pizca de burla."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u73-04"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u73-12"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u73-13"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u73-17"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u73-20"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u73-08"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u73-22"
+   },
+   {
+    "narr": "Tao guarda el transportador. En la última hoja de la libreta anota una fecha de julio y la rodea con un círculo."
+   }
+  ],
+  "recap": "La última vez que Tao fue la protagonista de la noche era la víspera de la entrevista: había hecho la reverencia cien veces y se fue a dormir con la libreta llena y una página en blanco al final. Desde abril estudia en la escuela de hotelería y se quedó con una noche por semana en el local.",
+  "hook": "Tao tiene en julio su primera evaluación práctica, frente a un hotelero de verdad. ¿Va a poder dejar de actuar y simplemente atender?",
+  "questions": [
+   {
+    "q": "¿Qué le dijeron a Tao en su clase?",
+    "options": [
+     "Que, para ser extranjera, maneja muy bien el keigo",
+     "Que su reverencia tiene el ángulo equivocado",
+     "Que no puede trabajar de noche"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Según el jugador, ¿qué puede pasar con ese tipo de elogio?",
+    "options": [
+     "A veces cae mal, aunque se diga con buena intención",
+     "Siempre alegra a quien lo recibe",
+     "Nunca hay que elogiar a nadie"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué teme Tao mientras no incorpore la hospitalidad?",
+    "options": [
+     "Que se descubra que es una falsa",
+     "Que el hotel cierre",
+     "Que su familia no la apoye"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

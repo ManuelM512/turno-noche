@@ -311,6 +311,7 @@ Las noches siguen sin ser consecutivas. Un año: del abril siguiente al hanami d
 ## Personaje nuevo
 
 ### Mio (c:mio) — みおさん
+- **Cómo te llama**: せんぱい (enseñada en u11), nunca あなた; a los clientes, 〜さん／お客様. Con vos y con los clientes habla en です／ます, rápido y seco; la ため口 se le escapa solo donde la noche trata de eso y alguien la corrige. No usa 〜っす ni マジ (no están enseñadas).
 Veintidós años. Estudió informática en una escuela técnica y trabajó un año de programadora de día en una empresa chica; renunció en el invierno anterior a la temporada, cuando operaron de la columna a su mamá (hernia; operación en marzo, alta en abril, rehabilitación los martes y viernes). Viven las dos solas, cerca del local; el papá no está (母子家庭). La mamá es **peluquera** y no puede trabajar hasta abril del año siguiente. Mio hace la noche porque de día acompaña a su mamá y hace los trámites del hospital y del distrito.
 - Esconde el cansancio crónico y la culpa de no dar abasto; le cuesta poner límites y decir que no puede.
 - Habla rápido, seco, con humor; se le escapa la ため口 con mayores y proveedores y el 〜っす de las bajas (そうっす, マジっすか). Con el jugador debería usar です／ます; el jugador le habla en casual amable y corrige su keigo sin humillarla. En español, vos y Mio se tratan de vos.
@@ -321,7 +322,7 @@ Veintidós años. Estudió informática en una escuela técnica y trabajó un a�
 ## Nombres y lugares nuevos
 
 - **El terraplén del río** (土手): frente a ヨルマート, del otro lado de la calle. Mori siembra colza ahí en septiembre (u80) y florece en u99.
-- **Sōta** (そうたくん, en kana): compañero de banco de Ken en la primaria, el que se llevó un gatito de Mochi (u64); deja de ir a la escuela en junio. No está en el reparto: no habla en escena, aparece por narración o en boca de Ken.
+- **Sōta** (そうた君: el nombre en kana y, desde u67, el sufijo con el kanji 君, igual que ケン君): compañero de banco de Ken en la primaria, el que se llevó un gatito de Mochi (u64); deja de ir a la escuela en junio. No está en el reparto: no habla en escena, aparece por narración o en boca de Ken.
 - **El señor Ramos** y su esposa Rosa: peruanos; él trabaja de noche en la fábrica de bentos que abastece a ヨルマート y empieza diálisis. Solo hablan español, en narración.
 - **La mamá de Ken**: aparece en persona en u85 (narración y líneas citadas).
 - **El verdulero** de la calle comercial (八百屋さん): ochenta y un años, sin quien siga el negocio; cierra el 28 de diciembre. Es el que pidió una segunda taza (u61).

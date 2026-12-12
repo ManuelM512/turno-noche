@@ -1,0 +1,2348 @@
+{
+ "id": "u68",
+ "n": 68,
+ "level": "N3",
+ "title": "El camión de las cinco",
+ "theme": "Keigo de trabajo: 〜させていただきます, palabras colchón, keigo de manual que no hay que copiar, 〜でございます",
+ "character": "c:mio",
+ "intro": "Golden Week, principios de mayo. El barrio está vacío y la góndola de bebidas también. Sobre el mostrador, un remito de entrega a medio firmar y la carpeta transparente de Mio, abierta.",
+ "vocab": [
+  {
+   "id": "v:配達",
+   "jp": "配達",
+   "kana": "はいたつ",
+   "es": [
+    "reparto (entrega a domicilio)"
+   ],
+   "pos": "vs",
+   "note": "Llevar el pedido o la mercadería a cada destino; 配達員 es quien lo hace."
+  },
+  {
+   "id": "v:配送",
+   "jp": "配送",
+   "kana": "はいそう",
+   "es": [
+    "despacho (envío logístico de mercadería)"
+   ],
+   "pos": "vs",
+   "note": "Más empresarial que 配達: el circuito de transporte desde el depósito."
+  },
+  {
+   "id": "v:配達員",
+   "jp": "配達員",
+   "kana": "はいたついん",
+   "es": [
+    "repartidor"
+   ],
+   "pos": "n",
+   "note": "La persona que entrega."
+  },
+  {
+   "id": "v:失礼",
+   "jp": "失礼",
+   "kana": "しつれい",
+   "es": [
+    "descortés",
+    "falta de educación"
+   ],
+   "pos": "adj-na",
+   "note": "Como adjetivo: 失礼な人. Como fórmula: 失礼します (permiso, perdón, chau)."
+  },
+  {
+   "id": "v:失う",
+   "jp": "失う",
+   "kana": "うしなう",
+   "es": [
+    "perder (algo valioso, sin recuperarlo)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Perder la confianza, la vida, un amigo; no es perder el tren ni un objeto olvidado."
+  },
+  {
+   "id": "v:礼",
+   "jp": "礼",
+   "kana": "れい",
+   "es": [
+    "reverencia (gesto o palabra de cortesía)"
+   ],
+   "pos": "n",
+   "note": "礼を言う = dar las gracias; también el saludo con inclinación."
+  },
+  {
+   "id": "v:さまざま",
+   "jp": "さまざま",
+   "kana": "さまざま",
+   "es": [
+    "variado (de todo tipo)"
+   ],
+   "pos": "adj-na",
+   "note": "様々; en kana por la marca 々. Con の o な: さまざまな人."
+  },
+  {
+   "id": "v:〜様",
+   "jp": "〜様",
+   "kana": "さま",
+   "es": [
+    "-sama (sufijo de respeto)"
+   ],
+   "pos": "ctr",
+   "note": "Sufijo más respetuoso que さん; お客様 es la forma de cortesía hacia el cliente."
+  },
+  {
+   "id": "v:願書",
+   "jp": "願書",
+   "kana": "がんしょ",
+   "es": [
+    "solicitud escrita (formulario de postulación)"
+   ],
+   "pos": "n",
+   "note": "El papel de inscripción o admisión: 入学願書. Se lee がんしょ."
+  },
+  {
+   "id": "v:申し出る",
+   "jp": "申し出る",
+   "kana": "もうしでる",
+   "es": [
+    "comunicar formalmente (ofrecerse o solicitar)"
+   ],
+   "pos": "v1",
+   "note": "Ichidan. Presentar un pedido o una oferta ante alguien: 係に申し出る."
+  },
+  {
+   "id": "v:願い",
+   "jp": "願い",
+   "kana": "ねがい",
+   "es": [
+    "pedido (deseo)"
+   ],
+   "pos": "n",
+   "note": "お願い = el pedido cortés; en un templo, el deseo."
+  },
+  {
+   "id": "v:願う",
+   "jp": "願う",
+   "kana": "ねがう",
+   "es": [
+    "rogar (desear o pedir con respeto)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Verbo de お願いします."
+  },
+  {
+   "id": "v:客",
+   "jp": "客",
+   "kana": "きゃく",
+   "es": [
+    "cliente (el que viene al negocio)"
+   ],
+   "pos": "n",
+   "note": "También «invitado». Cortés: お客さん, お客様."
+  },
+  {
+   "id": "v:乗客",
+   "jp": "乗客",
+   "kana": "じょうきゃく",
+   "es": [
+    "pasajero (de tren o colectivo)"
+   ],
+   "pos": "n",
+   "note": "El que va a bordo de un transporte."
+  },
+  {
+   "id": "v:客席",
+   "jp": "客席",
+   "kana": "きゃくせき",
+   "es": [
+    "asientos del público (sala)"
+   ],
+   "pos": "n",
+   "note": "Lugar para clientes o espectadores: en un restaurante, el salón."
+  },
+  {
+   "id": "v:返品",
+   "jp": "返品",
+   "kana": "へんぴん",
+   "es": [
+    "devolución (de un producto)"
+   ],
+   "pos": "vs",
+   "note": "Devolver la mercadería comprada. Par: 返信 (respuesta)."
+  },
+  {
+   "id": "v:返信",
+   "jp": "返信",
+   "kana": "へんしん",
+   "es": [
+    "respuesta (a un mensaje o mail)"
+   ],
+   "pos": "vs",
+   "note": "Contestar un mensaje: 返信が来る. Par: 返品."
+  },
+  {
+   "id": "v:自信",
+   "jp": "自信",
+   "kana": "じしん",
+   "es": [
+    "confianza en uno mismo"
+   ],
+   "pos": "n",
+   "note": "Suena igual que 地震 (じしん, terremoto, u54). 自信がある／ない."
+  },
+  {
+   "id": "v:信用",
+   "jp": "信用",
+   "kana": "しんよう",
+   "es": [
+    "credibilidad (confianza ganada por cumplir)"
+   ],
+   "pos": "vs",
+   "note": "Fiarse de alguien por su historial: 信用できる."
+  },
+  {
+   "id": "v:送信",
+   "jp": "送信",
+   "kana": "そうしん",
+   "es": [
+    "enviar (un mensaje, mail o archivo)"
+   ],
+   "pos": "vs",
+   "note": "Botón «enviar»; lo contrario es 受信."
+  },
+  {
+   "id": "v:着信",
+   "jp": "着信",
+   "kana": "ちゃくしん",
+   "es": [
+    "llamada entrante (aviso de mensaje o llamada recibida)"
+   ],
+   "pos": "n",
+   "note": "着信あり: «llamada perdida» en el teléfono."
+  },
+  {
+   "id": "v:業者",
+   "jp": "業者",
+   "kana": "ぎょうしゃ",
+   "es": [
+    "proveedor (empresa del rubro)"
+   ],
+   "pos": "n",
+   "note": "Empresa o persona que presta un servicio o vende al local."
+  },
+  {
+   "id": "v:のうひん",
+   "jp": "のうひん",
+   "kana": "のうひん",
+   "es": [
+    "entrega de mercadería (al cliente o al local)"
+   ],
+   "pos": "vs",
+   "note": "納品; en kana por 納. 納品書 es el remito."
+  },
+  {
+   "id": "v:でんぴょう",
+   "jp": "でんぴょう",
+   "kana": "でんぴょう",
+   "es": [
+    "comprobante (remito o boleta de caja)"
+   ],
+   "pos": "n",
+   "note": "伝票; en kana por 伝 y 票. El papel que acompaña una operación."
+  },
+  {
+   "id": "v:あいにく",
+   "jp": "あいにく",
+   "kana": "あいにく",
+   "es": [
+    "lamentablemente (por mala suerte)"
+   ],
+   "pos": "adv",
+   "note": "Solo para malas noticias, antes del pedido o la negativa: あいにく品切れです."
+  },
+  {
+   "id": "v:お手数",
+   "jp": "お手数",
+   "kana": "おてすう",
+   "es": [
+    "molestia (el trabajo que se le causa al otro)"
+   ],
+   "pos": "n",
+   "note": "お手数ですが…: palabra colchón antes de un pedido. Se lee おてすう."
+  },
+  {
+   "id": "v:言い方",
+   "jp": "言い方",
+   "kana": "いいかた",
+   "es": [
+    "manera de decir (modo de expresarse)"
+   ],
+   "pos": "n",
+   "note": "El tono y las palabras elegidas: 言い方が悪い."
+  },
+  {
+   "id": "v:むっと",
+   "jp": "むっと",
+   "kana": "むっと",
+   "es": [
+    "ofenderse (con fastidio sin decirlo)"
+   ],
+   "pos": "vs",
+   "note": "Se dice むっとする; es una molestia que se nota en la cara."
+  },
+  {
+   "id": "v:生意気",
+   "jp": "生意気",
+   "kana": "なまいき",
+   "es": [
+    "insolente (atrevido para su edad o rango)"
+   ],
+   "pos": "adj-na",
+   "note": "Suena fuerte; lo dice el mayor del menor: 生意気な口をきく."
+  },
+  {
+   "id": "v:いんしょう",
+   "jp": "いんしょう",
+   "kana": "いんしょう",
+   "es": [
+    "impresión (efecto causado)"
+   ],
+   "pos": "n",
+   "note": "印象; en kana por 印. 印象が悪い／いい."
+  },
+  {
+   "id": "v:品切れ",
+   "jp": "品切れ",
+   "kana": "しなぎれ",
+   "es": [
+    "agotado (sin stock)"
+   ],
+   "pos": "n",
+   "note": "Rendaku: しな＋きれ→しなぎれ. Cartelito típico: 品切れ中."
+  },
+  {
+   "id": "v:にゅうか",
+   "jp": "にゅうか",
+   "kana": "にゅうか",
+   "es": [
+    "ingreso de mercadería (llegada al stock)"
+   ],
+   "pos": "vs",
+   "note": "入荷; en kana por 荷. Lo contrario es 出荷."
+  },
+  {
+   "id": "v:クレーム",
+   "jp": "クレーム",
+   "kana": "クレーム",
+   "es": [
+    "reclamo (queja de un cliente)"
+   ],
+   "pos": "n",
+   "note": "Falso amigo del inglés «claim»: en japonés es una queja, no un derecho."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:配",
+   "ch": "配",
+   "es": [
+    "repartir",
+    "distribuir"
+   ],
+   "on": [
+    "ハイ"
+   ],
+   "kun": [
+    "くば"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "酉",
+     "es": "una tinaja de sake"
+    },
+    {
+     "p": "己",
+     "es": "uno mismo"
+    }
+   ],
+   "mn": "Una tinaja de sake (酉) y uno mismo (己) sirviéndola a cada invitado: repartir. Se lee ハイ en 配達 y 配送; el verbo くばる (repartir) sale de acá.",
+   "words": [
+    "v:配達",
+    "v:配送",
+    "v:配達員"
+   ]
+  },
+  {
+   "id": "j:達",
+   "ch": "達",
+   "es": [
+    "llegar",
+    "alcanzar"
+   ],
+   "on": [
+    "タツ"
+   ],
+   "kun": [
+    "たち"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "達",
+     "es": "un camino (辶) abajo a la izquierda y, encima, un grupo de trazos con una cruz arriba"
+    }
+   ],
+   "mn": "Andar por el camino (辶) hasta alcanzar el destino: llegar. Repartir (配) algo hasta que llega es 配達. Se lee タツ en 配達; el 〜たち de \"todos ellos\" también se escribe así.",
+   "words": [
+    "v:配達",
+    "v:配達員"
+   ]
+  },
+  {
+   "id": "j:失",
+   "ch": "失",
+   "es": [
+    "perder",
+    "fallar"
+   ],
+   "on": [
+    "シツ"
+   ],
+   "kun": [
+    "うしな"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "失",
+     "es": "una persona de brazos abiertos con un trazo que se le escurre por arriba"
+    }
+   ],
+   "mn": "Algo se te escurre por arriba de las manos abiertas: lo perdés. Se lee シツ en 失礼 y うしな en 失う.",
+   "words": [
+    "v:失礼",
+    "v:失う"
+   ],
+   "confuse": [
+    "j:先"
+   ]
+  },
+  {
+   "id": "j:礼",
+   "ch": "礼",
+   "es": [
+    "reverencia",
+    "cortesía"
+   ],
+   "on": [
+    "レイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "礻",
+     "es": "altar"
+    },
+    {
+     "p": "乚",
+     "es": "una persona que se inclina"
+    }
+   ],
+   "mn": "Frente al altar (礻), una persona que se inclina (乚): la reverencia y las buenas maneras. Se lee レイ en 礼 y en 失礼 (perder la cortesía).",
+   "words": [
+    "v:礼",
+    "v:失礼"
+   ],
+   "confuse": [
+    "j:社"
+   ]
+  },
+  {
+   "id": "j:様",
+   "ch": "様",
+   "es": [
+    "-sama (respeto)",
+    "manera"
+   ],
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [
+    "さま"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol"
+    },
+    {
+     "p": "羊",
+     "es": "oveja"
+    },
+    {
+     "p": "水",
+     "es": "agua (con un trazo de más)"
+    }
+   ],
+   "mn": "Un árbol (木) a la orilla del agua (水) donde bebe una oveja (羊): una escena tranquila, de cómo son las cosas. Hoy es el sufijo de respeto, さま, de お客様.",
+   "words": [
+    "v:〜様"
+   ],
+   "confuse": [
+    "j:洋"
+   ]
+  },
+  {
+   "id": "j:申",
+   "ch": "申",
+   "es": [
+    "decir (con humildad)"
+   ],
+   "on": [],
+   "kun": [
+    "もう"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "申",
+     "es": "un campo (田) atravesado de arriba abajo por una línea"
+    }
+   ],
+   "mn": "Una línea que atraviesa un campo (田) como un mensaje que llega hasta el señor: decir algo con humildad. Se lee もう en 申し出る.",
+   "words": [
+    "v:申し出る"
+   ]
+  },
+  {
+   "id": "j:願",
+   "ch": "願",
+   "es": [
+    "pedir",
+    "desear"
+   ],
+   "on": [
+    "ガン"
+   ],
+   "kun": [
+    "ねが"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "原",
+     "es": "un manantial al pie de un peñasco"
+    },
+    {
+     "p": "頁",
+     "es": "una cabeza sobre su cuerpo"
+    }
+   ],
+   "mn": "Una cabeza (頁) inclinada ante un manantial (原): pedir con respeto, formular un deseo. Se lee ガン en 願書 y ねが en 願い y 願う.",
+   "words": [
+    "v:願書",
+    "v:願い",
+    "v:願う"
+   ],
+   "confuse": [
+    "j:顔",
+    "j:頭"
+   ]
+  },
+  {
+   "id": "j:客",
+   "ch": "客",
+   "es": [
+    "cliente",
+    "invitado"
+   ],
+   "on": [
+    "キャク"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo"
+    },
+    {
+     "p": "夂",
+     "es": "unos pies que caminan despacio"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "Bajo el techo (宀) entran unos pies (夂) y una boca (口) que saluda: quien llega a la casa, el cliente. Se lee キャク en 客, 乗客 y 客席.",
+   "words": [
+    "v:客",
+    "v:乗客",
+    "v:客席"
+   ],
+   "confuse": [
+    "j:家"
+   ]
+  },
+  {
+   "id": "j:返",
+   "ch": "返",
+   "es": [
+    "devolver",
+    "volver"
+   ],
+   "on": [
+    "ヘン"
+   ],
+   "kun": [
+    "かえ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, andar"
+    },
+    {
+     "p": "反",
+     "es": "dar vuelta; da una pista del sonido (ハン→ヘン)"
+    }
+   ],
+   "mn": "Andar (辶) y darse vuelta (反): volver sobre tus pasos, devolver. Se lee ヘン en 返品 y 返信; el verbo かえす (devolver) sale de acá.",
+   "words": [
+    "v:返品",
+    "v:返信"
+   ],
+   "confuse": [
+    "j:送"
+   ]
+  },
+  {
+   "id": "j:信",
+   "ch": "信",
+   "es": [
+    "confiar",
+    "mensaje"
+   ],
+   "on": [
+    "シン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "言",
+     "es": "palabra, decir"
+    }
+   ],
+   "mn": "Una persona (亻) cuya palabra (言) se cumple: se puede confiar en ella. De ahí la confianza y los mensajes que van y vienen. Se lee シン en 信用, 自信, 返信, 送信 y 着信.",
+   "words": [
+    "v:返信",
+    "v:自信",
+    "v:信用",
+    "v:送信",
+    "v:着信"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:sasete-itadaku",
+   "title": "〜させていただきます — (con su permiso) voy a… (humilde, trabajo)",
+   "pattern": "[causativo て] いただきます",
+   "explain": "Es lo que decís cuando vas a hacer algo propio y querés mostrar que lo hacés con permiso o gracias a la buena voluntad del otro: 確認させていただきます, ご説明させていただきます. Funciona para anunciar una acción que toca al cliente o al proveedor, o para pedir permiso con 〜させていただいてもよろしいでしょうか. Cuidado: no es un \"voy a\" universal. Si nada depende del otro, alcanza con 〜いたします (メールを送信いたします); ponerlo en cada verbo suena empalagoso. Ojo con la forma: con verbos godan es 〜せて (読ませていただきます), no ×読まさせていただきます.",
+   "contrast": "〜させてください (u56) pide el permiso ahora (\"dejame hacerlo\"); 〜させていただきます anuncia con cortesía lo que vas a hacer, dando el permiso por sentado. 〜いたします (u51) es humilde pero sin esa idea de permiso. 〜させてもらう es la versión casual, entre compañeros."
+  },
+  {
+   "id": "g:kusshon",
+   "title": "Palabras colchón: おそれいりますが／あいにく／お手数ですが／申し訳ございませんが",
+   "pattern": "[colchón]、[pedido o mala noticia]",
+   "explain": "Un colchón va antes de un pedido o de una mala noticia para que el golpe llegue amortiguado. おそれいりますが abre un pedido o un aviso (\"disculpe la molestia, pero…\"); お手数ですが pide que el otro se tome un trabajo; もうしわけございませんが acompaña una negativa o un pedido pesado; あいにく es solo para malas noticias (あいにく品切れでございます). El error típico del hispanohablante es empezar directo con 〜してください, que suena a orden: primero el colchón.",
+   "contrast": "すみません (u6) sirve para todo pero es corriente; los colchones son más formales y cada uno tiene su lugar. 〜ていただけませんか (u51) es el pedido muy cortés; el colchón se pone antes: お手数ですが、…ていただけませんか."
+  },
+  {
+   "id": "g:baito-keigo",
+   "title": "Keigo de manual que conviene evitar: 〜になります, 〜のほう, よろしかったでしょうか, 〜からおあずかりします (reconocer y corregir)",
+   "pattern": "×〜に なります → ○〜で ございます／×よろしかったでしょうか → ○よろしいでしょうか",
+   "explain": "Hay frases que se oyen muchísimo en cajas y restaurantes (se las llama バイト敬語) y que mucha gente critica: suenan ceremoniosas pero no agregan cortesía. Reconocelas y no las copies. ×こちらがおつりになります: なります es \"pasar a ser\" y acá nada cambia, así que va こちらがおつりでございます. ×おはしのほうはお入れしますか: のほう sirve para elegir entre dos, y acá no hay nada que elegir: おはしはお入れしますか. ×よろしかったでしょうか pregunta en pasado por algo de ahora: よろしいでしょうか. ×1000円からおあずかりします (el verbo あずかる todavía no lo vimos): el から sobra, 1000円おあずかりします. Ojo: なります es correcto cuando de verdad hay un cambio (春になります).",
+   "contrast": "El keigo de verdad (尊敬語 y 謙譲語, u51) cambia el verbo según quién hace la acción. Estas frases no suben al otro ni te bajan a vos: solo agregan palabras. Frente al cliente, ございます y でございます sí son correctos."
+  },
+  {
+   "id": "g:de-gozaimasu",
+   "title": "〜でございます — es (muy cortés, frente al cliente)",
+   "pattern": "[sust／adj な] で ございます",
+   "explain": "でございます es です al máximo de cortesía, para clientes, teléfono y avisos: こちらがレシートでございます, あいにく品切れでございます, はい、ヨルマートでございます. Habla de tu lado o de las cosas, no del otro: para la persona que tenés enfrente se usa でいらっしゃいます (u51), así que お客様でございますか no se dice. Con compañeros o con tu encargado en una charla normal es demasiado y suena a broma.",
+   "contrast": "です (u11) es la cortesía de todos los días; でございます sube un escalón y se reserva para el trato con el público. ございます (u51, \"hay\") es el mismo verbo: ahí era existencia, acá es la cópula."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u68-01",
+   "jp": "おそれいりますが、のうひんのかずを、かくにんさせていただきます。",
+   "es": "Disculpe, con su permiso voy a verificar la cantidad de lo entregado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おそれいります",
+     "v": "v:おそれいります",
+     "g": "g:kusshon"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のうひん",
+     "v": "v:のうひん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かず",
+     "v": "v:かず"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かくにん",
+     "v": "v:かくにん"
+    },
+    {
+     "t": "させていただきます",
+     "v": "v:いただく",
+     "g": "g:sasete-itadaku"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-itadaku",
+    "g:kusshon"
+   ],
+   "build": {
+    "chunks": [
+     "おそれいりますが",
+     "のうひんのかずを",
+     "かくにんさせていただきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-02",
+   "jp": "品切れのりゆうは、わたしからご説明させていただきます。",
+   "es": "Permítame explicarle yo el motivo por el que se agotó.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "品切れ",
+     "r": "しなぎれ",
+     "v": "v:品切れ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "りゆう",
+     "v": "v:りゆう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "説明",
+     "r": "せつめい",
+     "v": "v:説明"
+    },
+    {
+     "t": "させていただきます",
+     "v": "v:いただく",
+     "g": "g:sasete-itadaku"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-itadaku"
+   ]
+  },
+  {
+   "id": "s:u68-03",
+   "jp": "でんぴょうを、コピーさせていただいても、よろしいでしょうか。",
+   "es": "¿Me permite sacar una fotocopia del comprobante?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "でんぴょう",
+     "v": "v:でんぴょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "コピー",
+     "v": "v:コピー"
+    },
+    {
+     "t": "させていただいて",
+     "v": "v:いただく",
+     "g": "g:sasete-itadaku"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よろしい",
+     "v": "v:よろしい",
+     "g": "g:baito-keigo"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-itadaku",
+    "g:baito-keigo"
+   ],
+   "build": {
+    "chunks": [
+     "でんぴょうを",
+     "コピーさせていただいても",
+     "よろしいでしょうか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-04",
+   "jp": "もうしわけございませんが、こちらのはこは、こわれておりますので、返品させていただきます。",
+   "es": "Disculpe, esta caja está dañada, así que me permito devolverla.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もうしわけ",
+     "v": "v:もうしわけない",
+     "g": "g:kusshon"
+    },
+    {
+     "t": "ございませんが",
+     "v": "v:ございます"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "はこ",
+     "v": "v:はこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こわれて",
+     "v": "v:こわれる"
+    },
+    {
+     "t": "おります",
+     "v": "v:おる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "返品",
+     "r": "へんぴん",
+     "v": "v:返品"
+    },
+    {
+     "t": "させていただきます",
+     "v": "v:いただく",
+     "g": "g:sasete-itadaku"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:sasete-itadaku",
+    "g:kusshon"
+   ],
+   "build": {
+    "chunks": [
+     "もうしわけございませんが",
+     "こちらのはこは",
+     "こわれておりますので",
+     "返品させていただきます"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-05",
+   "jp": "では、今夜のうちに、メールを送信いたしますので、ご返信をお願いいたします。",
+   "es": "Entonces, antes de que termine la noche le envío un mail; le pido que me responda.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "では"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うちに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "送信",
+     "r": "そうしん",
+     "v": "v:送信"
+    },
+    {
+     "t": "いたします",
+     "v": "v:いたす"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ご"
+    },
+    {
+     "t": "返信",
+     "r": "へんしん",
+     "v": "v:返信"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "願い",
+     "r": "ねがい",
+     "v": "v:願い"
+    },
+    {
+     "t": "いたします",
+     "v": "v:いたす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "では",
+     "今夜のうちに",
+     "メールを",
+     "送信いたしますので",
+     "ご返信を",
+     "お願いいたします"
+    ],
+    "alts": [
+     [
+      "では",
+      "メールを",
+      "今夜のうちに",
+      "送信いたしますので",
+      "ご返信を",
+      "お願いいたします"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u68-06",
+   "jp": "あいにく、そちらの品物は、品切れでございます。",
+   "es": "Lamentablemente, ese producto está agotado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "あいにく",
+     "v": "v:あいにく",
+     "g": "g:kusshon"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そちら",
+     "v": "v:そちら"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "品物",
+     "r": "しなもの",
+     "v": "v:品物"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "品切れ",
+     "r": "しなぎれ",
+     "v": "v:品切れ"
+    },
+    {
+     "t": "でございます",
+     "g": "g:de-gozaimasu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kusshon",
+    "g:de-gozaimasu"
+   ],
+   "build": {
+    "chunks": [
+     "あいにく",
+     "そちらの品物は",
+     "品切れでございます"
+    ],
+    "alts": [
+     [
+      "そちらの品物は",
+      "あいにく",
+      "品切れでございます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u68-07",
+   "jp": "もうしわけございませんが、にゅうかは、明日のあさでございます。",
+   "es": "Lo siento mucho, pero la mercadería entra mañana a la mañana.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "もうしわけ",
+     "v": "v:もうしわけない",
+     "g": "g:kusshon"
+    },
+    {
+     "t": "ございません",
+     "v": "v:ございます"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "にゅうか",
+     "v": "v:にゅうか"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "明日",
+     "r": "あす",
+     "v": "v:明日"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "あさ",
+     "v": "v:あさ"
+    },
+    {
+     "t": "でございます",
+     "g": "g:de-gozaimasu"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kusshon",
+    "g:de-gozaimasu"
+   ]
+  },
+  {
+   "id": "s:u68-08",
+   "jp": "お手数ですが、でんぴょうにサインをお願いいたします。",
+   "es": "Disculpe la molestia, le pido que firme el comprobante.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お手数",
+     "r": "おてすう",
+     "v": "v:お手数",
+     "g": "g:kusshon"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "でんぴょう",
+     "v": "v:でんぴょう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "サイン",
+     "v": "v:サイン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "願い",
+     "r": "ねがい",
+     "v": "v:願い"
+    },
+    {
+     "t": "いたします",
+     "v": "v:いたす"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kusshon"
+   ],
+   "build": {
+    "chunks": [
+     "お手数ですが",
+     "でんぴょうに",
+     "サインを",
+     "お願いいたします"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-09",
+   "jp": "「こちらがおつりになります」ではなくて、「こちらがおつりでございます」と言おうね。",
+   "es": "No «こちらがおつりになります», sino «こちらがおつりでございます». Digamos eso.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "ではなくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "こちら",
+     "v": "v:こちら"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おつり",
+     "v": "v:おつり"
+    },
+    {
+     "t": "でございます",
+     "g": "g:baito-keigo"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言おう",
+     "r": "いおう",
+     "v": "v:言う"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:baito-keigo",
+    "g:de-gozaimasu"
+   ]
+  },
+  {
+   "id": "s:u68-10",
+   "jp": "「よろしかったでしょうか」ではなくて、「よろしいでしょうか」と聞こうね。",
+   "es": "No «よろしかったでしょうか», sino «よろしいでしょうか». Preguntemos así.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "よろしかった",
+     "v": "v:よろしい"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "ではなくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "よろしい",
+     "v": "v:よろしい",
+     "g": "g:baito-keigo"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "聞こう",
+     "r": "きこう",
+     "v": "v:聞く"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:baito-keigo"
+   ]
+  },
+  {
+   "id": "s:u68-11",
+   "jp": "おはしは、お入れしますか。",
+   "es": "¿Le pongo palitos?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "おはし",
+     "v": "v:おはし"
+    },
+    {
+     "t": "は",
+     "p": true,
+     "g": "g:baito-keigo"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "入れ",
+     "r": "いれ",
+     "v": "v:入れる"
+    },
+    {
+     "t": "します",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:baito-keigo"
+   ]
+  },
+  {
+   "id": "s:u68-12",
+   "jp": "電話に出るときは、「はい、ヨルマートでございます」と言うんだよ。",
+   "es": "Cuando atiendas el teléfono, decí «はい、ヨルマートでございます».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "v": "v:電話"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "出る",
+     "r": "でる",
+     "v": "v:出る"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "はい",
+     "v": "v:はい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "でございます",
+     "g": "g:de-gozaimasu"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:de-gozaimasu"
+   ]
+  },
+  {
+   "id": "s:u68-13",
+   "jp": "ため口だと、あいてはむっとして、生意気だといういんしょうをもつよ。",
+   "es": "Con el ため口, la otra persona se ofende y se queda con la impresión de que sos insolente.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ため口",
+     "r": "ためぐち",
+     "v": "v:ため口"
+    },
+    {
+     "t": "だと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あいて",
+     "v": "v:あいて"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むっとして",
+     "v": "v:むっと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "生意気",
+     "r": "なまいき",
+     "v": "v:生意気"
+    },
+    {
+     "t": "だという"
+    },
+    {
+     "t": "いんしょう",
+     "v": "v:いんしょう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もつ",
+     "v": "v:もつ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-14",
+   "jp": "失礼な言い方一つで、業者さんの信用を失うこともあるんだ。",
+   "es": "A veces, por una sola manera de decir descortés, se pierde la confianza de un proveedor.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "失礼",
+     "r": "しつれい",
+     "v": "v:失礼"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "言い方",
+     "r": "いいかた",
+     "v": "v:言い方"
+    },
+    {
+     "t": "一つ",
+     "r": "ひとつ",
+     "v": "v:一つ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "業者",
+     "r": "ぎょうしゃ",
+     "v": "v:業者"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "信用",
+     "r": "しんよう",
+     "v": "v:信用"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "失う",
+     "r": "うしなう",
+     "v": "v:失う"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-15",
+   "jp": "配送の車が来たら、配達員さんに礼をして、「ありがとうございます」と言おうね。",
+   "es": "Cuando llegue el camión del reparto, hacele una reverencia al repartidor y decile «ありがとうございます».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "配送",
+     "r": "はいそう",
+     "v": "v:配送"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "車",
+     "r": "くるま",
+     "v": "v:車"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来たら",
+     "r": "きたら",
+     "v": "v:来る"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "配達員",
+     "r": "はいたついん",
+     "v": "v:配達員"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "礼",
+     "r": "れい",
+     "v": "v:礼"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "ありがとうございます",
+     "v": "v:ありがとうございます"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言おう",
+     "r": "いおう",
+     "v": "v:言う"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "配送の車が来たら",
+     "配達員さんに",
+     "礼をして",
+     "ありがとうございますと",
+     "言おうね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-16",
+   "jp": "配達は五時ごろだから、始発の乗客が来る前に、たなをかたづけておこう。",
+   "es": "El reparto llega a eso de las cinco; dejemos ordenadas las góndolas antes de que lleguen los pasajeros del primer tren.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "配達",
+     "r": "はいたつ",
+     "v": "v:配達"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "五時",
+     "r": "ごじ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "ごろ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "始発",
+     "r": "しはつ",
+     "v": "v:始発"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "乗客",
+     "r": "じょうきゃく",
+     "v": "v:乗客"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "来る",
+     "r": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たな",
+     "v": "v:たな"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かたづけて",
+     "v": "v:かたづける"
+    },
+    {
+     "t": "おこう",
+     "v": "v:おく"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "配達は五時ごろだから",
+     "始発の乗客が来る前に",
+     "たなをかたづけておこう"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u68-17",
+   "jp": "けいごには、ぜんぜん自信がないです。",
+   "es": "Con el keigo no me tengo nada de fe.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "けいご",
+     "v": "v:けいご"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぜん",
+     "v": "v:ぜんぜん"
+    },
+    {
+     "t": "自信",
+     "r": "じしん",
+     "v": "v:自信"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-18",
+   "jp": "お客様、分からないことがございましたら、お申し出ください。",
+   "es": "Estimado cliente, si algo no le queda claro, por favor háganoslo saber.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お"
+    },
+    {
+     "t": "客",
+     "r": "きゃく",
+     "v": "v:客"
+    },
+    {
+     "t": "様",
+     "r": "さま",
+     "v": "v:〜様"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "分からない",
+     "r": "わからない",
+     "v": "v:分かる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ございましたら",
+     "v": "v:ございます"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "申し出",
+     "r": "もうしで",
+     "v": "v:申し出る"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-19",
+   "jp": "お客様はさまざまだけど、クレームのときは、まず「もうしわけございません」と言うんだよ。",
+   "es": "Los clientes son de todo tipo, pero ante un reclamo, lo primero es decir «もうしわけございません».",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "お"
+    },
+    {
+     "t": "客",
+     "r": "きゃく",
+     "v": "v:客"
+    },
+    {
+     "t": "様",
+     "r": "さま",
+     "v": "v:〜様"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "さまざま",
+     "v": "v:さまざま"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "クレーム",
+     "v": "v:クレーム"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まず",
+     "v": "v:まず"
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "もうしわけ",
+     "v": "v:もうしわけない"
+    },
+    {
+     "t": "ございません",
+     "v": "v:ございます"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-20",
+   "jp": "すみません、うっかりねてしまいました。",
+   "es": "Perdón, me quedé dormida sin querer.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "すみません",
+     "v": "v:すみません"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うっかり",
+     "v": "v:うっかり"
+    },
+    {
+     "t": "ねて",
+     "v": "v:ねる"
+    },
+    {
+     "t": "しまいました",
+     "v": "v:しまう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-21",
+   "jp": "さっきの人、むっとしていましたよね。",
+   "es": "La persona de recién puso cara de fastidio, ¿no?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "さっき",
+     "v": "v:さっき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むっと",
+     "v": "v:むっと"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いました",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u68-22",
+   "jp": "レジにいるときは、スマホに着信があっても、出ないでね。",
+   "es": "Cuando estés en la caja, aunque te entre una llamada al celular, no atiendas, ¿sí?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "スマホ",
+     "v": "v:スマホ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "着信",
+     "r": "ちゃくしん",
+     "v": "v:着信"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あって",
+     "v": "v:ある"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出ないで",
+     "r": "でないで",
+     "v": "v:出る"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "El camión de las cinco",
+  "lines": [
+   {
+    "narr": "Golden Week. A las cinco llega el camión del reparto. Mio llegó diez minutos tarde y hace un rato se quedó dormida, sentada en la trastienda; sale medio dormida a recibirlo y le contesta al repartidor en ため口. Él aprieta los labios. Te acercás vos."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-08"
+   },
+   {
+    "narr": "El repartidor firma la devolución, carga la caja rota y se va, todavía serio. Mio se queda parada junto a la puerta con la cara arrugada de sueño."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u68-20"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u68-21"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-13"
+   },
+   {
+    "narr": "Para practicar, Mio hace de cajera y vos de cliente. Dice lo que le enseña el manual de la cadena: «こちらがおつりになります» y «こちらでよろしかったでしょうか». Vos tachás cada frase de la lista, con una sonrisa."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-09"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u68-10"
+   },
+   {
+    "narr": "Mio copia las frases correctas, seria, en el dorso de un turno de hospital, junto a otra anotación: «リハビリ 火・金 10時». Después dobla la hoja."
+   }
+  ],
+  "recap": "En su primera noche, Mio cobró dos veces el mismo onigiri y lo arreglaste sin que Tao se enterara. A las cinco, con el delantal ya colgado, te preguntó por qué no le habías dicho nada a Tao. No le contestaste, y la carpeta transparente quedó bajo el mostrador.",
+  "hook": "Mio dobla la hoja del hospital antes de que la leas y te pregunta, medio en broma, si vos nunca te dormiste en un turno. ¿De quién es esa rehabilitación de los martes y viernes?",
+  "questions": [
+   {
+    "q": "¿Qué puede pensar la otra persona cuando Mio le habla en ため口?",
+    "options": [
+     "Que Mio es insolente",
+     "Que Mio es muy amable",
+     "Que Mio no entiende japonés"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué hay que decir en lugar de «こちらがおつりになります»?",
+    "options": [
+     "こちらがおつりでございます",
+     "こちらでよろしかったでしょうか",
+     "おつりのほうです"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le pregunta Mio sobre el repartidor?",
+    "options": [
+     "Si se había molestado",
+     "Si el camión llegó a tiempo",
+     "Si el vuelto estaba bien"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

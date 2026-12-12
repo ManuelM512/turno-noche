@@ -1,0 +1,2436 @@
+{
+ "id": "u66",
+ "n": 66,
+ "level": "N3",
+ "title": "Dos llaves",
+ "theme": "Vivir con alguien: 〜うちに, 〜あいだ(に), 〜ことになっている, 〜べきだ",
+ "character": "c:tanaka",
+ "intro": "Mediados de abril, noche templada. Tanaka-san deja sobre el mostrador un llavero con dos llaves iguales y una hoja impresa con el horario de clases de una universidad.",
+ "vocab": [
+  {
+   "id": "v:学期",
+   "jp": "学期",
+   "kana": "がっき",
+   "es": [
+    "período lectivo (trimestre o semestre escolar)"
+   ],
+   "pos": "n",
+   "note": "En la escuela hay tres por año (一学期, 二学期…); en la universidad, dos (前期 y 後期). No es el «cuatrimestre» rioplatense exacto."
+  },
+  {
+   "id": "v:定期",
+   "jp": "定期",
+   "kana": "ていき",
+   "es": [
+    "abono (pase de transporte)"
+   ],
+   "pos": "n",
+   "note": "Corto de 定期券. También significa «periódico, regular»: 定期的に. Par: 定休日."
+  },
+  {
+   "id": "v:定休日",
+   "jp": "定休日",
+   "kana": "ていきゅうび",
+   "es": [
+    "día de cierre semanal (fijo)"
+   ],
+   "pos": "n",
+   "note": "El día de la semana en que el local cierra siempre; no es un feriado."
+  },
+  {
+   "id": "v:時間割",
+   "jp": "時間割",
+   "kana": "じかんわり",
+   "es": [
+    "horario de clases"
+   ],
+   "pos": "n",
+   "note": "Se lee じかんわり: 割 con su lectura わり, como en 割合."
+  },
+  {
+   "id": "v:割合",
+   "jp": "割合",
+   "kana": "わりあい",
+   "es": [
+    "proporción (porcentaje)"
+   ],
+   "pos": "n",
+   "note": "También adverbio: «relativamente» (割合安い)."
+  },
+  {
+   "id": "v:わりかん",
+   "jp": "わりかん",
+   "kana": "わりかん",
+   "es": [
+    "pagar a medias (dividir la cuenta en partes iguales)"
+   ],
+   "pos": "n",
+   "note": "割り勘; se escribe en kana porque 勘 no se enseña. わりかんにする."
+  },
+  {
+   "id": "v:期限",
+   "jp": "期限",
+   "kana": "きげん",
+   "es": [
+    "fecha límite (plazo)"
+   ],
+   "pos": "n",
+   "note": "El punto exacto en que algo vence: 期限が切れる. Par: 期間 (el lapso)."
+  },
+  {
+   "id": "v:期間",
+   "jp": "期間",
+   "kana": "きかん",
+   "es": [
+    "lapso (período de tiempo)"
+   ],
+   "pos": "n",
+   "note": "Tiempo con un comienzo y un final: 期間限定. Par: 期限 (la fecha tope)."
+  },
+  {
+   "id": "v:制限",
+   "jp": "制限",
+   "kana": "せいげん",
+   "es": [
+    "restricción (límite impuesto)"
+   ],
+   "pos": "vs",
+   "note": "Un tope puesto por una regla: 時間制限, 制限速度."
+  },
+  {
+   "id": "v:限る",
+   "jp": "限る",
+   "kana": "かぎる",
+   "es": [
+    "limitar (restringir a algo)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Está en 〜に限る y en 〜とは限らない (u69). 〜ない限り se verá más adelante."
+  },
+  {
+   "id": "v:生活費",
+   "jp": "生活費",
+   "kana": "せいかつひ",
+   "es": [
+    "gastos para vivir (alquiler, comida, servicios)"
+   ],
+   "pos": "n",
+   "note": "El total mensual para vivir: alquiler, comida, servicios."
+  },
+  {
+   "id": "v:食費",
+   "jp": "食費",
+   "kana": "しょくひ",
+   "es": [
+    "gasto en comida"
+   ],
+   "pos": "n",
+   "note": "Una parte de los gastos de vida."
+  },
+  {
+   "id": "v:費用",
+   "jp": "費用",
+   "kana": "ひよう",
+   "es": [
+    "costo (lo que se gasta en algo)"
+   ],
+   "pos": "n",
+   "note": "El gasto de un trámite o evento: 引っこし費用."
+  },
+  {
+   "id": "v:支払い",
+   "jp": "支払い",
+   "kana": "しはらい",
+   "es": [
+    "pago (de una cuenta o deuda)"
+   ],
+   "pos": "n",
+   "note": "Cumplir con lo que se debe: 支払い方法. El verbo es 支払う."
+  },
+  {
+   "id": "v:支える",
+   "jp": "支える",
+   "kana": "ささえる",
+   "es": [
+    "sostener (aguantar o apoyar algo o a alguien)"
+   ],
+   "pos": "v1",
+   "note": "Ichidan. Tanto físico como moral: 家族を支える."
+  },
+  {
+   "id": "v:共通",
+   "jp": "共通",
+   "kana": "きょうつう",
+   "es": [
+    "en común (algo compartido)"
+   ],
+   "pos": "vs",
+   "note": "共通する; también 共通の話題. Par: 共同 (hacer algo juntos)."
+  },
+  {
+   "id": "v:共同",
+   "jp": "共同",
+   "kana": "きょうどう",
+   "es": [
+    "en conjunto (hacer algo entre varios)"
+   ],
+   "pos": "vs",
+   "note": "Se comparte la acción o el uso: 共同生活, 共同で使う. Par: 共通."
+  },
+  {
+   "id": "v:活動",
+   "jp": "活動",
+   "kana": "かつどう",
+   "es": [
+    "actividad (de un grupo o persona)"
+   ],
+   "pos": "vs",
+   "note": "Acción organizada: クラブ活動, ボランティア活動."
+  },
+  {
+   "id": "v:予習",
+   "jp": "予習",
+   "kana": "よしゅう",
+   "es": [
+    "estudiar la lección de antemano"
+   ],
+   "pos": "vs",
+   "note": "Preparar la clase antes de que se dé; lo contrario es 復習."
+  },
+  {
+   "id": "v:もんげん",
+   "jp": "もんげん",
+   "kana": "もんげん",
+   "es": [
+    "hora límite para volver (toque de queda de casa)"
+   ],
+   "pos": "n",
+   "note": "門限; se escribe en kana porque 門 no se enseña. 門限は11時."
+  },
+  {
+   "id": "v:仕送り",
+   "jp": "仕送り",
+   "kana": "しおくり",
+   "es": [
+    "giro mensual (dinero que la familia manda a quien vive afuera)"
+   ],
+   "pos": "vs",
+   "note": "Típico de estudiantes que viven lejos de casa."
+  },
+  {
+   "id": "v:おこづかい",
+   "jp": "おこづかい",
+   "kana": "おこづかい",
+   "es": [
+    "mesada (plata de bolsillo)"
+   ],
+   "pos": "n",
+   "note": "お小遣い; lo que los padres dan a los chicos. En kana por 遣."
+  },
+  {
+   "id": "v:家計",
+   "jp": "家計",
+   "kana": "かけい",
+   "es": [
+    "economía del hogar (ingresos y gastos de casa)"
+   ],
+   "pos": "n",
+   "note": "家計簿 es el cuaderno de gastos."
+  },
+  {
+   "id": "v:自立",
+   "jp": "自立",
+   "kana": "じりつ",
+   "es": [
+    "independizarse (valerse por sí mismo)"
+   ],
+   "pos": "vs",
+   "note": "Dejar de depender de otros, sobre todo en lo económico."
+  },
+  {
+   "id": "v:家事",
+   "jp": "家事",
+   "kana": "かじ",
+   "es": [
+    "tareas domésticas"
+   ],
+   "pos": "n",
+   "note": "Cocinar, lavar, limpiar. No confundir con 火事 (かじ, incendio)."
+  },
+  {
+   "id": "v:ぶんたん",
+   "jp": "ぶんたん",
+   "kana": "ぶんたん",
+   "es": [
+    "repartirse (las tareas o los gastos)"
+   ],
+   "pos": "vs",
+   "note": "分担; se escribe en kana porque 担 no se enseña."
+  },
+  {
+   "id": "v:合いかぎ",
+   "jp": "合いかぎ",
+   "kana": "あいかぎ",
+   "es": [
+    "copia de llave"
+   ],
+   "pos": "n",
+   "note": "合い鍵; en kana por 鍵. La llave de repuesto que se le da a otra persona."
+  },
+  {
+   "id": "v:口うるさい",
+   "jp": "口うるさい",
+   "kana": "くちうるさい",
+   "es": [
+    "criticón (que regaña por todo)"
+   ],
+   "pos": "adj-i",
+   "note": "Alguien que corrige y se queja por cada detalle."
+  },
+  {
+   "id": "v:かほご",
+   "jp": "かほご",
+   "kana": "かほご",
+   "es": [
+    "sobreprotector (que cuida demás)"
+   ],
+   "pos": "adj-na",
+   "note": "過保護; en kana por 過 y 保. 過保護な親."
+  },
+  {
+   "id": "v:新生活",
+   "jp": "新生活",
+   "kana": "しんせいかつ",
+   "es": [
+    "vida nueva (una etapa distinta)"
+   ],
+   "pos": "n",
+   "note": "Mudanza, comienzo de clases o de trabajo: 新生活を始める."
+  },
+  {
+   "id": "v:前もって",
+   "jp": "前もって",
+   "kana": "まえもって",
+   "es": [
+    "de antemano (con anticipación)"
+   ],
+   "pos": "adv",
+   "note": "Avisar o preparar antes del hecho: 前もって連絡する."
+  },
+  {
+   "id": "v:ぎりぎり",
+   "jp": "ぎりぎり",
+   "kana": "ぎりぎり",
+   "es": [
+    "justo a tiempo (al borde del límite)"
+   ],
+   "pos": "adv",
+   "note": "Sin margen: ぎりぎりまにあった. También con の: ぎりぎりの生活."
+  },
+  {
+   "id": "v:のんびり",
+   "jp": "のんびり",
+   "kana": "のんびり",
+   "es": [
+    "sin apuro (relajado, con calma)"
+   ],
+   "pos": "adv",
+   "note": "Disfrutar sin presión: のんびりする. Tono positivo."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:期",
+   "ch": "期",
+   "es": [
+    "plazo",
+    "período"
+   ],
+   "on": [
+    "キ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "其",
+     "es": "un cesto"
+    },
+    {
+     "p": "月",
+     "es": "una luna creciente"
+    }
+   ],
+   "mn": "Un cesto (其) junto a una luna (月): los meses van llenando el cesto hasta que se cumple el plazo. Así se arma el período y también su fecha límite. Se lee キ en 学期, 期限 y 期間.",
+   "words": [
+    "v:学期",
+    "v:期限",
+    "v:期間"
+   ],
+   "confuse": [
+    "j:朝"
+   ]
+  },
+  {
+   "id": "j:定",
+   "ch": "定",
+   "es": [
+    "fijar",
+    "establecido"
+   ],
+   "on": [
+    "テイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "el techo de una casa"
+    },
+    {
+     "p": "疋",
+     "es": "un pie que se planta firme"
+    }
+   ],
+   "mn": "Bajo un techo (宀), un pie (疋) bien plantado: algo que se queda quieto en su lugar, fijo, establecido. Se lee テイ en 定期 y 定休日.",
+   "words": [
+    "v:定期",
+    "v:定休日"
+   ]
+  },
+  {
+   "id": "j:割",
+   "ch": "割",
+   "es": [
+    "dividir",
+    "proporción"
+   ],
+   "on": [
+    "カツ"
+   ],
+   "kun": [
+    "わ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "害",
+     "es": "un techo sobre una boca cruzada por rayas"
+    },
+    {
+     "p": "刂",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刂) que parte en porciones lo que hay a su lado (害): dividir y repartir, y la parte que le toca a cada uno. Se lee わり en 時間割 y 割合.",
+   "words": [
+    "v:時間割",
+    "v:割合"
+   ]
+  },
+  {
+   "id": "j:限",
+   "ch": "限",
+   "es": [
+    "límite",
+    "limitar"
+   ],
+   "on": [
+    "ゲン"
+   ],
+   "kun": [
+    "かぎ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "阝",
+     "es": "una colina con muros"
+    },
+    {
+     "p": "艮",
+     "es": "una mirada fija sobre un trazo"
+    }
+   ],
+   "mn": "Un muro (阝) y, pegada a él, una mirada fija (艮) que no puede seguir de largo: hasta acá llega, ése es el límite. Se lee ゲン en 期限 y 制限, y かぎ en 限る.",
+   "words": [
+    "v:期限",
+    "v:制限",
+    "v:限る"
+   ],
+   "confuse": [
+    "j:銀"
+   ]
+  },
+  {
+   "id": "j:費",
+   "ch": "費",
+   "es": [
+    "gasto",
+    "costo"
+   ],
+   "on": [
+    "ヒ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "弗",
+     "es": "dos rayas verticales cruzadas por un trazo curvo"
+    },
+    {
+     "p": "貝",
+     "es": "una concha (antiguo dinero)"
+    }
+   ],
+   "mn": "Arriba dos rayas que tachan lo que se va (弗) y abajo una concha (貝), el dinero de antes: plata que se va gastando. Se lee ヒ en 生活費, 食費 y 費用.",
+   "words": [
+    "v:生活費",
+    "v:食費",
+    "v:費用"
+   ],
+   "confuse": [
+    "j:買",
+    "j:貸"
+   ]
+  },
+  {
+   "id": "j:支",
+   "ch": "支",
+   "es": [
+    "sostener",
+    "apoyar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "ささ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "十",
+     "es": "una cruz"
+    },
+    {
+     "p": "又",
+     "es": "una mano"
+    }
+   ],
+   "mn": "Una mano (又) que sostiene una vara con una cruz (十): apoyar y sostener. Se lee ささ en 支える y シ en 支払い.",
+   "words": [
+    "v:支払い",
+    "v:支える"
+   ],
+   "confuse": [
+    "j:友"
+   ]
+  },
+  {
+   "id": "j:払",
+   "ch": "払",
+   "es": [
+    "pagar"
+   ],
+   "on": [],
+   "kun": [
+    "はら"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "una mano"
+    },
+    {
+     "p": "厶",
+     "es": "un rulito, como un brazo que abraza"
+    }
+   ],
+   "mn": "Una mano (扌) que saca de lo suyo (厶) para entregarlo: pagar. Se lee はら, como en はらう, y en 支払い.",
+   "words": [
+    "v:支払い"
+   ]
+  },
+  {
+   "id": "j:活",
+   "ch": "活",
+   "es": [
+    "vida",
+    "actividad"
+   ],
+   "on": [
+    "カツ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "舌",
+     "es": "una lengua"
+    }
+   ],
+   "mn": "Agua (氵) y lengua (舌): lo que humedece y mantiene vivo, con movimiento. Vivir y estar activo. Se lee カツ en 生活費, 活動 y 新生活.",
+   "words": [
+    "v:生活費",
+    "v:活動",
+    "v:新生活"
+   ],
+   "confuse": [
+    "j:話"
+   ]
+  },
+  {
+   "id": "j:共",
+   "ch": "共",
+   "es": [
+    "juntos",
+    "en común"
+   ],
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "とも"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "共",
+     "es": "una pieza con dos manos que levantan algo entre las dos"
+    }
+   ],
+   "mn": "Dos manos que cargan juntas lo mismo: lo que se hace o se tiene entre varios. Se lee キョウ en 共通 y 共同.",
+   "words": [
+    "v:共通",
+    "v:共同"
+   ]
+  },
+  {
+   "id": "j:予",
+   "ch": "予",
+   "es": [
+    "de antemano",
+    "anticipado"
+   ],
+   "on": [
+    "ヨ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "予",
+     "es": "un lazo arriba y un gancho que lo sostiene"
+    }
+   ],
+   "mn": "Un lazo con un gancho que lo sostiene: dejar algo atado de antemano. Se lee ヨ en 予習.",
+   "words": [
+    "v:予習"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:uchi-ni",
+   "title": "〜うちに／〜ないうちに — mientras todavía…; antes de que…",
+   "pattern": "[verbo dic.／ている／ない; adj い; adj な な; sust の] うちに",
+   "explain": "〜うちに dice «mientras todavía…» algo que no va a durar: わかいうちに, あたたかいうちに. Lo que viene después es lo que conviene hacer antes de que esa situación se acabe. Con ない el sentido cambia: 時間割がきまらないうちに es «antes de que se fije el horario», no «mientras no está fijo». El error típico es traducirlo como un «mientras» cualquiera y no sentir que el tiempo se está acabando.",
+   "contrast": "〜前に (u38) es «antes de» un hecho concreto (食べる前に); うちに es antes de que cambie un estado (se enfríe, se haga grande). Y 〜あいだに mide un tramo de tiempo, mientras que うちに lo mira desde el que quiere aprovecharlo."
+  },
+  {
+   "id": "g:aida-ni",
+   "title": "〜あいだ／〜あいだに — durante todo… / en algún momento de…",
+   "pattern": "[verbo dic.／ている; sust の] あいだ (todo el tiempo)／あいだに (en un punto)",
+   "explain": "〜あいだ es «durante todo el tiempo que…» y va con algo que dura: ミカが予習している間は、しずかにしています. 〜あいだに es «en algún momento de ese tramo» y va con algo que pasa una vez: ミカが大学に行っている間に、合いかぎをつくりました. Antes de あいだ va el verbo en forma de diccionario o ている, o un sustantivo con の (春休みの間). El error típico es usar あいだに con algo que dura todo el tiempo.",
+   "contrast": "〜とき (u40) marca un momento; あいだ marca un tramo con principio y fin. 〜ながら (u46) junta dos acciones de la misma persona; あいだ puede tener sujetos distintos: Mika estudia, yo me quedo callado."
+  },
+  {
+   "id": "g:koto-ni-natte-iru",
+   "title": "〜ことになっている — está establecido que… (reglas y acuerdos; nuevo uso de 〜ことになる)",
+   "pattern": "[verbo dic.／ない] ことに なって いる",
+   "explain": "〜ことになっている cuenta una regla o un acuerdo que ya está en vigor: no es algo que decidís en este momento, es cómo están las cosas. Lo vas a oír en casas, trabajos y escuelas: 十一時までにかえることになっています, «está establecido que se vuelva antes de las once». El error típico es usar una decisión personal donde va una regla: lo que decidís vos solo es 〜ことにする.",
+   "contrast": "〜ことになる (u59) cuenta que algo quedó decidido, un hecho puntual (来月から働くことになりました); 〜ことになっている dice que eso está vigente y se cumple siempre. 〜ことにする (u59) es decidir uno mismo."
+  },
+  {
+   "id": "g:beki",
+   "title": "〜べきだ／〜べきではない — habría que… (deber, consejo fuerte)",
+   "pattern": "[verbo dic.] べきだ／べきでは ない (する → するべき／すべき)",
+   "explain": "〜べきだ es «habría que…», «debería»: un deber moral o una opinión fuerte. Va con el verbo en forma de diccionario; el negativo es 〜べきではない (no ないべき), y する puede dar するべき o すべき. Suena tajante, como un sermón: Tanaka lo usa con Mika, y por eso se nota que se pasa de rígido; entre adultos se suaviza con 〜かもしれません o 〜と思います. El error típico es usarlo para un consejo amable, donde va ほうがいい.",
+   "contrast": "〜ほうがいい (u40) aconseja con suavidad; べきだ dice que eso es lo correcto. なければならない (u31) es obligación por regla o por necesidad; べき es obligación moral o de principios."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u66-01",
+   "jp": "ミカが大学に行っている間に、合いかぎをつくりました。",
+   "es": "Mientras Mika estaba en la universidad, mandé a hacer la copia de la llave.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行って",
+     "r": "いって",
+     "v": "v:行く"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "間に",
+     "r": "あいだに",
+     "v": "v:間",
+     "g": "g:aida-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "合いかぎ",
+     "r": "あいかぎ",
+     "v": "v:合いかぎ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つくりました",
+     "v": "v:つくる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aida-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ミカが",
+     "大学に",
+     "行っている間に",
+     "合いかぎを",
+     "つくりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-02",
+   "jp": "春休みの間に、新生活のじゅんびはできましたか。",
+   "es": "¿Le dio tiempo de preparar la vida nueva durante las vacaciones de primavera?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "春休み",
+     "r": "はるやすみ",
+     "v": "v:春休み"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "間に",
+     "r": "あいだに",
+     "v": "v:間",
+     "g": "g:aida-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "新生活",
+     "r": "しんせいかつ",
+     "v": "v:新生活"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "じゅんび",
+     "v": "v:じゅんび"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "できました",
+     "v": "v:できる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aida-ni"
+   ]
+  },
+  {
+   "id": "s:u66-03",
+   "jp": "うちのもんげんは十一時で、それまでにかえることになっています。",
+   "es": "El toque de queda de casa es a las once: está establecido que se vuelva antes.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "もんげん",
+     "v": "v:もんげん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十一時",
+     "r": "じゅういちじ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "ことになっています",
+     "g": "g:koto-ni-natte-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-natte-iru"
+   ]
+  },
+  {
+   "id": "s:u66-04",
+   "jp": "学生は、まずべんきょうするべきだとおもいます。",
+   "es": "Para mí, un estudiante tiene que estudiar antes que nada.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "v": "v:学生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まず",
+     "v": "v:まず"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "べきだ",
+     "g": "g:beki"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいます",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:beki"
+   ]
+  },
+  {
+   "id": "s:u66-05",
+   "jp": "ミカは、時間割がきまらないうちに、バイトをさがしたいそうです。",
+   "es": "Me dijo que quiere buscar un trabajo de medio tiempo antes de que se fije el horario de clases.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "時間割",
+     "r": "じかんわり",
+     "v": "v:時間割"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きまらない",
+     "v": "v:きまる"
+    },
+    {
+     "t": "うちに",
+     "g": "g:uchi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "バイト",
+     "v": "v:バイト"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "さがしたい",
+     "v": "v:さがす"
+    },
+    {
+     "t": "そうです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:uchi-ni"
+   ],
+   "build": {
+    "chunks": [
+     "ミカは",
+     "時間割が",
+     "きまらないうちに",
+     "バイトを",
+     "さがしたいそうです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-06",
+   "jp": "定期の期限は来月までで、つぎの三か月の費用は二万円ぐらいです。",
+   "es": "El pase vence el mes que viene, y los próximos tres meses cuestan unos veinte mil yenes.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "定期",
+     "r": "ていき",
+     "v": "v:定期"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "期限",
+     "r": "きげん",
+     "v": "v:期限"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "来月",
+     "r": "らいげつ",
+     "v": "v:来月"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つぎ",
+     "v": "v:つぎ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "三か月",
+     "r": "さんかげつ",
+     "v": "v:〜か月"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "費用",
+     "r": "ひよう",
+     "v": "v:費用"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "万",
+     "r": "まん",
+     "v": "v:万"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "ぐらい",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "定期の期限は",
+     "来月までで",
+     "つぎの三か月の",
+     "費用は",
+     "二万円ぐらいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-07",
+   "jp": "生活費の中で、食費の割合がおもったより大きいです。",
+   "es": "Dentro de los gastos de vida, la proporción de la comida es mayor de lo que pensaba.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "生活費",
+     "r": "せいかつひ",
+     "v": "v:生活費"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "v": "v:中"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "食費",
+     "r": "しょくひ",
+     "v": "v:食費"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "割合",
+     "r": "わりあい",
+     "v": "v:割合"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おもった",
+     "v": "v:おもう"
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "生活費の中で",
+     "食費の割合が",
+     "おもったより",
+     "大きいです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-08",
+   "jp": "わかいうちに、たくさんの活動をしてみたいと、ミカは言っています。",
+   "es": "Mika dice que quiere probar muchas actividades mientras es joven.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "わかい",
+     "v": "v:わかい"
+    },
+    {
+     "t": "うちに",
+     "g": "g:uchi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たくさん",
+     "v": "v:たくさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "活動",
+     "r": "かつどう",
+     "v": "v:活動"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "してみたい",
+     "v": "v:する"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:uchi-ni"
+   ]
+  },
+  {
+   "id": "s:u66-09",
+   "jp": "食費が高くなっても、ミカには、あたたかいうちに食べさせたいんです。",
+   "es": "Aunque el gasto en comida suba, quiero que Mika coma las cosas mientras están calientes.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "食費",
+     "r": "しょくひ",
+     "v": "v:食費"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "高く",
+     "r": "たかく",
+     "v": "v:高い"
+    },
+    {
+     "t": "なっても",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あたたかい",
+     "v": "v:あたたかい"
+    },
+    {
+     "t": "うちに",
+     "g": "g:uchi-ni"
+    },
+    {
+     "t": "食べさせたい",
+     "r": "たべさせたい",
+     "v": "v:食べる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:uchi-ni"
+   ],
+   "build": {
+    "chunks": [
+     "食費が高くなっても",
+     "ミカには",
+     "あたたかいうちに",
+     "食べさせたいんです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-10",
+   "jp": "ミカがいっしょにすんでいるうちに、のんびり話せる共通の話題をみつけたいです。",
+   "es": "Mientras Mika viva conmigo, quiero encontrar algún tema en común para charlar tranquilos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いっしょに",
+     "v": "v:いっしょに"
+    },
+    {
+     "t": "すんで",
+     "v": "v:すむ"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "うちに",
+     "g": "g:uchi-ni"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のんびり",
+     "v": "v:のんびり"
+    },
+    {
+     "t": "話せる",
+     "r": "はなせる",
+     "v": "v:話す"
+    },
+    {
+     "t": "共通",
+     "r": "きょうつう",
+     "v": "v:共通"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "話題",
+     "r": "わだい",
+     "v": "v:話題"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "みつけたい",
+     "v": "v:みつける"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:uchi-ni"
+   ]
+  },
+  {
+   "id": "s:u66-11",
+   "jp": "日曜日は大学の食堂が定休日なので、うちで食べることになっています。",
+   "es": "Los domingos cierra el comedor de la universidad, así que está establecido que comamos en casa.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "v": "v:日曜日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "v": "v:大学"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "食堂",
+     "r": "しょくどう",
+     "v": "v:食堂"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "定休日",
+     "r": "ていきゅうび",
+     "v": "v:定休日"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "ことになっています",
+     "g": "g:koto-ni-natte-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-natte-iru"
+   ],
+   "build": {
+    "chunks": [
+     "日曜日は",
+     "大学の食堂が",
+     "定休日なので",
+     "うちで",
+     "食べることになっています"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-12",
+   "jp": "れいぞうこは共同でつかい、家事はぶんたんすることになっています。",
+   "es": "Está establecido que la heladera se use en común y que las tareas de la casa se repartan.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "れいぞうこ",
+     "v": "v:れいぞうこ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "共同",
+     "r": "きょうどう",
+     "v": "v:共同"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "つかい",
+     "v": "v:つかう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "家事",
+     "r": "かじ",
+     "v": "v:家事"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぶんたん",
+     "v": "v:ぶんたん"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ことになっています",
+     "g": "g:koto-ni-natte-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-natte-iru"
+   ]
+  },
+  {
+   "id": "s:u66-13",
+   "jp": "ヨルマートでは、おそくなるときは、前もってれんらくすることになっています。",
+   "es": "En ヨルマート está establecido que, cuando uno va a llegar tarde, avisa de antemano.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "ヨルマート"
+    },
+    {
+     "t": "では",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おそく",
+     "v": "v:おそい"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "前もって",
+     "r": "まえもって",
+     "v": "v:前もって"
+    },
+    {
+     "t": "れんらく",
+     "v": "v:れんらく"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "ことになっています",
+     "g": "g:koto-ni-natte-iru"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:koto-ni-natte-iru"
+   ]
+  },
+  {
+   "id": "s:u66-14",
+   "jp": "ミカが予習をしている間は、ぼくもしずかにしています。",
+   "es": "Mientras Mika estudia la lección, yo también me quedo en silencio.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "予習",
+     "r": "よしゅう",
+     "v": "v:予習"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "間",
+     "r": "あいだ",
+     "v": "v:間",
+     "g": "g:aida-ni"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "しずか",
+     "v": "v:しずか"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aida-ni"
+   ]
+  },
+  {
+   "id": "s:u66-15",
+   "jp": "この学期の間は、バイトを土曜日と日曜日に限ったほうがいいと言ったんです。",
+   "es": "Le dije que, durante este período lectivo, mejor limite el trabajo a los sábados y domingos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "学期",
+     "r": "がっき",
+     "v": "v:学期"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "間",
+     "r": "あいだ",
+     "v": "v:間",
+     "g": "g:aida-ni"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "バイト",
+     "v": "v:バイト"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "v": "v:土曜日"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "v": "v:日曜日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "限った",
+     "r": "かぎった",
+     "v": "v:限る"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:aida-ni"
+   ]
+  },
+  {
+   "id": "s:u66-16",
+   "jp": "アルバイトの期間やお金のことを、ミカさんにも聞いてみるべきかもしれませんね。",
+   "es": "Quizás habría que preguntarle también a Mika por el período del trabajo y por la plata.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "アルバイト",
+     "v": "v:アルバイト"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "期間",
+     "r": "きかん",
+     "v": "v:期間"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "聞いて",
+     "r": "きいて",
+     "v": "v:聞く"
+    },
+    {
+     "t": "みる"
+    },
+    {
+     "t": "べき",
+     "g": "g:beki"
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:beki"
+   ]
+  },
+  {
+   "id": "s:u66-17",
+   "jp": "親は、こどもの自立を支えるべきだと、分かっているんです。",
+   "es": "Sé que los padres deberían apoyar la independencia de sus hijos.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "自立",
+     "r": "じりつ",
+     "v": "v:自立"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "支える",
+     "r": "ささえる",
+     "v": "v:支える"
+    },
+    {
+     "t": "べきだ",
+     "g": "g:beki"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "分かって",
+     "r": "わかって",
+     "v": "v:分かる"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "んです"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:beki"
+   ]
+  },
+  {
+   "id": "s:u66-18",
+   "jp": "口うるさい親にも、かほごな親にも、なるべきではないんですが。",
+   "es": "No debería volverme un padre criticón ni uno sobreprotector, pero…",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "口うるさい",
+     "r": "くちうるさい",
+     "v": "v:口うるさい"
+    },
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かほご",
+     "v": "v:かほご"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "親",
+     "r": "おや",
+     "v": "v:親"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "べきでは",
+     "g": "g:beki"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "んですが"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:beki"
+   ]
+  },
+  {
+   "id": "s:u66-19",
+   "jp": "会社の人とはいつもわりかんなのに、ミカにはぜんぶ出したくなります。",
+   "es": "Con la gente de la oficina siempre pago a medias, pero con Mika me dan ganas de pagarlo todo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "v": "v:会社"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "わりかん",
+     "v": "v:わりかん"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "出したく",
+     "r": "だしたく",
+     "v": "v:出す"
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "会社の人とは",
+     "いつも",
+     "わりかんなのに",
+     "ミカには",
+     "ぜんぶ出したくなります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u66-20",
+   "jp": "家計のことを考えると、一年に二回のがくひの支払いは大きいです。",
+   "es": "Pensando en la economía de la casa, los dos pagos anuales de la cuota de estudios pesan.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "家計",
+     "r": "かけい",
+     "v": "v:家計"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "考える",
+     "r": "かんがえる",
+     "v": "v:考える"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "一年",
+     "r": "いちねん",
+     "v": "v:〜年"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "二回",
+     "r": "にかい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "がくひ",
+     "v": "v:がくひ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "支払い",
+     "r": "しはらい",
+     "v": "v:支払い"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "大きい",
+     "r": "おおきい",
+     "v": "v:大きい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u66-21",
+   "jp": "ミカのじゆうを制限したいわけではありませんが、ぎりぎりにかえってくると、しんぱいです。",
+   "es": "No es que quiera limitar la libertad de Mika, pero si vuelve justo sobre la hora, me preocupo.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ミカ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "じゆう",
+     "v": "v:じゆう"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "制限",
+     "r": "せいげん",
+     "v": "v:制限"
+    },
+    {
+     "t": "したい",
+     "v": "v:する"
+    },
+    {
+     "t": "わけでは"
+    },
+    {
+     "t": "ありません"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぎりぎり",
+     "v": "v:ぎりぎり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "かえって",
+     "v": "v:かえる"
+    },
+    {
+     "t": "くる",
+     "v": "v:来る"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u66-22",
+   "jp": "ひとりぐらしなら仕送りが要りますが、うちにいるので、おこづかいだけです。",
+   "es": "Si viviera sola haría falta un giro mensual, pero como está en casa, es solo la mesada.",
+   "who": "c:tanaka",
+   "tokens": [
+    {
+     "t": "ひとりぐらし",
+     "v": "v:ひとりぐらし"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "仕送り",
+     "r": "しおくり",
+     "v": "v:仕送り"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "要ります",
+     "r": "いります",
+     "v": "v:要る"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おこづかい",
+     "v": "v:おこづかい"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ひとりぐらしなら",
+     "仕送りが",
+     "要りますが",
+     "うちにいるので",
+     "おこづかいだけです"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Dos llaves",
+  "lines": [
+   {
+    "narr": "Mediados de abril, noche templada. Tanaka-san deja sobre el mostrador un llavero con dos llaves iguales y la hoja impresa del horario de clases de Mika: hace dos semanas que ella vive con él, y ya empezó la facultad."
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u66-02"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-03"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-04"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-05"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-06"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-07"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u66-16"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-18"
+   },
+   {
+    "who": "c:tanaka",
+    "s": "s:u66-21"
+   },
+   {
+    "narr": "Antes de irse separa las dos llaves. Una es la suya; la otra, la que iba a darle esta noche a Mika, vuelve al bolsillo del saco."
+   }
+  ],
+  "recap": "La mañana de la nieve, Tanaka salió corriendo con el termo hacia el examen de Mika. Ella llegó a tiempo y aprobó, y en abril se muda a Tokio, al departamento nuevo de su papá, el que tiene un cuarto más.",
+  "hook": "Tanaka-san guarda la segunda llave en el bolsillo en vez de dársela. ¿Qué va a pasar la primera noche que Mika vuelva después de las once?",
+  "questions": [
+   {
+    "q": "¿Qué está establecido en la casa de Tanaka?",
+    "options": [
+     "Que Mika vuelva antes de las once",
+     "Que Mika no trabaje nunca",
+     "Que Mika cocine todas las noches"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué quiere hacer Mika antes de que se fije su horario de clases?",
+    "options": [
+     "Cambiar de facultad",
+     "Buscar un trabajo de medio tiempo",
+     "Mudarse a otro departamento"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le sugiere el jugador a Tanaka?",
+    "options": [
+     "Que le dé más plata a Mika",
+     "Que le saque la llave",
+     "Que le pregunte también a Mika"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

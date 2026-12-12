@@ -24,3 +24,16 @@ Write only your own `data/units/uNN.json` files (and scratch files under the fol
 
 ## Report (under 200 words per night)
 Validator result (errors/warnings and why any warning remains); counts (sentences, build, dialogue lines); syllabus corrections or doubts; the three sentences you are least sure are natural, and why.
+
+## Mistakes found in the review of the first nights of this season (do not repeat them)
+- **Connection forms**: a な-adjective or noun needs its linker before わけ, はず, のに, ので, せい, おかげ, くせに, うえに, わりに… (だめ**な**わけではない, not だめわけではない). Re-check every such join.
+- **A pattern must cover its own examples**: if the examples use plain だ (何番だっけ), the `pattern` and `explain` cannot say "past only".
+- **Use a verb only in a meaning that was taught** (かかる was taught as "tardar": do not use it for cost; 売る is "vender", not "cobrar en la caja"). When no taught word says it, say something else that is true and natural.
+- **この／その／あの** are words (`v:この`…), never particles; an auxiliary (〜てみる, 〜ておく) does not point to the full verb's entry (follow how earlier nights tokenised it).
+- **みおさん** speaks です／ます to the player and to customers, fast and dry; her slips into ため口 happen only where the night's grammar or beat is about it, and someone corrects her. 〜っす and マジ are not taught: do not use them.
+- **Notes and mnemonics state nothing false or empty** ("sin rendaku" on a syllable that cannot voice; "lectura especial" on a regular reading).
+- A phrase taught only as part of a grammar pattern (〜てもらえるとたすかります) is tagged as one token of that pattern, not as an untaught free word.
+- **みおさん calls the player せんぱい**, never あなた (nobody at work calls a senior あなた). Ken's friend is written そうた君 (name in kana, suffix 君 once it is taught in u67), like ケン君.
+- **Spell every word as its vocabulary entry spells it** — also when you would normally write the kanji (おもう, しる, つかう are entries in kana: おもった, しって) and the other way round (来る, 見る, 行く are entries with kanji: 来ない, 見た, 行きません). `node tools/check-spelling.mjs uNN` lists the mismatches; auxiliaries after て (〜てみる, 〜てくる, 〜ていく) stay in kana and carry no `v`.
+- Readings of number + counter in a token are the real ones (一ページ目 いっページめ, 二十日 はつか, 一年 いちねん).
+- 〜てあげる about a favour done to an elder or a customer sounds self-congratulatory: avoid it.

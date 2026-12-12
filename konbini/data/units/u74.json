@@ -1,0 +1,2394 @@
+{
+ "id": "u74",
+ "n": 74,
+ "level": "N3",
+ "title": "Dos sobres",
+ "theme": "Lo que se debe y lo que se posterga: 〜わけにはいかない, 〜ものだ, 〜ないこともない",
+ "character": "c:tencho",
+ "intro": "Principios de julio. Mori pasa a las once, en camisa de manga corta, a dejar las planillas del día. Debajo de las planillas asoman dos sobres de la casa central de la cadena, uno abierto y otro no.",
+ "vocab": [
+  {
+   "id": "v:二十歳",
+   "jp": "二十歳",
+   "kana": "はたち",
+   "es": [
+    "veinte años (la edad)"
+   ],
+   "pos": "n",
+   "note": "Lectura especial: はたち (no にじゅっさい, que también existe)."
+  },
+  {
+   "id": "v:万歳",
+   "jp": "万歳",
+   "kana": "ばんざい",
+   "es": [
+    "¡viva! (grito de alegría)"
+   ],
+   "pos": "int",
+   "note": "Se grita con los brazos arriba; también «me rindo» (お手上げ)."
+  },
+  {
+   "id": "v:指す",
+   "jp": "指す",
+   "kana": "さす",
+   "es": [
+    "señalar (con el dedo)"
+   ],
+   "pos": "v5",
+   "note": "Apuntar a algo con el dedo o con la mano; también «indicar»."
+  },
+  {
+   "id": "v:指定",
+   "jp": "指定",
+   "kana": "してい",
+   "es": [
+    "designación (fijar de antemano)"
+   ],
+   "pos": "vs",
+   "note": "指定席 = asiento reservado."
+  },
+  {
+   "id": "v:指示",
+   "jp": "指示",
+   "kana": "しじ",
+   "es": [
+    "indicación (instrucción)"
+   ],
+   "pos": "vs",
+   "note": "Órdenes o instrucciones del jefe."
+  },
+  {
+   "id": "v:迷い",
+   "jp": "迷い",
+   "kana": "まよい",
+   "es": [
+    "vacilación (duda al decidir)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de 迷う: 迷いがある."
+  },
+  {
+   "id": "v:迷子",
+   "jp": "迷子",
+   "kana": "まいご",
+   "es": [
+    "niño perdido"
+   ],
+   "pos": "n",
+   "note": "Lectura まいご; también para quien se pierde."
+  },
+  {
+   "id": "v:未定",
+   "jp": "未定",
+   "kana": "みてい",
+   "es": [
+    "sin definir (todavía)"
+   ],
+   "pos": "n",
+   "note": "予定は未定です: «aún no está definido»."
+  },
+  {
+   "id": "v:月給",
+   "jp": "月給",
+   "kana": "げっきゅう",
+   "es": [
+    "sueldo mensual"
+   ],
+   "pos": "n",
+   "note": "Más específico que 給料."
+  },
+  {
+   "id": "v:支給",
+   "jp": "支給",
+   "kana": "しきゅう",
+   "es": [
+    "abonar (entrega de dinero por parte de la empresa)"
+   ],
+   "pos": "vs",
+   "note": "Entrega de dinero o artículos desde la empresa."
+  },
+  {
+   "id": "v:望む",
+   "jp": "望む",
+   "kana": "のぞむ",
+   "es": [
+    "aspirar a (desear algo)"
+   ],
+   "pos": "v5",
+   "note": "Más formal que 欲しい; 望みどおり."
+  },
+  {
+   "id": "v:要望",
+   "jp": "要望",
+   "kana": "ようぼう",
+   "es": [
+    "pedido (solicitud hecha a la empresa)"
+   ],
+   "pos": "vs",
+   "note": "Menos duro que 要求."
+  },
+  {
+   "id": "v:失望",
+   "jp": "失望",
+   "kana": "しつぼう",
+   "es": [
+    "decepción (perder la esperanza)"
+   ],
+   "pos": "vs",
+   "note": "失望する."
+  },
+  {
+   "id": "v:昔話",
+   "jp": "昔話",
+   "kana": "むかしばなし",
+   "es": [
+    "historias de antes (cuentos o recuerdos)"
+   ],
+   "pos": "n",
+   "note": "Cuentos tradicionales o anécdotas del pasado; 話 con rendaku: はなし → ばなし."
+  },
+  {
+   "id": "v:日常",
+   "jp": "日常",
+   "kana": "にちじょう",
+   "es": [
+    "vida cotidiana (el día a día)"
+   ],
+   "pos": "n",
+   "note": "日常生活; lo habitual de todos los días."
+  },
+  {
+   "id": "v:常に",
+   "jp": "常に",
+   "kana": "つねに",
+   "es": [
+    "constantemente (en todo momento)"
+   ],
+   "pos": "adv",
+   "note": "Más formal que いつも."
+  },
+  {
+   "id": "v:非常口",
+   "jp": "非常口",
+   "kana": "ひじょうぐち",
+   "es": [
+    "salida de emergencia"
+   ],
+   "pos": "n",
+   "note": "Con rendaku: くち → ぐち."
+  },
+  {
+   "id": "v:非常に",
+   "jp": "非常に",
+   "kana": "ひじょうに",
+   "es": [
+    "sumamente (con gran intensidad)"
+   ],
+   "pos": "adv",
+   "note": "Más formal que とても."
+  },
+  {
+   "id": "v:決心",
+   "jp": "決心",
+   "kana": "けっしん",
+   "es": [
+    "determinación (tomar la decisión firme)"
+   ],
+   "pos": "vs",
+   "note": "決心する; más fuerte que 決める."
+  },
+  {
+   "id": "v:決して",
+   "jp": "決して",
+   "kana": "けっして",
+   "es": [
+    "jamás (con negación)"
+   ],
+   "pos": "adv",
+   "note": "Siempre con negación: 決して〜ない."
+  },
+  {
+   "id": "v:決まり",
+   "jp": "決まり",
+   "kana": "きまり",
+   "es": [
+    "regla (norma establecida)"
+   ],
+   "pos": "n",
+   "note": "決まりを守る."
+  },
+  {
+   "id": "v:定年退職",
+   "jp": "定年退職",
+   "kana": "ていねんたいしょく",
+   "es": [
+    "jubilarse (por edad)"
+   ],
+   "pos": "vs",
+   "note": "Salida al llegar a la edad fijada."
+  },
+  {
+   "id": "v:引退",
+   "jp": "引退",
+   "kana": "いんたい",
+   "es": [
+    "retirarse (dejar una carrera o actividad)"
+   ],
+   "pos": "vs",
+   "note": "Deportistas, artistas: 引退する."
+  },
+  {
+   "id": "v:本部",
+   "jp": "本部",
+   "kana": "ほんぶ",
+   "es": [
+    "sede central"
+   ],
+   "pos": "n",
+   "note": "Oficina principal de una organización."
+  },
+  {
+   "id": "v:のばす",
+   "jp": "のばす",
+   "kana": "のばす",
+   "es": [
+    "alargar (estirar o prolongar)"
+   ],
+   "pos": "v5",
+   "note": "伸ばす／延ばす; transitivo, par 伸びる／延びる."
+  },
+  {
+   "id": "v:後回し",
+   "jp": "後回し",
+   "kana": "あとまわし",
+   "es": [
+    "dejar para después"
+   ],
+   "pos": "n",
+   "note": "後回しにする = «dejarlo para más tarde»; 後 se lee あと."
+  },
+  {
+   "id": "v:けんさ",
+   "jp": "けんさ",
+   "kana": "けんさ",
+   "es": [
+    "control (revisión)"
+   ],
+   "pos": "vs",
+   "note": "検査; examen de salud o de calidad."
+  },
+  {
+   "id": "v:ふうとう",
+   "jp": "ふうとう",
+   "kana": "ふうとう",
+   "es": [
+    "sobre (de carta)"
+   ],
+   "pos": "n",
+   "note": "封筒."
+  },
+  {
+   "id": "v:年金",
+   "jp": "年金",
+   "kana": "ねんきん",
+   "es": [
+    "jubilación (pensión)"
+   ],
+   "pos": "n",
+   "note": "Lo que se cobra al retirarse."
+  },
+  {
+   "id": "v:正社員",
+   "jp": "正社員",
+   "kana": "せいしゃいん",
+   "es": [
+    "empleado de planta (efectivo)"
+   ],
+   "pos": "n",
+   "note": "Contrapunto de アルバイト o 契約社員."
+  },
+  {
+   "id": "v:けんしゅう",
+   "jp": "けんしゅう",
+   "kana": "けんしゅう",
+   "es": [
+    "capacitación (curso de formación)"
+   ],
+   "pos": "vs",
+   "note": "研修; para empleados nuevos."
+  },
+  {
+   "id": "v:年下",
+   "jp": "年下",
+   "kana": "としした",
+   "es": [
+    "menor (de edad)"
+   ],
+   "pos": "n",
+   "note": "Quien tiene menos edad."
+  },
+  {
+   "id": "v:年上",
+   "jp": "年上",
+   "kana": "としうえ",
+   "es": [
+    "mayor (de edad)"
+   ],
+   "pos": "n",
+   "note": "Quien tiene más edad."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:歳",
+   "ch": "歳",
+   "es": [
+    "años (de edad)"
+   ],
+   "on": [
+    "サイ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "歳",
+     "es": "arriba un pie que se detiene (止), en el medio una lanza (戈) y abajo algo chico (小)"
+    }
+   ],
+   "mn": "Un pie que se detiene (止) junto a una lanza (戈) y algo chico (小): cada año el tiempo se frena un instante, y alguien suma una edad. Se lee サイ; en 万歳 suena ザイ (ばんざい) por sonorización, y en 二十歳 aparece la lectura especial はたち.",
+   "words": [
+    "v:二十歳",
+    "v:万歳"
+   ]
+  },
+  {
+   "id": "j:指",
+   "ch": "指",
+   "es": [
+    "dedo",
+    "señalar"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "ゆび",
+    "さ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "扌",
+     "es": "mano"
+    },
+    {
+     "p": "旨",
+     "es": "lo sabroso: una cuchara que prueba algo rico"
+    }
+   ],
+   "mn": "Una mano (扌) que apunta hacia algo rico (旨): lo señala con el dedo. Se lee シ en 指定 y 指示 (indicar algo de antemano o con instrucciones) y さ en 指す.",
+   "words": [
+    "v:指す",
+    "v:指定",
+    "v:指示"
+   ]
+  },
+  {
+   "id": "j:迷",
+   "ch": "迷",
+   "es": [
+    "perderse",
+    "dudar"
+   ],
+   "on": [
+    "メイ"
+   ],
+   "kun": [
+    "まよ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "andar, avanzar por el camino"
+    },
+    {
+     "p": "米",
+     "es": "arroz: una cruz con granos que se abren hacia los lados"
+    }
+   ],
+   "mn": "Un camino (辶) con granos de arroz (米) esparcidos para todos lados: no se sabe por dónde seguir. Se lee まよ en 迷い (la duda) y まい en 迷子 (まいご).",
+   "words": [
+    "v:迷い",
+    "v:迷子"
+   ]
+  },
+  {
+   "id": "j:未",
+   "ch": "未",
+   "es": [
+    "todavía no",
+    "aún no"
+   ],
+   "on": [
+    "ミ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "一",
+     "es": "una rayita corta"
+    },
+    {
+     "p": "木",
+     "es": "un árbol"
+    }
+   ],
+   "mn": "Un árbol (木) con una rayita corta arriba: una ramita que todavía no terminó de crecer; aún no. Se lee ミ en 未定 (みてい), \"todavía sin definir\".",
+   "words": [
+    "v:未定"
+   ]
+  },
+  {
+   "id": "j:給",
+   "ch": "給",
+   "es": [
+    "sueldo",
+    "dar (pagar)"
+   ],
+   "on": [
+    "キュウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "合",
+     "es": "encajar"
+    }
+   ],
+   "mn": "Un hilo (糸) que encaja (合) el trabajo con el pago: lo que entrega la empresa. Se lee キュウ en 月給 (げっきゅう) y 支給 (しきゅう).",
+   "words": [
+    "v:月給",
+    "v:支給"
+   ]
+  },
+  {
+   "id": "j:望",
+   "ch": "望",
+   "es": [
+    "desear",
+    "aspirar"
+   ],
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "のぞ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亡",
+     "es": "lo que se perdió"
+    },
+    {
+     "p": "月",
+     "es": "la luna"
+    },
+    {
+     "p": "王",
+     "es": "un rey"
+    }
+   ],
+   "mn": "Mirar la luna (月) desde lejos, como un rey (王) que desea lo que ya se perdió (亡): el deseo. Se lee のぞ en 望む y ボウ en 要望 y 失望 (しつぼう).",
+   "words": [
+    "v:望む",
+    "v:要望",
+    "v:失望"
+   ]
+  },
+  {
+   "id": "j:昔",
+   "ch": "昔",
+   "es": [
+    "antiguamente",
+    "pasado"
+   ],
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "むかし"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "廿",
+     "es": "dos cruces juntas, como un 20"
+    },
+    {
+     "p": "日",
+     "es": "sol, día"
+    }
+   ],
+   "mn": "Un montón de días (日) apilados bajo dos cruces (廿): el tiempo que ya quedó atrás, el pasado. En 昔話 se lee むかし.",
+   "words": [
+    "v:昔話"
+   ]
+  },
+  {
+   "id": "j:常",
+   "ch": "常",
+   "es": [
+    "siempre",
+    "habitual"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "つね"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "尚",
+     "es": "un techo grande con ornamentos"
+    },
+    {
+     "p": "巾",
+     "es": "tela, paño"
+    }
+   ],
+   "mn": "Un techo grande con ornamentos (尚) sobre una tela (巾): el paño de siempre, el que se usa todos los días. Se lee ジョウ (じょう) en 日常 y en 非常 (ひじょう, de 非常口 y 非常に), y つね en 常に.",
+   "words": [
+    "v:日常",
+    "v:常に",
+    "v:非常口",
+    "v:非常に"
+   ]
+  },
+  {
+   "id": "j:非",
+   "ch": "非",
+   "es": [
+    "no",
+    "lo contrario"
+   ],
+   "on": [
+    "ヒ"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "非",
+     "es": "dos alas que se abren hacia lados opuestos"
+    }
+   ],
+   "mn": "Dos alas que se abren en direcciones contrarias: lo que no es lo de siempre, el \"no\". Se lee ヒ en 非常に y 非常口 (ひじょうぐち): algo fuera de lo normal, una emergencia.",
+   "words": [
+    "v:非常口",
+    "v:非常に"
+   ]
+  },
+  {
+   "id": "j:決",
+   "ch": "決",
+   "es": [
+    "decidir"
+   ],
+   "on": [
+    "ケツ"
+   ],
+   "kun": [
+    "き"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua"
+    },
+    {
+     "p": "夬",
+     "es": "un corte, una abertura"
+    }
+   ],
+   "mn": "Agua (氵) que rompe el dique por una abertura (夬): ya no hay vuelta atrás, está decidido. Se lee ケツ (けっ) en 決心 y 決して, y き en 決まり.",
+   "words": [
+    "v:決心",
+    "v:決して",
+    "v:決まり"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:wake-ni-wa-ikanai",
+   "title": "〜わけにはいかない — no puedo (aunque quiera; por deber)",
+   "pattern": "[verbo dic.／ない] わけには いかない",
+   "explain": "〜わけにはいかない dice \"no puedo\" por deber, por respeto o por la situación, aunque quieras o aunque en teoría pudieras: 店を休むわけにはいきません es \"no puedo faltar al local\" porque otros cuentan conmigo. Con ない se invierte: 行かないわけにはいかない es \"no puedo no ir\", o sea, \"tengo que ir\". いかない es la forma simple y いきません la cortés; el error típico es usarlo para hablar de capacidad.",
+   "contrast": "できない (u42) dice que no tenés la capacidad o que la circunstancia no lo permite; わけにはいかない dice que podrías, pero que tu deber o tu lugar no te lo permiten. Y 〜わけではない (u65) niega una conclusión (\"no es que…\"): comparten わけ, pero acá es una excusa moral, no una aclaración."
+  },
+  {
+   "id": "g:mono-da",
+   "title": "〜ものだ／〜たものだ — así son las cosas; antes solía…",
+   "pattern": "[verbo dic.] ものだ／[verbo た] ものだ",
+   "explain": "〜ものだ tiene dos usos. Con el verbo en forma de diccionario enuncia cómo son las cosas o lo que siempre pasa: 年をとると、つかれるものだ es \"con la edad uno se cansa, así son las cosas\", con tono de experiencia o de consejo. Con 〜たものだ recuerda con cariño un hábito del pasado: わかいころはよく歩いたものだ. No sirve para un hecho puntual de ayer ni para algo que pasó una sola vez.",
+   "contrast": "〜ことがある (u63) cuenta que algo pasa a veces; 〜ものだ habla de cómo es el mundo, o de cómo eran las cosas, y por eso suena a sabiduría o a nostalgia. Con 〜ていた el recuerdo es neutro; con 〜たものだ trae sentimiento. No lo confundas con el もの de excusa que vendrá más adelante."
+  },
+  {
+   "id": "g:nai-koto-mo-nai",
+   "title": "〜ないこともない — no es que no… (sí, un poco)",
+   "pattern": "[verbo ない] ことも ない",
+   "explain": "〜ないこともない es una doble negación que afirma a medias: \"no es que no…\", o sea, \"en el fondo sí, un poco, pero sin comprometerme\". おしえたくないこともありません no dice que quiera enseñar; dice que tampoco se niega del todo. Se usa para no cerrar una puerta ni abrirla de par en par, y suena prudente. El error típico del hispanohablante es leerlo como un no rotundo.",
+   "contrast": "〜わけではない (u65) niega la conclusión que el otro sacó (\"no es que…, es que…\") y aclara; 〜ないこともない deja la puerta entreabierta y afirma débilmente. 〜かもしれない (u44) habla de una posibilidad fuera de uno; acá hay una disposición tibia de quien habla."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u74-01",
+   "jp": "あけたふうとうは本部から、まだあけていないほうは、けんさのお知らせです。",
+   "es": "El sobre que abrí es de la sede; el que todavía no abrí es el aviso del control.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "あけた",
+     "v": "v:あける"
+    },
+    {
+     "t": "ふうとう",
+     "v": "v:ふうとう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "あけて",
+     "v": "v:あける"
+    },
+    {
+     "t": "いない",
+     "v": "v:いる"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お知らせ",
+     "r": "おしらせ",
+     "v": "v:お知らせ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u74-02",
+   "jp": "本部の要望は、年下にも年上にも、わたしがおしえることです。",
+   "es": "El pedido de la sede es que yo enseñe, tanto a los menores como a los mayores.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "要望",
+     "r": "ようぼう",
+     "v": "v:要望"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "年下",
+     "r": "としした",
+     "v": "v:年下"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "年上",
+     "r": "としうえ",
+     "v": "v:年上"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "おしえる",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u74-03",
+   "jp": "三月に定年退職するか、四月からけんしゅうの先生になるか、えらぶことになりました。",
+   "es": "En marzo me jubilo por edad o desde abril paso a ser docente de capacitación: me toca elegir.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "三月",
+     "r": "さんがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "定年退職",
+     "r": "ていねんたいしょく",
+     "v": "v:定年退職"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "けんしゅう",
+     "v": "v:けんしゅう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "えらぶ",
+     "v": "v:えらぶ"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "三月に",
+     "定年退職するか",
+     "四月から",
+     "けんしゅうの先生になるか",
+     "えらぶことに",
+     "なりました"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-04",
+   "jp": "正社員のまま、けんしゅうの先生になれて、月給も支給されるそうです。",
+   "es": "Dicen que seguiría como empleado de planta, podría ser docente de capacitación y también me abonarían el sueldo mensual.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "正社員",
+     "r": "せいしゃいん",
+     "v": "v:正社員"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けんしゅう",
+     "v": "v:けんしゅう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なれて",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "月給",
+     "r": "げっきゅう",
+     "v": "v:月給"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "支給",
+     "r": "しきゅう",
+     "v": "v:支給"
+    },
+    {
+     "t": "される",
+     "v": "v:する"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u74-05",
+   "jp": "今指しているところを、読んでみてください。",
+   "es": "Leé la parte que estoy señalando.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "今",
+     "r": "いま",
+     "v": "v:今"
+    },
+    {
+     "t": "指して",
+     "r": "さして",
+     "v": "v:指す"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "ところ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "読んで",
+     "r": "よんで",
+     "v": "v:読む"
+    },
+    {
+     "t": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "ください",
+     "v": "v:ください"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u74-06",
+   "jp": "わたしが望むのは、店の日常が、これからもかわらないことです。",
+   "es": "Lo que yo deseo es que el día a día del local no cambie de ahora en adelante.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "望む",
+     "r": "のぞむ",
+     "v": "v:望む"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "日常",
+     "r": "にちじょう",
+     "v": "v:日常"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これから",
+     "v": "v:これから"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "かわらない",
+     "v": "v:かわる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "わたしが望むのは",
+     "店の日常が",
+     "これからも",
+     "かわらないことです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-07",
+   "jp": "おしえたくないこともありませんが、店がしんぱいです。",
+   "es": "No es que no quiera enseñar, pero me preocupa el local.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "おしえたくない",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "ことも",
+     "g": "g:nai-koto-mo-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-koto-mo-nai"
+   ]
+  },
+  {
+   "id": "s:u74-08",
+   "jp": "店には常に人がいる決まりですから、わたしが休むわけにはいきません。",
+   "es": "En el local siempre tiene que haber alguien, es la norma; yo no puedo faltar.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "常に",
+     "r": "つねに",
+     "v": "v:常に"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "決まり",
+     "r": "きまり",
+     "v": "v:決まり"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "休む",
+     "r": "やすむ",
+     "v": "v:休む"
+    },
+    {
+     "t": "わけには",
+     "g": "g:wake-ni-wa-ikanai"
+    },
+    {
+     "t": "いきません",
+     "v": "v:行く"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ni-wa-ikanai"
+   ],
+   "build": {
+    "chunks": [
+     "店には",
+     "常に人がいる決まりですから",
+     "わたしが",
+     "休むわけにはいきません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-09",
+   "jp": "年をとると、つかれるし、昔話も長くなるものだよ。",
+   "es": "Con la edad uno se cansa y las anécdotas se alargan; así son las cosas.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "年",
+     "r": "とし",
+     "v": "v:年"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "とる",
+     "v": "v:とる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つかれる",
+     "v": "v:つかれる"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "昔話",
+     "r": "むかしばなし",
+     "v": "v:昔話"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "長く",
+     "r": "ながく",
+     "v": "v:長い"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "ものだ",
+     "g": "g:mono-da"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mono-da"
+   ]
+  },
+  {
+   "id": "s:u74-10",
+   "jp": "いそがしいと、自分のことは後回しにしてしまうものです。",
+   "es": "Cuando uno está ocupado, termina dejando sus propias cosas para después; así pasa.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "いそがしい",
+     "v": "v:いそがしい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "後回し",
+     "r": "あとまわし",
+     "v": "v:後回し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "してしまう",
+     "v": "v:する"
+    },
+    {
+     "t": "ものです",
+     "g": "g:mono-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mono-da"
+   ]
+  },
+  {
+   "id": "s:u74-11",
+   "jp": "けんさを後回しにするわけにはいきませんよ。",
+   "es": "No podés dejar el control para después.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "後回し",
+     "r": "あとまわし",
+     "v": "v:後回し"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "わけには",
+     "g": "g:wake-ni-wa-ikanai"
+    },
+    {
+     "t": "いきません",
+     "v": "v:行く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ni-wa-ikanai"
+   ],
+   "build": {
+    "chunks": [
+     "けんさを",
+     "後回しに",
+     "するわけには",
+     "いきませんよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-12",
+   "jp": "たしかに、けんさに行かないわけにはいきませんね。",
+   "es": "Es cierto, no puedo no ir al control.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "たしかに",
+     "v": "v:たしかに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行かない",
+     "r": "いかない",
+     "v": "v:行く"
+    },
+    {
+     "t": "わけには",
+     "g": "g:wake-ni-wa-ikanai"
+    },
+    {
+     "t": "いきません",
+     "v": "v:行く"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ni-wa-ikanai"
+   ],
+   "build": {
+    "chunks": [
+     "たしかに",
+     "けんさに",
+     "行かないわけには",
+     "いきませんね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-13",
+   "jp": "けんさは、本部の指示で、日付がもう指定されています。",
+   "es": "La fecha del control ya está fijada, por indicación de la sede.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "指示",
+     "r": "しじ",
+     "v": "v:指示"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日付",
+     "r": "ひづけ",
+     "v": "v:日付"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "指定",
+     "r": "してい",
+     "v": "v:指定"
+    },
+    {
+     "t": "されて",
+     "v": "v:する"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "けんさは",
+     "本部の指示で",
+     "日付が",
+     "もう",
+     "指定されています"
+    ],
+    "alts": [
+     [
+      "本部の指示で",
+      "けんさは",
+      "日付が",
+      "もう",
+      "指定されています"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u74-14",
+   "jp": "けんさをうけないこともありませんが、決してすきではありません。",
+   "es": "No es que no vaya a hacerme el control, pero decididamente no me gusta.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "けんさ",
+     "v": "v:けんさ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "うけない",
+     "v": "v:うける"
+    },
+    {
+     "t": "ことも",
+     "g": "g:nai-koto-mo-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "決して",
+     "r": "けっして",
+     "v": "v:決して"
+    },
+    {
+     "t": "すき",
+     "v": "v:すき"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-koto-mo-nai"
+   ]
+  },
+  {
+   "id": "s:u74-15",
+   "jp": "へんじの期限は、のばしてもらえないこともないのですが、まだ迷いがあります。",
+   "es": "No es que no puedan alargarme el plazo de la respuesta, pero todavía tengo dudas.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "へんじ",
+     "v": "v:へんじ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "期限",
+     "r": "きげん",
+     "v": "v:期限"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "のばして",
+     "v": "v:のばす"
+    },
+    {
+     "t": "もらえない",
+     "v": "v:もらう"
+    },
+    {
+     "t": "ことも",
+     "g": "g:nai-koto-mo-nai"
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "迷い",
+     "r": "まよい",
+     "v": "v:迷い"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-koto-mo-nai"
+   ],
+   "build": {
+    "chunks": [
+     "へんじの期限は",
+     "のばしてもらえない",
+     "こともないのですが",
+     "まだ",
+     "迷いがあります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-16",
+   "jp": "引退しても、年金だけで、せいかつできないこともありません。",
+   "es": "Aunque me retire, con la jubilación sola no es que no pueda vivir.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "引退",
+     "r": "いんたい",
+     "v": "v:引退"
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "年金",
+     "r": "ねんきん",
+     "v": "v:年金"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せいかつ",
+     "v": "v:せいかつ"
+    },
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "ことも",
+     "g": "g:nai-koto-mo-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:nai-koto-mo-nai"
+   ],
+   "build": {
+    "chunks": [
+     "引退しても",
+     "年金だけで",
+     "せいかつできない",
+     "こともありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-17",
+   "jp": "非常にありがたいお話ですが、まだ決心できません。",
+   "es": "Es una propuesta que agradezco muchísimo, pero todavía no puedo decidirme.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "非常に",
+     "r": "ひじょうに",
+     "v": "v:非常に"
+    },
+    {
+     "t": "ありがたい",
+     "v": "v:ありがたい"
+    },
+    {
+     "t": "お話",
+     "r": "おはなし",
+     "v": "v:話"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "決心",
+     "r": "けっしん",
+     "v": "v:決心"
+    },
+    {
+     "t": "できません",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "非常に",
+     "ありがたいお話ですが",
+     "まだ",
+     "決心できません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u74-18",
+   "jp": "どうするかは、まだ未定ですが、ことわったら、本部は失望するでしょうか。",
+   "es": "Todavía no está definido qué voy a hacer, pero si digo que no, ¿la sede se decepcionará?",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "未定",
+     "r": "みてい",
+     "v": "v:未定"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ことわったら",
+     "v": "v:ことわる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "本部",
+     "r": "ほんぶ",
+     "v": "v:本部"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "失望",
+     "r": "しつぼう",
+     "v": "v:失望"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u74-19",
+   "jp": "二十歳のころは、月給をもらうと、みんなで万歳をしたものです。",
+   "es": "A los veinte, cuando cobrábamos el sueldo mensual, gritábamos «¡viva!» entre todos.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "二十歳",
+     "r": "はたち",
+     "v": "v:二十歳"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "月給",
+     "r": "げっきゅう",
+     "v": "v:月給"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "万歳",
+     "r": "ばんざい",
+     "v": "v:万歳"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ものです",
+     "g": "g:mono-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mono-da"
+   ],
+   "build": {
+    "chunks": [
+     "二十歳のころは",
+     "月給をもらうと",
+     "みんなで",
+     "万歳を",
+     "したものです"
+    ],
+    "alts": [
+     [
+      "二十歳のころは",
+      "みんなで",
+      "月給をもらうと",
+      "万歳を",
+      "したものです"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u74-20",
+   "jp": "こどものころは、よく迷子になったものですが、この年で、また迷子です。",
+   "es": "De chico me perdía seguido, y a esta edad estoy perdido otra vez.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "迷子",
+     "r": "まいご",
+     "v": "v:迷子"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ものです",
+     "g": "g:mono-da"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "年",
+     "r": "とし",
+     "v": "v:年"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "迷子",
+     "r": "まいご",
+     "v": "v:迷子"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:mono-da"
+   ]
+  },
+  {
+   "id": "s:u74-21",
+   "jp": "にもつが多くても、非常口の前におくわけにはいきませんよ。",
+   "es": "Aunque haya muchos bultos, no se pueden dejar delante de la salida de emergencia.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "にもつ",
+     "v": "v:にもつ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多くても",
+     "r": "おおくても",
+     "v": "v:多い"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "非常口",
+     "r": "ひじょうぐち",
+     "v": "v:非常口"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おく",
+     "v": "v:おく"
+    },
+    {
+     "t": "わけには",
+     "g": "g:wake-ni-wa-ikanai"
+    },
+    {
+     "t": "いきません",
+     "v": "v:行く"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-ni-wa-ikanai"
+   ],
+   "build": {
+    "chunks": [
+     "にもつが多くても",
+     "非常口の前に",
+     "おくわけには",
+     "いきませんよ"
+    ],
+    "alts": [
+     [
+      "非常口の前に",
+      "にもつが多くても",
+      "おくわけには",
+      "いきませんよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u74-22",
+   "jp": "おしえるのは、いやですか。",
+   "es": "¿Te disgusta enseñar?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "おしえる",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いや",
+     "v": "v:いや"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "Dos sobres",
+  "lines": [
+   {
+    "narr": "Las once de la noche, principios de julio. Mori pasa en camisa de manga corta a dejar las planillas del día. Debajo asoman dos sobres de la casa central de la cadena: uno abierto y otro todavía cerrado."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-01"
+   },
+   {
+    "narr": "Mori te señala con el dedo un renglón de la carta abierta y lo leés. Dice, más o menos, que cumple sesenta y cinco este año: puede jubilarse o, desde abril, formar encargados nuevos en el centro de capacitación."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-03"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u74-22"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-08"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-09"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u74-11"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u74-12"
+   },
+   {
+    "narr": "Mori se ríe de sí mismo y guarda el sobre cerrado en el cajón de la caja, debajo de los recibos."
+   }
+  ],
+  "recap": "La última vez que Mori tuvo su episodio fue en el hanami de abril: tomó la primera taza de té del puesto de Lucía y te agradeció por cuidar el local; vos le agradeciste a él. Quedó dicho que al día siguiente llegaba alguien nuevo al turno.",
+  "hook": "Mori deja el sobre cerrado en el cajón de la caja, debajo de los recibos. ¿Va a ir al control antes de que se lo recuerde alguien más?",
+  "questions": [
+   {
+    "q": "¿Qué le ofrece la cadena a Mori?",
+    "options": [
+     "Jubilarse en marzo o, desde abril, formar encargados nuevos",
+     "Mudarse a otro local de la cadena",
+     "Cobrar más por trabajar de noche"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué dice Mori que no puede faltar al local?",
+    "options": [
+     "Porque hay una norma: siempre tiene que haber alguien en el local",
+     "Porque nadie más sabe contar la caja",
+     "Porque la sede se lo prohibió"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dice el jugador sobre el control médico?",
+    "options": [
+     "Que no se puede seguir postergándolo",
+     "Que lo haga el año que viene",
+     "Que no hace falta ir"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

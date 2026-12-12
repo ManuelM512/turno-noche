@@ -1,0 +1,2439 @@
+{
+ "id": "u72",
+ "n": 72,
+ "level": "N3",
+ "title": "Las palabras exactas",
+ "theme": "Hablar en nombre de otro: 〜に対して, 〜として, たとえ〜ても",
+ "character": "c:yuki",
+ "intro": "Junio, dos de la mañana y lluvia fina. Yuki llega con la credencial del hospital todavía colgada y pide un té caliente aunque afuera haga calor; deja sobre la barra un glosario de términos médicos lleno de marcas.",
+ "vocab": [
+  {
+   "id": "v:診察",
+   "jp": "診察",
+   "kana": "しんさつ",
+   "es": [
+    "consulta médica (examen del médico)"
+   ],
+   "pos": "vs",
+   "note": "Lo que hace el médico al examinar; 受診 es lo que hace el paciente al ir."
+  },
+  {
+   "id": "v:診断",
+   "jp": "診断",
+   "kana": "しんだん",
+   "es": [
+    "diagnóstico"
+   ],
+   "pos": "vs",
+   "note": "診断書 = certificado médico."
+  },
+  {
+   "id": "v:健康診断",
+   "jp": "健康診断",
+   "kana": "けんこうしんだん",
+   "es": [
+    "chequeo médico (anual)"
+   ],
+   "pos": "n",
+   "note": "Se abrevia 健診; el control periódico de empresas y escuelas."
+  },
+  {
+   "id": "v:現状",
+   "jp": "現状",
+   "kana": "げんじょう",
+   "es": [
+    "situación actual"
+   ],
+   "pos": "n",
+   "note": "Cómo están hoy las cosas: 現状を伝える."
+  },
+  {
+   "id": "v:じょうたい",
+   "jp": "じょうたい",
+   "kana": "じょうたい",
+   "es": [
+    "estado (condición)"
+   ],
+   "pos": "n",
+   "note": "状態; 体の状態, 状態が悪い."
+  },
+  {
+   "id": "v:正確",
+   "jp": "正確",
+   "kana": "せいかく",
+   "es": [
+    "exacto (sin errores)"
+   ],
+   "pos": "adj-na",
+   "note": "正確. Suena igual que 性格／せいかく «carácter» (u54): par explícito."
+  },
+  {
+   "id": "v:伝わる",
+   "jp": "伝わる",
+   "kana": "つたわる",
+   "es": [
+    "transmitirse (llegar al otro)"
+   ],
+   "pos": "v5",
+   "note": "Intransitivo; par 伝える. 気持ちが伝わる: «el sentimiento llega»."
+  },
+  {
+   "id": "v:伝言",
+   "jp": "伝言",
+   "kana": "でんごん",
+   "es": [
+    "recado (mensaje que se deja)"
+   ],
+   "pos": "vs",
+   "note": "Mensaje dejado a través de otra persona: 伝言をお願いします."
+  },
+  {
+   "id": "v:感情",
+   "jp": "感情",
+   "kana": "かんじょう",
+   "es": [
+    "emoción (sentimiento)"
+   ],
+   "pos": "n",
+   "note": "Lo que se siente en general; más amplio que 気持ち."
+  },
+  {
+   "id": "v:同情",
+   "jp": "同情",
+   "kana": "どうじょう",
+   "es": [
+    "compasión (lástima)"
+   ],
+   "pos": "vs",
+   "note": "同情する: sentir pena por el otro; ojo, a veces suena a superioridad."
+  },
+  {
+   "id": "v:事情",
+   "jp": "事情",
+   "kana": "じじょう",
+   "es": [
+    "circunstancias (motivos de fondo)"
+   ],
+   "pos": "n",
+   "note": "Lo que explica una situación: 事情がある; 家庭の事情."
+  },
+  {
+   "id": "v:感心",
+   "jp": "感心",
+   "kana": "かんしん",
+   "es": [
+    "admirarse (reconocer el mérito)"
+   ],
+   "pos": "vs",
+   "note": "Admiración ante algo bien hecho; con tono de quien evalúa desde arriba."
+  },
+  {
+   "id": "v:冷静",
+   "jp": "冷静",
+   "kana": "れいせい",
+   "es": [
+    "sereno (que no pierde la calma)"
+   ],
+   "pos": "adj-na",
+   "note": "冷静な人; 冷静に考える."
+  },
+  {
+   "id": "v:安静",
+   "jp": "安静",
+   "kana": "あんせい",
+   "es": [
+    "reposo (guardar quietud)"
+   ],
+   "pos": "n",
+   "note": "Indicación médica: 安静にする."
+  },
+  {
+   "id": "v:疑う",
+   "jp": "疑う",
+   "kana": "うたがう",
+   "es": [
+    "dudar (sospechar)"
+   ],
+   "pos": "v5",
+   "note": "Dudar de la veracidad de algo o sospechar de alguien."
+  },
+  {
+   "id": "v:疑問",
+   "jp": "疑問",
+   "kana": "ぎもん",
+   "es": [
+    "duda (pregunta en la mente)"
+   ],
+   "pos": "n",
+   "note": "Algo que uno se pregunta: 疑問に思う."
+  },
+  {
+   "id": "v:立場",
+   "jp": "立場",
+   "kana": "たちば",
+   "es": [
+    "posición (el lugar que uno ocupa)"
+   ],
+   "pos": "n",
+   "note": "Rol o situación de alguien frente a un asunto: 私の立場では…"
+  },
+  {
+   "id": "v:中立",
+   "jp": "中立",
+   "kana": "ちゅうりつ",
+   "es": [
+    "neutralidad"
+   ],
+   "pos": "n",
+   "note": "No tomar partido."
+  },
+  {
+   "id": "v:かんじゃ",
+   "jp": "かんじゃ",
+   "kana": "かんじゃ",
+   "es": [
+    "paciente (el que se atiende)"
+   ],
+   "pos": "n",
+   "note": "患者; el enfermo visto desde el hospital."
+  },
+  {
+   "id": "v:じんぞう",
+   "jp": "じんぞう",
+   "kana": "じんぞう",
+   "es": [
+    "riñón"
+   ],
+   "pos": "n",
+   "note": "腎臓; órgano."
+  },
+  {
+   "id": "v:とうせき",
+   "jp": "とうせき",
+   "kana": "とうせき",
+   "es": [
+    "diálisis"
+   ],
+   "pos": "vs",
+   "note": "透析; とうせきを受ける."
+  },
+  {
+   "id": "v:しょうじょう",
+   "jp": "しょうじょう",
+   "kana": "しょうじょう",
+   "es": [
+    "síntoma"
+   ],
+   "pos": "n",
+   "note": "症状."
+  },
+  {
+   "id": "v:言いかえる",
+   "jp": "言いかえる",
+   "kana": "いいかえる",
+   "es": [
+    "reformular (decir con otras palabras)"
+   ],
+   "pos": "v1",
+   "note": "言い換える; 言いかえると = «dicho de otro modo»."
+  },
+  {
+   "id": "v:あいまい",
+   "jp": "あいまい",
+   "kana": "あいまい",
+   "es": [
+    "ambiguo (poco claro)"
+   ],
+   "pos": "adj-na",
+   "note": "曖昧; una respuesta o una actitud sin definirse."
+  },
+  {
+   "id": "v:やわらげる",
+   "jp": "やわらげる",
+   "kana": "やわらげる",
+   "es": [
+    "suavizar (hacer menos duro)"
+   ],
+   "pos": "v1",
+   "note": "和らげる; 表現をやわらげる."
+  },
+  {
+   "id": "v:つげる",
+   "jp": "つげる",
+   "kana": "つげる",
+   "es": [
+    "comunicar (anunciar con formalidad)"
+   ],
+   "pos": "v1",
+   "note": "告げる; 事実を告げる, 別れを告げる."
+  },
+  {
+   "id": "v:本音",
+   "jp": "本音",
+   "kana": "ほんね",
+   "es": [
+    "lo que uno piensa de verdad"
+   ],
+   "pos": "n",
+   "note": "Par de 建前: lo que se siente de verdad frente a lo que se dice."
+  },
+  {
+   "id": "v:建前",
+   "jp": "建前",
+   "kana": "たてまえ",
+   "es": [
+    "postura de cara afuera (lo que se debe decir)"
+   ],
+   "pos": "n",
+   "note": "Lo que se dice por convención social; par de 本音."
+  },
+  {
+   "id": "v:共感",
+   "jp": "共感",
+   "kana": "きょうかん",
+   "es": [
+    "empatía (sentir lo mismo que el otro)"
+   ],
+   "pos": "vs",
+   "note": "共感する: ponerse en el lugar del otro y coincidir con su sentir."
+  },
+  {
+   "id": "v:情けない",
+   "jp": "情けない",
+   "kana": "なさけない",
+   "es": [
+    "lamentable (que da vergüenza)"
+   ],
+   "pos": "adj-i",
+   "note": "Para algo penoso o poco digno; también sobre uno mismo."
+  },
+  {
+   "id": "v:むね",
+   "jp": "むね",
+   "kana": "むね",
+   "es": [
+    "pecho (parte del cuerpo y del corazón)"
+   ],
+   "pos": "n",
+   "note": "胸; 胸が痛い = «me duele el pecho» o «me duele el corazón»."
+  },
+  {
+   "id": "v:心ぼそい",
+   "jp": "心ぼそい",
+   "kana": "こころぼそい",
+   "es": [
+    "desamparado (sin apoyo, inseguro)"
+   ],
+   "pos": "adj-i",
+   "note": "心細い; sensación de estar solo y sin respaldo."
+  },
+  {
+   "id": "v:断言",
+   "jp": "断言",
+   "kana": "だんげん",
+   "es": [
+    "afirmar de modo categórico"
+   ],
+   "pos": "vs",
+   "note": "Decir algo con seguridad total; con ない, 断言はできない = «no puedo asegurarlo»."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:察",
+   "ch": "察",
+   "es": [
+    "observar",
+    "examinar de cerca"
+   ],
+   "on": [
+    "サツ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "宀",
+     "es": "techo (de una casa)"
+    },
+    {
+     "p": "祭",
+     "es": "una fiesta: carne, una mano y un altar (示)"
+    }
+   ],
+   "mn": "Bajo un techo (宀) se prepara una fiesta (祭) y se mira todo de cerca, con atención: observar. En 診察 el médico observa al paciente; se lee サツ.",
+   "words": [
+    "v:診察"
+   ],
+   "confuse": [
+    "j:室"
+   ]
+  },
+  {
+   "id": "j:断",
+   "ch": "断",
+   "es": [
+    "cortar",
+    "decidir con firmeza"
+   ],
+   "on": [
+    "ダン"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "㡭",
+     "es": "una madeja de hilos cortados"
+    },
+    {
+     "p": "斤",
+     "es": "hacha"
+    }
+   ],
+   "mn": "Un hacha (斤) que corta una madeja de hilos (㡭) de un solo golpe: cortar, decidir sin vueltas. Se lee ダン en 診断, 健康診断 y 断言.",
+   "words": [
+    "v:診断",
+    "v:健康診断",
+    "v:断言"
+   ],
+   "confuse": [
+    "j:新"
+   ]
+  },
+  {
+   "id": "j:状",
+   "ch": "状",
+   "es": [
+    "estado",
+    "aspecto"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "丬",
+     "es": "una tabla parada, como una cama de costado"
+    },
+    {
+     "p": "犬",
+     "es": "un perro"
+    }
+   ],
+   "mn": "Un perro (犬) al lado de una tabla parada (丬): se mira cómo está la cosa, su estado. Se lee ジョウ en 現状.",
+   "words": [
+    "v:現状"
+   ],
+   "confuse": [
+    "j:犬"
+   ]
+  },
+  {
+   "id": "j:確",
+   "ch": "確",
+   "es": [
+    "seguro",
+    "comprobar"
+   ],
+   "on": [
+    "カク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "石",
+     "es": "una piedra"
+    },
+    {
+     "p": "隺",
+     "es": "un pájaro (隹) bajo un toldo"
+    }
+   ],
+   "mn": "Una piedra (石) y un pájaro bajo un toldo (隺): firme como la roca y bien a la vista, seguro, exacto. Se lee カク en 正確.",
+   "words": [
+    "v:正確"
+   ]
+  },
+  {
+   "id": "j:伝",
+   "ch": "伝",
+   "es": [
+    "transmitir"
+   ],
+   "on": [
+    "デン"
+   ],
+   "kun": [
+    "つた"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "云",
+     "es": "una vuelta que se enrolla"
+    }
+   ],
+   "mn": "Una persona (亻) y una vuelta que se enrolla (云): el recado que va pasando, vuelta a vuelta, de una persona a otra: transmitir. Se lee デン en 伝言 y つた en 伝わる.",
+   "words": [
+    "v:伝わる",
+    "v:伝言"
+   ],
+   "confuse": [
+    "j:転"
+   ]
+  },
+  {
+   "id": "j:情",
+   "ch": "情",
+   "es": [
+    "sentimiento",
+    "compasión"
+   ],
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "なさ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "忄",
+     "es": "corazón (a la izquierda)"
+    },
+    {
+     "p": "青",
+     "es": "azul"
+    }
+   ],
+   "mn": "Un corazón (忄) junto al azul (青) de un sentimiento claro: lo que se siente por dentro, la emoción y la compasión. Se lee ジョウ en 感情, 同情 y 事情, y なさ en 情けない.",
+   "words": [
+    "v:感情",
+    "v:同情",
+    "v:事情",
+    "v:情けない"
+   ],
+   "confuse": [
+    "j:青"
+   ]
+  },
+  {
+   "id": "j:感",
+   "ch": "感",
+   "es": [
+    "sentir"
+   ],
+   "on": [
+    "カン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "咸",
+     "es": "algo que golpea y resuena"
+    },
+    {
+     "p": "心",
+     "es": "corazón"
+    }
+   ],
+   "mn": "Algo que golpea y resuena arriba (咸) y llega hasta el corazón (心): sentir, sentirse tocado. Se lee カン en 感情, 感心 y 共感.",
+   "words": [
+    "v:感情",
+    "v:感心",
+    "v:共感"
+   ]
+  },
+  {
+   "id": "j:冷",
+   "ch": "冷",
+   "es": [
+    "frío",
+    "enfriar"
+   ],
+   "on": [
+    "レイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "冫",
+     "es": "dos gotas de hielo"
+    },
+    {
+     "p": "令",
+     "es": "una orden"
+    }
+   ],
+   "mn": "Dos gotas de hielo (冫) y una orden (令): la orden de enfriar la cabeza y mantener la calma. Se lee レイ en 冷静.",
+   "words": [
+    "v:冷静"
+   ]
+  },
+  {
+   "id": "j:静",
+   "ch": "静",
+   "es": [
+    "quieto",
+    "calmo"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "青",
+     "es": "azul"
+    },
+    {
+     "p": "争",
+     "es": "una pelea"
+    }
+   ],
+   "mn": "Lo azul (青) que queda después de la pelea (争): todo se aquietó y vuelve la calma. Se lee セイ en 冷静 y 安静.",
+   "words": [
+    "v:冷静",
+    "v:安静"
+   ],
+   "confuse": [
+    "j:青"
+   ]
+  },
+  {
+   "id": "j:疑",
+   "ch": "疑",
+   "es": [
+    "dudar"
+   ],
+   "on": [
+    "ギ"
+   ],
+   "kun": [
+    "うたが"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "疑",
+     "es": "a la izquierda se ve una flecha (矢); a la derecha, trazos que giran como quien no sabe adónde apuntar"
+    }
+   ],
+   "mn": "Una flecha (矢) y trazos que giran, como quien no sabe adónde apuntar: dudar. Se lee ギ en 疑問 y うたが en 疑う.",
+   "words": [
+    "v:疑う",
+    "v:疑問"
+   ],
+   "confuse": [
+    "j:知"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ni-taishite",
+   "title": "〜に対して／〜に対する — hacia, frente a; en cambio",
+   "pattern": "[sust] に たいして／に たいする [sust]",
+   "explain": "〜にたいして marca hacia quién o hacia qué va una actitud o un trato: お客さんにたいしてていねいに話す, かんじゃさんにたいして同情する. Con un sustantivo detrás se usa にたいする (かんじゃさんにたいする同情). También pone dos cosas frente a frente, como un «mientras que»: 先生がはっきり言ったのにたいして、わたしは言いかえてしまった. El error típico es ponerlo en cualquier に (×友だちにたいして電話した): se usa cuando hay una actitud, un trato o un contraste, no para el simple «a quién».",
+   "contrast": "〜にとって (u67) es el punto de vista de alguien («para el paciente, el hospital es un lugar que asusta»); 〜にたいして es hacia quién va una actitud o con qué se contrasta. Comparalo: かんじゃさんにとって (cómo lo vive él) y かんじゃさんにたいして (lo que otros sienten o hacen hacia él)."
+  },
+  {
+   "id": "g:to-shite",
+   "title": "〜として — como, en calidad de",
+   "pattern": "[sust] と して",
+   "explain": "〜として dice en qué papel o con qué calidad alguien actúa: つうやくとして, いしゃとして, 人として. Es «como intérprete», «en mi función de…». Con は, 〜としては marca desde qué papel se habla: わたしとしては («en lo que a mí respecta»), 建前としては («en teoría, de cara afuera»). El error típico es traducirlo siempre como «como» de comparación: acá no se compara, se dice qué papel se ocupa.",
+   "contrast": "Tres palabras que se parecen: わたしにとって («desde mi punto de vista», u67), わたしにたいして («hacia mí») y わたしとして («en mi papel»). No lo confundas tampoco con 〜としたら (u69), que es «suponiendo que»: ahí と es de と する y va con una oración, no con un sustantivo."
+  },
+  {
+   "id": "g:tatoe-temo",
+   "title": "たとえ〜ても — aunque (supongamos que)…, igual",
+   "pattern": "たとえ [verbo て／adj くて／sust で] も",
+   "explain": "たとえ…ても imagina un caso extremo y dice que igual no cambia nada: たとえつらくても、そのままつたえなければならない. Se arma con la forma て + も (つらくても, 同情しても, 本音でも) y se pone たとえ al principio. Lo que sigue suele ser una regla o una decisión firme (〜なければならない, 〜てはいけない, 〜つもりだ). El error típico es poner たとえ y después una razón con から o ので: たとえ pide ても.",
+   "contrast": "〜ても (u60) solo ya significa «aunque», para hechos o para hipótesis. たとえ lo refuerza: avisa desde el principio que es una hipótesis, aun la más extrema, y que igual no cambia nada. 〜のに (u59) es distinto: se queja de algo que ya pasó o que es un hecho; たとえ…ても habla de algo que podría pasar."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u72-01",
+   "jp": "先生は、午後の診察で、かんじゃさんにたいして、現状をはっきりつげた。",
+   "es": "En la consulta de la tarde, el doctor le comunicó al paciente su situación actual, sin rodeos.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "v": "v:午後"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "診察",
+     "r": "しんさつ",
+     "v": "v:診察"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "にたいして",
+     "g": "g:ni-taishite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "現状",
+     "r": "げんじょう",
+     "v": "v:現状"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "はっきり",
+     "v": "v:はっきり"
+    },
+    {
+     "t": "つげた",
+     "v": "v:つげる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-taishite"
+   ],
+   "build": {
+    "chunks": [
+     "先生は",
+     "午後の診察で",
+     "かんじゃさんにたいして",
+     "現状を",
+     "はっきり",
+     "つげた"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-02",
+   "jp": "「じんぞうのじょうたいがわるいので、もうすぐ、とうせきがひつようになります」と先生は言った。",
+   "es": "«Como los riñones están en mal estado, dentro de poco va a hacer falta la diálisis», dijo el doctor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "じんぞう",
+     "v": "v:じんぞう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "じょうたい",
+     "v": "v:じょうたい"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "わるい",
+     "v": "v:わるい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もうすぐ",
+     "v": "v:もうすぐ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "とうせき",
+     "v": "v:とうせき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なります",
+     "v": "v:なる"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-03",
+   "jp": "先生がはっきり言ったのにたいして、わたしは「かもしれません」と言いかえてしまった。",
+   "es": "El doctor lo dijo sin rodeos, mientras que yo lo reformulé con un «quizás».",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "はっきり",
+     "v": "v:はっきり"
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "にたいして",
+     "g": "g:ni-taishite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "「",
+     "x": true
+    },
+    {
+     "t": "かもしれません"
+    },
+    {
+     "t": "」",
+     "x": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言いかえて",
+     "r": "いいかえて",
+     "v": "v:言いかえる"
+    },
+    {
+     "t": "しまった"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-taishite"
+   ]
+  },
+  {
+   "id": "s:u72-04",
+   "jp": "心ぼそそうなかんじゃさんの不安を、あいまいな言い方でやわらげたかったんだ。",
+   "es": "El paciente se veía desamparado, y quise aliviarle la inquietud con una forma de decir ambigua.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "心ぼそ",
+     "r": "こころぼそ",
+     "v": "v:心ぼそい"
+    },
+    {
+     "t": "そう"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "不安",
+     "r": "ふあん",
+     "v": "v:不安"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "あいまい",
+     "v": "v:あいまい"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "言い方",
+     "r": "いいかた",
+     "v": "v:言い方"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "やわらげたかった",
+     "v": "v:やわらげる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-05",
+   "jp": "つうやくとして、先生のことばは、ぜんぶ正確につたえなければならない。",
+   "es": "Como intérprete, tengo que transmitir con exactitud todas las palabras del doctor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぜんぶ",
+     "v": "v:ぜんぶ"
+    },
+    {
+     "t": "正確",
+     "r": "せいかく",
+     "v": "v:正確"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "つたえなければ",
+     "v": "v:つたえる"
+    },
+    {
+     "t": "ならない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite"
+   ],
+   "build": {
+    "chunks": [
+     "つうやくとして",
+     "先生のことばは",
+     "ぜんぶ",
+     "正確に",
+     "つたえなければならない"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-06",
+   "jp": "たとえつらくても、診断をそのままつたえるのが、つうやくのしごとだ。",
+   "es": "Aunque sea duro, el trabajo del intérprete es transmitir el diagnóstico tal cual.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "たとえ",
+     "g": "g:tatoe-temo"
+    },
+    {
+     "t": "つらくても",
+     "v": "v:つらい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "診断",
+     "r": "しんだん",
+     "v": "v:診断"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "まま"
+    },
+    {
+     "t": "つたえる",
+     "v": "v:つたえる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tatoe-temo"
+   ],
+   "build": {
+    "chunks": [
+     "たとえつらくても",
+     "診断を",
+     "そのまま",
+     "つたえるのが",
+     "つうやくのしごとだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-07",
+   "jp": "たとえどんな事情があっても、先生のことばを言いかえてはいけない。",
+   "es": "Aunque haya los motivos que haya, no se puede reformular lo que dijo el doctor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "たとえ",
+     "g": "g:tatoe-temo"
+    },
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "事情",
+     "r": "じじょう",
+     "v": "v:事情"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あっても",
+     "v": "v:ある"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "言いかえて",
+     "r": "いいかえて",
+     "v": "v:言いかえる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いけない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tatoe-temo"
+   ]
+  },
+  {
+   "id": "s:u72-08",
+   "jp": "かんじゃさんにたいする同情と、つうやくのしごとは、ちがう話だ。",
+   "es": "Sentir compasión por el paciente y el trabajo de intérprete son cosas distintas.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "にたいする",
+     "g": "g:ni-taishite"
+    },
+    {
+     "t": "同情",
+     "r": "どうじょう",
+     "v": "v:同情"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちがう",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "話",
+     "r": "はなし",
+     "v": "v:話"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-taishite"
+   ],
+   "build": {
+    "chunks": [
+     "かんじゃさんにたいする",
+     "同情と",
+     "つうやくのしごとは",
+     "ちがう話だ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-09",
+   "jp": "それは、つうやくとしてじゃなくて、人としておもったことだよね。",
+   "es": "Eso lo pensaste no como intérprete, sino como persona, ¿no?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "それ",
+     "v": "v:それ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "じゃなくて"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "おもった",
+     "v": "v:おもう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite"
+   ]
+  },
+  {
+   "id": "s:u72-10",
+   "jp": "たとえねむれなくても、よこになって、休んだほうがいいよ。",
+   "es": "Aunque no puedas dormir, acostate un rato y descansá.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "たとえ",
+     "g": "g:tatoe-temo"
+    },
+    {
+     "t": "ねむれなくても",
+     "v": "v:ねむる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よこ",
+     "v": "v:よこ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なって",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "休んだ",
+     "r": "やすんだ",
+     "v": "v:休む"
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tatoe-temo"
+   ],
+   "build": {
+    "chunks": [
+     "たとえ",
+     "ねむれなくても",
+     "よこになって",
+     "休んだほうがいいよ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-11",
+   "jp": "つうやくとして、どちらの立場にも立たないで、冷静でいなければならない。",
+   "es": "Como intérprete, tengo que mantenerme serena, sin ponerme del lado de nadie.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どちら",
+     "v": "v:どちら"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "立場",
+     "r": "たちば",
+     "v": "v:立場"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "立たないで",
+     "r": "たたないで",
+     "v": "v:立つ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "冷静",
+     "r": "れいせい",
+     "v": "v:冷静"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "いなければ",
+     "v": "v:いる"
+    },
+    {
+     "t": "ならない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite"
+   ]
+  },
+  {
+   "id": "s:u72-12",
+   "jp": "建前としては、つうやくは中立で、自分の感情を出さないことになっている。",
+   "es": "En teoría, se supone que el intérprete es neutral y no muestra sus emociones.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "建前",
+     "r": "たてまえ",
+     "v": "v:建前"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "中立",
+     "r": "ちゅうりつ",
+     "v": "v:中立"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "感情",
+     "r": "かんじょう",
+     "v": "v:感情"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "出さない",
+     "r": "ださない",
+     "v": "v:出す"
+    },
+    {
+     "t": "ことになっている"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite"
+   ]
+  },
+  {
+   "id": "s:u72-13",
+   "jp": "たとえ本音でも、つうやくが言ってはいけないことがある。",
+   "es": "Aunque sea lo que uno piensa de verdad, hay cosas que un intérprete no puede decir.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "たとえ",
+     "g": "g:tatoe-temo"
+    },
+    {
+     "t": "本音",
+     "r": "ほんね",
+     "v": "v:本音"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "言って",
+     "r": "いって",
+     "v": "v:言う"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いけない"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:tatoe-temo"
+   ],
+   "build": {
+    "chunks": [
+     "たとえ",
+     "本音でも",
+     "つうやくが",
+     "言っては",
+     "いけないことが",
+     "ある"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-14",
+   "jp": "かんじゃさんにたいして共感するのは、人として、ふつうのことだよ。",
+   "es": "Sentir empatía hacia el paciente es normal, como persona.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "にたいして",
+     "g": "g:ni-taishite"
+    },
+    {
+     "t": "共感",
+     "r": "きょうかん",
+     "v": "v:共感"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ふつう",
+     "v": "v:ふつう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-taishite",
+    "g:to-shite"
+   ]
+  },
+  {
+   "id": "s:u72-15",
+   "jp": "あのときのことを思い出すと、むねがいたくて、自分が情けない。",
+   "es": "Cuando me acuerdo de ese momento, me duele el pecho y me siento lamentable.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "あの",
+     "v": "v:あの"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "思い出す",
+     "r": "おもいだす",
+     "v": "v:思い出す"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "むね",
+     "v": "v:むね"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いたくて",
+     "v": "v:いたい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "情けない",
+     "r": "なさけない",
+     "v": "v:情けない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-16",
+   "jp": "言いかえたことに、自分ですぐ気付いたのには、感心したよ。",
+   "es": "Me admiró que te dieras cuenta sola, enseguida, de que lo habías reformulado.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "言いかえた",
+     "r": "いいかえた",
+     "v": "v:言いかえる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "すぐ",
+     "v": "v:すぐ"
+    },
+    {
+     "t": "気付いた",
+     "r": "きづいた",
+     "v": "v:気付く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "感心",
+     "r": "かんしん",
+     "v": "v:感心"
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-17",
+   "jp": "ほんとうのことが分かったら、かんじゃさんは、わたしを疑うかもしれない。",
+   "es": "Si el paciente se entera de la verdad, quizás desconfíe de mí.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "ほんとう",
+     "v": "v:ほんとう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "分かったら",
+     "v": "v:分かる",
+     "r": "わかったら"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かんじゃ",
+     "v": "v:かんじゃ"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "疑う",
+     "r": "うたがう",
+     "v": "v:疑う"
+    },
+    {
+     "t": "かもしれない"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-18",
+   "jp": "つうやくが言いかえたら、伝言ゲームみたいに、先生の言ったことが伝わらなくなる。",
+   "es": "Si el intérprete reformula, como en el teléfono descompuesto, lo que dijo el doctor deja de llegar.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "言いかえたら",
+     "r": "いいかえたら",
+     "v": "v:言いかえる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "伝言",
+     "r": "でんごん",
+     "v": "v:伝言"
+    },
+    {
+     "t": "ゲーム",
+     "v": "v:ゲーム"
+    },
+    {
+     "t": "みたいに"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "言った",
+     "r": "いった",
+     "v": "v:言う"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "伝わらなく",
+     "r": "つたわらなく",
+     "v": "v:伝わる"
+    },
+    {
+     "t": "なる",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-19",
+   "jp": "わたしには、だいじょうぶだと断言することはできない。",
+   "es": "Yo no puedo asegurar que vaya a estar bien.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だいじょうぶ",
+     "v": "v:だいじょうぶ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "断言",
+     "r": "だんげん",
+     "v": "v:断言"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "わたしには",
+     "だいじょうぶだと",
+     "断言する",
+     "ことは",
+     "できない"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u72-20",
+   "jp": "二週間したら、また診察があるけど、先生に言うべきかどうか、まだきめられない。",
+   "es": "En dos semanas hay otra consulta, pero todavía no puedo decidir si debería decírselo al doctor.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "二",
+     "r": "に",
+     "v": "v:二"
+    },
+    {
+     "t": "週間",
+     "r": "しゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "したら",
+     "v": "v:する"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "診察",
+     "r": "しんさつ",
+     "v": "v:診察"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言う",
+     "r": "いう",
+     "v": "v:言う"
+    },
+    {
+     "t": "べき"
+    },
+    {
+     "t": "かどうか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "まだ",
+     "v": "v:まだ"
+    },
+    {
+     "t": "きめられない",
+     "v": "v:きめる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-21",
+   "jp": "このノートには、安静、しょうじょう、健康診断など、びょういんのことばが書いてある。",
+   "es": "En este cuaderno hay anotadas palabras del hospital, como reposo, síntoma y chequeo médico.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "安静",
+     "r": "あんせい",
+     "v": "v:安静"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しょうじょう",
+     "v": "v:しょうじょう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "健康診断",
+     "r": "けんこうしんだん",
+     "v": "v:健康診断"
+    },
+    {
+     "t": "など"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "びょういん",
+     "v": "v:びょういん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ことば",
+     "v": "v:ことば"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u72-22",
+   "jp": "大学院に受かったら、つうやくとして、もっとべんきょうしたい。",
+   "es": "Si apruebo el posgrado, como intérprete quiero estudiar más.",
+   "who": "c:yuki",
+   "tokens": [
+    {
+     "t": "大学院",
+     "r": "だいがくいん",
+     "v": "v:大学院"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "受かったら",
+     "r": "うかったら",
+     "v": "v:受かる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "つうやく",
+     "v": "v:つうやく"
+    },
+    {
+     "t": "として",
+     "g": "g:to-shite"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "べんきょう",
+     "v": "v:べんきょう"
+    },
+    {
+     "t": "したい",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shite"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Las palabras exactas",
+  "lines": [
+   {
+    "narr": "Son las dos de la mañana y llueve fino. Yuki llega con la credencial del hospital todavía colgada, pide un té caliente aunque afuera haga calor y deja sobre el mostrador un glosario de términos médicos lleno de marcas. Esta tarde interpretó una consulta para el señor Ramos, un paciente peruano que trabaja de noche en la fábrica de bentos que abastece al local."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-01"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-02"
+   },
+   {
+    "narr": "Yuki tradujo. Pero la frase no le salió como la había dicho el médico."
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-03"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-04"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u72-09"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-05"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-06"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u72-10"
+   },
+   {
+    "who": "c:yuki",
+    "s": "s:u72-20"
+   },
+   {
+    "narr": "Yuki da vuelta una página del glosario sin leerla. Afuera, la lluvia sigue igual de fina."
+   }
+  ],
+  "recap": "La última vez, Yuki volvió de Buenos Aires con el pelo corto y alfajores aplastados: decidió especializarse en interpretación médica y la facultad la mandó de practicante al hospital del barrio. Y te dijo que el local estaba igual que siempre, pero vos no.",
+  "hook": "Yuki tiene otra cita con el señor Ramos dentro de dos semanas. ¿Le va a contar al médico lo que cambió?",
+  "questions": [
+   {
+    "q": "¿Qué hizo Yuki con la frase del médico al interpretarla?",
+    "options": [
+     "La dijo como una posibilidad («quizás»), más suave que el médico",
+     "La tradujo palabra por palabra",
+     "Se negó a traducirla"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Por qué piensa Yuki que no debía hacerlo?",
+    "options": [
+     "Porque como intérprete tiene que transmitir todo con exactitud, aunque sea duro",
+     "Porque el médico se lo había prohibido",
+     "Porque el paciente hablaba japonés"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué le dice el jugador a Yuki?",
+    "options": [
+     "Que se acueste a descansar aunque no pueda dormir",
+     "Que deje el hospital",
+     "Que llame al señor Ramos"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

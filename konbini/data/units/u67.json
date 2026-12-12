@@ -1,0 +1,2662 @@
+{
+ "id": "u67",
+ "n": 67,
+ "level": "N3",
+ "title": "Primero de secundaria",
+ "theme": "Comparar y ubicarse: 〜っぽい, 〜にとって, 〜だけでなく, 〜に比べて",
+ "character": "c:ken",
+ "intro": "Fines de abril. Ken entra con el uniforme de la secundaria todavía tieso y una mochila más grande que la del año pasado; deja sobre la barra de la ventana un formulario de inscripción a un club.",
+ "vocab": [
+  {
+   "id": "v:部活",
+   "jp": "部活",
+   "kana": "ぶかつ",
+   "es": [
+    "club escolar (actividad extracurricular)"
+   ],
+   "pos": "n",
+   "note": "Corto de 部活動. Se hace después de clase y es central en la vida escolar japonesa."
+  },
+  {
+   "id": "v:部員",
+   "jp": "部員",
+   "kana": "ぶいん",
+   "es": [
+    "integrante de un club"
+   ],
+   "pos": "n",
+   "note": "Miembro de un club o equipo: サッカー部の部員."
+  },
+  {
+   "id": "v:体育",
+   "jp": "体育",
+   "kana": "たいいく",
+   "es": [
+    "educación física (la materia)"
+   ],
+   "pos": "n",
+   "note": "La clase de gimnasia en la escuela."
+  },
+  {
+   "id": "v:体育館",
+   "jp": "体育館",
+   "kana": "たいいくかん",
+   "es": [
+    "gimnasio (cubierto, de la escuela)"
+   ],
+   "pos": "n",
+   "note": "El gimnasio cubierto de la escuela; también sirve para actos y ceremonias."
+  },
+  {
+   "id": "v:教育",
+   "jp": "教育",
+   "kana": "きょういく",
+   "es": [
+    "educación (formación, el sistema)"
+   ],
+   "pos": "vs",
+   "note": "Enseñar y formar en general: 教育を受ける. No es «buenos modales»."
+  },
+  {
+   "id": "v:科目",
+   "jp": "科目",
+   "kana": "かもく",
+   "es": [
+    "asignatura (materia de estudio)"
+   ],
+   "pos": "n",
+   "note": "Cada materia del plan de estudios: 好きな科目."
+  },
+  {
+   "id": "v:理科",
+   "jp": "理科",
+   "kana": "りか",
+   "es": [
+    "ciencias naturales (la materia)"
+   ],
+   "pos": "n",
+   "note": "Física, química, biología y ciencias de la tierra en la escuela."
+  },
+  {
+   "id": "v:教科書",
+   "jp": "教科書",
+   "kana": "きょうかしょ",
+   "es": [
+    "libro de texto"
+   ],
+   "pos": "n",
+   "note": "か sin rendaku: きょうかしょ."
+  },
+  {
+   "id": "v:生徒",
+   "jp": "生徒",
+   "kana": "せいと",
+   "es": [
+    "alumno (de secundaria básica o superior)"
+   ],
+   "pos": "n",
+   "note": "En la primaria se dice 児童; en la universidad, 学生."
+  },
+  {
+   "id": "v:徒歩",
+   "jp": "徒歩",
+   "kana": "とほ",
+   "es": [
+    "a pie (yendo caminando)"
+   ],
+   "pos": "n",
+   "note": "駅から徒歩五分: cinco minutos caminando desde la estación."
+  },
+  {
+   "id": "v:出席",
+   "jp": "出席",
+   "kana": "しゅっせき",
+   "es": [
+    "asistir (estar presente en clase o reunión)"
+   ],
+   "pos": "vs",
+   "note": "Par de 欠席."
+  },
+  {
+   "id": "v:欠席",
+   "jp": "欠席",
+   "kana": "けっせき",
+   "es": [
+    "faltar (no asistir)"
+   ],
+   "pos": "vs",
+   "note": "Ausentarse de clase o reunión. Par de 出席."
+  },
+  {
+   "id": "v:席がえ",
+   "jp": "席がえ",
+   "kana": "せきがえ",
+   "es": [
+    "cambio de asientos (en el aula)"
+   ],
+   "pos": "vs",
+   "note": "席替え; え en kana. Se hace cada tanto en la escuela."
+  },
+  {
+   "id": "v:〜組",
+   "jp": "〜組",
+   "kana": "くみ",
+   "es": [
+    "clase (el grupo o división del curso)"
+   ],
+   "pos": "ctr",
+   "note": "Se cuenta: 一年二組 = primer año, división 2. Detrás de un sustantivo suele sonar ぐみ (番組)."
+  },
+  {
+   "id": "v:番組",
+   "jp": "番組",
+   "kana": "ばんぐみ",
+   "es": [
+    "programa (de tele o radio)"
+   ],
+   "pos": "n",
+   "note": "Rendaku: ばん＋ぐみ."
+  },
+  {
+   "id": "v:組む",
+   "jp": "組む",
+   "kana": "くむ",
+   "es": [
+    "juntarse (armar equipo, hacer pareja)"
+   ],
+   "pos": "v5",
+   "note": "Godan. También cruzar (うでを組む) y armar (計画を組む)."
+  },
+  {
+   "id": "v:〜君",
+   "jp": "〜君",
+   "kana": "くん",
+   "es": [
+    "-kun (sufijo para chicos o subordinados)"
+   ],
+   "pos": "ctr",
+   "note": "Sufijo de nombre, más bien para varones jóvenes. きみ (u52) es otra palabra."
+  },
+  {
+   "id": "v:数字",
+   "jp": "数字",
+   "kana": "すうじ",
+   "es": [
+    "cifra (número escrito)"
+   ],
+   "pos": "n",
+   "note": "El símbolo o dígito: 数字を書く."
+  },
+  {
+   "id": "v:人数",
+   "jp": "人数",
+   "kana": "にんずう",
+   "es": [
+    "cantidad de personas"
+   ],
+   "pos": "n",
+   "note": "Se lee にんずう, no ひとかず."
+  },
+  {
+   "id": "v:遊び",
+   "jp": "遊び",
+   "kana": "あそび",
+   "es": [
+    "juego (pasatiempo, diversión)"
+   ],
+   "pos": "n",
+   "note": "Sustantivo de あそぶ: 遊びに行く."
+  },
+  {
+   "id": "v:たんにん",
+   "jp": "たんにん",
+   "kana": "たんにん",
+   "es": [
+    "profesor a cargo (del curso)"
+   ],
+   "pos": "n",
+   "note": "担任; se escribe en kana porque 担 no se enseña. 担任の先生."
+  },
+  {
+   "id": "v:中学",
+   "jp": "中学",
+   "kana": "ちゅうがく",
+   "es": [
+    "secundaria básica (de 12 a 15 años)"
+   ],
+   "pos": "n",
+   "note": "Corto de 中学校: los tres años después de la primaria."
+  },
+  {
+   "id": "v:なかま",
+   "jp": "なかま",
+   "kana": "なかま",
+   "es": [
+    "compañero (del mismo grupo)"
+   ],
+   "pos": "n",
+   "note": "仲間; en kana por 仲. Alguien con quien compartís algo."
+  },
+  {
+   "id": "v:なじむ",
+   "jp": "なじむ",
+   "kana": "なじむ",
+   "es": [
+    "acostumbrarse (adaptarse a un ambiente)"
+   ],
+   "pos": "v5",
+   "note": "馴染む. Cuando algo o alguien encaja bien en un lugar nuevo."
+  },
+  {
+   "id": "v:うらやましい",
+   "jp": "うらやましい",
+   "kana": "うらやましい",
+   "es": [
+    "que da envidia",
+    "envidiable"
+   ],
+   "pos": "adj-i",
+   "note": "Envidia sana en general: いいなあ、うらやましい."
+  },
+  {
+   "id": "v:ずるい",
+   "jp": "ずるい",
+   "kana": "ずるい",
+   "es": [
+    "injusto (que se aprovecha, hace trampa)"
+   ],
+   "pos": "adj-i",
+   "note": "Muy usado por los chicos: «¡eso no vale!», «¡qué vivo!»."
+  },
+  {
+   "id": "v:気まずい",
+   "jp": "気まずい",
+   "kana": "きまずい",
+   "es": [
+    "incómodo (tenso entre personas)"
+   ],
+   "pos": "adj-i",
+   "note": "La situación incómoda entre dos que se pelearon o no se hablan."
+  },
+  {
+   "id": "v:めんどくさい",
+   "jp": "めんどくさい",
+   "kana": "めんどくさい",
+   "es": [
+    "un embole (que da fiaca)"
+   ],
+   "pos": "adj-i",
+   "note": "面倒くさい; coloquial. Con la 〜くさい de «que huele a»."
+  },
+  {
+   "id": "v:声がわり",
+   "jp": "声がわり",
+   "kana": "こえがわり",
+   "es": [
+    "cambio de voz (la muda)"
+   ],
+   "pos": "vs",
+   "note": "声変わり; わり en kana por 変. Rendaku: かわり→がわり."
+  },
+  {
+   "id": "v:からかう",
+   "jp": "からかう",
+   "kana": "からかう",
+   "es": [
+    "cargar (burlarse con ánimo de joda)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Rioplatense «cargar a alguien»."
+  },
+  {
+   "id": "v:学年",
+   "jp": "学年",
+   "kana": "がくねん",
+   "es": [
+    "año escolar (grado)"
+   ],
+   "pos": "n",
+   "note": "一学年上 = un año más arriba."
+  },
+  {
+   "id": "v:小学校",
+   "jp": "小学校",
+   "kana": "しょうがっこう",
+   "es": [
+    "escuela primaria"
+   ],
+   "pos": "n",
+   "note": "Rendaku: しょう＋がっこう."
+  },
+  {
+   "id": "v:こうはい",
+   "jp": "こうはい",
+   "kana": "こうはい",
+   "es": [
+    "compañero menor (de curso o de antigüedad)"
+   ],
+   "pos": "n",
+   "note": "後輩; en kana por 輩. Par: 先輩."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:部",
+   "ch": "部",
+   "es": [
+    "sección",
+    "club"
+   ],
+   "on": [
+    "ブ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "咅",
+     "es": "una persona parada (立) sobre una boca (口)"
+    },
+    {
+     "p": "阝",
+     "es": "ciudad (derecha)"
+    }
+   ],
+   "mn": "Alguien parado sobre una boca (咅) al lado de una ciudad (阝): cada sector de la ciudad es una sección, una parte del conjunto. Los clubes de la escuela son eso: secciones. Se lee ブ en 部活 y 部員.",
+   "words": [
+    "v:部活",
+    "v:部員"
+   ],
+   "confuse": [
+    "j:都"
+   ]
+  },
+  {
+   "id": "j:育",
+   "ch": "育",
+   "es": [
+    "criar",
+    "educar"
+   ],
+   "on": [
+    "イク"
+   ],
+   "kun": [
+    "そだ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "亠",
+     "es": "tapa o techito (arriba)"
+    },
+    {
+     "p": "厶",
+     "es": "un rulito, como un brazo que abraza"
+    },
+    {
+     "p": "月",
+     "es": "un trozo de carne (el cuerpito)"
+    }
+   ],
+   "mn": "Bajo un techito (亠), un brazo que abraza (厶) a un cuerpito (月): criar a un bebé en brazos y verlo crecer. Se lee イク en 体育 y 教育; el verbo そだてる (criar) viene de acá.",
+   "words": [
+    "v:体育",
+    "v:教育"
+   ]
+  },
+  {
+   "id": "j:科",
+   "ch": "科",
+   "es": [
+    "materia",
+    "rubro"
+   ],
+   "on": [
+    "カ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "禾",
+     "es": "una espiga de cereal"
+    },
+    {
+     "p": "斗",
+     "es": "medida, cucharón"
+    }
+   ],
+   "mn": "Una espiga de cereal (禾) y una medida (斗): el grano se mide y se separa por clases. Cada clase, cada rubro, es una 科: las materias del colegio. Se lee カ en 科目, 理科 y 教科書.",
+   "words": [
+    "v:科目",
+    "v:理科",
+    "v:教科書"
+   ],
+   "confuse": [
+    "j:料"
+   ]
+  },
+  {
+   "id": "j:徒",
+   "ch": "徒",
+   "es": [
+    "a pie",
+    "discípulo"
+   ],
+   "on": [
+    "ト"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "彳",
+     "es": "un paso en el camino"
+    },
+    {
+     "p": "走",
+     "es": "correr"
+    }
+   ],
+   "mn": "Un paso en el camino (彳) y alguien que corre (走): ir a pie, sin vehículo. Imaginá a los que siguen a pie a su maestro: los alumnos. Se lee ト en 徒歩 y 生徒.",
+   "words": [
+    "v:徒歩",
+    "v:生徒"
+   ],
+   "confuse": [
+    "j:待"
+   ]
+  },
+  {
+   "id": "j:席",
+   "ch": "席",
+   "es": [
+    "asiento",
+    "lugar (donde uno se sienta)"
+   ],
+   "on": [
+    "セキ"
+   ],
+   "kun": [],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "广",
+     "es": "techo"
+    },
+    {
+     "p": "廿",
+     "es": "dos cruces juntas, como un 20"
+    },
+    {
+     "p": "巾",
+     "es": "tela, paño"
+    }
+   ],
+   "mn": "Bajo un techo (广), un paño (巾) tendido con unas marcas arriba (廿): el lugar donde te sentás. Se lee セキ en 出席, 欠席 y 席がえ.",
+   "words": [
+    "v:出席",
+    "v:欠席",
+    "v:席がえ"
+   ],
+   "confuse": [
+    "j:度"
+   ]
+  },
+  {
+   "id": "j:欠",
+   "ch": "欠",
+   "es": [
+    "faltar",
+    "carecer de"
+   ],
+   "on": [
+    "ケツ"
+   ],
+   "kun": [
+    "か"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "欠",
+     "es": "una persona (人) con la boca bien abierta, bostezando"
+    }
+   ],
+   "mn": "Una persona que bosteza con la boca abierta: le falta algo, no está del todo presente. Faltar. Se lee ケツ en 欠席; el verbo かける (faltar, estar incompleto) también se escribe con 欠.",
+   "words": [
+    "v:欠席"
+   ]
+  },
+  {
+   "id": "j:組",
+   "ch": "組",
+   "es": [
+    "armar (juntar)",
+    "grupo, clase"
+   ],
+   "on": [],
+   "kun": [
+    "く"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "糸",
+     "es": "hilo, fibra"
+    },
+    {
+     "p": "且",
+     "es": "una pila de cosas, una sobre otra"
+    }
+   ],
+   "mn": "Hilos (糸) trenzados y apilados uno sobre otro (且): armar algo juntando partes. Un grupo bien armado: una clase o un equipo. Se lee くみ en 〜組, ぐみ en 番組 y く en 組む.",
+   "words": [
+    "v:〜組",
+    "v:番組",
+    "v:組む"
+   ]
+  },
+  {
+   "id": "j:君",
+   "ch": "君",
+   "es": [
+    "señor (el que manda)",
+    "-kun"
+   ],
+   "on": [
+    "クン"
+   ],
+   "kun": [
+    "きみ"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "尹",
+     "es": "una mano con un bastón de mando"
+    },
+    {
+     "p": "口",
+     "es": "boca"
+    }
+   ],
+   "mn": "Una mano con el bastón de mando (尹) y una boca (口) que da órdenes: el señor, el que manda. Hoy es el sufijo amistoso para los chicos: ケン君. Se lee クン.",
+   "words": [
+    "v:〜君"
+   ]
+  },
+  {
+   "id": "j:数",
+   "ch": "数",
+   "es": [
+    "número",
+    "contar"
+   ],
+   "on": [
+    "スウ"
+   ],
+   "kun": [
+    "かず"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "米",
+     "es": "arroz"
+    },
+    {
+     "p": "女",
+     "es": "mujer"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    }
+   ],
+   "mn": "Una mujer (女) cuenta los granos de arroz (米) y marca cada uno con una vara en la mano (攵): contar, y de ahí los números. Se lee スウ en 数字, y ずう en 人数 (にんずう).",
+   "words": [
+    "v:数字",
+    "v:人数"
+   ],
+   "confuse": [
+    "j:教"
+   ]
+  },
+  {
+   "id": "j:遊",
+   "ch": "遊",
+   "es": [
+    "jugar",
+    "pasarla bien"
+   ],
+   "on": [
+    "ユウ"
+   ],
+   "kun": [
+    "あそ"
+   ],
+   "layout": "enc",
+   "parts": [
+    {
+     "p": "辶",
+     "es": "camino, andar"
+    },
+    {
+     "p": "方",
+     "es": "un poste con una señal"
+    },
+    {
+     "p": "子",
+     "es": "niño"
+    }
+   ],
+   "mn": "Un niño (子) con una banderita en un poste (方) que anda (辶) de acá para allá por el camino: jugar. Se lee あそ en 遊び.",
+   "words": [
+    "v:遊び"
+   ],
+   "confuse": [
+    "j:道"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:ppoi",
+   "title": "〜っぽい — medio…, con aire de…",
+   "pattern": "[sust／raíz del verbo／adj sin い] っぽい",
+   "explain": "〜っぽい se pega a un sustantivo, a la raíz de un verbo o a un adjetivo sin い y dice \"tirando a…, con aire de…\": 子どもっぽい (de nene), 大人っぽい (de grande), 白っぽい (blancuzco), わすれっぽい (de los que se olvidan de todo). Es casual y habla de lo que algo parece o de a qué tiende, no de lo que es. Con personas puede ser reproche (子どもっぽい) o elogio (大人っぽい), según la palabra. El error típico del hispanohablante es usarlo para decir que algo simplemente es así: con un nene de verdad no decís 子どもっぽい, decís 子ども.",
+   "contrast": "〜らしい (u54) con un sustantivo es \"propio de, como corresponde\": 子どもらしい es lindo (un nene que se comporta como nene), 子どもっぽい es reproche (alguien grande que actúa como nene). 〜みたい (u54) dice \"parece\" o \"como\", pero no habla del carácter de la cosa."
+  },
+  {
+   "id": "g:ni-totte",
+   "title": "〜にとって — para (desde el punto de vista de alguien)",
+   "pattern": "[persona／grupo] に とって",
+   "explain": "〜にとって pone a una persona o a un grupo como el lugar desde donde se juzga algo: ぼくにとって大切です es \"para mí es importante\". Lo que viene después tiene que ser una valoración (importante, difícil, imposible, una alegría), nunca una acción: no se dice ×ぼくにとって行きます. El error típico es traducir cualquier \"para\" con にとって; si el \"para\" es el destinatario (un regalo para vos) o la meta (para aprobar), ahí van に o ために.",
+   "contrast": "〜とおもう (u37) es tu opinión personal (\"yo creo que…\"); 〜にとって fija desde dónde se mira y sirve también para todo un grupo (中学生にとって): no necesita que la opinión sea de quien habla. ために (u56) marca una meta o una causa, no un punto de vista."
+  },
+  {
+   "id": "g:dake-de-naku",
+   "title": "〜だけでなく／〜ばかりでなく — no solo… sino también",
+   "pattern": "[sust／forma simple] だけで なく、[B] も",
+   "explain": "〜だけでなく suma: no solo A, sino también B. Delante va un sustantivo o una forma simple (勉強だけでなく, 食べるだけでなく), y la segunda parte casi siempre lleva も: 部活もある. El error típico es dejar afuera ese も y quedarse con \"no solo A\", que suena cortado. 〜ばかりでなく dice lo mismo, pero suena más escrito.",
+   "contrast": "だけ (u35) solo recorta: 水だけ es \"solamente agua\". 〜だけでなく hace lo contrario: abre la lista y lo que importa es el B que se agrega. ばかり (u47) es \"nada más que\" o \"siempre lo mismo\"; 〜ばかりでなく lo da vuelta."
+  },
+  {
+   "id": "g:ni-kurabete",
+   "title": "〜に比べて — en comparación con",
+   "pattern": "[sust] に くらべて",
+   "explain": "〜にくらべて pone una cosa como vara para medir otra: 小学校にくらべて、中学はしゅくだいが多い es \"comparada con la primaria, en la secundaria hay más deberes\". Primero va lo que se toma de referencia, después lo que se describe; sirve para mostrar una diferencia o un cambio (きょねんにくらべて). Se escribe en kana porque 比 todavía no lo viste. El error típico es agregar un \"más\" como en español: en japonés basta con くらべて, el adjetivo queda en su forma normal.",
+   "contrast": "より (u35) compara dos cosas para decir cuál gana (AよりBのほうが…). 〜にくらべて es más formal y más de explicar una diferencia o un cambio, sin necesidad de elegir un ganador; no sirve para preguntar \"¿cuál preferís?\"."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u67-01",
+   "jp": "サッカーの部活は、部員の人数が多いけど、ちょっとこどもっぽいとおもうんだ。",
+   "es": "En el club de fútbol hay un montón de integrantes, pero me parece medio de nenes.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "サッカー",
+     "v": "v:サッカー"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "部活",
+     "r": "ぶかつ",
+     "v": "v:部活"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "部員",
+     "r": "ぶいん",
+     "v": "v:部員"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人数",
+     "r": "にんずう",
+     "v": "v:人数"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "多い",
+     "r": "おおい",
+     "v": "v:多い"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "っぽい",
+     "g": "g:ppoi"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもう",
+     "v": "v:おもう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppoi"
+   ]
+  },
+  {
+   "id": "s:u67-02",
+   "jp": "そのこえ、ちょっと大人っぽくなったね。",
+   "es": "Esa voz se te puso un poco de grande, ¿eh?",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "その",
+     "v": "v:その"
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "大人",
+     "r": "おとな",
+     "v": "v:大人"
+    },
+    {
+     "t": "っぽく",
+     "g": "g:ppoi"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppoi"
+   ]
+  },
+  {
+   "id": "s:u67-03",
+   "jp": "ぼくは、わすれっぽいから、教科書をよくうちにわすれて、たんにんの先生におこられるんだ。",
+   "es": "Soy medio olvidadizo: me dejo seguido el libro de texto en casa y el profesor a cargo me reta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わすれ",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "っぽい",
+     "g": "g:ppoi"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "教科書",
+     "r": "きょうかしょ",
+     "v": "v:教科書"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "わすれて",
+     "v": "v:わすれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "たんにん",
+     "v": "v:たんにん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おこられる",
+     "v": "v:おこる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppoi"
+   ]
+  },
+  {
+   "id": "s:u67-04",
+   "jp": "一学年上のせんぱいは、大人っぽくて、ぼくのこえのことをからかうんだ。",
+   "es": "Los de un año más arriba tienen aire de grandes y me cargan con lo de mi voz.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "一",
+     "r": "いち",
+     "v": "v:一"
+    },
+    {
+     "t": "学年",
+     "r": "がくねん",
+     "v": "v:学年"
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "v": "v:上"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大人",
+     "r": "おとな",
+     "v": "v:大人"
+    },
+    {
+     "t": "っぽくて",
+     "g": "g:ppoi"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "からかう",
+     "v": "v:からかう"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppoi"
+   ]
+  },
+  {
+   "id": "s:u67-05",
+   "jp": "こどもっぽいかどうかより、自分がしたいかどうかのほうが大切だよ。",
+   "es": "Más que si es de nenes o no, importa si vos querés hacerlo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "こども",
+     "v": "v:こども"
+    },
+    {
+     "t": "っぽい",
+     "g": "g:ppoi"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "より",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "自分",
+     "r": "じぶん",
+     "v": "v:自分"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "したい",
+     "v": "v:する"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "どう",
+     "v": "v:どう"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ほう",
+     "v": "v:ほう"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ppoi"
+   ]
+  },
+  {
+   "id": "s:u67-06",
+   "jp": "ぼくにとって、そうた君とおなじ二組になれたことが、何よりうれしいんだ。",
+   "es": "Para mí, lo que más me alegra es haber quedado con Sōta en la misma clase, la 2.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "にとって",
+     "g": "g:ni-totte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "二組",
+     "r": "にくみ",
+     "v": "v:〜組"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なれた",
+     "v": "v:なる"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "何より",
+     "r": "なにより",
+     "v": "v:何より"
+    },
+    {
+     "t": "うれしい",
+     "v": "v:うれしい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-totte"
+   ],
+   "build": {
+    "chunks": [
+     "ぼくにとって",
+     "そうた君と",
+     "おなじ二組に",
+     "なれたことが",
+     "何よりうれしいんだ"
+    ],
+    "alts": [
+     [
+      "そうた君と",
+      "おなじ二組に",
+      "なれたことが",
+      "ぼくにとって",
+      "何よりうれしいんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-07",
+   "jp": "ねこのいしゃになりたいぼくにとって、理科はいちばん大切な科目なんだ。",
+   "es": "Para mí, que quiero ser médico de gatos, ciencias naturales es la materia más importante.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "ねこ",
+     "v": "v:ねこ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "いしゃ",
+     "v": "v:いしゃ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なりたい",
+     "v": "v:なる"
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "にとって",
+     "g": "g:ni-totte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "理科",
+     "r": "りか",
+     "v": "v:理科"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "いちばん",
+     "v": "v:いちばん"
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "科目",
+     "r": "かもく",
+     "v": "v:科目"
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-totte"
+   ],
+   "build": {
+    "chunks": [
+     "ねこのいしゃに",
+     "なりたい",
+     "ぼくにとって",
+     "理科は",
+     "いちばん大切な",
+     "科目なんだ"
+    ],
+    "alts": [
+     [
+      "理科は",
+      "ねこのいしゃに",
+      "なりたい",
+      "ぼくにとって",
+      "いちばん大切な",
+      "科目なんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-08",
+   "jp": "新しい学校になじむのは、どの生徒にとってもたいへんなことだよ。",
+   "es": "Acostumbrarse a una escuela nueva es difícil para cualquier alumno.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "新しい",
+     "r": "あたらしい",
+     "v": "v:新しい"
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なじむ",
+     "v": "v:なじむ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "生徒",
+     "r": "せいと",
+     "v": "v:生徒"
+    },
+    {
+     "t": "にとって",
+     "g": "g:ni-totte"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "たいへん",
+     "v": "v:たいへん"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-totte"
+   ]
+  },
+  {
+   "id": "s:u67-09",
+   "jp": "わたしにとって、ケン君と話すよるは、いつも楽しみだよ。",
+   "es": "Para mí, las noches en que charlo con vos son algo que espero siempre con ganas.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "にとって",
+     "g": "g:ni-totte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "話す",
+     "r": "はなす",
+     "v": "v:話す"
+    },
+    {
+     "t": "よる",
+     "v": "v:よる"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "楽しみ",
+     "r": "たのしみ",
+     "v": "v:楽しみ"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-totte"
+   ]
+  },
+  {
+   "id": "s:u67-10",
+   "jp": "小学校にくらべて、中学は、しゅくだいだけでなく、部活もあるから、いそがしいんだ。",
+   "es": "Comparado con la primaria, en la secundaria no hay solo deberes: también hay club, así que ando ocupado.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "小学校",
+     "r": "しょうがっこう",
+     "v": "v:小学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "くらべて",
+     "v": "v:くらべる",
+     "g": "g:ni-kurabete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "中学",
+     "r": "ちゅうがく",
+     "v": "v:中学"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゅくだい",
+     "v": "v:しゅくだい"
+    },
+    {
+     "t": "だけでなく",
+     "g": "g:dake-de-naku"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "部活",
+     "r": "ぶかつ",
+     "v": "v:部活"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いそがしい",
+     "v": "v:いそがしい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kurabete",
+    "g:dake-de-naku"
+   ],
+   "build": {
+    "chunks": [
+     "小学校にくらべて",
+     "中学は",
+     "しゅくだいだけでなく",
+     "部活も",
+     "あるから",
+     "いそがしいんだ"
+    ],
+    "alts": [
+     [
+      "中学は",
+      "小学校にくらべて",
+      "しゅくだいだけでなく",
+      "部活も",
+      "あるから",
+      "いそがしいんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-11",
+   "jp": "中学は小学校にくらべて、せんぱいとこうはいのルールがきびしくて、めんどくさいんだ。",
+   "es": "Comparada con la primaria, en la secundaria las reglas entre mayores y menores son estrictas, y es un embole.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "中学",
+     "r": "ちゅうがく",
+     "v": "v:中学"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "小学校",
+     "r": "しょうがっこう",
+     "v": "v:小学校"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "くらべて",
+     "v": "v:くらべる",
+     "g": "g:ni-kurabete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "こうはい",
+     "v": "v:こうはい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ルール",
+     "v": "v:ルール"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "きびしくて",
+     "v": "v:きびしい"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "めんどくさい",
+     "v": "v:めんどくさい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kurabete"
+   ]
+  },
+  {
+   "id": "s:u67-12",
+   "jp": "小学校のころにくらべて、声がわりでこえがずいぶんひくくなったんだ。",
+   "es": "Con la muda de voz, mi voz bajó bastante en comparación con la época de la primaria.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "小学校",
+     "r": "しょうがっこう",
+     "v": "v:小学校"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ころ",
+     "v": "v:ころ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "くらべて",
+     "v": "v:くらべる",
+     "g": "g:ni-kurabete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "声がわり",
+     "r": "こえがわり",
+     "v": "v:声がわり"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "こえ",
+     "v": "v:こえ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "ひくく",
+     "v": "v:ひくい"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kurabete"
+   ]
+  },
+  {
+   "id": "s:u67-13",
+   "jp": "きょねんにくらべて、ケン君のかばんは、ずいぶん大きくなったね。",
+   "es": "Comparada con la del año pasado, tu mochila se puso bastante más grande.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "きょねん",
+     "v": "v:きょねん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "くらべて",
+     "v": "v:くらべる",
+     "g": "g:ni-kurabete"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ケン"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "かばん",
+     "v": "v:かばん"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずいぶん",
+     "v": "v:ずいぶん"
+    },
+    {
+     "t": "大きく",
+     "r": "おおきく",
+     "v": "v:大きい"
+    },
+    {
+     "t": "なった",
+     "v": "v:なる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-kurabete"
+   ],
+   "build": {
+    "chunks": [
+     "きょねんにくらべて",
+     "ケン君の",
+     "かばんは",
+     "ずいぶん",
+     "大きくなったね"
+    ],
+    "alts": [
+     [
+      "ケン君の",
+      "かばんは",
+      "きょねんにくらべて",
+      "ずいぶん",
+      "大きくなったね"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-14",
+   "jp": "そうた君は、小学校のときは毎日出席していたのに、きのうだけでなく、今日も欠席なんだ。",
+   "es": "En la primaria Sōta asistía todos los días, pero no faltó solo ayer: hoy también está ausente.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "小学校",
+     "r": "しょうがっこう",
+     "v": "v:小学校"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "出席",
+     "r": "しゅっせき",
+     "v": "v:出席"
+    },
+    {
+     "t": "していた",
+     "v": "v:する"
+    },
+    {
+     "t": "のに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "きのう",
+     "v": "v:きのう"
+    },
+    {
+     "t": "だけでなく",
+     "g": "g:dake-de-naku"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "v": "v:今日"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "欠席",
+     "r": "けっせき",
+     "v": "v:欠席"
+    },
+    {
+     "t": "なんだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dake-de-naku"
+   ],
+   "build": {
+    "chunks": [
+     "そうた君は",
+     "小学校のときは",
+     "毎日出席していたのに",
+     "きのうだけでなく",
+     "今日も",
+     "欠席なんだ"
+    ],
+    "alts": [
+     [
+      "小学校のときは",
+      "そうた君は",
+      "毎日出席していたのに",
+      "きのうだけでなく",
+      "今日も",
+      "欠席なんだ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-15",
+   "jp": "たんにんの先生は、教育は学校だけでなく、うちでも大切だと言っていたよ。",
+   "es": "El profesor a cargo decía que la educación no es importante solo en la escuela: también en casa.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "たんにん",
+     "v": "v:たんにん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "v": "v:先生"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "教育",
+     "r": "きょういく",
+     "v": "v:教育"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "v": "v:学校"
+    },
+    {
+     "t": "だけでなく",
+     "g": "g:dake-de-naku"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ",
+     "v": "v:大切"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "言っていた",
+     "r": "いっていた",
+     "v": "v:言う"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dake-de-naku"
+   ],
+   "build": {
+    "chunks": [
+     "たんにんの先生は",
+     "教育は",
+     "学校だけでなく",
+     "うちでも大切だと",
+     "言っていたよ"
+    ],
+    "alts": [
+     [
+      "教育は",
+      "学校だけでなく",
+      "うちでも大切だと",
+      "たんにんの先生は",
+      "言っていたよ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u67-16",
+   "jp": "理科の教科書は、数字ばかりでなく、しゃしんも多くておもしろいよ。",
+   "es": "El libro de texto de ciencias no tiene solo cifras: también tiene muchas fotos y es divertido.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "理科",
+     "r": "りか",
+     "v": "v:理科"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "教科書",
+     "r": "きょうかしょ",
+     "v": "v:教科書"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "数字",
+     "r": "すうじ",
+     "v": "v:数字"
+    },
+    {
+     "t": "ばかりでなく",
+     "g": "g:dake-de-naku"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しゃしん",
+     "v": "v:しゃしん"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "多くて",
+     "r": "おおくて",
+     "v": "v:多い"
+    },
+    {
+     "t": "おもしろい",
+     "v": "v:おもしろい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:dake-de-naku"
+   ]
+  },
+  {
+   "id": "s:u67-17",
+   "jp": "そうた君のうちは、ぼくのうちから徒歩で五分だから、よく遊びに行ったんだ。",
+   "es": "La casa de Sōta queda a cinco minutos a pie de la mía, así que iba seguido a jugar.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ぼく",
+     "v": "v:ぼく"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "徒歩",
+     "r": "とほ",
+     "v": "v:徒歩"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "五分",
+     "r": "ごふん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "遊び",
+     "r": "あそび",
+     "v": "v:遊び"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行った",
+     "r": "いった",
+     "v": "v:行く"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "そうた君のうちは",
+     "ぼくのうちから",
+     "徒歩で五分だから",
+     "よく遊びに行ったんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u67-18",
+   "jp": "来週の席がえで、そうた君のとなりになれたらいいな。",
+   "es": "Ojalá que en el cambio de asientos de la semana que viene me toque al lado de Sōta.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "v": "v:来週"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "席がえ",
+     "r": "せきがえ",
+     "v": "v:席がえ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "となり",
+     "v": "v:となり"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なれたら",
+     "v": "v:なる"
+    },
+    {
+     "t": "いい",
+     "v": "v:いい"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u67-19",
+   "jp": "体育で二人で組むとき、みんなはもうなかまがいて、うらやましいんだ。",
+   "es": "Cuando en gimnasia hay que armar parejas, los demás ya tienen sus compañeros y me da envidia.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "体育",
+     "r": "たいいく",
+     "v": "v:体育"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "組む",
+     "r": "くむ",
+     "v": "v:組む"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "なかま",
+     "v": "v:なかま"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "いて",
+     "v": "v:いる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "うらやましい",
+     "v": "v:うらやましい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "体育で",
+     "二人で組むとき",
+     "みんなは",
+     "もうなかまがいて",
+     "うらやましいんだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u67-20",
+   "jp": "メールを送ってもへんじがないから、そうた君のうちに行くのも気まずいんだ。",
+   "es": "Le mando mensajes y no contesta, así que hasta ir a la casa de Sōta me resulta incómodo.",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "メール",
+     "v": "v:メール"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "送って",
+     "r": "おくって",
+     "v": "v:送る"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "へんじ",
+     "v": "v:へんじ"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "そうた"
+    },
+    {
+     "t": "君",
+     "r": "くん",
+     "v": "v:〜君"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "行く",
+     "r": "いく",
+     "v": "v:行く"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "気まずい",
+     "r": "きまずい",
+     "v": "v:気まずい"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u67-21",
+   "jp": "部活のとき、体育館はせんぱいばかりつかって、ずるいよ。",
+   "es": "A la hora del club, el gimnasio lo usan siempre los mayores: ¡no es justo!",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "部活",
+     "r": "ぶかつ",
+     "v": "v:部活"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "体育館",
+     "r": "たいいくかん",
+     "v": "v:体育館"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "せんぱい",
+     "v": "v:せんぱい"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "つかって",
+     "v": "v:つかう"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ずるい",
+     "v": "v:ずるい"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u67-22",
+   "jp": "テレビの番組だと、どの部活もたのしそうなのにな。",
+   "es": "En los programas de la tele, todos los clubes parecen divertidos, y sin embargo…",
+   "who": "c:ken",
+   "tokens": [
+    {
+     "t": "テレビ",
+     "v": "v:テレビ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "番組",
+     "r": "ばんぐみ",
+     "v": "v:番組"
+    },
+    {
+     "t": "だと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どの",
+     "v": "v:どの"
+    },
+    {
+     "t": "部活",
+     "r": "ぶかつ",
+     "v": "v:部活"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "たのしそう",
+     "v": "v:たのしい"
+    },
+    {
+     "t": "なのに"
+    },
+    {
+     "t": "な",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  }
+ ],
+ "dialogue": {
+  "title": "El formulario sin llenar",
+  "lines": [
+   {
+    "narr": "Fines de abril. Ken entra con el uniforme todavía tieso y una mochila más grande que la del año pasado. Deja sobre la barra de la ventana un formulario de inscripción a un club, sin llenar. Cuando se ríe, la voz se le quiebra a mitad de frase."
+   },
+   {
+    "who": "c:you",
+    "s": "s:u67-13"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u67-10"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u67-08"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u67-01"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u67-05"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u67-06"
+   },
+   {
+    "narr": "Sōta es su compañero de banco de la primaria, el que se llevó a uno de los gatitos de Mochi. Esta semana, sin embargo, Ken lo busca en el aula y el banco está vacío."
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u67-14"
+   },
+   {
+    "who": "c:ken",
+    "s": "s:u67-20"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u67-09"
+   },
+   {
+    "narr": "Ken dobla el formulario en cuatro y lo guarda en el bolsillo sin llenarlo. Dice, bajito, que se va a anotar en el club que elija Sōta, sea cual sea."
+   }
+  ],
+  "recap": "La última vez que Ken fue el protagonista, encontró a Mochi en la arboleda detrás del santuario con cinco gatitos, y no sabía a quién darle los otros. Después todos encontraron casa —uno se fue con su compañero de banco— y Ken terminó la primaria.",
+  "hook": "Ken guarda el formulario sin llenar: va a elegir el club de Sōta, sea cual sea. Pero Sōta no contesta los mensajes. ¿Por qué?",
+  "questions": [
+   {
+    "q": "¿Qué es lo que más alegra a Ken de la secundaria?",
+    "options": [
+     "Haber entrado al club de fútbol",
+     "Haber quedado en la misma clase que Sōta",
+     "Que haya menos deberes que en la primaria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Comparada con la primaria, ¿qué hay ahora en la secundaria?",
+    "options": [
+     "Menos deberes, pero más clubes",
+     "No solo deberes: también hay club",
+     "Más recreos y menos reglas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pasa a Sōta esta semana?",
+    "options": [
+     "Se mudó de barrio",
+     "Faltó ayer y hoy y no contesta los mensajes",
+     "Ya se anotó en un club"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

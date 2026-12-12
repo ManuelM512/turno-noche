@@ -1,0 +1,2380 @@
+{
+ "id": "u65",
+ "n": 65,
+ "level": "N3",
+ "title": "La carpeta transparente",
+ "theme": "El primer turno de alguien: pedir entre compañeros (〜てもらえませんか), 〜わけだ, 〜わけではない, 〜っけ",
+ "character": "c:mio",
+ "intro": "Principios de abril, la noche siguiente al hanami: los pétalos entran pegados a los zapatos y se quedan en el felpudo. Sobre el mostrador, un delantal nuevo doblado y, al lado, una carpeta de plástico transparente que no es tuya.",
+ "vocab": [
+  {
+   "id": "v:初日",
+   "jp": "初日",
+   "kana": "しょにち",
+   "es": [
+    "primer día (de algo)"
+   ],
+   "pos": "n",
+   "note": "Se lee しょにち, no はつひ: «初日の出» (はつひので) es el primer amanecer del año."
+  },
+  {
+   "id": "v:初心者",
+   "jp": "初心者",
+   "kana": "しょしんしゃ",
+   "es": [
+    "principiante"
+   ],
+   "pos": "n",
+   "note": "Alguien que recién empieza algo; en la caja, el que nunca atendió."
+  },
+  {
+   "id": "v:初め",
+   "jp": "初め",
+   "kana": "はじめ",
+   "es": [
+    "comienzo (el principio de algo)"
+   ],
+   "pos": "n",
+   "note": "Es el inicio de un período o proceso; はじめて (por primera vez) es otra palabra."
+  },
+  {
+   "id": "v:係",
+   "jp": "係",
+   "kana": "かかり",
+   "es": [
+    "encargado (de una tarea o sección)"
+   ],
+   "pos": "n",
+   "note": "Persona o puesto a cargo de algo concreto: 受付係, レジ係."
+  },
+  {
+   "id": "v:係員",
+   "jp": "係員",
+   "kana": "かかりいん",
+   "es": [
+    "empleado a cargo (de una sección)"
+   ],
+   "pos": "n",
+   "note": "El que atiende en un mostrador o área; 係 es el puesto, 係員 la persona."
+  },
+  {
+   "id": "v:職場",
+   "jp": "職場",
+   "kana": "しょくば",
+   "es": [
+    "lugar de trabajo"
+   ],
+   "pos": "n",
+   "note": "Incluye el ambiente humano: 職場の人間関係."
+  },
+  {
+   "id": "v:職業",
+   "jp": "職業",
+   "kana": "しょくぎょう",
+   "es": [
+    "profesión (oficio u ocupación)"
+   ],
+   "pos": "n",
+   "note": "Lo que uno es de oficio, no el sitio donde trabaja."
+  },
+  {
+   "id": "v:勤務",
+   "jp": "勤務",
+   "kana": "きんむ",
+   "es": [
+    "trabajo en un puesto (estar de servicio)"
+   ],
+   "pos": "vs",
+   "note": "Más formal que はたらく; 勤務時間, 勤務中. Pariente de つとめる (u28, en kana)."
+  },
+  {
+   "id": "v:出勤",
+   "jp": "出勤",
+   "kana": "しゅっきん",
+   "es": [
+    "presentarse al trabajo"
+   ],
+   "pos": "vs",
+   "note": "Ir al lugar de trabajo para empezar; lo contrario es 退勤."
+  },
+  {
+   "id": "v:通勤",
+   "jp": "通勤",
+   "kana": "つうきん",
+   "es": [
+    "trayecto al trabajo (ir y volver a diario)"
+   ],
+   "pos": "vs",
+   "note": "El trayecto diario de casa al trabajo: 通勤電車."
+  },
+  {
+   "id": "v:事務",
+   "jp": "事務",
+   "kana": "じむ",
+   "es": [
+    "trabajo administrativo"
+   ],
+   "pos": "n",
+   "note": "Papeleo y gestión de oficina: 事務の仕事."
+  },
+  {
+   "id": "v:事務所",
+   "jp": "事務所",
+   "kana": "じむしょ",
+   "es": [
+    "oficina (de una empresa o local)"
+   ],
+   "pos": "n",
+   "note": "En un konbini, la trastienda donde se hacen los papeles."
+  },
+  {
+   "id": "v:当番",
+   "jp": "当番",
+   "kana": "とうばん",
+   "es": [
+    "turno (de una tarea que toca por rotación)"
+   ],
+   "pos": "n",
+   "note": "Quien «le toca» hacer algo: 掃除当番. No es el turno de horario (シフト)."
+  },
+  {
+   "id": "v:店番",
+   "jp": "店番",
+   "kana": "みせばん",
+   "es": [
+    "atender el local (quedarse cuidando la tienda)"
+   ],
+   "pos": "n",
+   "note": "Se dice 店番をする; es quedarse a cargo del negocio, no necesariamente cobrar."
+  },
+  {
+   "id": "v:当日",
+   "jp": "当日",
+   "kana": "とうじつ",
+   "es": [
+    "el mismo día (el día señalado)"
+   ],
+   "pos": "n",
+   "note": "El día del que se está hablando: 当日券, 当日までに."
+  },
+  {
+   "id": "v:当たる",
+   "jp": "当たる",
+   "kana": "あたる",
+   "es": [
+    "dar en el blanco (acertar, pegar contra algo)"
+   ],
+   "pos": "v5",
+   "note": "Godan aunque termine en る. También: tocarle a uno (くじに当たる), dar el sol, tratar con alguien."
+  },
+  {
+   "id": "v:当たり前",
+   "jp": "当たり前",
+   "kana": "あたりまえ",
+   "es": [
+    "obvio (lo normal)"
+   ],
+   "pos": "adj-na",
+   "note": "当たり前だ／当たり前の話. Dicho con tono, puede sonar a «¿y qué esperabas?»."
+  },
+  {
+   "id": "v:若者",
+   "jp": "若者",
+   "kana": "わかもの",
+   "es": [
+    "joven (persona joven, en general)"
+   ],
+   "pos": "n",
+   "note": "Se habla de los jóvenes como grupo social: 若者の言葉."
+  },
+  {
+   "id": "v:若手",
+   "jp": "若手",
+   "kana": "わかて",
+   "es": [
+    "joven talento (los jóvenes de un equipo o rubro)"
+   ],
+   "pos": "n",
+   "note": "Se lee わかて. Un joven con poca antigüedad que está creciendo: 若手社員."
+  },
+  {
+   "id": "v:お互い",
+   "jp": "お互い",
+   "kana": "おたがい",
+   "es": [
+    "uno al otro (ambas partes)"
+   ],
+   "pos": "n",
+   "note": "お互いさま: «hoy por vos, mañana por mí»; se contesta cuando alguien te agradece una ayuda o se disculpa."
+  },
+  {
+   "id": "v:制度",
+   "jp": "制度",
+   "kana": "せいど",
+   "es": [
+    "sistema (institución con reglas)"
+   ],
+   "pos": "n",
+   "note": "Regla organizada y oficial: 保険制度, 休暇制度. No es el «sistema» informático."
+  },
+  {
+   "id": "v:見習い",
+   "jp": "見習い",
+   "kana": "みならい",
+   "es": [
+    "aprendiz (que aprende mirando)"
+   ],
+   "pos": "n",
+   "note": "Persona en formación en el puesto; también 見習い期間 (período de prueba)."
+  },
+  {
+   "id": "v:教わる",
+   "jp": "教わる",
+   "kana": "おそわる",
+   "es": [
+    "aprender de alguien (que te enseñe)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Es el lado del alumno: 先輩に教わる. Par de 教える (enseñar)."
+  },
+  {
+   "id": "v:ため口",
+   "jp": "ため口",
+   "kana": "ためぐち",
+   "es": [
+    "hablar de igual a igual (sin keigo)"
+   ],
+   "pos": "n",
+   "note": "Rendaku: ため＋くち. Se dice ため口をきく; con un superior puede sonar a falta de respeto."
+  },
+  {
+   "id": "v:けいご",
+   "jp": "けいご",
+   "kana": "けいご",
+   "es": [
+    "keigo (lenguaje de cortesía)"
+   ],
+   "pos": "n",
+   "note": "敬語; se escribe en kana en este curso porque 敬 no se enseña. Honorífico, humilde y cortés."
+  },
+  {
+   "id": "v:うっかり",
+   "jp": "うっかり",
+   "kana": "うっかり",
+   "es": [
+    "por descuido (sin querer, distraído)"
+   ],
+   "pos": "adv",
+   "note": "Un error por falta de atención: うっかりして忘れた. Va con vs: うっかりする."
+  },
+  {
+   "id": "v:つい",
+   "jp": "つい",
+   "kana": "つい",
+   "es": [
+    "sin darse cuenta (se me escapó)"
+   ],
+   "pos": "adv",
+   "note": "Hacer algo por impulso o hábito aunque uno no quería: ついため口になった."
+  },
+  {
+   "id": "v:いきなり",
+   "jp": "いきなり",
+   "kana": "いきなり",
+   "es": [
+    "de golpe (sin aviso)"
+   ],
+   "pos": "adv",
+   "note": "Algo que pasa sin transición ni previo aviso."
+  },
+  {
+   "id": "v:きちんと",
+   "jp": "きちんと",
+   "kana": "きちんと",
+   "es": [
+    "prolijamente (en orden, sin saltarse pasos)"
+   ],
+   "pos": "adv",
+   "note": "Hacer algo con prolijidad y sin saltarse pasos."
+  },
+  {
+   "id": "v:ミス",
+   "jp": "ミス",
+   "kana": "ミス",
+   "es": [
+    "error (equivocación en el trabajo)"
+   ],
+   "pos": "vs",
+   "note": "Del inglés «miss»; ミスをする. Se usa para fallas concretas, no para errores graves de juicio."
+  },
+  {
+   "id": "v:フォロー",
+   "jp": "フォロー",
+   "kana": "フォロー",
+   "es": [
+    "dar una mano (reparar el error de otro)"
+   ],
+   "pos": "vs",
+   "note": "Del inglés «follow»; en el trabajo es cubrir o compensar lo que falló: ミスをフォローする."
+  },
+  {
+   "id": "v:かばう",
+   "jp": "かばう",
+   "kana": "かばう",
+   "es": [
+    "proteger (a alguien de una crítica o castigo)"
+   ],
+   "pos": "v5",
+   "note": "Godan. Proteger a alguien de una crítica o castigo."
+  },
+  {
+   "id": "v:あくび",
+   "jp": "あくび",
+   "kana": "あくび",
+   "es": [
+    "bostezo"
+   ],
+   "pos": "n",
+   "note": "あくびをする / あくびが出る."
+  },
+  {
+   "id": "v:マニュアル",
+   "jp": "マニュアル",
+   "kana": "マニュアル",
+   "es": [
+    "manual (de procedimientos)"
+   ],
+   "pos": "n",
+   "note": "Manual de instrucciones del trabajo; no es 教科書 (libro de texto)."
+  },
+  {
+   "id": "v:クリアファイル",
+   "jp": "クリアファイル",
+   "kana": "クリアファイル",
+   "es": [
+    "carpeta transparente (de plástico)"
+   ],
+   "pos": "n",
+   "note": "Funda plástica plana para guardar hojas sueltas."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:初",
+   "ch": "初",
+   "es": [
+    "primero",
+    "comienzo"
+   ],
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "はじ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "衤",
+     "es": "una prenda de ropa"
+    },
+    {
+     "p": "刀",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "A la izquierda una prenda de ropa (衤) y a la derecha un cuchillo (刀): lo primero que se hace con una tela nueva es cortarla. De ahí «el comienzo». Se lee ショ en 初日 y 初心者, y はじ en 初め.",
+   "words": [
+    "v:初日",
+    "v:初心者",
+    "v:初め"
+   ],
+   "confuse": [
+    "j:切"
+   ]
+  },
+  {
+   "id": "j:係",
+   "ch": "係",
+   "es": [
+    "encargado",
+    "estar a cargo"
+   ],
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "かか"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "una persona"
+    },
+    {
+     "p": "系",
+     "es": "un hilo que ata"
+    }
+   ],
+   "mn": "Una persona (亻) atada a un hilo (系): alguien que queda enganchado a una tarea concreta, como el encargado de una sección. Se lee かか en 係 y en 係員.",
+   "words": [
+    "v:係",
+    "v:係員"
+   ]
+  },
+  {
+   "id": "j:職",
+   "ch": "職",
+   "es": [
+    "oficio",
+    "empleo"
+   ],
+   "on": [
+    "ショク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "耳",
+     "es": "una oreja"
+    },
+    {
+     "p": "音",
+     "es": "un sonido"
+    },
+    {
+     "p": "戈",
+     "es": "una lanza"
+    }
+   ],
+   "mn": "La oreja (耳) atenta al sonido (音) y una lanza (戈) a mano: quien está en su puesto, listo para lo que le pidan. Eso es el oficio. Se lee ショク en 職場 y 職業.",
+   "words": [
+    "v:職場",
+    "v:職業"
+   ]
+  },
+  {
+   "id": "j:務",
+   "ch": "務",
+   "es": [
+    "tarea",
+    "deber"
+   ],
+   "on": [
+    "ム"
+   ],
+   "kun": [
+    "つと"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "矛",
+     "es": "una lanza"
+    },
+    {
+     "p": "攵",
+     "es": "una mano con una vara"
+    },
+    {
+     "p": "力",
+     "es": "la fuerza"
+    }
+   ],
+   "mn": "A la izquierda una lanza (矛); a la derecha, una mano con una vara (攵) y, debajo, la fuerza (力): esfuerzo puesto en lo que a uno le toca hacer. Es la tarea, el deber. Se lee ム en 事務, 事務所 y 勤務.",
+   "words": [
+    "v:事務",
+    "v:事務所",
+    "v:勤務"
+   ]
+  },
+  {
+   "id": "j:勤",
+   "ch": "勤",
+   "es": [
+    "trabajar en un puesto",
+    "estar de servicio"
+   ],
+   "on": [
+    "キン"
+   ],
+   "kun": [
+    "つと"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "勤",
+     "es": "a la izquierda, una pieza de trazos apretados; a la derecha, la fuerza (力)"
+    }
+   ],
+   "mn": "Mucha fuerza (力) puesta día tras día en el mismo puesto: la constancia de quien va a trabajar. Se lee キン en 勤務, 出勤 y 通勤.",
+   "words": [
+    "v:勤務",
+    "v:出勤",
+    "v:通勤"
+   ],
+   "confuse": [
+    "j:動",
+    "j:働"
+   ]
+  },
+  {
+   "id": "j:番",
+   "ch": "番",
+   "es": [
+    "turno",
+    "número de orden"
+   ],
+   "on": [
+    "バン"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "釆",
+     "es": "una huella con garras"
+    },
+    {
+     "p": "田",
+     "es": "un campo"
+    }
+   ],
+   "mn": "Arriba una huella con garras (釆) y abajo un campo (田): las huellas van marcando lugares uno tras otro, en orden. Eso es el turno, el número que te toca. Se lee バン en 当番 y 店番.",
+   "words": [
+    "v:当番",
+    "v:店番"
+   ]
+  },
+  {
+   "id": "j:当",
+   "ch": "当",
+   "es": [
+    "acertar",
+    "tocarle a uno"
+   ],
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "あ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "当",
+     "es": "arriba un techito de tres trazos y abajo una pieza como una E al revés"
+    }
+   ],
+   "mn": "Bajo un techito, una pieza como una E al revés: imaginá un blanco al que le das justo. De ahí «acertar», «tocarle a uno» y «ese mismo». Se lee トウ en 当番 y 当日, y あ en 当たる y 当たり前.",
+   "words": [
+    "v:当番",
+    "v:当日",
+    "v:当たる",
+    "v:当たり前"
+   ]
+  },
+  {
+   "id": "j:若",
+   "ch": "若",
+   "es": [
+    "joven"
+   ],
+   "on": [
+    "ジャク"
+   ],
+   "kun": [
+    "わか"
+   ],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "艹",
+     "es": "hierbas"
+    },
+    {
+     "p": "右",
+     "es": "la derecha"
+    }
+   ],
+   "mn": "Hierbas (艹) tiernas que se agarran con la mano de la derecha (右): brotes frescos, lo joven. Se lee わか en 若者 y 若手.",
+   "words": [
+    "v:若者",
+    "v:若手"
+   ],
+   "confuse": [
+    "j:右"
+   ]
+  },
+  {
+   "id": "j:互",
+   "ch": "互",
+   "es": [
+    "mutuo",
+    "uno al otro"
+   ],
+   "on": [
+    "ゴ"
+   ],
+   "kun": [
+    "たが"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "互",
+     "es": "dos ganchos que se enganchan en zigzag"
+    }
+   ],
+   "mn": "Dos eslabones que se enganchan uno con otro: cada uno sostiene al otro. Es lo mutuo. Se lee たが en お互い.",
+   "words": [
+    "v:お互い"
+   ]
+  },
+  {
+   "id": "j:制",
+   "ch": "制",
+   "es": [
+    "regla",
+    "sistema"
+   ],
+   "on": [
+    "セイ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "巾",
+     "es": "una tela (con un gancho encima)"
+    },
+    {
+     "p": "刂",
+     "es": "un cuchillo"
+    }
+   ],
+   "mn": "Un cuchillo (刂) que corta la tela (巾) por la línea marcada: nadie se sale del molde. Así nacen la regla y el sistema. Se lee セイ en 制度.",
+   "words": [
+    "v:制度"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:te-moraemasenka",
+   "title": "〜てもらえませんか／〜てもらってもいいですか — pedirle algo a un compañero",
+   "pattern": "[verbo て] もらえませんか／もらっても いいですか／もらえると たすかります",
+   "explain": "Cuando le pedís un favor a un compañero, o a alguien con quien ya hay confianza en el trabajo, ponés el verbo en て y agregás もらえませんか: 「見てもらえませんか」, «¿me lo mirás?». もらってもいいですか pide además permiso para el pedido («¿te molesta si te pido que…?»), y もらえると たすかります («me salvás») no pregunta nada: deja la puerta abierta, y es lo más suave del trabajo. El error típico es pedir con てください, que entre compañeros suena a instrucción; con もらう el favor lo recibís vos, y el verbo en て es lo que hace la otra persona.",
+   "contrast": "ていただけませんか (u51) sube un escalón: es para clientes y superiores. てください (u24) da una indicación directa. Y 〜てもらう (u48) a secas cuenta un favor que ya recibiste; no lo pide. Entre compañeros, もらえませんか queda justo en el medio."
+  },
+  {
+   "id": "g:wake-da",
+   "title": "〜わけだ — con razón; o sea que (la conclusión que se cae de madura)",
+   "pattern": "[forma simple; sust な; adj な な] わけだ",
+   "explain": "〜わけだ cierra la conclusión que se desprende de un dato que acabás de ver o de oír: «o sea que…», «con razón…». Primero está el dato (dos tickets, un cambio de reglas, dos jóvenes en el local) y わけだ lo da vuelta y dice qué significa. Va después de la forma simple; con adjetivo な y con sustantivo va な: にぎやかなわけだ, 休みなわけだ. El error típico es usarlo como un «porque» cualquiera: わけだ no agrega una razón nueva, saca la cuenta de lo que ya está sobre la mesa.",
+   "contrast": "から (u25) da la razón que vos elegís dar: 「ねむいから、休みます」. わけだ llega desde el otro lado, desde el resultado: 「ねむいわけだ」 («claro que tenés sueño»). Y はずだ (u60) es lo que esperabas antes de ver nada; わけだ es lo que entendés después de verlo."
+  },
+  {
+   "id": "g:wake-dewa-nai",
+   "title": "〜わけではない — no es que… (negar la conclusión que el otro saca)",
+   "pattern": "[forma simple; sust な; adj な な] わけでは ない／わけじゃ ない",
+   "explain": "〜わけではない (en casual, わけじゃない) dice «no es que…»: no negás un hecho, negás la conclusión que el otro podría sacar de él. Casi siempre es una negación parcial y atrás viene un «pero»: 「きらいなわけじゃないけど…」, «no es que no me guste, pero…». Se arma con la forma simple (adjetivo な y sustantivo, con な). El error típico es usarlo para negar un dato simple: «no tengo hermanos» es いません, no わけではありません.",
+   "contrast": "ない y じゃありません (u15) niegan un hecho; わけではない niega la lectura que se hace de ese hecho. Es la cara opuesta de わけだ: uno confirma la conclusión y el otro la frena."
+  },
+  {
+   "id": "g:kke",
+   "title": "〜っけ — ¿cómo era…? (preguntar algo que uno sabía y se olvidó)",
+   "pattern": "[sust／adj な + だ／だった／でした; verbo en pasado; verbo + んだ] っけ",
+   "explain": "〜っけ va al final, después de だ, だった o でした (何番だっけ, 何番でしたっけ) o de un verbo en pasado (言ったっけ), y sirve para preguntar algo que sabías y se te fue de la cabeza: «¿cómo era…?», «¿cuál era…?». Con un verbo en presente se usa んだっけ (だれにれんらくするんだっけ). Es casi un pensamiento en voz alta: だっけ en casual, でしたっけ en cortés. El error típico es usarlo para algo que nunca supiste; ahí corresponde か: «¿cuánto cuesta?» es いくらですか, «¿cuánto era?» es いくらだっけ.",
+   "contrast": "か (u11) pregunta algo que de verdad no sabés; っけ recupera algo que ya tuviste. かな (u52) es «me pregunto si…» sobre algo que ignorás y no esperás que nadie conteste."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u65-01",
+   "jp": "ええと、勤務は十時からで、出勤は十分前だっけ。",
+   "es": "Eh… ¿el turno empieza a las diez y hay que presentarse diez minutos antes, no?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ええと",
+     "v": "v:ええと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "勤務",
+     "r": "きんむ",
+     "v": "v:勤務"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十時",
+     "r": "じゅうじ",
+     "v": "v:〜時"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出勤",
+     "r": "しゅっきん",
+     "v": "v:出勤"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "十分",
+     "r": "じゅっぷん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "だっけ",
+     "g": "g:kke"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kke"
+   ]
+  },
+  {
+   "id": "s:u65-02",
+   "jp": "うちがちかいので、通勤は歩いて五分です。",
+   "es": "Como mi casa queda cerca, el trayecto al trabajo es de cinco minutos caminando.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "うち",
+     "v": "v:うち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちかい",
+     "v": "v:ちかい"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "通勤",
+     "r": "つうきん",
+     "v": "v:通勤"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "歩いて",
+     "r": "あるいて",
+     "v": "v:あるく"
+    },
+    {
+     "t": "五分",
+     "r": "ごふん",
+     "v": "v:〜分"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "うちがちかいので",
+     "通勤は",
+     "歩いて",
+     "五分です"
+    ],
+    "alts": [
+     [
+      "通勤は",
+      "うちがちかいので",
+      "歩いて",
+      "五分です"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u65-03",
+   "jp": "いきなりはむりなので、もう一回、レジの使い方をおしえてもらえませんか。",
+   "es": "Así de golpe es imposible. ¿Me enseñás otra vez cómo se usa la caja?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "いきなり",
+     "v": "v:いきなり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "むり",
+     "v": "v:むり"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "一回",
+     "r": "いっかい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "使い方",
+     "r": "つかいかた",
+     "v": "v:使い方"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "おしえて",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "もらえませんか",
+     "v": "v:もらう",
+     "g": "g:te-moraemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-moraemasenka"
+   ],
+   "build": {
+    "chunks": [
+     "いきなりは",
+     "むりなので",
+     "もう一回",
+     "レジの使い方を",
+     "おしえてもらえませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-04",
+   "jp": "さとうさん、いつものおにぎりは、これだっけ。",
+   "es": "Satō-san, ¿el onigiri de siempre era este?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "さとうさん"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "いつも",
+     "v": "v:いつも"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "だっけ",
+     "g": "g:kke"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kke"
+   ]
+  },
+  {
+   "id": "s:u65-05",
+   "jp": "ため口がだめなわけではありませんが、おきゃくさまには、けいごをつかうのが当たり前です。",
+   "es": "No es que el ため口 esté mal, pero con los clientes lo normal es hablar con keigo.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ため口",
+     "r": "ためぐち",
+     "v": "v:ため口"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "だめ",
+     "v": "v:だめ"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "わけでは",
+     "g": "g:wake-dewa-nai"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいご",
+     "v": "v:けいご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "つかう",
+     "v": "v:つかう"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "当たり前",
+     "r": "あたりまえ",
+     "v": "v:当たり前"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-dewa-nai"
+   ]
+  },
+  {
+   "id": "s:u65-06",
+   "jp": "ため口で話したいわけじゃないけど、前の職場では、みんなそうだったから。",
+   "es": "No es que quiera hablar sin keigo, pero en mi trabajo anterior todos eran así.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "ため口",
+     "r": "ためぐち",
+     "v": "v:ため口"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "話し",
+     "r": "はなし",
+     "v": "v:話す"
+    },
+    {
+     "t": "たい"
+    },
+    {
+     "t": "わけじゃ",
+     "g": "g:wake-dewa-nai"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "職場",
+     "r": "しょくば",
+     "v": "v:職場"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "そう",
+     "v": "v:そう"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-dewa-nai"
+   ]
+  },
+  {
+   "id": "s:u65-07",
+   "jp": "このマニュアルをきちんと読んでもらえるとたすかります。",
+   "es": "Me ayudaría mucho que leyeras bien este manual, sin saltearte nada.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "マニュアル",
+     "v": "v:マニュアル"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "きちんと",
+     "v": "v:きちんと"
+    },
+    {
+     "t": "読んで",
+     "r": "よんで",
+     "v": "v:読む"
+    },
+    {
+     "t": "もらえるとたすかります",
+     "v": "v:もらう",
+     "g": "g:te-moraemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-moraemasenka"
+   ]
+  },
+  {
+   "id": "s:u65-08",
+   "jp": "事務所で事務のしごとを見せたいので、少し店番をしてもらってもいいですか。",
+   "es": "Quiero mostrarle el trabajo de oficina en la trastienda; ¿te molesta cubrir el local un rato?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "事務所",
+     "r": "じむしょ",
+     "v": "v:事務所"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "事務",
+     "r": "じむ",
+     "v": "v:事務"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しごと",
+     "v": "v:しごと"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "見せたい",
+     "r": "みせたい",
+     "v": "v:みせる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "v": "v:少し"
+    },
+    {
+     "t": "店番",
+     "r": "みせばん",
+     "v": "v:店番"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "して",
+     "v": "v:する"
+    },
+    {
+     "t": "もらってもいいですか",
+     "v": "v:もらう",
+     "g": "g:te-moraemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-moraemasenka"
+   ]
+  },
+  {
+   "id": "s:u65-09",
+   "jp": "ええと、今夜のごみ当番に当たっているのは、だれでしたっけ。",
+   "es": "Eh… ¿a quién le tocaba esta noche la basura?",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ええと",
+     "v": "v:ええと"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ごみ",
+     "v": "v:ごみ"
+    },
+    {
+     "t": "当番",
+     "r": "とうばん",
+     "v": "v:当番"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "当たっている",
+     "r": "あたっている",
+     "v": "v:当たる"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "でしたっけ",
+     "g": "g:kke"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kke"
+   ]
+  },
+  {
+   "id": "s:u65-10",
+   "jp": "ホテルの係員のような職業では、けいごを毎日つかいます。",
+   "es": "En oficios como el de empleado de hotel, el keigo se usa todos los días.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "ホテル",
+     "v": "v:ホテル"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "係員",
+     "r": "かかりいん",
+     "v": "v:係員"
+    },
+    {
+     "t": "のような"
+    },
+    {
+     "t": "職業",
+     "r": "しょくぎょう",
+     "v": "v:職業"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "けいご",
+     "v": "v:けいご"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "v": "v:毎日"
+    },
+    {
+     "t": "つかいます",
+     "v": "v:つかう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u65-11",
+   "jp": "四月からポイントの制度がかわったので、おきゃくさまによく聞かれるわけです。",
+   "es": "Desde abril cambió el sistema de puntos, y por eso los clientes nos preguntan seguido.",
+   "who": "c:tao",
+   "tokens": [
+    {
+     "t": "四月",
+     "r": "しがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "ポイント",
+     "v": "v:ポイント"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "制度",
+     "r": "せいど",
+     "v": "v:制度"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "かわった",
+     "v": "v:かわる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おきゃくさま",
+     "v": "v:おきゃくさま"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "よく",
+     "v": "v:よく"
+    },
+    {
+     "t": "聞かれる",
+     "r": "きかれる",
+     "v": "v:聞く"
+    },
+    {
+     "t": "わけです",
+     "g": "g:wake-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-da"
+   ],
+   "build": {
+    "chunks": [
+     "四月から",
+     "ポイントの制度が",
+     "かわったので",
+     "おきゃくさまに",
+     "よく聞かれるわけです"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-12",
+   "jp": "若者が二人もいるから、今夜はにぎやかなわけですね。",
+   "es": "Con dos jóvenes acá, con razón esta noche está tan animada.",
+   "who": "c:sato",
+   "tokens": [
+    {
+     "t": "若者",
+     "r": "わかもの",
+     "v": "v:若者"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "今夜",
+     "r": "こんや",
+     "v": "v:今夜"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "にぎやか",
+     "v": "v:にぎやか"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "わけです",
+     "g": "g:wake-da"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-da"
+   ]
+  },
+  {
+   "id": "s:u65-13",
+   "jp": "初日は、だれでも初心者だから、ミスをするのは当たり前だよ。",
+   "es": "El primer día todos son principiantes: es normal cometer errores.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "初日",
+     "r": "しょにち",
+     "v": "v:初日"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "初心者",
+     "r": "しょしんしゃ",
+     "v": "v:初心者"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ミス",
+     "v": "v:ミス"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "当たり前",
+     "r": "あたりまえ",
+     "v": "v:当たり前"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u65-14",
+   "jp": "初めの一週間は見習いだから、レジのミスは、わたしがフォローするよ。",
+   "es": "La primera semana sos aprendiz, así que los errores de caja los cubro yo.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "初め",
+     "r": "はじめ",
+     "v": "v:初め"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "一週間",
+     "r": "いっしゅうかん",
+     "v": "v:〜週間"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "見習い",
+     "r": "みならい",
+     "v": "v:見習い"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "レジ",
+     "v": "v:レジ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ミス",
+     "v": "v:ミス"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "わたし",
+     "v": "v:わたし"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "フォロー",
+     "v": "v:フォロー"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u65-15",
+   "jp": "若手が二人いると、お互いにおしえたり教わったりできるね。",
+   "es": "Con dos jóvenes en el equipo, pueden enseñarse y aprender el uno del otro.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "若手",
+     "r": "わかて",
+     "v": "v:若手"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "v": "v:二人"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お互い",
+     "r": "おたがい",
+     "v": "v:お互い"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "おしえたり",
+     "v": "v:おしえる"
+    },
+    {
+     "t": "教わったり",
+     "r": "おそわったり",
+     "v": "v:教わる"
+    },
+    {
+     "t": "できる",
+     "v": "v:できる"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "若手が",
+     "二人いると",
+     "お互いに",
+     "おしえたり教わったりできるね"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-16",
+   "jp": "前の職場でみんなそうだったなら、ため口がつい出るわけだね。",
+   "es": "Si en tu trabajo anterior todos hablaban así, con razón se te escapa el ため口.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "前",
+     "r": "まえ",
+     "v": "v:前"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "職場",
+     "r": "しょくば",
+     "v": "v:職場"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "そう",
+     "v": "v:そう"
+    },
+    {
+     "t": "だった"
+    },
+    {
+     "t": "なら",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ため口",
+     "r": "ためぐち",
+     "v": "v:ため口"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つい",
+     "v": "v:つい"
+    },
+    {
+     "t": "出る",
+     "r": "でる",
+     "v": "v:出る"
+    },
+    {
+     "t": "わけだ",
+     "g": "g:wake-da"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-da"
+   ]
+  },
+  {
+   "id": "s:u65-17",
+   "jp": "このクリアファイルは、かみばかりで、大事なものが入っているわけじゃないです。",
+   "es": "En esta carpeta transparente no es que haya cosas importantes: es puro papel.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "この",
+     "v": "v:この"
+    },
+    {
+     "t": "クリアファイル",
+     "v": "v:クリアファイル"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かみ",
+     "v": "v:かみ"
+    },
+    {
+     "t": "ばかり",
+     "p": true
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "大事",
+     "r": "だいじ",
+     "v": "v:大事"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "もの"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "v": "v:入る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "わけじゃ",
+     "g": "g:wake-dewa-nai"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-dewa-nai"
+   ]
+  },
+  {
+   "id": "s:u65-18",
+   "jp": "うっかりミスをしたので、これ、ちょっと見てもらえませんか。",
+   "es": "Cometí un error por descuido; ¿me lo mirás un segundo?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "うっかり",
+     "v": "v:うっかり"
+    },
+    {
+     "t": "ミス",
+     "v": "v:ミス"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "した",
+     "v": "v:する"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "これ",
+     "v": "v:これ"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちょっと",
+     "v": "v:ちょっと"
+    },
+    {
+     "t": "見て",
+     "r": "みて",
+     "v": "v:見る"
+    },
+    {
+     "t": "もらえませんか",
+     "v": "v:もらう",
+     "g": "g:te-moraemasenka"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:te-moraemasenka"
+   ],
+   "build": {
+    "chunks": [
+     "うっかり",
+     "ミスをしたので",
+     "これ",
+     "ちょっと",
+     "見てもらえませんか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-19",
+   "jp": "レシートが二まい出ているから、おなじおにぎりのお金を二回もらったわけだ。",
+   "es": "Salieron dos tickets: o sea que cobramos dos veces el mismo onigiri.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "レシート",
+     "v": "v:レシート"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "二まい",
+     "r": "にまい",
+     "v": "v:〜まい"
+    },
+    {
+     "t": "出て",
+     "r": "でて",
+     "v": "v:出る"
+    },
+    {
+     "t": "いる",
+     "v": "v:いる"
+    },
+    {
+     "t": "から",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おなじ",
+     "v": "v:おなじ"
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "v": "v:お金"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "二回",
+     "r": "にかい",
+     "v": "v:〜回"
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう"
+    },
+    {
+     "t": "わけだ",
+     "g": "g:wake-da"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-da"
+   ],
+   "build": {
+    "chunks": [
+     "レシートが",
+     "二まい出ているから",
+     "おなじおにぎりのお金を",
+     "二回もらったわけだ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-20",
+   "jp": "当日に休むときは、だれにれんらくするんだっけ。",
+   "es": "Si tengo que faltar el mismo día, ¿a quién había que avisarle?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "当日",
+     "r": "とうじつ",
+     "v": "v:当日"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "休む",
+     "r": "やすむ",
+     "v": "v:休む"
+    },
+    {
+     "t": "とき",
+     "v": "v:とき"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "だれ",
+     "v": "v:だれ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "れんらく",
+     "v": "v:れんらく"
+    },
+    {
+     "t": "する",
+     "v": "v:する"
+    },
+    {
+     "t": "んだっけ",
+     "g": "g:kke"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:kke"
+   ],
+   "build": {
+    "chunks": [
+     "当日に",
+     "休むときは",
+     "だれに",
+     "れんらくするんだっけ"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u65-21",
+   "jp": "あくびが出たけど、ねむいわけじゃないです。",
+   "es": "Me salió un bostezo, pero no es que tenga sueño.",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "あくび",
+     "v": "v:あくび"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "出た",
+     "r": "でた",
+     "v": "v:出る"
+    },
+    {
+     "t": "けど",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ねむい",
+     "v": "v:ねむい"
+    },
+    {
+     "t": "わけじゃ",
+     "g": "g:wake-dewa-nai"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:wake-dewa-nai"
+   ]
+  },
+  {
+   "id": "s:u65-22",
+   "jp": "どうして、タオさんに言わないで、かばってくれたんですか。",
+   "es": "¿Por qué no se lo dijiste a Tao y me cubriste?",
+   "who": "c:mio",
+   "tokens": [
+    {
+     "t": "どうして",
+     "v": "v:どうして"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "タオさん"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "言わないで",
+     "r": "いわないで",
+     "v": "v:言う"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かばって",
+     "v": "v:かばう"
+    },
+    {
+     "t": "くれた",
+     "v": "v:くれる"
+    },
+    {
+     "t": "んですか"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "どうして",
+     "タオさんに",
+     "言わないで",
+     "かばってくれたんですか"
+    ],
+    "alts": []
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "La carpeta transparente",
+  "lines": [
+   {
+    "narr": "Principios de abril, la noche siguiente al hanami. Tao vino en su noche semanal para enseñarle la caja a la persona nueva, y a vos te toca recibirla: se llama Mio, tiene veintidós años y habla como si llegara tarde a todo. Entra Satō-san; Tao le acaba de contar a Mio cuál es su onigiri de siempre, y Mio, ya detrás de la caja, la trata como a una vecina de toda la vida."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-04"
+   },
+   {
+    "who": "c:tao",
+    "s": "s:u65-05"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-06"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-03"
+   },
+   {
+    "narr": "Tao se lleva a Mio a la trastienda a mostrarle el trabajo de oficina y vos cuidás el local. Cuando vuelven, Mio deja bajo el mostrador una carpeta transparente llena de turnos de hospital y formularios. Pensás en regalarle un cuaderno nuevo, pero ella dice que papeles ya tiene de sobra. Después Tao se pone a acomodar la góndola, y Mio queda sola en la caja."
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-17"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-18"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u65-19"
+   },
+   {
+    "who": "c:you",
+    "s": "s:u65-14"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-21"
+   },
+   {
+    "who": "c:mio",
+    "s": "s:u65-22"
+   }
+  ],
+  "recap": "En la noche del hanami, antes de irse, Mori te avisó de que al día siguiente entraba alguien nuevo en el turno noche: Tao le iba a enseñar la caja, pero la bienvenida te tocaba a vos.",
+  "hook": "A las cinco, con el delantal ya colgado, Mio se va sin respuesta: no le contestaste. ¿Qué guarda esa carpeta transparente que no suelta nunca?",
+  "questions": [
+   {
+    "q": "¿Qué le pide Mio a Tao?",
+    "options": [
+     "Que se quede cuidando el local",
+     "Que le enseñe otra vez cómo se usa la caja",
+     "Que le explique el manual"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Por qué se le escapa el ため口 a Mio?",
+    "options": [
+     "Porque no le gusta hablar con cortesía",
+     "Porque Tao se lo permitió",
+     "Porque en su trabajo anterior todos hablaban así"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "¿Qué pasó con el onigiri?",
+    "options": [
+     "Se cobró dos veces",
+     "Se cayó al piso",
+     "Se olvidaron de cobrarlo"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

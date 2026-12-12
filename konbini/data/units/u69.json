@@ -1,0 +1,2291 @@
+{
+ "id": "u69",
+ "n": 69,
+ "level": "N3",
+ "title": "Un año se termina en junio",
+ "theme": "Suponer y aceptar: 〜としたら, 〜しかない, 〜によって, 〜とは限らない",
+ "character": "c:lucia",
+ "intro": "Mayo, primera noche de calor húmedo. En la tele del local, la noticia de la semana: el precio del arroz subió otra vez y los onigiri cuestan diez yenes más. Lucía apoya en el mostrador el pasaporte y la tarjeta de residencia.",
+ "vocab": [
+  {
+   "id": "v:在留",
+   "jp": "在留",
+   "kana": "ざいりゅう",
+   "es": [
+    "residencia legal (permanencia de un extranjero)"
+   ],
+   "pos": "vs",
+   "note": "Estar en un país siendo extranjero: 在留カード."
+  },
+  {
+   "id": "v:在留資格",
+   "jp": "在留資格",
+   "kana": "ざいりゅうしかく",
+   "es": [
+    "estatus de residencia (el tipo de visa)"
+   ],
+   "pos": "n",
+   "note": "Lo que habilita a un extranjero a vivir o trabajar en Japón."
+  },
+  {
+   "id": "v:現在",
+   "jp": "現在",
+   "kana": "げんざい",
+   "es": [
+    "actualmente (en este momento)"
+   ],
+   "pos": "n",
+   "note": "El ahora preciso: 現在地 (dónde estás ahora). Par: 現代."
+  },
+  {
+   "id": "v:現代",
+   "jp": "現代",
+   "kana": "げんだい",
+   "es": [
+    "época actual (el mundo de hoy)"
+   ],
+   "pos": "n",
+   "note": "Un período amplio, no un momento: 現代社会. Par: 現在."
+  },
+  {
+   "id": "v:現れる",
+   "jp": "現れる",
+   "kana": "あらわれる",
+   "es": [
+    "aparecer (hacerse visible)"
+   ],
+   "pos": "v1",
+   "note": "Ichidan, intransitivo. Transitivo: 現す (あらわす)."
+  },
+  {
+   "id": "v:更新",
+   "jp": "更新",
+   "kana": "こうしん",
+   "es": [
+    "renovación (de un contrato o documento)"
+   ],
+   "pos": "vs",
+   "note": "ビザの更新; también «actualizar» una página o un récord."
+  },
+  {
+   "id": "v:資格",
+   "jp": "資格",
+   "kana": "しかく",
+   "es": [
+    "habilitación (título o requisito para algo)"
+   ],
+   "pos": "n",
+   "note": "Licencia o condición que se tiene: 資格を取る."
+  },
+  {
+   "id": "v:資料",
+   "jp": "資料",
+   "kana": "しりょう",
+   "es": [
+    "documentación (material de consulta)"
+   ],
+   "pos": "n",
+   "note": "Papeles o datos para consultar: 会議の資料."
+  },
+  {
+   "id": "v:方法",
+   "jp": "方法",
+   "kana": "ほうほう",
+   "es": [
+    "método (manera de hacer algo)"
+   ],
+   "pos": "n",
+   "note": "El procedimiento concreto: 支払い方法."
+  },
+  {
+   "id": "v:祖母",
+   "jp": "祖母",
+   "kana": "そぼ",
+   "es": [
+    "abuela (la propia, hablando con otros)"
+   ],
+   "pos": "n",
+   "note": "Para la abuela de uno en lengua formal; la de otro es おばあさん."
+  },
+  {
+   "id": "v:祖父",
+   "jp": "祖父",
+   "kana": "そふ",
+   "es": [
+    "abuelo (el propio, hablando con otros)"
+   ],
+   "pos": "n",
+   "note": "Para el abuelo de uno en lengua formal; el de otro es おじいさん."
+  },
+  {
+   "id": "v:先祖",
+   "jp": "先祖",
+   "kana": "せんぞ",
+   "es": [
+    "antepasado"
+   ],
+   "pos": "n",
+   "note": "Los de varias generaciones atrás: 先祖代々."
+  },
+  {
+   "id": "v:米",
+   "jp": "米",
+   "kana": "こめ",
+   "es": [
+    "arroz (el grano crudo)"
+   ],
+   "pos": "n",
+   "note": "Se lee こめ (como sufijo, べい: «米国»). Cocido es ごはん."
+  },
+  {
+   "id": "v:お米",
+   "jp": "お米",
+   "kana": "おこめ",
+   "es": [
+    "arroz crudo (el que se compra por bolsa)"
+   ],
+   "pos": "n",
+   "note": "Forma cortés y habitual en la conversación: お米を買う."
+  },
+  {
+   "id": "v:値上がり",
+   "jp": "値上がり",
+   "kana": "ねあがり",
+   "es": [
+    "suba de precio (que sube sola)"
+   ],
+   "pos": "vs",
+   "note": "Intransitivo: el precio sube. Par transitivo: 値上げ (alguien lo sube)."
+  },
+  {
+   "id": "v:値上げ",
+   "jp": "値上げ",
+   "kana": "ねあげ",
+   "es": [
+    "aumento de precio (decidido por alguien)"
+   ],
+   "pos": "vs",
+   "note": "Transitivo: la tienda sube los precios. Par intransitivo: 値上がり."
+  },
+  {
+   "id": "v:値下げ",
+   "jp": "値下げ",
+   "kana": "ねさげ",
+   "es": [
+    "rebaja (baja de precio decidida)"
+   ],
+   "pos": "vs",
+   "note": "Un negocio baja el precio a propósito."
+  },
+  {
+   "id": "v:こせき",
+   "jp": "こせき",
+   "kana": "こせき",
+   "es": [
+    "registro familiar (registro civil de la familia)"
+   ],
+   "pos": "n",
+   "note": "戸籍; en kana por 籍. Se pide en el distrito donde está inscripta la familia."
+  },
+  {
+   "id": "v:にっけい",
+   "jp": "にっけい",
+   "kana": "にっけい",
+   "es": [
+    "de ascendencia japonesa (descendiente)"
+   ],
+   "pos": "n",
+   "note": "日系; en kana por 系. 日系人: nikkei, descendiente de japoneses en el extranjero."
+  },
+  {
+   "id": "v:ほんせき",
+   "jp": "ほんせき",
+   "kana": "ほんせき",
+   "es": [
+    "domicilio registral (lugar de inscripción)"
+   ],
+   "pos": "n",
+   "note": "本籍; en kana por 籍. La dirección donde figura el registro familiar."
+  },
+  {
+   "id": "v:期限切れ",
+   "jp": "期限切れ",
+   "kana": "きげんぎれ",
+   "es": [
+    "vencido (con el plazo cumplido)"
+   ],
+   "pos": "n",
+   "note": "Rendaku: きれ→ぎれ. 期限切れの牛乳, ビザが期限切れ."
+  },
+  {
+   "id": "v:来日",
+   "jp": "来日",
+   "kana": "らいにち",
+   "es": [
+    "llegar a Japón (un extranjero)"
+   ],
+   "pos": "vs",
+   "note": "Se dice solo de quien viene de afuera: 来日して三年."
+  },
+  {
+   "id": "v:出入国",
+   "jp": "出入国",
+   "kana": "しゅつにゅうこく",
+   "es": [
+    "entrada y salida del país"
+   ],
+   "pos": "n",
+   "note": "Control migratorio: 出入国管理."
+  },
+  {
+   "id": "v:にゅうかん",
+   "jp": "にゅうかん",
+   "kana": "にゅうかん",
+   "es": [
+    "migraciones (oficina de inmigración)"
+   ],
+   "pos": "n",
+   "note": "入管; en kana por 管. Corto de 出入国在留管理局."
+  },
+  {
+   "id": "v:いじゅう",
+   "jp": "いじゅう",
+   "kana": "いじゅう",
+   "es": [
+    "emigrar (mudarse a vivir a otro país)"
+   ],
+   "pos": "vs",
+   "note": "移住; en kana por 移. Radicarse en otro lugar por mucho tiempo."
+  },
+  {
+   "id": "v:ルーツ",
+   "jp": "ルーツ",
+   "kana": "ルーツ",
+   "es": [
+    "raíces (el origen de una familia)"
+   ],
+   "pos": "n",
+   "note": "Del inglés «roots»: de dónde viene uno."
+  },
+  {
+   "id": "v:ひいおばあさん",
+   "jp": "ひいおばあさん",
+   "kana": "ひいおばあさん",
+   "es": [
+    "bisabuela"
+   ],
+   "pos": "n",
+   "note": "曽祖母 en lengua escrita; el curso usa kana por 曽."
+  },
+  {
+   "id": "v:しそん",
+   "jp": "しそん",
+   "kana": "しそん",
+   "es": [
+    "descendiente (hijo, nieto, bisnieto)"
+   ],
+   "pos": "n",
+   "note": "子孫; en kana por 孫."
+  },
+  {
+   "id": "v:ぶっか",
+   "jp": "ぶっか",
+   "kana": "ぶっか",
+   "es": [
+    "nivel de precios (costo de vida)"
+   ],
+   "pos": "n",
+   "note": "物価; en kana. 物価が上がる: sube el costo de vida."
+  },
+  {
+   "id": "v:あきらめる",
+   "jp": "あきらめる",
+   "kana": "あきらめる",
+   "es": [
+    "resignarse (darse por vencido)"
+   ],
+   "pos": "v1",
+   "note": "Ichidan. 諦める; en kana. Dejar de intentar algo."
+  },
+  {
+   "id": "v:見通し",
+   "jp": "見通し",
+   "kana": "みとおし",
+   "es": [
+    "perspectiva (cómo se prevé que va a ir algo)"
+   ],
+   "pos": "n",
+   "note": "Pronóstico o expectativa: 見通しが立たない = no se ve cómo va a salir."
+  },
+  {
+   "id": "v:一時",
+   "jp": "一時",
+   "kana": "いちじ",
+   "es": [
+    "por un tiempo (de manera temporal)"
+   ],
+   "pos": "n",
+   "note": "Se lee いちじ. También «la una en punto»; para «un momento breve» existe ひととき."
+  },
+  {
+   "id": "v:とりあえず",
+   "jp": "とりあえず",
+   "kana": "とりあえず",
+   "es": [
+    "por ahora (de momento, lo primero)"
+   ],
+   "pos": "adv",
+   "note": "取りあえず. Hacer lo mínimo urgente y dejar lo demás para después."
+  }
+ ],
+ "kanji": [
+  {
+   "id": "j:在",
+   "ch": "在",
+   "es": [
+    "estar (existir en un lugar)"
+   ],
+   "on": [
+    "ザイ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "𠂇",
+     "es": "una mano"
+    },
+    {
+     "p": "土",
+     "es": "tierra"
+    }
+   ],
+   "mn": "Una mano (𠂇) apoyada sobre la tierra (土): quedarse plantado en un lugar, estar ahí. Se lee ザイ en 在留.",
+   "words": [
+    "v:在留",
+    "v:在留資格",
+    "v:現在"
+   ],
+   "confuse": [
+    "j:右",
+    "j:左"
+   ]
+  },
+  {
+   "id": "j:留",
+   "ch": "留",
+   "es": [
+    "quedarse",
+    "retener"
+   ],
+   "on": [
+    "リュウ",
+    "ル"
+   ],
+   "kun": [],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "留",
+     "es": "arriba una puerta que se cierra; abajo un campo (田)"
+    }
+   ],
+   "mn": "Una puerta que se cierra sobre un campo (田): quedás retenido en el lugar. Se lee リュウ en 在留; el ル aparece en 留守 (るす).",
+   "words": [
+    "v:在留",
+    "v:在留資格"
+   ]
+  },
+  {
+   "id": "j:更",
+   "ch": "更",
+   "es": [
+    "renovar",
+    "todavía más"
+   ],
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "さら"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "更",
+     "es": "una raya arriba, una caja ancha en el medio y un trazo cruzado abajo"
+    }
+   ],
+   "mn": "Se vuelve a tocar algo ya hecho, con un trazo que lo cruza, para dejarlo de nuevo como nuevo: renovar. Se lee コウ en 更新.",
+   "words": [
+    "v:更新"
+   ]
+  },
+  {
+   "id": "j:資",
+   "ch": "資",
+   "es": [
+    "recursos",
+    "materiales"
+   ],
+   "on": [
+    "シ"
+   ],
+   "kun": [],
+   "layout": "tb",
+   "parts": [
+    {
+     "p": "次",
+     "es": "lo que viene después"
+    },
+    {
+     "p": "貝",
+     "es": "una concha, el dinero de antes"
+    }
+   ],
+   "mn": "Lo que viene después (次) del dinero antiguo (貝): lo que se junta para lo que sigue, los recursos y el material. Se lee シ en 資格 y 資料.",
+   "words": [
+    "v:資格",
+    "v:資料",
+    "v:在留資格"
+   ],
+   "confuse": [
+    "j:貸"
+   ]
+  },
+  {
+   "id": "j:格",
+   "ch": "格",
+   "es": [
+    "rango",
+    "condición"
+   ],
+   "on": [
+    "カク"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "木",
+     "es": "árbol, madera"
+    },
+    {
+     "p": "各",
+     "es": "cada uno"
+    }
+   ],
+   "mn": "Una vara de madera (木) para medir a cada uno (各): se ve quién llega al nivel pedido, de ahí el rango y la condición. Se lee カク en 資格.",
+   "words": [
+    "v:資格",
+    "v:在留資格"
+   ]
+  },
+  {
+   "id": "j:法",
+   "ch": "法",
+   "es": [
+    "ley",
+    "método"
+   ],
+   "on": [
+    "ホウ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "氵",
+     "es": "agua (tres gotas)"
+    },
+    {
+     "p": "去",
+     "es": "irse"
+    }
+   ],
+   "mn": "El agua (氵) se va (去) siempre por el mismo cauce: una regla, una manera fija de hacer algo. Se lee ホウ en 方法.",
+   "words": [
+    "v:方法"
+   ]
+  },
+  {
+   "id": "j:祖",
+   "ch": "祖",
+   "es": [
+    "antepasado",
+    "abuelos"
+   ],
+   "on": [
+    "ソ"
+   ],
+   "kun": [],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "礻",
+     "es": "altar"
+    },
+    {
+     "p": "且",
+     "es": "cosas apiladas"
+    }
+   ],
+   "mn": "Un altar (礻) con ofrendas apiladas (且) para los que vinieron antes. Se lee ソ en 祖母, 祖父 y 先祖.",
+   "words": [
+    "v:祖母",
+    "v:祖父",
+    "v:先祖"
+   ],
+   "confuse": [
+    "j:社"
+   ]
+  },
+  {
+   "id": "j:米",
+   "ch": "米",
+   "es": [
+    "arroz"
+   ],
+   "on": [
+    "ベイ",
+    "マイ"
+   ],
+   "kun": [
+    "こめ"
+   ],
+   "layout": "single",
+   "parts": [
+    {
+     "p": "米",
+     "es": "una cruz (十) con granos de arroz que se abren hacia los lados"
+    }
+   ],
+   "mn": "Una cruz con granos de arroz que saltan para todos lados: el arroz sin cocinar. Como palabra suelta se lee こめ (お米, おこめ).",
+   "words": [
+    "v:米",
+    "v:お米"
+   ],
+   "confuse": [
+    "j:来"
+   ]
+  },
+  {
+   "id": "j:値",
+   "ch": "値",
+   "es": [
+    "precio",
+    "valor"
+   ],
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "ね"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "亻",
+     "es": "persona"
+    },
+    {
+     "p": "直",
+     "es": "derecho, recto"
+    }
+   ],
+   "mn": "Una persona (亻) que mira derecho (直) cuánto vale algo: el precio. En 値上がり, 値上げ y 値下げ se lee ね.",
+   "words": [
+    "v:値上がり",
+    "v:値上げ",
+    "v:値下げ"
+   ]
+  },
+  {
+   "id": "j:現",
+   "ch": "現",
+   "es": [
+    "aparecer",
+    "actual"
+   ],
+   "on": [
+    "ゲン"
+   ],
+   "kun": [
+    "あらわ"
+   ],
+   "layout": "lr",
+   "parts": [
+    {
+     "p": "王",
+     "es": "jade"
+    },
+    {
+     "p": "見",
+     "es": "ver"
+    }
+   ],
+   "mn": "Un jade (王) que sale a la vista (見): algo que antes no se veía y ahora aparece, está presente. Se lee ゲン en 現在 y 現代; en 現れる, あらわ.",
+   "words": [
+    "v:現在",
+    "v:現代",
+    "v:現れる"
+   ],
+   "confuse": [
+    "j:見"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g:to-shitara",
+   "title": "〜としたら／〜とすれば — suponiendo que…",
+   "pattern": "[forma simple] と したら／と すれば",
+   "explain": "〜としたら es «suponiendo que…»: ponés una situación sobre la mesa, sin decir si es real, para pensar qué pasaría o qué opciones hay. Va pegado a la forma simple (のこる, のこらない, ひつようだ) y lo que sigue suele ser una pregunta o un plan: 日本にのこるとしたら、どんなビザがありますか. 〜とすれば dice lo mismo, un poco más escrito. El error típico es usarlo para algo que ya sabés o que ya pasó: ahí no hay nada que suponer.",
+   "contrast": "〜たら (u43) cuenta qué pasa cuando algo ocurra y suele ser algo real o cercano (雨がふったら、行きません). 〜としたら parte de un supuesto que quizás nunca se dé y sirve para ordenar opciones antes de decidir. Si lo de antes es un hecho conocido, no uses としたら."
+  },
+  {
+   "id": "g:shika-nai-verb",
+   "title": "〜しかない — no queda otra que… (nuevo uso de しか〜ない)",
+   "pattern": "[verbo dic.] しか ない",
+   "explain": "Con un verbo en forma de diccionario, 〜しかない dice «no queda otra que…»: de todas las opciones, solo una es posible, y suena a resignación o a decisión tomada a la fuerza. かえるしかありません es «no me queda otra que volver». Suele venir después de una condición (…たら, …ば, …なら). El error típico es entenderlo como «solo» y usarlo para elegir una cosa entre varias; para eso se usa だけ.",
+   "contrast": "しか〜ない con sustantivo (u60) habla de cantidad: 千円しかありません, «nada más que mil yenes». Con verbo habla de salidas: no hay otra. Tampoco es 〜なければならない (u31): esa es una obligación que viene de afuera; しかない es que no hay otro camino, aunque no te guste."
+  },
+  {
+   "id": "g:ni-yotte",
+   "title": "〜によって／〜による — según; depende de; por (causa o autor)",
+   "pattern": "[sust] に よって [verbo]／[sust] に よる [sust]",
+   "explain": "〜によって tiene tres usos que conviene separar. Uno: «según, depende de»: 店によってちがいます (cambia de tienda en tienda). Dos: «por», con quien hace algo o lo causa, sobre todo en pasiva: この制度は国によって決められています. Tres: 〜による + sustantivo, «el/la … causado por, según»: 米の値上がりによる値上げ (la suba de precio causada por la suba del arroz). El error típico es usar で o に para el autor de la pasiva o para «depende de».",
+   "contrast": "〜によると (u54) solo dice de dónde viene una noticia o un dato (ニュースによると). 〜によって dice qué determina algo o quién lo hace. Y 〜で (u29) es el medio o la herramienta (バスで行く), no la causa que decide."
+  },
+  {
+   "id": "g:to-wa-kagiranai",
+   "title": "〜とは限らない — no necesariamente…",
+   "pattern": "[forma simple] とは かぎらない",
+   "explain": "〜とは限らない niega una generalización: «no necesariamente», «no siempre es así». Se pega a una forma simple completa: みんなが日本語を話せるとは限りません. La parte de antes suele traer みんな, いつも o una creencia que todos comparten, y vos la dejás en duda sin decir lo contrario. El error típico es decir もらえません («no se puede») cuando querés decir «no está garantizado».",
+   "contrast": "〜わけではない (u65) niega la conclusión que el otro saca de lo que dijiste (お金がないわけではない: no es que no tenga plata). 〜とは限らない niega una regla general. Y un simple 〜ない cierra la puerta: とは限らない la deja abierta, puede pasar pero no es seguro."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s:u69-01",
+   "jp": "ざいりゅうカードには、現在の在留期間が六月二十日までと書いてあります。",
+   "es": "En la tarjeta de residencia dice que mi período de residencia actual llega hasta el 20 de junio.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ざいりゅうカード",
+     "v": "v:ざいりゅうカード"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "現在",
+     "r": "げんざい",
+     "v": "v:現在"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "在留",
+     "r": "ざいりゅう",
+     "v": "v:在留"
+    },
+    {
+     "t": "期間",
+     "r": "きかん",
+     "v": "v:期間"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "六月",
+     "r": "ろくがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "二十日",
+     "r": "はつか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "まで",
+     "p": true
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [],
+   "build": {
+    "chunks": [
+     "ざいりゅうカードには",
+     "現在の在留期間が",
+     "六月二十日までと",
+     "書いてあります"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u69-02",
+   "jp": "ビザは更新できないので、期限切れになったら、かえるしかありません。",
+   "es": "Como la visa no se puede renovar, cuando venza no me queda otra que volver.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "更新",
+     "r": "こうしん",
+     "v": "v:更新"
+    },
+    {
+     "t": "できない",
+     "v": "v:できる"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "期限切れ",
+     "r": "きげんぎれ",
+     "v": "v:期限切れ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "なったら",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai-verb"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai-verb"
+   ],
+   "build": {
+    "chunks": [
+     "ビザは",
+     "更新できないので",
+     "期限切れになったら",
+     "かえるしか",
+     "ありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u69-03",
+   "jp": "日本にのこるとしたら、どんな在留資格がありますか。",
+   "es": "Si me quedara en Japón, ¿qué estatus de residencia hay?",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のこる",
+     "v": "v:のこる"
+    },
+    {
+     "t": "としたら",
+     "g": "g:to-shitara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "どんな",
+     "v": "v:どんな"
+    },
+    {
+     "t": "在留資格",
+     "r": "ざいりゅうしかく",
+     "v": "v:在留資格"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "か",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shitara"
+   ],
+   "build": {
+    "chunks": [
+     "日本に",
+     "のこるとしたら",
+     "どんな在留資格が",
+     "ありますか"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u69-04",
+   "jp": "しんぱいなきもちが、かおに現れていますよ。",
+   "es": "La preocupación se le nota en la cara.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "しんぱい",
+     "v": "v:しんぱい"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "きもち",
+     "v": "v:きもち"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "かお",
+     "v": "v:かお"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "現れて",
+     "r": "あらわれて",
+     "v": "v:現れる"
+    },
+    {
+     "t": "います",
+     "v": "v:いる"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-05",
+   "jp": "祖母は日本で生まれて、ひいおばあさんとアルゼンチンにいじゅうしました。",
+   "es": "Mi abuela nació en Japón y emigró a la Argentina con mi bisabuela.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "祖母",
+     "r": "そぼ",
+     "v": "v:祖母"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "生まれて",
+     "r": "うまれて",
+     "v": "v:生まれる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ひいおばあさん",
+     "v": "v:ひいおばあさん"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "アルゼンチン",
+     "v": "v:アルゼンチン"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "いじゅう",
+     "v": "v:いじゅう"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-06",
+   "jp": "日本人のまごやひまごは、制度によって、ほかのビザをもらえることがあります。",
+   "es": "Según el sistema, los nietos y bisnietos de japoneses a veces pueden conseguir otra visa.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "日本人",
+     "r": "にほんじん",
+     "v": "v:日本人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "まご",
+     "v": "v:まご"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "ひまご",
+     "v": "v:ひまご"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "制度",
+     "r": "せいど",
+     "v": "v:制度"
+    },
+    {
+     "t": "によって",
+     "p": true,
+     "g": "g:ni-yotte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらえる",
+     "v": "v:もらう"
+    },
+    {
+     "t": "こと"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-yotte"
+   ],
+   "build": {
+    "chunks": [
+     "日本人のまごやひまごは",
+     "制度によって",
+     "ほかのビザを",
+     "もらえることが",
+     "あります"
+    ],
+    "alts": [
+     [
+      "制度によって",
+      "日本人のまごやひまごは",
+      "ほかのビザを",
+      "もらえることが",
+      "あります"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u69-07",
+   "jp": "日本人のしそんでも、もらえるとは限りませんよ。",
+   "es": "Aun siendo descendiente de japoneses, no necesariamente se la dan.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "日本人",
+     "r": "にほんじん",
+     "v": "v:日本人"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "しそん",
+     "v": "v:しそん"
+    },
+    {
+     "t": "でも",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もらえる",
+     "v": "v:もらう"
+    },
+    {
+     "t": "とは",
+     "p": true,
+     "g": "g:to-wa-kagiranai"
+    },
+    {
+     "t": "限りません",
+     "r": "かぎりません",
+     "v": "v:限る"
+    },
+    {
+     "t": "よ",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-wa-kagiranai"
+   ]
+  },
+  {
+   "id": "s:u69-08",
+   "jp": "こせきがひつようだとしたら、ほんせきのある区のやくしょでもらうしかありません。",
+   "es": "Si hace falta el registro familiar, no queda otra que pedirlo en la municipalidad del distrito donde figura el domicilio registral.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "こせき",
+     "v": "v:こせき"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ひつよう",
+     "v": "v:ひつよう"
+    },
+    {
+     "t": "だ"
+    },
+    {
+     "t": "としたら",
+     "g": "g:to-shitara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほんせき",
+     "v": "v:ほんせき"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "区",
+     "r": "く",
+     "v": "v:区"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "やくしょ",
+     "v": "v:やくしょ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "もらう",
+     "v": "v:もらう"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai-verb"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shitara",
+    "g:shika-nai-verb"
+   ],
+   "build": {
+    "chunks": [
+     "こせきが",
+     "ひつようだとしたら",
+     "ほんせきのある区の",
+     "やくしょで",
+     "もらうしか",
+     "ありません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u69-09",
+   "jp": "ノートのさいしょのページに、ハナさんの住所が書いてあります。",
+   "es": "En la primera página del cuaderno está escrita la dirección de Hana.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ノート",
+     "v": "v:ノート"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "さいしょ",
+     "v": "v:さいしょ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ページ",
+     "v": "v:ページ"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ハナさん"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "v": "v:住所"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "書いて",
+     "r": "かいて",
+     "v": "v:書く"
+    },
+    {
+     "t": "あります",
+     "v": "v:ある"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-10",
+   "jp": "にゅうかんで、ほかの方法を聞きましたが、資料をもらっただけでした。",
+   "es": "En migraciones pregunté por otra forma, pero solo me dieron documentación.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "にゅうかん",
+     "v": "v:にゅうかん"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ほか",
+     "v": "v:ほか"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "方法",
+     "r": "ほうほう",
+     "v": "v:方法"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "聞きました",
+     "r": "ききました",
+     "v": "v:聞く"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "資料",
+     "r": "しりょう",
+     "v": "v:資料"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらった",
+     "v": "v:もらう"
+    },
+    {
+     "t": "だけ",
+     "p": true
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-11",
+   "jp": "米の値上がりによる値上げで、おにぎりが十円高くなりました。",
+   "es": "Con el aumento de precios por la suba del arroz, los onigiri quedaron diez yenes más caros.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "米",
+     "r": "こめ",
+     "v": "v:米"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "値上がり",
+     "r": "ねあがり",
+     "v": "v:値上がり"
+    },
+    {
+     "t": "による",
+     "p": true,
+     "g": "g:ni-yotte"
+    },
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "で",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "v": "v:十"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "v": "v:〜円"
+    },
+    {
+     "t": "高く",
+     "r": "たかく",
+     "v": "v:高い"
+    },
+    {
+     "t": "なりました",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-yotte"
+   ]
+  },
+  {
+   "id": "s:u69-12",
+   "jp": "とりあえず、日本にのこる資格があるかどうか、しらべましょう。",
+   "es": "De momento, veamos si usted tiene la habilitación para quedarse en Japón.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "とりあえず",
+     "v": "v:とりあえず"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "v": "v:日本"
+    },
+    {
+     "t": "に",
+     "p": true
+    },
+    {
+     "t": "のこる",
+     "v": "v:のこる"
+    },
+    {
+     "t": "資格",
+     "r": "しかく",
+     "v": "v:資格"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ある",
+     "v": "v:ある"
+    },
+    {
+     "t": "かどうか"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "しらべましょう",
+     "v": "v:しらべる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-13",
+   "jp": "先祖のルーツをしりたくて、来日しました。",
+   "es": "Vine a Japón para conocer las raíces de mis antepasados.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "先祖",
+     "r": "せんぞ",
+     "v": "v:先祖"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ルーツ",
+     "v": "v:ルーツ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "しりたくて",
+     "v": "v:しる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "来日",
+     "r": "らいにち",
+     "v": "v:来日"
+    },
+    {
+     "t": "しました",
+     "v": "v:する"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": []
+  },
+  {
+   "id": "s:u69-14",
+   "jp": "ビザをもらえるとは限らないし、見通しも立ちません。",
+   "es": "No es seguro que me den la visa, y tampoco se ve cómo va a salir esto.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ビザ",
+     "v": "v:ビザ"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "もらえる",
+     "v": "v:もらう"
+    },
+    {
+     "t": "とは",
+     "p": true,
+     "g": "g:to-wa-kagiranai"
+    },
+    {
+     "t": "限らない",
+     "r": "かぎらない",
+     "v": "v:限る"
+    },
+    {
+     "t": "し",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "見通し",
+     "r": "みとおし",
+     "v": "v:見通し"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "立ちません",
+     "r": "たちません",
+     "v": "v:立つ"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-wa-kagiranai"
+   ]
+  },
+  {
+   "id": "s:u69-15",
+   "jp": "一時は、もうあきらめるしかないとおもいました。",
+   "es": "Por un tiempo pensé que no me quedaba otra que resignarme.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "一時",
+     "r": "いちじ",
+     "v": "v:一時"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "もう",
+     "v": "v:もう"
+    },
+    {
+     "t": "あきらめる",
+     "v": "v:あきらめる"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai-verb"
+    },
+    {
+     "t": "ない",
+     "v": "v:ある"
+    },
+    {
+     "t": "と",
+     "p": true
+    },
+    {
+     "t": "おもいました",
+     "v": "v:おもう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai-verb"
+   ]
+  },
+  {
+   "id": "s:u69-16",
+   "jp": "米の値上がりがつづくとしたら、おにぎりもまた値上げされるでしょう。",
+   "es": "Si el arroz sigue subiendo, probablemente los onigiri también vuelvan a aumentar de precio.",
+   "who": "c:you",
+   "tokens": [
+    {
+     "t": "米",
+     "r": "こめ",
+     "v": "v:米"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "値上がり",
+     "r": "ねあがり",
+     "v": "v:値上がり"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "つづく",
+     "v": "v:つづく"
+    },
+    {
+     "t": "としたら",
+     "g": "g:to-shitara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "おにぎり",
+     "v": "v:おにぎり"
+    },
+    {
+     "t": "も",
+     "p": true
+    },
+    {
+     "t": "また",
+     "v": "v:また"
+    },
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "される",
+     "v": "v:する"
+    },
+    {
+     "t": "でしょう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shitara"
+   ]
+  },
+  {
+   "id": "s:u69-17",
+   "jp": "値上げや値下げの仕方は、店によって、ちがいます。",
+   "es": "El modo de subir o bajar los precios depende de cada tienda.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "値上げ",
+     "r": "ねあげ",
+     "v": "v:値上げ"
+    },
+    {
+     "t": "や",
+     "p": true
+    },
+    {
+     "t": "値下げ",
+     "r": "ねさげ",
+     "v": "v:値下げ"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "仕方",
+     "r": "しかた",
+     "v": "v:仕方"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "v": "v:店"
+    },
+    {
+     "t": "によって",
+     "p": true,
+     "g": "g:ni-yotte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "ちがいます",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-yotte"
+   ],
+   "build": {
+    "chunks": [
+     "値上げや値下げの仕方は",
+     "店によって",
+     "ちがいます"
+    ],
+    "alts": [
+     [
+      "店によって",
+      "値上げや値下げの仕方は",
+      "ちがいます"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s:u69-18",
+   "jp": "ぶっかが高いので、お米がもっと高くなったら、パンを食べるしかありませんね。",
+   "es": "Como los precios están altos, si el arroz sube todavía más, no queda otra que comer pan.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "ぶっか",
+     "v": "v:ぶっか"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "高い",
+     "r": "たかい",
+     "v": "v:高い"
+    },
+    {
+     "t": "ので",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "お米",
+     "r": "おこめ",
+     "v": "v:お米"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "もっと",
+     "v": "v:もっと"
+    },
+    {
+     "t": "高く",
+     "r": "たかく",
+     "v": "v:高い"
+    },
+    {
+     "t": "なったら",
+     "v": "v:なる"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "パン",
+     "v": "v:パン"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "しか",
+     "p": true,
+     "g": "g:shika-nai-verb"
+    },
+    {
+     "t": "ありません",
+     "v": "v:ある"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:shika-nai-verb"
+   ]
+  },
+  {
+   "id": "s:u69-19",
+   "jp": "国によって、出入国のルールがちがいますね。",
+   "es": "Las reglas de entrada y salida cambian según el país.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "国",
+     "r": "くに",
+     "v": "v:国"
+    },
+    {
+     "t": "によって",
+     "p": true,
+     "g": "g:ni-yotte"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "出入国",
+     "r": "しゅつにゅうこく",
+     "v": "v:出入国"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "ルール",
+     "v": "v:ルール"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "ちがいます",
+     "v": "v:ちがう"
+    },
+    {
+     "t": "ね",
+     "p": true
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:ni-yotte"
+   ]
+  },
+  {
+   "id": "s:u69-20",
+   "jp": "にっけいの人が、みんな日本語を話せるとは限りません。",
+   "es": "No todos los de ascendencia japonesa pueden hablar japonés.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "にっけい",
+     "v": "v:にっけい"
+    },
+    {
+     "t": "の",
+     "p": true
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "v": "v:人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "v": "v:日本語"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "話せる",
+     "r": "はなせる",
+     "v": "v:話す"
+    },
+    {
+     "t": "とは",
+     "p": true,
+     "g": "g:to-wa-kagiranai"
+    },
+    {
+     "t": "限りません",
+     "r": "かぎりません",
+     "v": "v:限る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-wa-kagiranai"
+   ]
+  },
+  {
+   "id": "s:u69-21",
+   "jp": "現代は、日本人がみんなお米を食べるとは限りません。",
+   "es": "Hoy en día, no todos los japoneses comen arroz.",
+   "who": "c:tencho",
+   "tokens": [
+    {
+     "t": "現代",
+     "r": "げんだい",
+     "v": "v:現代"
+    },
+    {
+     "t": "は",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "日本人",
+     "r": "にほんじん",
+     "v": "v:日本人"
+    },
+    {
+     "t": "が",
+     "p": true
+    },
+    {
+     "t": "みんな",
+     "v": "v:みんな"
+    },
+    {
+     "t": "お米",
+     "r": "おこめ",
+     "v": "v:お米"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "食べる",
+     "r": "たべる",
+     "v": "v:食べる"
+    },
+    {
+     "t": "とは",
+     "p": true,
+     "g": "g:to-wa-kagiranai"
+    },
+    {
+     "t": "限りません",
+     "r": "かぎりません",
+     "v": "v:限る"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-wa-kagiranai"
+   ],
+   "build": {
+    "chunks": [
+     "現代は",
+     "日本人が",
+     "みんなお米を",
+     "食べるとは限りません"
+    ],
+    "alts": []
+   }
+  },
+  {
+   "id": "s:u69-22",
+   "jp": "かえるとすれば、六月二十日までに、アパートをかたづけなければなりません。",
+   "es": "Suponiendo que vuelva, antes del 20 de junio tengo que dejar ordenado el departamento.",
+   "who": "c:lucia",
+   "tokens": [
+    {
+     "t": "かえる",
+     "v": "v:かえる"
+    },
+    {
+     "t": "とすれば",
+     "g": "g:to-shitara"
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "六月",
+     "r": "ろくがつ",
+     "v": "v:〜月"
+    },
+    {
+     "t": "二十日",
+     "r": "はつか",
+     "v": "v:〜日"
+    },
+    {
+     "t": "までに",
+     "p": true
+    },
+    {
+     "t": "、",
+     "x": true
+    },
+    {
+     "t": "アパート",
+     "v": "v:アパート"
+    },
+    {
+     "t": "を",
+     "p": true
+    },
+    {
+     "t": "かたづけなければ",
+     "v": "v:かたづける"
+    },
+    {
+     "t": "なりません",
+     "v": "v:なる"
+    },
+    {
+     "t": "。",
+     "x": true
+    }
+   ],
+   "g": [
+    "g:to-shitara"
+   ],
+   "build": {
+    "chunks": [
+     "かえるとすれば",
+     "六月二十日までに",
+     "アパートを",
+     "かたづけなければなりません"
+    ],
+    "alts": [
+     [
+      "かえるとすれば",
+      "アパートを",
+      "六月二十日までに",
+      "かたづけなければなりません"
+     ]
+    ]
+   }
+  }
+ ],
+ "dialogue": {
+  "title": "Un año se termina en junio",
+  "lines": [
+   {
+    "narr": "Mayo, primera noche de calor húmedo. En la tele del local, la noticia de la semana: el precio del arroz subió otra vez y los onigiri cuestan diez yenes más. Lucía apoya sobre el mostrador el pasaporte y su tarjeta de residencia."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u69-01"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u69-02"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u69-03"
+   },
+   {
+    "narr": "Mori pasó a buscar su termo y escuchó lo último. Habla bajito, sin apuro."
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u69-04"
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u69-05"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u69-06"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u69-07"
+   },
+   {
+    "who": "c:tencho",
+    "s": "s:u69-08"
+   },
+   {
+    "narr": "Lucía saca de abajo del mostrador el cuaderno del turno, lo abre en la primera página y pasa el dedo por la letra prolija de Hana."
+   },
+   {
+    "who": "c:lucia",
+    "s": "s:u69-09"
+   }
+  ],
+  "recap": "La última vez, Lucía encontró lo que le faltaba al té de Hana: sin azúcar, sin hervir el agua, dejándola enfriar, como decía una nota al margen del cuaderno. Mori probó un sorbo, se quedó callado un rato largo y dijo que tenía el sabor de Hana. Ella decidió abrir su puesto frente al local, y lo abrió en el hanami.",
+  "hook": "La dirección de la primera página es, además, el lugar donde estaba anotada la familia de Hana. ¿Seguirá en algún archivo del distrito un registro de hace más de cincuenta años?",
+  "questions": [
+   {
+    "q": "¿Qué pasa el 20 de junio con Lucía?",
+    "options": [
+     "Vence su visa de working holiday y no se puede renovar",
+     "Abre su puesto de té en el hanami",
+     "Se vuelve a la Argentina por decisión propia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué dice Mori sobre otra visa para los descendientes de japoneses?",
+    "options": [
+     "Que no existe ninguna otra visa",
+     "Que a veces se puede conseguir, pero no está garantizado",
+     "Que se la dan siempre a los bisnietos"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué documento hace falta y dónde se pide?",
+    "options": [
+     "El pasaporte, en la embajada argentina",
+     "La tarjeta de residencia, en el local",
+     "El registro familiar, en el distrito donde figura el domicilio registral"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}
