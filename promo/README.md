@@ -43,3 +43,16 @@ ffmpeg -framerate 30 -i out/frames/f%05d.jpg -i out/music.wav -c:v libx264 -pres
 
 - `trailer.html`: las diez escenas, con sus tiempos en segundos. Los cortes caen cada 2,5 s (un compás a 96 BPM).
 - `tools/music.mjs`: la música y los efectos; los tiempos de los efectos son los mismos que los de `trailer.html`.
+
+## Demos cortas de cada juego
+
+`demos/` tiene 18 clips verticales (1080×1920, sin sonido, 6 a 17 segundos): los 13 ejercicios del turno, la lectura
+larga y los cuatro juegos de la sala de descanso. Es el juego real, jugado a ritmo humano en un navegador aparte
+con partidas de prueba.
+
+Para volver a grabarlos, con el juego servido en el puerto 8140:
+
+```
+node tools/demos.mjs demos <perfil-temporal> <carpeta-temporal>            # todos
+node tools/demos.mjs demos <perfil-temporal> <carpeta-temporal> 15-,17-    # solo algunos
+```

@@ -7,12 +7,12 @@ import { dirname } from 'node:path';
 const EDGE = process.env.EDGE || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function launch({ port = 9333, profile, width = 390, height = 844, scale = 2, mobile = true } = {}) {
+export async function launch({ port = 9333, profile, width = 390, height = 844, scale = 2, mobile = true, args = [] } = {}) {
   mkdirSync(profile, { recursive: true });
   const proc = spawn(EDGE, [
     '--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
     '--no-first-run', '--no-default-browser-check', '--disable-extensions', '--hide-scrollbars', '--mute-audio',
-    '--force-color-profile=srgb', '--disable-features=Translate,msEdgeTranslate', `--window-size=${width},${height}`, 'about:blank',
+    '--force-color-profile=srgb', '--disable-features=Translate,msEdgeTranslate', `--window-size=${width},${height}`, ...args, 'about:blank',
   ], { stdio: 'ignore' });
   let target = null;
   for (let i = 0; i < 60 && !target; i++) {
@@ -27,7 +27,9 @@ export async function launch({ port = 9333, profile, width = 390, height = 844, 
   ws.onmessage = (ev) => {
     const m = JSON.parse(ev.data);
     if (m.id && pending.has(m.id)) { const { res, rej } = pending.get(m.id); pending.delete(m.id); m.error ? rej(new Error(m.error.message)) : res(m.result); }
+    else if (m.method && listeners.has(m.method)) listeners.get(m.method)(m.params);
   };
+  const listeners = new Map();
   const send = (method, params = {}) => new Promise((res, rej) => { const id = ++seq; pending.set(id, { res, rej }); ws.send(JSON.stringify({ id, method, params })); });
   await send('Page.enable');
   await send('Runtime.enable');
@@ -36,6 +38,7 @@ export async function launch({ port = 9333, profile, width = 390, height = 844, 
 
   const page = {
     send,
+    on(method, fn) { listeners.set(method, fn); },
     async goto(url, waitMs = 600) { await send('Page.navigate', { url }); await sleep(waitMs); },
     async eval(expression) {
       const r = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
@@ -63,7 +66,7 @@ export async function launch({ port = 9333, profile, width = 390, height = 844, 
       await send('Input.dispatchMouseEvent', { type: 'mousePressed', x, y, button: 'left', clickCount: 1 });
       await send('Input.dispatchMouseEvent', { type: 'mouseReleased', x, y, button: 'left', clickCount: 1 });
     },
-    async close() { try { await send('Browser.close'); } catch (e) { /* already gone */ } await sleep(300); try { proc.kill(); } catch (e) { /* gone */ } },
+    async close() { try { await Promise.race([send('Browser.close'), sleep(1500)]); } catch (e) { /* already gone */ } await sleep(300); try { proc.kill(); } catch (e) { /* gone */ } },
   };
   return page;
 }
