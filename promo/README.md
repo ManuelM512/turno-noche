@@ -46,9 +46,13 @@ ffmpeg -framerate 30 -i out/frames/f%05d.jpg -i out/music.wav -c:v libx264 -pres
 
 ## Demos cortas de cada juego
 
-`demos/` tiene 18 clips verticales (1080×1920, sin sonido, 6 a 17 segundos): los 13 ejercicios del turno, la lectura
+`demos/` tiene 18 clips verticales (1080×1920, con sonido, 6 a 18 segundos): los 13 ejercicios del turno, la lectura
 larga y los cuatro juegos de la sala de descanso. Es el juego real, jugado a ritmo humano en un navegador aparte
 con partidas de prueba.
+
+El sonido es el del juego: los efectos se registran mientras se juega y se generan después con el mismo motor de
+audio del navegador; la voz se genera con la voz japonesa instalada en Windows (`tools/tts.ps1`), en el momento exacto
+en que el juego habla. Para usar otra voz alcanza con cambiar ese script.
 
 Para volver a grabarlos, con el juego servido en el puerto 8140:
 
