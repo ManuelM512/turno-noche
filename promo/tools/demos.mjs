@@ -103,12 +103,29 @@ async function stop(name, tag, title, sub) {
   if (sfx) { const f = join(dir, 'sfx.pcm'); writeFileSync(f, Buffer.from(sfx.b64, 'base64')); ain.push('-f', 's16le', '-ar', '48000', '-ac', '1', '-i', f); place(n++, 0, 'volume=2.2,', 'sfx'); }
   const said = speech.filter((e) => e.text.trim() && e.t > t0 * 1000 - 6000); // lines from an earlier clip in the same page are not this clip's
   if (said.length) {
-    const job = said.map((e, i) => ({ text: e.text, rate: Math.trunc(10 * Math.log(e.rate) / Math.log(3)), out: join(dir, `say${i}.wav`) }));
+    // The game speaks readings (kana), which is right for a system voice. A neural voice reads kana-only sentences
+    // with the wrong word breaks (…で|はたらきます comes out as …では|たらきます), so it gets the written form when the
+    // course has exactly one for that reading; sentences go word by word, separated by spaces, which fixes the breaks.
+    if ((process.env.DEMO_TTS || '').startsWith('openai')) {
+      const written = await page.eval(`(() => { const norm = (x) => String(x).replace(/[\\s、。？！?!「」・…]/g, ''); const want = new Set(${JSON.stringify(said.map((e) => e.text))}.map(norm)); const found = {}, seen = new Set();
+        const walk = (o, d) => { if (!o || typeof o !== 'object' || seen.has(o) || d > 6) return; seen.add(o);
+          if (typeof o.jp === 'string') { const tk = Array.isArray(o.tokens) ? o.tokens : null; const k = norm(tk ? tk.map(t => t.r || t.t).join('') : (o.kana || ''));
+            if (want.has(k)) (found[k] = found[k] || new Set()).add(tk ? tk.reduce((s, t) => s + (t.x || !s || /[、。？！]$/.test(s) ? '' : ' ') + t.t, '') : o.jp); }
+          for (const v of (Array.isArray(o) ? o : Object.values(o))) walk(v, d + 1); };
+        walk(window.__app.content, 0); const out = {}; for (const [k, set] of Object.entries(found)) if (set.size === 1) out[k] = [...set][0]; return out; })()`);
+      for (const e of said) { const w = written[e.text.replace(/[\s、。？！?!「」・…]/g, '')]; if (w) e.say = w; }
+    }
+    const job = said.map((e, i) => ({ text: e.say || e.text, rate: Math.trunc(10 * Math.log(e.rate) / Math.log(3)), out: join(dir, `say${i}.wav`).replace(/\\/g, '/') }));
     writeFileSync(join(dir, 'tts.json'), JSON.stringify(job));
-    const r = spawnSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', join(HERE, 'tts.ps1'), join(dir, 'tts.json')], { encoding: 'utf8' });
+    // DEMO_TTS=openai[:voice] speaks the lines with OpenAI's speech model; the default is the Japanese voice installed on Windows
+    const tts = (process.env.DEMO_TTS || 'windows').split(':');
+    const r = tts[0] === 'openai'
+      ? spawnSync('node', [join(HERE, 'tts-openai.mjs'), join(dir, 'tts.json'), tts[1] || 'marin'], { encoding: 'utf8' })
+      : spawnSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', join(HERE, 'tts.ps1'), join(dir, 'tts.json')], { encoding: 'utf8' });
     if (r.status !== 0) throw new Error('tts: ' + r.stderr.slice(0, 300));
     said.forEach((e, i) => {
-      const at = e.t / 1000 - t0, until = Math.min(e.cut || Infinity, i + 1 < said.length ? said[i + 1].t : Infinity); // the next line, or a cancel, cuts this one
+      let at = e.t / 1000 - t0; if (at < 0 && at > -0.8) at = 0.03;
+      const until = Math.min(e.cut || Infinity, i + 1 < said.length ? said[i + 1].t : Infinity); // the next line, or a cancel, cuts this one
       if (at > total - 0.1) return;
       ain.push('-i', job[i].out); place(n++, at, Number.isFinite(until) ? `atrim=end=${Math.max(0.05, (until - e.t) / 1000).toFixed(3)},afade=t=out:st=${Math.max(0, (until - e.t) / 1000 - 0.04).toFixed(3)}:d=0.04,` : '', 'say' + i);
     });
@@ -124,7 +141,7 @@ async function stop(name, tag, title, sub) {
     '-t', total.toFixed(2), '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], { encoding: 'utf8' });
   if (r.status !== 0) throw new Error('ffmpeg: ' + r.stderr.slice(-400));
   rmSync(dir, { recursive: true, force: true });
-  console.log(`${name}.mp4 · ${total.toFixed(1)} s · ${rec.frames.length} frames · efectos ${sfx ? sfx.n : 0} · voz: ${said.map((e) => e.text).join(' / ') || '—'}`);
+  console.log(`${name}.mp4 · ${total.toFixed(1)} s · ${rec.frames.length} frames · efectos ${sfx ? sfx.n : 0} · voz: ${said.map((e) => e.say || e.text).join(' / ') || '—'}`);
 }
 
 // ------------------------------------------------------------------ hands
@@ -153,11 +170,11 @@ async function placed(store, night) {
     s = { ...s, meta: { ...s.meta, flags: { ...s.meta.flags, onboarded: true, firstRunAt: now - 86400000 * 40 } } }; app.commit(s); })()`);
   await boot(store);
 }
-async function exercise(unit, kind) {
+async function exercise(unit, kind, settle = 1500) {
   await page.goto(`${B}index.html?selftest=1&unit=${unit}&show=${kind}&answer=manual&voice=1`, 300);
   await page.until(`window.__selftest && window.__selftest._task && document.querySelector('.turn-screen') && document.querySelector('.turn-screen').innerText.length > 10`, 20000);
   await page.eval(`window.__app.audio.setSfxEnabled(true)`); // selftest mode runs silent by default
-  await sleep(1500);
+  await sleep(settle);
   return page.eval(`JSON.parse(JSON.stringify(window.__selftest._task.data))`);
 }
 const feedback = async (hold = 2600) => { await page.until(`!!document.querySelector('[data-act="continue"]')`, 8000); await sleep(hold); };
@@ -194,7 +211,7 @@ const demos = [
     await tap('.intercom__btn', 0, 1500); await pick('.choice', d);
   }],
   ['05-que-te-dijo', TURNO, '¿Qué te dijo?', 'Una frase entera en japonés: elegís la traducción', async () => {
-    const d = await exercise('u22', 'translate-pick'); await start(); await sleep(2600); await pick('.choice', d);
+    const d = await exercise('u22', 'translate-pick', 0); await start(); await sleep(3800); await pick('.choice', d, 3200); // recording from the first frame: the customer's line is heard
   }],
   ['06-etiqueta-trucha', TURNO, 'La etiqueta trucha', 'Entre kanji que se parecen, encontrás el correcto', async () => {
     const d = await exercise('u26', 'trucha'); await start(); await sleep(2200); await pick('.plabel', d);
@@ -216,7 +233,7 @@ const demos = [
   ['11-armar-la-frase', TURNO, 'Armar la frase', 'Ordenás las fichas para decirlo en japonés', async () => {
     const d = await exercise('u36', 'build'); await start(); await sleep(2400);
     for (const key of d.answer) await tap(`.tray__pool .tile[data-key="${key}"]:not(.is-ghost)`, 0, 600);
-    await tap('[data-act="primary"]', 0, 200); await feedback();
+    await tap('[data-act="primary"]', 0, 200); await feedback(6600); // long enough for the whole sentence
   }],
   ['12-armar-el-kanji', TURNO, 'Armar el kanji', 'Juntás las piezas que forman el kanji', async () => {
     const d = await exercise('u26', 'kanji-parts'); await start(); await sleep(2200);

@@ -52,7 +52,13 @@ con partidas de prueba.
 
 El sonido es el del juego: los efectos se registran mientras se juega y se generan después con el mismo motor de
 audio del navegador; la voz se genera con la voz japonesa instalada en Windows (`tools/tts.ps1`), en el momento exacto
-en que el juego habla. Para usar otra voz alcanza con cambiar ese script.
+en que el juego habla.
+
+Con `DEMO_TTS=openai:cedar` delante del comando, la voz la genera el modelo de voz de OpenAI (`tools/tts-openai.mjs`;
+lee `OPENAI_API_KEY` del `.env` de la raíz del repositorio, que git ignora, y guarda cada frase en `out/tts-cache` para
+pagarla una sola vez). A ese modelo las frases se le mandan palabra por palabra, separadas por espacios: con el texto
+todo en kana corta mal las palabras («…で はたらきます» sale «…では たらきます»). `voces-prueba/` tiene las mismas
+frases en varias voces para comparar de oído.
 
 Para volver a grabarlos, con el juego servido en el puerto 8140:
 
