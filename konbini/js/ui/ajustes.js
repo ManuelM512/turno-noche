@@ -36,7 +36,8 @@ export const ajustesScreen = {
       const st = app.state.settings;
       try { app.audio.setSfxEnabled(st.sfx !== false); } catch { /* ignore */ }
       document.documentElement.classList.toggle('rm', !!st.reducedMotion);
-      app.caps.voice = !!st.voice && !!safe(() => app.audio.hasJapaneseVoice());
+      try { app.audio.setVoicePackEnabled(st.voicePack !== false); } catch { /* ignore */ }
+      app.caps.voice = !!st.voice && !!safe(() => app.audio.canSpeak());
     }
     const safe = (fn) => { try { return fn(); } catch { return false; } };
 
@@ -100,15 +101,47 @@ export const ajustesScreen = {
       const list = safe(() => app.audio.listJapaneseVoices()) || [];
       applyEffects();
       clear(voiceBox);
+      // the recorded voice that ships with the game
+      const info = safe(() => app.audio.voicePackInfo()) || null;
+      const recorded = !!info && app.state.settings.voicePack !== false;
+      if (info) {
+        const tg = toggle('voicePack', 'Usar la voz grabada', 'Si la apagás, habla la voz japonesa de tu dispositivo (si tiene una).');
+        tg.querySelector('input').addEventListener('change', () => drawVoice());
+        voiceBox.append(
+          h('p.aj-voice__status.is-ok', h('b', '✓ El juego trae su propia voz. '), `${info.count.toLocaleString('es')} audios grabados: las palabras, las frases de los turnos, los kana y los carteles. Suena igual en cualquier dispositivo.`),
+          h('p.small.soft', { dataset: { act: 'voice-ai' } }, 'Es una voz sintética, generada con inteligencia artificial (OpenAI, voz «cedar»): no es una persona. Cada audio se comprobó por máquina contra la lectura del curso, pero la entonación puede no ser perfecta.'),
+          tg);
+        if (recorded && navigator.serviceWorker && navigator.serviceWorker.controller) {
+          const mb = info.bytes ? Math.max(1, Math.round(info.bytes / 1048576)) : 0;
+          const keep = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'voice-keep' }, on: { click: async () => {
+            keep.disabled = true;
+            const urls = safe(() => app.audio.recordingUrls()) || [];
+            const total = urls.length; let done = 0; let failed = 0;
+            await Promise.all(Array.from({ length: 6 }, async () => {
+              while (urls.length && alive) {
+                const u = urls.pop();
+                try { const r = await fetch(u); if (r.ok) await r.arrayBuffer(); else failed++; } catch { failed++; }
+                if (++done % 20 === 0) keep.textContent = `Guardando… ${Math.round(done * 100 / total)} %`;
+              }
+            }));
+            keep.textContent = failed ? `Faltaron ${failed} audios: probá de nuevo con conexión` : '✓ Toda la voz quedó guardada en este dispositivo';
+            keep.disabled = !failed;
+          } } }, `Guardar toda la voz para jugar sin conexión${mb ? ` (≈${mb} MB)` : ''}`);
+          voiceBox.append(h('div.cluster', keep), h('p.small.soft', 'Si no, cada audio se guarda solo la primera vez que lo escuchás.'));
+        }
+      }
       voiceBox.append(has
-        ? h('p.aj-voice__status.is-ok', h('b', '✓ Este dispositivo tiene voz japonesa. '), list.length ? `Disponible${list.length > 1 ? 's' : ''}: ${list.slice(0, 3).map((v) => v.name || v).join(', ')}${list.length > 3 ? '…' : ''}.` : '')
-        : h('p.aj-voice__status', h('b', 'Este dispositivo no tiene voz japonesa. '), 'El juego anda igual: los ejercicios de escuchar se reemplazan por lectura, y las palabras nuevas llevan un golpecito por cada mora para que sientas el ritmo.'));
-      const test = h('button.btn.btn--secondary.btn--sm', { dataset: { act: 'voice-test' }, disabled: !has, on: { click: async () => {
+        ? h('p.aj-voice__status.is-ok', h('b', '✓ Este dispositivo tiene voz japonesa. '), recorded ? 'Dice lo que no está grabado (las formas conjugadas). ' : '', list.length ? `Disponible${list.length > 1 ? 's' : ''}: ${list.slice(0, 3).map((v) => v.name || v).join(', ')}${list.length > 3 ? '…' : ''}.` : '')
+        : recorded
+          ? h('p.aj-voice__status', h('b', 'Este dispositivo no tiene voz japonesa propia. '), 'No hace falta: solo lo que no está grabado (las formas conjugadas) queda sin sonido.')
+          : h('p.aj-voice__status', h('b', 'Este dispositivo no tiene voz japonesa. '), 'El juego anda igual: los ejercicios de escuchar se reemplazan por lectura, y las palabras nuevas llevan un golpecito por cada mora para que sientas el ritmo.'));
+      const able = has || recorded;
+      const test = h('button.btn.btn--secondary.btn--sm', { dataset: { act: 'voice-test' }, disabled: !able, on: { click: async () => {
         const ok = await app.audio.speak('いらっしゃいませ').catch(() => false);
         if (!ok) app.toast('No salió sonido. Revisá el volumen del dispositivo.', { icon: '🔇', soft: true });
       } } }, '🔊 Escuchar «いらっしゃいませ»');
-      voiceBox.append(h('div.cluster', test, !has ? h('button.btn.btn--ghost.btn--sm', { on: { click: () => { drawVoice(); app.toast('Volví a buscar voces.', { icon: '🔎', soft: true }); } } }, 'Volver a buscar') : null));
-      if (!has) {
+      voiceBox.append(h('div.cluster', test, !able ? h('button.btn.btn--ghost.btn--sm', { on: { click: () => { drawVoice(); app.toast('Volví a buscar voces.', { icon: '🔎', soft: true }); } } }, 'Volver a buscar') : null));
+      if (!able) {
         voiceBox.append(h('p.small.soft', 'Cómo instalar una (los nombres de los menús cambian según la versión; si no coincide, buscá «voces» o «texto a voz» en los ajustes):'),
           guide('Windows: lo más rápido, sin instalar nada', ['Abrí el juego en Microsoft Edge: trae voces japonesas «en línea» (hace falta internet).', 'Para llevarte la partida: acá abajo «Exportar a un archivo», y en Edge «Importar».']),
           guide('Windows 10 y 11: instalar una voz', ['Abrí Configuración → Hora e idioma → Idioma y región.', 'Elegí «Agregar un idioma», buscá 日本語 (Japonés) e instalalo con la opción «Texto a voz» tildada (podés destildar «Establecer como idioma de Windows»).', 'Esperá a que termine la descarga, cerrá del todo el navegador y volvé a abrirlo.']),
@@ -205,6 +238,7 @@ export const ajustesScreen = {
       h('p', 'Cada cosa que aprendés vuelve a aparecer justo antes de que se te olvide: primero a los pocos días, después a las semanas, después a los meses. Si la acertás, el próximo repaso se aleja; si la errás, vuelve más pronto, y esa misma noche te la ponemos otra vez.'),
       h('p', 'Esos repasos son los productos al ', h('span', { lang: 'ja' }, '半額'), ' de la góndola. Un turno mezcla lo que está por vencerse con un poco de material nuevo, y nunca te castiga: lo que sale fácil se espacia solo, y lo que cuesta vuelve más seguido con un post-it de 店長.'),
       h('p.small.soft', 'Trazos: KanjiVG © Ulrich Apel, licencia CC BY-SA 3.0.'),
+      h('p.small.soft', 'Voz: sintética, generada con inteligencia artificial (OpenAI, voz «cedar»).'),
       h('p.small.soft', 'La memoria de cada cosa se estima con un modelo de repaso espaciado (FSRS) que guarda tu partida en este dispositivo; nada sale de acá.')));
     return () => { alive = false; };
   },

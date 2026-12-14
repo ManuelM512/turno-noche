@@ -1,7 +1,9 @@
-// Audio layer: Web Speech (ja-* voices), WebAudio sound effects and the mora-rhythm
-// fallback for machines without a Japanese voice. Browser-only APIs are all guarded,
-// so importing this module in Node is safe and every function is a no-op there.
+// Audio layer: the recorded voice (audio/voz, listed in data/voice.json), Web Speech (ja-* voices)
+// for whatever is not recorded, WebAudio sound effects and the mora-rhythm fallback for machines
+// with neither. Browser-only APIs are all guarded, so importing this module in Node is safe and
+// every function is a no-op there.
 import { splitKana, isKana, toHiragana } from './kana.js';
+import { voiceId } from './voice.js';
 
 // ------------------------------------------------------------------ environment
 const G = globalThis;
@@ -58,16 +60,146 @@ export function stopSpeaking() {
   current = null;
   if (c) { clearTimeout(c.timer); c.resolve(false); }
   if (s && typeof s.cancel === 'function') { try { s.cancel(); } catch { /* ignore */ } }
+  if (clipEl) { try { clipEl.pause(); } catch { /* ignore */ } }
+}
+
+// ------------------------------------------------------------------ recorded voice
+// One file per thing the game says (tools/build-voice.mjs records and checks them); data/voice.json
+// lists the ones that exist. Anything not listed, or a file that fails to load, goes to the device's voice.
+let pack = null;     // { base, ext, v, ids: Set, voice, bytes }
+let packOn = true;
+let clipEl = null;   // one <audio> for every clip: iOS only lets an element play freely once a gesture has played it
+let clipUnlocked = false;
+const clips = new Map(); // id -> Promise<object URL | null>, least recently used first
+const MAX_CLIPS = 60;
+let silence = null;
+
+/** Install the manifest of recordings ({ v, dir, ext, ids, voice }); null removes it. Returns how many there are. */
+export function setVoicePack(manifest, base = '') {
+  const ids = manifest && Array.isArray(manifest.ids) ? manifest.ids.filter((x) => typeof x === 'string' && /^[a-z0-9]+$/.test(x)) : [];
+  pack = ids.length ? { base: base + String(manifest.dir || 'audio/voz/'), ext: String(manifest.ext || 'mp3'), v: Number(manifest.v) || 1, ids: new Set(ids), voice: String(manifest.voice || ''), bytes: Number(manifest.bytes) || 0 } : null;
+  return ids.length;
+}
+/** Fetch data/voice.json. A game without recordings (no file) simply has none. Never rejects. */
+export async function loadVoicePack(fetchJson, base = '') {
+  try { return setVoicePack(await fetchJson('data/voice.json'), base); } catch { return setVoicePack(null); }
+}
+export function setVoicePackEnabled(on) { packOn = !!on; }
+export function hasVoicePack() { return !!pack; }
+/** { count, voice, v, bytes } of the recordings, or null. */
+export function voicePackInfo() { return pack ? { count: pack.ids.size, voice: pack.voice, v: pack.v, bytes: pack.bytes } : null; }
+/** Is there a recording of this text (and are recordings in use)? */
+export function hasRecording(text) { return !!(packOn && pack && pack.ids.has(voiceId(text))); }
+/** Address of the recording of a text, or null. */
+export function recordingUrl(text) { return hasRecording(text) ? `${pack.base}${voiceId(text)}.${pack.ext}?v=${pack.v}` : null; }
+/** Every recording's address (to keep them all for offline use). */
+export function recordingUrls() { return pack ? [...pack.ids].map((id) => `${pack.base}${id}.${pack.ext}?v=${pack.v}`) : []; }
+/** Can anything be said at all: recordings in use, or a Japanese voice on the device. */
+export function canSpeak() { return !!(packOn && pack) || hasJapaneseVoice(); }
+/** Can this text be said: it is recorded, or the device has a Japanese voice. */
+export function canSay(text) { return hasRecording(text) || hasJapaneseVoice(); }
+
+const canPlayClips = () => typeof G.Audio === 'function' && typeof G.fetch === 'function' && !!G.URL && typeof G.URL.createObjectURL === 'function';
+function getClipEl() {
+  if (!clipEl && canPlayClips()) { try { clipEl = new G.Audio(); clipEl.preload = 'auto'; } catch { clipEl = null; } }
+  return clipEl;
+}
+function silentClip() {
+  if (silence) return silence;
+  const n = 400, b = new Uint8Array(44 + n).fill(128); // 0.05 s of 8-bit silence
+  const dv = new DataView(b.buffer);
+  const put = (o, str) => { for (let i = 0; i < str.length; i++) b[o + i] = str.charCodeAt(i); };
+  put(0, 'RIFF'); dv.setUint32(4, 36 + n, true); put(8, 'WAVEfmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+  dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true); dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); put(36, 'data'); dv.setUint32(40, n, true);
+  silence = 'data:audio/wav;base64,' + G.btoa(String.fromCharCode(...b));
+  return silence;
+}
+/** On a user gesture: play a blink of silence through the clip element, so later clips may start on their own. */
+function unlockClips() {
+  if (clipUnlocked || !pack || current) return;
+  const el = getClipEl();
+  if (!el || typeof G.btoa !== 'function') return;
+  try {
+    const src = silentClip();
+    el.muted = true; el.src = src;
+    const done = (ok) => { if (ok) clipUnlocked = true; if (el.src === src) { try { el.pause(); } catch { /* ignore */ } el.muted = false; } };
+    const pr = el.play();
+    if (pr && typeof pr.then === 'function') pr.then(() => done(true), () => done(false)); else done(true);
+  } catch { /* ignore */ }
+}
+function loadClip(id) {
+  const hit = clips.get(id);
+  if (hit) { clips.delete(id); clips.set(id, hit); return hit; }
+  const pr = G.fetch(`${pack.base}${id}.${pack.ext}?v=${pack.v}`)
+    .then((r) => (r.ok ? r.arrayBuffer() : null))
+    .then((buf) => (buf && buf.byteLength > 200 ? G.URL.createObjectURL(new G.Blob([buf], { type: 'audio/mpeg' })) : null))
+    .catch(() => null);
+  clips.set(id, pr);
+  pr.then((url) => { if (!url && clips.get(id) === pr) clips.delete(id); });
+  while (clips.size > MAX_CLIPS) {
+    const [old, gone] = clips.entries().next().value;
+    clips.delete(old);
+    gone.then((url) => { if (url) { try { G.URL.revokeObjectURL(url); } catch { /* ignore */ } } });
+  }
+  return pr;
+}
+/** Fetch the recordings of these texts ahead of time (a turn's words), so they start at once and work offline. */
+export function preloadSpeech(texts) {
+  if (!pack || !packOn || !canPlayClips()) return 0;
+  let n = 0;
+  for (const t of Array.isArray(texts) ? texts.slice(0, MAX_CLIPS - 10) : []) if (t && hasRecording(t)) { loadClip(voiceId(t)); n++; }
+  return n;
+}
+/** Play a recording: true when it finished, false when it was cut short, null when it could not play. */
+function playClip(str) {
+  const el = getClipEl();
+  if (!el) return Promise.resolve(null);
+  stopSpeaking();
+  return new Promise((resolve) => {
+    let settled = false;
+    const entry = { resolve: null, timer: null };
+    const finish = (r) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(entry.timer);
+      el.onended = null; el.onerror = null;
+      if (current === entry) current = null;
+      resolve(r);
+    };
+    entry.resolve = finish;
+    current = entry;
+    entry.timer = setTimeout(() => finish(null), 5000); // a file that does not arrive: the device's voice says it
+    loadClip(voiceId(str)).then((url) => {
+      if (settled) return;
+      if (!url) return finish(null);
+      clearTimeout(entry.timer);
+      entry.timer = setTimeout(() => finish(true), 4000 + str.length * 500); // never hang the UI on a missing "ended"
+      el.onended = () => finish(true);
+      el.onerror = () => finish(null);
+      try {
+        el.muted = false; el.src = url;
+        const pr = el.play();
+        if (pr && typeof pr.catch === 'function') pr.catch(() => finish(null));
+      } catch { finish(null); }
+    });
+  });
 }
 
 /**
- * Speak Japanese text. Cancels any utterance in progress. Resolves true when it finished
- * and false when nothing was spoken (no voice, no API, cancelled, error). Never rejects.
+ * Speak Japanese text: its recording when there is one, the device's Japanese voice otherwise.
+ * Cancels anything being said. Resolves true when it finished and false when nothing was spoken
+ * (no recording and no voice, cancelled, error). Never rejects.
  */
-export function speak(text, { rate = 0.9, voiceName } = {}) {
+export function speak(text, opts = {}) {
+  const str = String(text ?? '').trim();
+  if (!str) return Promise.resolve(false);
+  if (hasRecording(str) && canPlayClips()) return playClip(str).then((r) => (r === null ? speakDevice(str, opts) : r));
+  return speakDevice(str, opts);
+}
+
+function speakDevice(str, { rate = 0.9, voiceName } = {}) {
   const s = getSynth();
   const U = getUtteranceCtor();
-  const str = String(text ?? '').trim();
   if (!s || !U || !str) return Promise.resolve(false);
   const voices = listJapaneseVoices();
   if (voices.length === 0) return Promise.resolve(false);
@@ -145,6 +277,10 @@ function hookGesture() {
   gestureHooked = true;
   for (const ev of ['pointerdown', 'keydown', 'touchstart']) {
     try { window.addEventListener(ev, onGesture, { once: false, passive: true, capture: true }); } catch { /* ignore */ }
+  }
+  // the end of a tap is what phones count as "the user asked for sound"
+  for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) {
+    try { window.addEventListener(ev, unlockClips, { passive: true, capture: true }); } catch { /* ignore */ }
   }
 }
 

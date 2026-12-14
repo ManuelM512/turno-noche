@@ -3,7 +3,7 @@
 // and only draws Task.data; the engine already decided everything pedagogical.
 // `api` comes from the turn runner (js/ui/session.js):
 //   api.bar({ label, submit, hint?, hintLabel?, enabled? }) -> { setEnabled, setLabel, hideHint }
-//   api.keys(fn(digit)) · api.speak(text) · api.sfx(name) · api.elapsed() · api.caps · api.app · api.who
+//   api.keys(fn(digit)) · api.speak(text) · api.canSay(text) · api.sfx(name) · api.elapsed() · api.caps · api.app · api.who
 import { h, clear, renderSentence, rubyNodes, sayLine, looksJa, stripWave, charName } from '../ui/dom.js';
 import { romajiToKana } from '../core/kana.js';
 import { checkAnswer } from '../core/answer.js';

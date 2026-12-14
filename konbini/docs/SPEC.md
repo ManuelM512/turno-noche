@@ -220,7 +220,7 @@ Todas las funciones del núcleo son **puras**: reciben estado y devuelven estado
 ```js
 state = {
   v: 1, createdAt,
-  settings: { turnSize: 14, newPerDay: 10, dailyGoal: 1, sfx: true, voice: true,
+  settings: { turnSize: 14, newPerDay: 10, dailyGoal: 1, sfx: true, voice: true, voicePack: true,
               furigana: 'auto' /* auto|siempre|nunca */, romajiHelp: true, reducedMotion: false },
   cards:   { [cardId]: { s, d, last, due, reps, lapses, state, leech?, pausedUntil? } },
   seen:    { [itemId]: ts },                 // ítems ya presentados

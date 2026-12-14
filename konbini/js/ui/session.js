@@ -2,7 +2,7 @@
 // door chime when a new customer comes in, the exercise in its counter object, the action bar,
 // then the feedback panel, then on. Scores are submitted as soon as an answer is final, so a
 // reload never loses them (the engine resumes the turn).
-import { startTurn, currentTask, submit, finishTurn, previewTomorrow } from '../core/engine.js';
+import { startTurn, currentTask, submit, finishTurn, previewTomorrow, speakOf } from '../core/engine.js';
 import { h, clear, storefront, setClock, setSeg, skyHour, charName, avatar, sayLine, renderSentence, rubyNodes, looksJa, closeGloss, wait, reducedMotion } from './dom.js';
 import { sceneFor, hasScene } from './art.js';
 import { exerciseFor } from '../ex/index.js';
@@ -165,6 +165,7 @@ export function createCounter(app, view, { header, main, onPause }) {
       app, task, caps: app.caps, who: task.who, pace: app.pace,
       elapsed: () => Math.round(performance.now() - t0),
       speak: (text) => (app.caps.voice && text ? app.audio.speak(text) : Promise.resolve(false)),
+      canSay: (text) => !!(app.caps.voice && text && app.audio.canSay(text)),
       sfx: (name) => { try { app.audio.sfx(name); } catch { /* ignore */ } },
       keys: (fn) => { keyFn = fn; },
       bar(o) {
@@ -224,7 +225,7 @@ export function createCounter(app, view, { header, main, onPause }) {
       if (line) {
         scene.slot.append(line);
         const bub = line.querySelector('.bubble');
-        if (bub && app.caps.voice && task.data && task.data.speak && SPEAKER_KINDS.has(task.kind)) {
+        if (bub && app.caps.voice && task.data && task.data.speak && SPEAKER_KINDS.has(task.kind) && app.audio.canSay(task.data.speak)) {
           bub.classList.add('has-speak');
           bub.append(h('button.bubble__speak', { 'aria-label': 'Escuchar', on: { click: (e) => { e.stopPropagation(); api.speak(task.data.speak); } } }, '🔊'));
         }
@@ -358,6 +359,8 @@ export const turnScreen = {
     const now = app.now();
     const r = startTurn(app.state, app.content, now, { size: app.state.settings.turnSize, caps: app.caps });
     app.commit(r.state);
+    // the recordings of this turn's words: fetched now, so they start at once and survive a lost connection
+    try { if (app.caps.voice) app.audio.preloadSpeech(((r.state.turn && r.state.turn.queue) || []).map((x) => { const it = app.content.items[x.itemId]; return it ? speakOf(it) : null; })); } catch { /* ignore */ }
     const types = (r.events || []).map((e) => e.type);
     if (types.includes('turn-finished')) app.toast('Cerramos el turno que había quedado abierto.', { icon: '🧾', soft: true });
     if (types.includes('turn-resumed')) app.toast('Retomamos donde lo dejaste.', { icon: '↩︎', soft: true });

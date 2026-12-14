@@ -99,11 +99,17 @@ async function boot() {
   registerScreen(cartelesScreen);
   const app = createApp({ content, storage, rootEl, now: () => Date.now() + offset, selftest: !!SELFTEST, caps: { voice: false, keyboard: true } });
   const st = app.state;
-  app.caps.voice = (SELFTEST ? params.get('voice') === '1' : !!st.settings.voice && audio.hasJapaneseVoice());
+  // the recorded voice (audio/voz): used first; the device's Japanese voice says whatever is not recorded.
+  // ?selftest stays on the device's voice unless &voz=1 asks for the recordings.
+  const recorded = await audio.loadVoicePack(fetchJson);
+  audio.setVoicePackEnabled(SELFTEST ? params.get('voz') === '1' : st.settings.voicePack !== false);
+  if (!SELFTEST) content.canSay = (text) => audio.canSay(text); // the engine asks before planning a listening exercise
+  if (recorded && navigator.serviceWorker && navigator.serviceWorker.controller) { try { navigator.serviceWorker.controller.postMessage({ type: 'voz-keep', v: audio.voicePackInfo().v }); } catch { /* ignore */ } }
+  app.caps.voice = (SELFTEST ? params.get('voice') === '1' : !!st.settings.voice && audio.canSpeak());
   // voices that arrive late (Edge loads its online voices after the page is up) still count:
   // the next turn already uses them
   if (!SELFTEST && window.speechSynthesis && typeof window.speechSynthesis.addEventListener === 'function') {
-    window.speechSynthesis.addEventListener('voiceschanged', () => { app.caps.voice = !!app.state.settings.voice && audio.hasJapaneseVoice(); });
+    window.speechSynthesis.addEventListener('voiceschanged', () => { app.caps.voice = !!app.state.settings.voice && audio.canSpeak(); });
   }
   audio.setSfxEnabled(!SELFTEST && st.settings.sfx !== false);
   if (st.settings.reducedMotion) document.documentElement.classList.add('rm');

@@ -13,7 +13,7 @@ const TEMPO = 150;
 function audioRow(task, api) {
   const d = task.data;
   const kana = d.type === 'kana' ? d.ch : d.type === 'vocab' ? stripWave(d.kana) : d.type === 'kanji' ? null : null;
-  if (api.caps.voice && d.speak) {
+  if (api.caps.voice && d.speak && (!api.canSay || api.canSay(d.speak))) {
     return { el: h('div.sound-row', h('button.btn.btn--secondary.btn--sm', { on: { click: () => api.speak(d.speak) } }, '🔊 Escuchar')), auto: () => api.speak(d.speak) };
   }
   if (!kana) return { el: null, auto: () => {} };

@@ -45,7 +45,7 @@ export function cartelCard(app) {
 function say(app, sign) {
   const kana = sign.kana || sign.jp;
   try { app.audio.unlockAudio(); } catch { /* ignore */ }
-  if (app.caps.voice) { app.audio.speak(sign.jp); return; }
+  if (app.caps.voice && app.audio.canSay(sign.jp)) { app.audio.speak(sign.jp); return; }
   try { playMoraRhythm(kana, { tempo: 150 }); } catch { /* ignore */ }
 }
 

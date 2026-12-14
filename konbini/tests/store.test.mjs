@@ -19,7 +19,7 @@ test('defaultState matches SPEC §10 shape', () => {
   const s = defaultState(NOW);
   assert.equal(s.v, 1);
   assert.equal(s.createdAt, NOW);
-  assert.deepEqual(s.settings, { turnSize: 14, newPerDay: 12, dailyGoal: 1, sfx: true, voice: true, furigana: 'auto', romajiHelp: true, reducedMotion: false });
+  assert.deepEqual(s.settings, { turnSize: 14, newPerDay: 12, dailyGoal: 1, sfx: true, voice: true, voicePack: true, furigana: 'auto', romajiHelp: true, reducedMotion: false });
   for (const k of ['cards', 'seen', 'units', 'medians']) assert.deepEqual(s[k], {});
   assert.equal(s.turn, null);
   for (const k of ['streak', 'yen', 'yenTotal', 'days', 'newToday', 'quests', 'tickets', 'affinity', 'shop', 'flags']) assert.ok(k in s.meta, k);

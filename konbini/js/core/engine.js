@@ -150,7 +150,7 @@ function explainOf(item) {
 
 const speechOfSentence = (s) => s.tokens.filter((t) => !t.x).map((t) => t.r || t.t).join('');
 
-function speakOf(item) {
+export function speakOf(item) {
   if (item.type === 'kana') return item.ch;
   if (item.type === 'vocab') return item.kana || item.jp;
   if (item.type === 'kanji') return item.reading || item.ch;
@@ -358,10 +358,13 @@ function scriptOf(text) {
   return chs.length && chs.every((c) => isKatakana(c)) ? 'k' : 'h';
 }
 
+// Listening needs sound for that very text: with recordings only (no Japanese voice on the device), not everything has one.
+const sayable = (ctx, text) => typeof ctx.content.canSay !== 'function' || !!ctx.content.canSay(text);
+
 function bTypeKana(ctx, item, facet) {
   if (ctx.caps.keyboard === false) return null;
   if (item.type === 'kana') {
-    if (!ctx.caps.voice) return null; // typing the kana for a romaji prompt would be trivial
+    if (!ctx.caps.voice || !sayable(ctx, item.ch)) return null; // typing the kana for a romaji prompt would be trivial
     return {
       production: true,
       data: {
@@ -397,7 +400,7 @@ function bTypeKana(ctx, item, facet) {
 }
 
 function bListenPick(ctx, item, facet) {
-  if (!ctx.caps.voice) return null;
+  if (!ctx.caps.voice || !sayable(ctx, item.type === 'kana' ? item.ch : item.kana)) return null;
   if (item.type === 'kana' && facet === 'p') {
     const ds = pickDistractors(ctx.content, item, { n: 3, field: 'form', seen: seenSetFor(ctx), rng: ctx.rng });
     if (ds.length < 2) return null;

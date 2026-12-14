@@ -1,6 +1,9 @@
 // Turno Noche — offline support. Network first (so a new version is never hidden by an old cache),
 // falling back to the last copy seen when there is no connection. Same-origin GET requests only.
-const CACHE = 'turno-noche-v9';
+const CACHE = 'turno-noche-v10';
+// The recorded voice (audio/voz/<id>.mp3?v=<pack version>) lives in its own cache: a file never changes
+// under its address, so it is served from here first and it survives the game's own updates.
+const VOICE = 'turno-noche-voz';
 
 // Art is fetched lazily by the game (a scene only when that customer walks in), so it is warmed here:
 // one request each, failures ignored (an illustration that does not exist yet is simply skipped).
@@ -10,7 +13,7 @@ const ART = ['fachada-noche', 'fachada-madrugada', 'fachada-amanecer', 'mostrado
 
 // Code added after a player's first visit (that visit's warm-up message could not include it):
 // precached here so an installed game that updates offline-first still has every module.
-const CODE = ['./js/core/reading.js', './js/ex/reading.js', './js/ui/lectura.js'];
+const CODE = ['./js/core/reading.js', './js/ex/reading.js', './js/ui/lectura.js', './js/core/voice.js', './data/voice.json'];
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -26,7 +29,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+    for (const key of await caches.keys()) if (key !== CACHE && key !== VOICE) await caches.delete(key);
     await self.clients.claim();
   })());
 });
@@ -37,6 +40,17 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.search.includes('selftest')) return;
+  if (url.pathname.includes('/audio/voz/')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(VOICE);
+      const hit = await cache.match(req.url);
+      if (hit) return hit;
+      const res = await fetch(req.url, { credentials: 'same-origin' });
+      if (res && res.status === 200 && res.type === 'basic') cache.put(req.url, res.clone()).catch(() => {});
+      return res;
+    })());
+    return;
+  }
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
@@ -58,13 +72,22 @@ self.addEventListener('fetch', (event) => {
 // the page sends the list of what it loaded and the worker stores it (so day one already works offline).
 self.addEventListener('message', (event) => {
   const data = event.data || {};
+  // the page says which version of the recordings it uses: older ones are dropped
+  if (data.type === 'voz-keep' && Number.isFinite(data.v)) {
+    event.waitUntil((async () => {
+      const cache = await caches.open(VOICE);
+      const old = (await cache.keys()).filter((req) => new URL(req.url).searchParams.get('v') !== String(data.v));
+      await Promise.all(old.map((req) => cache.delete(req)));
+    })());
+    return;
+  }
   if (data.type !== 'warm' || !Array.isArray(data.urls)) return;
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     for (const raw of data.urls.slice(0, 400)) {
       try {
         const url = new URL(raw, self.location.href);
-        if (url.origin !== self.location.origin || url.search.includes('selftest')) continue;
+        if (url.origin !== self.location.origin || url.search.includes('selftest') || url.pathname.includes('/audio/voz/')) continue;
         if (await cache.match(url.href)) continue;
         const res = await fetch(url.href);
         if (res.ok && res.type === 'basic') await cache.put(url.href, res);

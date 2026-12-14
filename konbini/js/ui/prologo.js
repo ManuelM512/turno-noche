@@ -63,7 +63,7 @@ export function playPrologue(root, app, { onDone, onSkip }) {
   /** Say a kana: the voice if there is one, the mora rhythm otherwise. */
   function sound(ch) {
     try { app.audio.unlockAudio(); } catch { /* ignore */ }
-    if (app.caps.voice) { app.audio.speak(ch); return; }
+    if (app.caps.voice && app.audio.canSay(ch)) { app.audio.speak(ch); return; }
     if (moraPattern(ch).length) { try { playMoraRhythm(ch, { tempo: 130 }); } catch { /* ignore */ } }
   }
   const ping = (el) => { el.classList.add('is-on'); later(() => el.classList.remove('is-on'), 700); };

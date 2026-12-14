@@ -11,7 +11,7 @@ const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const num = (x, d = 0) => (typeof x === 'number' && Number.isFinite(x) ? x : d);
 
 export const DEFAULT_SETTINGS = Object.freeze({
-  turnSize: 14, newPerDay: 12, dailyGoal: 1, sfx: true, voice: true,
+  turnSize: 14, newPerDay: 12, dailyGoal: 1, sfx: true, voice: true, voicePack: true,
   furigana: 'auto', romajiHelp: true, reducedMotion: false,
 });
 const TURN_SIZES = [8, 14, 20];

@@ -5,3 +5,4 @@ venv/
 sessions/
 .env
 .superpowers/
+.voice-build/
