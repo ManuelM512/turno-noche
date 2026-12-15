@@ -4,6 +4,7 @@ import { toHiragana } from '../core/kana.js';
 import { KANA_SET, kanaKey, seenVocab } from './common.js';
 
 export const MAX_PROVISIONAL = 2;
+export const MAX_ENTRY_KANA = 8;
 const SMALL = { ゃ: 'や', ゅ: 'ゆ', ょ: 'よ', ぁ: 'あ', ぃ: 'い', ぅ: 'う', ぇ: 'え', ぉ: 'お', ゎ: 'わ' };
 const ROWS = {
   あ: 'あかさたなはまやらわがざだばぱ', い: 'いきしちにひみりぎじぢびぴ', う: 'うくすつぬふむゆるぐずづぶぷ',
@@ -112,10 +113,20 @@ export function tenchoMove(dict, game, rng) {
 /** Opening word for 店長. */
 export function tenchoOpen(dict, rng) {
   const base = dict.mine.filter((c) => c.last && c.last !== 'ん');
-  const roomy = (c) => dict.mine.filter((x) => x.first === c.last && x.key !== c.key).length >= 2;
-  const cands = base.filter((c) => Array.from(c.key).length >= 3 && roomy(c));
-  const list = cands.length ? cands : base.filter(roomy).length ? base.filter(roomy) : base;
-  const pick = rng.pick(list);
+  const starts = new Map();
+  for (const word of base) {
+    if (Array.from(word.key).length > MAX_ENTRY_KANA) continue;
+    if (!starts.has(word.first)) starts.set(word.first, new Set());
+    starts.get(word.first).add(word.key);
+  }
+  const tiers = [[], [], []];
+  for (const word of base) {
+    const next = starts.get(word.last);
+    const legal = next ? next.size - Number(next.has(word.key)) : 0;
+    if (legal >= 2) tiers[Array.from(word.key).length >= 3 ? 0 : 1].push(word);
+    else if (legal === 1) tiers[2].push(word);
+  }
+  const pick = rng.pick(tiers.find((tier) => tier.length) || base);
   return pick ? { key: pick.key, item: pick.item } : null;
 }
 

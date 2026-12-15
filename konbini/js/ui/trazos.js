@@ -139,28 +139,32 @@ function mirar(ctx) {
 
 // ------------------------------------------------------------------ Trazar
 function trazar(ctx) {
-  const { strokes, pad, ctrl, msg, prog, pace, ch, app, closeSheet } = ctx;
+  const { strokes, pad, ctrl, msg, prog, pace, ch, app, closeSheet, showReferences } = ctx;
   const n = strokes.length;
-  const svg = padSvg(`Superficie para trazar ${ch} con el dedo, el mouse o el lápiz. Trazo a trazo.`);
+  const padLabel = (target) => `Superficie para trazar${target} con el dedo, el mouse o el lápiz. Trazo a trazo.`;
+  const svg = padSvg(padLabel(` ${ch}`));
   svg.classList.add('tz-svg--draw');
+  const modelLayer = s('g', { class: 'tz-layer-model', visibility: 'hidden', 'aria-hidden': 'true' },
+    ...strokes.map((d) => strokePath(d, 'tz-model')));
   const inkLayer = s('g', { class: 'tz-layer-ink' });
   const guide = s('path', { class: 'tz-stroke tz-guide', pathLength: '1', visibility: 'hidden' });
   const dot = s('circle', { class: 'tz-dot', r: 3.6, visibility: 'hidden' });
   const ring = s('circle', { class: 'tz-dot-ring', r: 7, visibility: 'hidden' });
   const user = s('path', { class: 'tz-user', d: '' });
-  svg.append(inkLayer, guide, ring, dot, user);
+  svg.append(modelLayer, inkLayer, guide, ring, dot, user);
   pad.append(svg);
   const stamp = h('div.stamp.tz-stamp.is-pending', { 'aria-hidden': 'true' }, h('span.stamp__big', { lang: 'ja' }, '済'));
   pad.append(stamp);
 
   let round = 1; let idx = 0; let misses = 0; let hinted = false;
+  let memory = false; let peekTimer = null;
   let busy = false; let over = false; let alive = true;
   let pid = null; let pts = [];
   const timers = new Set();
   const later = (fn, ms) => { const t = setTimeout(() => { timers.delete(t); if (alive) fn(); }, ms); timers.add(t); };
 
   const say = (t, kind) => { msg.textContent = t; msg.dataset.kind = kind || ''; };
-  const showProg = () => { prog.textContent = over ? `Ronda ${round}: terminada` : `Trazo ${idx + 1} de ${n} · ${round === 1 ? 'con guía' : 'sin guía'}`; };
+  const showProg = () => { prog.textContent = over ? `Ronda ${round}: terminada` : `Trazo ${idx + 1} de ${n} · ${memory ? 'de memoria' : round === 1 ? 'con guía' : 'sin guía'}`; };
 
   function setTarget() {
     const d = strokes[idx];
@@ -168,13 +172,19 @@ function trazar(ctx) {
     dot.setAttribute('cx', x); dot.setAttribute('cy', y);
     ring.setAttribute('cx', x); ring.setAttribute('cy', y);
     guide.setAttribute('d', d);
-    guide.setAttribute('visibility', round === 1 ? 'visible' : 'hidden');
-    const showDot = round === 1 || hinted;
+    const guided = !memory && round === 1;
+    guide.setAttribute('visibility', guided || peekTimer !== null ? 'visible' : 'hidden');
+    const showDot = guided || hinted;
     dot.setAttribute('visibility', showDot ? 'visible' : 'hidden');
     ring.setAttribute('visibility', showDot ? 'visible' : 'hidden');
     showProg();
   }
   function hideTarget() { for (const e of [guide, dot, ring]) e.setAttribute('visibility', 'hidden'); }
+  function hideModel() {
+    clearTimeout(peekTimer);
+    peekTimer = null;
+    modelLayer.setAttribute('visibility', 'hidden');
+  }
   const clearUser = () => { user.setAttribute('d', ''); user.classList.remove('is-fading'); };
 
   function addInk(i, animate) {
@@ -185,6 +195,7 @@ function trazar(ctx) {
   }
 
   function accept() {
+    hideModel();
     clearUser();
     addInk(idx, true);
     idx++; misses = 0; hinted = false;
@@ -214,8 +225,30 @@ function trazar(ctx) {
 
   function liveControls() {
     clear(ctrl);
+    const peek = h('button.btn.btn--secondary.btn--sm', { class: memory ? '' : 'is-hidden', dataset: { act: 'peek', live: '' }, on: { click: () => {
+      if (!memory || busy || over || pid !== null) return;
+      hideModel();
+      modelLayer.setAttribute('visibility', 'visible');
+      peekTimer = setTimeout(() => {
+        hideModel();
+        setTarget();
+      }, 1400 * pace);
+      setTarget();
+    } } }, 'Ver modelo');
+    const memoryBtn = h('button.btn.btn--secondary.btn--sm', { dataset: { act: 'memory', live: '' }, 'aria-pressed': String(memory), on: { click: () => {
+      if (busy || over || pid !== null) return;
+      memory = !memory;
+      hinted = false;
+      hideModel();
+      showReferences(!memory);
+      svg.setAttribute('aria-label', padLabel(memory ? '' : ` ${ch}`));
+      memoryBtn.setAttribute('aria-pressed', String(memory));
+      peek.classList.toggle('is-hidden', !memory);
+      say(memory ? 'Dibujá el carácter de memoria.' : round === 1 ? SAY.start1 : SAY.start2, '');
+      setTarget();
+    } } }, 'De memoria');
     ctrl.append(h('button.btn.btn--secondary.btn--sm', { dataset: { act: 'demo', live: '' }, on: { click: () => demo(true) } }, 'Ver el trazo'),
-      h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'skip', live: '' }, on: { click: skip } }, 'Saltar trazo'));
+      h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'skip', live: '' }, on: { click: skip } }, 'Saltar trazo'), memoryBtn, peek);
   }
 
   function startRound(r) {
@@ -223,7 +256,7 @@ function trazar(ctx) {
     clear(inkLayer); clearUser();
     stamp.classList.remove('is-stamping'); stamp.classList.add('is-pending');
     liveControls();
-    say(r === 1 ? SAY.start1 : SAY.start2, '');
+    say(memory ? 'Dibujá el carácter de memoria.' : r === 1 ? SAY.start1 : SAY.start2, '');
     setTarget();
   }
 
@@ -232,6 +265,7 @@ function trazar(ctx) {
   // 店長 shows the stroke once (animated), then the player tries again
   async function demo(manual) {
     if (busy || over) return;
+    hideModel();
     busy = true;
     clearUser();
     const d = strokes[idx];
@@ -259,7 +293,7 @@ function trazar(ctx) {
     if (round === 2 && reason === 'place') text = pick(SAY.place2, 0);
     say(text, 'miss');
     if (misses >= 2) { busy = true; later(() => { busy = false; demo(false); }, 450); return; }
-    if (round === 2) { hinted = true; setTarget(); }
+    if (round === 2 && !memory) { hinted = true; setTarget(); }
   }
 
   // ---- pointer drawing
@@ -276,6 +310,10 @@ function trazar(ctx) {
     if (busy || over || pid !== null) return;
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     e.preventDefault();
+    if (peekTimer !== null) {
+      hideModel();
+      setTarget();
+    }
     pid = e.pointerId;
     try { svg.setPointerCapture(pid); } catch { /* ignore */ }
     clearUser();
@@ -304,7 +342,7 @@ function trazar(ctx) {
   svg.addEventListener('contextmenu', (e) => e.preventDefault());
 
   startRound(1);
-  return { stop() { alive = false; for (const t of timers) clearTimeout(t); timers.clear(); } };
+  return { stop() { alive = false; hideModel(); hideTarget(); for (const t of timers) clearTimeout(t); timers.clear(); } };
 }
 
 // ------------------------------------------------------------------ the sheet
@@ -316,7 +354,8 @@ export function strokeSheet(ch, opts = {}) {
   const { app, label } = opts;
   const chars = Array.from(String(ch || ''));
   const body = h('div.tz');
-  const ref = app.sheet({ title: h('span', 'Cartel a mano ', h('span.tz-title__ch', { lang: 'ja' }, chars.join(''))), body, onClose: () => { if (view) view.stop(); if (opts.onClose) opts.onClose(); } });
+  const titleChar = h('span.tz-title__ch', { lang: 'ja' }, chars.join(''));
+  const ref = app.sheet({ title: h('span', 'Cartel a mano ', titleChar), body, onClose: () => { if (view) view.stop(); if (opts.onClose) opts.onClose(); } });
   let view = null;
   let mode = opts.mode === 'trazar' ? 'trazar' : 'mirar';
   let ci = 0;
@@ -341,8 +380,8 @@ export function strokeSheet(ch, opts = {}) {
       on: { click: () => { if (mode !== id) { mode = id; draw(); } } } }, text));
     const charBtns = list.length > 1 ? list.map((c, i) => h('button.seg__btn.tz-charbtn', { lang: 'ja', dataset: { ch: c }, 'aria-label': `Letra ${c}`, 'aria-pressed': String(i === ci), class: i === ci ? 'is-on' : '',
       on: { click: () => { if (ci !== i) { ci = i; draw(); } } } }, c)) : [];
-    const head = h('div.tz-head', h('div.seg', { role: 'group', 'aria-label': 'Modo' }, modeBtns),
-      charBtns.length ? h('div.seg', { role: 'group', 'aria-label': 'Letra' }, charBtns) : null);
+    const charSelector = charBtns.length ? h('div.seg', { role: 'group', 'aria-label': 'Letra' }, charBtns) : null;
+    const head = h('div.tz-head', h('div.seg', { role: 'group', 'aria-label': 'Modo' }, modeBtns), charSelector);
     const cap = h('p.tz-cap', label ? h('span', label) : null);
     const prog = h('span.tz-prog', { 'aria-live': 'off' });
     const pad = h('div.tz-pad');
@@ -350,13 +389,19 @@ export function strokeSheet(ch, opts = {}) {
     const ctrl = h('div.tz-ctrl');
     body.append(head, h('div.tz-capline', cap, prog), pad, h('div.tz-say', h('span.tz-say__who', { lang: 'ja' }, '店長'), msg), ctrl);
 
+    function showReferences(show) {
+      titleChar.textContent = show ? chars.join('') : '';
+      charSelector?.classList.toggle('is-hidden', !show);
+    }
+
     function draw() {
       if (view) view.stop();
+      showReferences(true);
       modeBtns.forEach((b) => { const on = b.dataset.mode === mode; b.setAttribute('aria-pressed', String(on)); b.classList.toggle('is-on', on); });
       charBtns.forEach((b, i) => { const on = i === ci; b.setAttribute('aria-pressed', String(on)); b.classList.toggle('is-on', on); });
       clear(pad); clear(ctrl); msg.textContent = ''; msg.dataset.kind = '';
       const c = list[ci];
-      const ctx = { strokes: strokesFor(data, c), pad, ctrl, msg, prog, pace: app && app.pace != null ? app.pace : 1, ch: c, app, closeSheet: () => ref.close() };
+      const ctx = { strokes: strokesFor(data, c), pad, ctrl, msg, prog, pace: app && app.pace != null ? app.pace : 1, ch: c, app, showReferences, closeSheet: () => ref.close() };
       body.dataset.mode = mode;
       view = mode === 'mirar' ? mirar(ctx) : trazar(ctx);
       if (mode === 'mirar') ctrl.append(h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'close' }, on: { click: () => ref.close() } }, 'Listo'));

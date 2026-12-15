@@ -1,8 +1,8 @@
 // Shiritori against 店長: each word starts with the last kana of the previous one.
 import { h, clear, jpWord, avatar, reducedMotion } from '../ui/dom.js';
 import { hasKanji, furiganaFor } from './common.js';
-import { buildDict, newGame, judgeWord, playWord, tenchoMove, tenchoOpen, hintFor, chainLength, lastKana } from './shiritori.js';
-import { kanaKeyboard, createEntry, resultCard, sfx, delay } from './ui-common.js';
+import { buildDict, newGame, judgeWord, playWord, tenchoMove, tenchoOpen, hintFor, chainLength, lastKana, MAX_ENTRY_KANA } from './shiritori.js';
+import { kanaKeyboard, createEntry, listenButton, resultCard, sfx, delay } from './ui-common.js';
 
 const WHY = {
   empty: 'Escribí una palabra.',
@@ -22,27 +22,28 @@ export function mountShiritori(host, ctx) {
   let hints = 3;
   let busy = true;
   let finished = false;
-  let thinking = false;
   let giveUpLine = null;
 
   const chainEl = h('div.sh__chain', { role: 'log', 'aria-live': 'polite', 'aria-label': 'Cadena de palabras' });
   const needEl = h('p.sh__need');
+  const latest = h('div.sh__latest');
+  const status = h('div.sh__status', latest, needEl);
   const field = h('div.sh__field', { lang: 'ja', 'aria-label': 'Tu palabra' });
   const msg = h('p.sh__msg', { 'aria-live': 'polite' });
   const hintBtn = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'hint' }, on: { click: () => hint() } }, '💡 Pista (3)');
   const quitBtn = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'quit' }, on: { click: () => quit() } }, '🏳️ Me rindo');
   const kbd = kanaKeyboard({ onKey: (c) => { if (!busy && !finished) entry.push(c); }, onDelete: () => { if (!busy && !finished) entry.back(); }, onEnter: () => submit(), enterLabel: 'Decir', enterId: 'say' });
   const endBox = h('div.sh__end');
-  const play = h('div.sh__play', needEl, field, msg, h('div.sh__tools', hintBtn, h('span.grow'), quitBtn), kbd.el);
-  const root = h('div.sh', h('p.sh__hint', 'Cada palabra empieza con la última kana de la anterior. Si termina en ん, perdés.'), chainEl, play, endBox);
+  const play = h('div.sh__play', status, field, msg, h('div.sh__tools', hintBtn, h('span.grow'), quitBtn), kbd.el);
+  const root = h('div.sh', h('p.sh__hint', 'Cada palabra empieza con la última kana de la anterior. Si termina en ', h('span', { lang: 'ja' }, 'ん'), ', perdés.'), chainEl, play, endBox);
   host.append(root);
 
-  const entry = createEntry({ max: 8, onChange: paintField, onEnter: () => submit(), onEscape: () => ctx.leave(), active: () => !finished });
+  const entry = createEntry({ max: MAX_ENTRY_KANA, onChange: paintField, onEnter: () => submit(), onEscape: () => ctx.leave(), active: () => !finished });
 
   function paintField() {
     clear(field);
     const v = entry.value();
-    if (!v) field.append(h('span.sh__placeholder', game.needed ? `con 「${game.needed}」…` : '…'));
+    if (!v) field.append(h('span.sh__placeholder', '…'));
     else field.append(h('span.sh__typed', v), h('span.sh__cursor', { 'aria-hidden': 'true' }));
   }
 
@@ -51,9 +52,15 @@ export function mountShiritori(host, ctx) {
     const seenIt = item && seen[item.id];
     if (item && seenIt) {
       const hk = hasKanji(item.jp);
-      return [h('span.sh-word__jp', { lang: 'ja' }, jpWord(item.jp, item.kana, { furigana: hk && furiganaFor(app.state, item.id) })), hk ? null : null, h('span.sh-word__es', item.es[0])];
+      return [h('span.sh-word__jp', { lang: 'ja' }, jpWord(item.jp, item.kana, { furigana: hk && furiganaFor(app.state, item.id) })), h('span.sh-word__es', item.es[0])];
     }
     return [h('span.sh-word__jp', { lang: 'ja' }, w.key), w.provisional ? h('span.sh-word__es.is-prov', 'no la tengo en el cuaderno, pero te la creo') : null];
+  }
+
+  function speakWord(w) {
+    if (w.who === 'you') return null;
+    const item = content.items[w.itemId];
+    return listenButton(app.audio, [item?.kana, w.key, item?.jp], { compact: true });
   }
 
   function paintChain(typing) {
@@ -63,7 +70,7 @@ export function mountShiritori(host, ctx) {
       const last = i === game.words.length - 1;
       chainEl.append(h('div.sh-line', { class: you ? 'is-you' : '' },
         you ? null : h('span.sh-line__who', avatar('c:tencho', 'sm')),
-        h('div.sh-word', { class: (you ? 'sh-word--you ' : 'sh-word--tencho ') + (last ? 'is-last' : '') }, h('span.sh-word__n', String(i + 1)), h('div.sh-word__body', wordNodeFor(w)))));
+        h('div.sh-word', { class: (you ? 'sh-word--you ' : 'sh-word--tencho ') + (last ? 'is-last' : '') }, h('span.sh-word__n', String(i + 1)), h('div.sh-word__body', wordNodeFor(w)), speakWord(w))));
     });
     if (giveUpLine) chainEl.append(h('div.sh-line', h('span.sh-line__who', avatar('c:tencho', 'sm')), h('div.sh-word.sh-word--tencho.is-say', h('span.sh-word__es.is-say', giveUpLine))));
     if (typing) chainEl.append(h('div.sh-line', h('span.sh-line__who', avatar('c:tencho', 'sm')), h('div.sh-word.sh-word--tencho.is-typing', h('span.typing', h('i'), h('i'), h('i')))));
@@ -72,19 +79,22 @@ export function mountShiritori(host, ctx) {
 
   function paintNeed() {
     clear(needEl);
+    clear(latest);
     if (finished) return;
-    if (game.needed) needEl.append('Te toca con ', h('span.sh__kana', { lang: 'ja' }, game.needed), ` · cadena de ${chainLength(game)}`);
-    else needEl.append('店長 está pensando…');
+    const last = game.words.at(-1);
+    if (last) latest.append(last.who === 'you' ? h('span.sh__who', 'Vos') : h('span.sh__who', { lang: 'ja' }, '店長'),
+      h('div.sh-word__body', wordNodeFor(last)), speakWord(last));
+    if (!busy && game.needed) needEl.append('Te toca con ', h('span.sh__kana', { lang: 'ja' }, game.needed), ` · cadena de ${chainLength(game)}`);
+    else needEl.append(h('span', { lang: 'ja' }, '店長'), ' está pensando…');
     hintBtn.textContent = `💡 Pista (${hints})`;
     hintBtn.disabled = hints <= 0 || busy || finished;
     quitBtn.disabled = finished;
   }
 
   async function tencho(first) {
-    busy = true; thinking = true;
+    busy = true;
     paintChain(true); paintNeed(); kbd.setEnabled(false);
     await delay((reducedMotion() ? 200 : 750) * app.pace);
-    thinking = false;
     if (finished) return;
     const mv = first ? tenchoOpen(dict, rng) : tenchoMove(dict, game, rng);
     if (!mv || mv.giveUp) {

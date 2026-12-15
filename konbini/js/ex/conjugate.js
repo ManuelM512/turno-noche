@@ -1,5 +1,5 @@
 // conjugate: the label printer — the verb goes in, the requested form comes out.
-import { h, sayLine, kanaInput, typedFlow, choiceFlow, jpText, renderSentence } from './common.js';
+import { h, sayLine, answerDiff, kanaInput, typedFlow, choiceFlow, jpText, renderSentence } from './common.js';
 
 export const id = 'conjugate';
 export const canRun = () => true;
@@ -29,14 +29,16 @@ export function render(el, task, api) {
   const mark = (ok) => { printer.classList.toggle('is-correct', ok); printer.classList.toggle('is-wrong', !ok); };
   if (d.input === 'type') {
     const ki = kanaInput({ script: d.script, cls: 'printer__input', placeholder: ((w.base && w.base.kana) || w.kana || '').slice(0, 2) + '…', label: 'Forma pedida' });
+    ki.input.setAttribute('autocapitalize', 'off');
     out.append(ki.input);
     return typedFlow(api, ki, d.target, {
       label: 'Imprimir', sfx: 'print',
       hint: d.form.note || d.example ? showNote : null,
-      onCheck: (st, res) => {
+      onCheck: (st, res, value) => {
         if (st === 'near') { note.textContent = res.message + ' Probá de nuevo.'; note.classList.add('is-on'); printer.classList.add('is-wrong'); return; }
         mark(st === 'ok');
         if (st === 'ok') out.classList.add('is-printed');
+        if (st === 'wrong') out.append(answerDiff(value, d.target));
       },
     });
   }

@@ -1,6 +1,6 @@
 // type-kana: the green LCD of the cash register. Type to charge: romaji turns into kana live
 // (or use a Japanese IME / kana keyboard). One free retry on a near miss (answer.js).
-import { h, clear, sayLine, kanaInput, typedFlow, echoParts, posLabel, cueOf } from './common.js';
+import { h, clear, sayLine, answerDiff, kanaInput, typedFlow, echoParts, posLabel, cueOf } from './common.js';
 import { checkSynonym } from '../core/engine.js';
 import { splitKana } from '../core/kana.js';
 
@@ -52,7 +52,9 @@ export function render(el, task, api) {
     line = sayLine(api.who, h('p.say-text', `Quiero «${p.text}». ¿Me lo cobrás?`));
   }
   const reg = register({ prompt: promptText, ask, script: d.script });
-  el.append(line, h('div.counter', reg.el));
+  reg.ki.input.setAttribute('autocapitalize', 'off');
+  const counter = h('div.counter', reg.el);
+  el.append(line, counter);
   if (d.mode === 'audio') api.speak(d.speak);
   const morae = splitKana(d.target.kana || '');
   let shown = 0;
@@ -66,9 +68,10 @@ export function render(el, task, api) {
       return true;
     },
     hintLabel: 'Pista',
-    onCheck: (st, res) => {
+    onCheck: (st, res, value) => {
       reg.setState(st, st === 'near' ? res.message + ' Probá de nuevo.' : st === 'ok' ? (res.note || '') : '');
       reg.paint(reg.ki.raw());
+      if (st === 'wrong') counter.append(answerDiff(value, d.target));
     },
   });
 }

@@ -4,7 +4,7 @@ import { usableSentences } from '../core/content.js';
 import { toHiragana } from '../core/kana.js';
 import { getPuzzle, setPuzzle, furiganaFor, kanaKey, kanjiPool, MIN_KANJI_WORDS, KANA_SET } from './common.js';
 import { MAX_TRIES, KANA_TRIES, evaluate, pickWord, knownReadings, kanaChallenge, exampleFor } from './kanji.js';
-import { kanaKeyboard, createEntry, resultCard, wordNode, sfx, delay } from './ui-common.js';
+import { kanaKeyboard, createEntry, listenButton, resultCard, wordNode, sfx, delay } from './ui-common.js';
 
 const MARK_TEXT = { hit: 'en su lugar', near: 'en otro lugar', miss: 'no está' };
 
@@ -50,6 +50,7 @@ function playWord(host, ctx, puzzle, save) {
   const L = Array.from(secret).length;
   const known = knownReadings(content, seen);
   let guesses = puzzle.guesses.slice();
+  let hinted = !!puzzle.hinted;
   let finished = false;
   let busy = false;
   const notes = {};
@@ -59,12 +60,30 @@ function playWord(host, ctx, puzzle, save) {
   const board = h('div.kg__board', { style: { '--cols': L }, 'aria-label': 'Intentos' });
   const note = h('p.kg__note', { 'aria-live': 'polite' });
   const kbd = kanaKeyboard({ onKey: (c) => { if (!finished && !busy) entry.push(c); }, onDelete: () => { if (!finished && !busy) entry.back(); }, onEnter: () => submit(), enterLabel: 'Probar' });
-  const wrap = h('div.kg', { class: bigWords ? 'kg--wide' : '' }, h('p.kg__hint', `Una palabra de ${L} kana que ya conocés. Escribí en romaji o tocá las teclas.`), status, board, note);
+  const meaning = h('div.kg__meaning');
+  const wrap = h('div.kg', { class: bigWords ? 'kg--wide' : '' }, h('p.kg__hint', `Una palabra de ${L} kana que ya conocés. Escribí en romaji o tocá las teclas.`), status, board, note, meaning);
   const endBox = h('div.kg__end');
   host.append(wrap, endBox, kbd.el);
 
   const entry = createEntry({ max: L, onChange: () => { renderBoard(); }, onEnter: () => submit(), onEscape: () => ctx.leave(), active: () => !finished && !busy });
   const result0 = evaluate(secret, guesses);
+
+  function paintMeaning() {
+    clear(meaning);
+    if (finished || guesses.length < 3) return;
+    if (hinted) {
+      meaning.append(h('p', { role: 'status' }, `Significado: ${item.es.join(', ')}`));
+      return;
+    }
+    meaning.append(h('button.btn.btn--secondary', { dataset: { act: 'meaning-hint' }, on: { click: () => {
+      if (busy || finished || hinted) return;
+      hinted = true;
+      puzzle = { ...puzzle, hinted };
+      save(puzzle);
+      paintMeaning();
+      kbd.enterButton.focus({ preventScroll: true });
+    } } }, '💡 Ver significado'));
+  }
 
   function renderBoard(reveal) {
     clear(board);
@@ -125,13 +144,15 @@ function playWord(host, ctx, puzzle, save) {
     if (ev.over) { finished = true; sfx(app, 'wrong'); return end(false); }
     say(`Intento ${guesses.length + 1} de ${MAX_TRIES}`);
     renderBoard();
+    paintMeaning();
   }
 
   async function end(won) {
     renderBoard();
+    paintMeaning();
     kbd.el.classList.add('is-hidden');
     status.textContent = '';
-    const r = await ctx.finish({ won, tries: guesses.length, word: item.id, variant: 'word' });
+    const r = await ctx.finish({ won, tries: guesses.length, word: item.id, variant: 'word', hinted });
     const furi = furiganaFor(app.state, item.id);
     const ex = exampleFor(content, seen, item.id, usableSentences);
     const exNode = ex ? h('div.kg__example', renderSentence({ ...ex, tokens: ex.tokens.map((t) => ({ ...t, furigana: t.v ? furiganaFor(app.state, t.v) : true })) }, { tappable: false }), h('p.kg__example-es', ex.es)) : null;
@@ -142,7 +163,7 @@ function playWord(host, ctx, puzzle, save) {
       tone: won ? 'win' : 'soft',
       lines: [],
       extra: [
-        h('div.kg__reveal', h('span.kg__reveal-word', { lang: 'ja' }, wordNode(item, furi)), hasKanji ? h('span.kg__reveal-read', { lang: 'ja' }, item.kana) : null, h('span.kg__reveal-es', item.es.join(', '))),
+        h('div.kg__reveal', h('span.kg__reveal-word', { lang: 'ja' }, wordNode(item, furi)), hasKanji ? h('span.kg__reveal-read', { lang: 'ja' }, item.kana) : null, h('span.kg__reveal-es', item.es.join(', ')), listenButton(app.audio, [item.kana, item.jp])),
         exNode,
         resultNote(ctx, r),
       ],
@@ -151,7 +172,7 @@ function playWord(host, ctx, puzzle, save) {
     endBox.scrollIntoView && endBox.scrollIntoView({ block: 'nearest' });
   }
 
-  if (result0.over) { finished = true; say(''); end(result0.won); } else { say(`Intento ${guesses.length + 1} de ${MAX_TRIES}`); renderBoard(); }
+  if (result0.over) { finished = true; say(''); end(result0.won); } else { say(`Intento ${guesses.length + 1} de ${MAX_TRIES}`); renderBoard(); paintMeaning(); }
   return () => entry.destroy();
 }
 
@@ -177,7 +198,7 @@ function playKana(host, ctx, puzzle, save) {
   const status = h('p.kg__status', { 'aria-live': 'polite' });
   const grid = h('div.kk__opts');
   const end = h('div.kg__end');
-  const card = h('div.kk__card', h('p.kk__eyebrow', 'Pista del 店長'), h('p.kk__mn', target.mn), h('p.kk__ask', `¿Qué kana es? Tenés ${KANA_TRIES} intentos.`));
+  const card = h('div.kk__card', h('p.kk__eyebrow', 'Pista del ', h('span', { lang: 'ja' }, '店長')), h('p.kk__mn', target.mn), h('p.kk__ask', `¿Qué kana es? Tenés ${KANA_TRIES} intentos.`));
   host.append(h('div.kk', h('p.kg__hint', 'Todavía no conocés suficientes palabras de 3 a 5 kana: mientras tanto, adiviná qué kana se esconde detrás de este truco.'), card, status, grid), end);
 
   const btns = options.map((k, i) => {
@@ -219,7 +240,7 @@ function playKana(host, ctx, puzzle, save) {
     end.append(resultCard({
       icon: won ? '🎉' : '🌙', title: won ? '¡Ese era!' : 'Era otro, mirá',
       tone: won ? 'win' : 'soft',
-      extra: [h('div.kg__reveal', h('span.kg__reveal-word', { lang: 'ja' }, target.ch), h('span.kg__reveal-read', target.ro), h('span.kg__reveal-es', target.mn)), resultNote(ctx, r),
+      extra: [h('div.kg__reveal', h('span.kg__reveal-word', { lang: 'ja' }, target.ch), h('span.kg__reveal-read', target.ro), h('span.kg__reveal-es', target.mn), listenButton(app.audio, [target.ch])), resultNote(ctx, r),
         h('p.dg-note', 'El Kanji del día completo se abre cuando conozcas unas 30 palabras de 3 a 5 kana.')],
       actions: resultActions(ctx),
     }));

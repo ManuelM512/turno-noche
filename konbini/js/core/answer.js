@@ -21,6 +21,42 @@ const PARTICLE_SOUND = { は: 'wa', へ: 'e', を: 'o' };
 
 const cps = (s) => Array.from(s);
 
+/** Align normalized kana, keeping the original characters for display. */
+export function diffKana(given, expected) {
+  const side = (text) => {
+    const chars = [];
+    const units = [];
+    for (const ch of String(text ?? '').match(/[^\p{M}ﾞﾟ][\p{M}ﾞﾟ]*|[\s\S]/gu) || []) {
+      const key = normalizeAnswer(ch);
+      const entry = { ch, ok: true };
+      chars.push(entry);
+      for (const c of key) units.push({ c, entry });
+    }
+    return { chars, units };
+  };
+  const a = side(given);
+  const b = side(expected);
+  const x = a.units;
+  const y = b.units;
+  const lcs = Array.from({ length: x.length + 1 }, () => new Uint32Array(y.length + 1));
+  for (let i = x.length - 1; i >= 0; i--) {
+    for (let j = y.length - 1; j >= 0; j--) {
+      lcs[i][j] = x[i].c === y[j].c ? 1 + lcs[i + 1][j + 1] : Math.max(lcs[i + 1][j], lcs[i][j + 1]);
+    }
+  }
+  let i = 0;
+  let j = 0;
+  while (i < x.length && j < y.length) {
+    if (x[i].c === y[j].c) {
+      x[i++].ok = true;
+      y[j++].ok = true;
+    } else if (lcs[i + 1][j] >= lcs[i][j + 1]) i++;
+    else j++;
+  }
+  for (const unit of [...x, ...y]) if (!unit.ok) unit.entry.ok = false;
+  return { given: a.chars, expected: b.chars };
+}
+
 /** Levenshtein distance between two answers, per kana character, ignoring script and punctuation. */
 export function kanaDistance(a, b) {
   const x = cps(normalizeAnswer(a));

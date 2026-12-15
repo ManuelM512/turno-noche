@@ -1,6 +1,6 @@
 // Turno Noche — offline support. Network first (so a new version is never hidden by an old cache),
 // falling back to the last copy seen when there is no connection. Same-origin GET requests only.
-const CACHE = 'turno-noche-v10';
+const CACHE = 'turno-noche-v11';
 // The recorded voice (audio/voz/<id>.mp3?v=<pack version>) lives in its own cache: a file never changes
 // under its address, so it is served from here first and it survives the game's own updates.
 const VOICE = 'turno-noche-voz';
@@ -13,7 +13,8 @@ const ART = ['fachada-noche', 'fachada-madrugada', 'fachada-amanecer', 'mostrado
 
 // Code added after a player's first visit (that visit's warm-up message could not include it):
 // precached here so an installed game that updates offline-first still has every module.
-const CODE = ['./js/core/reading.js', './js/ex/reading.js', './js/ui/lectura.js', './js/core/voice.js', './data/voice.json'];
+const CODE = ['./js/core/anki-apkg.js', './js/core/anki.js', './js/ui/anki.js', './css/anki.css',
+  './js/core/reading.js', './js/ex/reading.js', './js/ui/lectura.js', './js/core/voice.js', './data/voice.json'];
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

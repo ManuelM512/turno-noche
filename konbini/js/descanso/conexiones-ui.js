@@ -36,15 +36,16 @@ export function mountConexiones(host, ctx) {
   let finished = false;
   let busy = false;
   let showEs = false;
+  let assisted = !!puzzle.assisted;
   let order = board.ids.slice();
-  const save = () => { puzzle = { ...puzzle, solved, mistakes, tried }; if (ctx.record) app.commit(setPuzzle(app.state, 'conexiones', app.now(), puzzle)); };
+  const save = () => { puzzle = { ...puzzle, solved, mistakes, tried, assisted }; if (ctx.record) app.commit(setPuzzle(app.state, 'conexiones', app.now(), puzzle)); };
 
   const lives = h('div.cx__lives', { 'aria-live': 'polite' });
   const msg = h('p.cx__msg', { 'aria-live': 'polite' });
   const solvedEl = h('div.cx__solved');
   const grid = h('div.cx__grid', { style: { '--n': N } });
   const shuffleBtn = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'shuffle' }, on: { click: () => { if (finished) return; order = ctx.rng.shuffle(order); paintGrid(); } } }, '🔀 Mezclar');
-  const esBtn = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'gloss' }, 'aria-pressed': 'false', on: { click: () => { showEs = !showEs; esBtn.setAttribute('aria-pressed', String(showEs)); esBtn.textContent = showEs ? '👁 Ocultar significados' : '👁 Ver significados'; paintGrid(); } } }, '👁 Ver significados');
+  const esBtn = h('button.btn.btn--ghost.btn--sm', { dataset: { act: 'gloss' }, 'aria-pressed': 'false', on: { click: toggleGloss } }, '👁 Ver significados');
   const clearBtn = h('button.btn.btn--secondary', { dataset: { act: 'clear' }, on: { click: () => { selected = []; paintGrid(); } } }, 'Soltar');
   const goBtn = h('button.btn.btn--primary', { dataset: { act: 'submit' }, on: { click: () => submit() } }, 'Probar');
   const bar = h('div.cx__actions', clearBtn, goBtn);
@@ -55,6 +56,20 @@ export function mountConexiones(host, ctx) {
   const wordOf = (id) => content.items[id];
   const furi = (id) => furiganaFor(app.state, id);
   const sizeCls = (jp) => { const n = Array.from(jp).length; return n >= 6 ? 'is-xs' : n >= 4 ? 'is-sm' : ''; };
+
+  function toggleGloss() {
+    showEs = !showEs;
+    if (showEs && !finished && !assisted && mistakes < MAX_MISTAKES) {
+      assisted = true;
+      save();
+    }
+    esBtn.setAttribute('aria-pressed', String(showEs));
+    esBtn.textContent = showEs ? '👁 Ocultar significados' : '👁 Ver significados';
+    if (!finished) paintGrid();
+    paintSolved(finished ? unsolvedGroups() : []);
+  }
+
+  const unsolvedGroups = () => board.groups.map((_, i) => i).filter((i) => !solved.includes(i));
 
   function tileNode(id) {
     const w = wordOf(id);
@@ -140,19 +155,19 @@ export function mountConexiones(host, ctx) {
   }
 
   async function end(won) {
-    const missedIdx = board.groups.map((g, i) => i).filter((i) => !solved.includes(i));
-    paintSolved(missedIdx);
+    paintSolved(unsolvedGroups());
     paintGrid();
     clear(grid);
     bar.classList.add('is-hidden');
     shuffleBtn.classList.add('is-hidden');
     msg.textContent = '';
-    const r = await ctx.finish({ won, mistakes, size: N, groups: solved.length });
+    const r = await ctx.finish({ won, mistakes, size: N, groups: solved.length, assisted });
     endBox.append(resultCard({
       icon: won ? '🎉' : '🌙',
       title: won ? (mistakes === 0 ? '¡Sin un solo error!' : `¡Armaste todo! ${mistakes} ${mistakes === 1 ? 'error' : 'errores'}`) : 'Se acabaron los errores',
       tone: won ? 'win' : 'soft',
-      lines: [won ? 'Todos los grupos están en su lugar.' : `Armaste ${solved.length} de ${N} grupos. Los demás quedaron a la vista: mirá cómo se conectaban.`],
+      lines: [h('p.cx__assist', assisted ? 'Con ayuda' : 'Sin ayuda'),
+        won ? 'Todos los grupos están en su lugar.' : `Armaste ${solved.length} de ${N} grupos. Los demás quedaron a la vista: mirá cómo se conectaban.`],
       extra: [h('p.dg-note', ctx.record ? (r && r.recorded === false ? 'Hoy ya tenías tu partida anotada.' : r && r.isBest ? '¡Mejor marca! Quedó anotada en la sala.' : 'Anotado en la sala de descanso.') : 'Partida de práctica: no cambia el récord del día.')],
       actions: [
         h('button.btn.btn--primary', { dataset: { act: 'back' }, on: { click: () => ctx.leave() } }, 'Volver a la sala'),
@@ -166,7 +181,7 @@ export function mountConexiones(host, ctx) {
     if (document.querySelector('.sheet-backdrop')) return;
     if (e.key === 'Escape') { e.preventDefault(); ctx.leave(); return; }
     if (finished) return;
-    if (e.key === 'Enter') { if (e.target && e.target.closest && e.target.closest('.navbar, .dg-top')) return; e.preventDefault(); submit(); return; }
+    if (e.key === 'Enter') { if (e.target?.closest?.('button, a')) return; e.preventDefault(); submit(); return; }
     if (e.key === 'Backspace') { e.preventDefault(); selected = []; paintGrid(); return; }
     if (/^[1-9]$/.test(e.key)) { const id = remaining()[Number(e.key) - 1]; if (id) { e.preventDefault(); toggle(id); } }
   };

@@ -136,6 +136,7 @@ export const homeScreen = {
       h('span.rank-line__n', ` · ${done} / ${stat.length} noches`)),
     h('nav.home-links', { 'aria-label': 'Más del local' },
       h('a.home-link', { href: '#/tienda' }, h('span', { 'aria-hidden': 'true' }, '🛍️ '), 'Tienda'),
+      h('a.home-link', { href: '#/anki' }, 'Anki'),
       h('a.home-link', { href: '#/ajustes' }, h('span', { 'aria-hidden': 'true' }, '⚙️ '), 'Ajustes')));
 
     // the door: one primary action on the wooden counter (stays in reach above the bottom bar)

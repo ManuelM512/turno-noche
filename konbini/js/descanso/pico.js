@@ -96,6 +96,15 @@ function priceDistractors(value, rng) {
 // --------------------------------------------------------------------------- questions
 export const QTYPES = ['kana', 'meaning', 'price', 'kanjiword'];
 
+export const missedKey = (q) => `${q.type}:${q.itemId}`;
+
+export function recordMissed(missed, q) {
+  const key = missedKey(q);
+  if (missed.has(key)) return false;
+  missed.set(key, { ...q, prompt: { ...q.prompt }, options: q.options.map((opt) => ({ ...opt })), reveal: { ...q.reveal } });
+  return true;
+}
+
 function kanaPool(content, seen) {
   return seenOfType(content, seen, 'kana').filter((k) => !k.concept);
 }

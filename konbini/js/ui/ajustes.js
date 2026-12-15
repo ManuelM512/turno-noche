@@ -222,6 +222,7 @@ export const ajustesScreen = {
 
     const st0 = app.state;
     main.append(group('Tu partida',
+      h('a.btn.btn--secondary.btn--block', { href: '#/anki' }, 'Repasar e importar con Anki'),
       h('p.small.soft', `Se guarda sola en este dispositivo. Creada el ${fmtDate(st0.createdAt)}. ${summary(st0)}`),
       h('div.stack.stack--3',
         h('button.btn.btn--secondary.btn--block', { dataset: { act: 'export' }, on: { click: doExport } }, '📤 Exportar a un archivo'),

@@ -21,6 +21,7 @@
 .tz-stroke { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; vector-effect: none; }
 .tz-ink { stroke: var(--ink); stroke-width: 5.4; }
 .tz-guide { stroke: var(--fluo-400); stroke-width: 5.4; opacity: .55; }
+.tz-model { stroke: var(--indigo); stroke-width: 5.4; opacity: .35; }
 .tz-demo { stroke: var(--vermilion); stroke-width: 5.6; }
 .tz-user { fill: none; stroke: var(--indigo-700, #3b3f8f); stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; opacity: .85; transition: opacity 300ms ease; }
 .tz-user.is-fading { opacity: 0; }
@@ -38,7 +39,12 @@
 .tz-msg[data-kind="demo"] { color: var(--vermilion-900); }
 
 .tz-ctrl { display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; }
-.tz-ctrl .btn { flex: 1 1 auto; }
+.tz-ctrl .btn { flex: 1 1 auto; min-height: 44px; }
+.tz-ctrl [aria-pressed="true"] { background: var(--indigo); color: #fff; border-color: var(--indigo-700); }
+@media (max-width: 420px) {
+  .tz-capline { flex-wrap: wrap; gap: var(--sp-1) var(--sp-3); }
+  .tz-ctrl [data-live] { flex-basis: calc(50% - var(--sp-2)); padding-inline: var(--sp-2); }
+}
 
 .tz-status { padding: var(--sp-5) 0; text-align: center; color: var(--ink-soft); }
 

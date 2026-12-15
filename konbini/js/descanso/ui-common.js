@@ -97,7 +97,7 @@ export function createEntry(opts = {}) {
     if (document.querySelector('.sheet-backdrop')) return;
     if (e.key === 'Escape') { if (opts.onEscape) { e.preventDefault(); opts.onEscape(); } return; }
     if (e.key === 'Enter') {
-      if (e.target && e.target.closest && e.target.closest('button, a') && e.target.closest('.kbd, .navbar, .dg-top')) return;
+      if (e.target?.closest?.('button, a')) return;
       e.preventDefault(); if (opts.onEnter) opts.onEnter(); return;
     }
     if (e.key === 'Backspace') { e.preventDefault(); api.back(); return; }
@@ -113,6 +113,18 @@ export function createEntry(opts = {}) {
 /** Japanese word with furigana per the shared rule. */
 export function wordNode(item, furigana, cls = '') {
   return jpWord(item.jp, item.kana, { furigana, cls });
+}
+
+export function listenButton(audio, readings, { compact = false } = {}) {
+  const text = readings.find((reading) => reading && audio?.canSay?.(reading));
+  if (!text) return null;
+  return h('button.btn.btn--secondary.dg-listen', {
+    class: compact ? 'sh-word__speak' : '',
+    on: { click: () => audio.speak(text) },
+  }, compact ? [
+    h('span', { 'aria-hidden': 'true' }, '🔊'),
+    h('span.visually-hidden', 'Escuchar ', h('span', { lang: 'ja' }, readings.find(Boolean))),
+  ] : '🔊 Escuchar');
 }
 
 /** Result card: { icon, title, lines: [Node|string], actions: [Node] , stamp? } */

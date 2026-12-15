@@ -1,8 +1,8 @@
 // Hora pico: 60 seconds at the till. Customers ask quick questions, three options each.
-import { h, clear, jpWord, reducedMotion } from '../ui/dom.js';
-import { DURATION_MS, QUEUE_START, ARRIVAL_MS, makeQuestion } from './pico.js';
+import { h, clear, jpWord } from '../ui/dom.js';
+import { DURATION_MS, QUEUE_START, ARRIVAL_MS, makeQuestion, recordMissed } from './pico.js';
 import { furiganaFor } from './common.js';
-import { resultCard, sfx } from './ui-common.js';
+import { listenButton, resultCard, sfx } from './ui-common.js';
 
 const FACES = ['🧑‍💼', '👵', '👦', '🧑‍🎓', '🧑‍🍳', '👩‍🦰', '🧓', '🧑‍🎤', '🧔', '👩‍🦳', '🧑‍🔧', '👨‍🦱', '👩‍💻', '🧒'];
 const MAX_QUEUE = 12;
@@ -28,6 +28,9 @@ export function mountPico(host, ctx) {
   let faceN = rng.int(FACES.length);
   const recent = [];
   const missed = new Map();
+  let finishResult;
+  let reviewIndex = 0;
+  let reviewQuestions = [];
 
   const hud = h('div.pico__hud');
   const queueEl = h('div.pico__queue', { 'aria-label': 'Fila de clientes' });
@@ -42,7 +45,10 @@ export function mountPico(host, ctx) {
     if (document.querySelector('.sheet-backdrop')) return;
     if (e.key === 'Escape') { e.preventDefault(); ctx.leave(); return; }
     if (phase === 'intro' && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); start(); return; }
-    if (phase === 'play' && /^[1-3]$/.test(e.key)) { e.preventDefault(); choose(Number(e.key) - 1); }
+    if ((phase === 'play' || phase === 'review') && /^[1-3]$/.test(e.key)) {
+      e.preventDefault();
+      if (!e.repeat) choose(Number(e.key) - 1);
+    }
   };
   document.addEventListener('keydown', onKey);
 
@@ -77,6 +83,7 @@ export function mountPico(host, ctx) {
   }
 
   function tick() {
+    if (phase !== 'play') return;
     const el = (performance.now() - t0) / (app.selftest ? 0.05 : 1);
     while (el >= nextArrival && queue.length < MAX_QUEUE) { queue.push(face()); nextArrival += ARRIVAL_MS; renderQueue(); }
     if (el >= nextArrival) nextArrival += ARRIVAL_MS;
@@ -117,12 +124,16 @@ export function mountPico(host, ctx) {
     q = makeQuestion(content, seen, rng, { recent });
     if (!q) return end();
     recent.push(q.itemId); if (recent.length > 8) recent.shift();
+    paintQuestion(queue[0] || '🙂');
+  }
+
+  function paintQuestion(customer) {
     locked = false;
     flash.textContent = '';
     clear(stage);
     const promptEl = h('div.pico__prompt', { lang: 'ja' }, promptNode(q));
     stage.append(
-      h('div.pico__ask', h('span.pico__face', { 'aria-hidden': 'true' }, queue[0] || '🙂'), h('span.pico__say', q.prompt.ask)),
+      h('div.pico__ask', customer ? h('span.pico__face', { 'aria-hidden': 'true' }, customer) : null, h('span.pico__say', q.prompt.ask)),
       promptEl,
       h('div.pico__opts', q.options.map((o, i) => h('button.pico__opt', { dataset: { idx: i }, lang: o.ja ? 'ja' : null, on: { click: () => choose(i) } },
         h('span.key-hint', { 'aria-hidden': 'true' }, String(i + 1)), h('span.pico__opt-t', o.text)))));
@@ -141,12 +152,13 @@ export function mountPico(host, ctx) {
   }
 
   function choose(i) {
-    if (locked || phase !== 'play' || !q) return;
+    if (locked || !q || (phase !== 'play' && phase !== 'review')) return;
     locked = true;
-    answered++;
     const ok = i === q.answer;
     const btns = stage.querySelectorAll('.pico__opt');
     btns.forEach((b, j) => { b.disabled = true; if (j === q.answer) b.classList.add('is-correct'); else if (j === i) b.classList.add('is-wrong'); else b.classList.add('is-dimmed'); });
+    if (phase === 'review') return showCorrection(ok);
+    answered++;
     if (ok) {
       served++; combo++; bestCombo = Math.max(bestCombo, combo);
       sfx(app, combo > 0 && combo % 5 === 0 ? 'combo' : 'correct');
@@ -156,9 +168,8 @@ export function mountPico(host, ctx) {
     } else {
       combo = 0;
       sfx(app, 'wrong');
-      if (!missed.has(q.itemId)) missed.set(q.itemId, q.reveal);
-      flash.textContent = `${q.reveal.jp}${q.reveal.reading && q.reveal.reading !== q.reveal.jp ? '（' + q.reveal.reading + '）' : ''} = ${q.reveal.es}`;
-      flash.lang = '';
+      recordMissed(missed, q);
+      flash.append(...revealNodes(q.reveal));
       queue.push(queue.shift()); // the customer steps aside, no penalty
       setTimeout(() => { if (phase !== 'play') return; renderQueue(); nextQuestion(); }, 760 * pace);
     }
@@ -166,16 +177,59 @@ export function mountPico(host, ctx) {
   }
 
   async function end() {
-    if (phase === 'done') return;
+    if (phase !== 'play') return;
     phase = 'done';
     clearInterval(timer); timer = null;
     locked = true;
     sfx(app, 'fanfare');
     queueEl.classList.add('is-hidden');
     clear(hud); clear(queueEl); clear(stage); flash.textContent = '';
-    const r = await ctx.finish({ score: served, bestCombo, answered });
+    finishResult = await ctx.finish({ score: served, bestCombo, answered });
+    if (phase === 'done') summary();
+  }
+
+  function revealNodes({ jp, reading, es }) {
+    return [h('span', { lang: 'ja' }, jp),
+      ...(reading && reading !== jp ? [h('span', { lang: 'ja' }, `（${reading}）`)] : []), ` = ${es}`];
+  }
+
+  function startReview() {
+    phase = 'review';
+    reviewQuestions = [...missed.values()];
+    reviewIndex = 0;
+    paintReview();
+  }
+
+  function paintReview() {
+    q = reviewQuestions[reviewIndex];
+    clear(hud).append(h('p.dg-note', { 'aria-live': 'polite' }, `Repaso sin reloj · ${reviewIndex + 1} de ${reviewQuestions.length}`));
+    paintQuestion();
+    stage.querySelector('.pico__opt').focus();
+  }
+
+  function showCorrection(ok) {
+    const last = reviewIndex === reviewQuestions.length - 1;
+    const next = h('button.btn.btn--primary', { on: { click: () => {
+      if (last) {
+        phase = 'done';
+        summary();
+        stage.querySelector('[data-act="review"]').focus();
+      } else {
+        reviewIndex++;
+        paintReview();
+      }
+    } } }, 'Siguiente');
+    sfx(app, ok ? 'correct' : 'wrong');
+    stage.append(h('div.pico__correction',
+      h('p', { role: 'status' }, ok ? '¡Bien! ' : 'La respuesta era ', revealNodes(q.reveal)),
+      h('div.dg-result__actions', listenButton(app.audio, [q.reveal.reading, q.reveal.jp]), next)));
+    next.focus();
+  }
+
+  function summary() {
+    clear(hud); clear(stage);
+    const r = finishResult;
     const best = (app.state.meta.descanso && app.state.meta.descanso.best && app.state.meta.descanso.best.pico) || null;
-    const miss = [...missed.values()].slice(0, 5);
     stage.append(resultCard({
       icon: '🧾', title: served === 1 ? 'Atendiste a 1 cliente' : `Atendiste a ${served} clientes`,
       tone: r && r.isBest ? 'win' : '',
@@ -184,10 +238,10 @@ export function mountPico(host, ctx) {
         r && r.isBest ? '¡Récord personal!' : best ? `Tu mejor: ${best.score} clientes.` : '',
       ].filter(Boolean),
       extra: [
-        miss.length ? h('div.pico__missed', h('p.eyebrow', 'Para repasar'), h('ul', miss.map((m) => h('li', h('span', { lang: 'ja' }, m.jp), m.reading && m.reading !== m.jp ? h('small', { lang: 'ja' }, ` ${m.reading}`) : null, ' = ', m.es)))) : null,
         h('p.dg-note', ctx.record ? (r && r.recorded === false ? 'Hoy ya tenías tu partida anotada.' : 'Anotado en la sala de descanso.') : 'Partida de práctica: no cambia el récord del día.'),
       ],
       actions: [
+        missed.size ? h('button.btn.btn--primary', { dataset: { act: 'review' }, on: { click: startReview } }, 'Repasar mis errores') : null,
         h('button.btn.btn--primary', { dataset: { act: 'back' }, on: { click: () => ctx.leave() } }, 'Volver a la sala'),
         h('button.btn.btn--secondary', { dataset: { act: 'again' }, on: { click: () => ctx.again() } }, 'Otra de práctica'),
       ],
@@ -195,5 +249,5 @@ export function mountPico(host, ctx) {
   }
 
   intro();
-  return () => { document.removeEventListener('keydown', onKey); if (timer) clearInterval(timer); phase = 'done'; };
+  return () => { document.removeEventListener('keydown', onKey); clearInterval(timer); phase = 'closed'; };
 }

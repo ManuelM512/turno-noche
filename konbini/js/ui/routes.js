@@ -12,6 +12,7 @@ import prueba from './prueba.js';
 import lectura from './lectura.js';
 import libreta from './libreta.js';
 import tienda from './tienda.js';
+import ankiScreen from './anki.js';
 import ajustes from './ajustes.js';
 import { descansoScreen, descansoGameScreen } from '../descanso/room.js';
 
@@ -27,6 +28,7 @@ export function registerAll() {
   registerScreen(libreta);
   registerScreen(tienda);
   registerScreen(ajustes);
+  registerScreen(ankiScreen);
   registerScreen(descansoScreen);
   registerScreen(descansoGameScreen);
   addGuard(firstRunGuard);

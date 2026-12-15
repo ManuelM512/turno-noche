@@ -153,7 +153,7 @@ function attempt(index, size, rng, strictType) {
     const p = rng.weighted(pool, (x) => (TYPE_WEIGHT[x.type] || 1) * (strictType ? 1 : 1));
     pool = pool.filter((x) => x !== p);
     if ((typeCount[p.type] || 0) >= MAX_PER_TYPE) continue;
-    if (WEAK.has(p.type) && chosen.filter((x) => WEAK.has(x.type)).length >= 2) continue;
+    if (WEAK.has(p.type) && chosen.some((x) => WEAK.has(x.type))) continue;
     chosen.push(p);
     typeCount[p.type] = (typeCount[p.type] || 0) + 1;
   }

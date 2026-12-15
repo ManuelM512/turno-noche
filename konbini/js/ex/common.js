@@ -5,11 +5,21 @@
 //   api.bar({ label, submit, hint?, hintLabel?, enabled? }) -> { setEnabled, setLabel, hideHint }
 //   api.keys(fn(digit)) · api.speak(text) · api.canSay(text) · api.sfx(name) · api.elapsed() · api.caps · api.app · api.who
 import { h, clear, renderSentence, rubyNodes, sayLine, looksJa, stripWave, charName } from '../ui/dom.js';
-import { romajiToKana } from '../core/kana.js';
-import { checkAnswer } from '../core/answer.js';
+import { hasKanji, romajiToKana } from '../core/kana.js';
+import { checkAnswer, diffKana } from '../core/answer.js';
 
 export { h, clear, renderSentence, rubyNodes, sayLine, looksJa, stripWave };
 export const charNameShort = (id) => charName(id, { short: true });
+
+export function answerDiff(value, target) {
+  const expected = (hasKanji(value) ? target.jp : target.kana) || target.jp || target.kana || target.alts?.[0] || '';
+  const diff = diffKana(value, expected);
+  const line = (label, chars, cls) => h('p', label, h('span', { lang: 'ja' },
+    chars.map(({ ch, ok }) => ok ? ch : h('mark.' + cls, ch))));
+  return h('div.diff-hint', { role: 'status' },
+    line('Pusiste: ', diff.given, 'diff-bad'),
+    line('Era: ', diff.expected, 'diff-want'));
+}
 
 /** Japanese option text with optional furigana (opt: { text, reading?, furigana? }). */
 export function jpText(opt, { cls = '' } = {}) {

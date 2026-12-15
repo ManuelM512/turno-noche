@@ -1,5 +1,6 @@
 // Save store for Turno Noche (Core B). Pure except for the `storage` object passed in
 // (anything with getItem/setItem, e.g. localStorage). Never throws on bad data.
+import { cleanAnkiState } from './anki.js';
 import { defaultMeta } from './metabase.js';
 
 export const SAVE_KEY = 'konbini.save.v1';
@@ -23,6 +24,7 @@ export function defaultState(now = Date.now()) {
     v: VERSION,
     createdAt: now,
     settings: { ...DEFAULT_SETTINGS },
+    anki: { decks: {}, cards: {} },
     cards: {},
     seen: {},
     units: {},
@@ -115,6 +117,7 @@ export function migrate(raw, now = Date.now()) {
   if (!NEW_PER_DAY.includes(settings.newPerDay)) settings.newPerDay = Math.min(30, Math.max(0, Math.round(settings.newPerDay) || 12));
   if (!['auto', 'siempre', 'nunca'].includes(settings.furigana)) settings.furigana = 'auto';
   st.settings = settings;
+  st.anki = cleanAnkiState(raw.anki);
   st.cards = {};
   if (isObj(raw.cards)) {
     for (const [id, c] of Object.entries(raw.cards)) {

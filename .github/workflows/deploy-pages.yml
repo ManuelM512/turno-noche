@@ -1,0 +1,44 @@
+name: Deploy Turno Noche to GitHub Pages
+
+on:
+  push:
+    branches: ["main", "feat/konbini-turno-noche"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble static PWA site
+        run: |
+          mkdir -p _site
+          cp konbini/index.html konbini/manifest.webmanifest konbini/sw.js _site/
+          cp -r konbini/css konbini/js konbini/data konbini/img konbini/audio _site/
+          touch _site/.nojekyll
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
