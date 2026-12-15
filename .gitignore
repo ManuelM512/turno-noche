@@ -6,3 +6,5 @@ sessions/
 .env
 .superpowers/
 .voice-build/
+.orq/
+.tribunal/
