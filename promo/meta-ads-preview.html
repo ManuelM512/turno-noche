@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es-UY">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turno Noche · Prueba de aperturas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5vw 5rem;max-width:1320px;background:#FFFBF5;color:#1A1816;font:16px/1.45 system-ui,sans-serif}
+header,.bar,nav,.controls,.account,.offer{display:flex;align-items:center;gap:10px}
+header,.bar{justify-content:space-between;border-bottom:1px solid;padding:18px 0;flex-wrap:wrap}
+header,small,.eyebrow{font:12px/1.5 monospace;letter-spacing:.09em;text-transform:uppercase}
+h1,h2{font:normal clamp(32px,4vw,58px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:22px 0}
+h2{font-size:32px}
+button,select,a,label{min-height:44px;cursor:pointer;color:inherit;font:inherit}
+button,select{border:1px solid #cfc6bc;background:transparent;border-radius:8px;padding:8px 14px}
+button:hover,select:hover{border-color:#1A1816}
+button[aria-pressed=true],#play{background:#1A1816;color:white}
+:focus-visible{outline:3px solid #a63812;outline-offset:3px}
+nav,.controls{flex-wrap:wrap}
+label,a{display:inline-flex;align-items:center;gap:7px}
+input{accent-color:#1A1816}
+main{display:grid;grid-template-columns:minmax(320px, .85fr) minmax(410px,1.15fr);gap:4vw;margin:28px 0}
+.stage{background:#efe8de;border-radius:16px;padding:18px 8px;align-self:start}
+.phone{width:min(100%,340px);margin:auto;border-radius:15px;overflow:hidden;background:white;font:13px/1.3 Arial,sans-serif}
+.screen{position:relative;aspect-ratio:9/16;color:white;background:#121725;overflow:hidden;isolation:isolate;container-type:inline-size}
+video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#15192a}
+.screen video{position:absolute;height:100%;z-index:-2;object-position:50% 46%}
+.screen:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0007,transparent 14%,transparent 74%,#000b)}
+#safe{position:absolute;inset:13.54167% 16.66667% 22.91667% 7.4074%;outline:1px dashed #73ffd5;box-shadow:0 0 0 500px #03172555;pointer-events:none}
+.top,.bottom,.rail{position:absolute}
+.top{top:4%;left:5%;right:5%;font-weight:bold;font-size:18px}
+.bottom{bottom:2%;left:4%;right:4%}
+.account{font-weight:bold;margin-bottom:6px}
+.logo{background:#10162a;border:1px solid #ddd;color:#ffdda2;display:grid;place-items:center;border-radius:50%;width:32px;height:32px;font:16px Georgia}
+.account span:last-child{font-size:11px;opacity:.9;font-weight:400}
+.copy{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:4px 0 8px;max-width:87%}
+.offer{background:#0866df;color:white;padding:0 12px;border-radius:7px;font-weight:bold;text-decoration:none;justify-content:space-between}
+.offer:after{content:"›";font-size:22px}
+.rail{right:4%;bottom:25%;width:24px;display:grid;gap:18px;fill:none;stroke:white;stroke-width:1.8}
+.rail svg{width:24px;height:24px}
+.story,.feedOnly,.stories .rail,.stories .reel,.stories .bottom .account,.feed .bottom,.feed .top,.feed .rail,.feed .screen:before{display:none}
+.stories .story,.feed .feedOnly{display:block}
+.stories .top{border-top:2px solid white;padding-top:10px;top:2%;font-size:13px}
+.stories .offer{width:65%;margin:10px auto;border-radius:25px}
+.feed .screen{aspect-ratio:4/5}
+/* Feed crops 570 px, with 46% of the crop above the frame. */
+.feed #safe{inset:0 16.66667% 9.7926% 7.4074%}
+@container (max-width:335px){
+  .reels .copy{-webkit-line-clamp:1}
+  .reels .bottom{bottom:1%}
+}
+.feedOnly{padding:12px}
+.feedOnly .offer{margin-top:10px}
+.controls{justify-content:center;margin:12px auto 0;font-size:14px}
+#seek{width:min(88%,340px);display:block;margin:8px auto;height:44px}
+.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hooks button{padding:0;overflow:hidden;line-height:44px;font-size:14px}
+.hooks video{pointer-events:none}
+p{margin:8px 0 16px}
+.muted{color:#665c53;font-size:14px}
+details{border-block:1px solid #d6cdc2;padding:14px 0;margin:22px 0}
+summary{cursor:pointer;font-weight:600;line-height:44px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:14px;text-align:left;vertical-align:top;border:1px solid #d6cdc2}
+th{background:#f2ebe2}
+td:first-of-type{background:#ebf0e5}
+@media(max-width:850px){main{display:block}.bar{gap:12px}nav{gap:4px}button,select{padding:6px 9px;font-size:14px}.hooks{gap:4px}.hooks button{font-size:12px}td,th{padding:6px;font-size:13px}}
+</style>
+<header><b>Turno Noche</b><span>Meta Ads &nbsp; / &nbsp; 01–03</span></header>
+<h1>Tres aperturas, un turno</h1>
+<div class="bar">
+<nav aria-label="Variante"></nav>
+<select id="placement" aria-label="Ubicación">
+<option value="reels">Instagram Reels · 9:16</option>
+<option value="stories">Instagram Stories · 9:16</option>
+<option value="feed">Facebook Feed · 4:5</option>
+</select>
+<label><input type="checkbox" id="guide"> Zona segura</label>
+</div>
+<main>
+<section class="stage" aria-label="Simulación de Meta">
+<div class="phone reels" id="phone">
+<div class="feedOnly"><div class="account"></div><div class="primary"></div></div>
+<div class="screen">
+<video playsinline id="player" aria-label="Anuncio de Turno Noche"></video>
+<div id="safe" hidden></div>
+<div class="top"><span class="reel">Reels</span><div class="story"><div class="account"></div></div></div>
+<div class="rail" aria-hidden="true">
+<svg viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 7 0 12 6 17 0 27 4 21 12Z"/></svg>
+<svg viewBox="0 0 24 24"><path d="M21 21 16 19A9 9 0 1 1 20 15Z"/></svg>
+<svg viewBox="0 0 24 24"><path d="M2 4H22L14 22 11 13Z M11 13 22 4"/></svg>
+<svg viewBox="0 0 24 24"><path d="M5 3H19V21L12 16 5 21Z"/></svg>
+</div>
+<div class="bottom"><div class="account"></div><div class="primary copy"></div><div class="cta"></div></div>
+</div>
+<div class="feedOnly"><b class="headline"></b><div class="cta"></div></div>
+</div>
+<input id="seek" type="range" min="0" max="28" step=".01" value="0" aria-label="Posición en segundos">
+<div class="controls"><button id="play">Reproducir</button><output id="time">0,0 / 28 s</output><button id="sound">Silenciar</button></div>
+</section>
+<section>
+<div class="eyebrow">01 &nbsp; / &nbsp; 0–3 s</div>
+<h2>Compará los primeros segundos</h2>
+<p class="muted">Elegí una apertura para verla con audio en el reproductor. Desde el segundo 3, las tres comparten imagen y sonido.</p>
+<div class="hooks"></div>
+<div class="bar"><button id="loop" aria-pressed="false">Repetir las tres</button><small>Sin sonido</small></div>
+<details open><summary>Texto del anuncio</summary>
+<small>Primary Text</small><p id="copy">¿Vino o leche? Escuchá el pedido en japonés y elegí qué servir en un konbini de Tokio. Jugá gratis, sin descargar nada.</p>
+<small>Headline</small><p id="title">Aprendé japonés jugando a Turno Noche</p>
+<small>Description</small><p>99 noches en Tokio. Podés importar tu mazo de Anki.</p>
+</details>
+<p class="muted">Simulación de interfaz. La guía marca el área de Reels entre 260 y 1480 px. Feed recorta el video a 4:5. Verificá la ubicación final en Meta antes de pautar.</p>
+</section>
+</main>
+<section>
+<div class="eyebrow">02 &nbsp; / &nbsp; Lectura de resultados</div>
+<h2>Matriz de decisión</h2>
+<p>Hook = reproducciones de 3 s / impresiones × 100. Hold = ThruPlays / reproducciones de 3 s × 100.</p>
+<table>
+<thead><tr><th>Hook / Hold</th><th>Hold &gt; 25 %</th><th>Hold ≤ 25 %</th></tr></thead>
+<tbody>
+<tr><th>Hook &gt; 35 %</th><td>Conservá la pieza. Confirmá costo y activación antes de escalar.</td><td>Pausá la combinación. Si pasa en todas, probá quitar Anki y adelantar a Ken. Si es una sola, revisá la promesa de entrada.</td></tr>
+<tr><th>Hook ≤ 35 %</th><td>Cambiá solo la apertura. El cuerpo retiene a quienes llegan.</td><td>Apagá esa versión. Replanteá el primer pedido y su continuidad con la apertura.</td></tr>
+</tbody>
+</table>
+<p class="muted">Compará grupos aleatorios con igual presupuesto, audiencia, ubicación, período y objetivo. Al cerrar la ventana, dejá la lectura inconclusa si el denominador es cero o el intervalo de Wilson del 95 % cruza el corte. Revisá el costo por inicio único antes de decidir.</p>
+</section>
+<script>
+const $ = selector => document.querySelector(selector)
+const player = $('#player'), loop = $('#loop'), clips = []
+for (const el of document.querySelectorAll('.account'))
+  el.innerHTML = '<span class="logo">TN</span> Turno Noche <span>Publicidad</span>'
+for (const el of document.querySelectorAll('.primary')) el.textContent = $('#copy').textContent
+$('.headline').textContent = $('#title').textContent
+for (const el of document.querySelectorAll('.cta'))
+  el.innerHTML = '<a class="offer" href="https://manuelm512.github.io/turno-noche/" target="_blank" rel="noopener">Jugar ahora</a>'
+$('#placement').onchange = e => $('#phone').className = 'phone '+e.target.value
+$('#guide').onchange = e => $('#safe').hidden = !e.target.checked
+function select(index) {
+  const playing = !player.paused
+  player.src = clips[index].src
+  document.querySelectorAll('nav button,.hooks button').forEach((b,i) => b.setAttribute('aria-pressed',i%3 === index))
+  if (playing) player.play()
+}
+for (const [i,key] of ['A-anki','B-control','C-gratis'].entries()) {
+  const name = ['A · Anki','B · Control','C · Gratis'][i]
+  const button = document.createElement('button')
+  button.textContent = name
+  const card = button.cloneNode(true)
+  const clip = document.createElement('video')
+  clip.muted = clip.playsInline = true
+  clip.preload = 'auto'
+  clip.src = 'meta-ad-'+key+'.mp4'
+  clips.push(clip)
+  card.prepend(clip)
+  button.onclick = card.onclick = () => select(i)
+  $('nav').append(button)
+  $('.hooks').append(card)
+}
+select(0)
+$('#play').onclick = () => player.paused ? player.play() : player.pause()
+player.onplay = () => $('#play').textContent = 'Pausar'
+player.onpause = () => $('#play').textContent = 'Reproducir'
+player.onerror = () => $('#time').textContent = 'No se pudo abrir el MP4'
+$('#sound').onclick = () => {
+  player.muted = !player.muted
+  $('#sound').textContent = player.muted ? 'Activar audio' : 'Silenciar'
+}
+$('#seek').oninput = e => player.currentTime = Number(e.target.value)
+player.ontimeupdate = () => {
+  $('#seek').value = player.currentTime
+  $('#time').textContent = player.currentTime.toFixed(1).replace('.',',')+' / 28 s'
+}
+let frame
+function sync() {
+  if (clips.some(c => c.currentTime >= 2.98)) clips.forEach(c => c.currentTime = 0)
+  frame = requestAnimationFrame(sync)
+}
+loop.onclick = () => {
+  const start = loop.getAttribute('aria-pressed') !== 'true'
+  loop.setAttribute('aria-pressed', start)
+  loop.textContent = start ? 'Pausar las tres' : 'Repetir las tres'
+  cancelAnimationFrame(frame)
+  clips.forEach(c => {
+    if (start) { c.currentTime = 0; c.play() }
+    else c.pause()
+  })
+  if (start) sync()
+}
+</script>
+</html>

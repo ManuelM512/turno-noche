@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turno Noche · Producto y monetización</title>
+<link rel="stylesheet" href="theme.css" />
+<style>
+main{max-width:1020px;margin:auto;padding:24px clamp(16px,5vw,54px) 72px;overflow-wrap:anywhere}
+nav,aside,.bar,footer{font:600 13px/1.5 var(--font-mono);font-variant-numeric:tabular-nums}
+nav,aside{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:0 18px}
+nav{border-block:3px solid var(--ink);text-transform:uppercase}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+h1{font:normal clamp(48px,8vw,92px)/1.03 var(--font-display);letter-spacing:-.045em;margin:52px 0 24px}
+header p:nth-of-type(2){font-size:clamp(21px,3vw,29px);line-height:1.35;color:var(--ink)}
+aside{border-top:1px solid var(--border);margin-top:30px}
+aside div{padding:14px 0}
+b{display:block;color:var(--accent);font-size:clamp(21px,3vw,30px)}
+aside div:nth-child(2) b,.bar strong{color:var(--accent-2)}
+section{margin:32px 0;border-top:3px solid;padding:26px 0 0}
+h2{font:normal clamp(32px,4vw,46px)/1.1 var(--font-display);margin-bottom:22px}
+h2 span{font:600 .65em var(--font-mono);color:var(--accent)}
+h3{margin:28px 0 12px;font: bold 23px/1.2 var(--font-display)}
+p{max-width:76ch;font-size:18px}
+.scroll{overflow:auto;margin:22px 0;border-bottom:1px solid var(--ink)}
+table.num{min-width:640px}
+th,td{vertical-align:top;text-align:left}
+td:first-child{font-weight:650;width:21%}
+td.num,th.num{text-align:right}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+figure{margin:24px 0;padding:16px 0}
+.bar{display:grid;grid-template-columns:9em 1fr 4em;align-items:center;margin:14px 0}
+.bar i{background:var(--accent);height:14px}
+.bar:nth-last-child(-n+2) i{background:var(--accent-2)}
+.bar strong{text-align:right}
+footer{border-top:3px solid}
+@media(max-width:680px){.scroll:before{content:"Deslizá para leer la tabla completa";font:12px var(--font-mono);color:var(--accent-2)}}
+@media print{nav,footer,.scroll:before{display:none}main{padding:0}.scroll{overflow:visible}table.num{min-width:0;font-size:10pt}tr,figure{break-inside:avoid}h2,h3{break-after:avoid}p{font-size:12pt}.bar i{print-color-adjust:exact}}
+</style>
+</head>
+<body><main id="inicio">
+<nav aria-label="Índice"><strong>Turno Noche</strong>
+<a href="#s01">01 Dolores</a><a href="#s02">02 Producto</a><a href="#s03">03 Foco</a><a href="#s04">04 Precio</a><a href="#s05">05 Prueba</a></nav>
+<header><h1>¿Qué vale un turno?</h1>
+<p><strong>Decisión propuesta · 20 de diciembre de 2026</strong></p>
+<p>Dejá las 99 noches abiertas. Probá si alguien que ya usa Anki vuelve por el placer de entender un pedido y paga por practicar con historias adicionales. Antes de comprar tráfico, vendé una unidad pequeña que puedas entregar en el momento.</p>
+<p><strong>Promesa para probar</strong> — «Escuchá el pedido. ¿Vino o leche? Atendé tu primer cliente gratis, sin vidas. Las 99 noches son gratis. Los cuadernos extra se pagan una vez».</p>
+<aside aria-label="Escenario base LATAM"><div><b>7,6 / 10</b>Juicio de diseño</div><div><b>USD 8,99</b>Contribución estimada</div><div><b>USD 26,67</b>CPA simulado · LATAM</div></aside></header><section id="s01"><h2><span>01</span> El dolor que mejor podemos resolver</h2>
+<p><strong>Hipótesis central.</strong> Entre saber una tarjeta y entender a un cliente hay un paso que el juego puede hacer visible en segundos. Para quien ya tiene un mazo, el costo de cambiar de método incluye abandonar trabajo hecho. La combinación más defendible es poder traerlo, practicar en contexto y volver después de faltar. Falta medir cuántos quieren las tres cosas juntas.</p>
+<h3>Qué quedó registrado</h3>
+<p>El <a href="meta-ads-corpus.md">corpus</a> del 20/12 resume 38 filas según el <a href="META-ADS-AD-BLUEPRINT.md">blueprint</a>, cuyo registro permite contar 54 ID. Las consultas en España devolvieron 20 por «aprender japonés» y 20 por «learn japanese» con filtro de video. Las globales suman 12 de Migaku, una por Wagotabi y una por LingoDeer. ES y EN identifican búsquedas. Hay audio en otros idiomas y falsos positivos, entre ellos un sorteo de terceros y LingoSpeak de inglés. No hay muestra específica de LATAM.</p>
+<p>El consolidado deja vacíos video y Reddit. El blueprint §§02–03 publica nueve fichas con transcripción automática y cinco fragmentos enlazados de los 16 hilos reportados, ocho por comunidad. Usamos esos cinco y las fichas como evidencia secundaria. Faltan los originales del radar en esta rama. Ningún recuento estima prevalencia, rentabilidad o intención de compra.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Necesidad inferida</th>
+<th>Señal rastreable</th>
+<th>Respuesta y límite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seguir cuando te equivocás o faltás</td>
+<td>En r/duolingo aparecen <a href="https://www.reddit.com/r/duolingo/comments/1vg10lj/">energía agotada</a> tras dos o tres lecciones y <a href="https://www.reddit.com/r/duolingo/comments/1w993m8/">costo de proteger la racha</a>.</td>
+<td>Mostrá un error, la explicación y el siguiente intento. Verificá el regreso tras faltar. Dos quejas no describen a toda la audiencia.</td>
+</tr>
+<tr>
+<td>Saber cuánto vas a pagar</td>
+<td><a href="https://www.reddit.com/r/duolingo/comments/1x0vxm3/">Sorpresa por el precio</a> tras la prueba. Migaku anuncia diez días sin tarjeta y lleva a precios.</td>
+<td>Publicá el total y lo que queda abierto antes de pedir datos. El hilo no valida una tarifa competitiva.</td>
+</tr>
+<tr>
+<td>Ahorrar trabajo con tarjetas</td>
+<td>En r/LearnJapanese piden automatizar desde <a href="https://www.reddit.com/r/LearnJapanese/comments/e9x3pi/">lecturas en 2019</a> y <a href="https://www.reddit.com/r/LearnJapanese/comments/138eq8e/">canciones en 2023</a>. Migaku muestra contenido convertido en tarjetas.</td>
+<td>Importar ayuda con mazos existentes. Quien quiere extraer vocabulario de una serie sigue sin resolver su problema.</td>
+</tr>
+<tr>
+<td>Usar lo aprendido</td>
+<td>NihongoClick abre con una duda cultural. Praktika dramatiza la dificultad de responder. Migaku usa escenas de ficción. Son decisiones publicitarias.</td>
+<td>Probá comprensión con una elección y luego evocación sin opciones. Evitá prometer conversación libre o fluidez.</td>
+</tr>
+<tr>
+<td>Elegir método y sostenerlo</td>
+<td>Los seis títulos de YouTube cubren dos guías de apps, tráiler e impresiones de Wagotabi, hábitos y <a href="https://www.youtube.com/watch?v=YUSv0ZvD9kg">dejar Anki</a>.</td>
+<td>Son pistas para entrevistas. El título de Livakivi por sí solo no establece agotamiento ni sus causas.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Primer segmento a contrastar.</strong> Hispanohablantes N5–N4 con mazo previo. Preguntá qué hicieron la última vez que dejaron de repasar. Compará con principiantes sin mazo captados por la escena del pedido. Si quienes traen Anki sólo buscan automatización y abandonan antes del ticket, priorizá la entrada por el juego. Registrá el interés por juegos tranquilos por separado para detectar curiosidad sin práctica.</p>
+</section><section id="s02"><h2><span>02</span> Del anuncio a la caja</h2>
+<p><strong>Lectura del mercado.</strong> En la consulta ES, NihongoClick deriva a Instagram, Kojachi a WhatsApp y Sachiyo a información del curso. En EN, Ling pide instalación y Praktika propone diálogo con IA. Praktika ocupa 12 de 20 filas ES y 17 de 20 EN. Son pocos anunciantes repetidos. Los 375 días de NihongoClick y las 12 variantes de algunas piezas indican qué estudiar. Faltan alcance, gasto, impresiones y ventas para elegir un ganador.</p>
+<p><strong>Qué copiar del formato.</strong> En los nueve controles se detectó voz antes del segundo tres. Ocho arrancan sin corte detectado. Los cuatro de Praktika tienen un corte total, los tres de Migaku van de cero a once. <a href="https://www.facebook.com/ads/library/?id=1358257875779757">NihongoClick</a> enseña, <a href="https://www.facebook.com/ads/library/?id=1567732524934649">Praktika</a> pregunta y <a href="https://www.facebook.com/ads/library/?id=2330752477668656">Migaku</a> dramatiza. Probá una voz, dos productos y una respuesta visible aun en silencio. El detector puede omitir cambios de interfaz. No hay curvas de atención.</p>
+<h3>Qué sostiene la promesa</h3>
+<p>El <a href="meta-ads-corpus.md">inventario declarado</a> reúne 2.723 palabras, 629 kanji, 284 puntos de gramática, 84 lecturas y 4.710 grabaciones. El <a href="../../konbini/docs/TRIBUNAL-JUEGOS.md">tribunal</a> pondera el producto en <strong>7,6/10</strong>. La media simple de 15 módulos da 7,1 y la solidez mecánica 6,3. Los cuatro jueces del turno evaluaron diseño sin leer código. Sus notas orientan pruebas y carecen de valor predictivo demostrado sobre D7.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Ventaja difícil de reunir</th>
+<th>Dónde podría romperse</th>
+<th>Prueba de refutación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web en español sin instalación, cliente y audio en la misma escena</td>
+<td>La visita desde Instagram exige configurar antes de jugar o bloquea el sonido.</td>
+<td>Abrí desde el navegador interno, denegá audio y completá el pedido con texto. Medí demoras y salidas.</td>
+</tr>
+<tr>
+<td>FSRS-6, progresión gradual y ficción de 99 noches</td>
+<td>Reconocer por descarte puede inflar el dominio. Escribir en móvil recibe 5,6–6,0 en UX.</td>
+<td>Compará reconocimiento con recuerdo posterior sin pista. Reproducí el último par forzado y la composición con teclado abierto.</td>
+</tr>
+<tr>
+<td>Mazo propio y lectura con glosa</td>
+<td>La importación puede crear expectativas de sincronización. El guardado local puede quedar aislado en otro navegador.</td>
+<td>Importá un mazo de prueba, exportá la partida y restaurala en otro navegador. Compará el progreso y buscá la lectura desde el ticket.</td>
+</tr>
+<tr>
+<td>Sala de descanso y regreso sin vidas</td>
+<td>Hora pico recibe 7,2 por su ritmo, Shiritori 5,8 con riesgos de validación. Un récord puede ocultar poca práctica.</td>
+<td>Separá aperturas de minijuegos de turnos con respuesta. Revisá cadenas inválidas antes de promover récords.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ventaja candidata.</strong> El registro revisado no muestra otra pieza que junte demostración jugable web en español e importación de Anki. Esa ausencia acota una prueba creativa. La exclusividad de mercado y la superioridad pedagógica siguen abiertas.</p>
+</section><section id="s03"><h2><span>03</span> Cuatro prioridades para 60 días</h2>
+<p>Orden de inversión propuesto por impacto esperado. Las ventanas se solapan. El piloto comercial de dos semanas usa una muestra manual y puede detenerse sin construir una tienda.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Orden y plazo</th>
+<th>Trabajo y responsable sugerido</th>
+<th>Señal para avanzar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Días 1–14</td>
+<td>Producto y diseño. Continuá «¿Vino o leche?» en la primera pantalla. Permití responder antes de configurar, repetir audio o usar texto. Ofrecé Anki después de jugar.</td>
+<td>Activación y tiempo hasta responder. Si suben los clics pero cae el cierre de noche 1, revisá la transición.</td>
+</tr>
+<tr>
+<td>2 · Días 1–30</td>
+<td>Ingeniería y pedagogía. Reproducí primero los riesgos. Auditá Again y Hard, pistas y último par. Reducí aciertos por descarte, aceptá alternativas válidas y probá IME a 360 px.</td>
+<td>Ningún crédito por respuesta forzada ni rechazo de variantes curadas en pruebas. Consigna y confirmación visibles. Seguimiento de evocación al día siguiente.</td>
+</tr>
+<tr>
+<td>3 · Días 15–45</td>
+<td>Producto e ingeniería. Desde el ticket, mostrá la siguiente lectura disponible, cómo retomar y cómo respaldar gratis el progreso local.</td>
+<td>Restauración íntegra en la matriz de prueba. Medí aperturas por lectura ofrecida, noche 3 y D7 por navegador. Si se pierde progreso, frená adquisición.</td>
+</tr>
+<tr>
+<td>4 · Días 15–60</td>
+<td>Edición y negocio. Si el piloto consigue pagos, entregá una segunda tanda por canales propios y creadores. Cotizá soporte y producción antes de ampliar.</td>
+<td>Compradores netos, devoluciones, uso voluntariamente reportado y margen por tanda. Sin margen, revisá alcance y precio antes de pautar.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Qué no hacer</h3>
+<ul>
+<li>Congelá tutor IA, extensión para series, tienda de apps, teclado propio, tipos nuevos de ejercicio y la grabación masiva de lecturas. Cada uno consume tiempo antes de conocer la causa de abandono.</li>
+<li>Evitá agregar rachas competitivas, vender francos, yenes, intentos o protección de progreso y poner publicidad entre respuestas. Descartá también la urgencia ficticia.</li>
+<li>Postergá cuentas obligatorias, sincronización propia, DRM y un calendario de temporadas. No compres instalaciones ni escales por CTR.</li>
+</ul>
+</section><section id="s04"><h2><span>04</span> Cobrar por historias nuevas</h2>
+<p><strong>Síntesis de los tres dictámenes del registro de trabajo.</strong> Haiku preserva el acceso actual y propone medir intención desde la noche 3. Helium prioriza el primer minuto, la escritura y la continuidad. DeepSeek propone siete noches de demo y una edición completa. Adopto su pago único y su disciplina de costos. Descarto el corte en la octava noche porque cambia la promesa para nuevos jugadores y exige distinguir usuarios históricos en una partida local. Queda un riesgo importante con los extras, que el catálogo gratuito ya alcance.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Qué compra la persona</th>
+<th>Decisión y costo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suscripción general</td>
+<td>Acceso recurrente a contenido y servicios</td>
+<td>Diferir. Requiere valor frecuente, cancelación sencilla y medir bajas. Sin cohortes pagas, extrapolar meses de permanencia infla el valor esperado.</td>
+</tr>
+<tr>
+<td>Compra única estilo Wagotabi</td>
+<td>Demo de siete noches y desbloqueo permanente del resto</td>
+<td>Simple de explicar y con frontera clara. Obliga a cambiar reel, landing y respuesta de Ken a «Probá gratis» y preservar accesos previos. Wagotabi es referencia de diseño comercial del brief, su tarifa no se verificó.</td>
+</tr>
+<tr>
+<td>Híbrido modular</td>
+<td>Pase de noches nuevas sin vencimiento, Pack Pro de Anki y lecturas inéditas, Cloud Sync opcional</td>
+<td>Probar sólo el pack como compra única. Un pase exige sostener producción. La nube trae costos recurrentes, privacidad y soporte. Evaluarla aparte si los respaldos fallan como solución.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gratis para siempre en la propuesta.</strong> Las 99 noches, episodios y encargos actuales, las 84 lecturas, audio, repaso FSRS, sala de descanso, importación de Anki y progreso compatible, exportación y restauración local. Mismas condiciones para veteranos y recién llegados. Si alguna vez se cancela la nube, se conserva copia exportable y acceso local.</p>
+<p><strong>Primer producto pago.</strong> Cuaderno «Después del cierre» con tres escenas inéditas de clientes, glosas, preguntas con explicación y tarjetas originales importables en Anki. Entrega descargable sin cuenta de juego, con muestra completa de una escena y enlace de recuperación por recibo. Publicá formatos, compatibilidad, contacto y condiciones de devolución. Una vez comprado, queda disponible sin renovar. No prometas integración automática ni temporadas futuras.</p>
+<p><strong>Oferta al cerrar la tercera noche.</strong> «¿Querés tres historias más para practicar? Mirá una de muestra. El cuaderno cuesta USD 9,99 por única vez. Podés seguir jugando gratis». Adaptá moneda y total al mercado. Dejá «Seguir jugando» igual de visible. Si se descarta, no insistir. El material se ofrece también fuera del juego para quien lo busque, con atribución separada.</p>
+<h3>Qué puede pagar una venta</h3>
+<p><strong>Escenario, sin ventas medidas.</strong> Probá USD 9,99 en LATAM con equivalente local visible, EUR 19,99 en España y USD 19,99 global. Son anclas de DeepSeek para un producto más amplio. Aplicarlas a tres escenas es una hipótesis exigente. Si la muestra interesa y el precio frena la compra, probá otro precio en la siguiente cohorte con el mismo contenido.</p>
+<p>Supongamos 10 % combinado de deducciones sobre el precio final y cero recompras. El LTV de contribución por comprador se aproxima por precio × 0,90 menos costo variable de entrega y soporte. La tabla supone costo variable adicional cero y por eso ofrece un techo favorable. Sustituí las deducciones por liquidaciones reales, impuestos y devoluciones sin descontar dos veces. Cada fila usa su propia moneda.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Mercado</th>
+<th class="num">Precio</th>
+<th class="num">LTV ≈ equilibrio CPA</th>
+<th class="num">CPA a 2×</th>
+<th class="num">CPA a 3×</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LATAM USD</td>
+<td class="num">9,99</td>
+<td class="num">8,99</td>
+<td class="num">4,50</td>
+<td class="num">3,00</td>
+</tr>
+<tr>
+<td>España EUR</td>
+<td class="num">19,99</td>
+<td class="num">17,99</td>
+<td class="num">9,00</td>
+<td class="num">6,00</td>
+</tr>
+<tr>
+<td>Global USD</td>
+<td class="num">19,99</td>
+<td class="num">17,99</td>
+<td class="num">9,00</td>
+<td class="num">6,00</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>CPA de compra</strong> = gasto en medios / nuevos compradores atribuidos. <strong>CAC completo</strong> suma creatividad, comisiones de captación y trabajo comercial al numerador. Para escalar exigí LTV/CAC ≥ 2 en dos cohortes maduras y margen suficiente para pagar edición. Con cero compras y gasto positivo, frená al tope del ensayo. No hay CPA finito. Las cifras de la tabla están redondeadas, decidí con valores sin redondear.</p>
+<p><strong>Modelo reproducible.</strong> CPA = CPM / (1.000 × CTR de enlace × compras por clic). En los escenarios siguientes, CPM y CPA están en moneda de cada fila. España se modela en euros de forma independiente, sin conversión implícita. Las tasas son supuestos de sensibilidad.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Escenario</th>
+<th class="num">CPM</th>
+<th class="num">CTR</th>
+<th class="num">Compra por clic</th>
+<th class="num">CPA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LATAM base</td>
+<td class="num">4</td>
+<td class="num">1 %</td>
+<td class="num">1,5 %</td>
+<td class="num">26,67</td>
+</tr>
+<tr>
+<td>LATAM favorable</td>
+<td class="num">2</td>
+<td class="num">1 %</td>
+<td class="num">2,5 %</td>
+<td class="num">8,00</td>
+</tr>
+<tr>
+<td>España base</td>
+<td class="num">8</td>
+<td class="num">1 %</td>
+<td class="num">1,5 %</td>
+<td class="num">53,33</td>
+</tr>
+<tr>
+<td>España favorable</td>
+<td class="num">4</td>
+<td class="num">1 %</td>
+<td class="num">2,5 %</td>
+<td class="num">16,00</td>
+</tr>
+<tr>
+<td>Global ilustrativo USD</td>
+<td class="num">14</td>
+<td class="num">1 %</td>
+<td class="num">1,5 %</td>
+<td class="num">93,33</td>
+</tr>
+</tbody>
+</table></div>
+<figure><figcaption>LATAM · Costo de una compra frente al ingreso disponible, en USD</figcaption><div class="bar">CPA base<i style="width:100.00%"></i><strong>26,67</strong></div><div class="bar">CPA favorable<i style="width:30.00%"></i><strong>8,00</strong></div><div class="bar">Contribución<i style="width:33.71%"></i><strong>8,99</strong></div><div class="bar">Tope a 2×<i style="width:16.86%"></i><strong>4,50</strong></div></figure><p>Con 100.000 impresiones LATAM base, USD 400 compran 1.000 clics y 15 ventas hipotéticas. Quedan USD 134,865 de contribución y faltan USD 265,135 para pagar medios. Incluso el escenario favorable deja apenas USD 0,99 por venta antes de creatividad y soporte. Si atender una compra cuesta USD 1, ese margen desaparece.</p>
+<p><strong>El cuello de botella es llegar a la oferta.</strong> Con clic a USD 0,40 haría falta que compre el 4,45 % de los clics para empatar y el 8,90 % para llegar a 2× antes de otros costos. Si sólo 10 % de los clics ve el ticket de oferta, eso exige cerca de 89 % de compra entre expuestos. Con 5 % de compra entre expuestos, la conversión total sería 0,5 % y el CPA, USD 80. Separá siempre el costo por activación del costo por venta.</p>
+<p><strong>Decisión de canal.</strong> Primero comunidades con permiso, creadores y tráfico propio. Contabilizá también sus horas y honorarios. Con USD 180 hipotéticos de edición fija y USD 8,991 por venta orgánica sin otros costos hacen falta 21 compras para recuperar la tanda. Habilitá una prueba de Meta sólo si el embudo medido admite un costo por clic plausible. Fijá por mercado un máximo de diez veces el CPA objetivo, pausá sin ventas al consumir tres veces ese objetivo y tratá el resultado como exploratorio.</p>
+</section><section id="s05"><h2><span>05</span> Catorce días para decidir</h2>
+<p><strong>Protocolo propuesto.</strong> Antes de convocar, fijá versión, mercado, precio, fuente y reglas de corte. Reclutá en un mercado LATAM primero para evitar repartir una muestra chica. Medí la entrada orgánica con «¿Vino o leche?» como control B y «Traé tu mazo» como A. Mantené iguales escena, destino y oferta. Si los canales difieren, reportá asociación por fuente, sin atribuir causalidad al anuncio.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Ventana</th>
+<th>Operación</th>
+<th>Decisión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Días 1–2</td>
+<td>Prepará cuaderno, muestra, cobro y entrega manual comprobada. Ensayá compra, devolución y restauración. Probá 360 px, audio bloqueado y regreso desde navegador interno.</td>
+<td>Si no hay entrega lista, mostrale al participante una reserva explícita sin cargo. Registrala aparte. Queda pendiente probar ventas.</td>
+</tr>
+<tr>
+<td>Días 3–6</td>
+<td>Incorporá la cohorte principal. Registrá visita, primer pedido respondido, ticket 1 y experiencia previa opcional. Observá cinco sesiones por perfil si es posible.</td>
+<td>Si falla la primera acción, corregí el obstáculo y abrí una cohorte nueva por versión.</td>
+</tr>
+<tr>
+<td>Días 3–13</td>
+<td>Al ticket 3 ofrecé muestra y compra. Durante siete días desde el alta registrá exposición, apertura, inicio de pago y recibo. Entrevistá a quienes compran, descartan o se van antes.</td>
+<td>Preguntá qué esperaban recibir y qué usaron la última vez que estudiaron. Separá fallos de pago, falta de interés y precio.</td>
+</tr>
+<tr>
+<td>Días 10–14</td>
+<td>Cerrá D7 de cada alta de días 3–6 y conciliá recibos, entregas y devoluciones disponibles.</td>
+<td>El día 14 decidí si repetir. Las altas posteriores esperan su propia ventana. Revisá otra vez al cerrar el plazo de devoluciones.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Tablero de decisión</h3>
+<p>Umbrales internos tentativos para priorizar trabajo, sin pretensión de benchmark ni significación estadística. Informá conteos, tasas e intervalos de Wilson del 95 % por cohorte. Si el intervalo cruza el umbral, repetí antes de ampliar inversión.</p>
+<div class="scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table class="num">
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Definición operativa</th>
+<th>Regla provisional</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activación</td>
+<td>Visitantes únicos que responden el primer pedido en 60 s / visitantes únicos elegibles, acierten o no</td>
+<td>≥ 40 %. Si falla, revisá carga, sonido y consigna.</td>
+</tr>
+<tr>
+<td>Profundidad</td>
+<td>Ticket 1 en primera sesión y ticket 3 antes de 168 h, cada uno sobre activados</td>
+<td>≥ 60 % y ≥ 25 %. Si cae el tercero, revisá justicia y continuidad.</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>Activados que responden en un turno entre 168 y menos de 192 h desde la primera visita / activados con ventana completa</td>
+<td>≥ 20 %. Reportá también sobre visitantes maduros. Excluí aperturas sin jugar del numerador.</td>
+</tr>
+<tr>
+<td>Intención</td>
+<td>Aperturas de muestra e inicios de pago únicos / expuestos únicos al precio, por separado</td>
+<td>Si hay aperturas sin inicio, revisá el valor de la muestra. Una reserva o un correo cuentan sólo como interés.</td>
+</tr>
+<tr>
+<td>Pago</td>
+<td>Primeros compradores con recibo en 168 h / expuestos en esa ventana. Informá también compras por visitante y devoluciones por venta</td>
+<td>≥ 5 compras por 100 expuestos para repetir orgánico. Con 5/100 el intervalo ronda 2,2–11,2 %. Todavía hay incertidumbre.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Muestra y sesgos.</strong> Buscá al menos 100 activados maduros y 100 expuestos antes de juzgar ambos resultados. Al 40 % de activación y 25 % de ticket 3, llegar a 100 expuestos exige unas 1.000 visitas si todos esos tickets muestran precio. Si faltan casos al día 14, extendé reclutamiento sin mover umbrales. Contá también exposiciones de quienes tardaron más de 60 segundos y mostralas por separado.</p>
+<p><strong>Medición mínima.</strong> Con consentimiento, usá un identificador de estudio seudónimo, hora UTC, versión, origen inicial, variante, mercado y evento. Para el piloto manual, vinculá el recibo por código voluntario. Deduplicá por participante y evento, excluí pruebas internas y reportá rechazos de medición y pérdidas de seguimiento. No recolectes mazos, respuestas ni correos en analítica. Si sólo hay observación manual, declaralo como panel voluntario. El guardado local por sí solo no permite medir una cohorte entre dispositivos.</p>
+<p><strong>Veredicto del día 14.</strong> Si falla activación, arreglá la entrada. Si activa y no vuelve, frená ventas promocionadas y estudiá el abandono. Si vuelve y no compra, revisá contenido y precio. Si hay retornos y pagos, repetí con otra cohorte y calculá margen real. Hasta reconciliar devoluciones y CAC, mantené la pauta sin escalar.</p>
+<h3>Fuentes y alcance</h3>
+<p><a href="meta-ads-corpus.md">Corpus y referencias de YouTube</a> · <a href="META-ADS-AD-BLUEPRINT.md">Registro de anuncios, controles y radar</a> · <a href="../../konbini/docs/TRIBUNAL-JUEGOS.md">Tribunales del turno y del descanso</a> · <a href="../../konbini/docs/SPEC.md">Especificación del juego</a></p>
+<p>Síntesis del registro interno notes.md, aportes prod-haiku, prod-helium y prod-deepseek. Base 877c8f96c39e. Los enlaces externos identifican piezas citadas en el material entregado. No se reauditaron páginas comerciales, código ni resultados de campañas. Todas las ofertas, metas y proyecciones son propuestas.</p></section>
+<footer><a href="#inicio">Volver al índice</a> · <a href="PRODUCTO-Y-MONETIZACION.md">Leer en Markdown</a></footer>
+</main></body></html>
